@@ -1,815 +1,5 @@
 [
   {
-    "data": "2026-11-29",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "competizione": "Liga Profesional Argentina",
-    "evento": "Vélez Sársfield - Independiente",
-    "paese": "Italia",
-    "canale": "Sportitalia",
-    "link": "https://www.sportitalia.it/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "01:00",
-    "sport": "Pallavolo",
-    "competizione": "Superliga Masculina",
-    "evento": "Suzano x Praia Clube",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "01:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "Purdue - Indiana",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NCAA Women's Basketball",
-    "evento": "Duke - UConn",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "01:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "Washington - Oregon",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "competizione": "NCAA Men's Basketball",
-    "evento": "California - Minnesota",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "03:00",
-    "sport": "Calcio",
-    "competizione": "Australiano",
-    "evento": "Wellington Phoenix x Adelaide United",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "Arizona State - Arizona",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "03:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Super-G Uomini - Copper Mountain",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "04:10",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NAS AMÉRICAS",
-    "evento": "América-MEX x Monterrey",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "08:45",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 - Qualifiche (GP Qatar)",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "09:30",
-    "sport": "Tennis",
-    "competizione": "SailGP",
-    "evento": "etapa de Abu Dhabi",
-    "paese": "Brasile YouTube",
-    "canale": "Esporte na Band (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Esporte+na+Band"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "09:30",
-    "sport": "MotoGP",
-    "competizione": "MotoGP • GP Valencia",
-    "evento": "GP Valencia - Gare Moto3, Moto2 e MotoGP",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "10:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "Termez Surkhon x Lokomotiv Tashkent",
-    "paese": "Brasile YouTube",
-    "canale": "Uzbekistan PFL (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Uzbekistan+PFL"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "10:55",
-    "sport": "MotoGP",
-    "competizione": "Moto3 • GP Valencia",
-    "evento": "Moto3 - Gara (GP Valencia)",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "11:00",
-    "sport": "MotoGP",
-    "competizione": "Moto3 • GP Valencia",
-    "evento": "Moto3 - Gara (GP Valencia)",
-    "paese": "Germania",
-    "canale": "DF1",
-    "link": "https://df1.de/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "Andijon x Bunyodkor",
-    "paese": "Brasile YouTube",
-    "canale": "Uzbekistan PFL (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Uzbekistan+PFL"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "Nasaf Qarshi x OKMK",
-    "paese": "Brasile YouTube",
-    "canale": "Uzbekistan PFL (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Uzbekistan+PFL"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:10",
-    "sport": "MotoGP",
-    "competizione": "Moto2 • GP Valencia",
-    "evento": "Moto2 - Gara (GP Valencia)",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:15",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "Sogdiana x Navbahor Namangan",
-    "paese": "Brasile YouTube",
-    "canale": "Uzbekistan PFL (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Uzbekistan+PFL"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:15",
-    "sport": "MotoGP",
-    "competizione": "Moto2 • GP Valencia",
-    "evento": "Moto2 - Gara (GP Valencia)",
-    "paese": "Germania",
-    "canale": "DF1",
-    "link": "https://df1.de/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "Goa x Kerala Blasters",
-    "paese": "Brasile YouTube",
-    "canale": "Indian Super League (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Indian+Super+League"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "13:15",
-    "sport": "Altri Sport",
-    "competizione": "OUTROS CAMPEONATOS EUROPEUS",
-    "evento": "Rostov x Krasnodar",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports / Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "13:50",
-    "sport": "MotoGP",
-    "competizione": "MotoGP • GP Valencia",
-    "evento": "MotoGP - Gara (GP Valencia)",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia x Osasuna",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
-    "evento": "Juventus x Utrahuilca",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga EA Sports",
-    "evento": "Valencia - Osasuna",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiamme Oro - 4a g",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "14:55",
-    "sport": "Pallavolo",
-    "competizione": "SuperLega Maschile",
-    "evento": "Verona - Trento",
-    "paese": "Italia",
-    "canale": "Rai 2",
-    "link": "https://www.raiplay.it/dirette/rai2"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Auxerre x Olympique de Marseille",
-    "paese": "Brasile YouTube",
-    "canale": "CNN Esportes (YouTube)",
-    "link": "https://www.youtube.com/@cnnesportes"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Série A",
-    "evento": "Sassuolo x Napoli",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NO MUNDO",
-    "evento": "East Bengal x Mohun Bagan",
-    "paese": "Brasile YouTube",
-    "canale": "Indian Super League (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Indian+Super+League"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:00",
-    "sport": "Tennis",
-    "competizione": "Coppa Davis",
-    "evento": "Finale Coppa Davis 2026 (Bologna)",
-    "paese": "Italia",
-    "canale": "SuperTennis",
-    "link": "https://www.supertennis.tv/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:05",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brighton x Newcastle",
-    "paese": "Brasile YouTube",
-    "canale": "ESPN Brasil (YouTube)",
-    "link": "https://www.youtube.com/@espnbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:05",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Fulham - Bournemouth",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Freiburg x RB Leipzig",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOAT / Xsports / Romário TV (YouTube)",
-    "link": "https://www.youtube.com/@canalgoatbr"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Friburgo - RB Lipsia",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:00",
-    "sport": "Altri Sport",
-    "competizione": "OUTROS CAMPEONATOS EUROPEUS",
-    "evento": "Copenhague x Midtjylland",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
-    "evento": "Bullers x C.A. Argentino",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo La Coruña x Barcelona",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo Coruna - Barcellona",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN Free Italia",
-    "link": "https://www.dazn.com/it-IT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington",
-    "evento": "Slalom Donne (1ª Manche) - Killington",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:25",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington",
-    "evento": "Slalom Donne (1ª Manche) - Killington",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:30",
-    "sport": "MotoGP",
-    "competizione": "MotoGP",
-    "evento": "MotoGP - Gara",
-    "paese": "Italia",
-    "canale": "TV8",
-    "link": "https://tv8.it/streaming"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "16:55",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 - Gara (GP Qatar)",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "LVF A1",
-    "evento": "Conegliano - S. Giovanni in Marignano",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN Free Italia",
-    "link": "https://www.dazn.com/it-IT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "LVF A1",
-    "evento": "Firenze - Macerata",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN Free Italia",
-    "link": "https://www.dazn.com/it-IT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "LVF A1",
-    "evento": "Chieri - Bergamo 1991",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN Free Italia",
-    "link": "https://www.dazn.com/it-IT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Toulouse x Rennes",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Hoffenheim x Augsburg",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOAT / Jovem Pan Esportes (YouTube)",
-    "link": "https://www.youtube.com/@canalgoatbr"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "17:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Copper Mountain",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Série A",
-    "evento": "Roma x Monza",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
-    "evento": "Sportivo Luqueño x América",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "18:05",
-    "sport": "MotoGP",
-    "competizione": "MotoGP",
-    "evento": "MotoGP - Gara",
-    "paese": "Italia",
-    "canale": "TV8",
-    "link": "https://tv8.it/streaming"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Celta de Vigo x Villarreal",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "18:40",
-    "sport": "Tennis",
-    "competizione": "STU Pro Tour",
-    "evento": "Salvador",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL BRASILEIRO",
-    "evento": "Joinville x Marcílio Dias (Copa Santa Catarina",
-    "paese": "Brasile YouTube",
-    "canale": "Metrópoles Esportes (YouTube)",
-    "link": "https://www.youtube.com/@MetropolesEsportes"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "Houston Texans - Baltimore Ravens",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone - Week 12",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Cincinnati Bengals - New Orleans Saints",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:10",
-    "sport": "Calcio",
-    "competizione": "Sport Calcio",
-    "evento": "Batistuta",
-    "paese": "Italia",
-    "canale": "TV8",
-    "link": "https://tv8.it/streaming"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:25",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington",
-    "evento": "Slalom Donne (2ª Manche) - Killington",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:25",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington",
-    "evento": "Slalom Donne (2ª Manche) - Killington",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia Dortmund x Bayer Leverkusen",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "BRASILEIRÃO SÉRIE A",
-    "evento": "Vitória x Santos",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL BRASILEIRO",
-    "evento": "Central x Petrolina",
-    "paese": "Brasile YouTube",
-    "canale": "FPEF TV (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=FPEF+TV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL BRASILEIRO",
-    "evento": "Íbis x América-PE",
-    "paese": "Brasile YouTube",
-    "canale": "FPEF TV (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=FPEF+TV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Altri Sport",
-    "competizione": "OUTROS CAMPEONATOS EUROPEUS",
-    "evento": "AEK x PAOK",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "FUTSAL",
-    "evento": "América x Apodi (Campeonato Norte-Riograndense",
-    "paese": "Brasile YouTube",
-    "canale": "FNFS e Dunas TV (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=FNFS+e+Dunas+TV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
-    "evento": "Academia Tito Drago x Guaicamacuto",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Lyon x Monaco",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV / Xsports (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Slalom Gigante Uomini (2ª Manche) - Copper Mountain",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "20:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Slalom Gigante Uomini (2ª Manche) - Copper Mountain",
-    "paese": "Svizzera",
-    "canale": "RSI La 2",
-    "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL BRASILEIRO",
-    "evento": "Icasa x Ceará B (Copa Fares Lopes",
-    "paese": "Brasile YouTube",
-    "canale": "Metrópoles Esportes (YouTube)",
-    "link": "https://www.youtube.com/@MetropolesEsportes"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Sociedad x Sevilla",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Porto - Sporting",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN Free Italia",
-    "link": "https://www.dazn.com/it-IT/home"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "22:00",
-    "sport": "Calcio",
-    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
-    "evento": "Sportivo Cerrito x Hamacas",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: San Francisco 49ers - Seattle Seahawks",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "23:25",
-    "sport": "Formula 1",
-    "competizione": "Formula 1",
-    "evento": "Formula 1",
-    "paese": "Italia",
-    "canale": "TV8",
-    "link": "https://tv8.it/streaming"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "23:30",
-    "sport": "Calcio",
-    "competizione": "FUTEBOL NAS AMÉRICAS",
-    "evento": "Deportivo Táchira x Carabobo (Campeonato Venezuelano",
-    "paese": "Brasile YouTube",
-    "canale": "Liga FUTVE (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=Liga+FUTVE"
-  },
-  {
-    "data": "2026-11-29",
-    "ora": "23:30",
-    "sport": "Basket & NBA",
-    "competizione": "NCAA Men's Basketball",
-    "evento": "Lipscomb - Ohio State",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free Canada",
-    "link": "https://www.dazn.com/en-CA/home"
-  },
-  {
     "data": "2026-11-30",
     "ora": "00:00",
     "sport": "Calcio",
@@ -861,13 +51,43 @@
   },
   {
     "data": "2026-11-30",
-    "ora": "13:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Copper Mountain",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
+    "ora": "04:00",
+    "sport": "Altri Sport",
+    "competizione": "CAMPEONATO MEXICANO",
+    "evento": "Cruz Azul x León",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "10:30",
+    "sport": "Tennis",
+    "competizione": "TÊNIS DE MESA – COPA DO MUNDO POR EQUIPES MISTAS",
+    "evento": "Copa do Mundo por Equipes Mistas",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "14:00",
+    "sport": "Altri Sport",
+    "competizione": "COPA DO MUNDO SUB-17 – 16 AVOS DE FINAL",
+    "evento": "Brasil x Moçambique",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "C.A. Argentino x Juventus",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports / Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
   },
   {
     "data": "2026-11-30",
@@ -881,16 +101,6 @@
   },
   {
     "data": "2026-11-30",
-    "ora": "14:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Slalom Gigante Uomini (2ª Manche) - Copper Mountain",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-11-30",
     "ora": "15:55",
     "sport": "Calcio",
     "competizione": "Sport Calcio",
@@ -898,6 +108,66 @@
     "paese": "Italia",
     "canale": "Sportitalia",
     "link": "https://www.sportitalia.it/"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "16:00",
+    "sport": "Altri Sport",
+    "competizione": "COPA DO MUNDO SUB-17 – 16 AVOS DE FINAL",
+    "evento": "México x Argentina",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "Bullers x Utrahuilca",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "17:30",
+    "sport": "Altri Sport",
+    "competizione": "CAMPEONATO RUSSO",
+    "evento": "Fakel x Spartak Moscou",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "Guaicamacuto x Sportivo Luqueño",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce x Atalanta",
+    "paese": "Brasile YouTube",
+    "canale": "ESPN Brasil (YouTube)",
+    "link": "https://www.youtube.com/@espnbrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "Academia Tito Drago x América",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports / Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
   },
   {
     "data": "2026-11-30",
@@ -914,10 +184,60 @@
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
+    "evento": "Cagliari x Milan",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
     "evento": "Cagliari - Milan",
     "paese": "Giappone ABEMA Free",
     "canale": "ABEMA Free (JP)",
     "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol x Getafe",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Casa Pia x Braga",
+    "paese": "Brasile YouTube",
+    "canale": "ESPN Brasil (YouTube)",
+    "link": "https://www.youtube.com/@espnbrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "22:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "Sportivo Cerrito x Jocay Central",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "23:00",
+    "sport": "Altri Sport",
+    "competizione": "COPA FARES LOPES – SEMIFINAL",
+    "evento": "Vila Real x Tirol",
+    "paese": "Brasile YouTube",
+    "canale": "Metrópoles Esportes (YouTube)",
+    "link": "https://www.youtube.com/@MetropolesEsportes"
   },
   {
     "data": "2026-11-30",
@@ -928,6 +248,36 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "00:00",
+    "sport": "Altri Sport",
+    "competizione": "CAMPEONATO PAULISTA SUB-20 – FINAL (VOLTA)",
+    "evento": "Palmeiras x Corinthians",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports / TNT Sports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "LIBERTADORES DE FUTEBOL DE AREIA",
+    "evento": "Hamacas x Vasco",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports / Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "00:10",
+    "sport": "Basket & NBA",
+    "competizione": "BASQUETE – ELIMINATÓRIAS DA COPA DO MUNDO",
+    "evento": "Brasil x México",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV"
   },
   {
     "data": "2026-12-01",
@@ -980,6 +330,36 @@
     "link": "https://www.rtl.de/"
   },
   {
+    "data": "2026-12-01",
+    "ora": "22:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Mondiali di Nuoto 25m",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Admiral Quiz",
+    "paese": "Italia",
+    "canale": "Sportitalia",
+    "link": "https://www.sportitalia.it/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:40",
+    "sport": "Calcio",
+    "competizione": "DFB-Pokal",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
     "data": "2026-12-02",
     "ora": "19:00",
     "sport": "Calcio",
@@ -988,6 +368,46 @@
     "paese": "DAZN Free Portogallo",
     "canale": "DAZN Free Portogallo",
     "link": "https://www.dazn.com/pt-PT/home"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:15",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "Das Erste",
+    "link": "https://www.ardmediathek.de/live"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:20",
+    "sport": "Pallavolo",
+    "competizione": "SuperLega Maschile",
+    "evento": "Civitanova - 8a g",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:48",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Como Cremonese",
+    "paese": "Italia",
+    "canale": "Italia 1",
+    "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "23:32",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Barcellona Atletico Madrid",
+    "paese": "Italia",
+    "canale": "Italia 1",
+    "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
   },
   {
     "data": "2026-12-03",
