@@ -5561,26 +5561,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Petrolul - Sepsi",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Chiajna - CFR Cluj",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -5618,16 +5598,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "FCSB - Csikszereda",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-06",
@@ -5691,6 +5661,26 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Petrolul - Sepsi",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Chiajna - CFR Cluj",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "17:30",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
@@ -5698,6 +5688,16 @@
     "paese": "Kazakistan",
     "canale": "Qazsport",
     "link": "https://qazsporttv.kz/ru/live"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "FCSB - Csikszereda",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-07",
