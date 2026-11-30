@@ -412,11 +412,31 @@
     const MAGAZINE_KEY = "Programmi & Magazine";
 
     const sportIcons = {
-      "Calcio": "⚽", "Pallavolo": "🏐", "Pallanuoto": "🤽",
-      "Basket & NBA": "🏀", "Formula 1": "🏎️", "MotoGP": "🏍️",
-      "Tennis": "🎾", "Sci Alpino": "⛷️", "Snowboard": "🏂",
-      "Football Americano": "🏈", "College Football": "🎓",
-      "Altri Sport": "🏅", "Programmi & Magazine": "📺"
+      "Calcio": "⚽",
+      "Pallavolo": "🏐",
+      "Basket & NBA": "🏀",
+      "Formula 1": "🏎️",
+      "MotoGP": "🏍️",
+      "Tennis": "🎾",
+      "Sci Alpino": "⛷️",
+      "Snowboard": "🏂",
+      "Biathlon & Fondo": "🎿",
+      "Pattinaggio": "⛸️",
+      "Hockey su ghiaccio": "🏒",
+      "Pallamano": "🤾",
+      "Pallanuoto": "🤽",
+      "Rugby": "🏉",
+      "Nuoto": "🏊",
+      "Atletica": "🏃",
+      "Ciclismo": "🚴",
+      "Tennistavolo": "🏓",
+      "Baseball": "⚾",
+      "Golf": "⛳",
+      "Snooker & Darts": "🎱",
+      "Football Americano": "🏈",
+      "College Football": "🎓",
+      "Altri Sport": "🏅",
+      "Programmi & Magazine": "📺"
     };
 
     const sportLabels = { "Programmi & Magazine": "Programmi Sportivi (DAZN IT)" };
@@ -476,23 +496,25 @@
       "real madrid":"realmadrid","atletico madrid":"atleticomadrid","atletico de madrid":"atleticomadrid","atletiko":"atleticomadrid",
       "athletic bilbao":"athletic","athletic club":"athletic","bilbao":"athletic",
       "deportivo coruna":"deportivo","deportivo la coruna":"deportivo","deportivo":"deportivo",
-      "inter":"inter","internazionale":"inter","inter milan":"inter","inter milano":"inter",
+      "inter":"inter","internazionale":"inter","inter milan":"inter","inter milano":"inter","internazionale milano":"inter",
       "milan":"milan","ac milan":"milan","mailand":"milan",
       "juventus":"juventus","yuventus":"juventus",
       "genoa":"genoa","genua":"genoa","dzhenoa":"genoa",
       "torino":"torino","turin":"torino",
       "napoli":"napoli","neapel":"napoli",
       "roma":"roma","rom":"roma","atalanta":"atalanta","bologna":"bologna",
+      "hellas verona":"verona","verona":"verona","parma calcio 1913":"parma","parma calcio":"parma","parma":"parma",
       "fiorentina":"fiorentina","florenz":"fiorentina","venezia":"venezia","venedig":"venezia",
       "psg":"psg","paris saint germain":"psg","paris sg":"psg","pszh":"psg",
       "manchester city":"mancity","man city":"mancity","manchester siti":"mancity",
       "manchester united":"manunited","man united":"manunited","man utd":"manunited","manchester yunayted":"manunited",
       "liverpool":"liverpool","liverpul":"liverpool","chelsea":"chelsea","chelsi":"chelsea",
-      "tottenham":"tottenham","totenhem":"tottenham","arsenal":"arsenal","brentford":"brentford",
+      "tottenham":"tottenham","tottenham hotspur":"tottenham","totenhem":"tottenham","arsenal":"arsenal","brentford":"brentford",
+      "wolverhampton wanderers":"wolves","wolves":"wolves","nottingham forest":"nottingham",
       "borussia dortmund":"dortmund","dortmund":"dortmund","bvb":"dortmund",
       "borussia monchengladbach":"gladbach","borussia m gladbach":"gladbach","monchengladbach":"gladbach","m gladbach":"gladbach","gladbach":"gladbach",
       "werder brema":"werderbremen","werder bremen":"werderbremen",
-      "bayer leverkusen":"leverkusen","leverkusen":"leverkusen","bayer":"leverkusen",
+      "bayer leverkusen":"leverkusen","bayer 04 leverkusen":"leverkusen","leverkusen":"leverkusen","bayer":"leverkusen",
       "eintracht francoforte":"eintrachtfrankfurt","eintracht frankfurt":"eintrachtfrankfurt","ayntraht":"eintrachtfrankfurt",
       "stoccarda":"stuttgart","stuttgart":"stuttgart","shtutgart":"stuttgart",
       "lipsia":"leipzig","rb lipsia":"leipzig","rb leipzig":"leipzig","leipzig":"leipzig","leyptsig":"leipzig",
@@ -782,10 +804,7 @@
         if (!items.length) return;
         const grp = document.createElement("optgroup");
         grp.label = label;
-        items.forEach(c => {
-          placed.add(c);
-          addOpt(grp, c, `${countryFlags[c] || "🌍"} ${c}`);
-        });
+        items.forEach(c => { placed.add(c); addOpt(grp, c, `${countryFlags[c] || "🌍"} ${c}`); });
         countrySelect.appendChild(grp);
       });
 
