@@ -91,9 +91,9 @@
       background-repeat: no-repeat;
       background-position: right 12px center;
     }
-    .filter-select:focus, .filter-select:hover {
-      border-color: var(--accent-blue);
-    }
+    .filter-select:focus, .filter-select:hover { border-color: var(--accent-blue); }
+    .filter-select optgroup { background-color: #0f172a; color: var(--accent-blue); font-weight: 700; }
+    .filter-select option { background-color: var(--card); color: var(--text); font-weight: 600; }
 
     .days-row {
       display: flex;
@@ -123,24 +123,10 @@
       transition: background 0.15s, border-color 0.15s;
     }
     .day-pill:hover { background: var(--card-hover); }
-    .day-pill .d-top {
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      color: var(--muted);
-    }
-    .day-pill .d-sub {
-      font-size: 0.85rem;
-      font-weight: 700;
-    }
-    .day-pill.active {
-      background: var(--accent);
-      color: #052e16;
-      border-color: var(--accent);
-    }
-    .day-pill.active .d-top {
-      color: #052e16;
-    }
+    .day-pill .d-top { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px; color: var(--muted); }
+    .day-pill .d-sub { font-size: 0.85rem; font-weight: 700; }
+    .day-pill.active { background: var(--accent); color: #052e16; border-color: var(--accent); }
+    .day-pill.active .d-top { color: #052e16; }
 
     .stats {
       margin: 14px 0;
@@ -171,19 +157,9 @@
       align-items: center;
       cursor: pointer;
     }
-    .concluded-toggle:hover {
-      background: rgba(148, 163, 184, 0.08);
-      color: var(--text);
-    }
-    .concluded-panel {
-      display: none;
-      padding: 0 14px 14px;
-      border-top: 1px solid var(--border);
-    }
-    .concluded-panel.open {
-      display: block;
-      padding-top: 14px;
-    }
+    .concluded-toggle:hover { background: rgba(148, 163, 184, 0.08); color: var(--text); }
+    .concluded-panel { display: none; padding: 0 14px 14px; border-top: 1px solid var(--border); }
+    .concluded-panel.open { display: block; padding-top: 14px; }
     .day-group { margin-top: 18px; }
     .day-title {
       font-size: 1.15rem;
@@ -195,11 +171,7 @@
       margin-bottom: 10px;
       text-transform: capitalize;
     }
-    .day-title.mag {
-      background: #1d1836;
-      border-left-color: var(--accent-mag);
-      color: #ede9fe;
-    }
+    .day-title.mag { background: #1d1836; border-left-color: var(--accent-mag); color: #ede9fe; }
     .events-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -219,10 +191,7 @@
     .card:hover { border-color: var(--accent-blue); }
     .card.magazine { border-color: rgba(167, 139, 250, 0.3); }
     .card.magazine:hover { border-color: var(--accent-mag); }
-    .card.concluded {
-      opacity: 0.78;
-      background: #182234;
-    }
+    .card.concluded { opacity: 0.78; background: #182234; }
     .card-header-clickable { cursor: pointer; }
     .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .time-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -273,27 +242,11 @@
       font-weight: 600;
       transition: border-color 0.15s, background 0.15s;
     }
-    .channel-row:hover {
-      border-color: var(--accent-blue);
-      background: #162238;
-    }
-    .channel-row.dazn {
-      color: var(--dazn);
-      border-color: rgba(250, 204, 21, 0.28);
-    }
-    .channel-row.dazn:hover {
-      border-color: var(--dazn);
-    }
-    .channel-name {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-    .channel-time {
-      color: var(--muted);
-      font-weight: 500;
-      font-size: 0.76rem;
-    }
+    .channel-row:hover { border-color: var(--accent-blue); background: #162238; }
+    .channel-row.dazn { color: var(--dazn); border-color: rgba(250, 204, 21, 0.28); }
+    .channel-row.dazn:hover { border-color: var(--dazn); }
+    .channel-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .channel-time { color: var(--muted); font-weight: 500; font-size: 0.76rem; }
     .channel-open {
       font-size: 0.76rem;
       font-weight: 700;
@@ -304,14 +257,8 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
-    .extra-channels {
-      display: none;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .extra-channels.open {
-      display: flex;
-    }
+    .extra-channels { display: none; flex-direction: column; gap: 6px; }
+    .extra-channels.open { display: flex; }
     .toggle-channels-btn {
       width: 100%;
       background: rgba(56, 189, 248, 0.08);
@@ -325,9 +272,7 @@
       text-align: center;
       transition: background 0.15s;
     }
-    .toggle-channels-btn:hover {
-      background: rgba(56, 189, 248, 0.18);
-    }
+    .toggle-channels-btn:hover { background: rgba(56, 189, 248, 0.18); }
     .empty-msg {
       text-align: center;
       padding: 34px 20px;
@@ -336,13 +281,7 @@
       color: var(--muted);
       margin-top: 14px;
     }
-    .hint-jumps {
-      margin-top: 12px;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .hint-jumps { margin-top: 12px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
     .hint-btn {
       background: rgba(56, 189, 248, 0.14);
       color: var(--accent-blue);
@@ -353,9 +292,7 @@
       font-weight: 700;
       cursor: pointer;
     }
-    .hint-btn:hover {
-      background: rgba(56, 189, 248, 0.25);
-    }
+    .hint-btn:hover { background: rgba(56, 189, 248, 0.25); }
     .channels-directory {
       margin-top: 38px;
       background: var(--card);
@@ -364,12 +301,7 @@
       padding: 18px;
     }
     .channels-directory h2 { font-size: 1.1rem; margin-bottom: 10px; }
-    .dir-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 12px;
-      font-size: 0.86rem;
-    }
+    .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; font-size: 0.85rem; }
     .dir-box h3 { font-size: 0.9rem; margin-bottom: 5px; color: var(--accent-blue); }
     .dir-box a { display: inline-block; color: var(--muted); text-decoration: none; margin-right: 8px; margin-bottom: 4px; }
     .dir-box a:hover { color: var(--text); text-decoration: underline; }
@@ -378,7 +310,7 @@
 <body>
   <header>
     <h1>📺 Guida TV Sport Gratis</h1>
-    <p>TV Gratis (IT • DE • CH) • YouTube Brasile 🇧🇷 • DAZN Free & ABEMA ⚡</p>
+    <p>TV Gratis (IT • EU • Mondo) • YouTube Sport • DAZN Free & ABEMA ⚡</p>
     <div id="botStatus" class="bot-status" style="display:none;"></div>
   </header>
 
@@ -410,46 +342,67 @@
     <div id="eventsContainer"></div>
 
     <div class="channels-directory">
-      <h2>🔗 Accesso rapido ai canali ufficiali gratuiti</h2>
+      <h2>🔗 Accesso rapido ai canali ufficiali</h2>
       <div class="dir-grid">
         <div class="dir-box">
           <h3>🇮🇹 Italia Free</h3>
-          <a href="https://www.raiplay.it/dirette" target="_blank">RaiPlay / Rai Sport</a>
+          <a href="https://www.raiplay.it/dirette" target="_blank">RaiPlay / Play Sport</a>
           <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank">Mediaset Infinity</a>
           <a href="https://tv8.it/streaming" target="_blank">TV8</a>
           <a href="https://www.cielotv.it/streaming.html" target="_blank">Cielo</a>
           <a href="https://www.supertennis.tv/" target="_blank">SuperTennis</a>
           <a href="https://www.sportitalia.it/" target="_blank">Sportitalia</a>
+          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank">LVF Femminile YT</a>
         </div>
         <div class="dir-box">
-          <h3>🇩🇪 Germania & 🇨🇭 Svizzera</h3>
+          <h3>🇪🇺 TV Europee</h3>
+          <a href="https://www.rsi.ch/play/tv/sport" target="_blank">RSI Play / La 2</a>
+          <a href="https://www.servustv.com/sport/" target="_blank">ServusTV AT</a>
           <a href="https://www.ardmediathek.de/live" target="_blank">Das Erste</a>
           <a href="https://www.zdf.de/live-tv" target="_blank">ZDF</a>
-          <a href="https://www.ran.de/" target="_blank">ran / ProSieben MAXX</a>
-          <a href="https://www.sport1.de/tv-programm" target="_blank">Sport1</a>
-          <a href="https://www.rtl.de/" target="_blank">RTL / Nitro</a>
-          <a href="https://www.rsi.ch/play/tv" target="_blank">RSI La 2</a>
+          <a href="https://www.ran.de/" target="_blank">ran / MAXX</a>
+          <a href="https://auvio.rtbf.be/chaine/tipik" target="_blank">Tipik RTBF</a>
+          <a href="https://www.vrt.be/vrtmax/kanalen/vrt-canvas/" target="_blank">VRT Canvas</a>
+          <a href="https://www.digisport.ro/live" target="_blank">Digi Sport RO</a>
+          <a href="https://www.primaplay.ro/" target="_blank">Prima Sport</a>
+          <a href="https://www.rtp.pt/play/direto/rtpdesporto1" target="_blank">RTP Desporto</a>
+          <a href="https://www.dazn.com/pt-PT/home" target="_blank">DAZN 1-5 PT</a>
+          <a href="https://www.antenna.gr/live" target="_blank">ANT1 GR</a>
+          <a href="https://tv.rik.cy/live-tv/rik-2/" target="_blank">RIK 2 CY</a>
+          <a href="https://www.trtspor.com.tr/canli-yayin-izle/trt-spor" target="_blank">TRT Spor 1-2</a>
+          <a href="https://joj.sk/joj-sport" target="_blank">JOJ Šport</a>
+          <a href="https://www.sport1tv.cz/" target="_blank">Sport 1-2 CZ</a>
+          <a href="https://www.sport1tv.hu/" target="_blank">Sport 1-2 HU</a>
+          <a href="https://rtsplaneta.rs/" target="_blank">RTS 2 RS</a>
         </div>
         <div class="dir-box">
-          <h3>🇧🇷 Brasile YouTube</h3>
+          <h3>🌍 Mondo & FAST</h3>
+          <a href="https://qazsporttv.kz/ru/live" target="_blank">Qazsport KZ</a>
+          <a href="https://khabar.kz/ru/online" target="_blank">TV Khabar KZ</a>
+          <a href="https://cbcsport.az/canli/" target="_blank">CBC Sport AZ</a>
+          <a href="https://itv.az/live" target="_blank">İctimai TV AZ</a>
+          <a href="https://fasttv.am/" target="_blank">Fast Sports AM</a>
+          <a href="https://www.tdm.com.mo/zh-hant/live" target="_blank">TDM Sport Macau</a>
+          <a href="https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140" target="_blank">Fandango USA</a>
+          <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank">CBS Golazo</a>
+          <a href="https://www.tudn.com/" target="_blank">TUDN USA</a>
+          <a href="https://www.youtube.com/@deportes" target="_blank">Telemundo Ahora</a>
+        </div>
+        <div class="dir-box">
+          <h3>▶️ YouTube & ⚡ DAZN</h3>
           <a href="https://www.youtube.com/@CazeTV" target="_blank">CazéTV</a>
           <a href="https://www.youtube.com/@getv" target="_blank">GE TV</a>
           <a href="https://www.youtube.com/@canalgoatbr" target="_blank">Canal GOAT</a>
           <a href="https://www.youtube.com/@xsports.brasil" target="_blank">Xsports</a>
           <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank">SportyNet</a>
-          <a href="https://www.youtube.com/@NSports" target="_blank">N Sports</a>
-          <a href="https://www.youtube.com/@TimeBrasil" target="_blank">Time Brasil</a>
-          <a href="https://www.youtube.com/@nbabrasil" target="_blank">NBA Brasil</a>
-        </div>
-        <div class="dir-box">
-          <h3>⚡ DAZN Free & ABEMA</h3>
-          <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank">🇮🇹 DAZN Italia</a>
-          <a href="https://www.dazn.com/en-BE/home" target="_blank">🇧🇪 DAZN Belgio</a>
-          <a href="https://www.dazn.com/de-DE/help/articles/dazn-kostenlos-dazn-free-spiele-inhalt-programm-stream" target="_blank">🇩🇪 DAZN Germania</a>
-          <a href="https://www.dazn.com/en-CA/home" target="_blank">🇨🇦 DAZN Canada</a>
-          <a href="https://www.dazn.com/es-ES/home" target="_blank">🇪🇸 DAZN Spagna</a>
-          <a href="https://www.dazn.com/pt-PT/home" target="_blank">🇵🇹 DAZN Portogallo</a>
-          <a href="https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0" target="_blank">🇯🇵 ABEMA Giappone</a>
+          <a href="https://www.youtube.com/@espnbrasil" target="_blank">ESPN Brasil</a>
+          <a href="https://www.youtube.com/@cnnesportes" target="_blank">CNN Esportes</a>
+          <a href="https://www.youtube.com/@itatiaiaesporte" target="_blank">Itatiaia</a>
+          <a href="https://www.youtube.com/@LiveModeTV_PT" target="_blank">LiveModeTV PT</a>
+          <a href="https://www.youtube.com/@CayoTV" target="_blank">CayoTV ES</a>
+          <a href="https://www.youtube.com/@bundesliga" target="_blank">Bundesliga YT</a>
+          <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank">DAZN Free IT</a>
+          <a href="https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0" target="_blank">ABEMA JP</a>
         </div>
       </div>
     </div>
@@ -466,81 +419,101 @@
       "Altri Sport": "🏅", "Programmi & Magazine": "📺"
     };
 
-    const sportLabels = {
-      "Programmi & Magazine": "Programmi Sportivi (DAZN IT)"
-    };
+    const sportLabels = { "Programmi & Magazine": "Programmi Sportivi (DAZN IT)" };
 
     const countryFlags = {
-      "Italia": "🇮🇹", "Germania": "🇩🇪", "Svizzera": "🇨🇭",
-      "Brasile YouTube": "🇧🇷",
-      "Giappone ABEMA Free": "🇯🇵📺",
-      "DAZN Free Italia": "🇮🇹⚡", "DAZN Free Belgio": "🇧🇪⚡",
-      "DAZN Free Germania": "🇩🇪⚡", "DAZN Free Canada": "🇨🇦⚡",
-      "DAZN Free Giappone": "🇯🇵⚡", "DAZN Free Spagna": "🇪🇸⚡",
+      "Italia": "🇮🇹", "Italia YouTube": "🇮🇹▶️", "Germania": "🇩🇪", "Germania YouTube": "🇩🇪▶️",
+      "Svizzera": "🇨🇭", "Austria": "🇦🇹", "Belgio": "🇧🇪", "Romania": "🇷🇴",
+      "Portogallo": "🇵🇹", "Portogallo YouTube": "🇵🇹▶️", "Spagna YouTube": "🇪🇸▶️",
+      "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷", "Slovacchia": "🇸🇰",
+      "Rep. Ceca": "🇨🇿", "Ungheria": "🇭🇺", "Serbia": "🇷🇸", "Europa": "🇪🇺",
+      "Azerbaigian": "🇦🇿", "Armenia": "🇦🇲", "Kazakistan": "🇰🇿", "Macao": "🇲🇴",
+      "USA": "🇺🇸", "Brasile YouTube": "🇧🇷▶️", "Giappone ABEMA Free": "🇯🇵📺",
+      "DAZN Free Italia": "🇮🇹⚡", "DAZN Free Belgio": "🇧🇪⚡", "DAZN Free Germania": "🇩🇪⚡",
+      "DAZN Free Canada": "🇨🇦⚡", "DAZN Free Giappone": "🇯🇵⚡", "DAZN Free Spagna": "🇪🇸⚡",
       "DAZN Free Portogallo": "🇵🇹⚡", "DAZN Free": "⚡"
     };
 
+    const ITALIA_COUNTRIES = ["Italia", "Italia YouTube", "DAZN Free Italia"];
+    const EU_COUNTRIES = ["Svizzera", "Germania", "Austria", "Belgio", "Romania", "Portogallo", "Grecia", "Cipro", "Turchia", "Slovacchia", "Rep. Ceca", "Ungheria", "Serbia", "Europa"];
+    const WORLD_COUNTRIES = ["USA", "Kazakistan", "Azerbaigian", "Armenia", "Macao"];
+    const YT_COUNTRIES = ["Brasile YouTube", "Portogallo YouTube", "Spagna YouTube", "Germania YouTube", "Italia YouTube"];
+    const DAZN_COUNTRIES = ["DAZN Free Italia", "DAZN Free Belgio", "DAZN Free Germania", "DAZN Free Canada", "DAZN Free Spagna", "DAZN Free Portogallo", "DAZN Free Giappone", "Giappone ABEMA Free"];
+
+    const CYR_MAP = {
+      "а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"e","ж":"zh","з":"z","и":"i","й":"y",
+      "к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f",
+      "х":"h","ц":"ts","ч":"ch","ш":"sh","щ":"shch","ъ":"","ы":"y","ь":"","э":"e","ю":"yu","я":"ya",
+      "қ":"k","ө":"o","ү":"u","ұ":"u","ә":"a","ғ":"g","һ":"h","і":"i","ј":"j","љ":"lj","њ":"nj",
+      "ћ":"c","џ":"dz","ђ":"dj"
+    };
+
     const TEAM_ALIASES = {
-      "italia": "italia", "italien": "italia", "italie": "italia", "italy": "italia",
-      "germania": "germania", "deutschland": "germania", "allemagne": "germania", "germany": "germania", "alemanha": "germania", "alemania": "germania",
-      "francia": "francia", "frankreich": "francia", "france": "francia", "franca": "francia",
-      "spagna": "spagna", "spanien": "spagna", "espagne": "spagna", "spain": "spagna", "espanha": "spagna", "espana": "spagna",
-      "portogallo": "portogallo", "portugal": "portogallo",
-      "inghilterra": "inghilterra", "england": "inghilterra", "angleterre": "inghilterra", "inglaterra": "inghilterra",
-      "gran bretagna": "greatbritain", "great britain": "greatbritain", "gran bretana": "greatbritain", "uk": "greatbritain", "grossbritannien": "greatbritain",
-      "repubblica ceca": "czech", "rep ceca": "czech", "cechia": "czech", "czech republic": "czech", "czechia": "czech", "republica checa": "czech", "tschechien": "czech", "republique tcheque": "czech",
-      "svizzera": "svizzera", "schweiz": "svizzera", "suisse": "svizzera", "switzerland": "svizzera", "suica": "svizzera",
-      "olanda": "olanda", "paesi bassi": "olanda", "netherlands": "olanda", "niederlande": "olanda", "pays bas": "olanda", "holanda": "olanda",
-      "belgio": "belgio", "belgien": "belgio", "belgique": "belgio", "belgium": "belgio", "belgica": "belgio",
-      "stati uniti": "usa", "usa": "usa", "united states": "usa", "estados unidos": "usa",
-      "brasile": "brasile", "brasilien": "brasile", "bresil": "brasile", "brazil": "brasile", "brasil": "brasile",
-      "argentina": "argentina", "argentinien": "argentina", "argentine": "argentina",
-      "austria": "austria", "osterreich": "austria", "autriche": "austria",
-      "cina": "china", "china": "china", "chine": "china",
-      "giappone": "giappone", "japan": "giappone", "japon": "giappone", "japao": "giappone",
-      "corea": "corea", "corea del sud": "corea", "south korea": "corea", "sudkorea": "corea",
-      "libano": "libano", "lebanon": "libano", "libanon": "libano",
-      "arkansas razorbacks": "arkansas", "arkansas": "arkansas",
-      "ajax amsterdam": "ajax", "ajax": "ajax",
-      "thoune": "thun", "thun": "thun",
-      "bayern monaco": "bayern", "bayern munchen": "bayern", "bayern munich": "bayern", "bayern": "bayern",
-      "barcellona": "barcelona", "barcelona": "barcelona", "barca": "barcelona",
-      "real madrid": "realmadrid",
-      "atletico madrid": "atleticomadrid", "atletico de madrid": "atleticomadrid",
-      "athletic bilbao": "athletic", "athletic club": "athletic", "bilbao": "athletic",
-      "deportivo coruna": "deportivo", "deportivo la coruna": "deportivo", "deportivo": "deportivo",
-      "inter": "inter", "internazionale": "inter", "inter milan": "inter", "inter milano": "inter",
-      "milan": "milan", "ac milan": "milan", "mailand": "milan",
-      "genoa": "genoa", "genua": "genoa",
-      "torino": "torino", "turin": "torino",
-      "napoli": "napoli", "neapel": "napoli",
-      "roma": "roma", "rom": "roma",
-      "fiorentina": "fiorentina", "florenz": "fiorentina",
-      "venezia": "venezia", "venedig": "venezia",
-      "psg": "psg", "paris saint germain": "psg", "paris sg": "psg",
-      "manchester city": "mancity", "man city": "mancity",
-      "manchester united": "manunited", "man united": "manunited", "man utd": "manunited",
-      "borussia dortmund": "dortmund", "dortmund": "dortmund", "bvb": "dortmund",
-      "borussia monchengladbach": "gladbach", "borussia m gladbach": "gladbach", "monchengladbach": "gladbach", "m gladbach": "gladbach", "gladbach": "gladbach",
-      "werder brema": "werderbremen", "werder bremen": "werderbremen",
-      "bayer leverkusen": "leverkusen", "leverkusen": "leverkusen",
-      "eintracht francoforte": "eintrachtfrankfurt", "eintracht frankfurt": "eintrachtfrankfurt",
-      "stoccarda": "stuttgart", "stuttgart": "stuttgart",
-      "lipsia": "leipzig", "rb lipsia": "leipzig", "rb leipzig": "leipzig", "leipzig": "leipzig",
-      "friburgo": "freiburg", "freiburg": "freiburg",
-      "magonza": "mainz", "mainz": "mainz", "mainz 05": "mainz",
-      "union berlino": "unionberlin", "union berlin": "unionberlin",
-      "colonia": "koln", "koln": "koln",
-      "amburgo": "hamburger", "hamburger": "hamburger", "hsv": "hamburger",
-      "olympique marsiglia": "marsiglia", "olympique de marseille": "marsiglia", "marseille": "marsiglia", "marsiglia": "marsiglia",
-      "olympique lione": "lione", "olympique lyonnais": "lione", "lyonnais": "lione", "lyon": "lione", "lione": "lione",
-      "strasburgo": "strasbourg", "strasbourg": "strasbourg",
-      "tolosa": "toulouse", "toulouse": "toulouse",
-      "nizza": "nice", "nice": "nice",
-      "lilla": "lille", "lille": "lille",
-      "siviglia": "sevilla", "sevilla": "sevilla",
-      "sporting lisbona": "sporting", "sporting cp": "sporting", "sporting": "sporting",
-      "stella rossa": "stellarossa", "red star": "stellarossa", "crvena zvezda": "stellarossa"
+      "italia":"italia","italien":"italia","italie":"italia","italy":"italia","italiya":"italia",
+      "germania":"germania","deutschland":"germania","allemagne":"germania","germany":"germania","alemanha":"germania","alemania":"germania","germaniya":"germania",
+      "francia":"francia","frankreich":"francia","france":"francia","franca":"francia","frantsiya":"francia",
+      "spagna":"spagna","spanien":"spagna","espagne":"spagna","spain":"spagna","espanha":"spagna","espana":"spagna","ispaniya":"spagna",
+      "portogallo":"portogallo","portugal":"portogallo","portugaliya":"portogallo",
+      "inghilterra":"inghilterra","england":"inghilterra","angleterre":"inghilterra","inglaterra":"inghilterra","angliya":"inghilterra",
+      "gran bretagna":"greatbritain","great britain":"greatbritain","gran bretana":"greatbritain","uk":"greatbritain","grossbritannien":"greatbritain",
+      "repubblica ceca":"czech","rep ceca":"czech","cechia":"czech","czech republic":"czech","czechia":"czech","republica checa":"czech","tschechien":"czech","republique tcheque":"czech",
+      "svizzera":"svizzera","schweiz":"svizzera","suisse":"svizzera","switzerland":"svizzera","suica":"svizzera",
+      "olanda":"olanda","paesi bassi":"olanda","netherlands":"olanda","niederlande":"olanda","pays bas":"olanda","holanda":"olanda",
+      "belgio":"belgio","belgien":"belgio","belgique":"belgio","belgium":"belgio","belgica":"belgio",
+      "turchia":"turchia","turkiye":"turchia","turkiya":"turchia","turkey":"turchia","turkei":"turchia",
+      "stati uniti":"usa","usa":"usa","united states":"usa","estados unidos":"usa",
+      "brasile":"brasile","brasilien":"brasile","bresil":"brasile","brazil":"brasile","brasil":"brasile","braziliya":"brasile",
+      "argentina":"argentina","argentinien":"argentina","argentine":"argentina",
+      "austria":"austria","osterreich":"austria","autriche":"austria",
+      "cina":"china","china":"china","chine":"china",
+      "giappone":"giappone","japan":"giappone","japon":"giappone","japao":"giappone",
+      "corea":"corea","corea del sud":"corea","south korea":"corea","sudkorea":"corea",
+      "libano":"libano","lebanon":"libano","libanon":"libano",
+      "arkansas razorbacks":"arkansas","arkansas":"arkansas",
+      "ajax amsterdam":"ajax","ajax":"ajax","thoune":"thun","thun":"thun",
+      "bayern monaco":"bayern","bayern munchen":"bayern","bayern munich":"bayern","bayern":"bayern","bavariya":"bayern",
+      "barcellona":"barcelona","barcelona":"barcelona","barca":"barcelona","barselona":"barcelona",
+      "real madrid":"realmadrid","atletico madrid":"atleticomadrid","atletico de madrid":"atleticomadrid","atletiko":"atleticomadrid",
+      "athletic bilbao":"athletic","athletic club":"athletic","bilbao":"athletic",
+      "deportivo coruna":"deportivo","deportivo la coruna":"deportivo","deportivo":"deportivo",
+      "inter":"inter","internazionale":"inter","inter milan":"inter","inter milano":"inter",
+      "milan":"milan","ac milan":"milan","mailand":"milan",
+      "juventus":"juventus","yuventus":"juventus",
+      "genoa":"genoa","genua":"genoa","dzhenoa":"genoa",
+      "torino":"torino","turin":"torino",
+      "napoli":"napoli","neapel":"napoli",
+      "roma":"roma","rom":"roma","atalanta":"atalanta","bologna":"bologna",
+      "fiorentina":"fiorentina","florenz":"fiorentina","venezia":"venezia","venedig":"venezia",
+      "psg":"psg","paris saint germain":"psg","paris sg":"psg","pszh":"psg",
+      "manchester city":"mancity","man city":"mancity","manchester siti":"mancity",
+      "manchester united":"manunited","man united":"manunited","man utd":"manunited","manchester yunayted":"manunited",
+      "liverpool":"liverpool","liverpul":"liverpool","chelsea":"chelsea","chelsi":"chelsea",
+      "tottenham":"tottenham","totenhem":"tottenham","arsenal":"arsenal","brentford":"brentford",
+      "borussia dortmund":"dortmund","dortmund":"dortmund","bvb":"dortmund",
+      "borussia monchengladbach":"gladbach","borussia m gladbach":"gladbach","monchengladbach":"gladbach","m gladbach":"gladbach","gladbach":"gladbach",
+      "werder brema":"werderbremen","werder bremen":"werderbremen",
+      "bayer leverkusen":"leverkusen","leverkusen":"leverkusen","bayer":"leverkusen",
+      "eintracht francoforte":"eintrachtfrankfurt","eintracht frankfurt":"eintrachtfrankfurt","ayntraht":"eintrachtfrankfurt",
+      "stoccarda":"stuttgart","stuttgart":"stuttgart","shtutgart":"stuttgart",
+      "lipsia":"leipzig","rb lipsia":"leipzig","rb leipzig":"leipzig","leipzig":"leipzig","leyptsig":"leipzig",
+      "friburgo":"freiburg","freiburg":"freiburg","magonza":"mainz","mainz":"mainz","mainz 05":"mainz",
+      "union berlino":"unionberlin","union berlin":"unionberlin","colonia":"koln","koln":"koln",
+      "amburgo":"hamburger","hamburger":"hamburger","hsv":"hamburger",
+      "olympique marsiglia":"marsiglia","olympique de marseille":"marsiglia","marseille":"marsiglia","marsiglia":"marsiglia",
+      "olympique lione":"lione","olympique lyonnais":"lione","lyonnais":"lione","lyon":"lione","lione":"lione",
+      "strasburgo":"strasbourg","strasbourg":"strasbourg","tolosa":"toulouse","toulouse":"toulouse",
+      "nizza":"nice","nice":"nice","lilla":"lille","lille":"lille","siviglia":"sevilla","sevilla":"sevilla",
+      "sporting lisbona":"sporting","sporting cp":"sporting","sporting":"sporting",
+      "stella rossa":"stellarossa","red star":"stellarossa","crvena zvezda":"stellarossa",
+      "granda volley cuneo":"cuneo","honda olivero cuneo":"cuneo","cuneo":"cuneo",
+      "savino del bene scandicci":"scandicci","scandicci":"scandicci",
+      "prosecco doc imoco conegliano":"conegliano","imoco conegliano":"conegliano","conegliano":"conegliano",
+      "numia vero volley milano":"milano","vero volley milano":"milano","allianz milano":"milano",
+      "igor gorgonzola novara":"novara","novara":"novara",
+      "reale mutua fenera chieri":"chieri","chieri":"chieri",
+      "il bisonte firenze":"firenze","firenze":"firenze",
+      "volley bergamo 1991":"bergamo","bergamo 1991":"bergamo","bergamo":"bergamo",
+      "s giovanni in marignano":"sangiovanni","cucine lube civitanova":"civitanova","civitanova":"civitanova"
     };
 
     const PREVIEW_CHANNELS_COUNT = 2;
@@ -561,18 +534,14 @@
 
     function getRomeNow() {
       const parts = new Intl.DateTimeFormat("en-CA", {
-        timeZone: "Europe/Rome",
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-        hour: "2-digit",
-        minute: "2-digit",
-        hourCycle: "h23"
+        timeZone: "Europe/Rome", year: "numeric", month: "2-digit",
+        day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
       }).formatToParts(new Date());
       const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
-      const dateStr = `${map.year}-${map.month}-${map.day}`;
-      const mins = (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10);
-      return { dateStr, mins };
+      return {
+        dateStr: `${map.year}-${map.month}-${map.day}`,
+        mins: (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10)
+      };
     }
 
     function getNext7Days(todayStr) {
@@ -580,27 +549,18 @@
       const days = [];
       for (let i = 0; i < 7; i++) {
         const dt = new Date(Date.UTC(y, m - 1, d + i));
-        const yy = dt.getUTCFullYear();
-        const mm = String(dt.getUTCMonth() + 1).padStart(2, "0");
-        const dd = String(dt.getUTCDate()).padStart(2, "0");
-        const dateStr = `${yy}-${mm}-${dd}`;
+        const dateStr = `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, "0")}-${String(dt.getUTCDate()).padStart(2, "0")}`;
         const weekday = dt.toLocaleDateString("it-IT", { weekday: "short", timeZone: "UTC" }).replace(".", "");
         const dayNum = dt.toLocaleDateString("it-IT", { day: "2-digit", month: "short", timeZone: "UTC" }).replace(".", "");
-        days.push({
-          dateStr,
-          topLabel: i === 0 ? "OGGI" : (i === 1 ? "DOMANI" : weekday.toUpperCase()),
-          subLabel: dayNum
-        });
+        days.push({ dateStr, topLabel: i === 0 ? "OGGI" : (i === 1 ? "DOMANI" : weekday.toUpperCase()), subLabel: dayNum });
       }
       return days;
     }
 
     function formatDayLabel(dateStr) {
       const [y, m, d] = dateStr.split("-").map(Number);
-      const date = new Date(y, m - 1, d);
-      const isToday = dateStr === getRomeNow().dateStr;
-      const label = date.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
-      return isToday ? `OGGI • ${label}` : label;
+      const label = new Date(y, m - 1, d).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
+      return dateStr === getRomeNow().dateStr ? `OGGI • ${label}` : label;
     }
 
     function formatShortDay(dateStr, todayStr) {
@@ -611,8 +571,7 @@
 
     function timeToMinutes(ora) {
       const m = /^(\d{1,2}):(\d{2})$/.exec((ora || "").trim());
-      if (!m) return 0;
-      return parseInt(m[1], 10) * 60 + parseInt(m[2], 10);
+      return m ? parseInt(m[1], 10) * 60 + parseInt(m[2], 10) : 0;
     }
 
     function channelPriority(ev) {
@@ -620,35 +579,33 @@
       const c = (ev.canale || "").toLowerCase();
       if (p === "Italia") return 1;
       if (p === "DAZN Free Italia") return 2;
-      if (p === "Svizzera") return c.startsWith("rsi") ? 3 : 4;
-      if (p === "Germania") return 5;
-      if (p === "Brasile YouTube") return 6;
-      if (p === "Giappone ABEMA Free") return 7;
-      if (p.startsWith("DAZN Free")) return 8;
-      return 9;
+      if (p === "Italia YouTube") return 3;
+      if (p === "Svizzera") return c.startsWith("rsi") ? 4 : 5;
+      if (p === "Germania" || p === "Austria") return 6;
+      if (EU_COUNTRIES.includes(p)) return 7;
+      if (YT_COUNTRIES.includes(p)) return 8;
+      if (WORLD_COUNTRIES.includes(p)) return 9;
+      if (p === "Giappone ABEMA Free") return 10;
+      if (p.startsWith("DAZN Free")) return 11;
+      return 12;
+    }
+
+    function cyrillicToLatin(str) {
+      return String(str || "").replace(/[а-яёқөүұәғһіјљњћџђ]/g, ch => CYR_MAP[ch] ?? ch);
     }
 
     function normalizeTeam(raw) {
-      let s = String(raw || "")
-        .replace(/\([^)]*\)/g, " ")
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/[&'’]/g, " ")
-        .replace(/\b(?:fc|afc|cf|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|fk|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|1|rb)\b/g, " ")
-        .replace(/[^a-z0-9\s]/g, " ")
-        .replace(/\s+/g, " ")
-        .trim();
+      let s = cyrillicToLatin(String(raw || "").replace(/\([^)]*\)/g, " ").toLowerCase())
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[&'’]/g, " ")
+        .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|1|rb)\b/g, " ")
+        .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
       if (TEAM_ALIASES[s]) s = TEAM_ALIASES[s];
       return s.replace(/\s+/g, "");
     }
 
     function getEventSignature(ev) {
       if (ev.sport === "Sci Alpino" || ev.sport === "Snowboard") {
-        const raw = `${ev.competizione || ""} ${ev.evento || ""}`
-          .toLowerCase()
-          .normalize("NFD")
-          .replace(/[\u0300-\u036f]/g, "");
+        const raw = `${ev.competizione || ""} ${ev.evento || ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
         let disc = "race";
         if (/big\s*air/.test(raw)) disc = "bigair";
         else if (/slopestyle/.test(raw)) disc = "slopestyle";
@@ -658,217 +615,120 @@
         else if (/super[-\s]*g/.test(raw)) disc = "superg";
         else if (/discesa|abfahrt|descente|downhill/.test(raw)) disc = "discesa";
         else if (/slalom/.test(raw)) disc = "slalom";
-
-        const gen = /uomini.*donne|donne.*uomini/.test(raw)
-          ? ""
-          : (/donne|femminil|frauen|damen|dames|femmes|women/.test(raw) ? "F" : (/uomini|maschil|manner|herren|messieurs|hommes|men/.test(raw) ? "M" : ""));
+        const gen = /uomini.*donne|donne.*uomini/.test(raw) ? "" : (/donne|femminil|frauen|damen|dames|femmes|women/.test(raw) ? "F" : (/uomini|maschil|manner|herren|messieurs|hommes|men/.test(raw) ? "M" : ""));
         const run = /1[aª]?\s*manche|1\.?\s*lauf|1ere\s*manche/.test(raw) ? "1" : (/2[aª]?\s*manche|2\.?\s*lauf|2eme\s*manche/.test(raw) ? "2" : "");
         return { isMatch: false, full: `winter_${disc}_${gen}_${run}` };
       }
-
       if (ev.sport === "MotoGP" || ev.sport === "Formula 1") {
-        const raw = `${ev.competizione || ""} ${ev.evento || ""}`
-          .toLowerCase()
-          .normalize("NFD")
-          .replace(/[\u0300-\u036f]/g, "");
-        if (/moto3.*moto2|moto2.*motogp|all\s*classes/.test(raw)) {
-          return { isMatch: false, full: normalizeTeam(ev.evento) };
-        }
+        const raw = `${ev.competizione || ""} ${ev.evento || ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        if (/moto3.*moto2|moto2.*motogp|all\s*classes/.test(raw)) return { isMatch: false, full: normalizeTeam(ev.evento) };
         let cls = ev.sport === "Formula 1" ? "f1" : "motogp";
         if (/moto\s*3/.test(raw)) cls = "moto3";
         else if (/moto\s*2/.test(raw)) cls = "moto2";
         else if (/superbike|wsbk/.test(raw)) cls = "sbk";
-
         let sess = "event";
         if (/qualif|\bqp\b|\bq[12]\b/.test(raw)) sess = "quali";
         else if (/sprint/.test(raw)) sess = "sprint";
         else if (/\bgara\b|\brace\b|\bgare\b|\brennen\b/.test(raw)) sess = "gara";
         else if (/libere|practice|fp[123]/.test(raw)) sess = "libere";
-
         return { isMotor: true, cls, sess };
       }
 
       let clean = String(ev.evento || "").replace(/\([^)]*\)\s*$/, "").trim();
       const prefixRe = /^(?:diretta|live|repliche?|replica|sport|calcio|pallavolo|pallanuoto|volley|pallacanestro|basket|basketball|baloncesto|tennis|sci alpino|ski alpin|snowboard|formula 1|f1|motogp|football americano|nfl|fussball|fußball|football|futebol|futbol|fútbol)\s*[:\-–—]\s*/i;
-      while (prefixRe.test(clean)) {
-        clean = clean.replace(prefixRe, "").trim();
-      }
+      while (prefixRe.test(clean)) clean = clean.replace(prefixRe, "").trim();
 
       const sepRe = /\s+(?:vs\.?|x|×|@|-|–|—|\bat\b|\bgegen\b)\s+/i;
-
       if (clean.includes(":")) {
-        const firstColon = clean.indexOf(":");
-        const left = clean.slice(0, firstColon).trim();
-        const right = clean.slice(firstColon + 1).trim();
-        if (sepRe.test(left) && !sepRe.test(right)) {
-          clean = left;
-        } else {
-          const lastColon = clean.lastIndexOf(":");
-          const afterLast = clean.slice(lastColon + 1).trim();
-          if (afterLast.length >= 5 && sepRe.test(afterLast)) {
-            clean = afterLast;
-          }
+        const fc = clean.indexOf(":");
+        const left = clean.slice(0, fc).trim(), right = clean.slice(fc + 1).trim();
+        if (sepRe.test(left) && !sepRe.test(right)) clean = left;
+        else {
+          const lc = clean.lastIndexOf(":"), after = clean.slice(lc + 1).trim();
+          if (after.length >= 5 && sepRe.test(after)) clean = after;
         }
       }
-
       if (clean.includes(",")) {
-        const lastComma = clean.lastIndexOf(",");
-        const afterComma = clean.slice(lastComma + 1).trim();
-        if (afterComma.length >= 5 && sepRe.test(afterComma)) {
-          clean = afterComma;
-        }
+        const after = clean.slice(clean.lastIndexOf(",") + 1).trim();
+        if (after.length >= 5 && sepRe.test(after)) clean = after;
       }
 
-      const parts = clean.split(/\s+(?:vs\.?|x|×|@|-|–|—|\bat\b|\bgegen\b)\s+/i);
-      const nonTeamSuffix = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g)\b/i;
-
+      const parts = clean.split(sepRe);
+      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g)\b/i;
       if (parts.length >= 2) {
-        let sideA = parts[0].trim();
-        let sideB = parts[1].trim();
-        if (parts.length >= 3) {
-          sideA = parts[parts.length - 2].trim();
-          sideB = parts[parts.length - 1].trim();
-        }
-        if (!nonTeamSuffix.test(sideB)) {
-          const t1 = normalizeTeam(sideA);
-          const t2 = normalizeTeam(sideB);
-          if (t1.length >= 2 && t2.length >= 2) {
-            return { isMatch: true, teams: [t1, t2].sort() };
-          }
+        const sideA = (parts.length >= 3 ? parts[parts.length - 2] : parts[0]).trim();
+        const sideB = (parts.length >= 3 ? parts[parts.length - 1] : parts[1]).trim();
+        if (!nonTeam.test(sideB)) {
+          const t1 = normalizeTeam(sideA), t2 = normalizeTeam(sideB);
+          if (t1.length >= 2 && t2.length >= 2) return { isMatch: true, teams: [t1, t2].sort() };
         }
       }
       return { isMatch: false, full: normalizeTeam(clean) };
     }
 
     function sameSignature(a, b) {
-      if (a.isMatch && b.isMatch) {
-        return a.teams[0] === b.teams[0] && a.teams[1] === b.teams[1];
-      }
-      if (a.isMotor && b.isMotor) {
-        if (a.cls !== b.cls) return false;
-        return a.sess === b.sess || a.sess === "event" || b.sess === "event";
-      }
-      if (!a.isMatch && !b.isMatch && !a.isMotor && !b.isMotor) {
-        return a.full.length >= 4 && a.full === b.full;
-      }
+      if (a.isMatch && b.isMatch) return a.teams[0] === b.teams[0] && a.teams[1] === b.teams[1];
+      if (a.isMotor && b.isMotor) return a.cls === b.cls && (a.sess === b.sess || a.sess === "event" || b.sess === "event");
+      if (!a.isMatch && !b.isMatch && !a.isMotor && !b.isMotor) return a.full.length >= 4 && a.full === b.full;
       return false;
     }
 
     function groupEvents(events) {
-      const sorted = [...events].sort((a, b) => {
-        const cmp = (a.data + a.ora).localeCompare(b.data + b.ora);
-        return cmp !== 0 ? cmp : channelPriority(a) - channelPriority(b);
-      });
-
-      const byDate = {};
-      const allGroups = [];
-
+      const sorted = [...events].sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora) || channelPriority(a) - channelPriority(b));
+      const byDate = {}, allGroups = [];
       sorted.forEach(ev => {
-        const date = ev.data || "";
-        const mins = timeToMinutes(ev.ora);
-        const sig = getEventSignature(ev);
-        const prio = channelPriority(ev);
+        const date = ev.data || "", mins = timeToMinutes(ev.ora), sig = getEventSignature(ev), prio = channelPriority(ev);
         const maxDiff = ["MotoGP", "Formula 1", "Sci Alpino", "Snowboard"].includes(ev.sport) ? 75 : 45;
         if (!byDate[date]) byDate[date] = [];
-
-        let target = byDate[date].find(g =>
-          g.sport === ev.sport &&
-          Math.abs(g.mins - mins) <= maxDiff &&
-          sameSignature(g.sig, sig)
-        );
-
-        const chObj = {
-          canale: ev.canale,
-          paese: ev.paese,
-          link: ev.link,
-          ora: ev.ora,
-          prio: prio
-        };
-
+        let target = byDate[date].find(g => g.sport === ev.sport && Math.abs(g.mins - mins) <= maxDiff && sameSignature(g.sig, sig));
+        const chObj = { canale: ev.canale, paese: ev.paese, link: ev.link, ora: ev.ora, prio };
         if (!target) {
-          target = {
-            data: date,
-            ora: ev.ora,
-            mins: mins,
-            sport: ev.sport,
-            competizione: ev.competizione,
-            evento: ev.evento,
-            sig: sig,
-            bestPrio: prio,
-            channels: [chObj]
-          };
+          target = { data: date, ora: ev.ora, mins, sport: ev.sport, competizione: ev.competizione, evento: ev.evento, sig, bestPrio: prio, channels: [chObj] };
           byDate[date].push(target);
           allGroups.push(target);
         } else {
-          const currHasVenue = (target.competizione || "").includes("•");
-          const newHasVenue = (ev.competizione || "").includes("•");
-          if (!currHasVenue && newHasVenue) {
+          const currV = (target.competizione || "").includes("•"), newV = (ev.competizione || "").includes("•");
+          if ((!currV && newV) || (currV === newV && prio < target.bestPrio)) {
             target.evento = ev.evento;
             target.competizione = ev.competizione;
-            if (prio < target.bestPrio) {
-              target.bestPrio = prio;
-              target.ora = ev.ora;
-              target.mins = mins;
-            }
-          } else if (currHasVenue === newHasVenue && prio < target.bestPrio) {
-            target.bestPrio = prio;
-            target.evento = ev.evento;
-            target.competizione = ev.competizione;
-            target.ora = ev.ora;
-            target.mins = mins;
+            if (prio < target.bestPrio) { target.bestPrio = prio; target.ora = ev.ora; target.mins = mins; }
           }
-          const exists = target.channels.some(
-            c => c.canale === chObj.canale && c.link === chObj.link
-          );
-          if (!exists) {
-            target.channels.push(chObj);
-          }
+          if (!target.channels.some(c => c.canale === chObj.canale && c.link === chObj.link)) target.channels.push(chObj);
         }
       });
+      allGroups.forEach(g => g.channels.sort((a, b) => a.prio - b.prio || (a.canale || "").localeCompare(b.canale || "")));
+      return allGroups.sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora));
+    }
 
-      allGroups.forEach(g => {
-        g.channels.sort((a, b) => a.prio - b.prio || (a.canale || "").localeCompare(b.canale || ""));
-      });
-
-      allGroups.sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora));
-      return allGroups;
+    function matchesCountry(ev, sel) {
+      const p = ev.paese || "";
+      if (sel === "Tutti") return true;
+      if (sel === "ALL_ITALIA") return ITALIA_COUNTRIES.includes(p);
+      if (sel === "ALL_EU") return EU_COUNTRIES.includes(p);
+      if (sel === "ALL_YT") return YT_COUNTRIES.includes(p);
+      if (sel === "ALL_DAZN") return p.startsWith("DAZN Free");
+      return p === sel;
     }
 
     function matchesSearch(ev, q) {
       if (!q) return true;
-      return (
-        (ev.evento || "").toLowerCase().includes(q) ||
-        (ev.competizione || "").toLowerCase().includes(q) ||
-        (ev.canale || "").toLowerCase().includes(q) ||
-        (ev.sport || "").toLowerCase().includes(q) ||
-        (ev.paese || "").toLowerCase().includes(q)
-      );
+      return [ev.evento, ev.competizione, ev.canale, ev.sport, ev.paese].some(v => (v || "").toLowerCase().includes(q));
     }
 
     function sportDisplayName(s) {
-      if (s === "Tutti") return "🏆 Tutti gli sport";
-      return `${sportIcons[s] || "🏅"} ${sportLabels[s] || s}`;
+      return s === "Tutti" ? "🏆 Tutti gli sport" : `${sportIcons[s] || "🏅"} ${sportLabels[s] || s}`;
     }
 
     function renderControls() {
       const sportSelect = document.getElementById("sportSelect");
       const preferredOrder = Object.keys(sportIcons);
       const uniqueSports = [...new Set(allEvents.map(e => e.sport))].sort((a, b) => {
-        const ia = preferredOrder.indexOf(a);
-        const ib = preferredOrder.indexOf(b);
+        const ia = preferredOrder.indexOf(a), ib = preferredOrder.indexOf(b);
         return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
       });
+      if (selectedSport !== "Tutti" && !uniqueSports.includes(selectedSport)) selectedSport = "Tutti";
 
-      if (selectedSport !== "Tutti" && !uniqueSports.includes(selectedSport)) {
-        selectedSport = "Tutti";
-      }
-
-      sportSelect.innerHTML = "";
-      const optAllSports = document.createElement("option");
-      optAllSports.value = "Tutti";
-      optAllSports.textContent = "🏆 Tutti gli sport";
-      sportSelect.appendChild(optAllSports);
-
+      sportSelect.innerHTML = `<option value="Tutti">🏆 Tutti gli sport</option>`;
       uniqueSports.forEach(s => {
         const opt = document.createElement("option");
         opt.value = s;
@@ -880,42 +740,67 @@
       const countrySelect = document.getElementById("countrySelect");
       const sportEvents = selectedSport === "Tutti" ? allEvents : allEvents.filter(e => e.sport === selectedSport);
       const uniqueCountries = [...new Set(sportEvents.map(e => e.paese))];
-      const daznCountries = uniqueCountries.filter(c => c.startsWith("DAZN Free"));
+      const itPresent = uniqueCountries.filter(c => ITALIA_COUNTRIES.includes(c));
+      const euPresent = uniqueCountries.filter(c => EU_COUNTRIES.includes(c));
+      const ytPresent = uniqueCountries.filter(c => YT_COUNTRIES.includes(c));
+      const daznPresent = uniqueCountries.filter(c => c.startsWith("DAZN Free"));
 
-      if (
-        selectedCountry !== "Tutti" &&
-        !(selectedCountry === "ALL_DAZN" && daznCountries.length > 1) &&
-        !uniqueCountries.includes(selectedCountry)
-      ) {
+      const validMacros = ["Tutti"];
+      if (itPresent.length > 1) validMacros.push("ALL_ITALIA");
+      if (euPresent.length > 1) validMacros.push("ALL_EU");
+      if (ytPresent.length > 1) validMacros.push("ALL_YT");
+      if (daznPresent.length > 1) validMacros.push("ALL_DAZN");
+
+      if (!validMacros.includes(selectedCountry) && !uniqueCountries.includes(selectedCountry)) {
         selectedCountry = "Tutti";
       }
 
       countrySelect.innerHTML = "";
-      const optAll = document.createElement("option");
-      optAll.value = "Tutti";
-      optAll.textContent = "🌍 Tutte";
-      countrySelect.appendChild(optAll);
-
-      if (daznCountries.length > 1) {
-        const optDaznAll = document.createElement("option");
-        optDaznAll.value = "ALL_DAZN";
-        optDaznAll.textContent = "⚡ Tutti i DAZN Free";
-        countrySelect.appendChild(optDaznAll);
-      }
-
-      uniqueCountries.forEach(c => {
+      const addOpt = (parent, val, txt) => {
         const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = `${countryFlags[c] || "🌍"} ${c}`;
-        countrySelect.appendChild(opt);
+        opt.value = val;
+        opt.textContent = txt;
+        parent.appendChild(opt);
+      };
+
+      addOpt(countrySelect, "Tutti", "🌍 Tutte le nazioni e piattaforme");
+      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
+      if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee");
+      if (validMacros.includes("ALL_YT")) addOpt(countrySelect, "ALL_YT", "▶️ Tutti i canali YouTube");
+      if (validMacros.includes("ALL_DAZN")) addOpt(countrySelect, "ALL_DAZN", "⚡ Tutti i DAZN Free");
+
+      const sections = [
+        ["🇮🇹 Italia", ["Italia"]],
+        ["🇪🇺 TV Europee", EU_COUNTRIES],
+        ["🌍 Mondo (USA / Asia / Caucaso)", WORLD_COUNTRIES],
+        ["▶️ Canali YouTube", YT_COUNTRIES],
+        ["⚡ DAZN Free & ABEMA", DAZN_COUNTRIES]
+      ];
+      const placed = new Set();
+      sections.forEach(([label, list]) => {
+        const items = list.filter(c => uniqueCountries.includes(c) && !placed.has(c));
+        if (!items.length) return;
+        const grp = document.createElement("optgroup");
+        grp.label = label;
+        items.forEach(c => {
+          placed.add(c);
+          addOpt(grp, c, `${countryFlags[c] || "🌍"} ${c}`);
+        });
+        countrySelect.appendChild(grp);
       });
+
+      const others = uniqueCountries.filter(c => !placed.has(c));
+      if (others.length) {
+        const grp = document.createElement("optgroup");
+        grp.label = "🌍 Altri";
+        others.forEach(c => addOpt(grp, c, `${countryFlags[c] || "🌍"} ${c}`));
+        countrySelect.appendChild(grp);
+      }
       countrySelect.value = selectedCountry;
 
       const todayStr = getRomeNow().dateStr;
       const days7 = getNext7Days(todayStr);
-      if (!days7.some(d => d.dateStr === selectedDay)) {
-        selectedDay = todayStr;
-      }
+      if (!days7.some(d => d.dateStr === selectedDay)) selectedDay = todayStr;
 
       const dayContainer = document.getElementById("dayFilters");
       dayContainer.innerHTML = "";
@@ -924,11 +809,7 @@
         btn.type = "button";
         btn.className = `day-pill ${selectedDay === d.dateStr ? "active" : ""}`;
         btn.innerHTML = `<span class="d-top">${escapeHtml(d.topLabel)}</span><span class="d-sub">${escapeHtml(d.subLabel)}</span>`;
-        btn.onclick = () => {
-          selectedDay = d.dateStr;
-          showConcluded = false;
-          updateUI();
-        };
+        btn.onclick = () => { selectedDay = d.dateStr; showConcluded = false; updateUI(); };
         dayContainer.appendChild(btn);
       });
     }
@@ -951,12 +832,10 @@
       card.className = `card ${isMag ? "magazine" : ""} ${isConcluded ? "concluded" : ""}`;
       const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
       const sportTag = isMag ? "Programma Sportivo" : ev.sport;
-      const previewChannels = ev.channels.slice(0, PREVIEW_CHANNELS_COUNT);
-      const extraChannels = ev.channels.slice(PREVIEW_CHANNELS_COUNT);
-      const hasExtra = extraChannels.length > 0;
-      const moreText = extraChannels.length === 1
-        ? "+ Altro 1 canale ▾"
-        : `+ Altri ${extraChannels.length} canali ▾`;
+      const preview = ev.channels.slice(0, PREVIEW_CHANNELS_COUNT);
+      const extra = ev.channels.slice(PREVIEW_CHANNELS_COUNT);
+      const hasExtra = extra.length > 0;
+      const moreText = extra.length === 1 ? "+ Altro 1 canale ▾" : `+ Altri ${extra.length} canali ▾`;
 
       card.innerHTML = `
         <div class="${hasExtra ? "card-header-clickable" : ""}">
@@ -971,28 +850,21 @@
           <div class="event-title">${escapeHtml(ev.evento)}</div>
         </div>
         <div class="card-channels">
-          ${previewChannels.map(ch => buildChannelRowHtml(ch, ev.ora)).join("")}
-          ${hasExtra ? `
-            <div class="extra-channels">
-              ${extraChannels.map(ch => buildChannelRowHtml(ch, ev.ora)).join("")}
-            </div>
-            <button type="button" class="toggle-channels-btn">${moreText}</button>
-          ` : ""}
+          ${preview.map(ch => buildChannelRowHtml(ch, ev.ora)).join("")}
+          ${hasExtra ? `<div class="extra-channels">${extra.map(ch => buildChannelRowHtml(ch, ev.ora)).join("")}</div><button type="button" class="toggle-channels-btn">${moreText}</button>` : ""}
         </div>
       `;
 
       if (hasExtra) {
         const extraBox = card.querySelector(".extra-channels");
         const toggleBtn = card.querySelector(".toggle-channels-btn");
-        const headerEl = card.querySelector(".card-header-clickable");
         const toggleFn = () => {
           const isOpen = extraBox.classList.toggle("open");
           toggleBtn.textContent = isOpen ? "Mostra meno ▴" : moreText;
         };
         toggleBtn.addEventListener("click", toggleFn);
-        headerEl.addEventListener("click", toggleFn);
+        card.querySelector(".card-header-clickable").addEventListener("click", toggleFn);
       }
-
       return card;
     }
 
@@ -1000,54 +872,30 @@
       const box = document.createElement("div");
       box.className = "empty-msg";
       box.innerHTML = `😕 Nessun evento di <strong>${escapeHtml(sportLabels[selectedSport] || (selectedSport === "Tutti" ? "tutti gli sport" : selectedSport))}</strong> per <strong>${escapeHtml(formatShortDay(selectedDay, todayStr))}</strong>.`;
-
       const hints = document.createElement("div");
       hints.className = "hint-jumps";
-
       const days7 = getNext7Days(todayStr).map(d => d.dateStr);
-      const nextDayEv = allEvents.find(ev =>
-        (selectedSport === "Tutti" || ev.sport === selectedSport) &&
-        ev.data !== selectedDay &&
-        days7.includes(ev.data) &&
-        (selectedCountry === "Tutti" ||
-          (selectedCountry === "ALL_DAZN" && (ev.paese || "").startsWith("DAZN Free")) ||
-          ev.paese === selectedCountry) &&
-        matchesSearch(ev, q)
-      );
+      const nextDayEv = allEvents.find(ev => (selectedSport === "Tutti" || ev.sport === selectedSport) && ev.data !== selectedDay && days7.includes(ev.data) && matchesCountry(ev, selectedCountry) && matchesSearch(ev, q));
       if (nextDayEv) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "hint-btn";
         btn.textContent = `Vedi ${formatShortDay(nextDayEv.data, todayStr)}`;
-        btn.onclick = () => {
-          selectedDay = nextDayEv.data;
-          showConcluded = false;
-          updateUI();
-        };
+        btn.onclick = () => { selectedDay = nextDayEv.data; showConcluded = false; updateUI(); };
         hints.appendChild(btn);
       }
-
       if (selectedSport !== "Tutti" && q.length >= 2) {
-        const otherMatches = {};
-        allEvents.forEach(ev => {
-          if (ev.sport === selectedSport || !matchesSearch(ev, q)) return;
-          otherMatches[ev.sport] = (otherMatches[ev.sport] || 0) + 1;
-        });
-        Object.keys(otherMatches).forEach(sp => {
+        const other = {};
+        allEvents.forEach(ev => { if (ev.sport !== selectedSport && matchesSearch(ev, q)) other[ev.sport] = (other[ev.sport] || 0) + 1; });
+        Object.keys(other).forEach(sp => {
           const btn = document.createElement("button");
           btn.type = "button";
           btn.className = "hint-btn";
-          btn.textContent = `Cerca in ${sportDisplayName(sp)} (${otherMatches[sp]})`;
-          btn.onclick = () => {
-            selectedSport = sp;
-            selectedCountry = "Tutti";
-            showConcluded = false;
-            updateUI();
-          };
+          btn.textContent = `Cerca in ${sportDisplayName(sp)} (${other[sp]})`;
+          btn.onclick = () => { selectedSport = sp; selectedCountry = "Tutti"; showConcluded = false; updateUI(); };
           hints.appendChild(btn);
         });
       }
-
       if (hints.children.length > 0) box.appendChild(hints);
       container.appendChild(box);
     }
@@ -1057,23 +905,17 @@
       const q = searchQuery.trim().toLowerCase();
       const { dateStr: todayStr, mins: nowMins } = getRomeNow();
 
-      const filtered = allEvents.filter(ev => {
-        if (selectedSport !== "Tutti" && ev.sport !== selectedSport) return false;
-        if (ev.data !== selectedDay) return false;
-        const matchCountry =
-          selectedCountry === "Tutti" ||
-          (selectedCountry === "ALL_DAZN" && (ev.paese || "").startsWith("DAZN Free")) ||
-          ev.paese === selectedCountry;
-        return matchCountry && matchesSearch(ev, q);
-      });
+      const filtered = allEvents.filter(ev =>
+        (selectedSport === "Tutti" || ev.sport === selectedSport) &&
+        ev.data === selectedDay &&
+        matchesCountry(ev, selectedCountry) &&
+        matchesSearch(ev, q)
+      );
 
-      const groupedEvents = groupEvents(filtered);
-      const activeEvents = [];
-      const concludedEvents = [];
-
-      groupedEvents.forEach(ev => {
-        const isTodayConcluded = ev.data === todayStr && (nowMins - ev.mins) > LIVE_WINDOW_MINUTES;
-        if (isTodayConcluded) {
+      const grouped = groupEvents(filtered);
+      const activeEvents = [], concludedEvents = [];
+      grouped.forEach(ev => {
+        if (ev.data === todayStr && (nowMins - ev.mins) > LIVE_WINDOW_MINUTES) {
           concludedEvents.push(ev);
         } else {
           ev.isLive = ev.data === todayStr && ev.mins <= nowMins;
@@ -1081,15 +923,11 @@
         }
       });
 
-      const dayWord = formatShortDay(selectedDay, todayStr);
-      const spWord = sportDisplayName(selectedSport);
-      document.getElementById("resultsCount").textContent =
-        concludedEvents.length > 0
-          ? `${spWord} • ${dayWord}: ${activeEvents.length} in programma • ${concludedEvents.length} conclusi`
-          : `${spWord} • ${dayWord}: ${activeEvents.length} in programma`;
+      document.getElementById("resultsCount").textContent = concludedEvents.length > 0
+        ? `${sportDisplayName(selectedSport)} • ${formatShortDay(selectedDay, todayStr)}: ${activeEvents.length} in programma • ${concludedEvents.length} conclusi`
+        : `${sportDisplayName(selectedSport)} • ${formatShortDay(selectedDay, todayStr)}: ${activeEvents.length} in programma`;
 
       container.innerHTML = "";
-
       if (activeEvents.length === 0 && concludedEvents.length === 0) {
         renderEmptyWithHints(container, q, todayStr);
         return;
@@ -1098,31 +936,23 @@
       if (concludedEvents.length > 0) {
         const box = document.createElement("div");
         box.className = "concluded-box";
-
         const isOpen = showConcluded || activeEvents.length === 0;
-        const label = concludedEvents.length === 1
-          ? "🏁 1 già concluso"
-          : `🏁 ${concludedEvents.length} già conclusi`;
-
+        const label = concludedEvents.length === 1 ? "🏁 1 già concluso" : `🏁 ${concludedEvents.length} già conclusi`;
         const toggleBtn = document.createElement("button");
         toggleBtn.type = "button";
         toggleBtn.className = "concluded-toggle";
         toggleBtn.innerHTML = `<span>${label}</span><span>${isOpen ? "Nascondi ▴" : "Mostra ▾"}</span>`;
-
         const panel = document.createElement("div");
         panel.className = `concluded-panel ${isOpen ? "open" : ""}`;
-
         const cGrid = document.createElement("div");
         cGrid.className = "events-grid";
         concludedEvents.forEach(ev => cGrid.appendChild(createCardElement(ev, true)));
         panel.appendChild(cGrid);
-
         toggleBtn.addEventListener("click", () => {
           showConcluded = !panel.classList.contains("open");
           panel.classList.toggle("open", showConcluded);
           toggleBtn.lastElementChild.textContent = showConcluded ? "Nascondi ▴" : "Mostra ▾";
         });
-
         box.appendChild(toggleBtn);
         box.appendChild(panel);
         container.appendChild(box);
@@ -1142,36 +972,18 @@
       title.className = `day-title ${selectedSport === MAGAZINE_KEY ? "mag" : ""}`;
       title.textContent = formatDayLabel(selectedDay);
       section.appendChild(title);
-
       const grid = document.createElement("div");
       grid.className = "events-grid";
       activeEvents.forEach(ev => grid.appendChild(createCardElement(ev, false)));
-
       section.appendChild(grid);
       container.appendChild(section);
     }
 
-    function updateUI() {
-      renderControls();
-      renderEvents();
-    }
+    function updateUI() { renderControls(); renderEvents(); }
 
-    document.getElementById("sportSelect").addEventListener("change", e => {
-      selectedSport = e.target.value;
-      showConcluded = false;
-      updateUI();
-    });
-
-    document.getElementById("countrySelect").addEventListener("change", e => {
-      selectedCountry = e.target.value;
-      showConcluded = false;
-      renderEvents();
-    });
-
-    document.getElementById("searchInput").addEventListener("input", e => {
-      searchQuery = e.target.value;
-      renderEvents();
-    });
+    document.getElementById("sportSelect").addEventListener("change", e => { selectedSport = e.target.value; showConcluded = false; updateUI(); });
+    document.getElementById("countrySelect").addEventListener("change", e => { selectedCountry = e.target.value; showConcluded = false; renderEvents(); });
+    document.getElementById("searchInput").addEventListener("input", e => { searchQuery = e.target.value; renderEvents(); });
 
     fetch(`eventi.json?v=${Date.now()}`)
       .then(res => res.json())
@@ -1180,8 +992,7 @@
         updateUI();
       })
       .catch(() => {
-        document.getElementById("eventsContainer").innerHTML =
-          `<div class="empty-msg">⚠️ Impossibile caricare <strong>eventi.json</strong>.</div>`;
+        document.getElementById("eventsContainer").innerHTML = `<div class="empty-msg">⚠️ Impossibile caricare <strong>eventi.json</strong>.</div>`;
       });
 
     fetch(`meta.json?v=${Date.now()}`)
