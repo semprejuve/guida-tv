@@ -421,16 +421,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Poli Timișoara - Corvinul",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "18:45",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -1118,6 +1108,16 @@
     "paese": "Romania",
     "canale": "Prima Sport 5",
     "link": "https://www.primaplay.ro/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Poli Timișoara - Corvinul",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-02",
@@ -2450,16 +2450,6 @@
     "link": "https://www.rsi.ch/play/tv/sport"
   },
   {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Petrolul - Sepsi",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
-  },
-  {
     "data": "2026-12-08",
     "ora": "17:25",
     "sport": "Pallamano",
@@ -2468,5 +2458,15 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Poli Timișoara - Corvinul",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
   }
 ]
