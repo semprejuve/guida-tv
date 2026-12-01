@@ -81,26 +81,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "10:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "10:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Torino - Lazio",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "11:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
@@ -113,31 +93,11 @@
     "data": "2026-12-01",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Campionati Mondiali di nuoto in vasca corta 2026: Sessione serale",
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "12:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "Nuoto, Mondiali vasca corta 2026 a Pechino (Cina): prima giornata (semifinali e finali)",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "12:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "Nuoto, Mondiali vasca corta 2026 a Pechino (Cina): prima giornata (semifinali e finali)",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette"
   },
   {
     "data": "2026-12-01",
@@ -152,16 +112,6 @@
   {
     "data": "2026-12-01",
     "ora": "12:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "12:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "Frosinone - Genoa",
@@ -171,13 +121,13 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Kochdokureihe",
+    "evento": "Welt - Zu Gast",
+    "paese": "Germania",
+    "canale": "DF1",
+    "link": "https://df1.de/"
   },
   {
     "data": "2026-12-01",
@@ -231,42 +181,12 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "15:30",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "RB Leipzig",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "15:30",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Schalke 04",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "16:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "Petrolul - ACS Sepsi OSK Sf",
     "paese": "Romania",
     "canale": "Prima Sport 1",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "16:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/"
   },
   {
@@ -301,30 +221,10 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Futbol Anadolu",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "17:30",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Tottenham Hotspur",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "17:45",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "VfB Stuttgart - Dynamo Dresden",
+    "competizione": "DFB-Pokal",
+    "evento": "Stoccarda - Dynamo Dresden",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
@@ -342,72 +242,12 @@
   {
     "data": "2026-12-01",
     "ora": "18:00",
-    "sport": "Atletica",
-    "competizione": "Atletica",
-    "evento": "Atletica Leggera: Firenze Marathon",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
     "evento": "ákladní část Zug - Davos",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Tour This Week",
-    "paese": "Romania",
-    "canale": "Digi Sport 3",
-    "link": "https://www.digisport.ro/live/digisport-3"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Udinese - Fiorentina",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Frosinone",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -452,26 +292,6 @@
   {
     "data": "2026-12-01",
     "ora": "19:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Παγκύπριο Πρωτάθλημα Βόλεϊ",
-    "paese": "Cipro",
-    "canale": "RIK 2",
-    "link": "https://tv.rik.cy/live-tv/rik-2/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "19:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "19:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "FCSB - Csickszereda",
@@ -481,70 +301,10 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "19:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "19:40",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Natsii futbola",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "19:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "Mondiali di Nuoto 25m",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Freiburg - Leipzig",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bayern München - Hertha BSC",
+    "competizione": "DFB-Pokal",
+    "evento": "Bayern Monaco - Hertha BSC",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
@@ -558,6 +318,16 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "20:43",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Genoa",
+    "paese": "Italia",
+    "canale": "Canale 5",
+    "link": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5"
   },
   {
     "data": "2026-12-01",
@@ -578,36 +348,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Napoli",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "AC Milan",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:45",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "vs.: Bologna",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -644,16 +384,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa Italia",
-    "evento": "Inter - Genoa",
-    "paese": "Italia",
-    "canale": "Canale 5",
-    "link": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
     "evento": "ále Inter - Janov",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
@@ -663,61 +393,11 @@
     "data": "2026-12-01",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Futbol: İtalya Kupası",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Internazionale - Genoa",
+    "competizione": "Serie A",
+    "evento": "Inter - Genoa",
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Inter",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "22:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "Mondiali di Nuoto 25m",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "22:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
   },
   {
     "data": "2026-12-01",
@@ -728,66 +408,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "22:30",
-    "sport": "Pallavolo",
-    "competizione": "SUPERLIGA MASCULINA DE VÔLEI",
-    "evento": "Campinas x Suzano",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "23:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Canada",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "23:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "01:05",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Utica City FC - Lehigh Valley Spirits",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "01:35",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Milwaukee Wave - St",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "01:35",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "San Diego Sockers - Empire Strykers",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
   },
   {
     "data": "2026-12-02",
@@ -801,63 +421,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "02:05",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Empire Strykers - San Diego Sockers",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "02:05",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Kansas City Comets - St",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "02:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "United States",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "03:00",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "04:05",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Empire Strykers - Utica City FC",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "10:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
   },
   {
     "data": "2026-12-02",
@@ -883,7 +453,7 @@
     "data": "2026-12-02",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Campionati Mondiali di nuoto in vasca corta 2026: Sessione serale",
     "paese": "Svizzera",
     "canale": "RSI La 2",
@@ -893,31 +463,11 @@
     "data": "2026-12-02",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "12:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "12:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Dortmund - Leverkusen",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
   },
   {
     "data": "2026-12-02",
@@ -928,46 +478,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "13:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Gündem Futbol",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "14:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
   },
   {
     "data": "2026-12-02",
@@ -991,16 +501,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "16:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "16:15",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
@@ -1014,20 +514,10 @@
     "ora": "16:45",
     "sport": "Pattinaggio",
     "competizione": "Pattinaggio",
-    "evento": "Pattinaggio di Figura",
+    "evento": "Pattinaggio di Figura: ISU GP NHK Trophy Tokyo Programma Libero Maschile",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:35",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Natsii futbola",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/"
   },
   {
     "data": "2026-12-02",
@@ -1043,18 +533,8 @@
     "data": "2026-12-02",
     "ora": "17:45",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Tragédie na stadionu Heysel 6",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bayer Leverkusen - RB Leipzig",
+    "competizione": "DFB-Pokal",
+    "evento": "Bayer Leverkusen - Lipsia",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
@@ -1071,33 +551,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "17:55",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Euroleague (Ž): Crvena zvezda - Galatasaraj",
-    "paese": "Serbia",
-    "canale": "RTS 2",
-    "link": "https://rtsplaneta.rs/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "DFB-Pokal",
-    "evento": "Bayer 04 Leverkusen - RB Leipzig",
+    "evento": "Bayer Leverkusen - Lipsia",
     "paese": "Austria",
     "canale": "ServusTV",
     "link": "https://www.servustv.com/sport/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
   },
   {
     "data": "2026-12-02",
@@ -1108,16 +568,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 5",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Poli Timișoara - Corvinul",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-02",
@@ -1162,16 +612,6 @@
   {
     "data": "2026-12-02",
     "ora": "18:50",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "18:50",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Real Madrid (Direto)",
@@ -1188,16 +628,6 @@
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "18:55",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Euroleague (Ž): Crvena zvezda - Galatasaraj",
-    "paese": "Serbia",
-    "canale": "RTS 2",
-    "link": "https://rtsplaneta.rs/"
   },
   {
     "data": "2026-12-02",
@@ -1233,60 +663,10 @@
     "data": "2026-12-02",
     "ora": "19:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
+    "competizione": "LaLiga",
     "evento": "Real Sociedad - Real Madrid",
     "paese": "Romania",
     "canale": "Prima Sport 3",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:05",
-    "sport": "Tennis",
-    "competizione": "Sport Tennis",
-    "evento": "LIVE ISCHGL Trophy",
-    "paese": "Italia",
-    "canale": "SuperTennis",
-    "link": "https://www.supertennis.tv/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:20",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:50",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Feyenoord - Ajax",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/"
   },
   {
@@ -1313,8 +693,8 @@
     "data": "2026-12-02",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Eintracht Frankfurt - Borussia Dortmund",
+    "competizione": "DFB-Pokal",
+    "evento": "Eintracht Francoforte - Borussia Dortmund",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
@@ -1324,7 +704,7 @@
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "DFB-Pokal",
-    "evento": "Eintracht Frankfurt - Borussia Dortmund",
+    "evento": "Eintracht Francoforte - Borussia Dortmund",
     "paese": "Austria",
     "canale": "ServusTV",
     "link": "https://www.servustv.com/sport/"
@@ -1341,33 +721,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "20:45",
-    "sport": "Pallamano",
-    "competizione": "Champions League",
-    "evento": "HANDBAL EHF: CHAMPIONS LEAGUE",
-    "paese": "Romania",
-    "canale": "Prima Sport 2",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "20:48",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Como Cremonese",
+    "competizione": "Coppa Italia",
+    "evento": "Como - Cremonese",
     "paese": "Italia",
     "canale": "Italia 1",
     "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Sport Tennis",
-    "evento": "LIVE ISCHGL Trophy",
-    "paese": "Italia",
-    "canale": "SuperTennis",
-    "link": "https://www.supertennis.tv/"
   },
   {
     "data": "2026-12-02",
@@ -1378,16 +738,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal European",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
   },
   {
     "data": "2026-12-02",
@@ -1404,7 +754,7 @@
     "ora": "21:05",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Newcastle United - Man",
+    "evento": "Newcastle - Man",
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home"
@@ -1424,7 +774,7 @@
     "ora": "21:20",
     "sport": "Calcio",
     "competizione": "LaLiga",
-    "evento": "Barcelona - At",
+    "evento": "Barcellona - At",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home"
@@ -1434,7 +784,7 @@
     "ora": "21:25",
     "sport": "Calcio",
     "competizione": "LaLiga",
-    "evento": "Barcellona - Atletico Madrid Madrid",
+    "evento": "Barcellona - Atlético Madrid Madrid",
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/"
@@ -1444,7 +794,7 @@
     "ora": "21:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
-    "evento": "Barcelona - Atlético Madrid",
+    "evento": "Barcellona - Atlético Madrid",
     "paese": "Romania",
     "canale": "Digi Sport 1",
     "link": "https://www.digisport.ro/live/digisport-1"
@@ -1452,72 +802,22 @@
   {
     "data": "2026-12-02",
     "ora": "21:30",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Atletico Madrid - Barcelona",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Atlético Madrid - Barcellona",
     "paese": "Romania",
     "canale": "Prima Sport 1",
     "link": "https://www.primaplay.ro/"
   },
   {
     "data": "2026-12-02",
-    "ora": "22:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "22:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Besiktas - Galatasaray",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "22:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal European",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "22:30",
-    "sport": "Altri Sport",
+    "sport": "Calcio",
     "competizione": "Hóquei",
     "evento": "Pacense - Benfica",
     "paese": "Portogallo",
     "canale": "DAZN 3 PT",
     "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "23:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "LIVE Fotbal European",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "23:32",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Barcellona Atletico Madrid",
-    "paese": "Italia",
-    "canale": "Italia 1",
-    "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
   },
   {
     "data": "2026-12-02",
@@ -1541,19 +841,9 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "02:00",
-    "sport": "Calcio",
-    "competizione": "Sports Soccer",
-    "evento": "Live: Concacaf Central American Cup Soccer",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "03:00",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -1571,16 +861,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "10:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "10:30",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -1593,7 +873,7 @@
     "data": "2026-12-03",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Campionati Mondiali di nuoto in vasca corta 2026: Sessione serale",
     "paese": "Svizzera",
     "canale": "RSI La 2",
@@ -1603,31 +883,11 @@
     "data": "2026-12-03",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "12:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "12:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis: Cupa Davis Finala",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4"
   },
   {
     "data": "2026-12-03",
@@ -1638,56 +898,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "13:55",
-    "sport": "Calcio",
-    "competizione": "Sport Calcio",
-    "evento": "Leccenews BY DR",
-    "paese": "Italia",
-    "canale": "Sportitalia",
-    "link": "https://www.sportitalia.it/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "14:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Espanyol - Getafe",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Gündem Futbol",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "14:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fotbal European",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
   },
   {
     "data": "2026-12-03",
@@ -1704,37 +914,67 @@
     "ora": "16:00",
     "sport": "Pattinaggio",
     "competizione": "Pattinaggio",
-    "evento": "Pattinaggio di Figura",
+    "evento": "Pattinaggio di Figura: ISU GP NHK Trophy Tokyo Gala Exhibition",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
   },
   {
     "data": "2026-12-03",
-    "ora": "16:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Turquia - Grecia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1"
   },
   {
     "data": "2026-12-03",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Tragédie na stadionu Heysel 6",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/"
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Turquia - Grecia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Turquia - Grecia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Turquia - Grecia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Turquia - Grecia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 5",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto5"
   },
   {
     "data": "2026-12-03",
     "ora": "16:30",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
-    "evento": "Ramlle – U Cluj",
+    "evento": "Ramlle - U Cluj",
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/"
@@ -1742,42 +982,62 @@
   {
     "data": "2026-12-03",
     "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Eslovénia - Islândia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Eslovénia - Islândia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Eslovénia - Islândia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Eslovénia - Islândia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H30 Eslovénia - Islândia",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 5",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto5"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "LIVE Fotbal Club",
-    "paese": "Romania",
-    "canale": "Digi Sport 1",
-    "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
     "evento": "Fenerbahce - Erzumspor",
     "paese": "Romania",
     "canale": "Prima Sport 5",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
   },
   {
     "data": "2026-12-03",
@@ -1842,6 +1102,56 @@
   {
     "data": "2026-12-03",
     "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Dinamarca - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Dinamarca - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Dinamarca - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Dinamarca - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Dinamarca - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 5",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto5"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "Voluntari - Bacău",
@@ -1852,9 +1162,9 @@
   {
     "data": "2026-12-03",
     "ora": "19:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Atl Paso - Sevilla",
+    "sport": "Calcio",
+    "competizione": "Copa del Rey",
+    "evento": "Atl Paso - Siviglia",
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/"
@@ -1892,32 +1202,52 @@
   {
     "data": "2026-12-03",
     "ora": "20:00",
-    "sport": "Ciclismo",
-    "competizione": "Ciclismo",
-    "evento": "Ciclocross",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport"
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Hungria - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1"
   },
   {
     "data": "2026-12-03",
     "ora": "20:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Alanyaspor - Konyaspor",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/"
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Hungria - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2"
   },
   {
     "data": "2026-12-03",
-    "ora": "20:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Atp Tour",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Hungria - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Hungria - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "H00 Hungria - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 5",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto5"
   },
   {
     "data": "2026-12-03",
@@ -1942,8 +1272,8 @@
   {
     "data": "2026-12-03",
     "ora": "20:45",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
+    "sport": "Calcio",
+    "competizione": "Calcio",
     "evento": "Sporting - Barca",
     "paese": "Romania",
     "canale": "Prima Sport 4",
@@ -1953,8 +1283,8 @@
     "data": "2026-12-03",
     "ora": "20:49",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Juventus Sassuolo",
+    "competizione": "Coppa Italia",
+    "evento": "Juventus - Sassuolo",
     "paese": "Italia",
     "canale": "Italia 1",
     "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
@@ -1964,7 +1294,7 @@
     "ora": "20:50",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Tottenham Hotspur - Fulham (Direto)",
+    "evento": "Tottenham - Fulham (Direto)",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home"
@@ -1983,7 +1313,7 @@
     "data": "2026-12-03",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Futebol",
+    "competizione": "Coppa d'Olanda",
     "evento": "Ajax - Den Bosch (Direto)",
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
@@ -2040,16 +1370,6 @@
     "link": "https://www.sport1tv.cz/"
   },
   {
-    "data": "2026-12-03",
-    "ora": "22:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Atp",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
-    "link": "https://www.primaplay.ro/"
-  },
-  {
     "data": "2026-12-04",
     "ora": "02:10",
     "sport": "Football Americano",
@@ -2063,7 +1383,7 @@
     "data": "2026-12-04",
     "ora": "03:00",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2093,7 +1413,7 @@
     "data": "2026-12-04",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2173,7 +1493,7 @@
     "data": "2026-12-04",
     "ora": "17:25",
     "sport": "Pallamano",
-    "competizione": "Pallamano",
+    "competizione": "Europei",
     "evento": "Svizzera - Macedonia del Nord",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2191,42 +1511,12 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "18:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek",
-    "evento": "Discesa Libera Uomini - Beaver Creek",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "19:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Παγκύπριο Πρωτάθλημα Βόλεϊ",
-    "paese": "Cipro",
-    "canale": "RIK 2",
-    "link": "https://tv.rik.cy/live-tv/rik-2/"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "19:45",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
     "evento": "Langnau - Bern",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "20:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "új, HD",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/"
   },
   {
@@ -2243,7 +1533,7 @@
     "data": "2026-12-04",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
+    "competizione": "Liga Portugal",
     "evento": "Sporting - Marítimo",
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
@@ -2253,7 +1543,7 @@
     "data": "2026-12-05",
     "ora": "03:00",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2273,7 +1563,7 @@
     "data": "2026-12-05",
     "ora": "11:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2303,7 +1593,7 @@
     "data": "2026-12-05",
     "ora": "17:55",
     "sport": "Calcio",
-    "competizione": "Calcio",
+    "competizione": "Mondiali",
     "evento": "Svizzera - Finlandia",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2333,7 +1623,7 @@
     "data": "2026-12-06",
     "ora": "03:00",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2343,7 +1633,7 @@
     "data": "2026-12-06",
     "ora": "10:55",
     "sport": "Nuoto",
-    "competizione": "Nuoto",
+    "competizione": "Mondiali",
     "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2373,7 +1663,7 @@
     "data": "2026-12-06",
     "ora": "13:55",
     "sport": "Calcio",
-    "competizione": "Calcio",
+    "competizione": "Mondiali",
     "evento": "Svizzera - Lettonia",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2401,40 +1691,10 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "17:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek",
-    "evento": "Slalom Gigante Uomini - Beaver Creek",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Calcio: sorteggio qualificazioni Europei 2028",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "19:55",
     "sport": "Pallamano",
-    "competizione": "Pallamano",
+    "competizione": "Europei",
     "evento": "Norvegia - Svizzera",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek",
-    "evento": "Slalom Gigante Uomini - Beaver Creek",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
@@ -2443,7 +1703,7 @@
     "data": "2026-12-07",
     "ora": "15:55",
     "sport": "Calcio",
-    "competizione": "Calcio",
+    "competizione": "Mondiali",
     "evento": "Svizzera - Norvegia",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -2453,20 +1713,10 @@
     "data": "2026-12-08",
     "ora": "17:25",
     "sport": "Pallamano",
-    "competizione": "Pallamano",
+    "competizione": "Europei",
     "evento": "Svizzera - Romania",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Poli Timișoara - Corvinul",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
   }
 ]
