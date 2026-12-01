@@ -21,16 +21,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Houston Rockets - Los Angeles Lakers",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "02:00",
     "sport": "Football Americano",
     "competizione": "NFL",
@@ -38,36 +28,6 @@
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "03:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "Nuoto, Mondiali vasca corta 2026 a Pechino (Cina): prima giornata (batterie)",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "03:20",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brayton - Nyukasl",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-01",
@@ -81,20 +41,10 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "09:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Magyarország - Ausztria",
-    "paese": "Ungheria",
-    "canale": "Sport 2 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "09:50",
     "sport": "MotoGP",
     "competizione": "MotoGP",
-    "evento": "MotoGP",
+    "evento": "MotoGP - Test",
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
     "link": "https://www.dazn.com/pt-PT/home"
@@ -103,8 +53,8 @@
     "data": "2026-12-01",
     "ora": "09:50",
     "sport": "MotoGP",
-    "competizione": "MotoGP • GP Valencia",
-    "evento": "MotoGP (GP Valencia)",
+    "competizione": "MotoGP • Test Valencia",
+    "evento": "MotoGP - Test (Valencia)",
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3"
@@ -114,7 +64,7 @@
     "ora": "10:00",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Ósaka, finále",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
@@ -123,8 +73,8 @@
     "data": "2026-12-01",
     "ora": "10:00",
     "sport": "MotoGP",
-    "competizione": "MotoGP • GP Valencia",
-    "evento": "MotoGP (GP Valencia)",
+    "competizione": "MotoGP • Test Valencia",
+    "evento": "MotoGP - Test (Valencia)",
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/"
@@ -151,36 +101,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "10:30",
-    "sport": "Tennis",
-    "competizione": "TÊNIS DE MESA – COPA DO MUNDO POR EQUIPES",
-    "evento": "Competições na China",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "11:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Browns - Raiders",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "11:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Magyarország - Szlovákia",
-    "paese": "Ungheria",
-    "canale": "Sport 2 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "11:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
@@ -188,16 +108,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "11:45",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Espanol - Hetafe",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/"
   },
   {
     "data": "2026-12-01",
@@ -218,6 +128,16 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "12:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Nuoto, Mondiali vasca corta 2026 a Pechino (Cina): prima giornata (semifinali e finali)",
+    "paese": "Italia",
+    "canale": "RaiPlay",
+    "link": "https://www.raiplay.it/dirette"
   },
   {
     "data": "2026-12-01",
@@ -251,36 +171,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "Top Ou Nem Por Isso 2026/27: 2627",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Hóquei",
-    "evento": "OC Barcelos - FC Porto",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Neapol",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "14:00",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -291,30 +181,10 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Gündem Futbol",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:15",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Arsenal - Borussia Dortmund",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "14:15",
     "sport": "MotoGP",
-    "competizione": "MotoGP • GP Valencia",
-    "evento": "MotoGP (GP Valencia)",
+    "competizione": "MotoGP • Test Valencia",
+    "evento": "MotoGP - Test (Valencia)",
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3"
@@ -324,39 +194,9 @@
     "ora": "14:20",
     "sport": "MotoGP",
     "competizione": "MotoGP",
-    "evento": "MotoGP",
+    "evento": "MotoGP - Test",
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:30",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Africa de Sud - Franta Nations Championship",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "14:50",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Sparta Praha - Az",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home"
   },
   {
@@ -368,16 +208,6 @@
     "paese": "Germania",
     "canale": "Sport1",
     "link": "https://www.sport1.de/tv-programm"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "15:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Jamaica vs. Costa Rica",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
   },
   {
     "data": "2026-12-01",
@@ -398,6 +228,26 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "15:30",
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "RB Leipzig",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "15:30",
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "Schalke 04",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -432,32 +282,12 @@
   {
     "data": "2026-12-01",
     "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Aktüel Futbol",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "16:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "Premium Strongman League - PSL Trophy",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "League The Big Interview 26/27 - Kai Havertz",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-01",
@@ -471,36 +301,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "16:40",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Premier League 26/27 - Man",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "16:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Kalyari - Milan",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "17:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Šport",
-    "evento": "Štúdio Hokej: Tipsport liga - 26. kolo / predohrávka",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "17:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -511,23 +311,23 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "17:20",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Hokej",
-    "evento": "Hokej - Tipsport",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Futbol Anadolu",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
   },
   {
     "data": "2026-12-01",
     "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "Tottenham Hotspur",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -538,16 +338,6 @@
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "17:50",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "VK Lvi Praha - VK Slovan Bratislava Priamy",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-01",
@@ -562,32 +352,12 @@
   {
     "data": "2026-12-01",
     "ora": "18:00",
-    "sport": "Altri Sport",
-    "competizione": "Copa Europeia Feminina",
-    "evento": "ZOK Ub x Porto",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
     "sport": "Atletica",
     "competizione": "Atletica",
-    "evento": "Atletica",
+    "evento": "Atletica Leggera: Firenze Marathon",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Feyenoord - FC Porto",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-01",
@@ -642,12 +412,12 @@
   {
     "data": "2026-12-01",
     "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "UEFA Champions League en 60",
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "Frosinone",
     "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -658,16 +428,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "18:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Mors - Thy)",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-01",
@@ -741,16 +501,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "19:30",
-    "sport": "Altri Sport",
-    "competizione": "Automobilismo",
-    "evento": "Fia Fórmula 2 Championship 2026",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "19:40",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -801,56 +551,6 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "20:15",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "DFB - Pokal",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:15",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "Rico Momento - Nova Era",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:30",
-    "sport": "Altri Sport",
-    "competizione": "Automobilismo",
-    "evento": "Fia Fórmula 2 Championship 2026",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "HCB Karvina - Torrelavega",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Granollers - Flensburg",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-01",
     "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -867,26 +567,6 @@
     "evento": "Munique - Hertha BSC",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:43",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Inter Genoa",
-    "paese": "Italia",
-    "canale": "Canale 5",
-    "link": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Viktoria Plzeň - Benfica",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home"
   },
   {
@@ -911,13 +591,33 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "20:50",
+    "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Internazionale - Genoa",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "competizione": "Calcio",
+    "evento": "Napoli",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "AC Milan",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "20:45",
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "vs.: Bologna",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/"
   },
   {
     "data": "2026-12-01",
@@ -954,6 +654,16 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa Italia",
+    "evento": "Inter - Genoa",
+    "paese": "Italia",
+    "canale": "Canale 5",
+    "link": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
     "evento": "ále Inter - Janov",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
@@ -972,12 +682,12 @@
   {
     "data": "2026-12-01",
     "ora": "21:00",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Franta Nations Championship - Finala",
-    "paese": "Romania",
-    "canale": "Digi Sport 2",
-    "link": "https://www.digisport.ro/live/digisport-2"
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Futbol: İtalya Kupası",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
   },
   {
     "data": "2026-12-01",
@@ -991,23 +701,13 @@
   },
   {
     "data": "2026-12-01",
-    "ora": "21:30",
+    "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Real Madrid - PSV",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "21:30",
-    "sport": "Altri Sport",
-    "competizione": "Automobilismo",
-    "evento": "Fia Fórmula 2 Championship 2026",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
+    "competizione": "Calcio",
+    "evento": "Inter",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
   },
   {
     "data": "2026-12-01",
@@ -1052,22 +752,12 @@
   {
     "data": "2026-12-01",
     "ora": "23:00",
-    "sport": "Calcio",
-    "competizione": "Sports Soccer",
-    "evento": "Live: 2026 CONCACAF W Championship",
+    "sport": "Altri Sport",
+    "competizione": "Altri Sport",
+    "evento": "Canada",
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "23:15",
-    "sport": "Calcio",
-    "competizione": "CAMPEONATO BRASILEIRO DE FUTSAL – SEMIFINAIS",
-    "evento": "Atlético-PI x Chapecoense",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil / LNF / CBFS Futsal (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
   },
   {
     "data": "2026-12-01",
@@ -1081,20 +771,70 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "01:00",
+    "ora": "01:05",
     "sport": "Calcio",
-    "competizione": "CAMPEONATO BRASILEIRO DE FUTSAL – SEMIFINAIS",
-    "evento": "Traipu x Fazenda-PR",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil / LNF / CBFS Futsal (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
+    "competizione": "Calcio",
+    "evento": "Utica City FC - Lehigh Valley Spirits",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:35",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Milwaukee Wave - St",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:35",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "San Diego Sockers - Empire Strykers",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Chikago - Niks",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:05",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Empire Strykers - San Diego Sockers",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:05",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Kansas City Comets - St",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
   },
   {
     "data": "2026-12-02",
     "ora": "02:30",
     "sport": "Calcio",
-    "competizione": "Special Soccer",
-    "evento": "Live: Concacaf W Championship Semifinals USA vs. Jamaica Star Cam",
+    "competizione": "Calcio",
+    "evento": "United States",
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
@@ -1111,13 +851,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "06:00",
+    "ora": "04:05",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "evento": "Empire Strykers - Utica City FC",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
   },
   {
     "data": "2026-12-02",
@@ -1142,32 +882,12 @@
   {
     "data": "2026-12-02",
     "ora": "11:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Bills - Chiefs",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "11:00",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, semifinále",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "11:25",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-02",
@@ -1211,40 +931,10 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "12:35",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Sabah - Barcelona",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "13:00",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "13:00",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, semifinále",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
@@ -1258,16 +948,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 1",
     "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Levante - Racing de Santander",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-02",
@@ -1291,16 +971,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "14:10",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "14:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -1321,63 +991,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "14:45",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "15:00",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, finále",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "15:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Mexico vs. Haiti",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "15:45",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "Top Ou Nem Por Isso 2026/27: 2627",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-02",
@@ -1388,26 +1008,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Aktüel Futbol",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "16:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "HE - DO B",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-02",
@@ -1431,60 +1031,30 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "16:45",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:00",
+    "ora": "17:35",
     "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Freiburg - Twente",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
+    "competizione": "Calcio",
+    "evento": "Natsii futbola",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/"
   },
   {
     "data": "2026-12-02",
-    "ora": "17:25",
-    "sport": "MotoGP",
-    "competizione": "Superbike",
-    "evento": "Superbike",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:25",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Eczacibasi Istanbul - Turan Tovuz Priamy",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "ora": "17:40",
+    "sport": "Calcio",
+    "competizione": "DFB-Pokal",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
   },
   {
     "data": "2026-12-02",
     "ora": "17:45",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Fotbal",
+    "evento": "Tragédie na stadionu Heysel 6",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
@@ -1498,16 +1068,6 @@
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "17:50",
-    "sport": "Basket & NBA",
-    "competizione": "Šport",
-    "evento": "Basketbal - Tipos SBL",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-02",
@@ -1561,16 +1121,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "UEFA Champions League en 60",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "18:30",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
@@ -1588,16 +1138,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 2",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "18:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "One Veszprém HC - Melsungen",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-02",
@@ -1642,6 +1182,16 @@
   {
     "data": "2026-12-02",
     "ora": "18:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Sosedad - Real Madrid",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:55",
     "sport": "Basket & NBA",
     "competizione": "Eurolega",
     "evento": "Euroleague (Ž): Crvena zvezda - Galatasaraj",
@@ -1662,31 +1212,11 @@
   {
     "data": "2026-12-02",
     "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "Premier Pub 26/27 - Premier Pub",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
     "evento": "Čtvrtfinále Eisbären Berlin - Dynamo Pardubice",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Inter - Janov",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
   },
   {
@@ -1711,16 +1241,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Sports Soccer",
-    "evento": "Live: 2026 CONCACAF W Championship",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "19:05",
     "sport": "Tennis",
     "competizione": "Sport Tennis",
@@ -1741,16 +1261,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "19:35",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 - Qualifiche (GP Qatar)",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "19:50",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -1758,16 +1268,6 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "PL The Big Interview 26/27 - Noah Okafor",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-02",
@@ -1798,16 +1298,6 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:25",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Novara - Rzeszow Priamy",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-02",
@@ -1842,16 +1332,6 @@
   {
     "data": "2026-12-02",
     "ora": "20:45",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 (GP Qatar)",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:45",
     "sport": "Pallamano",
     "competizione": "Champions League",
     "evento": "Magdeburg - Dinamo Handbal",
@@ -1871,16 +1351,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "20:45",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Aalborg - Wisla Plock",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "20:48",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -1891,26 +1361,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "20:50",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Como - Cremonese",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:50",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Premier League Stories 2025-26 - - Pedro Porro",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "21:00",
     "sport": "Tennis",
     "competizione": "Sport Tennis",
@@ -1918,16 +1368,6 @@
     "paese": "Italia",
     "canale": "SuperTennis",
     "link": "https://www.supertennis.tv/"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Sporting - Man",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-02",
@@ -1991,13 +1431,13 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "21:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Aalborg - Wisla Plock",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/"
+    "ora": "21:25",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Atletico Madrid Madrid",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/"
   },
   {
     "data": "2026-12-02",
@@ -2041,16 +1481,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "22:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "UEFA Champions League en 60",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "22:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -2068,16 +1498,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 3 PT",
     "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "23:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Estados Unidos vs. El Salvador",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
   },
   {
     "data": "2026-12-02",
@@ -2141,20 +1561,10 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "08:30",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, semifinále",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
@@ -2174,20 +1584,10 @@
     "ora": "10:30",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, semifinále",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "10:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Hokej",
-    "evento": "Hokej - Tipos SHL",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-03",
@@ -2234,7 +1634,7 @@
     "ora": "12:30",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Tenis",
+    "evento": "WTA 250, Chennai, finále",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
@@ -2271,6 +1671,16 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Gündem Futbol",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "14:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -2288,36 +1698,6 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "15:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Canadá vs. Panamá",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "15:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Holstebro - HCB Karvina",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/"
   },
   {
     "data": "2026-12-03",
@@ -2344,20 +1724,10 @@
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Fotbal",
+    "evento": "Tragédie na stadionu Heysel 6",
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "16:20",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Turecko - Grécko Priamy",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport 2",
-    "link": "https://joj.sk/joj-sport"
   },
   {
     "data": "2026-12-03",
@@ -2371,36 +1741,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Lille - Bayern München",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "17:15",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "One Veszprém - Melsungen",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "17:30",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -2408,16 +1748,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 1",
     "link": "https://www.digisport.ro/live/digisport-1"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "17:35",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 - Qualifiche (GP Qatar)",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-03",
@@ -2441,26 +1771,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Basketbol: Eurocup",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "UEFA Champions League en 60",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "18:30",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -2478,36 +1788,6 @@
     "paese": "Italia",
     "canale": "Sportitalia",
     "link": "https://www.sportitalia.it/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Füchse Berlin - PSG",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:45",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 (GP Qatar)",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:45",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Füsche Berlín - PSG",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/"
   },
   {
     "data": "2026-12-03",
@@ -2558,26 +1838,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Bournemouth - Brighton & Hove Albion",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Torreense - Celtic",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-03",
@@ -2661,16 +1921,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Sporting - Barcelona",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "20:45",
     "sport": "Pallavolo",
     "competizione": "SuperLega Maschile",
@@ -2708,16 +1958,6 @@
     "paese": "Italia",
     "canale": "Italia 1",
     "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "20:50",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Juventus - Sassuolo",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-03",
@@ -2781,26 +2021,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "21:45",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Qatar",
-    "evento": "Formula 1 (GP Qatar)",
-    "paese": "Portogallo",
-    "canale": "DAZN 5 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "22:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Club Brugge - Liverpool",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "22:00",
     "sport": "Formula 1",
     "competizione": "Formula 1",
@@ -2808,16 +2028,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
     "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "22:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "UEFA Champions League en 60",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
   },
   {
     "data": "2026-12-03",
@@ -2838,36 +2048,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "23:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "League The Big Interview 26/27 - Ep15",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "23:00",
-    "sport": "Altri Sport",
-    "competizione": "Altri Sport",
-    "evento": "Jamaica vs. Costa Rica",
-    "paese": "USA",
-    "canale": "TUDN USA",
-    "link": "https://www.tudn.com/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "23:30",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "Top Ou Nem Por Isso 2026/27: 2627",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home"
   },
   {
     "data": "2026-12-04",
@@ -2891,23 +2071,13 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "09:25",
-    "sport": "Altri Sport",
-    "competizione": "Šport",
-    "evento": "Trondheim, Nórsko - 10km s intervalovým štartom, ženy",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
+    "ora": "11:20",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Ex - Langlauf",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
   },
   {
     "data": "2026-12-04",
@@ -2931,13 +2101,63 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "12:10",
-    "sport": "Altri Sport",
-    "competizione": "Šport",
-    "evento": "Trondheim, Nórsko - 10km s intervalovým štartom, muži",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
+    "ora": "13:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Darts",
+    "evento": "WDF - Weltmeisterschaft",
+    "paese": "Germania",
+    "canale": "Sport1",
+    "link": "https://www.sport1.de/tv-programm"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:20",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:40",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Weltcup - Saison",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:45",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Weltcup - Saison",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:10",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Weltcup - Kalenders",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
   },
   {
     "data": "2026-12-04",
@@ -2951,26 +2171,6 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "15:40",
-    "sport": "Altri Sport",
-    "competizione": "Šport",
-    "evento": "FIS Skoky na lyžiach: Wisla, Poľsko - ženy, tímové preteky HS134",
-    "paese": "Slovacchia",
-    "canale": "JOJ Šport",
-    "link": "https://joj.sk/joj-sport"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "17:25",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -2981,13 +2181,13 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "ora": "17:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Galatasaray - Rizespor",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-04",
@@ -2998,6 +2198,56 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:00",
+    "sport": "Pallavolo",
+    "competizione": "Pallavolo",
+    "evento": "Παγκύπριο Πρωτάθλημα Βόλεϊ",
+    "paese": "Cipro",
+    "canale": "RIK 2",
+    "link": "https://tv.rik.cy/live-tv/rik-2/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:45",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "Hockey su ghiaccio",
+    "evento": "Langnau - Bern",
+    "paese": "Ungheria",
+    "canale": "Sport 2 HU",
+    "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:15",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "új, HD",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:45",
+    "sport": "Snooker & Darts",
+    "competizione": "Snooker & Darts",
+    "evento": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sporting - Marítimo",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-05",
@@ -3021,16 +2271,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "11:55",
     "sport": "Nuoto",
     "competizione": "Nuoto",
@@ -3038,16 +2278,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-05",
@@ -3068,16 +2298,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-05",
@@ -3118,16 +2338,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-06",
@@ -3181,16 +2391,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -3198,16 +2398,6 @@
     "paese": "DAZN Free Germania",
     "canale": "DAZN Free Germania",
     "link": "https://www.dazn.com/de-DE/home"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
   },
   {
     "data": "2026-12-06",
@@ -3251,26 +2441,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:50",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "KHL",
-    "evento": "KHL",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "15:55",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -3290,13 +2460,13 @@
     "link": "https://www.digisport.ro/live"
   },
   {
-    "data": "2026-12-07",
-    "ora": "17:30",
+    "data": "2026-12-08",
+    "ora": "17:25",
     "sport": "Pallamano",
-    "competizione": "Campionati Asiatici",
-    "evento": "Campionati Asiatici (Donne) Finale 5°-8° posto",
-    "paese": "Kazakistan",
-    "canale": "Qazsport",
-    "link": "https://qazsporttv.kz/ru/live"
+    "competizione": "Pallamano",
+    "evento": "Svizzera - Romania",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport"
   }
 ]
