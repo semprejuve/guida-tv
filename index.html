@@ -370,14 +370,12 @@
           <a href="https://www.antenna.gr/live" target="_blank">ANT1 GR</a>
           <a href="https://tv.rik.cy/live-tv/rik-2/" target="_blank">RIK 2 CY</a>
           <a href="https://www.trtspor.com.tr/canli-yayin-izle/trt-spor" target="_blank">TRT Spor 1-2</a>
-          <a href="https://joj.sk/joj-sport" target="_blank">JOJ Šport</a>
           <a href="https://www.sport1tv.cz/" target="_blank">Sport 1-2 CZ</a>
           <a href="https://www.sport1tv.hu/" target="_blank">Sport 1-2 HU</a>
           <a href="https://rtsplaneta.rs/" target="_blank">RTS 2 RS</a>
         </div>
         <div class="dir-box">
           <h3>🌍 Mondo & FAST</h3>
-          <a href="https://qazsporttv.kz/ru/live" target="_blank">Qazsport KZ</a>
           <a href="https://khabar.kz/ru/online" target="_blank">TV Khabar KZ</a>
           <a href="https://cbcsport.az/canli/" target="_blank">CBC Sport AZ</a>
           <a href="https://itv.az/live" target="_blank">İctimai TV AZ</a>
@@ -385,7 +383,7 @@
           <a href="https://www.tdm.com.mo/zh-hant/live" target="_blank">TDM Sport Macau</a>
           <a href="https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140" target="_blank">Fandango USA</a>
           <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank">CBS Golazo</a>
-          <a href="https://www.tudn.com/" target="_blank">TUDN USA</a>
+          <a href="https://www.telemundodeportes.com/" target="_blank">Telemundo USA</a>
           <a href="https://www.youtube.com/@deportes" target="_blank">Telemundo Ahora</a>
         </div>
         <div class="dir-box">
@@ -429,7 +427,6 @@
       "Nuoto": "🏊",
       "Atletica": "🏃",
       "Ciclismo": "🚴",
-      "Tennistavolo": "🏓",
       "Baseball": "⚾",
       "Golf": "⛳",
       "Snooker & Darts": "🎱",
@@ -445,7 +442,7 @@
       "Italia": "🇮🇹", "Italia YouTube": "🇮🇹▶️", "Germania": "🇩🇪", "Germania YouTube": "🇩🇪▶️",
       "Svizzera": "🇨🇭", "Austria": "🇦🇹", "Belgio": "🇧🇪", "Romania": "🇷🇴",
       "Portogallo": "🇵🇹", "Portogallo YouTube": "🇵🇹▶️", "Spagna YouTube": "🇪🇸▶️",
-      "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷", "Slovacchia": "🇸🇰",
+      "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷",
       "Rep. Ceca": "🇨🇿", "Ungheria": "🇭🇺", "Serbia": "🇷🇸", "Europa": "🇪🇺",
       "Azerbaigian": "🇦🇿", "Armenia": "🇦🇲", "Kazakistan": "🇰🇿", "Macao": "🇲🇴",
       "USA": "🇺🇸", "Brasile YouTube": "🇧🇷▶️", "Giappone ABEMA Free": "🇯🇵📺",
@@ -454,8 +451,8 @@
       "DAZN Free Portogallo": "🇵🇹⚡", "DAZN Free": "⚡"
     };
 
-    const ITALIA_COUNTRIES = ["Italia", "Italia YouTube", "DAZN Free Italia"];
-    const EU_COUNTRIES = ["Svizzera", "Germania", "Austria", "Belgio", "Romania", "Portogallo", "Grecia", "Cipro", "Turchia", "Slovacchia", "Rep. Ceca", "Ungheria", "Serbia", "Europa"];
+    const ITALIA_COUNTRIES = ["Italia", "Italia YouTube"];
+    const EU_COUNTRIES = ["Svizzera", "Germania", "Austria", "Belgio", "Romania", "Portogallo", "Grecia", "Cipro", "Turchia", "Rep. Ceca", "Ungheria", "Serbia", "Europa"];
     const WORLD_COUNTRIES = ["USA", "Kazakistan", "Azerbaigian", "Armenia", "Macao"];
     const YT_COUNTRIES = ["Brasile YouTube", "Portogallo YouTube", "Spagna YouTube", "Germania YouTube", "Italia YouTube"];
     const DAZN_COUNTRIES = ["DAZN Free Italia", "DAZN Free Belgio", "DAZN Free Germania", "DAZN Free Canada", "DAZN Free Spagna", "DAZN Free Portogallo", "DAZN Free Giappone", "Giappone ABEMA Free"];
@@ -527,6 +524,8 @@
       "nizza":"nice","nice":"nice","lilla":"lille","lille":"lille","siviglia":"sevilla","sevilla":"sevilla",
       "sporting lisbona":"sporting","sporting cp":"sporting","sporting":"sporting",
       "stella rossa":"stellarossa","red star":"stellarossa","crvena zvezda":"stellarossa",
+      "cleveland browns":"browns","browns":"browns","las vegas raiders":"raiders","raiders":"raiders",
+      "tampa bay buccaneers":"buccaneers","buccaneers":"buccaneers","carolina panthers":"panthers","panthers":"panthers",
       "granda volley cuneo":"cuneo","honda olivero cuneo":"cuneo","cuneo":"cuneo",
       "savino del bene scandicci":"scandicci","scandicci":"scandicci",
       "prosecco doc imoco conegliano":"conegliano","imoco conegliano":"conegliano","conegliano":"conegliano",
@@ -600,8 +599,8 @@
       const p = ev.paese || "";
       const c = (ev.canale || "").toLowerCase();
       if (p === "Italia") return 1;
-      if (p === "DAZN Free Italia") return 2;
-      if (p === "Italia YouTube") return 3;
+      if (p === "Italia YouTube") return 2;
+      if (p === "DAZN Free Italia") return 3;
       if (p === "Svizzera") return c.startsWith("rsi") ? 4 : 5;
       if (p === "Germania" || p === "Austria") return 6;
       if (EU_COUNTRIES.includes(p)) return 7;
@@ -649,10 +648,11 @@
         else if (/moto\s*2/.test(raw)) cls = "moto2";
         else if (/superbike|wsbk/.test(raw)) cls = "sbk";
         let sess = "event";
-        if (/qualif|\bqp\b|\bq[12]\b/.test(raw)) sess = "quali";
+        if (/test/.test(raw)) sess = "test";
+        else if (/qualif|\bqp\b|\bq[123]\b/.test(raw)) sess = "quali";
         else if (/sprint/.test(raw)) sess = "sprint";
         else if (/\bgara\b|\brace\b|\bgare\b|\brennen\b/.test(raw)) sess = "gara";
-        else if (/libere|practice|fp[123]/.test(raw)) sess = "libere";
+        else if (/libere|practice|fp[1234]/.test(raw)) sess = "libere";
         return { isMotor: true, cls, sess };
       }
 
@@ -676,7 +676,7 @@
       }
 
       const parts = clean.split(sepRe);
-      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g)\b/i;
+      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|test|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g)\b/i;
       if (parts.length >= 2) {
         const sideA = (parts.length >= 3 ? parts[parts.length - 2] : parts[0]).trim();
         const sideB = (parts.length >= 3 ? parts[parts.length - 1] : parts[1]).trim();
@@ -786,7 +786,7 @@
       };
 
       addOpt(countrySelect, "Tutti", "🌍 Tutte le nazioni e piattaforme");
-      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
+      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT)");
       if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee");
       if (validMacros.includes("ALL_YT")) addOpt(countrySelect, "ALL_YT", "▶️ Tutti i canali YouTube");
       if (validMacros.includes("ALL_DAZN")) addOpt(countrySelect, "ALL_DAZN", "⚡ Tutti i DAZN Free");
