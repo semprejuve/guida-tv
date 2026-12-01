@@ -252,16 +252,6 @@
   {
     "data": "2026-12-01",
     "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Petrolul - Sepsi",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
-  },
-  {
-    "data": "2026-12-01",
-    "ora": "16:00",
     "sport": "Altri Sport",
     "competizione": "Altri Sport",
     "evento": "Petrolul - ACS Sepsi OSK Sf",
@@ -428,6 +418,16 @@
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home"
+  },
+  {
+    "data": "2026-12-01",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Poli Timișoara - Corvinul",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-01",
