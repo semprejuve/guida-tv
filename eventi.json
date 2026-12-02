@@ -21,6 +21,26 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "12:00",
+    "sport": "Nuoto",
+    "competizione": "Mondiali • Semifinale",
+    "evento": "Nuoto, Mondiali in vasca corta: semifinali e finali",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "12:00",
+    "sport": "Nuoto",
+    "competizione": "Mondiali • Semifinale",
+    "evento": "Nuoto, Mondiali in vasca corta: semifinali e finali",
+    "paese": "Italia",
+    "canale": "RaiPlay",
+    "link": "https://www.raiplay.it/dirette"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Kochdokureihe",
@@ -162,6 +182,26 @@
   {
     "data": "2026-12-02",
     "ora": "20:30",
+    "sport": "Pallavolo",
+    "competizione": "SuperLega Maschile",
+    "evento": "Cisterna - Civitanova",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "competizione": "SuperLega Maschile",
+    "evento": "Cisterna - Civitanova",
+    "paese": "Italia",
+    "canale": "RaiPlay",
+    "link": "https://www.raiplay.it/dirette"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "City - Leeds United",
@@ -201,16 +241,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "20:48",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Como - Cremonese",
-    "paese": "Italia",
-    "canale": "Italia 1",
-    "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa Italia",
@@ -218,6 +248,16 @@
     "paese": "Brasile YouTube",
     "canale": "SportyNet (YouTube)",
     "link": "https://www.youtube.com/@SportyNetBrasil"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Como - Cremonese",
+    "paese": "Italia",
+    "canale": "Italia 1",
+    "link": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1"
   },
   {
     "data": "2026-12-02",
