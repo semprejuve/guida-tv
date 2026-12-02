@@ -366,7 +366,8 @@ def scarica_raiplay_sport():
                     sport = classifica_sport(tit, f"{tit} {desc}", True, paese="Italia")
                     if sport and sport != "Match Sconosciuto":
                         comp, ev_clean = arricchisci_epg(tit, "", desc, "", sport, "Italia")
-                        risultati.append({"data": NOW.strftime("%Y-%m-%d"), "ora": NOW.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Italia", "canale": ch_name, "link": f"https://www.raiplay.it/dirette/{re.sub(r'\s+', '', ch_name.lower())}", "_live": True, "_raw": f"{tit} {desc}"})
+                        slug_rp = re.sub(r"\s+", "", ch_name.lower())
+                        risultati.append({"data": NOW.strftime("%Y-%m-%d"), "ora": NOW.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Italia", "canale": ch_name, "link": f"https://www.raiplay.it/dirette/{slug_rp}", "_live": True, "_raw": f"{tit} {desc}"})
     except Exception:
         pass
 
@@ -1149,7 +1150,6 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             if pair and rescued_ev:
                 ev["evento"] = rescued_ev
 
-        # Risolvi "Match Sconosciuto" tramite calendari reali (es. Prima Sport senza "Fotbal" nel titolo)
         if sport == "Match Sconosciuto":
             if pair and pair in by_pair:
                 fx0 = by_pair[pair][0]
@@ -1169,7 +1169,6 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             else:
                 continue
 
-        # Se non ci sono ancora due sfidanti, prova a cercarli nel calendario reale della competizione a quell'ora (es. ZDF Coppa di Germania, Golazo, Premier - Man)
         if not pair and (sport, comp_base) in by_comp:
             cand_fx = [fx for fx in by_comp[(sport, comp_base)] if -45 <= (dt - fx["dt"]).total_seconds() / 60 <= 45]
             if not cand_fx:
@@ -1189,7 +1188,6 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             elif cand_fx:
                 ev["evento"] = " / ".join(f"{x['t1']} - {x['t2']}" for x in cand_fx[:2])
 
-        # Controllo anti-repliche su calendari reali + blocco vecchie repliche tra club top (es. Celta Vigo - Villarreal)
         if pair and pair in by_pair:
             fx_list = [fx for fx in by_pair[pair] if not fx["sport"] or fx["sport"] == sport]
             if fx_list:
@@ -1203,7 +1201,6 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             if not any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 45 for fx in by_comp[(sport, comp_base)]):
                 continue
 
-        # Regola 23:00 - 11:30 calcio europeo
         if sport == "Calcio" and (dt.hour >= 23 or dt.hour < 11 or (dt.hour == 11 and dt.minute < 30)):
             has_real_now = pair and pair in by_pair and any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 35 for fx in by_pair[pair])
             if not has_real_now and not re.search(OUTSIDE_EU_FOOTBALL_RE, f"{comp} {ev.get('evento', '')} {paese}".lower()):
