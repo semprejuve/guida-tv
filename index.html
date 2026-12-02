@@ -430,9 +430,15 @@
       "Baseball": "⚾",
       "Golf": "⛳",
       "Snooker & Darts": "🎱",
+      "Badminton": "🏸",
+      "Ginnastica": "🤸",
+      "Scherma": "🤺",
+      "Triathlon": "🏊",
+      "Vela": "⛵",
+      "Canottaggio": "🚣",
+      "Hyrox": "🏋️",
       "Football Americano": "🏈",
       "College Football": "🎓",
-      "Altri Sport": "🏅",
       "Programmi & Magazine": "📺"
     };
 
@@ -490,15 +496,16 @@
       "ajax amsterdam":"ajax","ajax":"ajax","thoune":"thun","thun":"thun",
       "bayern monaco":"bayern","bayern munchen":"bayern","bayern munich":"bayern","bayern":"bayern","bavariya":"bayern",
       "barcellona":"barcelona","barcelona":"barcelona","barca":"barcelona","barselona":"barcelona",
-      "real madrid":"realmadrid","atletico madrid":"atleticomadrid","atletico de madrid":"atleticomadrid","atletiko":"atleticomadrid",
+      "real madrid":"realmadrid","atletico madrid":"atleticomadrid","atletico de madrid":"atleticomadrid","at madrid":"atleticomadrid","atletiko":"atleticomadrid",
       "athletic bilbao":"athletic","athletic club":"athletic","bilbao":"athletic",
+      "villareal":"villarreal","villarreal":"villarreal","celta vigo":"celtavigo",
+      "betis siviglia":"realbetis","real betis":"realbetis",
       "deportivo coruna":"deportivo","deportivo la coruna":"deportivo","deportivo":"deportivo",
       "inter":"inter","internazionale":"inter","inter milan":"inter","inter milano":"inter","internazionale milano":"inter",
       "milan":"milan","ac milan":"milan","mailand":"milan",
       "juventus":"juventus","yuventus":"juventus",
       "genoa":"genoa","genua":"genoa","dzhenoa":"genoa",
-      "torino":"torino","turin":"torino",
-      "napoli":"napoli","neapel":"napoli",
+      "torino":"torino","turin":"torino","napoli":"napoli","neapel":"napoli",
       "roma":"roma","rom":"roma","atalanta":"atalanta","bologna":"bologna",
       "hellas verona":"verona","verona":"verona","parma calcio 1913":"parma","parma calcio":"parma","parma":"parma",
       "fiorentina":"fiorentina","florenz":"fiorentina","venezia":"venezia","venedig":"venezia",
@@ -507,7 +514,7 @@
       "manchester united":"manunited","man united":"manunited","man utd":"manunited","manchester yunayted":"manunited",
       "liverpool":"liverpool","liverpul":"liverpool","chelsea":"chelsea","chelsi":"chelsea",
       "tottenham":"tottenham","tottenham hotspur":"tottenham","totenhem":"tottenham","arsenal":"arsenal","brentford":"brentford",
-      "wolverhampton wanderers":"wolves","wolves":"wolves","nottingham forest":"nottingham",
+      "wolverhampton wanderers":"wolves","wolverhampton":"wolves","wolves":"wolves","nottingham forest":"nottingham",
       "borussia dortmund":"dortmund","dortmund":"dortmund","bvb":"dortmund",
       "borussia monchengladbach":"gladbach","borussia m gladbach":"gladbach","monchengladbach":"gladbach","m gladbach":"gladbach","gladbach":"gladbach",
       "werder brema":"werderbremen","werder bremen":"werderbremen",
@@ -524,6 +531,7 @@
       "nizza":"nice","nice":"nice","lilla":"lille","lille":"lille","siviglia":"sevilla","sevilla":"sevilla",
       "sporting lisbona":"sporting","sporting cp":"sporting","sporting":"sporting",
       "stella rossa":"stellarossa","red star":"stellarossa","crvena zvezda":"stellarossa",
+      "slavia praga":"slaviapraga","slavia praha":"slaviapraga","sparta praga":"spartapraga","sparta praha":"spartapraga",
       "cleveland browns":"browns","browns":"browns","las vegas raiders":"raiders","raiders":"raiders",
       "tampa bay buccaneers":"buccaneers","buccaneers":"buccaneers","carolina panthers":"panthers","panthers":"panthers",
       "granda volley cuneo":"cuneo","honda olivero cuneo":"cuneo","cuneo":"cuneo",
@@ -657,6 +665,7 @@
       }
 
       let clean = String(ev.evento || "").replace(/\([^)]*\)\s*$/, "").trim();
+      if (clean.includes(" / ")) return { isMatch: false, full: normalizeTeam(clean) };
       const prefixRe = /^(?:diretta|live|repliche?|replica|sport|calcio|pallavolo|pallanuoto|volley|pallacanestro|basket|basketball|baloncesto|tennis|sci alpino|ski alpin|snowboard|formula 1|f1|motogp|football americano|nfl|fussball|fußball|football|futebol|futbol|fútbol)\s*[:\-–—]\s*/i;
       while (prefixRe.test(clean)) clean = clean.replace(prefixRe, "").trim();
 
