@@ -111,16 +111,6 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "17:40",
-    "sport": "Calcio",
-    "competizione": "DFB-Pokal",
-    "evento": "DFB - Pokal",
-    "paese": "Germania",
-    "canale": "ZDF",
-    "link": "https://www.zdf.de/live-tv"
-  },
-  {
-    "data": "2026-12-02",
     "ora": "17:45",
     "sport": "Calcio",
     "competizione": "DFB-Pokal",
@@ -213,28 +203,8 @@
     "data": "2026-12-02",
     "ora": "19:00",
     "sport": "Calcio",
-    "competizione": "Copa da Liga do Peru",
-    "evento": "Sporting Cristal x Atlético Alianza",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:00",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad x Real Madrid",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "19:00",
-    "sport": "Altri Sport",
-    "competizione": "Repescagem da Copa do Mundo Feminina 2027",
-    "evento": "Corinthians x Red Bull Bragantino",
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV"
@@ -332,32 +302,12 @@
   {
     "data": "2026-12-02",
     "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Futebol",
-    "evento": "França x Turquia",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:45",
     "sport": "Pallamano",
     "competizione": "Champions League",
     "evento": "Magdeburg - Dinamo Handbal",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "DFB-Pokal",
-    "evento": "Eintracht Francoforte - Borussia Dortmund",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live"
   },
   {
     "data": "2026-12-02",
@@ -375,16 +325,6 @@
     "sport": "Calcio",
     "competizione": "Coppa Italia",
     "evento": "Como x Cremonese",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil"
-  },
-  {
-    "data": "2026-12-02",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Copa da Itália",
-    "evento": "Inter de Milão x Genoa",
     "paese": "Brasile YouTube",
     "canale": "SportyNet (YouTube)",
     "link": "https://www.youtube.com/@SportyNetBrasil"
@@ -501,6 +441,16 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Futebol argentino – Copa Argentina",
+    "evento": "Boca Juniors x Platense",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -518,16 +468,6 @@
     "paese": "Brasile YouTube",
     "canale": "GE TV (YouTube)",
     "link": "https://www.youtube.com/@getv"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "02:40",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Sul-Americana",
-    "evento": "Paisas x Brasília",
-    "paese": "Brasile YouTube",
-    "canale": "FIBA e Basquete TV (YouTube)",
-    "link": "https://www.youtube.com/results?search_query=FIBA+e+Basquete+TV"
   },
   {
     "data": "2026-12-03",
@@ -1254,7 +1194,7 @@
     "ora": "14:10",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
-    "evento": "Weltcup - Kalenders",
+    "evento": "DSV - Starter Justus Strelow de",
     "paese": "Germania",
     "canale": "ZDF",
     "link": "https://www.zdf.de/live-tv"
@@ -1288,6 +1228,16 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "15:45",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Weltcup - Podest",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
   },
   {
     "data": "2026-12-04",
@@ -1491,6 +1441,26 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "10:50",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Sölden",
+    "evento": "Slalom Gigante Uomini & Donne - Sölden",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "11:10",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Big Air Uomini & Donne",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "11:55",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -1501,6 +1471,36 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "12:05",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Weltcup - Kalenders",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Skisprung - Nation",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:25",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Nitro",
+    "link": "https://www.rtl.de/"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "14:55",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -1508,6 +1508,16 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Nacional - Benfica",
+    "paese": "Ungheria",
+    "canale": "Sport 2 HU",
+    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-05",
@@ -1538,6 +1548,16 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Santa Clara - Porto",
+    "paese": "Ungheria",
+    "canale": "Sport 2 HU",
+    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-05",
@@ -1645,6 +1665,16 @@
     "sport": "Pallamano",
     "competizione": "Europei",
     "evento": "Svizzera - Romania",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Borussia Dortmund - Inter",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
