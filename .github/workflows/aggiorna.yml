@@ -5,8 +5,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: '0 5 * * *'   # Ogni giorno alle ~06:00 ora italiana
-    - cron: '0 13 * * *'  # Ogni giorno alle ~14:00 ora italiana
+    - cron: '0 11 * * *'  # Ogni giorno alle ~12:00 ora italiana
+    - cron: '0 16 * * *'  # Ogni giorno alle ~17:00 ora italiana (dopo i forum pomeridiani)
   workflow_dispatch:
 
 permissions:
