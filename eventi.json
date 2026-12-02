@@ -1,6 +1,76 @@
 [
   {
     "data": "2026-12-02",
+    "ora": "00:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Calgary Flames / New York Islanders - Florida Panthers",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Florida - NY Islanders",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "Sports Basketball",
+    "evento": "SEC/ACC Men's Challenge - Food City Center",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "Esporte Basquete",
+    "evento": "North Carolina - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Cleveland Cavaliers - Indiana Pacers / Philadelphia 76ers - Memphis Grizzlies",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Calgary Flames / New York Islanders - Florida Panthers",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Calgary Flames / New York Islanders - Florida Panthers",
+    "paese": "USA",
+    "canale": "truTV",
+    "link": "https://www.trutv.com/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "02:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -11,6 +81,186 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New Jersey Devils - San Jose Sharks / Boston Bruins - Colorado Avalanche",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 5",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Buffalo - Edmonton",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Boston Bruins - Colorado Avalanche",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Boston Bruins - Colorado Avalanche",
+    "paese": "USA",
+    "canale": "truTV",
+    "link": "https://www.trutv.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "02:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Chicago Bulls - New York Knicks / Houston Rockets - Toronto Raptors",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "03:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Copper Mountain",
+    "evento": "Slalom Uomini - Copper Mountain",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 4",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "Esporte Basquete",
+    "evento": "Florida - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "03:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Copper Mountain",
+    "evento": "Slalom Uomini - Copper Mountain",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 4",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "Sports Basketball",
+    "evento": "SEC/ACC Men's Challenge - Tower Hill Arena",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Dallas Stars / Anaheim Ducks - Minnesota Wild",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Portland Trail Blazers - Minnesota Timberwolves",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Playoff",
+    "evento": "Minnesota Timberwolves - Portland Trail Blazers",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Playoff",
+    "evento": "Minnesota Timberwolves - Portland Trail Blazers",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "08:30",
+    "sport": "Snooker & Darts",
+    "competizione": "Snooker",
+    "evento": "Snooker - Weltmeisterschaft",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "09:00",
+    "sport": "MotoGP",
+    "competizione": "MotoGP • GP Valencia",
+    "evento": "MotoGP (GP Valencia)",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 2",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "10:10",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Brasile",
+    "evento": "Formula 1 (GP Brasile)",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "11:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Der ÖSV - Star",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "11:40",
+    "sport": "Nuoto",
+    "competizione": "Esporte Natação",
+    "evento": "Mundial de Piscina Curta - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "SporTV 2",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "11:55",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -18,6 +268,16 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "12:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-02",
@@ -41,6 +301,16 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "12:10",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Kochdokureihe",
@@ -48,6 +318,166 @@
     "paese": "Germania",
     "canale": "DF1",
     "link": "https://df1.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Bayern de Munique - Hertha Berlino",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "13:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "memorable European Nights - Celtic Park",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 3",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "14:10",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "14:50",
+    "sport": "Nuoto",
+    "competizione": "Séries Documentário",
+    "evento": "Fernando Scheffer - Natação",
+    "paese": "Brasile",
+    "canale": "SporTV 2",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "15:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "15:30",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Fußball",
+    "evento": "Kocaelispor - Serikspor",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "16:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "16:10",
+    "sport": "Atletica",
+    "competizione": "Esporte Atletismo • 15ª Giornata",
+    "evento": "Dia 2 - Bruxelas, Bélgica",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "16:15",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • Finale",
+    "evento": "Weltcup - Kalenders",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "Mittwochs - Konferenz",
+    "paese": "Germania",
+    "canale": "Sky Sport 1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "Sky Sport 2 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "Sky Sport 3 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "DFB - Pokal",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-02",
@@ -71,6 +501,16 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "17:50",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Lipsia - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "17:55",
     "sport": "Calcio",
     "competizione": "Coppa di Germania",
@@ -88,6 +528,86 @@
     "paese": "Austria",
     "canale": "ServusTV",
     "link": "https://www.servustv.com/sport/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "Bayer Leverkusen - Lipsia / Kaiserslautern - Friburgo",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "Bayer Leverkusen - Lipsia / Kaiserslautern - Friburgo",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 2 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • Finale",
+    "evento": "Weltcup - Kalenders",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:00",
+    "sport": "Rugby",
+    "competizione": "Rugby",
+    "evento": "Our Future - Rugby",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 4",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:25",
+    "sport": "Atletica",
+    "competizione": "Esporte Atletismo • 15ª Giornata",
+    "evento": "Dia 1 - Bruxelas, Bélgica",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:25",
+    "sport": "Calcio",
+    "competizione": "Fußball",
+    "evento": "Amed SK - Karsiyaka SK",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-02",
@@ -118,6 +638,26 @@
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Sociedad - Real Madrid",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "18:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga • 23ª Giornata",
+    "evento": "Real Sociedad - Real Madrid",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/"
   },
   {
     "data": "2026-12-02",
@@ -171,6 +711,36 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "20:20",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Sunderland - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Borussia Dortmund - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "MG - Vasco",
+    "paese": "Brasile",
+    "canale": "SporTV",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -221,6 +791,16 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "20:40",
+    "sport": "Calcio",
+    "competizione": "Premier League • 16ª Giornata",
+    "evento": "FC Dundee - Celtic Glasgow",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Coppa di Germania • Ottavi di finale",
@@ -232,12 +812,32 @@
   {
     "data": "2026-12-02",
     "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "Eintracht Francoforte - Borussia Dortmund / VfL Bochum - Augusta",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 2 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:45",
     "sport": "Pallamano",
     "competizione": "Champions League Maschile",
     "evento": "Magdeburg - Dinamo Handbal",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Como - Cremonese",
+    "paese": "Germania",
+    "canale": "DAZN 2 DE",
+    "link": "https://www.dazn.com/de-DE/home"
   },
   {
     "data": "2026-12-02",
@@ -278,6 +878,36 @@
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga • 23ª Giornata",
+    "evento": "Barcellona - Atlético Madrid",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "21:05",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Manchester Utd - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "21:05",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Arsenal - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/"
   },
   {
     "data": "2026-12-02",
@@ -331,6 +961,16 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "21:25",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Atlético Madrid",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "21:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -371,6 +1011,26 @@
   },
   {
     "data": "2026-12-02",
+    "ora": "22:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1 - Gara",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "22:45",
+    "sport": "Basket & NBA",
+    "competizione": "Esporte Basquete",
+    "evento": "Arkansas - North Carolina",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-02",
     "ora": "23:45",
     "sport": "Hockey su ghiaccio",
     "competizione": "Champions Hockey League • Quarti di finale",
@@ -393,11 +1053,61 @@
     "data": "2026-12-03",
     "ora": "01:00",
     "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Philadelphia 76ers - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Philadelphia 76ers - Denver Nuggets",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Tampa Bay Lightning",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Tampa Bay Lightning",
+    "paese": "USA",
+    "canale": "truTV",
+    "link": "https://www.trutv.com/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
     "competizione": "NBA • Regular Season",
     "evento": "Philadelphia 76ers - Denver Nuggets",
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:15",
+    "sport": "Basket & NBA",
+    "competizione": "Sports Basketball",
+    "evento": "SEC/ACC Men's Challenge - John Paul Jones Arena",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/"
   },
   {
     "data": "2026-12-03",
@@ -421,6 +1131,86 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Detroit Pistons - Memphis Grizzlies / Philadelphia 76ers - Denver Nuggets",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Tampa Bay Lightning / St. Louis Blues - Pittsburgh Penguins",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 4",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Boston Celtics - Charlotte Hornets",
+    "paese": "Germania",
+    "canale": "Sky Sport 1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL • Playoff",
+    "evento": "Tampa Bay Lightning - Montréal Canadiens",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Playoff",
+    "evento": "Charlotte Hornets - Boston Celtics",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Tampa Bay - Montreal",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Tampa Bay Lightning",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Tampa Bay Lightning",
+    "paese": "USA",
+    "canale": "truTV",
+    "link": "https://www.trutv.com/"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "03:00",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -428,6 +1218,46 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg - Utah",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Phoenix Suns - Sacramento Kings",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "04:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "LA Clippers - Minnesota Timberwolves",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "09:15",
+    "sport": "Atletica",
+    "competizione": "Esporte Atletismo • 14ª Giornata",
+    "evento": "Diamond League - 14ª Etapa - Zurique, Suiça",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
   },
   {
     "data": "2026-12-03",
@@ -451,6 +1281,36 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "12:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali • Finale",
+    "evento": "Mondiali - Trofeo Pirelli",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "12:00",
+    "sport": "Calcio",
+    "competizione": "MotoGP • Finale",
+    "evento": "Rennen - GP Valencia",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "14:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "14:30",
     "sport": "Snowboard",
     "competizione": "Coppa del Mondo • Snow Ruyi (Cina)",
@@ -458,6 +1318,26 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "14:45",
+    "sport": "Nuoto",
+    "competizione": "Séries Documentário",
+    "evento": "Luiz Altermir - Natação",
+    "paese": "Brasile",
+    "canale": "SporTV 2",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Fußball",
+    "evento": "Ankaraguecue - Gençlerbirligi",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
   },
   {
     "data": "2026-12-03",
@@ -471,6 +1351,26 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "16:15",
+    "sport": "Atletica",
+    "competizione": "Esporte Atletismo • 13ª Giornata",
+    "evento": "Diamond League - 13ª Etapa - Silésia, Polônia",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "17:15",
     "sport": "Pallamano",
     "competizione": "Champions League Maschile • Fase a gironi",
@@ -478,6 +1378,16 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:55",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Siviglia - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
   },
   {
     "data": "2026-12-03",
@@ -501,13 +1411,23 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "18:30",
+    "ora": "18:20",
+    "sport": "Atletica",
+    "competizione": "Esporte Atletismo • 14ª Giornata",
+    "evento": "Diamond League - 14ª Etapa - Zurique, Suiça",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "18:25",
     "sport": "Calcio",
-    "competizione": "Saudi Pro League",
-    "evento": "Al Hilal - Diriyah Club",
-    "paese": "Italia",
-    "canale": "Sportitalia",
-    "link": "https://www.sportitalia.it/"
+    "competizione": "Coppa di Turchia",
+    "evento": "Goeztepe - Erciyes 38",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
   },
   {
     "data": "2026-12-03",
@@ -571,6 +1491,16 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "19:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "19:30",
     "sport": "Altri Sport",
     "competizione": "Hyrox London",
@@ -578,6 +1508,26 @@
     "paese": "DAZN Free Spagna",
     "canale": "DAZN App Gratis (ES)",
     "link": "https://www.dazn.com/es-ES/home"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:15",
+    "sport": "MotoGP",
+    "competizione": "MotoGP • GP Valencia",
+    "evento": "MotoGP (GP Valencia)",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-03",
@@ -623,6 +1573,46 @@
     "data": "2026-12-03",
     "ora": "20:50",
     "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Fulham - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 13ª Giornata",
+    "evento": "Tottenham - FC Fulham",
+    "paese": "Germania",
+    "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 13ª Giornata",
+    "evento": "Tottenham - FC Fulham",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "competizione": "Fußball",
+    "evento": "KNVB - Beker",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:50",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Tottenham - Fulham (Direto)",
     "paese": "Portogallo",
@@ -638,6 +1628,36 @@
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Valencia - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Juventus - Sassuolo",
+    "paese": "Germania",
+    "canale": "DAZN 1 DE",
+    "link": "https://www.dazn.com/de-DE/home"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Juventus - Sassuolo",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
   },
   {
     "data": "2026-12-03",
@@ -720,6 +1740,96 @@
     "link": "https://www.raiplay.it/dirette/raisport"
   },
   {
+    "data": "2026-12-03",
+    "ora": "23:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Colorado Avalanche - Detroit Red Wings",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Colorado Avalanche - Detroit Red Wings",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Colorado - Detroit",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Miami Heat - Washington Wizards / Chicago Bulls - Cleveland Cavaliers",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Miami Heat - Washington Wizards / Chicago Bulls - Cleveland Cavaliers",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Philadelphia Flyers - New York Islanders / Nashville Predators - Chicago Blackhawks",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 4",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Chicago Bulls - Cleveland Cavaliers",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Los Angeles Rams - Kansas City Chiefs",
+    "paese": "USA",
+    "canale": "NFL Network",
+    "link": "https://www.nfl.com/network/"
+  },
+  {
     "data": "2026-12-04",
     "ora": "02:10",
     "sport": "Football Americano",
@@ -733,11 +1843,31 @@
     "data": "2026-12-04",
     "ora": "02:10",
     "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "NFL: Kansas City Chiefs - Los Angeles Rams",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:10",
+    "sport": "Football Americano",
     "competizione": "NFL",
     "evento": "NFL: Rams - Chiefs (Direto)",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Los Angeles Rams - Kansas City Chiefs",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 2 FR",
+    "link": "https://www.beinsports.com/fr-fr"
   },
   {
     "data": "2026-12-04",
@@ -751,6 +1881,76 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Dallas Stars / Vegas Golden Knights - Utah Mammoth",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah - Vegas",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "04:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Dallas Stars / Vegas Golden Knights - Utah Mammoth",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "04:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Portland Trail Blazers - Utah Jazz",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "09:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "09:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "09:20",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Las Vegas",
+    "evento": "Formula 1 (GP Las Vegas)",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "10:00",
     "sport": "Pallamano",
     "competizione": "Champions League Maschile • Fase a gironi",
@@ -758,6 +1958,26 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "10:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "10:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-04",
@@ -811,6 +2031,56 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Our Future - Football",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 1",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Newcastle - Manchester Utd",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Las Vegas",
+    "evento": "Formula 1 (GP Las Vegas)",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "13:00",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -831,13 +2101,43 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "13:55",
+    "ora": "13:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "13:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:00",
     "sport": "Calcio",
-    "competizione": "Saudi Pro League",
-    "evento": "Al - Ittihad",
-    "paese": "Italia",
-    "canale": "Sportitalia",
-    "link": "https://www.sportitalia.it/"
+    "competizione": "Esporte Futebol",
+    "evento": "Boca Juniors - Gimnasia y Esgrima",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Snooker & Darts • Quarti di finale",
+    "evento": "Coverage from the Quarti di finale on the seventh day of the tournament",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 3",
+    "link": "https://www.tntsports.co.uk/"
   },
   {
     "data": "2026-12-04",
@@ -881,6 +2181,36 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "15:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Esporte Diversos",
+    "evento": "Campeonato Saudita de Futebol - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "SporTV 2",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "16:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Las Vegas",
+    "evento": "Formula 1 (GP Las Vegas)",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "17:25",
     "sport": "Pallamano",
     "competizione": "Europei Femminile",
@@ -891,6 +2221,16 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "17:30",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "17:45",
     "sport": "Calcio",
     "competizione": "Calcio • 14ª Giornata",
@@ -898,6 +2238,36 @@
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:55",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Rizespor - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Schüco - Arena in Bielefeld",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 3",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-04",
@@ -921,13 +2291,93 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "19:30",
+    "ora": "19:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Saudi Pro League",
-    "evento": "Al Nassr - Al Qadsiah",
-    "paese": "Italia",
-    "canale": "Sportitalia",
-    "link": "https://www.sportitalia.it/"
+    "competizione": "FA Cup",
+    "evento": "Wimborne Town - Bradford City",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 1",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Snooker & Darts • Quarti di finale",
+    "evento": "Further coverage from the Quarti di finale on the seventh day of the tournament",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 3",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:15",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
+    "paese": "Brasile",
+    "canale": "SporTV",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:15",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 3 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:25",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "SC Paderborn 07, Flutlicht - Freitag, 12",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-04",
@@ -943,11 +2393,41 @@
     "data": "2026-12-04",
     "ora": "20:30",
     "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Tolosa - PSG",
+    "paese": "Germania",
+    "canale": "DAZN 2 DE",
+    "link": "https://www.dazn.com/de-DE/home"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Series Soccer • 12ª Giornata",
+    "evento": "FCB - SCP",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 3",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
     "paese": "Romania",
     "canale": "Digi Sport 2",
     "link": "https://www.digisport.ro/live/digisport-2"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:35",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Roma - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/"
   },
   {
     "data": "2026-12-04",
@@ -971,6 +2451,36 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "West Ham - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga • 15ª Giornata",
+    "evento": "Alavés - Espanyol",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "21:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Liga Portugal • 13ª Giornata",
@@ -981,6 +2491,26 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "21:10",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Maritimo - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 4 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "21:10",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal • 13ª Giornata",
+    "evento": "Sporting Lissabon - Maritimo Funchal",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "21:15",
     "sport": "Calcio",
     "competizione": "Liga Portugal • 13ª Giornata",
@@ -988,6 +2518,56 @@
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "21:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "23:00",
+    "sport": "Rugby",
+    "competizione": "Mondiali",
+    "evento": "Lewis Moody - MND",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 2",
+    "link": "https://www.tntsports.co.uk/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "00:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Atlanta Hawks - Philadelphia 76ers",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 3 FR",
+    "link": "https://www.beinsports.com/fr-fr"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Atlanta Hawks - Philadelphia 76ers",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "02:07",
+    "sport": "Football Americano",
+    "competizione": "Esporte Futebol Americano",
+    "evento": "Big 12 Championship Game - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
   },
   {
     "data": "2026-12-05",
@@ -1001,6 +2581,46 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "03:07",
+    "sport": "Football Americano",
+    "competizione": "Esporte Futebol Americano",
+    "evento": "Big 12 Championship Game - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "ESPN 3 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Dallas Mavericks - San Antonio Spurs",
+    "paese": "USA",
+    "canale": "NBA TV",
+    "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Anaheim Ducks",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Anaheim Ducks",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "05:30",
     "sport": "Altri Sport",
     "competizione": "Baseball",
@@ -1008,6 +2628,36 @@
     "paese": "Giappone ABEMA Free",
     "canale": "ABEMA Free (JP)",
     "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "08:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "09:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Qatar",
+    "evento": "Formula 1 - Gara (GP Qatar)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "10:00",
+    "sport": "MotoGP",
+    "competizione": "MotoGP • GP Valencia",
+    "evento": "MotoGP - Qualifiche (GP Valencia)",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-05",
@@ -1021,6 +2671,26 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "11:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "11:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Prove Libere (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "11:55",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -1031,13 +2701,43 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "12:05",
+    "ora": "12:30",
     "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Finale",
-    "evento": "Weltcup - Kalenders",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
     "paese": "Germania",
-    "canale": "ZDF",
-    "link": "https://www.zdf.de/live-tv"
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Morlock - Stadion in Nürnberg, Deutschland",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 3",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Walter - Stadion in Kaiserslautern, Deutschland",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 4",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:20",
+    "sport": "Calcio",
+    "competizione": "Premier League • Ottavi di finale",
+    "evento": "FC Chelsea - FC Liverpool",
+    "paese": "Germania",
+    "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-05",
@@ -1051,6 +2751,26 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "14:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:30",
+    "sport": "Tennis",
+    "competizione": "Tennis • Finale",
+    "evento": "Auger - Aliassime",
+    "paese": "Germania",
+    "canale": "Sky Sport Tennis DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "14:55",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -1058,6 +2778,116 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "B04 - BMG",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "1. FC Union Berlino - Hamburg SV / Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 2",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "RBL - M05",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 3",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "FCA - KOE",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 4",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "FCU - HSV",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 5",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:15",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:15",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Park Stadion in Freiburg, Baden - Württemberg, Deutschland",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 2",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:15",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "Bournemouth - Hull City",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-05",
@@ -1078,6 +2908,66 @@
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:25",
+    "sport": "Calcio",
+    "competizione": "Eredivisie • 15ª Giornata",
+    "evento": "Willem II Tilburg - Feyenoord",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:45",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "SGE - SVW",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 3",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:45",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-05",
@@ -1111,6 +3001,76 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Boston Bruins",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal • 12ª Giornata",
+    "evento": "Porto - Sporting Lissabon",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Eredivisie • 15ª Giornata",
+    "evento": "AZ Alkmaar - PSV",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Heiden - Arena in Hannover, Deutschland",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 2",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:25",
+    "sport": "Calcio",
+    "competizione": "Sports Soccer",
+    "evento": "Heiden - Arena in Hannover, Deutschland",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "FC Brentford - Manchester City",
+    "paese": "Germania",
+    "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Ligue 1",
@@ -1118,6 +3078,36 @@
     "paese": "DAZN Free Germania",
     "canale": "DAZN Free Germania",
     "link": "https://www.dazn.com/de-DE/home"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "23:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-06",
