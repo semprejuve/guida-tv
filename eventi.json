@@ -563,6 +563,17 @@
   {
     "data": "2026-12-03",
     "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Tcheco",
+    "evento": "Slavia Praga x Hradec Králové",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "14:00",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Qatar",
     "evento": "Formula 1 - Gara (GP Qatar)",
@@ -584,6 +595,17 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "14:45",
+    "sport": "Calcio",
+    "competizione": "Campeonato Grego",
+    "evento": "Panetolikos x Olympiacos",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "16:15",
     "sport": "Atletica",
     "competizione": "Esporte Atletismo • 13ª Giornata",
@@ -592,6 +614,17 @@
     "canale": "SporTV 3",
     "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "competizione": "Euroliga de Basquete",
+    "evento": "Hapoel Tel Aviv x Virtus Bologna",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-03",
@@ -613,6 +646,17 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Football Americano",
+    "competizione": "NFL RedZone",
+    "evento": "Semana 6",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
   {
@@ -750,12 +794,45 @@
   {
     "data": "2026-12-03",
     "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Taça de Portugal",
+    "evento": "Belenenses x Arouca",
+    "paese": "Brasile YouTube",
+    "canale": "N Sports (YouTube)",
+    "link": "https://www.youtube.com/@NSports",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:30",
     "sport": "Altri Sport",
     "competizione": "Hyrox London",
     "evento": "HYROX Day 1 (Singles): Elite 15 Women",
     "paese": "DAZN Free Spagna",
     "canale": "DAZN App Gratis (ES)",
     "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOAT (YouTube)",
+    "link": "https://www.youtube.com/@canalgoatbr",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
     "tipo": "free"
   },
   {
@@ -1091,6 +1168,17 @@
   {
     "data": "2026-12-03",
     "ora": "22:00",
+    "sport": "Basket & NBA",
+    "competizione": "Novo Basquete Brasil",
+    "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "22:00",
     "sport": "Formula 1",
     "competizione": "Formula 1",
     "evento": "Formula 1",
@@ -1120,6 +1208,28 @@
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "22:50",
+    "sport": "Basket & NBA",
+    "competizione": "NBB",
+    "evento": "Franca x São José",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "competizione": "Libertadores",
+    "evento": "Palmeiras x Fluminense",
+    "paese": "Brasile YouTube",
+    "canale": "GE TV (YouTube)",
+    "link": "https://www.youtube.com/@getv",
+    "tipo": "free"
   },
   {
     "data": "2026-12-03",
