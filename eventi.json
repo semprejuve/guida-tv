@@ -2126,6 +2126,50 @@
     "data": "2026-12-04",
     "ora": "20:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Livingston - Raith Rovers",
+    "paese": "Inghilterra",
+    "canale": "BBC Scotland",
+    "link": "https://www.bbc.co.uk/iplayer/live/bbcscotland",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - Paderborn",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Livingston - Raith Rovers",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - Paderborn",
+    "paese": "Inghilterra",
+    "canale": "Bundesliga (YouTube UK)",
+    "link": "https://www.youtube.com/@bundesliga",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
     "paese": "Romania",
@@ -2154,6 +2198,17 @@
     "canale": "Fast Sports",
     "link": "https://fasttv.am/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Limavady United - Coleraine",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -2583,6 +2638,17 @@
     "canale": "BandSports",
     "link": "https://bandsports.uol.com.br/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Llandudno - Cambrian United",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -3159,6 +3225,39 @@
   {
     "data": "2026-12-05",
     "ora": "18:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Dover Athletic - Leicester City",
+    "paese": "Inghilterra",
+    "canale": "BBC Two",
+    "link": "https://www.bbc.co.uk/iplayer/live/bbctwo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Dover Athletic - Leicester City",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Dover Athletic - Leicester City",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 2",
+    "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -3705,6 +3804,39 @@
     "canale": "RTL",
     "link": "https://www.rtl.de/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Salisbury FC - Blackpool",
+    "paese": "Inghilterra",
+    "canale": "BBC Two",
+    "link": "https://www.bbc.co.uk/iplayer/live/bbctwo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Salisbury FC - Blackpool",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Salisbury FC - Blackpool",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 2",
+    "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
