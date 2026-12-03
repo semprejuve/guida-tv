@@ -25,6 +25,7 @@ from fonti_mondo import (
     scarica_gfesporte_br,
     scarica_khabar_kz,
     scarica_livesportsontv_usa_canada,
+    scarica_ondeassistir_br,
     scarica_portal_midia_esporte_br,
     scarica_tdm_macau,
     scarica_worldsoccertalk_usa,
@@ -283,14 +284,16 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             by_pair.setdefault(pk, []).append(fx)
         if fx["comp"]:
             by_comp.setdefault((fx["sport"], fx["comp"]), []).append(fx)
-        if fx["comp"] in TOP_LEAGUE_COMPS:
-            top_clubs.update(k for k in fx.get("team_keys", set()) if len(k) >= 3)
+        if fx["comp"] in TOP_LEAGUE_COMPS and fx["sport"]:
+            for k in fx.get("team_keys", set()):
+                if len(k) >= 3:
+                    top_clubs.add((fx["sport"], k))
 
     def ev_dt(ev):
         return datetime.strptime(f"{ev['data']} {ev['ora']}", "%Y-%m-%d %H:%M").replace(tzinfo=ROME_TZ)
 
     MATCH_SPORTS = {"Calcio", "Basket & NBA", "Football Americano", "College Football", "Pallavolo", "Pallanuoto", "Pallamano", "Rugby", "Hockey su ghiaccio", "Baseball"}
-    OUTSIDE_EU_FOOTBALL_RE = r"\b(?:brasileir|libertadores|sudamericana|argentin|boca|river|racing|flamengo|palmeiras|botafogo|corinthians|sao paulo|australia|a-league|asia|giappone|corea|concacaf)\b"
+    OUTSIDE_EU_FOOTBALL_RE = r"\b(?:brasile|brasileir|coppa\s+del\s+brasile|libertadores|sudamericana|argentin|copa\s+argentina|uruguay|uruguaio|boca|river|racing|flamengo|palmeiras|botafogo|corinthians|sao paulo|australia|a-league|asia|giappone|corea|concacaf)\b"
 
     fase1 = []
     for ev in tutti:
@@ -342,7 +345,6 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             elif cand_fx:
                 ev["evento"] = " / ".join(f"{x['t1']} - {x['t2']}" for x in cand_fx[:2])
 
-        # Sui forum satellitari (Satellite FTA), aggiorna orario GMT->CET se matcha entro +-75 min una partita reale del giorno
         if paese == "Satellite FTA" and pair and pair in by_pair:
             fx_day = [fx for fx in by_pair[pair] if abs((dt - fx["dt"]).total_seconds() / 60) <= 75]
             if fx_day:
@@ -354,7 +356,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             if fx_list:
                 if not any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 35 for fx in fx_list): continue
                 if fx_list[0]["comp"]: ev["competizione"] = f"{fx_list[0]['comp']}{comp_stage}"
-        elif pair and pair[0] in top_clubs and pair[1] in top_clubs:
+        elif pair and (sport, pair[0]) in top_clubs and (sport, pair[1]) in top_clubs:
             continue
         elif (sport, comp_base) in by_comp and len(by_comp[(sport, comp_base)]) >= 3:
             if not any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 45 for fx in by_comp[(sport, comp_base)]): continue
@@ -436,11 +438,13 @@ def main():
         + scarica_livesportsontv_usa_canada(real_fixtures)
         + scarica_worldsoccertalk_usa(real_fixtures)
         + scarica_portal_midia_esporte_br()
+        + scarica_ondeassistir_br()
+        + scarica_auvaromaia_br() + scarica_gfesporte_br() + scarica_futebol_tv_br()
         + epg_filtrati
         + scarica_digisport_ro_online() + scarica_rsi_play() + scarica_rtp_play()
         + scarica_khabar_kz() + scarica_azerbaijan_e_armenia() + scarica_tdm_macau()
         + scarica_fandango_usa(real_fixtures) + scarica_youtube_streams()
-        + scarica_futebol_tv_br() + scarica_auvaromaia_br() + scarica_gfesporte_br() + manuali
+        + manuali
     )
     tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali)
     finali = deduplica(tutti_live, manuali)
