@@ -14,6 +14,17 @@
     "data": "2026-12-03",
     "ora": "00:00",
     "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Platense - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "BandSports",
+    "link": "https://bandsports.uol.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "00:00",
+    "sport": "Calcio",
     "competizione": "COPA ARGENTINA – FINAL",
     "evento": "Boca Juniors x Platense",
     "paese": "Brasile YouTube",
@@ -26,7 +37,7 @@
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
-    "evento": "Philadelphia 76ers - Ao Vivo",
+    "evento": "Denver Nuggets x Philadelphia 76ers",
     "paese": "Brasile",
     "canale": "ESPN 2 BR",
     "link": "https://www.espn.com.br/",
@@ -37,7 +48,7 @@
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
-    "evento": "Denver Nuggets x Philadelphia 76ers",
+    "evento": "Philadelphia 76ers - Ao Vivo",
     "paese": "Brasile",
     "canale": "ESPN 2 BR",
     "link": "https://www.espn.com.br/",
@@ -179,6 +190,28 @@
     "data": "2026-12-03",
     "ora": "01:30",
     "sport": "Calcio",
+    "competizione": "BRASILEIRÃO SÉRIE A – 38ª RODADA",
+    "evento": "Athletico-PR x São Paulo",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "BRASILEIRÃO SÉRIE A – 38ª RODADA",
+    "evento": "Bahia x Atlético-MG",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
     "competizione": "Brasileirão",
     "evento": "Remo x Corinthians",
     "paese": "Brasile",
@@ -201,8 +234,30 @@
     "data": "2026-12-03",
     "ora": "01:30",
     "sport": "Calcio",
+    "competizione": "BRASILEIRÃO SÉRIE A – 38ª RODADA",
+    "evento": "Athletico-PR x São Paulo",
+    "paese": "Brasile",
+    "canale": "Record",
+    "link": "https://www.playplus.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
     "competizione": "Brasileirão",
     "evento": "Cruzeiro x Internacional",
+    "paese": "Brasile",
+    "canale": "SporTV",
+    "link": "https://ge.globo.com/sportv/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Esporte Diversos",
+    "evento": "Campeonato Brasileiro de Futebol - Ao Vivo",
     "paese": "Brasile",
     "canale": "SporTV",
     "link": "https://ge.globo.com/sportv/",
@@ -217,6 +272,17 @@
     "paese": "Brasile",
     "canale": "TV Globo",
     "link": "https://globoplay.globo.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "BRASILEIRÃO SÉRIE A – 38ª RODADA",
+    "evento": "Athletico-PR x São Paulo",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV",
     "tipo": "free"
   },
   {
@@ -287,6 +353,17 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "02:00",
+    "sport": "Calcio",
+    "competizione": "FUTEBOL NAS AMÉRICAS",
+    "evento": "Cartaginés x Alajuelense",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "03:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -316,6 +393,17 @@
     "paese": "USA",
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "08:30",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Operário - PR",
+    "paese": "Brasile",
+    "canale": "SporTV",
+    "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
   },
   {
@@ -706,6 +794,17 @@
   {
     "data": "2026-12-03",
     "ora": "20:45",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Real Madrid x Barcelona",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:45",
     "sport": "Pallamano",
     "competizione": "Champions League Maschile",
     "evento": "Sporting - Barca Handbal",
@@ -1025,6 +1124,17 @@
   {
     "data": "2026-12-03",
     "ora": "23:30",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Amigos do Gabigol - Ao Vivo",
+    "paese": "Brasile",
+    "canale": "BandSports",
+    "link": "https://bandsports.uol.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "23:30",
     "sport": "Basket & NBA",
     "competizione": "NBB",
     "evento": "Minas x Cruzeiro",
@@ -1053,6 +1163,17 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "CAMPEONATO URUGUAIO – FINAL (IDA)",
+    "evento": "Liverpool-URU x Peñarol",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
     "tipo": "pay"
   },
   {
@@ -2399,17 +2520,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "competizione": "Esporte Futebol",
-    "evento": "Atlético - MG",
-    "paese": "Brasile",
-    "canale": "SporTV",
-    "link": "https://ge.globo.com/sportv/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "12:30",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -2439,17 +2549,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Bundesliga 4",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Esporte Futebol",
-    "evento": "Operário - PR",
-    "paese": "Brasile",
-    "canale": "SporTV",
-    "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
   },
   {
@@ -3176,6 +3275,17 @@
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basquetebol",
+    "evento": "SC Braga - Benfica (Direto)",
+    "paese": "Portogallo",
+    "canale": "DAZN 4 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
