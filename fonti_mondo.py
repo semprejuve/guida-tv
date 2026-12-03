@@ -201,8 +201,8 @@ def scarica_youtube_streams():
     print("▶️ Controllo dirette/programmate sui canali YouTube...")
     for ch_name, paese, handle, ch_url, sport_only, default_sport in yt_channels:
         try:
-            r = requests.get(f"https://www.youtube.com/@{handle}/streams", headers=YT_HEADERS, timeout=18)
-            if not r.ok: continue
+            r = http_get(f"https://www.youtube.com/@{handle}/streams?hl=en", headers=YT_HEADERS, timeout=18, impersonate=True)
+            if r.status_code != 200: continue
             yt_data = None
             for sc in BeautifulSoup(r.text, "html.parser").find_all("script"):
                 st = sc.string or sc.get_text() or ""
@@ -327,7 +327,10 @@ def estrai_br_html(html_txt, base_dt):
             if any(k in line.lower() for k in ["futebol", "campeonato", "eliminat", "copa ", "taça", "liga ", "euroliga", "vôlei", "volei", "basquete", "nba", "nbb", "tênis", "automobilismo", "fórmula 1", "motogp", "nfl", "brasileirão", "laliga", "bundesliga", "premier league", "ligue 1"]):
                 sez = normalizza_sez_br(line)
             continue
-        m = re.search(r"(\d{1,2})[h:](\d{2})?\s*[–—\-]\s*(.+?)\s+[–—\-]\s+(.+)$", line)
+        m_url = re.search(r"https?://(?:www\.)?(?:youtube\.com/watch\?v=[\w-]+|youtu\.be/[\w-]+)", line)
+        direct_yt = m_url.group(0) if m_url else ""
+        ln_clean = re.sub(r"https?://\S+", "", line).strip()
+        m = re.search(r"(\d{1,2})[h:](\d{2})?\s*[–—\-]\s*(.+?)\s+[–—\-]\s+(.+)$", ln_clean)
         if not m: continue
         yt_chans = risolvi_canali_br(m.group(4))
         tv_chans = [(cn, cp, cl, ct) for cn, cp, cl, ct, pat in BR_TV_SPECS if re.search(pat, m.group(4).lower())]
@@ -346,7 +349,7 @@ def estrai_br_html(html_txt, base_dt):
         comp_it, ev_it = traduci_testo_it(comp), traduci_evento_it(ev)
         if yt_chans:
             nome = " / ".join(c[0].replace(" (YouTube)", "") for c in yt_chans) + " (YouTube)"
-            ris.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp_it, "evento": ev_it, "paese": "Brasile YouTube", "canale": nome, "link": yt_chans[0][1], "tipo": "free", "_live": True, "_raw": f"{comp} {ev}"})
+            ris.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp_it, "evento": ev_it, "paese": "Brasile YouTube", "canale": nome, "link": direct_yt or yt_chans[0][1], "tipo": "free", "_live": True, "_raw": f"{comp} {ev}"})
         for cn, cp, cl, ct in tv_chans:
             ris.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp_it, "evento": ev_it, "paese": cp, "canale": cn, "link": cl, "tipo": ct, "_live": True, "_raw": f"{comp} {ev}"})
     return ris
@@ -355,42 +358,62 @@ def estrai_br_html(html_txt, base_dt):
 def scarica_portal_midia_esporte_br():
     risultati = []
     print("🇧🇷 Controllo Portal Mídia Esporte...")
-    try:
-        r = http_get("https://www.portalmidiaesporte.com/feeds/posts/default?alt=json&max-results=15", timeout=22)
-        if r.status_code != 200 or not r.text.strip().startswith("{"): return risultati
-        for entry in r.json().get("feed", {}).get("entry", []):
-            tit = (entry.get("title") or {}).get("$t", "")
-            pub_raw = (entry.get("published") or {}).get("$t", "")
-            html_body = (entry.get("content") or {}).get("$t", "")
-            if not tit or not html_body or not re.search(r"agenda|onde\s+assistir|jogos\s+de\s+hoje|lives\s+esportivas|transmiss", tit.lower()):
-                continue
-            try: pub_dt = datetime.fromisoformat(pub_raw[:19]).replace(tzinfo=BR_TZ)
-            except Exception: pub_dt = NOW.astimezone(BR_TZ)
-            base_dt = risolvi_data_post_br(pub_dt, tit)
-            for raw in BeautifulSoup(html_body, "html.parser").get_text("\n").splitlines():
-                ln = re.sub(r"\s+", " ", raw).strip()
-                m_url = re.search(r"https?://(?:www\.)?(?:youtube\.com/watch\?v=[\w-]+|youtu\.be/[\w-]+)", ln)
-                direct_yt = m_url.group(0) if m_url else ""
-                ln_clean = re.sub(r"https?://\S+", "", ln).strip()
-                m = re.search(r"(\d{1,2})[h:](\d{2})?\s*[–—\-]\s*(.+?)\s+[–—\-]\s+(.+)$", ln_clean)
-                if not m: continue
-                hh, mm = int(m.group(1)), int(m.group(2) or "0")
-                corpo, ch_txt = m.group(3).strip(), m.group(4).strip()
-                sport = classifica_sport(corpo, corpo, True, paese="Brasile")
-                if not sport or sport == "Match Sconosciuto": continue
-                try: dt_it = datetime(base_dt.year, base_dt.month, base_dt.day, hh, mm, tzinfo=BR_TZ).astimezone(ROME_TZ)
-                except Exception: continue
-                if not (MIN_DT <= dt_it <= MAX_DT): continue
-                comp, ev_clean = arricchisci_epg(corpo, "", "", "", sport, "Brasile", dt=dt_it)
-                for yname, ylink in risolvi_canali_br(ch_txt):
-                    risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Brasile YouTube", "canale": yname, "link": direct_yt or ylink, "tipo": "free", "_live": True, "_raw": corpo})
-                for cname, cpaese, clink, ctipo, pat in BR_TV_SPECS:
-                    if re.search(pat, ch_txt.lower()):
-                        risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": cpaese, "canale": cname, "link": clink, "tipo": ctipo, "_live": True, "_raw": corpo})
-    except Exception:
-        pass
+    art_urls, seen_u = [], set()
+    now_br = NOW.astimezone(BR_TZ)
+    for page_url in ("https://www.portalmidiaesporte.com/search/label/Agenda%20do%20YouTube", "https://www.portalmidiaesporte.com/"):
+        try:
+            r = http_get(page_url, timeout=20)
+            if r.status_code != 200: continue
+            for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
+                h = urljoin(page_url, a["href"])
+                low_h = h.lower()
+                if h in seen_u or "portalmidiaesporte.com/202" not in low_h: continue
+                if any(k in low_h for k in ("agenda", "lives", "youtube", "onde-assistir", "jogos")):
+                    seen_u.add(h); art_urls.append(h)
+        except Exception:
+            pass
+    for u in art_urls[:6]:
+        try:
+            rp = http_get(u, timeout=18)
+            if rp.status_code != 200: continue
+            sp = BeautifulSoup(rp.text, "html.parser")
+            h1 = sp.find("h1") or sp.find("h3", class_="post-title")
+            tit = h1.get_text(" ", strip=True) if h1 else u
+            body = sp.find(class_=re.compile(r"post-body|entry-content")) or sp
+            risultati.extend(estrai_br_html(str(body), risolvi_data_post_br(now_br, tit)))
+        except Exception:
+            pass
     print(f"✅ Portal Mídia Esporte: {len(risultati)} eventi")
     return risultati
+
+
+def scarica_ondeassistir_br():
+    ris = []
+    try:
+        r = http_get("https://ondeassistir.net.br/", timeout=22)
+        if r.status_code != 200: return ris
+        lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
+        now_br = NOW.astimezone(BR_TZ)
+        cur_date = now_br.date()
+        buf = []
+        for ln in lines:
+            md = re.search(r"\b(\d{2})/(\d{2})\b", ln)
+            if md and len(ln) < 25:
+                if buf:
+                    ris.extend(estrai_br_html("\n".join(f"<p>{x}</p>" for x in buf), datetime(cur_date.year, cur_date.month, cur_date.day)))
+                    buf = []
+                m_num = int(md.group(2))
+                yr = now_br.year + (1 if now_br.month == 12 and m_num == 1 else 0)
+                try: cur_date = datetime(yr, m_num, int(md.group(1))).date()
+                except Exception: pass
+            else:
+                buf.append(ln)
+        if buf:
+            ris.extend(estrai_br_html("\n".join(f"<p>{x}</p>" for x in buf), datetime(cur_date.year, cur_date.month, cur_date.day)))
+    except Exception:
+        pass
+    print(f"✅ OndeAssistir BR: {len(ris)} eventi")
+    return ris
 
 
 def scarica_futebol_tv_br():
@@ -406,12 +429,9 @@ def scarica_futebol_tv_br():
             for ln in lines:
                 mt = re.match(r"^(\d{2}):(\d{2})$", ln)
                 if mt:
-                    cur_time = (int(mt.group(1)), int(mt.group(2)))
-                    cur_ev, cur_comp = "", ""
-                    continue
+                    cur_time = (int(mt.group(1)), int(mt.group(2))); cur_ev, cur_comp = "", ""; continue
                 if cur_time and not cur_ev and (" x " in ln or " vs " in ln.lower()) and "Ver " not in ln:
-                    cur_ev = re.sub(r"Escudo\s+\S+\s*", "", ln).strip()
-                    continue
+                    cur_ev = re.sub(r"Escudo\s+\S+\s*", "", ln).strip(); continue
                 if cur_time and cur_ev:
                     yt_chans = risolvi_canali_br(ln)
                     if yt_chans and classifica_sport(f"futebol {cur_comp} {cur_ev}", f"futebol {cur_comp} {cur_ev}", True, paese="Brasile YouTube") == "Calcio":
@@ -442,9 +462,8 @@ def scarica_auvaromaia_br():
         try:
             r = http_get("https://auvaromaia.com/feed/", timeout=22)
             if r.status_code == 200:
-                root = ET.fromstring(r.content)
                 ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
-                for it in root.findall("./channel/item"):
+                for it in ET.fromstring(r.content).findall("./channel/item"):
                     tit = it.findtext("title") or ""
                     if "agenda esportiva" in tit.lower():
                         try: pdt = parsedate_to_datetime(it.findtext("pubDate") or "").replace(tzinfo=None)
@@ -485,31 +504,6 @@ def scarica_gfesporte_br():
         except Exception:
             pass
     print(f"✅ GFEsporte: {len(ris)} eventi")
-    return ris
-
-
-def scarica_ondeassistir_br():
-    ris = []
-    try:
-        r = http_get("https://ondeassistir.net.br/", timeout=22)
-        if r.status_code != 200: return ris
-        soup = BeautifulSoup(r.text, "html.parser")
-        now_br = NOW.astimezone(BR_TZ)
-        cur_date = now_br.date()
-        for raw in soup.get_text("\n").splitlines():
-            ln = re.sub(r"\s+", " ", raw).strip()
-            md = re.search(r"\b(\d{2})/(\d{2})\b", ln)
-            if md and len(ln) < 25:
-                m_num = int(md.group(2))
-                yr = now_br.year + (1 if now_br.month == 12 and m_num == 1 else 0)
-                try: cur_date = datetime(yr, m_num, int(md.group(1))).date()
-                except Exception: pass
-                continue
-            if re.search(r"^\d{1,2}h\d{2}\s*[–—\-]", ln):
-                ris.extend(estrai_br_html(f"<p>{ln}</p>", datetime(cur_date.year, cur_date.month, cur_date.day)))
-    except Exception:
-        pass
-    print(f"✅ OndeAssistir BR: {len(ris)} eventi")
     return ris
 
 
