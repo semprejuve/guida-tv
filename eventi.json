@@ -1,6 +1,17 @@
 [
   {
     "data": "2026-12-03",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "COPA ARGENTINA – FINAL",
+    "evento": "Boca Juniors x Platense",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -52,6 +63,17 @@
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Seltiks - Sharlott",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -223,7 +245,7 @@
     "data": "2026-12-03",
     "ora": "11:40",
     "sport": "Nuoto",
-    "competizione": "Esporte Natação",
+    "competizione": "Mondiali",
     "evento": "Mundial de Piscina Curta - Ao Vivo",
     "paese": "Brasile",
     "canale": "SporTV 2",
@@ -289,7 +311,7 @@
     "data": "2026-12-03",
     "ora": "12:40",
     "sport": "Nuoto",
-    "competizione": "Esporte Natação",
+    "competizione": "Mondiali",
     "evento": "Mundial de Piscina Curta - Ao Vivo",
     "paese": "Brasile",
     "canale": "SporTV 2",
@@ -619,6 +641,17 @@
     "data": "2026-12-03",
     "ora": "20:55",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Premier League. Tottenham - Fulhem",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:55",
+    "sport": "Calcio",
     "competizione": "Esporte Futebol",
     "evento": "Valencia - Ao Vivo",
     "paese": "Brasile",
@@ -636,6 +669,17 @@
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Juventus x Sassuolo",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-03",
@@ -782,6 +826,17 @@
   },
   {
     "data": "2026-12-03",
+    "ora": "23:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBB",
+    "evento": "Paulistano x Osasco",
+    "paese": "Brasile YouTube",
+    "canale": "NBB (YouTube)",
+    "link": "https://www.youtube.com/@NBB",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-03",
     "ora": "23:45",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Qatar",
@@ -833,6 +888,17 @@
     "paese": "USA",
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Mayami - Vashington",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -1603,6 +1669,17 @@
     "paese": "Brasile",
     "canale": "ESPN BR",
     "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:40",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Bologna - Roma",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -2955,17 +3032,6 @@
     "evento": "Futebol Americano Universitário - Ao Vivo",
     "paese": "Brasile",
     "canale": "ESPN 3 BR",
-    "link": "https://www.espn.com.br/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "22:00",
-    "sport": "Calcio",
-    "competizione": "Esporte Futebol",
-    "evento": "Campeonato Argentino - Ao Vivo",
-    "paese": "Brasile",
-    "canale": "ESPN 4 BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
