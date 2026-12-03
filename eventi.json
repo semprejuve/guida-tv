@@ -41,16 +41,6 @@
   },
   {
     "data": "2026-12-03",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "Philadelphia 76ers - Denver Nuggets",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/"
-  },
-  {
-    "data": "2026-12-03",
     "ora": "01:15",
     "sport": "Basket & NBA",
     "competizione": "Sports Basketball",
@@ -88,36 +78,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Boston Celtics - Charlotte Hornets",
-    "paese": "Germania",
-    "canale": "Sky Sport 1 DE",
-    "link": "https://www.skysport.de/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL • Playoff",
-    "evento": "Tampa Bay Lightning - Montréal Canadiens",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Playoff",
-    "evento": "Charlotte Hornets - Boston Celtics",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-03",
@@ -258,16 +218,6 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "11:55",
-    "sport": "Nuoto",
-    "competizione": "Mondiali",
-    "evento": "Nuoto: Mondiali Pechino in vasca corta, sessione serale",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
   },
   {
     "data": "2026-12-03",
@@ -478,16 +428,6 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv"
-  },
-  {
-    "data": "2026-12-03",
-    "ora": "18:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek",
-    "evento": "Discesa Libera Uomini - Beaver Creek",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport"
   },
   {
     "data": "2026-12-03",
@@ -808,6 +748,16 @@
     "paese": "USA",
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:40",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Svizzera",
+    "canale": "RSI La 2",
+    "link": "https://www.rsi.ch/play/tv"
   },
   {
     "data": "2026-12-04",
@@ -1298,6 +1248,36 @@
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:50",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Rai 2",
+    "link": "https://www.raiplay.it/dirette/rai2"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:55",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Svizzera",
+    "canale": "RSI La 2",
+    "link": "https://www.rsi.ch/play/tv"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:55",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport"
   },
   {
     "data": "2026-12-04",
@@ -2234,7 +2214,7 @@
     "ora": "15:55",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
-    "evento": "Skisprung - Nation",
+    "evento": "Weltcup - Podest. \\n\\n2",
     "paese": "Germania",
     "canale": "ZDF",
     "link": "https://www.zdf.de/live-tv"
@@ -2861,6 +2841,36 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "08:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "08:45",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Qualifiche (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "10:15",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Big Air Uomini & Donne",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "10:55",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -2868,6 +2878,16 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "11:10",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Janina Hettich - Walz",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
   },
   {
     "data": "2026-12-06",
@@ -2881,6 +2901,26 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "11:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "12:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Sports Soccer",
@@ -2888,6 +2928,36 @@
     "paese": "Germania",
     "canale": "Sky Sport Bundesliga 3",
     "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "ZDF",
+    "link": "https://www.zdf.de/live-tv"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:45",
+    "sport": "Golf",
+    "competizione": "Schraubersoap",
+    "evento": "Die Tuning - Profis",
+    "paese": "Germania",
+    "canale": "Nitro",
+    "link": "https://www.rtl.de/"
   },
   {
     "data": "2026-12-06",
@@ -2912,12 +2982,32 @@
   {
     "data": "2026-12-06",
     "ora": "13:55",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:55",
     "sport": "Calcio",
     "competizione": "Mondiali",
     "evento": "Svizzera - Lettonia",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco • 14ª Giornata",
+    "evento": "Besiktas - Samsunspor",
+    "paese": "Ungheria",
+    "canale": "Sport 2 HU",
+    "link": "https://www.sport1tv.hu/"
   },
   {
     "data": "2026-12-06",
@@ -2931,6 +3021,46 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "14:20",
+    "sport": "Calcio",
+    "competizione": "Eredivisie • 15ª Giornata",
+    "evento": "Ajax - FC Utrecht",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "FC Everton - FC Fulham",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:50",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "Newcastle - AFC Sunderland",
+    "paese": "Germania",
+    "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -2938,6 +3068,16 @@
     "paese": "DAZN Free Germania",
     "canale": "DAZN Free Germania",
     "link": "https://www.dazn.com/de-DE/home"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "16:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
   },
   {
     "data": "2026-12-06",
@@ -2961,12 +3101,72 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "Tottenham - FC Arsenal",
+    "paese": "Germania",
+    "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 14ª Giornata",
+    "evento": "Tottenham - FC Arsenal",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:25",
+    "sport": "Calcio",
+    "competizione": "Fußball • 17ª Giornata",
+    "evento": "Piast Gliwice - Jagiellonia Bialystok",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Atletica",
+    "competizione": "Laufen",
+    "evento": "Valencia - Marathon",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "18:55",
     "sport": "Football Americano",
     "competizione": "NFL",
     "evento": "Chicago Bears - Jacksonville Jaguars",
     "paese": "Germania",
     "canale": "Sky Sport 1 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:55",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "NFL: New York Giants - San Francisco 49ers Die",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/"
   },
   {
@@ -2981,6 +3181,26 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "NFL: New York Giants - San Francisco 49ers",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:30",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Sky NFL - Konferenz",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "19:55",
     "sport": "Pallamano",
     "competizione": "Europei Femminile",
@@ -2991,12 +3211,52 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "20:45",
+    "sport": "Snooker & Darts",
+    "competizione": "Snooker & Darts",
+    "evento": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "21:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Pittsburgh Penguins - San Jose Sharks",
     "paese": "Germania",
     "canale": "Sky Sport 3 DE",
+    "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:30",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "US - Amerikanerin Jessie Diggins in di",
+    "paese": "Germania",
+    "canale": "Eurosport 2 DE",
+    "link": "https://www.eurosport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Regular Season",
+    "evento": "Houston Rockets - Phoenix Suns",
+    "paese": "Ungheria",
+    "canale": "Sport 1 HU",
+    "link": "https://www.sport1tv.hu/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:00",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
+    "paese": "Germania",
+    "canale": "Sky Sport F1 DE",
     "link": "https://www.skysport.de/"
   },
   {
@@ -3013,11 +3273,31 @@
     "data": "2026-12-06",
     "ora": "22:25",
     "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "NFL: New England Patriots - Buffalo Bills",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:25",
+    "sport": "Football Americano",
     "competizione": "NFL",
     "evento": "Minnesota Vikings - Carolina Panthers",
     "paese": "Germania",
     "canale": "Sky Sport 1 DE",
     "link": "https://www.skysport.de/"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:55",
+    "sport": "Calcio",
+    "competizione": "Campionato Argentino • Semifinale",
+    "evento": "CA River Plate - CA Independiente",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/"
   },
   {
     "data": "2026-12-07",
@@ -3045,6 +3325,16 @@
     "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "Borussia Dortmund - Inter",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:20",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Copenhagen - Lugano",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport"
