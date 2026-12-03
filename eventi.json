@@ -5,6 +5,17 @@
     "sport": "Calcio",
     "competizione": "COPA ARGENTINA – FINAL",
     "evento": "Boca Juniors x Platense",
+    "paese": "Brasile",
+    "canale": "BandSports",
+    "link": "https://bandsports.uol.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "COPA ARGENTINA – FINAL",
+    "evento": "Boca Juniors x Platense",
     "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
@@ -18,6 +29,28 @@
     "evento": "Philadelphia 76ers - Ao Vivo",
     "paese": "Brasile",
     "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Denver Nuggets x Philadelphia 76ers",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Denver Nuggets x Philadelphia 76ers",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
@@ -75,6 +108,116 @@
     "canale": "Fast Sports",
     "link": "https://fasttv.am/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Santos x Botafogo",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Cruzeiro x Internacional",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Flamengo x Chapecoense",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Palmeiras x Coritiba",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "RB Bragantino x Fluminense",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Grêmio x Mirassol",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Remo x Corinthians",
+    "paese": "Brasile",
+    "canale": "Premiere",
+    "link": "https://premiere.globo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Vasco x Vitória",
+    "paese": "Brasile",
+    "canale": "Prime Video BR",
+    "link": "https://www.primevideo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Cruzeiro x Internacional",
+    "paese": "Brasile",
+    "canale": "SporTV",
+    "link": "https://ge.globo.com/sportv/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "competizione": "Brasileirão",
+    "evento": "Santos x Botafogo",
+    "paese": "Brasile",
+    "canale": "TV Globo",
+    "link": "https://globoplay.globo.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-03",
@@ -488,6 +631,17 @@
     "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Coppa del Re",
+    "evento": "Real Ávila x Getafe",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Coppa del Re",
     "evento": "Atl Paso - Siviglia",
     "paese": "Romania",
     "canale": "Prima Sport 3",
@@ -674,6 +828,50 @@
     "data": "2026-12-03",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham x Fulham",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa del Re",
+    "evento": "Amorebieta x Osasuna",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham x Fulham",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa del Re",
+    "evento": "Real Jaén x Valencia",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Coppa Italia",
     "evento": "Juventus x Sassuolo",
     "paese": "Brasile YouTube",
@@ -829,6 +1027,17 @@
     "ora": "23:30",
     "sport": "Basket & NBA",
     "competizione": "NBB",
+    "evento": "Minas x Cruzeiro",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "23:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBB",
     "evento": "Paulistano x Osasco",
     "paese": "Brasile YouTube",
     "canale": "NBB (YouTube)",
@@ -844,6 +1053,72 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Carolina Hurricanes x Columbus Blue Jackets",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Detroit Red Wings x Colorado Avalanche",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "New York Rangers x San Jose Sharks",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Ottawa Senators x New Jersey Devils",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Toronto Maple Leafs x Florida Panthers",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "BASQUETE UNIVERSITÁRIO (NCAA)",
+    "evento": "Duke x South Carolina",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
   {
@@ -904,6 +1179,39 @@
   {
     "data": "2026-12-04",
     "ora": "01:30",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Philadelphia Flyers x New York Islanders",
+    "paese": "Brasile",
+    "canale": "ESPN 2 BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Philadelphia Flyers x New York Islanders",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Washington Wizards x Miami Heat",
+    "paese": "Brasile",
+    "canale": "Prime Video BR",
+    "link": "https://www.primevideo.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
     "sport": "Basket & NBA",
     "competizione": "NBA",
     "evento": "Miami Heat - Washington Wizards / Chicago Bulls - Cleveland Cavaliers",
@@ -933,6 +1241,39 @@
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Calgary Flames x Buffalo Sabres",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Edmonton Oilers x Washington Capitals",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Nashville Predators x Chicago Blackhawks",
+    "paese": "Brasile",
+    "canale": "Disney+ BR",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-04",
@@ -998,6 +1339,17 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "Los Angeles Rams x Kansas City Chiefs",
+    "paese": "Brasile",
+    "canale": "SporTV 3",
+    "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
   },
   {
