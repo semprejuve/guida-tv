@@ -1,72 +1,6 @@
 [
   {
     "data": "2026-12-04",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "competizione": "CAMPEONATO URUGUAIO – FINAL (IDA)",
-    "evento": "Liverpool-URU x Peñarol",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Carolina Hurricanes x Columbus Blue Jackets",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Detroit Red Wings x Colorado Avalanche",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Rangers x San Jose Sharks",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Ottawa Senators x New Jersey Devils",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Toronto Maple Leafs x Florida Panthers",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "BASQUETE UNIVERSITÁRIO (NCAA)",
@@ -169,39 +103,6 @@
     "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Calgary Flames x Buffalo Sabres",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Edmonton Oilers x Washington Capitals",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Nashville Predators x Chicago Blackhawks",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
     "evento": "Philadelphia Flyers - New York Islanders / Nashville Predators - Chicago Blackhawks",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
@@ -280,17 +181,6 @@
     "sport": "Football Americano",
     "competizione": "NFL",
     "evento": "Los Angeles Rams x Kansas City Chiefs",
-    "paese": "Brasile",
-    "canale": "SporTV 3",
-    "link": "https://ge.globo.com/sportv/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "Los Angeles Rams x Kansas City Chiefs",
     "paese": "Brasile YouTube",
     "canale": "GE TV (YouTube)",
     "link": "https://www.youtube.com/@getv",
@@ -305,39 +195,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS 2 FR",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "04:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Los Angeles Kings x Minnesota Wild",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "04:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Seattle Kraken x Dallas Stars",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "04:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Vegas Golden Knights x Utah Mammoth",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
     "tipo": "pay"
   },
   {
@@ -536,17 +393,6 @@
     "paese": "Italia",
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "10:30",
-    "sport": "Formula 1",
-    "competizione": "AUTOMOBILISMO – GP DE ABU DHABI",
-    "evento": "Fórmula 1",
-    "paese": "Brasile",
-    "canale": "SporTV 3",
-    "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
   },
   {
@@ -860,28 +706,6 @@
   {
     "data": "2026-12-04",
     "ora": "14:00",
-    "sport": "Formula 1",
-    "competizione": "AUTOMOBILISMO – GP DE ABU DHABI",
-    "evento": "Fórmula 1",
-    "paese": "Brasile",
-    "canale": "SporTV 3",
-    "link": "https://ge.globo.com/sportv/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Campeonato Tcheco",
-    "evento": "Slavia Praga x Hradec Králové",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Quarti di finale",
     "evento": "Coverage from the Quarti di finale on the seventh day of the tournament",
@@ -1002,17 +826,6 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "14:45",
-    "sport": "Calcio",
-    "competizione": "Campeonato Grego",
-    "evento": "Panetolikos x Olympiacos",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "15:40",
     "sport": "Tennis",
     "competizione": "Sport Tennis • Semifinale",
@@ -1086,28 +899,6 @@
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Euroliga de Basquete",
-    "evento": "Hapoel Tel Aviv x Virtus Bologna",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "17:30",
-    "sport": "Football Americano",
-    "competizione": "NFL RedZone",
-    "evento": "Semana 6",
-    "paese": "Brasile",
-    "canale": "ESPN BR",
-    "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
   {
@@ -1366,17 +1157,6 @@
   {
     "data": "2026-12-04",
     "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Taça de Portugal",
-    "evento": "Belenenses x Arouca",
-    "paese": "Brasile YouTube",
-    "canale": "N Sports (YouTube)",
-    "link": "https://www.youtube.com/@NSports",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "19:30",
     "sport": "Golf",
     "competizione": "Sport Golf • Finale",
     "evento": "Alps Tour Grand Final 2026",
@@ -1395,28 +1175,6 @@
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "19:50",
-    "sport": "Calcio",
-    "competizione": "Campeonato Escocês",
-    "evento": "Dundee x Rangers",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOAT (YouTube)",
-    "link": "https://www.youtube.com/@canalgoatbr",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Campeonato Escocês",
-    "evento": "Dundee x Rangers",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil",
-    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -1537,28 +1295,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "FA Cup",
-    "evento": "Wimborne Town x Bradford City",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Bayern de Munique x Paderborn",
-    "paese": "Brasile",
-    "canale": "SporTV",
-    "link": "https://ge.globo.com/sportv/",
     "tipo": "pay"
   },
   {
@@ -1735,17 +1471,6 @@
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Bologna x Roma",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
     "tipo": "pay"
   },
   {
@@ -1970,39 +1695,6 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "22:00",
-    "sport": "Basket & NBA",
-    "competizione": "Novo Basquete Brasil",
-    "evento": "Caxias do Sul x Cruzeiro",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "22:50",
-    "sport": "Basket & NBA",
-    "competizione": "NBB",
-    "evento": "Franca x São José",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "23:00",
-    "sport": "Calcio",
-    "competizione": "Libertadores",
-    "evento": "Palmeiras x Fluminense",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "23:00",
     "sport": "Tennis",
     "competizione": "Coppa Davis",
@@ -2048,17 +1740,6 @@
   {
     "data": "2026-12-05",
     "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Islanders x San Jose Sharks",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
     "evento": "Philadelphia 76ers x Atlanta Hawks",
@@ -2076,17 +1757,6 @@
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "St. Louis Blues x Chicago Blackhawks",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
     "tipo": "pay"
   },
   {
@@ -2120,17 +1790,6 @@
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Vancouver Canucks x Buffalo Sabres",
-    "paese": "Brasile",
-    "canale": "Disney+ BR",
-    "link": "https://www.disneyplus.com/",
     "tipo": "pay"
   },
   {
@@ -6476,6 +6135,50 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Arbroath - Partick Thistle",
+    "paese": "Inghilterra",
+    "canale": "BBC Scotland",
+    "link": "https://www.bbc.co.uk/iplayer/live/bbcscotland",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Hamburg - Schalke 04",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Arbroath - Partick Thistle",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Hamburg - Schalke 04",
+    "paese": "Inghilterra",
+    "canale": "Bundesliga (YouTube UK)",
+    "link": "https://www.youtube.com/@bundesliga",
     "tipo": "free"
   }
 ]
