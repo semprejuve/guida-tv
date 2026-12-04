@@ -804,6 +804,17 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "competizione": "Euroliga de Basquete",
+    "evento": "Hapoel Tel Aviv x Virtus Bologna",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "17:30",
     "sport": "Football Americano",
     "competizione": "NFL RedZone",
@@ -1636,6 +1647,17 @@
     "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "competizione": "Libertadores",
+    "evento": "Palmeiras x Fluminense",
+    "paese": "Brasile YouTube",
+    "canale": "GE TV (YouTube)",
+    "link": "https://www.youtube.com/@getv",
     "tipo": "free"
   },
   {
@@ -2731,17 +2753,6 @@
     "data": "2026-12-05",
     "ora": "18:20",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:20",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Villarreal - Real Sociedad",
     "paese": "Portogallo",
@@ -2798,7 +2809,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Francia",
     "canale": "beIN SPORTS 2 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -2842,7 +2853,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
@@ -5839,5 +5850,27 @@
     "canale": "Bundesliga (YouTube UK)",
     "link": "https://www.youtube.com/@bundesliga",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bangor - Linfield",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Udinese - Frosinone",
+    "paese": "Inghilterra",
+    "canale": "DAZN UK",
+    "link": "https://www.dazn.com/en-GB/home",
+    "tipo": "pay"
   }
 ]
