@@ -1,4 +1,4 @@
-port re
+import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import requests
@@ -550,7 +550,8 @@ REGOLE_SPORT = [
         r"\bbrasileir[ãa]o\b", r"\bcopa do brasil\b", r"\bcopa argentina\b", r"\blibertadores\b", r"\bsul-americana\b", r"\bsudamericana\b",
         r"\bjupiler\b", r"\bcroky cup\b", r"\bliga portugal\b", r"\bta[çc]a de portugal\b", r"\bfa cup\b", r"\bcopa del rey\b", r"\bcopa do rei\b",
         r"\bs[üu]per lig\b", r"\bt[üu]rkiye kupas[ıi]\b", r"\bfifa\b",
-        r"\b(?:celta|villarr?eal|sevilla|siviglia|betis|valencia\s+cf|fc\s+valencia|valencia\s+(?:vs?\.?|[-–—x×])|(?:vs?\.?|[-–—x×])\s+valencia|osasuna|getafe|espanyol|mallorca|girona|rayo|alav[ée]s|levante|feyenoord|ajax|psv|az\s+alkmaar|twente|benfica|porto|sporting|braga|celtic|rangers|galatasaray|fenerbahce|besiktas|olympiacos|paok|panathinaikos|anderlecht|club\s+brugge|salzburg|partizan|stella\s+rossa|slavia\s+praga|sparta\s+praga)\b",
+        r"\bvalencia\s+(?:cf|vs?\.?|[-–—x×])", r"(?:vs?\.?|[-–—x×])\s+valencia\b", r"\bfc\s+valencia\b",
+        r"\b(?:celta|villarr?eal|sevilla|siviglia|betis|osasuna|getafe|espanyol|mallorca|girona|rayo|alav[ée]s|levante|feyenoord|ajax|psv|az\s+alkmaar|twente|benfica|porto|sporting|braga|celtic|rangers|galatasaray|fenerbahce|besiktas|olympiacos|paok|panathinaikos|anderlecht|club\s+brugge|salzburg|partizan|stella\s+rossa|slavia\s+praga|sparta\s+praga)\b",
         r"футбол", r"фудбал", r"ποδόσφαιρο", r"\bапл\b", r"серия\s+а", r"ла\s+лига", r"бундеслига", r"лига\s+чемпионов", r"лига\s+европы", r"\bлч\b", r"\bле\b", r"\bлк\b",
         r"足球", r"英超", r"西甲", r"意甲", r"德甲", r"法甲", r"歐聯", r"歐霸",
         r"サッカー", r"セリエa", r"ラリーガ", r"ブンデスリーガ", r"リーグアン", r"ベルギーリーグ",
@@ -879,7 +880,7 @@ def estrai_match_da_testo(testo):
     lc = r"a-zà-öø-ÿāčďěğıłńőřšşșťţůűžßăâîșțćđа-яёқөүұәғһіјљњћџα-ως"
     al = uc + lc + r"0-9.'’/"
     team_pat = rf"(?:1\.\s*)?[{uc}][{al}]{{1,22}}(?:\s+(?:di|del|della|dei|da|in|san|s\.|de|do|la|el|van|von|den|[{uc}0-9][{al}]{{0,20}})){{0,4}}"
-    sep_pat = r"(?:\s+(?:vs\.?|–|—|-|x|×|@|\bat\b|\bgegen\b|\bcontro\b)\s+|(?<=\b[A-Z0-9]{2,4})-(?=[A-Z0-9]{2,4}\b))"
+    sep_pat = r"\s+(?:vs\.?|–|—|-|x|×|@|\bat\b|\bgegen\b|\bcontro\b)\s+"
 
     stage_prefix_re = (
         r"^(?:quarti(?:\s+di\s+finale)?|semifinal[ei]|final[ei]|ottavi(?:\s+di\s+finale)?|sedicesimi|"
@@ -907,6 +908,7 @@ def estrai_match_da_testo(testo):
     for frase in re.split(r"[\n!?]+|\.\s+(?=[A-ZÀ-ÖØ-Þ])", s_raw):
         for chunk in reversed([c.strip() for c in frase.split(":") if c.strip()]):
             chunk_clean = re.sub(stage_prefix_re, "", chunk, flags=re.I).strip()
+            chunk_clean = re.sub(r"\b([A-Z0-9]{2,4})-([A-Z0-9]{2,4})\b", r"\1 - \2", chunk_clean)
             partes = re.split(sep_pat, chunk_clean, flags=re.I)
             if len(partes) >= 2:
                 cand_a = clean_side(partes[-2], is_right=False)
@@ -924,19 +926,13 @@ def estrai_match_da_testo(testo):
                 b = clean_side(m.group(2), is_right=True)
                 if (
                     2 <= len(a) <= 45 and 2 <= len(b) <= 45
-                    and cand_check(a, b, bad_side)
+                    and len(a.split()) <= 5 and len(b.split()) <= 5
+                    and a.lower() != b.lower()
+                    and not re.search(bad_side, a, re.I)
+                    and not re.search(bad_side, b, re.I)
                 ):
                     return f"{a} - {b}"
     return None
-
-
-def cand_check(a, b, bad_side):
-    return (
-        a.lower() != b.lower()
-        and len(a.split()) <= 5 and len(b.split()) <= 5
-        and not re.search(bad_side, a, re.I)
-        and not re.search(bad_side, b, re.I)
-    )
 
 
 def estrai_fase_it(testo, sport=""):
@@ -977,7 +973,7 @@ def estrai_winter_dettagli(sport, full_text, title_text=""):
             if re.search(r"\bhalf[-\s]*pipe\b", low): return "Halfpipe"
             if re.search(r"\b(?:snowboard\s*cross|boardercross|sbx)\b", low): return "Snowboard Cross"
             if re.search(r"\bparallel[-\s]*(?:riesen)?slalom|gigante\s+parallelo|parallelo|pgs\b", low): return "Gigante Parallelo"
-            if re.search(r"\bslalom\b", low): return "Slalom Parallelo"
+            if re.search(r"\bslalom\b", low): return "Slopestyle" if "slopestyle" in low else "Slalom Parallelo"
             return ""
         if re.search(r"\b(?:riesenslalom|slalom\s+g[ée]ant|slalom\s+gigante|gigante)\b", low): return "Slalom Gigante"
         if re.search(r"\bsuper[-\s]*g\b", low): return "Super-G"
