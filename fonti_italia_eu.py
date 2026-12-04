@@ -161,8 +161,9 @@ def scarica_guide_italiane():
     ):
         try:
             r_rss = http_get(rss_url, timeout=20)
-            if r_rss.status_code != 200 or "<item>" not in r_rss.text:
-                print(f"ℹ️ RSS IT {rss_url}: status={r_rss.status_code}, items={'si' if '<item>' in r_rss.text else 'no'}")
+            has_items = "si" if "<item>" in r_rss.text else "no"
+            if r_rss.status_code != 200 or has_items == "no":
+                print(f"ℹ️ RSS IT {rss_url}: status={r_rss.status_code}, items={has_items}")
                 continue
             ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
             items = ET.fromstring(r_rss.content).findall("./channel/item")[:8]
@@ -340,6 +341,7 @@ def scarica_rsi_play():
         except Exception as e:
             print(f"⚠️ Errore RSI fallback: {e}")
     for it in items:
+        if not isinstance(it, dict): continue
         title, lead = (it.get("title") or "").strip(), (it.get("lead") or it.get("description") or "").strip()
         cat = (it.get("category") or {}).get("title", "") if isinstance(it.get("category"), dict) else ((it.get("show") or {}).get("title", "") if isinstance(it.get("show"), dict) else "")
         raw_dt = it.get("validFrom") or it.get("startDate") or it.get("date") or ""
