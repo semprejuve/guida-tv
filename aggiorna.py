@@ -155,9 +155,9 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
     tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     it_events, it_dates = it_events or [], it_dates or set()
     rai_sport_it_slots = {(e["data"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if e.get("canale") == "Rai Sport"}
+    BR_NO_ARCHIVE_SPORTS = {"Formula 1", "MotoGP", "Atletica", "Nuoto", "Vela", "Snooker & Darts", "Sci Alpino", "Snowboard", "Biathlon & Fondo", "Ciclismo", "Golf"}
 
-    def process_feed(paese_key, cfg):
-        nonlocal golazo_found
+    def parse_single_feed(paese_key, cfg, epg_url):
         paese_base = cfg.get("paese_label", paese_key)
         ids_map, alias_map = {}, {}
         for nome_can, info in cfg["canali"].items():
@@ -165,13 +165,13 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
             for cid_raw in info.get("ids", []): ids_map[cid_raw.strip().lower()] = val
             for al in info.get("alias", []): alias_map[re.sub(r"\s+", " ", al.strip().lower())] = val
 
-        print(f"📡 Scarico guida TV per {paese_key}...")
+        local_res, local_golazo = [], 0
         try:
-            resp = requests.get(cfg["epg_url"], timeout=(15, 45), headers={"User-Agent": "Mozilla/5.0"})
+            resp = requests.get(epg_url, timeout=(15, 45), headers={"User-Agent": "Mozilla/5.0"})
             resp.raise_for_status()
         except Exception as e:
             print(f"⚠️ Errore EPG {paese_key}: {e}")
-            return
+            return local_res, 0, local_golazo
 
         matched_ids, matched_names, count, root = {}, set(), 0, None
         try:
@@ -212,9 +212,10 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                     skip = False
                                     if paese_eff == "Portogallo" and nc.startswith("DAZN ") and not has_live: skip = True
                                     elif nc == "Das Erste" and "sportschau" in title.lower() and not re.search(r"\blive\b", title.lower()): skip = True
-                                    elif nc == "Eurosport 1 DE" and not has_live: skip = True
-                                    elif nc == "SuperTennis" and (not has_live or dt.hour < 9 or (re.search(r"\bep\.?\s*\d+\b", title.lower()) and not has_live)): skip = True
-                                    elif nc == "Rai Sport" and dt.hour < 13 and not has_live: skip = True
+                                    elif nc in ("Eurosport 1 DE", "Eurosport 2 DE") and not has_live: skip = True
+                                    elif nc == "SuperTennis" and (not has_live or dt.hour < 9): skip = True
+                                    elif nc == "Rai Sport" and dt.hour < 9 and not has_live: skip = True
+                                    elif nc in ("Sky Sport F1 DE", "Sky Sport Mix DE", "Sky Sport Top Event") and not has_live and re.search(r"\b(?:formula\s*1|formel\s*1|\bf1\b|motogp|moto\s*[23]|superbike)\b", full_text.lower()): skip = True
                                     elif (dt.hour * 60 + dt.minute) < 510 and not has_live and not re.search(r"\b(?:nfl|nba|ncaa|nhl|mlb|usa|canada|australia|giappone|tokyo|japan|china|cina|copper\s+mountain|killington|beaver\s+creek|aspen|qatar|brasile|argentin)\b", full_text.lower()):
                                         skip = True
 
@@ -229,6 +230,8 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                                 pass
                                             elif nc == "Das Erste" and sport in ("Sci Alpino", "Snowboard") and not has_live:
                                                 pass
+                                            elif nc in ("SporTV", "SporTV 2", "SporTV 3", "BandSports") and sport in BR_NO_ARCHIVE_SPORTS and not has_live:
+                                                pass
                                             elif sport == "MotoGP" and nc in ("RSI La 1", "RSI La 2", "DF1") and re.search(r"\bmoto\s*3\b", f"{title} {sub_title}".lower()) and dt.hour >= 14:
                                                 pass
                                             elif sport == "Calcio" and 0 <= dt.hour < 12 and not has_live and not re.search(r"\b(?:argentin|boca|river|racing|independiente|san lorenzo|brasile|brasil|flamengo|palmeiras|botafogo|corinthians|sao paulo|libertadores|sudamericana|australia|a-league)\b", low_all):
@@ -237,23 +240,42 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                                 pass
                                             else:
                                                 comp, ev_fin = arricchisci_epg(title, sub_title, desc, cats, sport, paese_eff, dt=dt)
-                                                if nc == "CBS Sports Golazo": golazo_found += 1
-                                                risultati.append({"data": d_str, "ora": dt.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_fin, "paese": paese_eff, "canale": nc, "link": lk, "tipo": tipo_ch, "_live": has_live, "_raw": full_text})
+                                                if nc == "CBS Sports Golazo": local_golazo += 1
+                                                local_res.append({"data": d_str, "ora": dt.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_fin, "paese": paese_eff, "canale": nc, "link": lk, "tipo": tipo_ch, "_live": has_live, "_raw": full_text, "_epg": True})
                                                 count += 1
                         elem.clear()
                         if root is not None: root.clear()
         except Exception as e:
             print(f"⚠️ Errore XML {paese_key}: {e}")
-        print(f"✅ {paese_key}: trovati {count} eventi")
+        return local_res, count, local_golazo
 
-    for p_key, cfg in PAESI_TV.items():
-        process_feed(p_key, cfg)
+    def process_feed(paese_key, cfg):
+        print(f"📡 Scarico guida TV per {paese_key}...")
+        res, cnt, gol = parse_single_feed(paese_key, cfg, cfg["epg_url"])
+        if cnt == 0 and cfg.get("epg_fallback_url"):
+            print(f"ℹ️ {paese_key}: 0 eventi dal feed primario, provo fallback...")
+            res, cnt, gol = parse_single_feed(paese_key, cfg, cfg["epg_fallback_url"])
+        print(f"✅ {paese_key}: trovati {cnt} eventi")
+        return res, gol
+
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+    futs = [ex.submit(process_feed, p_key, cfg) for p_key, cfg in PAESI_TV.items()]
+    for fut in concurrent.futures.as_completed(futs):
+        try:
+            res, gol = fut.result()
+            risultati.extend(res)
+            golazo_found += gol
+        except Exception:
+            pass
+    ex.shutdown(wait=True)
+
     if golazo_found == 0:
-        process_feed("USA (Golazo Plex)", {
+        res_g, _ = process_feed("USA (Golazo Plex)", {
             "paese_label": "USA",
             "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
             "canali": {"CBS Sports Golazo": {"ids": ["cbs.sports.golazo.network.plex", "cbs-sports-golazo-network"], "alias": ["cbs sports golazo network", "cbs sports golazo"], "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "sport_only": True, "tipo": "free"}},
         })
+        risultati.extend(res_g)
     return risultati
 
 
@@ -273,6 +295,28 @@ def carica_manuali():
     except Exception as e:
         print(f"⚠️ Errore lettura eventi_manuali.json: {e}")
         return []
+
+
+def _non_team_anchor_key(ev):
+    sport = ev.get("sport", "")
+    comp = ev.get("competizione", "")
+    tit = ev.get("evento", "")
+    low = f"{comp} {tit}".lower()
+    if sport in ("Formula 1", "MotoGP"):
+        cls = "f1" if sport == "Formula 1" else ("moto3" if "moto3" in low else ("moto2" if "moto2" in low else ("sbk" if "superbike" in low else "motogp")))
+        sess = "gara" if re.search(r"\b(?:gara|race)\b", low) and "sprint" not in low else ("quali" if "qualif" in low else ("sprint" if "sprint" in low else ""))
+        gp = comp.split("•")[-1].strip().lower() if "•" in comp else ""
+        if sess in ("gara", "quali", "sprint") and gp:
+            return ("motor", cls, sess, gp)
+    elif sport in ("Sci Alpino", "Snowboard"):
+        disc = "race"
+        for kw, lbl in (("big air", "bigair"), ("slopestyle", "slopestyle"), ("halfpipe", "halfpipe"), ("snowboard cross", "sbx"), ("gigante parallelo", "pgs"), ("slalom parallelo", "psl"), ("slalom gigante", "gs"), ("super-g", "sg"), ("discesa", "dh"), ("slalom", "sl"), ("combinata", "comb")):
+            if kw in low: disc = lbl; break
+        gen = "MF" if "uomini & donne" in low else ("F" if "donne" in low else ("M" if "uomini" in low else ""))
+        manche = "1" if "1ª manche" in low else ("2" if "2ª manche" in low else "")
+        if disc != "race" and gen:
+            return ("winter", sport, disc, gen, manche)
+    return None
 
 
 def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
@@ -310,6 +354,9 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
         comp_stage = f" • {comp_parts[1].strip()}" if len(comp_parts) > 1 else ""
 
         if comp_base in ("Europa League", "Conference League") and dt.weekday() not in (2, 3):
+            continue
+
+        if sport in ("Formula 1", "MotoGP") and re.match(r"^(?:formula\s*1|motogp|moto\s*[23]|superbike)$", titolo.strip(), re.I) and not ev.get("_live"):
             continue
 
         pair = extract_team_pair_py(titolo)
@@ -356,6 +403,16 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
             if fx_list:
                 if not any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 35 for fx in fx_list): continue
                 if fx_list[0]["comp"]: ev["competizione"] = f"{fx_list[0]['comp']}{comp_stage}"
+            else:
+                fx_other = [fx for fx in by_pair[pair] if fx["sport"] and -45 <= (dt - fx["dt"]).total_seconds() / 60 <= 35]
+                other_sports = {fx["sport"] for fx in fx_other}
+                if len(other_sports) == 1:
+                    sport = ev["sport"] = fx_other[0]["sport"]
+                    if fx_other[0]["comp"]:
+                        comp_base = fx_other[0]["comp"]
+                        comp = ev["competizione"] = f"{comp_base}{comp_stage}"
+                    if sport == "Hockey su ghiaccio" and not re.search(HOCKEY_ALLOWED_REGEX, f"{comp} {raw_txt}".lower()): continue
+                    if sport == "Calcio" and (re.search(US_SOCCER_REGEX, raw_txt) or re.search(AFRICA_ARAB_CALCIO_REGEX, raw_txt)): continue
         elif pair and (sport, pair[0]) in top_clubs and (sport, pair[1]) in top_clubs:
             continue
         elif (sport, comp_base) in by_comp and len(by_comp[(sport, comp_base)]) >= 3:
@@ -382,24 +439,40 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
         fase1.append(ev)
 
     match_times = {}
+    non_team_times = {}
     for ev in fase1:
+        is_lv = bool(ev.get("_live")) or (id(ev) in manual_ids)
         pair = extract_team_pair_py(ev.get("evento", ""))
-        if not pair: continue
-        k = (ev.get("sport", ""), pair)
-        match_times.setdefault(k, []).append((ev_dt(ev), bool(ev.get("_live")) or (id(ev) in manual_ids)))
+        if pair:
+            k = (ev.get("sport", ""), pair)
+            match_times.setdefault(k, []).append((ev_dt(ev), is_lv))
+        else:
+            ntk = _non_team_anchor_key(ev)
+            if ntk:
+                non_team_times.setdefault(ntk, []).append((ev_dt(ev), is_lv))
 
     anchors = {k: (min([dt for dt, lv in times if lv]) if any(lv for _, lv in times) else min(dt for dt, _ in times)) for k, times in match_times.items()}
+    nt_anchors = {k: [dt for dt, lv in times if lv] for k, times in non_team_times.items() if any(lv for _, lv in times)}
 
     puliti = []
     for ev in fase1:
         if id(ev) not in manual_ids:
+            dt = ev_dt(ev)
             pair = extract_team_pair_py(ev.get("evento", ""))
             if pair and (ev.get("sport", ""), pair) in anchors:
                 anc = anchors[(ev.get("sport", ""), pair)]
-                if (ev_dt(ev) - anc).total_seconds() / 60 > 60:
+                if (dt - anc).total_seconds() / 60 > 60:
                     continue
-        ev.pop("_live", None)
-        ev.pop("_raw", None)
+            elif not pair:
+                ntk = _non_team_anchor_key(ev)
+                if ntk and ntk in nt_anchors:
+                    live_dts = nt_anchors[ntk]
+                    if ntk[0] == "motor":
+                        if not any(abs((dt - ldt).total_seconds() / 60) <= 75 for ldt in live_dts):
+                            continue
+                    elif ntk[0] == "winter" and not ev.get("_live"):
+                        if any(60 < (dt - ldt).total_seconds() / 60 <= 720 for ldt in live_dts):
+                            continue
         puliti.append(ev)
 
     print(f"🛡️ Anti-repliche: tenuti {len(puliti)} eventi su {len(tutti)}")
@@ -407,16 +480,46 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali):
 
 
 def deduplica(eventi, manuali=None):
+    manual_ids = {id(m) for m in (manuali or [])}
     manual_slots = {(m.get("data", ""), m.get("sport", ""), m.get("canale", "")) for m in (manuali or [])}
-    visti, puliti = set(), []
-    for ev in eventi:
-        if ev not in (manuali or []) and (ev.get("data", ""), ev.get("sport", ""), ev.get("canale", "")) in manual_slots:
+
+    def src_rank(ev):
+        if id(ev) in manual_ids: return 0
+        if not ev.get("_epg"): return 1 if ev.get("_live") else 2
+        return 3 if ev.get("_live") else 4
+
+    ordinati = sorted(eventi, key=lambda x: (src_rank(x), x.get("data", ""), x.get("ora", "")))
+    visti_exact = set()
+    visti_canale_match = {}
+    puliti = []
+
+    for ev in ordinati:
+        is_man = id(ev) in manual_ids
+        if not is_man and (ev.get("data", ""), ev.get("sport", ""), ev.get("canale", "")) in manual_slots:
             continue
         tb = re.sub(r"\b(fc|sc|ec|cr|ca|sv|vfb)\b", "", ev.get("evento", "").split(":", 1)[-1].lower())
-        k = (ev.get("data", ""), ev.get("ora", ""), ev.get("paese", ""), re.sub(r"[^\w]", "", (ev.get("canale") or "").lower(), flags=re.UNICODE), re.sub(r"[^\w]", "", tb, flags=re.UNICODE)[:28])
-        if k not in visti:
-            visti.add(k)
-            puliti.append(ev)
+        ch_norm = re.sub(r"[^\w]", "", (ev.get("canale") or "").lower(), flags=re.UNICODE)
+        tb_norm = re.sub(r"[^\w]", "", tb, flags=re.UNICODE)[:28]
+
+        k_exact = (ev.get("data", ""), ev.get("ora", ""), ev.get("paese", ""), ch_norm, tb_norm)
+        if k_exact in visti_exact:
+            continue
+
+        pair = extract_team_pair_py(ev.get("evento", ""))
+        sig_key = pair if pair else tb_norm
+        if sig_key and not is_man:
+            mins = int(ev.get("ora", "00:00")[:2]) * 60 + int(ev.get("ora", "00:00")[3:])
+            ck = (ev.get("data", ""), ev.get("paese", ""), ch_norm, ev.get("sport", ""), sig_key)
+            prev_mins = visti_canale_match.get(ck, [])
+            if any(abs(mins - pm) <= 45 for pm in prev_mins):
+                continue
+            visti_canale_match.setdefault(ck, []).append(mins)
+
+        visti_exact.add(k_exact)
+        for k_priv in [kp for kp in ev if kp.startswith("_")]:
+            ev.pop(k_priv, None)
+        puliti.append(ev)
+
     puliti.sort(key=lambda x: (x.get("data", ""), x.get("ora", ""), x.get("paese", ""), x.get("canale", "")))
     return puliti
 
