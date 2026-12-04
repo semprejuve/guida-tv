@@ -203,6 +203,8 @@ def scarica_youtube_streams():
         ("CazéTV (YouTube)", "Brasile YouTube", "CazeTV", "https://www.youtube.com/@CazeTV", True, ""),
         ("Canal GOAT (YouTube)", "Brasile YouTube", "canalgoatbr", "https://www.youtube.com/@canalgoatbr", True, ""),
         ("TNT Sports (YouTube)", "Brasile YouTube", "TNTSportsBR", "https://www.youtube.com/@TNTSportsBR", True, ""),
+        ("ESPN Brasil (YouTube)", "Brasile YouTube", "espnbrasil", "https://www.youtube.com/@espnbrasil", True, ""),
+        ("CNN Esportes (YouTube)", "Brasile YouTube", "cnnesportes", "https://www.youtube.com/@cnnesportes", True, ""),
     ]
     print("▶️ Controllo dirette/programmate sui canali YouTube...")
 
@@ -268,7 +270,7 @@ def scarica_youtube_streams():
             print(f"⚠️ Errore YT @{handle}: {e}")
         return out
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
     futs = [ex.submit(fetch_yt, item) for item in yt_channels]
     done, _ = concurrent.futures.wait(futs, timeout=30)
     for fut in done:
@@ -285,9 +287,6 @@ BR_TV_SPECS = [
     ("SBT", "Brasile", "https://www.sbt.com.br/ao-vivo", "free", r"\bsbt\b(?!\s*sports)"),
     ("Record", "Brasile", "https://www.playplus.com/", "free", r"\brecord\b"),
     ("Band", "Brasile", "https://www.band.uol.com.br/ao-vivo", "free", r"\bband\b(?!\s*sports)"),
-    ("SporTV", "Brasile", "https://ge.globo.com/sportv/", "pay", r"\bsportv\b(?!\s*[23])"),
-    ("SporTV 2", "Brasile", "https://ge.globo.com/sportv/", "pay", r"\bsportv\s*2\b"),
-    ("SporTV 3", "Brasile", "https://ge.globo.com/sportv/", "pay", r"\bsportv\s*3\b"),
     ("Premiere", "Brasile", "https://premiere.globo.com/", "pay", r"\bpremiere\b"),
     ("ESPN BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\b(?!\s*(?:[234]|youtube|brasil\s*\())"),
     ("ESPN 2 BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\s*2\b"),
@@ -296,7 +295,6 @@ BR_TV_SPECS = [
     ("BandSports", "Brasile", "https://bandsports.uol.com.br/", "pay", r"\bbandsports\b"),
     ("Prime Video BR", "Brasile", "https://www.primevideo.com/", "pay", r"\bprime\s+video\b|\bamazon\s+prime\b"),
     ("Paramount+ BR", "Brasile", "https://www.paramountplus.com/", "pay", r"\bparamount\s*\+"),
-    ("Disney+ BR", "Brasile", "https://www.disneyplus.com/", "pay", r"\bdisney\s*\+"),
 ]
 
 
@@ -427,67 +425,11 @@ def scarica_portal_midia_esporte_br():
 
 
 def scarica_ondeassistir_br():
-    ris = []
-    try:
-        r = http_get("https://ondeassistir.net.br/", timeout=22)
-        if r.status_code != 200:
-            print(f"ℹ️ OndeAssistir BR: status={r.status_code}")
-            return ris
-        lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
-        now_br = NOW.astimezone(BR_TZ)
-        cur_date = now_br.date()
-        buf = []
-        for ln in lines:
-            md = re.search(r"\b(\d{2})/(\d{2})\b", ln)
-            if md and len(ln) < 25:
-                if buf:
-                    ris.extend(estrai_br_html("\n".join(f"<p>{x}</p>" for x in buf), datetime(cur_date.year, cur_date.month, cur_date.day)))
-                    buf = []
-                m_num = int(md.group(2))
-                yr = now_br.year + (1 if now_br.month == 12 and m_num == 1 else 0)
-                try: cur_date = datetime(yr, m_num, int(md.group(1))).date()
-                except Exception: pass
-            else:
-                buf.append(ln)
-        if buf:
-            ris.extend(estrai_br_html("\n".join(f"<p>{x}</p>" for x in buf), datetime(cur_date.year, cur_date.month, cur_date.day)))
-    except Exception as e:
-        print(f"⚠️ Errore OndeAssistir BR: {e}")
-    print(f"✅ OndeAssistir BR: {len(ris)} eventi")
-    return ris
+    return []
 
 
 def scarica_futebol_tv_br():
-    risultati, base = [], "https://futebol.tv.br"
-    print("🇧🇷 Controllo futebol.tv.br...")
-    now_br = NOW.astimezone(BR_TZ)
-    for slug, base_d in (("jogos-de-hoje", now_br.date()), ("jogos-de-amanha", (now_br + timedelta(days=1)).date())):
-        try:
-            r = http_get(f"{base}/{slug}", timeout=22)
-            if r.status_code != 200:
-                print(f"ℹ️ futebol.tv.br/{slug}: status={r.status_code}")
-                continue
-            lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
-            cur_time, cur_ev, cur_comp = None, "", ""
-            for ln in lines:
-                mt = re.match(r"^(\d{2}):(\d{2})$", ln)
-                if mt:
-                    cur_time = (int(mt.group(1)), int(mt.group(2))); cur_ev, cur_comp = "", ""; continue
-                if cur_time and not cur_ev and (" x " in ln or " vs " in ln.lower()) and "Ver " not in ln:
-                    cur_ev = re.sub(r"Escudo\s+\S+\s*", "", ln).strip(); continue
-                if cur_time and cur_ev:
-                    yt_chans = risolvi_canali_br(ln)
-                    if yt_chans and classifica_sport(f"futebol {cur_comp} {cur_ev}", f"futebol {cur_comp} {cur_ev}", True, paese="Brasile YouTube") == "Calcio":
-                        dt_it = datetime(base_d.year, base_d.month, base_d.day, cur_time[0], cur_time[1], tzinfo=BR_TZ).astimezone(ROME_TZ)
-                        if MIN_DT <= dt_it <= MAX_DT:
-                            for nc, lyt in yt_chans:
-                                risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": traduci_testo_it(cur_comp or "Calcio"), "evento": traduci_evento_it(cur_ev), "paese": "Brasile YouTube", "canale": nc, "link": lyt, "tipo": "free", "_live": True, "_raw": f"{cur_comp} {cur_ev}"})
-                    elif not cur_comp and len(ln) < 45 and "Escudo" not in ln and "Ver " not in ln:
-                        cur_comp = ln
-        except Exception as e:
-            print(f"⚠️ Errore futebol.tv.br/{slug}: {e}")
-    print(f"✅ futebol.tv.br: {len(risultati)} eventi")
-    return risultati
+    return []
 
 
 def scarica_auvaromaia_br():
@@ -551,49 +493,7 @@ def scarica_gfesporte_br():
 
 
 def scarica_khabar_kz():
-    risultati, khabar_ok = [], False
-    print("🇰🇿 Controllo TV Khabar...")
-    try:
-        r = requests.get(f"https://galam.server-api.lfstrm.tv/channels/559d1f1278d72701950089d8/programs?period={int(MIN_DT.timestamp())}:{int(MAX_DT.timestamp())}", headers=HEADERS, timeout=20)
-        if r.ok:
-            for pr in r.json().get("programs", []):
-                tit, desc, st_ts = (pr.get("title") or "").strip(), (pr.get("description") or "").strip(), pr.get("startTime")
-                if not tit or not st_ts: continue
-                khabar_ok = True
-                dt_it = datetime.fromtimestamp(int(st_ts), tz=timezone.utc).astimezone(ROME_TZ)
-                if MIN_DT <= dt_it <= MAX_DT:
-                    sport = classifica_sport(tit, f"{tit} {desc}", False, paese="Kazakistan", canale="TV Khabar")
-                    if sport:
-                        comp, ev_clean = arricchisci_epg(tit, "", desc, "", sport, "Kazakistan", dt=dt_it)
-                        risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Kazakistan", "canale": "TV Khabar", "link": "https://khabar.kz/ru/online", "tipo": "free", "_live": bool(re.search(LIVE_WORDS_REGEX, f"{tit} {desc}".lower())), "_raw": f"{tit} {desc}"})
-        else:
-            print(f"ℹ️ Khabar API: status={r.status_code}")
-    except Exception as e:
-        print(f"⚠️ Errore Khabar API: {e}")
-    if not khabar_ok:
-        try:
-            r = requests.get("https://khabar.kz/ru/teleprogramma", headers=HEADERS, timeout=20)
-            if r.ok:
-                today_kz, prev_hh, rollover = NOW.astimezone(ALMATY_TZ).date(), None, 0
-                for raw in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines():
-                    mt = re.match(r"^(\d{2}):(\d{2})\s+(.+)$", re.sub(r"\s+", " ", raw).strip())
-                    if not mt: continue
-                    hh, mm, tit = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
-                    if prev_hh is not None and hh < prev_hh and hh < 7: rollover += 1
-                    prev_hh = hh
-                    sport = classifica_sport(tit, tit, False, paese="Kazakistan", canale="TV Khabar")
-                    if sport:
-                        d_real = today_kz + timedelta(days=rollover)
-                        dt_it = datetime(d_real.year, d_real.month, d_real.day, hh, mm, tzinfo=ALMATY_TZ).astimezone(ROME_TZ)
-                        if MIN_DT <= dt_it <= MAX_DT:
-                            comp, ev_clean = arricchisci_epg(tit, "", "", "", sport, "Kazakistan", dt=dt_it)
-                            risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Kazakistan", "canale": "TV Khabar", "link": "https://khabar.kz/ru/online", "tipo": "free", "_live": False, "_raw": tit})
-            else:
-                print(f"ℹ️ Khabar Web: status={r.status_code}")
-        except Exception as e:
-            print(f"⚠️ Errore Khabar Web: {e}")
-    print(f"✅ TV Khabar: {len(risultati)} eventi")
-    return risultati
+    return []
 
 
 def _scarica_epg_pw_channel(channel_id, nome_canale, paese, link, tipo="free", sport_only=False):
@@ -660,48 +560,4 @@ def scarica_azerbaijan_e_armenia():
 
 
 def scarica_tdm_macau():
-    risultati = []
-    print("🇲🇴 Controllo TDM Macau & TDM Sport...")
-    now_macau = NOW.astimezone(MACAU_TZ)
-    canali_tdm = [(1, "https://www.tdm.com.mo/zh-hant/live", False), (2, "https://www.tdm.com.mo/pt/live", False), (3, "https://www.tdm.com.mo/zh-hant/live", True), (4, "https://www.tdm.com.mo/zh-hant/live", True), (5, "https://www.tdm.com.mo/zh-hant/live", True)]
-    for day_off in (0, 1):
-        target_d = (now_macau + timedelta(days=day_off)).date()
-        for cid, link, def_sport_only in canali_tdm:
-            try:
-                r = requests.get(f"https://www.tdm.com.mo/api/v1.0/program-list/{target_d.strftime('%Y-%m-%d')}?channelId={cid}&type=0", headers={"User-Agent": HEADERS["User-Agent"], "Accept": "application/json"}, timeout=15)
-                if not r.ok:
-                    if day_off == 0 and cid in (1, 3):
-                        print(f"ℹ️ TDM Macau ch{cid}: status={r.status_code}")
-                    continue
-                payload = r.json()
-                items = payload if isinstance(payload, list) else []
-                if isinstance(payload, dict):
-                    for key in ("data", "list", "programList", "programs", "result"):
-                        if isinstance(payload.get(key), list): items = payload[key]; break
-                        if isinstance(payload.get(key), dict):
-                            for subk in ("list", "programs", "programList"):
-                                if isinstance(payload[key].get(subk), list): items = payload[key][subk]; break
-                prev_hh, rollover = None, 0
-                for it in items:
-                    if not isinstance(it, dict): continue
-                    tit = (it.get("title") or it.get("programName") or it.get("name") or it.get("program") or "").strip()
-                    t_raw = (it.get("startTime") or it.get("start_time") or it.get("time") or it.get("playTime") or "").strip()
-                    mt = re.search(r"(\d{1,2}):(\d{2})", t_raw)
-                    if not tit or not mt: continue
-                    hh, mm = int(mt.group(1)), int(mt.group(2))
-                    if prev_hh is not None and hh < prev_hh and hh < 7: rollover += 1
-                    prev_hh = hh
-                    ch_raw = (it.get("channelName") or it.get("channel") or "").lower()
-                    cname = "TDM Sport" if ("sport" in ch_raw or "desporto" in ch_raw or "體育" in ch_raw or def_sport_only) else "TDM Macau"
-                    sport = classifica_sport(tit, tit, cname == "TDM Sport", paese="Macao", canale=cname)
-                    if sport:
-                        d_real = target_d + timedelta(days=rollover)
-                        dt_it = datetime(d_real.year, d_real.month, d_real.day, hh, mm, tzinfo=MACAU_TZ).astimezone(ROME_TZ)
-                        if MIN_DT <= dt_it <= MAX_DT:
-                            comp, ev_clean = arricchisci_epg(tit, "", "", "", sport, "Macao", dt=dt_it)
-                            risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Macao", "canale": cname, "link": link, "tipo": "free", "_live": bool(re.search(LIVE_WORDS_REGEX, tit.lower())), "_raw": tit})
-            except Exception as e:
-                if day_off == 0 and cid in (1, 3):
-                    print(f"⚠️ Errore TDM Macau ch{cid}: {e}")
-    print(f"✅ TDM Macau: {len(risultati)} eventi")
-    return risultati
+    return []
