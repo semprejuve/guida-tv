@@ -607,6 +607,17 @@
   {
     "data": "2026-12-04",
     "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Tcheco",
+    "evento": "Slavia Praga x Hradec Králové",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Quarti di finale",
     "evento": "Coverage from the Quarti di finale on the seventh day of the tournament",
@@ -705,6 +716,17 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "14:45",
+    "sport": "Calcio",
+    "competizione": "Campeonato Grego",
+    "evento": "Panetolikos x Olympiacos",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "15:40",
     "sport": "Tennis",
     "competizione": "Sport Tennis • Semifinale",
@@ -778,6 +800,17 @@
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:30",
+    "sport": "Football Americano",
+    "competizione": "NFL RedZone",
+    "evento": "Semana 6",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
   {
@@ -1025,6 +1058,17 @@
   {
     "data": "2026-12-04",
     "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Taça de Portugal",
+    "evento": "Belenenses x Arouca",
+    "paese": "Brasile YouTube",
+    "canale": "N Sports (YouTube)",
+    "link": "https://www.youtube.com/@NSports",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:30",
     "sport": "Basket & NBA",
     "competizione": "Coppa del Mondo",
     "evento": "Serbia - Italia",
@@ -1032,6 +1076,28 @@
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOAT (YouTube)",
+    "link": "https://www.youtube.com/@canalgoatbr",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -1538,6 +1604,28 @@
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "22:00",
+    "sport": "Basket & NBA",
+    "competizione": "Novo Basquete Brasil",
+    "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "22:50",
+    "sport": "Basket & NBA",
+    "competizione": "NBB",
+    "evento": "Franca x São José",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -2236,17 +2324,6 @@
     "data": "2026-12-05",
     "ora": "15:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Lipsia - Magonza",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "15:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Friburgo - TSG Hoffenheim",
     "paese": "Romania",
@@ -2390,17 +2467,6 @@
     "data": "2026-12-05",
     "ora": "16:15",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Levante",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "16:15",
-    "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Rayo Vallecano - Levante",
     "paese": "Romania",
@@ -2443,17 +2509,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Nacional - Benfica",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "16:45",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Tremblant",
@@ -2483,17 +2538,6 @@
     "paese": "Austria",
     "canale": "ORF SPORT +",
     "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Lilla - Auxerre",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
     "tipo": "free"
   },
   {
@@ -2550,28 +2594,6 @@
     "canale": "ESPN 3 BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Hiopos Lleida - La Laguna Tenerife",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Inter",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
-    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -2753,17 +2775,6 @@
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Nottingham Forest - Brighton",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
     "paese": "Francia",
@@ -2851,28 +2862,6 @@
   {
     "data": "2026-12-05",
     "ora": "19:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Firenze - Novara",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "19:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Betclic",
-    "evento": "SC Braga - Benfica",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Detroit Red Wings - Boston Bruins",
@@ -2901,28 +2890,6 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Eredivisie",
-    "evento": "AZ Alkmaar - PSV",
-    "paese": "DAZN Free Francia",
-    "canale": "DAZN Free Francia",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Eredivisie",
-    "evento": "AZ Alkmaar - PSV",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
     "tipo": "free"
   },
   {
@@ -3050,17 +3017,6 @@
     "data": "2026-12-05",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Napoli - Lecce",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "20:45",
-    "sport": "Calcio",
     "competizione": "Ligue 1",
     "evento": "AS Monaco - Angers / Lens - Le Havre AC",
     "paese": "Europa",
@@ -3155,83 +3111,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Celta Vigo",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Pittsburgh Penguins",
-    "paese": "DAZN Free Francia",
-    "canale": "DAZN Free Francia",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Pittsburgh Penguins",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Celta Vigo",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Celta Vigo",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Saragozza - Breogán",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Pittsburgh Penguins",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -3463,17 +3342,6 @@
     "canale": "BandSports",
     "link": "https://bandsports.uol.com.br/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "08:00",
-    "sport": "Atletica",
-    "competizione": "World Athletics",
-    "evento": "Maratona di Valencia",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -3811,17 +3679,6 @@
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
     "evento": "Formula 1 - Gara (GP Abu Dhabi)",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Formula 1",
-    "competizione": "Formula 1 • GP Abu Dhabi",
-    "evento": "Formula 1 - Gara (GP Abu Dhabi)",
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
@@ -4018,17 +3875,6 @@
     "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lazio - Atalanta",
     "paese": "Inghilterra",
@@ -4182,28 +4028,6 @@
   {
     "data": "2026-12-06",
     "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Bristol Flyers - Surrey 89ers",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Bristol Flyers - Surrey 89ers",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
     "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Athletic Bilbao - Real Madrid",
@@ -4222,28 +4046,6 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -4343,39 +4145,6 @@
     "canale": "ESPN 2 BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Sheffield Sharks - Newcastle Eagles",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Busto Arsizio - Macerata",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Sheffield Sharks - Newcastle Eagles",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -4633,17 +4402,6 @@
   {
     "data": "2026-12-06",
     "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Milano - Chieri",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Udinese",
@@ -4684,28 +4442,6 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Cheshire Phoenix - Liverpool",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Cheshire Phoenix - Liverpool",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -4816,39 +4552,6 @@
     "canale": "ESPN 4 BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "NFL: Detroit Lions - Atlanta Falcons",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "NFL: Atlanta Falcons - Detroit Lions",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "NFL RedZone - Week 13",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -5035,39 +4738,6 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid - Betis Siviglia",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid - Betis Siviglia",
-    "paese": "DAZN Free Francia",
-    "canale": "DAZN Free Francia",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid - Betis Siviglia",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "free"
   },
   {
@@ -5336,17 +5006,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -5417,28 +5076,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Málaga",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Málaga",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Málaga",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
@@ -5487,50 +5124,6 @@
     "canale": "ESPN 2 BR",
     "link": "https://www.espn.com.br/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "12:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Barcellona - Força Lleida",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "12:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Baskonia - Obradoiro",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Coruña - Real Madrid",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free Portogallo",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -5853,50 +5446,6 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "FIFA Intercontinental Cup",
-    "evento": "Palmeiras - Toluca",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "FIFA Intercontinental Cup",
-    "evento": "Palmeiras - Toluca",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "FIFA Intercontinental Cup",
-    "evento": "Palmeiras - Toluca",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
@@ -5920,28 +5469,6 @@
   {
     "data": "2026-12-09",
     "ora": "20:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Brescia - Conegliano",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Athletic Bilbao",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Rayo Vallecano - Athletic Bilbao",
@@ -5960,28 +5487,6 @@
     "canale": "Sky Sports+",
     "link": "https://www.skysports.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:30",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Busto Arsizio - Cuneo",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:30",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Chieri - S. Giovanni in Marignano",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -6117,17 +5622,6 @@
   },
   {
     "data": "2026-12-10",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
     "ora": "18:20",
     "sport": "Calcio",
     "competizione": "Conference League",
@@ -6249,17 +5743,6 @@
   },
   {
     "data": "2026-12-11",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
     "ora": "18:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
@@ -6267,61 +5750,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Newcastle Eagles - Liverpool",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Sheffield Sharks - Bristol Flyers",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Surrey 89ers - Leicester Riders",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
   },
   {
@@ -6372,17 +5800,6 @@
     "data": "2026-12-11",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Auxerre - Tolosa",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:45",
-    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Bangor - Linfield",
     "paese": "Inghilterra",
@@ -6411,885 +5828,5 @@
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 2 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Málaga - Barcellona",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Rugby",
-    "competizione": "Challenge Cup",
-    "evento": "Benetton Treviso - Lione",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Leinster - Sale Sharks",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 2 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Roma",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 3 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Bristol Flyers - Newcastle Eagles",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Leicester Riders - Caledonia Gladiators",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Liverpool - London Lions",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Manchester Basketball - Surrey 89ers",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Novara - Busto Arsizio",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Rennes - Monaco",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "S. Giovanni in Marignano - Vallefoglia",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Cheshire Phoenix - Sheffield Sharks",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 3 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Napoli - Milan",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 4 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 5 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 5 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Bologna - Palermo",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 6 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 6 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 7 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 7 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 8 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 8 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Caledonia Gladiators - Surrey 89ers",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "London Lions - Manchester Basketball",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Newcastle Eagles - Sheffield Sharks",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 9 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 9 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 10 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Cuneo - Talmassons",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Manchester Basketball - Newcastle Eagles",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Busto Arsizio - Conegliano",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Leicester Riders - Cheshire Phoenix",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Liverpool - Bristol Flyers",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Sheffield Sharks - Caledonia Gladiators",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Milano - Macerata",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 10 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 11 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 11 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 12 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 12 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 13 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 13 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Bergamo - Busto Arsizio",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 14 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Bristol Flyers - Sheffield Sharks",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Leicester Riders - Newcastle Eagles",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Liverpool - Caledonia Gladiators",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Surrey 89ers - London Lions",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Vallefoglia - Brescia",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Chieri - Cuneo",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Cheshire Phoenix - Manchester Basketball",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 14 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 15 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 15 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 16 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 16 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Caledonia Gladiators - Cheshire Phoenix",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Newcastle Eagles - London Lions",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 17 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 17 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Super League Basketball",
-    "evento": "Sheffield Sharks - Manchester Basketball",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   }
 ]
