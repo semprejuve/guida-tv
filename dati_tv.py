@@ -64,6 +64,26 @@ PAESI_TV = {
             "SuperTennis": {"alias": ["supertennis", "super tennis", "supertennis hd"], "link": "https://www.supertennis.tv/", "sport_only": True, "tipo": "free"},
             "Sportitalia": {"alias": ["sportitalia", "sport italia", "sportitalia hd"], "link": "https://www.sportitalia.it/", "sport_only": True, "tipo": "free"},
             "SoloCalcio": {"alias": ["solocalcio", "solo calcio", "sportitalia solocalcio"], "link": "https://www.sportitalia.it/", "sport_only": True, "tipo": "free"},
+            "Sky Sport Uno": {"ids": ["sky.sport.uno.it"], "alias": ["sky sport uno", "sky sport uno hd", "sky sport 1"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Calcio": {"ids": ["sky.sport.calcio.it"], "alias": ["sky sport calcio", "sky sport calcio hd", "sky sport serie a"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport F1": {"ids": ["sky.sport.f1.it"], "alias": ["sky sport f1", "sky sport f1 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport MotoGP": {"ids": ["sky.sport.motogp.it"], "alias": ["sky sport motogp", "sky sport motogp hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Tennis": {"ids": ["sky.sport.tennis.it"], "alias": ["sky sport tennis", "sky sport tennis hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Arena": {"ids": ["sky.sport.arena.it"], "alias": ["sky sport arena", "sky sport arena hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Basket": {"ids": ["sky.sport.basket.it"], "alias": ["sky sport basket", "sky sport basket hd", "sky sport nba"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Max": {"ids": ["sky.sport.max.it"], "alias": ["sky sport max", "sky sport max hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Mix": {"ids": ["sky.sport.mix.it"], "alias": ["sky sport mix", "sky sport mix hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport Golf": {"ids": ["sky.sport.golf.it"], "alias": ["sky sport golf", "sky sport golf hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 251": {"ids": ["sky.sport..251.it", "sky.sport.251.it"], "alias": ["sky sport 251", "sky sport 251 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 252": {"ids": ["sky.sport..252.it", "sky.sport.252.it"], "alias": ["sky sport 252", "sky sport 252 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 253": {"ids": ["sky.sport..253.it", "sky.sport.253.it"], "alias": ["sky sport 253", "sky sport 253 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 254": {"ids": ["sky.sport..254.it", "sky.sport.254.it"], "alias": ["sky sport 254", "sky sport 254 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 255": {"ids": ["sky.sport..255.it", "sky.sport.255.it"], "alias": ["sky sport 255", "sky sport 255 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Sky Sport 256": {"ids": ["sky.sport..256.it", "sky.sport.256.it"], "alias": ["sky sport 256", "sky sport 256 hd"], "link": "https://sport.sky.it/", "sport_only": True, "tipo": "pay"},
+            "Eurosport 1 IT": {"ids": ["eurosport.italia.it", "eurosport.1.it"], "alias": ["eurosport 1", "eurosport 1 hd", "eurosport 1 italia"], "link": "https://www.discoveryplus.com/it/sport", "sport_only": True, "tipo": "pay"},
+            "Eurosport 2 IT": {"ids": ["eurosport.2.italia.it", "eurosport.2.it"], "alias": ["eurosport 2", "eurosport 2 hd", "eurosport 2 italia"], "link": "https://www.discoveryplus.com/it/sport", "sport_only": True, "tipo": "pay"},
+            "DAZN 1 IT": {"ids": ["dazn.1.it.it", "dazn.1.it"], "alias": ["dazn 1", "dazn 1 hd", "zona dazn"], "link": "https://www.dazn.com/it-IT/home", "sport_only": True, "tipo": "pay"},
+            "DAZN 2 IT": {"ids": ["dazn.2.it.it", "dazn.2.it"], "alias": ["dazn 2", "dazn 2 hd", "zona dazn 2"], "link": "https://www.dazn.com/it-IT/home", "sport_only": True, "tipo": "pay"},
         },
     },
     "Germania": {
@@ -192,9 +212,6 @@ PAESI_TV = {
             "SBT": {"alias": ["sbt", "sbt hd", "sbt sp", "sbt rj"], "link": "https://www.sbt.com.br/ao-vivo", "tipo": "free"},
             "Record": {"alias": ["record", "record tv", "tv record", "record sp", "record rj"], "link": "https://www.playplus.com/", "tipo": "free"},
             "Band": {"alias": ["band", "band tv", "bandeirantes", "tv bandeirantes", "band sp"], "link": "https://www.band.uol.com.br/ao-vivo", "tipo": "free"},
-            "SporTV": {"alias": ["sportv", "sportv hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
-            "SporTV 2": {"alias": ["sportv 2", "sportv2", "sportv 2 hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
-            "SporTV 3": {"alias": ["sportv 3", "sportv3", "sportv 3 hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
             "Premiere": {"alias": ["premiere", "premiere clubes", "premiere fc", "premiere 1"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 2": {"alias": ["premiere 2", "premiere 2 hd"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 3": {"alias": ["premiere 3", "premiere 3 hd"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
@@ -212,9 +229,6 @@ PAESI_TV = {
         "paese_label": "Brasile",
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
         "canali": {
-            "SporTV": {"alias": ["sportv", "sportv hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
-            "SporTV 2": {"alias": ["sportv 2", "sportv2", "sportv 2 hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
-            "SporTV 3": {"alias": ["sportv 3", "sportv3", "sportv 3 hd"], "link": "https://ge.globo.com/sportv/", "sport_only": True, "tipo": "pay"},
             "Premiere": {"alias": ["premiere", "premiere clubes", "premiere 1"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 2": {"alias": ["premiere 2"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 3": {"alias": ["premiere 3"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
@@ -341,7 +355,7 @@ CANALI_BR_INFO = [
     ("A-Leagues (YouTube)", "https://www.youtube.com/@aleagues", [r"a-leagues.*youtube", r"youtube.*a-leagues"]),
 ]
 
-CANALI_BR_ESCLUSI_REGEX = r"\b(?:metr[óo]poles|fpef)\b"
+CANALI_BR_ESCLUSI_REGEX = r"\b(?:metr[óo]poles|fpef|disney\s*\+|sportv)\b"
 
 PAROLE_DA_ESCLUDERE = [
     "telegiornale", "tg1", "tg2", "tg3", "tagesschau", "heute-journal",
@@ -356,6 +370,8 @@ PAROLE_DA_ESCLUDERE = [
     "set sayısı", "hedef süper lig", "avrupa'dan futbol", "maç özel", "maç sonu",
     "rico momento", "nova era", "tragedia heysel", "heysel", "docufilm",
     "welt zu gast", "die tuning profis", "lewis moody", "our future football",
+    "kilencnyilasok", "konkurrenz durch", "die konkurrenz",
+    "sierra canyon", "archbishop stepinac", "spire academy", "hoop hall",
     "comedyserie", "dauerwerbesendung", "storage wars",
     "azərbaycan kinosu", "bədii film", "cizgi serial", "телехикая", "көркем фильм",
     "жаңалықтар", "әнұран", "новости", "新聞", "天氣報告",
@@ -363,7 +379,7 @@ PAROLE_DA_ESCLUDERE = [
 
 TITLE_ONLY_EXCLUDE_REGEX = (
     r"\b(?:notizie|notiziario|news|tg|rassegna\s+stampa|edizioni\s+del\s+tg|vorbericht\w*|analyse\w*|"
-    r"admiral\s+quiz|quiz|știri\w*|stiri\w*|haber\w*|zpr[áa]vy|spr[áa]vy|h[íi]rad[óo]|vesti|ειδ[ήη]σεις|x[əe]b[əe]r\w*)\b"
+    r"admiral\s+quiz|quiz|r[eé]sz|ep\.?\s*\d+|știri\w*|stiri\w*|haber\w*|zpr[áa]vy|spr[áa]vy|h[íi]rad[óo]|vesti|ειδ[ήη]σεις|x[əe]b[əe]r\w*)\b"
 )
 
 NON_SPORT_CATS_REGEX = (
@@ -397,6 +413,8 @@ REPLAY_REGEX = (
 )
 
 ESCLUDI_SPORT_REGEX = [
+    r"\bhyrox\b",
+    r"\b(?:high\s*school|prep\s*school|sierra\s*canyon|archbishop\s*stepinac|spire\s*academy|montverde\s*academy|oak\s*hill\s*academy|hoop\s*hall|eybl|ot7)\b",
     r"\bcurling\b|керлинг|кёрлинг",
     r"\b(?:equitazione|ippica|horse racing|h[íi]pica|equestrian|pferdesport|pferderennen|reitsport|springreiten|dressur|galopp|show jumping|salto ostacoli|lovagl[áa]s|dostihy|hipodrom|at[çc][ıi]l[ıi]q|c[ıi]d[ıi]r|көкпар|кокпар|конный\s+спорт|скачки)\b",
     r"\bp[áa]del\b",
@@ -424,6 +442,7 @@ SECONDA_DIVISIONE_REGEX = (
     r"sub[-\s]?(?:23|21|20|19|18|17|16|15|14|13)|copinha|copa\s+s[ãa]o\s+paulo|ta[çc]a\s+bh|aspirantes|"
     r"youth\s*league|juniores|berretti|serie\s*a2|lvf\s*a2|a2\s*(?:credem|maschile|femminile|\(m\)|\(f\))|"
     r"serie\s*a3|2\.?\s*bundesliga|zweite\s*bundesliga|bundesliga\s*2|3\.?\s*liga|dritte\s*liga|"
+    r"admiral\s*2\.?\s*liga|2\.?\s*liga|erste\s*liga|regionalliga|oberliga|"
     r"segunda\s*divisi[óo]n|laliga\s*hypermotion|laliga\s*2|la\s*liga\s*2|primera\s*federaci[óo]n|"
     r"ligue\s*2|ligue\s*b|efl\s*championship|league\s*one|league\s*two|"
     r"challenge\s*league|challenger\s*pro\s*league|1b\s*pro\s*league|"
@@ -459,11 +478,11 @@ ROMANIA_CALCIO_REGEX = (
 US_SOCCER_REGEX = r"\b(?:mls|major\s+league\s+soccer|usl\s+championship|usl\s+league|usl\s+super\s+league|us\s+open\s+cup|mls\s+next\s+pro|nwsl|canadian\s+premier\s+league|\bcpl\b|canadian\s+championship|leagues\s+cup|concacaf\s+w)\b"
 
 AFRICA_ARAB_CALCIO_REGEX = (
-    r"\b(?:saudi\s+pro\s+league|roshn\s+saudi|king'?s?\s+cup\s+(?:saudi|of\s+champions)|calcio\s+arabo|campionato\s+saudita|"
+    r"\b(?:saudi\s+pro\s+league|roshn\s+saudi|king'?s?\s+cup\s+(?:saudi|of\s+champions)|calcio\s+arabo|campionato\s+saudita|campeonato\s+saudita|"
     r"uae\s+pro\s+league|adnoc\s+pro\s+league|qatar\s+stars\s+league|\bqsl\b|amir\s+cup|oman\s+professional|"
     r"egyptian\s+premier\s+league|botola\s+pro|caf\s+champions|caf\s+confederation|psl\s+south\s+africa|betway\s+premiership|nedbank\s+cup|"
     r"ligue\s+1\s+(?:algeria|tunisia|morocco)|"
-    r"al[\s-]?(?:hilal|nassr|ittihad|ahli|ahly|ettifaq|ittifaq|taawoun|shabab|fateh|fayha|qadsiah|khaleej|riyadh|okhdood|kholood|orubah|raed|wehda|damac|sadd|duhail|rayyan|gharrafa|ain|jazira|wahda|nasr|wasl)|"
+    r"al[\s-]?(?:hilal|nassr|ittihad|ahli|ahly|ettifaq|ittifaq|taawoun|shabab|fateh|fayha|qadsiah|qadisiyah|khaleej|riyadh|okhdood|kholood|orubah|raed|wehda|damac|sadd|duhail|rayyan|gharrafa|ain|jazira|wahda|nasr|wasl)|"
     r"zamalek|pyramids\s+fc|wydad|raja\s+casablanca|esp[ée]rance\s+tunis|[ée]toile\s+du\s+sahel|club\s+africain|mamelodi\s+sundowns|orlando\s+pirates|kaizer\s+chiefs|usm\s+alger|cr\s+belouizdad|mc\s+alger|tp\s+mazembe)\b"
 )
 
@@ -483,7 +502,7 @@ MAGAZINE_ALWAYS_REGEX = (
     r"sport\s*mediaset|sportmediaset|tg\s*sport|studio\s*sport|processo\s+del\s+luned[ìi]|bordocampo|la\s+rosa\s+del\s+calcio|reparto\s+corse|oltre\s+la\s+rete|passaggi|sportabilia|"
     r"si\s+live\s*24|si\s+motori|si\s+cafe|inside\s+city|inside\s+(?:serie\s+a|laliga|premier|bundesliga|ligue|champions|europa|calcio|nfl|nba)|"
     r"tutti\s+in\s+campo|diretta\s+stadio|lo\s+sai\s+che|prima\s+serata|cartellino\s+rosa|otto\s+in\s+punto|speciale\s+cun|tg\s+betsson|admiral\s+quiz|\bquiz\b|"
-    r"supertennis\s+(?:today|tg)|tennis\s+talk|tie\s+book|tie\s+movie|hawk\s+eye|circolando|race\s+to\s+foro|tennis\s+symposium|tutorial\s+pickleball|colpo\s+da\s+campione|"
+    r"supertennis\s+(?:today|tg)|tennis\s+talk|tie\s+break|tie\s+book|tie\s+movie|hawk\s+eye|circolando|race\s+to\s+foro|tennis\s+symposium|tutorial\s+pickleball|colpo\s+da\s+campione|"
     r"moviola|anteprima|prepartita|pre-?partita|postpartita|post-?partita|pre-?gara|post-?gara|paddock|griglia\s+di\s+partenza|highlights|sintesi|i\s+gol\s+del|tutti\s+i\s+gol|zona\s+gol|"
     r"fuorigioco|tiki\s*taka|contropiede|45\s*[-–—]\s*die\s+fu[ßs]{1,2}ball-halbzeit|fu[ßs]{1,2}ball-halbzeit|guten\s+abend\s+football|"
     r"zdfsportstudio\s+(?:uefa\s+)?champions\s+league|aktuelles?\s+sportstudio|doppelpass|fantalk|sky90|bundesliga\s+pur|heimspiel|blickpunkt\s+sport|"
@@ -506,6 +525,8 @@ MAGAZINE_NO_MATCH_REGEX = (
 )
 
 CALCIO_FEMMINILE_REGEX = r"\b(?:femminil[ei]|feminino|feminina|femenin[ao]|f[ée]minin[eo]?|frauen|damen|women'?s?|woman|liga f|uwcl|wsl|nwsl|d1 arkema|frauenfu[ßs]ball|әйелдер|женщин|қыз)\b"
+BASKET_FEMMINILE_REGEX = r"\b(?:femminil[ei]|feminino|feminina|femenin[ao]|f[ée]minin[eo]?|frauen|damen|women'?s?|woman|wnba|lbf|eurocup\s+women|euroleague\s+women|n[őo]i|kad[ıi]n\w*|çbk\s*mersin|cbk\s*mersin|mersin\s*[-–—x]\s*olympiacos|olympiacos\s*[-–—x]\s*mersin|әйелдер|женщин|қыз)\b"
+
 SWISS_LEAGUE_REGEX = r"\b(?:(?:brack\s+)?super\s+league|swiss\s+cup|schweizer\s+cup|coppa\s+svizzera|coupe\s+suisse)\b"
 SWISS_CLUBS_REGEX = r"\b(?:servette|lausanne|losanna|basel|basilea|young\s+boys|lugano|luzern|lucerna|zurich|z[üu]rich|zurigo|st\.?\s*gallen|san\s+gallo|winterthur|sion|thun|thoune|grasshopper|yverdon|aarau|bellinzona|vaduz|xamax|stade\s+nyonnais)\b"
 EURO_CUPS_REGEX = r"\b(?:champions\s+league|europa\s+league|conference\s+league|nations\s+league|mondiali|world\s+cup|europei|euro\s*202\d|amichevol[ei]|testspiel|friendly)\b"
@@ -522,7 +543,7 @@ REGOLE_SPORT = [
     ("Pallanuoto", [r"\bpallanuoto\b", r"\bwater\s*polo\b", r"\bwasserball\b", r"\bwaterpolo\b", r"\bv[íi]zilabda\b", r"\bsutopu\b", r"\bvaterpolo\b", r"\bvodn[íi]\s+p[óo]lo\b", r"водное\s+поло", r"ватерполо", r"πόλο", r"水球"]),
     ("Pallavolo", [r"\bpallavolo\b", r"\bvolley\b", r"\bvolleyball\b", r"\bv[ôo]lei\b", r"\bvoleibol\b", r"\bvolei\b", r"\br[öo]plabda\b", r"\bvoleybol\b", r"\bodbojka\b", r"\bvolejbal\b", r"\bsuperlega\b", r"\bsuperliga\b", r"\blvf\b", r"\bvnl\b", r"\bserie a1\b", r"волейбол", r"одбојка", r"βόλεϊ", r"排球", r"バレー"]),
     ("Basket & NBA", [r"\bnba\b", r"\bwnba\b", r"\bbasket\b", r"\bbasquete\b", r"\bbaloncesto\b", r"\bpallacanestro\b", r"\bbasketball\b", r"\bbaschet\b", r"\bkos[áa]rlabda\b", r"\bbasketbol\b", r"\bko[šs]arka\b", r"\bbasketbal\b", r"\bncaa\b", r"\bncaab\b", r"\beurolega\b", r"\beuroleague\b", r"\beurocup\b", r"\beuroliga\b", r"\bnbb\b", r"\bfiba\b", r"\blega basket\b", r"\bliga endesa\b", r"\bliga acb\b", r"\bliga betclic\b", r"\bmarch madness\b", r"\bbbl\b", r"баскетбол", r"кошарка", r"нба", r"евролига", r"μπάσκετ", r"籃球", r"バスケ", r"bリーグ"]),
-    ("Tennis", [r"\btennis\b", r"\bt[êe]nis\b", r"\btenis\b", r"\btenisz\b", r"\batp\b", r"\bwta\b", r"\bcoppa davis\b", r"\bdavis cup\b", r"\bbillie jean king\b", r"\broland garros\b", r"\bwimbledon\b", r"\baustralian open\b", r"\bus open\b", r"\bchallenger\b", r"тенис", r"теннис", r"τένις", r"網球", r"テニス"]),
+    ("Tennis", [r"\btennis\b", r"\bt[êe]nis\b", r"\btenis\b", r"\btenisz\b", r"\batp\b", r"\bwta\b", r"\bcoppa davis\b", r"\bdavis cup\b", r"\bbillie jean king\b", r"\broland garros\b", r"\bwimbledon\b", r"\baustralian open\b", r"\bus open\b", r"\bchallenger\b", r"\bunited cup\b", r"тенис", r"теннис", r"τένις", r"網球", r"テニス"]),
     ("Hockey su ghiaccio", [r"\b(?:hockey|hokej|jégkorong|nhl|chl)\b|хоккей|нхл"]),
     ("Pallamano", [r"\b(?:pallamano|handball|handbal|kézilabda|házená|h[áa]zen[áa]|andebol|balonmano|hentbol)\b|гандбол|рукомет|χάντμπολ"]),
     ("Rugby", [r"\b(?:rugby|six nations|sei nazioni)\b|ράγκμπι|регби"]),
@@ -538,7 +559,6 @@ REGOLE_SPORT = [
     ("Triathlon", [r"\btriathlon\b"]),
     ("Vela", [r"\b(?:vela|sailing)\b"]),
     ("Canottaggio", [r"\b(?:canottaggio|canoa|rowing|kanu)\b"]),
-    ("Hyrox", [r"\bhyrox\b"]),
     ("Calcio", [
         r"\bcalcio\b", r"\bfutebol\b", r"\bf[úu]tbol\b", r"\bfootball\b", r"\bsoccer\b", r"\bfu[ßs]ball\b", r"\bvoetbal\b",
         r"\bfotbal\b", r"\blabdar[úu]g[áa]s\b", r"\bfoci\b", r"\bfutbal\b", r"\bkopan[áa]\b", r"\bnogomet\b", r"\bfudbal\b",
@@ -596,6 +616,7 @@ MOTORS_VENUES = [
 
 COMP_PATTERNS = [
     (r"\b(?:coppa\s+davis|davis\s+cup)\b", "Coppa Davis"), (r"\bbillie\s+jean\s+king\b", "Billie Jean King Cup"),
+    (r"\bunited\s+cup\b", "United Cup"),
     (r"\batp\s+finals\b", "ATP Finals"), (r"\bwta\s+finals\b", "WTA Finals"),
     (r"\baustralian\s+open\b", "Australian Open"), (r"\broland\s+garros\b", "Roland Garros"), (r"\bwimbledon\b", "Wimbledon"), (r"\bus\s+open\b", "US Open"),
     (r"\b(?:champions\s+hockey\s+league|\bchl\b|hokejov[áa]\s+liga\s+mistr[ůu]|j[ée]gkorong\s*bl)\b", "Champions Hockey League"),
@@ -603,7 +624,7 @@ COMP_PATTERNS = [
     (r"\b(?:uefa\s+|ehf\s+)?europa\s+league\b|\beuropean\s+league\b|лига\s+европы|еуропа\s+лигасы|\bле\b|歐霸", "Europa League"),
     (r"\b(?:uefa\s+)?(?:europa\s+)?conf[eé]rence\s+(?:league|ligue)\b|лига\s+конференций|конференция\s+лигасы|\bлк\b", "Conference League"),
     (r"\b(?:uefa\s+)?nations\s+league\b|лига\s+наций|ұлттар\s+лигасы", "Nations League"),
-    (r"\bserie\s*a1\s+(?:femminile|fineco|donne)\b", "Serie A1 Femminile"), (r"\bserie\s*a1\s+maschile\b", "Serie A1 Maschile"),
+    (r"\bserie\s*a1?\s+(?:femminile|fineco|donne)\b", "Serie A1 Femminile"), (r"\bserie\s*a1?\s+maschile\b", "Serie A1 Maschile"),
     (r"\bsuper\s*lega\b", "SuperLega Maschile"), (r"\bserie\s*b(?:kt)?\b", "Serie BKT"),
     (r"\bserie\s*a\b|\bcampeonato\s+italiano\b|серия\s+а|италия\s+чемпионат\w*|campionatul\s+italiei|意甲", "Serie A"),
     (r"\bcoppa\s+italia\b|\bcopa\s+da\s+it[áa]lia\b|кубок\s+италии|италия\s+кубог\w*", "Coppa Italia"), (r"\bsupercoppa\b", "Supercoppa"),
@@ -653,7 +674,7 @@ SQUADRE_IT = {
     "greece": "Grecia", "griechenland": "Grecia", "grécia": "Grecia", "slovakia": "Slovacchia", "slovensko": "Slovacchia",
     "brazil": "Brasile", "brasil": "Brasile", "brasilien": "Brasile", "brésil": "Brasile", "united states": "Stati Uniti", "usa": "Stati Uniti",
     "mexico": "Messico", "méxico": "Messico", "japan": "Giappone", "japão": "Giappone", "south korea": "Corea del Sud", "china": "Cina", "great britain": "Gran Bretagna",
-    "fc bayern munich": "Bayern Monaco", "bayern munich": "Bayern Monaco", "bayern münchen": "Bayern Monaco", "fc bayern münchen": "Bayern Monaco", "fcb": "Bayern Monaco",
+    "fc bayern munich": "Bayern Monaco", "bayern munich": "Bayern Monaco", "bayern münchen": "Bayern Monaco", "fc bayern münchen": "Bayern Monaco", "bayern de munique": "Bayern Monaco", "munique": "Bayern Monaco", "fcb": "Bayern Monaco",
     "bayer 04 leverkusen": "Bayer Leverkusen", "bayer leverkusen": "Bayer Leverkusen", "b04": "Bayer Leverkusen",
     "rb leipzig": "Lipsia", "rbl": "Lipsia", "vfb stuttgart": "Stoccarda", "bvb": "Borussia Dortmund",
     "eintracht frankfurt": "Eintracht Francoforte", "sge": "Eintracht Francoforte",
@@ -663,7 +684,8 @@ SQUADRE_IT = {
     "sv werder bremen": "Werder Brema", "werder bremen": "Werder Brema", "svw": "Werder Brema",
     "1. fc union berlin": "Union Berlino", "union berlin": "Union Berlino", "fcu": "Union Berlino",
     "borussia mönchengladbach": "Borussia M'gladbach", "borussia monchengladbach": "Borussia M'gladbach", "bmg": "Borussia M'gladbach",
-    "fc augsburg": "Augusta", "fca": "Augusta", "hamburger sv": "Amburgo", "hsv": "Amburgo", "fc st. pauli": "St. Pauli", "scp": "Paderborn",
+    "fc augsburg": "Augusta", "fca": "Augusta", "hamburger sv": "Amburgo", "hsv": "Amburgo", "fc st. pauli": "St. Pauli",
+    "sc paderborn": "Paderborn", "sc paderborn 07": "Paderborn", "paderborn 07": "Paderborn", "scp": "Paderborn",
     "fc barcelona": "Barcellona", "barcelona": "Barcellona", "barca": "Barcellona", "barça": "Barcellona",
     "atlético madrid": "Atlético Madrid", "atletico madrid": "Atlético Madrid", "atlético de madrid": "Atlético Madrid", "atletico de madrid": "Atlético Madrid", "at. madrid": "Atlético Madrid",
     "sevilla fc": "Siviglia", "sevilla": "Siviglia", "athletic club": "Athletic Bilbao", "ath. bilbao": "Athletic Bilbao", "real betis": "Betis Siviglia", "rc celta": "Celta Vigo",
@@ -751,7 +773,7 @@ TEAM_PY_ALIASES = {
     "atleticomadrid": "atleticomadrid", "atleticodemadrid": "atleticomadrid", "atmadrid": "atleticomadrid",
     "siviglia": "sevilla", "sevilla": "sevilla", "villareal": "villarreal", "villarreal": "villarreal", "celta": "celtavigo", "celtavigo": "celtavigo", "rccelta": "celtavigo",
     "realjaen": "jaen", "jaen": "jaen", "atleticopaso": "atleticopaso", "atlpaso": "atleticopaso",
-    "bayernmonaco": "bayern", "bayernmunich": "bayern", "bayernmunchen": "bayern", "bayern": "bayern", "fcb": "bayern",
+    "bayernmonaco": "bayern", "bayernmunich": "bayern", "bayernmunchen": "bayern", "bayerndemunique": "bayern", "munique": "bayern", "bayern": "bayern", "fcb": "bayern",
     "borussiadortmund": "dortmund", "dortmund": "dortmund", "bvb": "dortmund",
     "bayerleverkusen": "leverkusen", "bayer04leverkusen": "leverkusen", "leverkusen": "leverkusen", "b04": "leverkusen",
     "rblipsia": "leipzig", "rbleipzig": "leipzig", "lipsia": "leipzig", "leipzig": "leipzig", "rbl": "leipzig",
@@ -764,7 +786,7 @@ TEAM_PY_ALIASES = {
     "unionberlino": "unionberlin", "unionberlin": "unionberlin", "fcu": "unionberlin",
     "amburgo": "hamburger", "hamburg": "hamburger", "hamburgersv": "hamburger", "hsv": "hamburger",
     "augsburg": "augsburg", "augusta": "augsburg", "fca": "augsburg",
-    "paderborn": "paderborn", "scpaderborn": "paderborn", "scpaderborn07": "paderborn", "scp": "paderborn",
+    "paderborn": "paderborn", "scpaderborn": "paderborn", "scpaderborn07": "paderborn", "paderborn07": "paderborn", "scp": "paderborn",
     "bmg": "gladbach", "borussiamonchengladbach": "gladbach", "borussiamgladbach": "gladbach",
     "manchestercity": "mancity", "mancity": "mancity", "manunited": "manunited", "manchesterunited": "manunited", "manutd": "manunited",
     "liverpool": "liverpool", "arsenal": "arsenal", "chelsea": "chelsea", "tottenham": "tottenham", "tottenhamhotspur": "tottenham",
@@ -813,9 +835,12 @@ def traduci_testo_it(text):
 def traduci_squadra_it(nome):
     n = re.sub(r"\s+", " ", traduci_testo_it(nome or "")).strip()
     if not n: return n
+    n = re.sub(r"\s+aus\s+[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿäöüÄÖÜ' -]+$", "", n).strip()
+    n = re.sub(r",\s*flutlicht.*$", "", n, flags=re.I).strip()
     low = n.lower()
     if low in SQUADRE_IT: return SQUADRE_IT[low]
     low_clean = re.sub(r"\b(?:fc|cf|sc|ac|as|us|ss|sv|vfb|vfl|tsg|fsv|rcd|rc|ogc|losc|afc|sl|sk|gnk)\b", "", low).strip()
+    low_clean = re.sub(r"\s+", " ", low_clean)
     return SQUADRE_IT.get(low_clean, n)
 
 
@@ -823,6 +848,7 @@ def traduci_evento_it(ev_str):
     s = traduci_testo_it(ev_str or "")
     if not s: return s
     s = re.sub(r"^(?:Atletica\s+Leggera|Nuoto|Sci\s+di\s+Fondo|Ciclismo)\s*:\s*", "", s, flags=re.I).strip()
+    s = re.sub(r",\s*flutlicht.*$", "", s, flags=re.I).strip()
     m = re.match(r"^(NFL:\s*)?(.+?)\s+[-–—]\s+(.+)$", s)
     if m and not re.search(r"\b(?:test|gara|qualifiche|prove|sprint|slalom|discesa|super-?g|gigante)\b", s, re.I):
         return f"{m.group(1) or ''}{traduci_squadra_it(m.group(2))} - {traduci_squadra_it(m.group(3))}"
@@ -833,8 +859,9 @@ def norm_team_py(raw):
     s = translit_cyrillic(re.sub(r"\([^)]*\)", " ", (raw or "").lower()))
     for src, dst in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ß", "ss"), ("á", "a"), ("à", "a"), ("ã", "a"), ("é", "e"), ("è", "e"), ("ê", "e"), ("í", "i"), ("ó", "o"), ("ò", "o"), ("ô", "o"), ("ú", "u"), ("ù", "u"), ("ñ", "n"), ("ç", "c"), ("ş", "s"), ("ș", "s"), ("ț", "t"), ("ğ", "g"), ("ı", "i"), ("č", "c"), ("ř", "r"), ("ž", "z"), ("š", "s"), ("ł", "l"), ("ń", "n")):
         s = s.replace(src, dst)
-    s = re.sub(r"\b(?:turul\s*\d+|handbal|baschet|volei|fotbal|ao\s+vivo|direto)\b", " ", s)
+    s = re.sub(r"\b(?:turul\s*\d+|handbal|baschet|volei|fotbal|ao\s+vivo|direto|flutlicht.*)\b", " ", s)
     s = re.sub(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|1|rb)\b", " ", s)
+    s = re.sub(r"\b(?:04|05|07|96|98|18\d{2}|19\d{2})\b", " ", s)
     s = re.sub(r"[^a-z0-9]", "", s)
     return TEAM_PY_ALIASES.get(s, s)
 
@@ -874,6 +901,8 @@ def estrai_match_da_testo(testo):
     if not s_raw: return None
     s_raw = re.sub(r"\s*\((?:ao\s+vivo|em\s+direto|direto|diretta|live|vt)\)\s*$", "", s_raw, flags=re.I)
     s_raw = re.sub(r"\s+[-–—]\s+(?:ao\s+vivo|em\s+direto|direto|diretta|live|vt|en\s+direct|în\s+direct|canl[ıi]|živě|naživo|élő)\b.*$", "", s_raw, flags=re.I).strip()
+    s_raw = re.sub(r",\s*flutlicht.*$", "", s_raw, flags=re.I).strip()
+    s_raw = re.sub(r"\s+aus\s+[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿäöüÄÖÜ' -]{2,25}$", "", s_raw).strip()
     if not s_raw: return None
 
     uc = r"A-ZÀ-ÖØ-ÞĀČĎĚĞİŁŃŐŘŠŞȘŤŢŮŰŽА-ЯЁҚӨҮҰӘҒҺІЈЉЊЋЏΑ-Ω"
@@ -892,12 +921,12 @@ def estrai_match_da_testo(testo):
     bad_side = (
         r"^\d+[aª°.]?\s*(?:g|giornata|round|etapa|tur|spieltag|kolo)?$|"
         r"\b(?:\d+[aª°]\s*g\.?|etapa|tur|turul|kolo|giornata|coppa|davis|superlega|credem|banca|fineco|serie\s*[ab]1?|"
-        r"champions|europa|conference|stagione|episode|ep|manche|lauf|spieltag|runde|round|singolare|doppio|"
+        r"champions|europa|conference|stagione|episode|ep|manche|lauf|spieltag|runde|round|singolare|doppio|flutlicht|"
         r"qualifiche|prove|sprint|gara|test|premier|laliga|bundesliga|ligue\s*1|eredivisie|pallavolo|pallanuoto|tennis|calcio|basket|"
         r"diretta|live|ao\s+vivo|em\s+direto|direto|rai|supertennis|202\d|"
         r"arena|stadion|stadium|pavilion|challenge|academy|mnd|in\s+[a-zäöüßà-ÿ]+(?:,\s*[a-zäöüßà-ÿ]+)?)\b"
     )
-    trail_noise_re = r"\s+(?:turul\s*\d+|handbal|baschet|volei|fotbal|hokej|futsal)\s*$"
+    trail_noise_re = r"(?:,\s*\d{1,2}|\s+(?:turul\s*\d+|handbal|baschet|volei|fotbal|hokej|futsal))\s*$"
 
     def clean_side(side, is_right=False):
         s = re.sub(stage_prefix_re, "", side.strip(" -–—:.,"), flags=re.I).strip()
@@ -973,7 +1002,7 @@ def estrai_winter_dettagli(sport, full_text, title_text=""):
             if re.search(r"\bhalf[-\s]*pipe\b", low): return "Halfpipe"
             if re.search(r"\b(?:snowboard\s*cross|boardercross|sbx)\b", low): return "Snowboard Cross"
             if re.search(r"\bparallel[-\s]*(?:riesen)?slalom|gigante\s+parallelo|parallelo|pgs\b", low): return "Gigante Parallelo"
-            if re.search(r"\bslalom\b", low): return "Slopestyle" if "slopestyle" in low else "Slalom Parallelo"
+            if re.search(r"\bslalom\b", low): return "Slalom Parallelo"
             return ""
         if re.search(r"\b(?:riesenslalom|slalom\s+g[ée]ant|slalom\s+gigante|gigante)\b", low): return "Slalom Gigante"
         if re.search(r"\bsuper[-\s]*g\b", low): return "Super-G"
@@ -1104,10 +1133,15 @@ def classifica_sport(title_text, full_text_for_checks, canale_solo_sport=False, 
         if sport_name == "Calcio":
             if re.search(r"\b(?:gp|gran\s+premio|grand\s+prix|motogp|moto\s*[23]|formula\s*1|f1|rennen|trofeo\s+pirelli|superbike|marathon|maratona)\b", t):
                 return None
+            if re.search(r"\b(?:çbk\s*mersin|cbk\s*mersin|mersin\s*[-–—x]\s*olympiacos|olympiacos\s*[-–—x]\s*mersin|eurocup\s+women|euroleague\s+women)\b", t):
+                return None
             if re.search(r"\bserie\s*b(?:kt)?\b", t):
                 if paese not in ("Italia", "DAZN Free Italia", "") or re.search(r"\b(?:brasil|brasileir|argentin|ecuador|colombia|chile|rugby|basket|volley|pallavolo)\b", t):
                     return None
             if paese == "Svizzera" and not re.search(EURO_CUPS_REGEX, t) and (re.search(SWISS_LEAGUE_REGEX, t) or re.search(SWISS_CLUBS_REGEX, t)):
+                return None
+        elif sport_name == "Basket & NBA":
+            if re.search(BASKET_FEMMINILE_REGEX, t):
                 return None
         elif sport_name == "Golf":
             if re.search(r"\b(?:vw|volkswagen|tuning|schraubersoap|gti|tdi|automobil\w*)\b", t):
@@ -1139,5 +1173,6 @@ def classifica_sport(title_text, full_text_for_checks, canale_solo_sport=False, 
                     return res
     if canale_solo_sport and re.search(r"(\bx\b|vs\.?|×|対|\s-\s|\s–\s|\s—\s|\s·\s|\s@\s)", tl):
         if re.search(r"\bserie\s*b(?:kt)?\b", t): return None
+        if re.search(BASKET_FEMMINILE_REGEX, t): return None
         return "Match Sconosciuto"
     return None
