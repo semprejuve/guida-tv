@@ -3,76 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guida TV Sport Gratis & Pay</title>
+  <title>Guida TV Sport • Free & Pay</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-hover: #273549;
-      --border: #334155;
-      --text: #f8fafc;
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-elev: #1a2640;
+      --surface-hover: #213050;
+      --border: #23324d;
+      --border-strong: #33486e;
+      --text: #f1f5f9;
+      --text-dim: #cbd5e1;
       --muted: #94a3b8;
-      --accent: #22c55e;
-      --accent-blue: #38bdf8;
-      --accent-mag: #a78bfa;
-      --dazn: #facc15;
-      --pay: #f59e0b;
+      --free: #10b981;
+      --free-text: #34d399;
+      --pay: #d97706;
+      --pay-text: #fbbf24;
+      --live: #f43f5e;
+      --live-text: #fda4af;
+      --blue: #38bdf8;
+      --mag: #a78bfa;
+      --dazn: #eab308;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding-bottom: 50px;
+      line-height: 1.45;
+      padding-bottom: 56px;
+      -webkit-font-smoothing: antialiased;
     }
     header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      background: linear-gradient(180deg, #111a2e 0%, #0b1120 100%);
       border-bottom: 1px solid var(--border);
-      padding: 22px 16px;
+      padding: 20px 16px 18px;
       text-align: center;
     }
-    header h1 { font-size: 1.75rem; margin-bottom: 6px; }
-    header p { color: var(--muted); font-size: 0.95rem; }
+    header h1 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    header p { color: var(--muted); font-size: 0.88rem; }
     .bot-status {
       display: inline-block;
       margin-top: 8px;
-      font-size: 0.8rem;
-      color: var(--accent);
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.3);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--free-text);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.28);
       padding: 3px 10px;
       border-radius: 999px;
     }
-    .container { max-width: 1100px; margin: 0 auto; padding: 18px 14px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 16px 14px; }
 
-    .search-wrap {
-      position: relative;
-      margin-bottom: 14px;
-    }
+    .search-wrap { position: relative; margin-bottom: 12px; }
     .search-box {
       width: 100%;
-      padding: 13px 42px 13px 16px;
-      border-radius: 12px;
+      padding: 12px 42px 12px 15px;
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: var(--card);
+      background: var(--surface);
       color: var(--text);
-      font-size: 1rem;
+      font-size: 0.98rem;
       outline: none;
+      transition: border-color 0.15s;
     }
-    .search-box:focus { border-color: var(--accent-blue); }
+    .search-box::placeholder { color: #64748b; }
+    .search-box:focus { border-color: var(--blue); }
     .search-clear {
       position: absolute;
       right: 10px;
       top: 50%;
       transform: translateY(-50%);
-      background: #0f172a;
+      background: var(--bg);
       color: var(--muted);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      width: 28px;
-      height: 28px;
-      font-size: 0.85rem;
+      border-radius: 7px;
+      width: 26px;
+      height: 26px;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
       display: none;
@@ -80,89 +93,84 @@
       justify-content: center;
     }
     .search-clear.visible { display: flex; }
-    .search-clear:hover { color: var(--text); border-color: var(--accent-blue); }
+    .search-clear:hover { color: var(--text); border-color: var(--blue); }
 
     .filters-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 12px;
-      margin-bottom: 12px;
+      gap: 10px;
+      margin-bottom: 10px;
     }
-    .filter-section { margin-bottom: 14px; }
+    .filter-section { margin-bottom: 12px; }
     .filters-grid .filter-section { margin-bottom: 0; }
     .filter-label {
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.07em;
       color: var(--muted);
-      margin-bottom: 7px;
+      margin-bottom: 5px;
       display: block;
       font-weight: 700;
     }
     .filter-select {
       width: 100%;
-      padding: 11px 38px 11px 14px;
+      padding: 10px 36px 10px 13px;
       border-radius: 10px;
       border: 1px solid var(--border);
-      background-color: var(--card);
+      background-color: var(--surface);
       color: var(--text);
-      font-size: 0.96rem;
-      font-weight: 700;
+      font-size: 0.93rem;
+      font-weight: 600;
       cursor: pointer;
       outline: none;
       appearance: none;
       background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2394a3b8' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 6.2a.75.75 0 0 1 1.06 0L8 8.94l2.74-2.74a.75.75 0 1 1 1.06 1.06l-3.27 3.27a.75.75 0 0 1-1.06 0L4.2 7.26a.75.75 0 0 1 0-1.06z'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 12px center;
+      background-position: right 11px center;
     }
-    .filter-select:focus, .filter-select:hover { border-color: var(--accent-blue); }
-    .filter-select optgroup { background-color: #0f172a; color: var(--accent-blue); font-weight: 700; }
-    .filter-select option { background-color: var(--card); color: var(--text); font-weight: 600; }
+    .filter-select:focus, .filter-select:hover { border-color: var(--blue); }
+    .filter-select optgroup { background-color: var(--bg); color: var(--blue); font-weight: 700; }
+    .filter-select option { background-color: var(--surface); color: var(--text); font-weight: 600; }
 
-    .type-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
+    .type-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
     .type-pill {
       flex: 1 1 110px;
-      background: var(--card);
-      color: var(--text);
+      background: var(--surface);
+      color: var(--text-dim);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 0.9rem;
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 0.88rem;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
-      transition: background 0.15s, border-color 0.15s;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
     }
-    .type-pill:hover { background: var(--card-hover); }
-    .type-pill.active[data-type="tutti"] { background: var(--accent-blue); color: #082f49; border-color: var(--accent-blue); }
-    .type-pill.active[data-type="free"] { background: var(--accent); color: #052e16; border-color: var(--accent); }
-    .type-pill.active[data-type="pay"] { background: var(--pay); color: #451a03; border-color: var(--pay); }
+    .type-pill:hover { background: var(--surface-elev); color: var(--text); }
+    .type-pill.active[data-type="tutti"] { background: rgba(56, 189, 248, 0.16); color: var(--blue); border-color: rgba(56, 189, 248, 0.55); }
+    .type-pill.active[data-type="free"] { background: rgba(16, 185, 129, 0.18); color: var(--free-text); border-color: rgba(16, 185, 129, 0.55); }
+    .type-pill.active[data-type="pay"] { background: rgba(217, 119, 6, 0.18); color: var(--pay-text); border-color: rgba(217, 119, 6, 0.55); }
 
     .days-row {
       display: flex;
       flex-wrap: nowrap;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
       scrollbar-width: none;
       -ms-overflow-style: none;
-      padding-bottom: 4px;
+      padding-bottom: 3px;
       transition: opacity 0.2s;
     }
-    .days-row.dimmed { opacity: 0.45; }
+    .days-row.dimmed { opacity: 0.42; }
     .days-row::-webkit-scrollbar { display: none; }
     .day-pill {
       flex: 1 0 auto;
-      min-width: 82px;
-      background: var(--card);
-      color: var(--text);
+      min-width: 80px;
+      background: var(--surface);
+      color: var(--text-dim);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 10px;
+      border-radius: 9px;
+      padding: 7px 10px;
       cursor: pointer;
       text-align: center;
       white-space: nowrap;
@@ -172,50 +180,67 @@
       gap: 1px;
       transition: background 0.15s, border-color 0.15s;
     }
-    .day-pill:hover { background: var(--card-hover); }
-    .day-pill .d-top { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px; color: var(--muted); }
-    .day-pill .d-sub { font-size: 0.85rem; font-weight: 700; }
-    .day-pill.active { background: var(--accent); color: #052e16; border-color: var(--accent); }
-    .day-pill.active .d-top { color: #052e16; }
+    .day-pill:hover { background: var(--surface-elev); color: var(--text); }
+    .day-pill .d-top { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.05em; color: var(--muted); }
+    .day-pill .d-sub { font-size: 0.84rem; font-weight: 700; }
+    .day-pill.active { background: rgba(16, 185, 129, 0.18); color: var(--free-text); border-color: rgba(16, 185, 129, 0.6); }
+    .day-pill.active .d-top { color: var(--free-text); }
 
-    .stats {
-      margin: 14px 0;
-      font-size: 0.9rem;
+    .toolbar-row {
+      margin: 12px 0 14px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.85rem;
       color: var(--muted);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
-    }
-    .stats-right {
-      display: flex;
-      align-items: center;
       gap: 10px;
-      flex-wrap: wrap;
     }
-    .reset-btn {
-      background: rgba(248, 113, 113, 0.14);
-      color: #fca5a5;
-      border: 1px solid rgba(248, 113, 113, 0.35);
+    .toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .view-toggle {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
       border-radius: 8px;
+      padding: 2px;
+    }
+    .view-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      border-radius: 6px;
       padding: 4px 10px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .view-btn.active { background: var(--surface-elev); color: var(--text); }
+    .reset-btn {
+      background: rgba(244, 63, 94, 0.12);
+      color: var(--live-text);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      border-radius: 7px;
+      padding: 4px 9px;
+      font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
       display: none;
     }
     .reset-btn.visible { display: inline-block; }
-    .reset-btn:hover { background: rgba(248, 113, 113, 0.25); }
+    .reset-btn:hover { background: rgba(244, 63, 94, 0.22); }
 
     .search-banner {
-      margin: 10px 0 14px;
+      margin: 8px 0 14px;
       padding: 9px 13px;
       border-radius: 10px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
       color: #bae6fd;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 600;
       display: flex;
       justify-content: space-between;
@@ -225,10 +250,10 @@
     }
 
     .concluded-box {
-      margin: 14px 0 18px;
-      background: #131d31;
+      margin: 10px 0 16px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       overflow: hidden;
     }
     .concluded-toggle {
@@ -236,76 +261,126 @@
       background: transparent;
       border: none;
       color: var(--muted);
-      padding: 11px 14px;
-      font-size: 0.9rem;
+      padding: 10px 14px;
+      font-size: 0.86rem;
       font-weight: 700;
       display: flex;
       justify-content: space-between;
       align-items: center;
       cursor: pointer;
     }
-    .concluded-toggle:hover { background: rgba(148, 163, 184, 0.08); color: var(--text); }
-    .concluded-panel { display: none; padding: 0 14px 14px; border-top: 1px solid var(--border); }
-    .concluded-panel.open { display: block; padding-top: 14px; }
-    .day-group { margin-top: 18px; }
-    .day-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      padding: 8px 12px;
-      background: #172033;
-      border-left: 4px solid var(--accent);
+    .concluded-toggle:hover { background: rgba(148, 163, 184, 0.06); color: var(--text); }
+    .concluded-panel { display: none; padding: 0 12px 12px; border-top: 1px solid var(--border); }
+    .concluded-panel.open { display: block; padding-top: 12px; }
+
+    .day-group { margin-top: 16px; }
+    .slot-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      padding: 7px 12px;
+      background: #10182b;
+      border-left: 3px solid var(--border-strong);
       border-radius: 6px;
       margin-bottom: 10px;
-      text-transform: capitalize;
     }
-    .day-title.mag { background: #1d1836; border-left-color: var(--accent-mag); color: #ede9fe; }
+    .slot-header.live-slot {
+      border-left-color: var(--live);
+      color: var(--live-text);
+      background: rgba(244, 63, 94, 0.08);
+    }
+    .slot-header.prime-slot {
+      border-left-color: var(--free);
+      color: #d1fae5;
+    }
+    .slot-header.mag {
+      border-left-color: var(--mag);
+      color: #ede9fe;
+    }
+    .slot-count { font-size: 0.76rem; color: var(--muted); font-weight: 700; }
+
     .events-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 11px;
       align-items: start;
     }
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
+      border-radius: 12px;
+      padding: 13px 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 10px;
+      transition: border-color 0.15s;
     }
-    .card:hover { border-color: var(--accent-blue); }
-    .card.magazine { border-color: rgba(167, 139, 250, 0.3); }
-    .card.magazine:hover { border-color: var(--accent-mag); }
-    .card.concluded { opacity: 0.78; background: #182234; }
+    .card:hover { border-color: var(--border-strong); }
+    .card.live-card { border-color: rgba(244, 63, 94, 0.42); }
+    .card.magazine { border-color: rgba(167, 139, 250, 0.28); }
+    .card.concluded { opacity: 0.72; background: #101829; }
+
     .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .time-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .time-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .time-badge {
-      background: #0f172a;
-      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
       font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-      border: 1px solid var(--border);
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
     }
-    .card.magazine .time-badge { color: var(--accent-mag); }
     .card.concluded .time-badge { color: var(--muted); }
     .live-badge {
-      background: rgba(239, 68, 68, 0.16);
-      color: #fca5a5;
-      border: 1px solid rgba(239, 68, 68, 0.45);
-      font-size: 0.72rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(244, 63, 94, 0.15);
+      color: var(--live-text);
+      border: 1px solid rgba(244, 63, 94, 0.4);
+      font-size: 0.69rem;
       font-weight: 800;
-      padding: 3px 7px;
-      border-radius: 6px;
-      letter-spacing: 0.3px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
     }
-    .sport-tag { font-size: 0.8rem; color: var(--accent-blue); font-weight: 600; }
-    .card.magazine .sport-tag { color: var(--accent-mag); }
-    .comp-name { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; margin-top: 8px; }
-    .event-title { font-size: 1.03rem; font-weight: 700; color: var(--text); }
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--live);
+    }
+    .sport-tag {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .card.magazine .sport-tag { color: var(--mag); }
+    .comp-name {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 8px;
+    }
+    .event-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.32;
+      margin-top: 2px;
+    }
 
     .card-tabs {
       display: flex;
@@ -316,30 +391,24 @@
     .card-tab-btn {
       flex: 1;
       padding: 5px 8px;
-      border-radius: 8px;
+      border-radius: 7px;
       border: 1px solid var(--border);
-      background: #0f172a;
+      background: var(--bg);
       color: var(--muted);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.15s;
     }
-    .card-tab-btn:hover { color: var(--text); border-color: var(--accent-blue); }
-    .card-tab-btn.active-free { background: rgba(34, 197, 94, 0.16); color: #4ade80; border-color: rgba(34, 197, 94, 0.55); }
-    .card-tab-btn.active-pay { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border-color: rgba(245, 158, 11, 0.55); }
+    .card-tab-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .card-tab-btn.active-free { background: rgba(16, 185, 129, 0.15); color: var(--free-text); border-color: rgba(16, 185, 129, 0.5); }
+    .card-tab-btn.active-pay { background: rgba(217, 119, 6, 0.15); color: var(--pay-text); border-color: rgba(217, 119, 6, 0.5); }
 
-    .card-channels {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .card-channels.no-tabs {
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-    }
-    .channel-pane { display: flex; flex-direction: column; gap: 6px; }
+    .card-channels { display: flex; flex-direction: column; gap: 5px; }
+    .card-channels.no-tabs { padding-top: 8px; border-top: 1px solid var(--border); }
+    .channel-pane { display: flex; flex-direction: column; gap: 5px; }
     .channel-pane.hidden { display: none; }
+
     .channel-row {
       display: flex;
       justify-content: space-between;
@@ -347,78 +416,123 @@
       gap: 8px;
       padding: 6px 9px;
       border-radius: 8px;
-      background: #0f172a;
+      background: var(--bg);
       border: 1px solid transparent;
       text-decoration: none;
-      color: #e2e8f0;
+      color: var(--text-dim);
       font-size: 0.82rem;
       font-weight: 600;
-      transition: border-color 0.15s, background 0.15s;
+      transition: border-color 0.15s, background 0.15s, color 0.15s;
     }
-    .channel-row:hover { border-color: var(--accent-blue); background: #162238; }
-    .channel-row.dazn { color: var(--dazn); border-color: rgba(250, 204, 21, 0.28); }
-    .channel-row.dazn:hover { border-color: var(--dazn); }
-    .channel-row.pay { border-color: rgba(245, 158, 11, 0.25); }
-    .channel-row.pay:hover { border-color: var(--pay); }
+    .channel-row:hover { border-color: var(--blue); background: #101b33; color: var(--text); }
+    .channel-row.dazn { color: #fde047; border-color: rgba(234, 179, 8, 0.25); }
     .channel-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .channel-time { color: var(--muted); font-weight: 500; font-size: 0.76rem; }
-    .channel-open {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: #082f49;
-      background: var(--accent-blue);
-      padding: 3px 8px;
-      border-radius: 6px;
+    .channel-time { color: var(--muted); font-weight: 500; font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+    .ch-badge {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 2px 7px;
+      border-radius: 5px;
       white-space: nowrap;
       flex-shrink: 0;
     }
-    .channel-row.pay .channel-open { background: var(--pay); color: #451a03; }
-    .extra-channels { display: none; flex-direction: column; gap: 6px; }
+    .ch-badge.free { background: rgba(16, 185, 129, 0.16); color: var(--free-text); }
+    .ch-badge.pay { background: rgba(217, 119, 6, 0.16); color: var(--pay-text); }
+
+    .extra-channels { display: none; flex-direction: column; gap: 5px; }
     .extra-channels.open { display: flex; }
     .toggle-channels-btn {
       width: 100%;
-      background: rgba(56, 189, 248, 0.08);
-      color: var(--accent-blue);
-      border: 1px dashed rgba(56, 189, 248, 0.35);
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 0.8rem;
+      background: transparent;
+      color: var(--blue);
+      border: 1px dashed rgba(56, 189, 248, 0.3);
+      border-radius: 7px;
+      padding: 5px 8px;
+      font-size: 0.77rem;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
-      transition: background 0.15s;
     }
-    .toggle-channels-btn:hover { background: rgba(56, 189, 248, 0.18); }
+    .toggle-channels-btn:hover { background: rgba(56, 189, 248, 0.08); }
+
+    /* Compact List View */
+    .events-list { display: flex; flex-direction: column; gap: 6px; }
+    .list-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 13px;
+      display: grid;
+      grid-template-columns: 92px 1fr minmax(220px, 340px);
+      gap: 12px;
+      align-items: center;
+    }
+    .list-row:hover { border-color: var(--border-strong); }
+    .list-row.live-card { border-color: rgba(244, 63, 94, 0.42); }
+    .list-row.concluded { opacity: 0.72; background: #101829; }
+    .list-time-col { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+    .list-main-col { min-width: 0; }
+    .list-meta-line {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      font-size: 0.71rem;
+      color: var(--muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .list-sport-inline { color: var(--blue); font-weight: 700; }
+    .list-ev-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2px;
+    }
+    .list-ch-col { display: flex; flex-direction: column; gap: 4px; }
+
+    @media (max-width: 740px) {
+      .list-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .list-time-col { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+
     .empty-msg {
       text-align: center;
-      padding: 34px 20px;
-      background: var(--card);
-      border-radius: 14px;
+      padding: 30px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
       color: var(--muted);
-      margin-top: 14px;
+      margin-top: 12px;
     }
     .hint-jumps { margin-top: 12px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
     .hint-btn {
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--accent-blue);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      padding: 6px 12px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--blue);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 5px 11px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
     }
-    .hint-btn:hover { background: rgba(56, 189, 248, 0.25); }
+    .hint-btn:hover { background: rgba(56, 189, 248, 0.22); }
+
     .channels-directory {
-      margin-top: 38px;
-      background: var(--card);
+      margin-top: 34px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
+      border-radius: 12px;
+      padding: 16px;
     }
-    .channels-directory h2 { font-size: 1.1rem; margin-bottom: 10px; }
-    .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; font-size: 0.85rem; }
-    .dir-box h3 { font-size: 0.9rem; margin-bottom: 5px; color: var(--accent-blue); }
+    .channels-directory h2 { font-size: 1.02rem; margin-bottom: 10px; }
+    .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; font-size: 0.83rem; }
+    .dir-box h3 { font-size: 0.86rem; margin-bottom: 5px; color: var(--blue); }
     .dir-box a { display: inline-block; color: var(--muted); text-decoration: none; margin-right: 8px; margin-bottom: 4px; }
     .dir-box a:hover { color: var(--text); text-decoration: underline; }
   </style>
@@ -426,7 +540,7 @@
 <body>
   <header>
     <h1>📺 Guida TV Sport</h1>
-    <p>Free & Pay TV (IT • EU • UK • FR • DE • USA • BR) • Satellite FTA • YouTube • DAZN Free ⚡</p>
+    <p>Free & Pay TV (IT • EU • UK • FR • DE • USA • BR) • Satellite FTA • YouTube • DAZN Free</p>
     <div id="botStatus" class="bot-status" style="display:none;"></div>
   </header>
 
@@ -438,12 +552,12 @@
 
     <div class="filters-grid">
       <div class="filter-section">
-        <label class="filter-label" for="sportSelect">🏅 Scegli lo sport</label>
+        <label class="filter-label" for="sportSelect">Sport</label>
         <select id="sportSelect" class="filter-select"></select>
       </div>
 
       <div class="filter-section">
-        <label class="filter-label" for="countrySelect">🌍 Nazione / Piattaforma</label>
+        <label class="filter-label" for="countrySelect">Nazione / Piattaforma</label>
         <select id="countrySelect" class="filter-select"></select>
       </div>
     </div>
@@ -455,15 +569,19 @@
     </div>
 
     <div class="filter-section">
-      <span class="filter-label">📅 Giorno</span>
+      <span class="filter-label">Giorno</span>
       <div class="days-row" id="dayFilters"></div>
     </div>
 
-    <div class="stats">
+    <div class="toolbar-row">
       <span id="resultsCount">Caricamento eventi...</span>
-      <div class="stats-right">
+      <div class="toolbar-right">
         <button type="button" id="resetFiltersBtn" class="reset-btn">↺ Azzera filtri</button>
-        <span>🕒 Ora italiana</span>
+        <div class="view-toggle" id="viewToggle">
+          <button type="button" class="view-btn active" data-view="card">🟦 Card</button>
+          <button type="button" class="view-btn" data-view="list">☰ Lista</button>
+        </div>
+        <span>Ora IT</span>
       </div>
     </div>
 
@@ -473,14 +591,17 @@
       <h2>🔗 Accesso rapido ai canali ufficiali</h2>
       <div class="dir-grid">
         <div class="dir-box">
-          <h3>🇮🇹 Italia Free</h3>
-          <a href="https://www.raiplay.it/dirette" target="_blank">RaiPlay / Play Sport</a>
+          <h3>🇮🇹 Italia Free & Pay</h3>
+          <a href="https://www.raiplay.it/dirette" target="_blank">RaiPlay / Rai Sport</a>
           <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank">Mediaset Infinity</a>
           <a href="https://tv8.it/streaming" target="_blank">TV8</a>
           <a href="https://www.cielotv.it/streaming.html" target="_blank">Cielo</a>
           <a href="https://www.supertennis.tv/" target="_blank">SuperTennis</a>
           <a href="https://www.sportitalia.it/" target="_blank">Sportitalia</a>
-          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank">LVF Femminile YT</a>
+          <a href="https://sport.sky.it/" target="_blank">Sky Sport / NOW</a>
+          <a href="https://www.dazn.com/it-IT/home" target="_blank">DAZN IT</a>
+          <a href="https://eurovisionsport.com/" target="_blank">Eurovision Sport</a>
+          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank">LVF YT</a>
         </div>
         <div class="dir-box">
           <h3>🇪🇺 TV Europee</h3>
@@ -493,7 +614,7 @@
           <a href="https://www.canalplus.com/sport/" target="_blank">Canal+ / beIN FR</a>
           <a href="https://www.ardmediathek.de/live" target="_blank">ARD / ZDF / ran</a>
           <a href="https://www.skysport.de/" target="_blank">Sky / DAZN DE</a>
-          <a href="https://www.rsi.ch/play/tv/sport" target="_blank">RSI Play / ORF / ServusTV</a>
+          <a href="https://www.rsi.ch/play/tv/sport" target="_blank">RSI / ORF / ServusTV</a>
           <a href="https://www.digisport.ro/live" target="_blank">Digi / Prima Sport</a>
           <a href="https://www.rtp.pt/play/direto/rtpdesporto1" target="_blank">RTP / DAZN PT</a>
         </div>
@@ -505,8 +626,8 @@
           <a href="https://www.telemundodeportes.com/" target="_blank">Telemundo / Ahora</a>
           <a href="https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140" target="_blank">Fandango USA</a>
           <a href="https://www.tsn.ca/" target="_blank">TSN / Sportsnet CA</a>
-          <a href="https://globoplay.globo.com/" target="_blank">Globo / SporTV / Premiere</a>
-          <a href="https://khabar.kz/ru/online" target="_blank">Khabar / CBC / TDM</a>
+          <a href="https://globoplay.globo.com/" target="_blank">Globo / Premiere BR</a>
+          <a href="https://cbcsport.az/canli/" target="_blank">CBC Sport / İctimai</a>
         </div>
         <div class="dir-box">
           <h3>▶️ YouTube & ⚡ DAZN</h3>
@@ -517,11 +638,11 @@
           <a href="https://www.youtube.com/@xsports.brasil" target="_blank">Xsports</a>
           <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank">SportyNet</a>
           <a href="https://www.youtube.com/@espnbrasil" target="_blank">ESPN Brasil</a>
+          <a href="https://www.youtube.com/@cnnesportes" target="_blank">CNN Esportes</a>
           <a href="https://www.youtube.com/@LiveModeTV_PT" target="_blank">LiveModeTV PT</a>
           <a href="https://www.youtube.com/@CayoTV" target="_blank">CayoTV ES</a>
           <a href="https://www.youtube.com/@bundesliga" target="_blank">Bundesliga YT</a>
           <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank">DAZN Free</a>
-          <a href="https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0" target="_blank">ABEMA JP</a>
         </div>
       </div>
     </div>
@@ -529,7 +650,7 @@
 
   <script>
     const MAGAZINE_KEY = "Programmi & Magazine";
-    const STORAGE_KEY = "guidaTvSportFilters_v1";
+    const STORAGE_KEY = "guidaTvSportFilters_v2";
 
     const sportIcons = {
       "Calcio": "⚽", "Pallavolo": "🏐", "Basket & NBA": "🏀", "Formula 1": "🏎️",
@@ -538,7 +659,7 @@
       "Pallamano": "🤾", "Pallanuoto": "🤽", "Rugby": "🏉", "Nuoto": "🏊",
       "Atletica": "🏃", "Ciclismo": "🚴", "Baseball": "⚾", "Golf": "⛳",
       "Snooker & Darts": "🎱", "Badminton": "🏸", "Ginnastica": "🤸", "Scherma": "🤺",
-      "Triathlon": "🏊", "Vela": "⛵", "Canottaggio": "🚣", "Hyrox": "🏋️",
+      "Triathlon": "🏊", "Vela": "⛵", "Canottaggio": "🚣",
       "Football Americano": "🏈", "College Football": "🎓", "Altri Sport": "🎯",
       "Programmi & Magazine": "📺"
     };
@@ -572,16 +693,16 @@
       "Belgio": "🇧🇪", "Romania": "🇷🇴", "Portogallo": "🇵🇹", "Portogallo YouTube": "🇵🇹▶️",
       "Spagna YouTube": "🇪🇸▶️", "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷",
       "Rep. Ceca": "🇨🇿", "Ungheria": "🇭🇺", "Serbia": "🇷🇸", "Europa": "🇪🇺",
-      "Satellite FTA": "🛰️", "Azerbaigian": "🇦🇿", "Armenia": "🇦🇲", "Kazakistan": "🇰🇿",
-      "Macao": "🇲🇴", "USA": "🇺🇸", "Canada": "🇨🇦", "Brasile": "🇧🇷", "Brasile YouTube": "🇧🇷▶️",
+      "Satellite FTA": "🛰️", "Azerbaigian": "🇦🇿", "Armenia": "🇦🇲",
+      "USA": "🇺🇸", "Canada": "🇨🇦", "Brasile": "🇧🇷", "Brasile YouTube": "🇧🇷▶️",
       "Giappone ABEMA Free": "🇯🇵📺", "DAZN Free Italia": "🇮🇹⚡", "DAZN Free Belgio": "🇧🇪⚡",
       "DAZN Free Germania": "🇩🇪⚡", "DAZN Free Canada": "🇨🇦⚡", "DAZN Free Giappone": "🇯🇵⚡",
       "DAZN Free Spagna": "🇪🇸⚡", "DAZN Free Portogallo": "🇵🇹⚡", "DAZN Free": "⚡"
     };
 
-    const ITALIA_COUNTRIES = ["Italia", "Italia YouTube"];
+    const ITALIA_COUNTRIES = ["Italia", "Italia YouTube", "DAZN Free Italia"];
     const EU_COUNTRIES = ["Svizzera", "Germania", "Francia", "Inghilterra", "Austria", "Belgio", "Romania", "Portogallo", "Grecia", "Cipro", "Turchia", "Rep. Ceca", "Ungheria", "Serbia", "Europa", "Satellite FTA"];
-    const WORLD_COUNTRIES = ["USA", "Canada", "Brasile", "Kazakistan", "Azerbaigian", "Armenia", "Macao"];
+    const WORLD_COUNTRIES = ["USA", "Canada", "Brasile", "Azerbaigian", "Armenia"];
     const YT_COUNTRIES = ["Brasile YouTube", "Portogallo YouTube", "Spagna YouTube", "Germania YouTube", "Italia YouTube"];
     const DAZN_COUNTRIES = ["DAZN Free Italia", "DAZN Free Belgio", "DAZN Free Germania", "DAZN Free Canada", "DAZN Free Spagna", "DAZN Free Portogallo", "DAZN Free Giappone", "Giappone ABEMA Free"];
 
@@ -612,7 +733,7 @@
       "austria":"austria","osterreich":"austria","autriche":"austria","cina":"china","china":"china","chine":"china",
       "giappone":"giappone","japan":"giappone","japon":"giappone","japao":"giappone","corea":"corea","corea del sud":"corea","south korea":"corea","sudkorea":"corea",
       "ajax amsterdam":"ajax","ajax":"ajax","thoune":"thun","thun":"thun",
-      "bayern monaco":"bayern","bayern munchen":"bayern","bayern munich":"bayern","bayern":"bayern","bavariya":"bayern","fcb":"bayern",
+      "bayern monaco":"bayern","bayern munchen":"bayern","bayern munich":"bayern","bayern de munique":"bayern","munique":"bayern","bayern":"bayern","bavariya":"bayern","fcb":"bayern",
       "barcellona":"barcelona","barcelona":"barcelona","barca":"barcelona","barselona":"barcelona",
       "real madrid":"realmadrid","atletico madrid":"atleticomadrid","atletico de madrid":"atleticomadrid","at madrid":"atleticomadrid","atletiko":"atleticomadrid",
       "athletic bilbao":"athletic","athletic club":"athletic","bilbao":"athletic","villareal":"villarreal","villarreal":"villarreal","celta vigo":"celtavigo",
@@ -642,7 +763,7 @@
       "colonia":"koln","koln":"koln","koe":"koln",
       "amburgo":"hamburger","hamburger":"hamburger","hsv":"hamburger",
       "augusta":"augsburg","augsburg":"augsburg","fca":"augsburg",
-      "paderborn":"paderborn","sc paderborn":"paderborn","sc paderborn 07":"paderborn","scp":"paderborn",
+      "paderborn":"paderborn","sc paderborn":"paderborn","sc paderborn 07":"paderborn","paderborn 07":"paderborn","scp":"paderborn",
       "olympique marsiglia":"marsiglia","olympique de marseille":"marsiglia","marseille":"marsiglia","marsiglia":"marsiglia",
       "olympique lione":"lione","olympique lyonnais":"lione","lyonnais":"lione","lyon":"lione","lione":"lione",
       "strasburgo":"strasbourg","strasbourg":"strasbourg","tolosa":"toulouse","toulouse":"toulouse","nizza":"nice","nice":"nice","lilla":"lille","lille":"lille","siviglia":"sevilla","sevilla":"sevilla",
@@ -664,6 +785,7 @@
     let selectedDay = "";
     let searchQuery = "";
     let showConcluded = false;
+    let viewMode = "card";
 
     function loadSavedFilters() {
       try {
@@ -674,6 +796,10 @@
           selectedTipo = saved.tipo;
           document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === selectedTipo));
         }
+        if (saved.view && ["card", "list"].includes(saved.view)) {
+          viewMode = saved.view;
+          document.querySelectorAll(".view-btn").forEach(b => b.classList.toggle("active", b.dataset.view === viewMode));
+        }
       } catch (_) {}
     }
 
@@ -682,7 +808,8 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           sport: selectedSport,
           country: selectedCountry,
-          tipo: selectedTipo
+          tipo: selectedTipo,
+          view: viewMode
         }));
       } catch (_) {}
     }
@@ -762,11 +889,51 @@
     function normalizeTeam(raw) {
       let s = cyrillicToLatin(String(raw || "").replace(/\([^)]*\)/g, " ").toLowerCase())
         .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[&'’]/g, " ")
+        .replace(/,\s*flutlicht.*$/g, " ")
         .replace(/\b(?:turul\s*\d+|handbal|baschet|volei|fotbal|ao\s+vivo|direto)\b/g, " ")
         .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|1|rb)\b/g, " ")
+        .replace(/\b(?:04|05|07|96|98|18\d{2}|19\d{2})\b/g, " ")
         .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
       if (TEAM_ALIASES[s]) s = TEAM_ALIASES[s];
       return s.replace(/\s+/g, "");
+    }
+
+    function extractPairFromClean(cleanStr) {
+      let clean = String(cleanStr || "")
+        .replace(/\([^)]*\)\s*$/, "")
+        .replace(/,\s*flutlicht.*$/i, "")
+        .replace(/\s+aus\s+[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿäöüÄÖÜ' -]{2,25}$/, "")
+        .trim();
+
+      const prefixRe = /^(?:diretta|live|repliche?|replica|sport|calcio|pallavolo|pallanuoto|volley|pallacanestro|basket|basketball|baloncesto|tennis|sci alpino|ski alpin|snowboard|formula 1|f1|motogp|football americano|nfl|fussball|fußball|football|futebol|futbol|fútbol)\s*[:\-–—]\s*/i;
+      while (prefixRe.test(clean)) clean = clean.replace(prefixRe, "").trim();
+
+      const sepRe = /\s+(?:vs\.?|x|×|@|-|–|—|\bat\b|\bgegen\b)\s+/i;
+      if (clean.includes(":")) {
+        const fc = clean.indexOf(":");
+        const left = clean.slice(0, fc).trim(), right = clean.slice(fc + 1).trim();
+        if (sepRe.test(left) && !sepRe.test(right)) clean = left;
+        else {
+          const lc = clean.lastIndexOf(":"), after = clean.slice(lc + 1).trim();
+          if (after.length >= 5 && sepRe.test(after)) clean = after;
+        }
+      }
+      if (clean.includes(",")) {
+        const after = clean.slice(clean.lastIndexOf(",") + 1).trim();
+        if (after.length >= 5 && sepRe.test(after)) clean = after;
+      }
+
+      const parts = clean.split(sepRe);
+      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|test|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g|flutlicht)\b/i;
+      if (parts.length >= 2) {
+        const sideA = (parts.length >= 3 ? parts[parts.length - 2] : parts[0]).trim();
+        const sideB = (parts.length >= 3 ? parts[parts.length - 1] : parts[1]).trim().replace(/,\s*\d{1,2}\s*$/, "");
+        if (!nonTeam.test(sideB)) {
+          const t1 = normalizeTeam(sideA), t2 = normalizeTeam(sideB);
+          if (t1.length >= 2 && t2.length >= 2) return { isMatch: true, teams: [t1, t2].sort(), cleanTitle: `${sideA} - ${sideB}` };
+        }
+      }
+      return { isMatch: false, full: normalizeTeam(clean) };
     }
 
     function getEventSignature(ev) {
@@ -801,37 +968,15 @@
         return { isMotor: true, cls, sess };
       }
 
-      let clean = String(ev.evento || "").replace(/\([^)]*\)\s*$/, "").trim();
-      if (clean.includes(" / ")) return { isMatch: false, full: normalizeTeam(clean) };
-      const prefixRe = /^(?:diretta|live|repliche?|replica|sport|calcio|pallavolo|pallanuoto|volley|pallacanestro|basket|basketball|baloncesto|tennis|sci alpino|ski alpin|snowboard|formula 1|f1|motogp|football americano|nfl|fussball|fußball|football|futebol|futbol|fútbol)\s*[:\-–—]\s*/i;
-      while (prefixRe.test(clean)) clean = clean.replace(prefixRe, "").trim();
-
-      const sepRe = /\s+(?:vs\.?|x|×|@|-|–|—|\bat\b|\bgegen\b)\s+/i;
-      if (clean.includes(":")) {
-        const fc = clean.indexOf(":");
-        const left = clean.slice(0, fc).trim(), right = clean.slice(fc + 1).trim();
-        if (sepRe.test(left) && !sepRe.test(right)) clean = left;
-        else {
-          const lc = clean.lastIndexOf(":"), after = clean.slice(lc + 1).trim();
-          if (after.length >= 5 && sepRe.test(after)) clean = after;
+      const rawEv = String(ev.evento || "").trim();
+      if (rawEv.includes(" / ")) {
+        const segs = rawEv.split(/\s+\/\s+/).map(extractPairFromClean);
+        if (segs.length >= 2 && segs.every(s => s.isMatch && s.teams[0] === segs[0].teams[0] && s.teams[1] === segs[0].teams[1])) {
+          return segs[0];
         }
+        return { isMatch: false, full: normalizeTeam(rawEv) };
       }
-      if (clean.includes(",")) {
-        const after = clean.slice(clean.lastIndexOf(",") + 1).trim();
-        if (after.length >= 5 && sepRe.test(after)) clean = after;
-      }
-
-      const parts = clean.split(sepRe);
-      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|test|day\s*\d+|giornata\s*\d+|paddock|rueda de prensa|finale|semifinale|slalom|discesa|super-?g)\b/i;
-      if (parts.length >= 2) {
-        const sideA = (parts.length >= 3 ? parts[parts.length - 2] : parts[0]).trim();
-        const sideB = (parts.length >= 3 ? parts[parts.length - 1] : parts[1]).trim();
-        if (!nonTeam.test(sideB)) {
-          const t1 = normalizeTeam(sideA), t2 = normalizeTeam(sideB);
-          if (t1.length >= 2 && t2.length >= 2) return { isMatch: true, teams: [t1, t2].sort() };
-        }
-      }
-      return { isMatch: false, full: normalizeTeam(clean) };
+      return extractPairFromClean(rawEv);
     }
 
     function sameSignature(a, b) {
@@ -839,6 +984,18 @@
       if (a.isMotor && b.isMotor) return a.cls === b.cls && (a.sess === b.sess || a.sess === "event" || b.sess === "event");
       if (!a.isMatch && !b.isMatch && !a.isMotor && !b.isMotor) return a.full.length >= 4 && a.full === b.full;
       return false;
+    }
+
+    function formatDisplayTitle(ev) {
+      let s = String(ev.evento || "");
+      if (s.includes(" / ") && ev.sig && ev.sig.isMatch && ev.sig.cleanTitle) {
+        s = ev.sig.cleanTitle;
+      }
+      s = s.replace(/,\s*flutlicht.*$/i, "").trim();
+      if (!s.includes(" / ")) {
+        s = s.replace(/\s+(?:-|–|x|×)\s+/i, " — ");
+      }
+      return s;
     }
 
     function groupEvents(events) {
@@ -856,8 +1013,9 @@
           allGroups.push(target);
         } else {
           const currV = (target.competizione || "").includes("•"), newV = (ev.competizione || "").includes("•");
-          if ((!currV && newV) || (currV === newV && prio < target.bestPrio)) {
-            target.evento = ev.evento;
+          const currSlash = (target.evento || "").includes(" / "), newSlash = (ev.evento || "").includes(" / ");
+          if ((currSlash && !newSlash) || (!currV && newV) || (currV === newV && prio < target.bestPrio)) {
+            if (!newSlash || currSlash) target.evento = ev.evento;
             target.competizione = ev.competizione;
             if (prio < target.bestPrio) { target.bestPrio = prio; target.ora = ev.ora; target.mins = mins; }
           }
@@ -959,7 +1117,7 @@
       };
 
       addOpt(countrySelect, "Tutti", "🌍 Tutte le nazioni e piattaforme");
-      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT)");
+      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
       if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee & Sat FTA");
       if (validMacros.includes("ALL_YT")) addOpt(countrySelect, "ALL_YT", "▶️ Tutti i canali YouTube");
       if (validMacros.includes("ALL_DAZN")) addOpt(countrySelect, "ALL_DAZN", "⚡ Tutti i DAZN Free");
@@ -1012,15 +1170,16 @@
     }
 
     function buildChannelRowHtml(ch, mainOra) {
-      const isDazn = (ch.paese || "").startsWith("DAZN Free");
+      const isDazn = (ch.paese || "").startsWith("DAZN Free") || ch.canale === "DAZN Free";
       const isPay = (ch.tipo || "free") === "pay";
       const flag = countryFlags[ch.paese] || "📺";
-      const tag = isPay ? "💎" : "🆓";
       const timeNote = ch.ora && ch.ora !== mainOra ? ` <span class="channel-time">• ${escapeHtml(ch.ora)}</span>` : "";
+      const badgeCls = isPay ? "pay" : "free";
+      const badgeTxt = isPay ? "PAY ↗" : "FREE ↗";
       return `
-        <a class="channel-row ${isDazn ? "dazn" : (isPay ? "pay" : "")}" href="${escapeHtml(ch.link || "#")}" target="_blank" rel="noopener">
-          <span class="channel-name">${tag} ${flag} ${escapeHtml(ch.canale)}${timeNote}</span>
-          <span class="channel-open">Apri ↗</span>
+        <a class="channel-row ${isDazn ? "dazn" : ""}" href="${escapeHtml(ch.link || "#")}" target="_blank" rel="noopener">
+          <span class="channel-name">${flag} ${escapeHtml(ch.canale)}${timeNote}</span>
+          <span class="ch-badge ${badgeCls}">${badgeTxt}</span>
         </a>
       `;
     }
@@ -1028,19 +1187,44 @@
     function renderPaneHtml(channels, mainOra) {
       const preview = channels.slice(0, PREVIEW_CHANNELS_COUNT);
       const extra = channels.slice(PREVIEW_CHANNELS_COUNT);
-      const moreText = extra.length === 1 ? "+ Altro 1 canale ▾" : `+ Altri ${extra.length} canali ▾`;
+      const moreText = extra.length === 1 ? "+ 1 altro canale ▾" : `+ ${extra.length} altri canali ▾`;
       return `
         ${preview.map(ch => buildChannelRowHtml(ch, mainOra)).join("")}
         ${extra.length > 0 ? `<div class="extra-channels">${extra.map(ch => buildChannelRowHtml(ch, mainOra)).join("")}</div><button type="button" class="toggle-channels-btn">${moreText}</button>` : ""}
       `;
     }
 
+    function bindChannelInteractions(rootEl, hasBoth) {
+      rootEl.querySelectorAll(".toggle-channels-btn").forEach(btn => {
+        const extraBox = btn.previousElementSibling;
+        const closedTxt = btn.textContent;
+        btn.addEventListener("click", () => {
+          const isOpen = extraBox.classList.toggle("open");
+          btn.textContent = isOpen ? "Mostra meno ▴" : closedTxt;
+        });
+      });
+      if (hasBoth) {
+        const btnFree = rootEl.querySelector('[data-tab="free"]');
+        const btnPay = rootEl.querySelector('[data-tab="pay"]');
+        const paneFree = rootEl.querySelector('[data-pane="free"]');
+        const panePay = rootEl.querySelector('[data-pane="pay"]');
+        btnFree.addEventListener("click", () => {
+          btnFree.classList.add("active-free"); btnPay.classList.remove("active-pay");
+          paneFree.classList.remove("hidden"); panePay.classList.add("hidden");
+        });
+        btnPay.addEventListener("click", () => {
+          btnPay.classList.add("active-pay"); btnFree.classList.remove("active-free");
+          panePay.classList.remove("hidden"); paneFree.classList.add("hidden");
+        });
+      }
+    }
+
     function createCardElement(ev, isConcluded) {
       const isMag = ev.sport === MAGAZINE_KEY;
       const card = document.createElement("div");
-      card.className = `card ${isMag ? "magazine" : ""} ${isConcluded ? "concluded" : ""}`;
+      card.className = `card ${isMag ? "magazine" : ""} ${!isConcluded && ev.isLive ? "live-card" : ""} ${isConcluded ? "concluded" : ""}`;
       const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
-      const sportTag = isMag ? "Programma Sportivo" : ev.sport;
+      const sportTag = isMag ? "Programma" : ev.sport;
 
       const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay");
       const payChans = ev.channels.filter(c => c.tipo === "pay");
@@ -1051,18 +1235,18 @@
         <div>
           <div class="card-top">
             <div class="time-group">
-              <span class="time-badge">🕒 ${escapeHtml(ev.ora)}</span>
-              ${!isConcluded && ev.isLive ? `<span class="live-badge">🔴 IN CORSO</span>` : ""}
+              <span class="time-badge">${escapeHtml(ev.ora)}</span>
+              ${!isConcluded && ev.isLive ? `<span class="live-badge"><span class="live-dot"></span>IN ONDA</span>` : ""}
             </div>
             <span class="sport-tag">${icon} ${escapeHtml(sportTag)}</span>
           </div>
           <div class="comp-name">${escapeHtml(ev.competizione)}</div>
-          <div class="event-title">${escapeHtml(ev.evento)}</div>
+          <div class="event-title">${escapeHtml(formatDisplayTitle(ev))}</div>
         </div>
         ${hasBoth ? `
           <div class="card-tabs">
-            <button type="button" class="card-tab-btn active-free" data-tab="free">🆓 Free (${freeChans.length})</button>
-            <button type="button" class="card-tab-btn" data-tab="pay">💎 Pay TV (${payChans.length})</button>
+            <button type="button" class="card-tab-btn active-free" data-tab="free">Free (${freeChans.length})</button>
+            <button type="button" class="card-tab-btn" data-tab="pay">Pay TV (${payChans.length})</button>
           </div>
         ` : ""}
         <div class="card-channels ${hasBoth ? "" : "no-tabs"}">
@@ -1071,30 +1255,58 @@
         </div>
       `;
 
-      card.querySelectorAll(".toggle-channels-btn").forEach(btn => {
-        const extraBox = btn.previousElementSibling;
-        const closedTxt = btn.textContent;
-        btn.addEventListener("click", () => {
-          const isOpen = extraBox.classList.toggle("open");
-          btn.textContent = isOpen ? "Mostra meno ▴" : closedTxt;
-        });
-      });
-
-      if (hasBoth) {
-        const btnFree = card.querySelector('[data-tab="free"]');
-        const btnPay = card.querySelector('[data-tab="pay"]');
-        const paneFree = card.querySelector('[data-pane="free"]');
-        const panePay = card.querySelector('[data-pane="pay"]');
-        btnFree.addEventListener("click", () => {
-          btnFree.classList.add("active-free"); btnPay.classList.remove("active-pay");
-          paneFree.classList.remove("hidden"); panePay.classList.add("hidden");
-        });
-        btnPay.addEventListener("click", () => {
-          btnPay.classList.add("active-pay"); btnFree.classList.remove("active-free");
-          panePay.classList.remove("hidden"); paneFree.classList.add("hidden");
-        });
-      }
+      bindChannelInteractions(card, hasBoth);
       return card;
+    }
+
+    function createListRowElement(ev, isConcluded) {
+      const isMag = ev.sport === MAGAZINE_KEY;
+      const row = document.createElement("div");
+      row.className = `list-row ${isMag ? "magazine" : ""} ${!isConcluded && ev.isLive ? "live-card" : ""} ${isConcluded ? "concluded" : ""}`;
+      const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
+      const sportTag = isMag ? "Programma" : ev.sport;
+
+      const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay");
+      const payChans = ev.channels.filter(c => c.tipo === "pay");
+      const hasBoth = freeChans.length > 0 && payChans.length > 0;
+      const defaultTab = freeChans.length > 0 ? "free" : "pay";
+
+      row.innerHTML = `
+        <div class="list-time-col">
+          <span class="time-badge">${escapeHtml(ev.ora)}</span>
+          ${!isConcluded && ev.isLive ? `<span class="live-badge"><span class="live-dot"></span>IN ONDA</span>` : ""}
+        </div>
+        <div class="list-main-col">
+          <div class="list-meta-line">
+            <span class="list-sport-inline">${icon} ${escapeHtml(sportTag)}</span>
+            <span>•</span>
+            <span>${escapeHtml(ev.competizione)}</span>
+          </div>
+          <div class="list-ev-title">${escapeHtml(formatDisplayTitle(ev))}</div>
+        </div>
+        <div class="list-ch-col">
+          ${hasBoth ? `
+            <div class="card-tabs" style="border-top:none; padding-top:0; margin-bottom:2px;">
+              <button type="button" class="card-tab-btn active-free" data-tab="free">Free (${freeChans.length})</button>
+              <button type="button" class="card-tab-btn" data-tab="pay">Pay (${payChans.length})</button>
+            </div>
+          ` : ""}
+          ${freeChans.length > 0 ? `<div class="channel-pane ${defaultTab === "free" ? "" : "hidden"}" data-pane="free">${renderPaneHtml(freeChans, ev.ora)}</div>` : ""}
+          ${payChans.length > 0 ? `<div class="channel-pane ${defaultTab === "pay" ? "" : "hidden"}" data-pane="pay">${renderPaneHtml(payChans, ev.ora)}</div>` : ""}
+        </div>
+      `;
+
+      bindChannelInteractions(row, hasBoth);
+      return row;
+    }
+
+    function renderEventsGroupContainer(events, isConcluded) {
+      const wrap = document.createElement("div");
+      wrap.className = viewMode === "list" ? "events-list" : "events-grid";
+      events.forEach(ev => {
+        wrap.appendChild(viewMode === "list" ? createListRowElement(ev, isConcluded) : createCardElement(ev, isConcluded));
+      });
+      return wrap;
     }
 
     function renderEmptyWithHints(container, q, todayStr, isGlobalSearch) {
@@ -1190,11 +1402,11 @@
 
       if (isGlobalSearch) {
         document.getElementById("resultsCount").textContent = concludedEvents.length > 0
-          ? `🔍 Settimana • "${qRaw}": ${activeEvents.length} in programma • ${concludedEvents.length} conclusi`
-          : `🔍 Settimana • "${qRaw}": ${activeEvents.length} in programma`;
+          ? `Settimana • "${qRaw}": ${activeEvents.length} in programma • ${concludedEvents.length} conclusi`
+          : `Settimana • "${qRaw}": ${activeEvents.length} in programma`;
       } else {
         document.getElementById("resultsCount").textContent = concludedEvents.length > 0
-          ? `${sportDisplayName(selectedSport)} • ${formatShortDay(selectedDay, todayStr)}: ${activeEvents.length} in programma • ${concludedEvents.length} conclusi`
+          ? `${sportDisplayName(selectedSport)} • ${formatShortDay(selectedDay, todayStr)}: ${activeEvents.length} attivi • ${concludedEvents.length} conclusi`
           : `${sportDisplayName(selectedSport)} • ${formatShortDay(selectedDay, todayStr)}: ${activeEvents.length} in programma`;
       }
 
@@ -1216,17 +1428,14 @@
         const box = document.createElement("div");
         box.className = "concluded-box";
         const isOpen = showConcluded || activeEvents.length === 0;
-        const label = concludedEvents.length === 1 ? "🏁 1 già concluso oggi" : `🏁 ${concludedEvents.length} già conclusi oggi`;
+        const label = concludedEvents.length === 1 ? "🏁 1 evento già concluso oggi" : `🏁 ${concludedEvents.length} eventi già conclusi oggi`;
         const toggleBtn = document.createElement("button");
         toggleBtn.type = "button";
         toggleBtn.className = "concluded-toggle";
         toggleBtn.innerHTML = `<span>${label}</span><span>${isOpen ? "Nascondi ▴" : "Mostra ▾"}</span>`;
         const panel = document.createElement("div");
         panel.className = `concluded-panel ${isOpen ? "open" : ""}`;
-        const cGrid = document.createElement("div");
-        cGrid.className = "events-grid";
-        concludedEvents.forEach(ev => cGrid.appendChild(createCardElement(ev, true)));
-        panel.appendChild(cGrid);
+        panel.appendChild(renderEventsGroupContainer(concludedEvents, true));
         toggleBtn.addEventListener("click", () => {
           showConcluded = !panel.classList.contains("open");
           panel.classList.toggle("open", showConcluded);
@@ -1251,28 +1460,38 @@
           const dayEvs = activeEvents.filter(e => e.data === dayStr);
           const section = document.createElement("div");
           section.className = "day-group";
-          const title = document.createElement("div");
-          title.className = `day-title ${selectedSport === MAGAZINE_KEY ? "mag" : ""}`;
-          title.textContent = `${formatDayLabel(dayStr)} (${dayEvs.length})`;
-          section.appendChild(title);
-          const grid = document.createElement("div");
-          grid.className = "events-grid";
-          dayEvs.forEach(ev => grid.appendChild(createCardElement(ev, false)));
-          section.appendChild(grid);
+          const hdr = document.createElement("div");
+          hdr.className = `slot-header ${selectedSport === MAGAZINE_KEY ? "mag" : "prime-slot"}`;
+          hdr.innerHTML = `<span>${escapeHtml(formatDayLabel(dayStr))}</span><span class="slot-count">${dayEvs.length}</span>`;
+          section.appendChild(hdr);
+          section.appendChild(renderEventsGroupContainer(dayEvs, false));
           container.appendChild(section);
         });
       } else {
-        const section = document.createElement("div");
-        section.className = "day-group";
-        const title = document.createElement("div");
-        title.className = `day-title ${selectedSport === MAGAZINE_KEY ? "mag" : ""}`;
-        title.textContent = formatDayLabel(selectedDay);
-        section.appendChild(title);
-        const grid = document.createElement("div");
-        grid.className = "events-grid";
-        activeEvents.forEach(ev => grid.appendChild(createCardElement(ev, false)));
-        section.appendChild(grid);
-        container.appendChild(section);
+        const liveEvs = activeEvents.filter(e => e.isLive);
+        const nightEvs = activeEvents.filter(e => !e.isLive && e.mins < 360);
+        const dayEvs = activeEvents.filter(e => !e.isLive && e.mins >= 360 && e.mins < 1080);
+        const eveningEvs = activeEvents.filter(e => !e.isLive && e.mins >= 1080);
+
+        const slots = [
+          { title: "🔴 In Onda Ora", cls: "live-slot", items: liveEvs },
+          { title: `🌙 Prima Serata & Sera • ${formatShortDay(selectedDay, todayStr)}`, cls: "prime-slot", items: selectedDay === todayStr ? eveningEvs : [] },
+          { title: `🦉 Notte (USA & Brasile) • ${formatShortDay(selectedDay, todayStr)}`, cls: "", items: nightEvs },
+          { title: `🌅 Mattina & Pomeriggio • ${formatShortDay(selectedDay, todayStr)}`, cls: "", items: dayEvs },
+          { title: `🌙 Prima Serata & Sera • ${formatShortDay(selectedDay, todayStr)}`, cls: "prime-slot", items: selectedDay !== todayStr ? eveningEvs : [] }
+        ];
+
+        slots.forEach(sl => {
+          if (!sl.items.length) return;
+          const section = document.createElement("div");
+          section.className = "day-group";
+          const hdr = document.createElement("div");
+          hdr.className = `slot-header ${selectedSport === MAGAZINE_KEY ? "mag" : sl.cls}`;
+          hdr.innerHTML = `<span>${escapeHtml(sl.title)}</span><span class="slot-count">${sl.items.length}</span>`;
+          section.appendChild(hdr);
+          section.appendChild(renderEventsGroupContainer(sl.items, false));
+          container.appendChild(section);
+        });
       }
     }
 
@@ -1310,6 +1529,15 @@
       });
     });
 
+    document.querySelectorAll(".view-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        viewMode = btn.dataset.view;
+        document.querySelectorAll(".view-btn").forEach(b => b.classList.toggle("active", b === btn));
+        saveFilters();
+        renderEvents();
+      });
+    });
+
     setInterval(() => {
       if (allEvents.length) renderEvents();
     }, 60000);
@@ -1317,7 +1545,12 @@
     fetch(`eventi.json?v=${Date.now()}`)
       .then(res => res.json())
       .then(data => {
-        allEvents = data.filter(ev => !(ev.sport === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia"));
+        allEvents = data.filter(ev =>
+          !(ev.sport === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia") &&
+          ev.sport !== "Hyrox" &&
+          !/hyrox/i.test(`${ev.evento || ""} ${ev.competizione || ""}`) &&
+          !["Disney+ BR", "SporTV", "SporTV 2", "SporTV 3"].includes(ev.canale)
+        );
         updateUI();
       })
       .catch(() => {
