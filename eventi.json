@@ -705,17 +705,6 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "14:45",
-    "sport": "Calcio",
-    "competizione": "Campeonato Grego",
-    "evento": "Panetolikos x Olympiacos",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "15:40",
     "sport": "Tennis",
     "competizione": "Sport Tennis • Semifinale",
@@ -789,17 +778,6 @@
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "17:30",
-    "sport": "Football Americano",
-    "competizione": "NFL RedZone",
-    "evento": "Semana 6",
-    "paese": "Brasile",
-    "canale": "ESPN BR",
-    "link": "https://www.espn.com.br/",
     "tipo": "pay"
   },
   {
@@ -1043,17 +1021,6 @@
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Taça de Portugal",
-    "evento": "Belenenses x Arouca",
-    "paese": "Brasile YouTube",
-    "canale": "N Sports (YouTube)",
-    "link": "https://www.youtube.com/@NSports",
-    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -1571,17 +1538,6 @@
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "22:50",
-    "sport": "Basket & NBA",
-    "competizione": "NBB",
-    "evento": "Franca x São José",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free"
   },
   {
     "data": "2026-12-04",
@@ -2665,6 +2621,17 @@
     "data": "2026-12-05",
     "ora": "18:20",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Football",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:20",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Villarreal - Real Sociedad",
     "paese": "Portogallo",
@@ -2721,7 +2688,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
     "paese": "Francia",
     "canale": "beIN SPORTS 2 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -2765,7 +2732,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
