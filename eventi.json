@@ -211,6 +211,17 @@
   {
     "data": "2026-12-04",
     "ora": "02:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
     "evento": "Chicago Bulls - Cleveland Cavaliers",
@@ -353,13 +364,79 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "09:30",
+    "ora": "04:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "04:00",
+    "sport": "Rugby",
+    "competizione": "Sport Rugby • 6ª Giornata",
+    "evento": "Galles - Australia",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "06:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "08:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "08:30",
+    "sport": "Golf",
+    "competizione": "Sport Golf • Finale",
+    "evento": "Alps Tour Grand Final 2026",
+    "paese": "Italia",
+    "canale": "Sky Sport Golf",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "09:15",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Donne: 10km Tecnica classica",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "09:25",
     "sport": "Tennis",
-    "competizione": "Tennisturnier",
-    "evento": "Wer setzt sich - die Konkurrenz durch",
-    "paese": "Germania",
-    "canale": "Sky Sport Tennis DE",
-    "link": "https://www.skysport.de/",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Sinner - Rublev 3^ Quarto di Finale",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -419,6 +496,17 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "10:25",
+    "sport": "Pallavolo",
+    "competizione": "Champions League",
+    "evento": "Budapest - Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "10:30",
     "sport": "Formula 1",
     "competizione": "AUTOMOBILISMO – GP DE ABU DHABI",
@@ -426,6 +514,28 @@
     "paese": "Brasile",
     "canale": "SporTV 3",
     "link": "https://ge.globo.com/sportv/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "10:45",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • 1ª Giornata",
+    "evento": "Trondheim: HS102 donne (1a giornata)",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "11:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -441,13 +551,13 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "11:40",
-    "sport": "Nuoto",
-    "competizione": "Mondiali",
-    "evento": "Mundial de Piscina Curta - Ao Vivo",
-    "paese": "Brasile",
-    "canale": "SporTV 2",
-    "link": "https://ge.globo.com/sportv/",
+    "ora": "11:45",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Darderi - Jodar, 2^ Quarto di Finale",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -460,6 +570,17 @@
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Uomini: 10km Tecnica classica",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-04",
@@ -507,13 +628,13 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "12:40",
-    "sport": "Nuoto",
-    "competizione": "Mondiali",
-    "evento": "Mundial de Piscina Curta - Ao Vivo",
-    "paese": "Brasile",
-    "canale": "SporTV 2",
-    "link": "https://ge.globo.com/sportv/",
+    "ora": "13:40",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim: 5km Gundersen donne",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -540,6 +661,17 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "13:50",
+    "sport": "Pallavolo",
+    "competizione": "Sport Volley",
+    "evento": "Obrenovac - Scandicci",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "14:00",
     "sport": "Formula 1",
     "competizione": "AUTOMOBILISMO – GP DE ABU DHABI",
@@ -552,12 +684,144 @@
   {
     "data": "2026-12-04",
     "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Tcheco",
+    "evento": "Slavia Praga x Hradec Králové",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Quarti di finale",
     "evento": "Coverage from the Quarti di finale on the seventh day of the tournament",
     "paese": "Inghilterra",
     "canale": "TNT Sports 3",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Quarti di finale",
+    "evento": "World Snooker Tour: UK Championship: Quarti di finale",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:15",
+    "sport": "Pallavolo",
+    "competizione": "Sport Volley",
+    "evento": "Novara - Rzeszow",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:30",
+    "sport": "Golf",
+    "competizione": "Sport Golf • 17ª Giornata",
+    "evento": "17a Giornata",
+    "paese": "Italia",
+    "canale": "Sky Sport Golf",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "14:45",
+    "sport": "Calcio",
+    "competizione": "Campeonato Grego",
+    "evento": "Panetolikos x Olympiacos",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "15:35",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • 1ª Giornata",
+    "evento": "Wisla: HS134 donne (1a giornata)",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "15:40",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Semifinale",
+    "evento": "Sinner - Zverev",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "16:25",
+    "sport": "Rugby",
+    "competizione": "Sport Rugby • 6ª Giornata",
+    "evento": "Italia - Fiji",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Sport Basket",
+    "evento": "Virtus Bologna - Partizan Belgrado",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "competizione": "Euroliga de Basquete",
+    "evento": "Hapoel Tel Aviv x Virtus Bologna",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:30",
+    "sport": "Football Americano",
+    "competizione": "NFL RedZone",
+    "evento": "Semana 6",
+    "paese": "Brasile",
+    "canale": "ESPN BR",
+    "link": "https://www.espn.com.br/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:30",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Donne: 10km Tecnica classica",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -595,6 +859,17 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "18:30",
+    "sport": "Golf",
+    "competizione": "Sport Golf • 2ª Giornata",
+    "evento": "PGA Tour: Hero World Challenge: 2a giornata",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "18:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
@@ -603,6 +878,17 @@
     "canale": "ORF 1",
     "link": "https://on.orf.at/live",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:55",
+    "sport": "Basket & NBA",
+    "competizione": "Sport Basket",
+    "evento": "Žalgiris Kaunas - Dubai Basketball",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-04",
@@ -625,6 +911,17 @@
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Discesa Libera Uomini - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-04",
@@ -661,6 +958,61 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Taça de Portugal",
+    "evento": "Belenenses x Arouca",
+    "paese": "Brasile YouTube",
+    "canale": "N Sports (YouTube)",
+    "link": "https://www.youtube.com/@NSports",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:30",
+    "sport": "Golf",
+    "competizione": "Sport Golf • Finale",
+    "evento": "Alps Tour Grand Final 2026",
+    "paese": "Italia",
+    "canale": "Sky Sport Golf",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:30",
+    "sport": "Basket & NBA",
+    "competizione": "Coppa del Mondo",
+    "evento": "Serbia - Italia",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOAT (YouTube)",
+    "link": "https://www.youtube.com/@canalgoatbr",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "20:00",
     "sport": "Calcio",
     "competizione": "FA Cup",
@@ -683,21 +1035,54 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "20:15",
+    "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Kapfenberg 1919 - First Vienna 1894 aus Kapfenberg",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
+    "competizione": "Sport Calcio",
+    "evento": "Livorno - Vis Pesaro",
+    "paese": "Italia",
+    "canale": "Sky Sport 251",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Audace Cerignola - Sorrento",
+    "paese": "Italia",
+    "canale": "Sky Sport 252",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Audace Cerignola - Sorrento",
+    "paese": "Italia",
+    "canale": "Sky Sport 253",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:10",
+    "sport": "Tennis",
+    "competizione": "Wimbledon",
+    "evento": "Sinner - Struff",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-04",
     "ora": "20:15",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
+    "evento": "Bayern Monaco - Paderborn",
     "paese": "Francia",
     "canale": "beIN SPORTS 3 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -705,10 +1090,43 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "20:20",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Audace Cerignola - Sorrento",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:20",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Pro Vercelli - Lumezzane",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:20",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Livorno - Vis Pesaro",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "20:25",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "FC Bayern Monaco - SC Paderborn 07, Flutlicht-Freitag, 12",
+    "evento": "FC Bayern Monaco - Paderborn",
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
@@ -719,7 +1137,18 @@
     "ora": "20:25",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Munique - Paderborn",
+    "evento": "FC Bayern Monaco - Paderborn",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:25",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - Paderborn",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
@@ -838,9 +1267,20 @@
   {
     "data": "2026-12-04",
     "ora": "20:30",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Quarti di finale",
+    "evento": "World Snooker Tour: Quarti di finale",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Bayern Monaco - SC Paderborn 07 / FC Bayern Monaco - SC Paderborn 07",
+    "evento": "Bayern Monaco - Paderborn",
     "paese": "Romania",
     "canale": "Digi Sport 2",
     "link": "https://www.digisport.ro/live/digisport-2",
@@ -936,17 +1376,6 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "20:45",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-04",
     "ora": "20:50",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -1035,24 +1464,46 @@
   },
   {
     "data": "2026-12-04",
-    "ora": "22:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "ÇBK Mersin - Olympiacos",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
+    "ora": "22:00",
+    "sport": "Basket & NBA",
+    "competizione": "Novo Basquete Brasil",
+    "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
   },
   {
     "data": "2026-12-04",
-    "ora": "22:15",
+    "ora": "22:50",
     "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Sierra Canyon - Archbishop Stepinac",
-    "paese": "USA",
-    "canale": "NBA TV",
-    "link": "https://www.nba.com/watch/nbatv",
+    "competizione": "NBB",
+    "evento": "Franca x São José",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "competizione": "Libertadores",
+    "evento": "Palmeiras x Fluminense",
+    "paese": "Brasile YouTube",
+    "canale": "GE TV (YouTube)",
+    "link": "https://www.youtube.com/@getv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "23:00",
+    "sport": "Tennis",
+    "competizione": "Coppa Davis",
+    "evento": "Roland Garros",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1067,14 +1518,14 @@
     "tipo": "free"
   },
   {
-    "data": "2026-12-05",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "competizione": "Esporte Futebol",
-    "evento": "Palmeiras - Atlético-MG",
-    "paese": "Brasile",
-    "canale": "SporTV",
-    "link": "https://ge.globo.com/sportv/",
+    "data": "2026-12-04",
+    "ora": "23:45",
+    "sport": "Tennis",
+    "competizione": "Billie Jean King Cup • Finale",
+    "evento": "Zverev - Shelton Finale Maschile",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1244,6 +1695,50 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "08:30",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Quarti di finale",
+    "evento": "World Snooker Tour: UK Championship: Quarti di finale",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "08:45",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Bertram Derthona Tortona - EA7",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "09:25",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim - 5km mass start donne",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "10:10",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim: Sprint tecnica libera",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "11:10",
     "sport": "Snowboard",
     "competizione": "Coppa del Mondo",
@@ -1273,6 +1768,17 @@
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "11:35",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim - 10km mass start uomini",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -1310,6 +1816,39 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "12:30",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim: Sprint tecnica libera",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "12:55",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "FC Norimberga - Bochum",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • 1ª Giornata",
+    "evento": "Wisla: HS134 donne (1a giornata)",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "13:20",
     "sport": "Calcio",
     "competizione": "Esporte Futebol",
@@ -1324,7 +1863,7 @@
     "ora": "13:20",
     "sport": "Calcio",
     "competizione": "Premier League • Ottavi di finale",
-    "evento": "FC Chelsea - FC Liverpool, 14",
+    "evento": "FC Chelsea - FC Liverpool",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -1361,6 +1900,17 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:25",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Chelsea - rpool",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1411,6 +1961,39 @@
     "data": "2026-12-05",
     "ora": "14:00",
     "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Sambenedettese - Ravenna",
+    "paese": "Italia",
+    "canale": "Sky Sport 252",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Torres - Gubbio",
+    "paese": "Italia",
+    "canale": "Sky Sport 255",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Desenzano - Carpi",
+    "paese": "Italia",
+    "canale": "Sky Sport 256",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Racing Santander - Deportivo",
     "paese": "Romania",
@@ -1431,6 +2014,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "14:15",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Semifinale",
+    "evento": "World Snooker Tour: UK Championship: Semifinali",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:15",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1 - Prove Libere",
+    "paese": "Italia",
+    "canale": "Sky Sport F1",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "14:25",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -1439,6 +2044,17 @@
     "canale": "Nitro",
     "link": "https://www.rtl.de/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:30",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Sinner - Medvedev",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -1542,23 +2158,12 @@
   {
     "data": "2026-12-05",
     "ora": "15:15",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Bayer Leverkusen - Borussia M'gladbach, 12",
-    "paese": "Germania",
-    "canale": "Sky Sport Bundesliga",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "15:15",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Bayer Leverkusen - Borussia M'gladbach, 12",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim - uomini HS102",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -1592,6 +2197,17 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:25",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Bayer Leverkusen - Borussia Moenchengladbach",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1632,7 +2248,7 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "1. FC Union Berlino - Hamburg SV / Bayer Leverkusen - Borussia M'gladbach",
+    "evento": "Friburgo - TSG Hoffenheim",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
@@ -1665,7 +2281,7 @@
     "ora": "15:50",
     "sport": "Calcio",
     "competizione": "Premier League • 14ª Giornata",
-    "evento": "Bournemouth - Hull City, 14",
+    "evento": "Bournemouth - Hull City",
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/",
@@ -1691,6 +2307,39 @@
     "paese": "Armenia",
     "canale": "Fast Sports",
     "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Crystal Palace",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Bournemouth - Hull City",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Manchester Utd - Coventry City",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1816,6 +2465,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "17:25",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Perugia - Latina",
+    "paese": "Italia",
+    "canale": "Sky Sport 254",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:25",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Altamura - Crotone",
+    "paese": "Italia",
+    "canale": "Sky Sport 255",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "17:45",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
@@ -1861,12 +2532,34 @@
   {
     "data": "2026-12-05",
     "ora": "18:00",
+    "sport": "Golf",
+    "competizione": "Sport Golf • 3ª Giornata",
+    "evento": "PGA Tour: Hero World Challenge: 3a giornata",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Inter",
     "paese": "Romania",
     "canale": "Prima Sport 2",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:05",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Sinner - Ruud",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -1909,6 +2602,17 @@
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
     "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Super-G Uomini - Beaver Creek",
+    "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
@@ -1928,19 +2632,8 @@
     "data": "2026-12-05",
     "ora": "18:20",
     "sport": "Calcio",
-    "competizione": "Premier League • 14ª Giornata",
-    "evento": "Nottingham Forest - Brighton & Hove Albion, 14",
-    "paese": "Germania",
-    "canale": "Sky Sport Premier League",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:20",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
@@ -1971,6 +2664,17 @@
   {
     "data": "2026-12-05",
     "ora": "18:25",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:25",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -1995,7 +2699,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Francia",
     "canale": "beIN SPORTS 2 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -2017,7 +2721,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema / Eintracht Francoforte - Werder Brema",
+    "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
@@ -2080,17 +2784,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "19:15",
-    "sport": "Pallavolo",
-    "competizione": "Esporte Vôlei de Praia",
-    "evento": "Vôlei de Praia - Itapema-SC",
-    "paese": "Brasile",
-    "canale": "SporTV 2",
-    "link": "https://ge.globo.com/sportv/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "19:50",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -2114,6 +2807,17 @@
   {
     "data": "2026-12-05",
     "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Semifinale",
+    "evento": "World Snooker Tour: Semifinali",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Tremblant",
     "evento": "Slalom Gigante Donne (2ª Manche) - Tremblant",
@@ -2124,13 +2828,24 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Lecce",
+    "paese": "Italia",
+    "canale": "Sky Sport 251",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "20:05",
-    "sport": "Pallavolo",
-    "competizione": "Esporte Vôlei de Praia",
-    "evento": "Vôlei de Praia - Itapema-SC",
-    "paese": "Brasile",
-    "canale": "SporTV 2",
-    "link": "https://ge.globo.com/sportv/",
+    "sport": "Golf",
+    "competizione": "Sport Golf • Finale",
+    "evento": "Alps Tour Grand Final 2026",
+    "paese": "Italia",
+    "canale": "Sky Sport Golf",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2158,6 +2873,17 @@
   {
     "data": "2026-12-05",
     "ora": "20:30",
+    "sport": "Tennis",
+    "competizione": "Wimbledon • Semifinale",
+    "evento": "Sinner - Djokovic 2a Semifinale Maschile",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Barcellona - Celta Vigo",
@@ -2175,6 +2901,50 @@
     "paese": "USA",
     "canale": "FS1",
     "link": "https://www.foxsports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:40",
+    "sport": "Rugby",
+    "competizione": "Sport Rugby",
+    "evento": "Glasgow Warriors - Benetton Rugby",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:40",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Lecce",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:40",
+    "sport": "Rugby",
+    "competizione": "Sport Rugby",
+    "evento": "Zebre - Munster",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:40",
+    "sport": "Rugby",
+    "competizione": "Sport Rugby",
+    "evento": "Zebre - Munster",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2204,7 +2974,7 @@
     "ora": "20:50",
     "sport": "Calcio",
     "competizione": "Premier League • 14ª Giornata",
-    "evento": "FC Brentford - Manchester City, 14",
+    "evento": "FC Brentford - Manchester City",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -2234,6 +3004,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Selta",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brentford - Manchester City",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Ligue 1",
@@ -2252,6 +3044,17 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Celta Vigo",
+    "paese": "Italia",
+    "canale": "DAZN 1 IT",
+    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay"
   },
   {
@@ -2285,6 +3088,17 @@
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "23:30",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Bolelli/Vavassori - Granollers/Zeballos",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2399,6 +3213,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "09:20",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Uomini: HS138",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "10:00",
     "sport": "Atletica",
     "competizione": "Esporte Diversos",
@@ -2429,6 +3254,17 @@
     "canale": "ZDF",
     "link": "https://www.zdf.de/live-tv",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "10:20",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "FIS Sci di fondo Coppa del Mondo",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -2509,6 +3345,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "12:20",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Catania - Cavese",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -2516,6 +3363,17 @@
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "12:45",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Skiathlon, Donne",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -2528,6 +3386,17 @@
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:10",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim, Uomini: HS138",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -2586,6 +3455,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "13:25",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Wolfsburg - Magdeburg",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "13:31",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -2594,6 +3474,17 @@
     "canale": "Tipik",
     "link": "https://auvio.rtbf.be/chaine/tipik",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:40",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Trondheim - 10km Gundersen uomini",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -2697,6 +3588,39 @@
   {
     "data": "2026-12-06",
     "ora": "14:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Finale",
+    "evento": "World Snooker Tour: UK Championship - Finale",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Cosenza - Salernitana",
+    "paese": "Italia",
+    "canale": "Sky Sport 252",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Sport Calcio",
+    "evento": "Giana Erminio - Novara",
+    "paese": "Italia",
+    "canale": "Sky Sport 255",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:00",
     "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Osasuna - Elche",
@@ -2776,7 +3700,7 @@
     "ora": "14:50",
     "sport": "Calcio",
     "competizione": "Premier League • 14ª Giornata",
-    "evento": "FC Everton - FC Fulham, 14",
+    "evento": "FC Everton - FC Fulham",
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/",
@@ -2787,7 +3711,7 @@
     "ora": "14:50",
     "sport": "Calcio",
     "competizione": "Premier League • 14ª Giornata",
-    "evento": "Newcastle - AFC Sunderland, 14",
+    "evento": "Newcastle - AFC Sunderland",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -2802,6 +3726,17 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "14:55",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Sunderland",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2842,10 +3777,21 @@
     "ora": "15:15",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund / FC Schalke 04 - Borussia Dortmund",
+    "evento": "Schalke 04 - Borussia Dortmund",
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:25",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia Dortmund",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2875,7 +3821,7 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Schalke 04 - Borussia Dortmund / FC Schalke 04 - Borussia Dortmund",
+    "evento": "Schalke 04 - Borussia Dortmund",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
@@ -2890,6 +3836,28 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:50",
+    "sport": "Basket & NBA",
+    "competizione": "Sport Basket",
+    "evento": "Acqua S.Bernardo Cantù - Openjobmetis Varese",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:50",
+    "sport": "Basket & NBA",
+    "competizione": "Sport Basket",
+    "evento": "Acqua S.Bernardo Cantù - Openjobmetis Varese",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2960,10 +3928,21 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "16:30",
+    "sport": "Formula 1",
+    "competizione": "Formula 1",
+    "evento": "Formula 1 - Gara",
+    "paese": "Italia",
+    "canale": "Sky Sport F1",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "16:45",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "SV Elversberg - Stoccarda / SV 07 Elversberg - Stoccarda",
+    "evento": "SV Elversberg - Stoccarda",
     "paese": "Germania",
     "canale": "DAZN 2 DE",
     "link": "https://www.dazn.com/de-DE/home",
@@ -3027,6 +4006,17 @@
   {
     "data": "2026-12-06",
     "ora": "17:00",
+    "sport": "Pallavolo",
+    "competizione": "SuperLega Maschile",
+    "evento": "Perugia - Verona",
+    "paese": "Italia",
+    "canale": "DAZN 1 IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
     "evento": "Trabzonspor - Corum",
@@ -3073,10 +4063,21 @@
     "ora": "17:24",
     "sport": "Calcio",
     "competizione": "Bundesliga",
-    "evento": "SV Elversberg - Stoccarda / SV 07 Elversberg - Stoccarda",
+    "evento": "SV Elversberg - Stoccarda",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:25",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham - Arsenal",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -3093,9 +4094,20 @@
   {
     "data": "2026-12-06",
     "ora": "17:30",
+    "sport": "Golf",
+    "competizione": "Sport Golf • 4ª Giornata",
+    "evento": "PGA Tour: Hero World Challenge - 4a giornata",
+    "paese": "Italia",
+    "canale": "Eurosport 2 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "SV Elversberg - Stoccarda / SV 07 Elversberg - Stoccarda",
+    "evento": "SV Elversberg - Stoccarda",
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
@@ -3136,6 +4148,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "17:45",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Slalom Gigante Uomini (1ª Manche) - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "17:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
@@ -3155,6 +4178,28 @@
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:55",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Udinese",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:55",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Udinese",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -3253,6 +4298,17 @@
     "paese": "Romania",
     "canale": "Prima Sport 2",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:40",
+    "sport": "Tennis",
+    "competizione": "Sport Tennis • Finale",
+    "evento": "Cobolli - Tiafoe",
+    "paese": "Italia",
+    "canale": "Sky Sport Tennis",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -3378,6 +4434,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Finale",
+    "evento": "World Snooker Tour: UK Championship: Finale",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Serie A • 14ª Giornata",
@@ -3407,17 +4474,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:45",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/",
     "tipo": "pay"
   },
   {
@@ -3511,6 +4567,17 @@
   {
     "data": "2026-12-06",
     "ora": "21:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "evento": "Slalom Gigante Uomini (2ª Manche) - Beaver Creek",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Atlético Madrid - Betis Siviglia",
@@ -3539,6 +4606,17 @@
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Sport Snooker • Finale",
+    "evento": "World Snooker Tour: UK Championship: Finale",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
   },
   {
@@ -3643,6 +4721,28 @@
   {
     "data": "2026-12-06",
     "ora": "23:00",
+    "sport": "Atletica",
+    "competizione": "Sport Atletica",
+    "evento": "Atletica: Maratona di Valencia",
+    "paese": "Italia",
+    "canale": "Eurosport 1 IT",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "23:00",
+    "sport": "Atletica",
+    "competizione": "Sport Atletica",
+    "evento": "Maratona Valencia",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "23:00",
     "sport": "Calcio",
     "competizione": "Campionato Argentino",
     "evento": "River Plate - Independiente",
@@ -3650,6 +4750,17 @@
     "canale": "Sportitalia",
     "link": "https://www.sportitalia.it/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "23:20",
+    "sport": "Golf",
+    "competizione": "Sport Golf • Finale",
+    "evento": "Alps Tour Grand Final 2026",
+    "paese": "Italia",
+    "canale": "Sky Sport Golf",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-07",
