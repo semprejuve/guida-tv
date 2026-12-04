@@ -48,36 +48,58 @@ def _extract_html_lines(html_content):
 
 
 def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
-    low = (canali_txt or "").lower()
-    delays, dirette = [], []
+    raw_txt = canali_txt or ""
+    low = raw_txt.lower()
+    delays, dirette, seen_names = [], [], set()
+
     if "tv8" in low:
         if re.search(r"\bdifferita\b|\breplica\b", low):
             m_d = re.search(r"(\d{1,2})[.:](\d{2})\s*(?:in\s+)?(?:differita|replica)\s+(?:su\s+)?tv8", low) or re.search(r"(?:differita|replica)\s+(?:su\s+)?tv8[^0-9]{0,20}(\d{1,2})[.:](\d{2})", low)
             delays.append((sport_hint, f"{int(m_d.group(1)):02d}:{m_d.group(2)}" if m_d else ""))
             if re.search(r"(?:diretta\s+tv\s+su\s+tv8|tv8[^.;,]{0,25}diretta)", low):
-                dirette.append(("TV8", "https://tv8.it/streaming", default_ora))
+                dirette.append(("TV8", "https://tv8.it/streaming", default_ora, "free"))
+                seen_names.add("TV8")
         else:
-            dirette.append(("TV8", "https://tv8.it/streaming", default_ora))
+            dirette.append(("TV8", "https://tv8.it/streaming", default_ora, "free"))
+            seen_names.add("TV8")
 
     channel_specs = [
-        ("RaiPlay Sport 1", "https://www.raiplay.it/dirette/raiplaysport1", r"rai\s*play\s*sport\s*1"),
-        ("RaiPlay Sport 2", "https://www.raiplay.it/dirette/raiplaysport2", r"rai\s*play\s*sport\s*2"),
-        ("RaiPlay Sport 3", "https://www.raiplay.it/dirette/raiplaysport3", r"rai\s*play\s*sport\s*3"),
-        ("Rai Sport", "https://www.raiplay.it/dirette/raisport", r"rai\s*sport(?:\s*hd)?"),
-        ("Rai 1", "https://www.raiplay.it/dirette/rai1", r"\brai\s*1(?:\s*hd)?\b"),
-        ("Rai 2", "https://www.raiplay.it/dirette/rai2", r"\brai\s*2(?:\s*hd)?\b"),
-        ("Rai 3", "https://www.raiplay.it/dirette/rai3", r"\brai\s*3(?:\s*hd)?\b"),
-        ("Cielo", "https://www.cielotv.it/streaming.html", r"\bcielo(?:\s*hd)?\b"),
-        ("Nove", "https://www.nove.tv/", r"\bnove(?:\s*hd)?\b"),
-        ("DMAX", "https://dmax.it/", r"\bdmax(?:\s*hd)?\b"),
-        ("SuperTennis", "https://www.supertennis.tv/", r"\bsupertennis\b"),
-        ("Sportitalia", "https://www.sportitalia.it/", r"\bsportitalia\b"),
-        ("SoloCalcio", "https://www.sportitalia.it/", r"\bsolocalcio\b"),
-        ("Italia 1", "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1", r"\bitalia\s*1(?:\s*hd)?\b"),
-        ("Canale 5", "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5", r"\bcanale\s*5(?:\s*hd)?\b"),
-        ("20 Mediaset", "https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB", r"\b20\s*mediaset\b|\bcanale\s*20\b"),
+        ("RaiPlay Sport 1", "https://www.raiplay.it/dirette/raiplaysport1", r"rai\s*play\s*sport\s*1", "free"),
+        ("RaiPlay Sport 2", "https://www.raiplay.it/dirette/raiplaysport2", r"rai\s*play\s*sport\s*2", "free"),
+        ("RaiPlay Sport 3", "https://www.raiplay.it/dirette/raiplaysport3", r"rai\s*play\s*sport\s*3", "free"),
+        ("Rai Sport", "https://www.raiplay.it/dirette/raisport", r"rai\s*sport(?:\s*hd)?", "free"),
+        ("Rai 1", "https://www.raiplay.it/dirette/rai1", r"\brai\s*1(?:\s*hd)?\b", "free"),
+        ("Rai 2", "https://www.raiplay.it/dirette/rai2", r"\brai\s*2(?:\s*hd)?\b", "free"),
+        ("Rai 3", "https://www.raiplay.it/dirette/rai3", r"\brai\s*3(?:\s*hd)?\b", "free"),
+        ("Cielo", "https://www.cielotv.it/streaming.html", r"\bcielo(?:\s*hd)?\b", "free"),
+        ("Nove", "https://www.nove.tv/", r"\bnove(?:\s*hd)?\b", "free"),
+        ("DMAX", "https://dmax.it/", r"\bdmax(?:\s*hd)?\b", "free"),
+        ("SuperTennis", "https://www.supertennis.tv/", r"\bsupertennis\b", "free"),
+        ("Sportitalia", "https://www.sportitalia.it/", r"\bsportitalia\b", "free"),
+        ("SoloCalcio", "https://www.sportitalia.it/", r"\bsolocalcio\b", "free"),
+        ("Italia 1", "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1", r"\bitalia\s*1(?:\s*hd)?\b", "free"),
+        ("Canale 5", "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5", r"\bcanale\s*5(?:\s*hd)?\b", "free"),
+        ("20 Mediaset", "https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB", r"\b20\s*mediaset\b|\bcanale\s*20\b", "free"),
+        ("Eurovision Sport", "https://eurovisionsport.com/", r"\beurovision(?:\s*sport)?\b", "free"),
+        ("FIFA+", "https://www.plus.fifa.com/", r"\bfifa\s*\+", "free"),
+        ("Sky Sport Uno", "https://sport.sky.it/", r"\bsky\s*sport\s*(?:uno|1)\b", "pay"),
+        ("Sky Sport Calcio", "https://sport.sky.it/", r"\bsky\s*sport\s*calcio\b", "pay"),
+        ("Sky Sport F1", "https://sport.sky.it/", r"\bsky\s*sport\s*f1\b", "pay"),
+        ("Sky Sport MotoGP", "https://sport.sky.it/", r"\bsky\s*sport\s*moto\s*gp\b", "pay"),
+        ("Sky Sport Tennis", "https://sport.sky.it/", r"\bsky\s*sport\s*tennis\b", "pay"),
+        ("Sky Sport Arena", "https://sport.sky.it/", r"\bsky\s*sport\s*arena\b", "pay"),
+        ("Sky Sport Basket", "https://sport.sky.it/", r"\bsky\s*sport\s*(?:basket|nba)\b", "pay"),
+        ("Sky Sport Max", "https://sport.sky.it/", r"\bsky\s*sport\s*max\b", "pay"),
+        ("Sky Sport Mix", "https://sport.sky.it/", r"\bsky\s*sport\s*mix\b", "pay"),
+        ("Sky Sport Golf", "https://sport.sky.it/", r"\bsky\s*sport\s*golf\b", "pay"),
+        ("Eurosport 1 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*1\b", "pay"),
+        ("Eurosport 2 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*2\b", "pay"),
+        ("Discovery+", "https://www.discoveryplus.com/it/sport", r"\bdiscovery\s*\+|\bdiscovery\s+plus\b", "pay"),
+        ("Prime Video IT", "https://www.primevideo.com/", r"\bamazon\s+prime\b|\bprime\s+video\b", "pay"),
+        ("HBO Max IT", "https://www.max.com/", r"\bhbo\s*max\b", "pay"),
     ]
-    for ch_name, ch_link, ch_pat in channel_specs:
+
+    for ch_name, ch_link, ch_pat, ch_tipo in channel_specs:
         for m in re.finditer(ch_pat, low):
             prefix, suffix = low[max(0, m.start() - 55):m.start()], low[m.end():min(len(low), m.end() + 35)]
             if re.search(r"\bdifferita\b|\breplica\b", prefix) or re.search(r"\bdifferita\b|\breplica\b", suffix):
@@ -87,8 +109,43 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
             m_dalle = re.search(r"(?:dalle|alle)?\s*(\d{1,2})[.:](\d{2})(?:\s*[-–—]\s*\d{1,2}[.:]\d{2})?[^.;,]*$", prefix) or re.search(r"^\s*\((\d{1,2})[.:](\d{2})", suffix)
             if m_dalle and 0 <= int(m_dalle.group(1)) <= 23 and 0 <= int(m_dalle.group(2)) <= 59:
                 ora_ch = f"{int(m_dalle.group(1)):02d}:{m_dalle.group(2)}"
-            dirette.append((ch_name, ch_link, ora_ch))
+            if ch_name not in seen_names:
+                dirette.append((ch_name, ch_link, ora_ch, ch_tipo))
+                seen_names.add(ch_name)
             break
+
+    if not any(n.startswith("Sky Sport") for n in seen_names):
+        m_sky = re.search(r"\bsky\s*sport\b", low)
+        if m_sky:
+            pref_s, suff_s = low[max(0, m_sky.start() - 55):m_sky.start()], low[m_sky.end():min(len(low), m_sky.end() + 35)]
+            if not re.search(r"\bdifferita\b|\breplica\b", pref_s) and not re.search(r"\bdifferita\b|\breplica\b", suff_s):
+                dirette.append(("Sky Sport", "https://sport.sky.it/", default_ora, "pay"))
+                seen_names.add("Sky Sport")
+
+    if not any(n.startswith("Eurosport") for n in seen_names):
+        m_es = re.search(r"\beurosport\b", low)
+        if m_es:
+            pref_e, suff_e = low[max(0, m_es.start() - 55):m_es.start()], low[m_es.end():min(len(low), m_es.end() + 35)]
+            if not re.search(r"\bdifferita\b|\breplica\b", pref_e) and not re.search(r"\bdifferita\b|\breplica\b", suff_e):
+                dirette.append(("Eurosport IT", "https://www.discoveryplus.com/it/sport", default_ora, "pay"))
+                seen_names.add("Eurosport IT")
+
+    m_now = re.search(r"\bNOW(?:\s*TV)?\b", raw_txt) or re.search(r"\bnow\s*tv\b|\bsu\s+now\b", low)
+    if m_now:
+        pref_n, suff_n = low[max(0, m_now.start() - 55):m_now.start()], low[m_now.end():min(len(low), m_now.end() + 35)]
+        if not re.search(r"\bdifferita\b|\breplica\b", pref_n) and not re.search(r"\bdifferita\b|\breplica\b", suff_n):
+            dirette.append(("NOW", "https://www.nowtv.it/", default_ora, "pay"))
+            seen_names.add("NOW")
+
+    m_dazn = re.search(r"\bdazn\b", low)
+    if m_dazn:
+        pref_d, suff_d = low[max(0, m_dazn.start() - 55):m_dazn.start()], low[m_dazn.end():min(len(low), m_dazn.end() + 55)]
+        if not re.search(r"\bdifferita\b|\breplica\b", pref_d) and not re.search(r"\bdifferita\b|\breplica\b", suff_d):
+            is_dazn_free = bool(re.search(r"\b(?:gratis|gratuit\w*|in\s+chiaro|free|freemium|senza\s+abbonamento)\b", f"{pref_d} {suff_d}"))
+            if is_dazn_free:
+                dirette.append(("DAZN Free", "https://www.dazn.com/it-IT/home", default_ora, "free"))
+            else:
+                dirette.append(("DAZN IT", "https://www.dazn.com/it-IT/home", default_ora, "pay"))
 
     m_rp = re.search(r"\brai\s*play\b(?!\s*sport)", low)
     if m_rp:
@@ -98,13 +155,114 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
             m_rp_t = re.search(r"(?:dalle|alle)?\s*(\d{1,2})[.:](\d{2})(?:\s*[-–—]\s*\d{1,2}[.:]\d{2})?[^.;,]*$", pref_rp) or re.search(r"^\s*\((\d{1,2})[.:](\d{2})", suff_rp)
             if m_rp_t and 0 <= int(m_rp_t.group(1)) <= 23 and 0 <= int(m_rp_t.group(2)) <= 59:
                 ora_rp = f"{int(m_rp_t.group(1)):02d}:{m_rp_t.group(2)}"
-            dirette.append(("RaiPlay", "https://www.raiplay.it/dirette", ora_rp))
+            dirette.append(("RaiPlay", "https://www.raiplay.it/dirette", ora_rp, "free"))
+
     return dirette, delays
+
+
+def _scarica_questaseratv_it():
+    out = []
+    qstv_specs = {
+        "rai sport": ("Rai Sport", "https://www.raiplay.it/dirette/raisport", True),
+        "sportitalia": ("Sportitalia", "https://www.sportitalia.it/", True),
+        "supertennis": ("SuperTennis", "https://www.supertennis.tv/", True),
+        "rai 1": ("Rai 1", "https://www.raiplay.it/dirette/rai1", False),
+        "rai 2": ("Rai 2", "https://www.raiplay.it/dirette/rai2", False),
+        "rai 3": ("Rai 3", "https://www.raiplay.it/dirette/rai3", False),
+        "italia 1": ("Italia 1", "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1", False),
+        "canale 5": ("Canale 5", "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5", False),
+        "20": ("20 Mediaset", "https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB", False),
+        "tv8": ("TV8", "https://tv8.it/streaming", False),
+        "cielo": ("Cielo", "https://www.cielotv.it/streaming.html", False),
+        "nove": ("Nove", "https://www.nove.tv/", False),
+        "dmax": ("DMAX", "https://dmax.it/", False),
+    }
+    try:
+        r_home = http_get("https://www.questaseratv.it/", timeout=18)
+        if r_home.status_code != 200:
+            print(f"ℹ️ QuestaSeraTV home: status={r_home.status_code}")
+            return out
+        ch_urls = {}
+        for a in BeautifulSoup(r_home.text, "html.parser").find_all("a", href=True):
+            txt = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).lower()
+            if txt in qstv_specs and txt not in ch_urls:
+                ch_urls[txt] = urljoin("https://www.questaseratv.it/", a["href"])
+        print(f"ℹ️ QuestaSeraTV: trovati {len(ch_urls)} canali")
+
+        def fetch_qstv(key, url):
+            ch_name, ch_link, sport_only = qstv_specs[key]
+            local = []
+            try:
+                rp = http_get(url, timeout=18)
+                if rp.status_code != 200:
+                    return local
+                lines = _extract_html_lines(rp.text)
+                cur_date = NOW.date()
+                prev_hh, rollover = None, 0
+                for i, ln in enumerate(lines):
+                    mt = re.match(r"^(\d{1,2})[:.](\d{2})\.?\s*(.*)$", ln)
+                    if not mt:
+                        continue
+                    hh, mm = int(mt.group(1)), int(mt.group(2))
+                    if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                        continue
+                    body = mt.group(3).strip()
+                    if not body and i + 1 < len(lines):
+                        body = lines[i + 1].strip()
+                    if len(body) < 4:
+                        continue
+                    if prev_hh is not None and hh < prev_hh and hh < 6 and prev_hh >= 18:
+                        rollover += 1
+                    prev_hh = hh
+                    ev_date = cur_date + timedelta(days=rollover)
+                    if not (MIN_DT.date() <= ev_date <= MAX_DT.date()):
+                        continue
+                    has_live = bool(re.search(LIVE_WORDS_REGEX, body.lower()))
+                    if ch_name == "SuperTennis" and not has_live:
+                        continue
+                    if ch_name == "TV8" and not has_live:
+                        continue
+                    if ch_name == "Rai Sport" and hh < 9 and not has_live:
+                        continue
+                    sport = classifica_sport(body, body, sport_only, paese="Italia", canale=ch_name)
+                    if not sport or sport == "Match Sconosciuto":
+                        continue
+                    dt_ev = datetime(ev_date.year, ev_date.month, ev_date.day, hh, mm, tzinfo=ROME_TZ)
+                    comp, ev_clean = arricchisci_epg(body, "", body, "", sport, "Italia", dt=dt_ev)
+                    local.append({
+                        "data": ev_date.strftime("%Y-%m-%d"),
+                        "ora": f"{hh:02d}:{mm:02d}",
+                        "sport": sport,
+                        "competizione": comp,
+                        "evento": ev_clean,
+                        "paese": "Italia",
+                        "canale": ch_name,
+                        "link": ch_link,
+                        "tipo": "free",
+                        "_live": has_live,
+                        "_raw": body,
+                        "_epg": True,
+                    })
+            except Exception as e:
+                print(f"⚠️ Errore QuestaSeraTV {key}: {e}")
+            return local
+
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
+        futs = [ex.submit(fetch_qstv, k, u) for k, u in ch_urls.items()]
+        done, _ = concurrent.futures.wait(futs, timeout=28)
+        for fut in done:
+            try: out.extend(fut.result())
+            except Exception: pass
+        ex.shutdown(wait=False, cancel_futures=True)
+    except Exception as e:
+        print(f"⚠️ Errore QuestaSeraTV: {e}")
+    print(f"✅ QuestaSeraTV IT: {len(out)} eventi")
+    return out
 
 
 def scarica_guide_italiane():
     eventi, tv8_differite, tv8_dirette, it_dates = [], [], [], set()
-    print("🇮🇹 Scarico guide sportive italiane (OA Sport + Datasport + Sportface)...")
+    print("🇮🇹 Scarico guide sportive italiane (OA Sport + Datasport + SimoneSalvador + DigitalNews + QuestaSeraTV)...")
 
     def parse_article_lines(art_dt, lines, is_daily_schedule):
         date_str = art_dt.strftime("%Y-%m-%d")
@@ -116,11 +274,11 @@ def scarica_guide_italiane():
             if m_time:
                 ora_ev = f"{int(m_time.group(1)):02d}:{m_time.group(2)}"
                 rest = m_time.group(3).strip()
-                m_par = re.search(r"\s*\(([^)]*(?:diretta|streaming|differita|rai\s*sport|rai\s*play|rai\s*[123]|sky\s*sport|dazn|tv8|cielo|nove|dmax|supertennis|sportitalia|eurovision)[^)]*)\)\s*\.?$", rest, re.I)
+                m_par = re.search(r"\s*\(([^)]*(?:diretta|streaming|differita|gratis|rai\s*sport|rai\s*play|rai\s*[123]|sky\s*sport|now|dazn|tv8|cielo|nove|dmax|supertennis|sportitalia|eurosport|discovery|prime\s+video|eurovision|fifa\+)[^)]*)\)\s*\.?$", rest, re.I)
                 if m_par:
                     ev_desc, canali_txt = rest[:m_par.start()].strip(), m_par.group(1).strip()
                 else:
-                    parts = re.split(r"\s+[–—]\s+(?=(?:diretta|differita|in\s+diretta|in\s+streaming|tv8|rai|sky|dazn|cielo|nove|dmax|supertennis|sportitalia))", rest, maxsplit=1, flags=re.I)
+                    parts = re.split(r"\s+[–—]\s+(?=(?:diretta|differita|in\s+diretta|in\s+streaming|gratis|tv8|rai|sky|now|dazn|cielo|nove|dmax|supertennis|sportitalia|eurosport|discovery|prime|eurovision))", rest, maxsplit=1, flags=re.I)
                     if len(parts) != 2: parts = re.split(r"\s+[–—]\s+", rest, maxsplit=1)
                     if len(parts) != 2: parts = re.split(r"\s+-\s+", rest, maxsplit=1)
                     if len(parts) != 2: continue
@@ -150,14 +308,14 @@ def scarica_guide_italiane():
                 if "tv8" in canali_txt.lower(): tv8_differite.append((date_str, sp_d, ora_d, f"{ev_full} {canali_txt}".lower()))
             if not is_daily_schedule: continue
             comp, ev_clean = arricchisci_epg(ev_full, "", "", "", sport, "Italia")
-            for ch_name, ch_link, ora_ch in dirette:
+            for ch_name, ch_link, ora_ch, ch_tipo in dirette:
                 if ch_name == "TV8": tv8_dirette.append((date_str, sport, ora_ch))
-                eventi.append({"data": date_str, "ora": ora_ch, "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Italia", "canale": ch_name, "link": ch_link, "tipo": "free", "_live": True, "_raw": ev_full})
+                paese_ev = "DAZN Free Italia" if ch_name == "DAZN Free" else "Italia"
+                eventi.append({"data": date_str, "ora": ora_ch, "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese_ev, "canale": ch_name, "link": ch_link, "tipo": ch_tipo, "_live": True, "_raw": ev_full})
 
     for rss_url in (
         "https://www.oasport.it/tag/sport-in-tv-oggi/feed/",
         "https://www.oasport.it/tag/sport-in-tv/feed/",
-        "https://www.sportface.it/category/sport-in-tv/feed/",
     ):
         try:
             r_rss = http_get(rss_url, timeout=20)
@@ -178,7 +336,7 @@ def scarica_guide_italiane():
         except Exception as e:
             print(f"⚠️ Errore RSS IT {rss_url}: {e}")
 
-    for tag_url in ("https://www.oasport.it/tag/sport-in-tv-oggi/", "https://www.datasport.it/sport-in-tv/", "https://www.sportface.it/category/sport-in-tv/"):
+    for tag_url in ("https://www.oasport.it/tag/sport-in-tv-oggi/", "https://www.datasport.it/sport-in-tv/"):
         try:
             r_t = http_get(tag_url, timeout=20)
             if r_t.status_code != 200:
@@ -194,9 +352,7 @@ def scarica_guide_italiane():
             print(f"ℹ️ Tag IT {tag_url}: {len(art_links)} link articoli")
             for u in art_links[:4]:
                 rp = http_get(u, timeout=18)
-                if rp.status_code != 200:
-                    print(f"ℹ️ Articolo IT {u}: status={rp.status_code}")
-                    continue
+                if rp.status_code != 200: continue
                 sp = BeautifulSoup(rp.text, "html.parser")
                 tit = (sp.find("h1").get_text(" ", strip=True) if sp.find("h1") else "")
                 art_dt = _parse_italian_article_date(tit, NOW)
@@ -206,7 +362,72 @@ def scarica_guide_italiane():
         except Exception as e:
             print(f"⚠️ Errore Tag IT {tag_url}: {e}")
 
-    print(f"✅ Guide Italiane: {len(eventi)} eventi diretti IT, {len(tv8_differite)} differite TV8")
+    try:
+        r_ss = http_get("https://simonesalvador.it/sport-in-tv-oggi", timeout=20)
+        if r_ss.status_code != 200:
+            print(f"ℹ️ SimoneSalvador: status={r_ss.status_code}")
+        else:
+            sp_ss = BeautifulSoup(r_ss.text, "html.parser")
+            tit_ss = (sp_ss.find("h1").get_text(" ", strip=True) if sp_ss.find("h1") else "")
+            art_dt_ss = _parse_italian_article_date(tit_ss, NOW)
+            ss_before = len(eventi)
+            parse_article_lines(art_dt_ss, _extract_html_lines(r_ss.text), True)
+            for sc in sp_ss.find_all("script", type="application/ld+json"):
+                try:
+                    data_ld = json.loads(sc.string or "{}")
+                    objs = data_ld if isinstance(data_ld, list) else [data_ld]
+                    for obj in objs:
+                        if not isinstance(obj, dict): continue
+                        if obj.get("@type") in ("SportsEvent", "BroadcastEvent", "Event"):
+                            ev_name = (obj.get("name") or "").strip()
+                            sd_raw = (obj.get("startDate") or "").strip()
+                            loc = (obj.get("location") or {})
+                            ch_txt = (loc.get("name") if isinstance(loc, dict) else str(loc)) or ""
+                            if not ev_name or not sd_raw or not ch_txt: continue
+                            try: dt_ld = datetime.fromisoformat(sd_raw.replace("Z", "+00:00")).astimezone(ROME_TZ)
+                            except Exception: continue
+                            if not (MIN_DT <= dt_ld <= MAX_DT): continue
+                            sport = classifica_sport(ev_name, ev_name, False, paese="Italia")
+                            if not sport or sport == "Match Sconosciuto": continue
+                            dirette, _ = _extract_it_channels_and_delays(ch_txt, dt_ld.strftime("%H:%M"), sport)
+                            comp, ev_clean = arricchisci_epg(ev_name, "", "", "", sport, "Italia", dt=dt_ld)
+                            for ch_name, ch_link, ora_ch, ch_tipo in dirette:
+                                paese_ev = "DAZN Free Italia" if ch_name == "DAZN Free" else "Italia"
+                                eventi.append({"data": dt_ld.strftime("%Y-%m-%d"), "ora": ora_ch, "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese_ev, "canale": ch_name, "link": ch_link, "tipo": ch_tipo, "_live": True, "_raw": ev_name})
+                except Exception:
+                    pass
+            print(f"ℹ️ SimoneSalvador: +{len(eventi) - ss_before} eventi")
+    except Exception as e:
+        print(f"⚠️ Errore SimoneSalvador: {e}")
+
+    try:
+        r_dn = http_get("https://www.digital-news.it/news/dazn", timeout=18)
+        if r_dn.status_code != 200:
+            print(f"ℹ️ Digital-News: status={r_dn.status_code}")
+        else:
+            dn_links, seen_dn = [], set()
+            for a in BeautifulSoup(r_dn.text, "html.parser").find_all("a", href=True):
+                h = urljoin("https://www.digital-news.it/", a["href"])
+                txt_a = (a.get_text(" ", strip=True) or "").lower()
+                if h in seen_dn or "/news/" not in h.lower(): continue
+                if any(k in txt_a or k in h.lower() for k in ("palinsest", "programmazione", "serie a", "dazn", "sport in tv", "free")):
+                    seen_dn.add(h); dn_links.append(h)
+            dn_before = len(eventi)
+            for u_dn in dn_links[:3]:
+                rp = http_get(u_dn, timeout=16)
+                if rp.status_code != 200: continue
+                sp_dn = BeautifulSoup(rp.text, "html.parser")
+                tit_dn = (sp_dn.find("h1").get_text(" ", strip=True) if sp_dn.find("h1") else "")
+                art_dt_dn = _parse_italian_article_date(tit_dn, NOW)
+                if MIN_DT.date() - timedelta(days=2) <= art_dt_dn.date() <= MAX_DT.date():
+                    parse_article_lines(art_dt_dn, _extract_html_lines(rp.text), True)
+            print(f"ℹ️ Digital-News: +{len(eventi) - dn_before} eventi")
+    except Exception as e:
+        print(f"⚠️ Errore Digital-News: {e}")
+
+    eventi.extend(_scarica_questaseratv_it())
+
+    print(f"✅ Guide Italiane: {len(eventi)} eventi IT totali, {len(tv8_differite)} differite TV8")
     return eventi, tv8_differite, tv8_dirette, it_dates
 
 
@@ -433,7 +654,7 @@ def scarica_uk_live_sources():
     print("🇬🇧 Controllo fonti UK (Live-FootballOnTV + Where'sTheMatch)...")
     mesi_uk = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12}
 
-    for url in ("https://www.live-footballontv.com/freeview-football-on-tv.html", "https://www.live-footballontv.com/live-football-on-tv.html"):
+    for url in ("https://www.live-footballontv.com/freeview-football-on-tv.html", "https://www.live-footballontv.com/"):
         try:
             r = http_get(url, timeout=18)
             if r.status_code != 200:
@@ -580,7 +801,7 @@ def _parse_forum_date(txt, default_dt):
 
 def scarica_forum_sat_e_liveonsat():
     eventi, extra_fx = [], []
-    print("🛰️ Controllo forum satellitari (LinuxSat + Sat-Universe + Digitalfernsehen + LiveOnSat + SportEventz)...")
+    print("🛰️ Controllo forum satellitari (LinuxSat + Sat-Universe + Digitalfernsehen + LiveOnSat)...")
 
     forum_urls = [
         ("LinuxSat", "https://www.linuxsat-support.com/thread/14658-football-matches-available-with-emu/?action=lastPost"),
