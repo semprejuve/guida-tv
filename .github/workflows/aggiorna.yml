@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'eventi.json'
+      - 'meta.json'
   schedule:
     - cron: '0 11 * * *'  # Ogni giorno alle ~12:00 ora italiana
     - cron: '0 16 * * *'  # Ogni giorno alle ~17:00 ora italiana (dopo i forum pomeridiani)
