@@ -397,17 +397,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "11:55",
-    "sport": "Nuoto",
-    "competizione": "Mondiali",
-    "evento": "Mondiali Pechino in vasca corta, sessione serale",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "12:00",
     "sport": "Nuoto",
     "competizione": "Mondiali • Semifinale",
@@ -762,6 +751,50 @@
     "data": "2026-12-05",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Middlesbrough - Derby County",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Blackburn Rovers",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bristol City - Swansea City",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Middlesbrough - Derby County",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Chelsea - Liverpool FC",
     "paese": "USA",
@@ -1101,6 +1134,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Monza - Como",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Monza - Como",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "15:15",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -1379,10 +1434,76 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
+    "evento": "Augsburg - 1. FC Colonia",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Freiburg - Hoffenheim",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Lipsia - Magonza",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Union Berlino - Amburgo",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
     "evento": "Lipsia - Magonza",
     "paese": "USA",
     "canale": "Telemundo",
     "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Freiburg - Hoffenheim",
+    "paese": "USA",
+    "canale": "Telemundo Deportes Ahora",
+    "link": "https://www.youtube.com/@deportes",
     "tipo": "free"
   },
   {
@@ -1636,6 +1757,61 @@
     "paese": "Italia",
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Wolverhampton - Southampton",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Charlton Athletic - Birmingham City",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Norwich City - Wrexham",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Stoke City - Queens Park Rangers",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Wolverhampton - Southampton",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -2092,9 +2268,31 @@
   {
     "data": "2026-12-05",
     "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Inter",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
     "evento": "Michigan - Louisville",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Inter",
     "paese": "USA",
     "canale": "Peacock",
     "link": "https://www.peacocktv.com/",
@@ -2269,6 +2467,17 @@
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 2 FR",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Germania",
@@ -2367,6 +2576,17 @@
   {
     "data": "2026-12-05",
     "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -2385,6 +2605,17 @@
     "canale": "RaiPlay",
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Italia",
+    "canale": "Sky Sport Max",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -2417,6 +2648,17 @@
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 12ª Giornata",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "Romania",
+    "canale": "Digi Sport 4",
+    "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
   },
   {
@@ -2462,6 +2704,28 @@
     "canale": "Fandango (USA)",
     "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "St. Mirren - Heart of Midlothian",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -2921,6 +3185,28 @@
     "competizione": "Serie A",
     "evento": "Napoli - Lecce",
     "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Lecce",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Lecce",
+    "paese": "USA",
     "canale": "Telemundo",
     "link": "https://www.telemundodeportes.com/",
     "tipo": "free"
@@ -2931,6 +3217,17 @@
     "sport": "Calcio",
     "competizione": "Ligue 1",
     "evento": "Strasburgo - Lorient",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lens - Le Havre",
     "paese": "USA",
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
@@ -3457,6 +3754,61 @@
     "data": "2026-12-06",
     "ora": "03:00",
     "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Desporto - RTP Antena 1",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "03:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Desporto - RTP Antena 1",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "03:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Desporto - RTP Antena 1",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "03:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Desporto - RTP Antena 1",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "03:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Desporto - RTP Antena 1",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 5",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto5",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "03:00",
+    "sport": "Nuoto",
     "competizione": "Mondiali",
     "evento": "Mondiali Pechino in vasca corta, sessione mattutina",
     "paese": "Svizzera",
@@ -3686,6 +4038,28 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Genoa - Torino",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Genoa - Torino",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -3704,6 +4078,28 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Burnley - Preston North End",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Burnley - Preston North End",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -3950,6 +4346,17 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "14:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Pogoń Szczecin - Górnik Zabrze",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Esporte Futebol",
@@ -4071,6 +4478,61 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Atalanta",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Everton - Fulham",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Sunderland",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Atalanta",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Atalanta",
+    "paese": "USA",
+    "canale": "Telemundo Deportes Ahora",
+    "link": "https://www.youtube.com/@deportes",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "15:25",
     "sport": "Calcio",
     "competizione": "Bundesliga",
@@ -4156,6 +4618,17 @@
     "canale": "Fandango (USA)",
     "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia Dortmund",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -4546,6 +5019,17 @@
     "data": "2026-12-06",
     "ora": "17:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Elversberg - Stoccarda",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Tottenham - Arsenal FC",
     "paese": "USA",
@@ -4661,6 +5145,39 @@
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Udinese",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Udinese",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Udinese",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
     "tipo": "pay"
   },
   {
@@ -4980,6 +5497,28 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Milan - Parma",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Milan - Parma",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
     "tipo": "pay"
   },
   {
@@ -5490,6 +6029,39 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Venezia - Sassuolo",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Venezia - Sassuolo",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Venezia - Sassuolo",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -5633,6 +6205,39 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Fiorentina - Cagliari",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Fiorentina - Cagliari",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Fiorentina - Cagliari",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "20:50",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -5750,6 +6355,17 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Hibernian - Rangers",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -5937,6 +6553,39 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Viking - Feyenoord",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Viking - Feyenoord",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -6205,6 +6854,28 @@
   },
   {
     "data": "2026-12-08",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Queens Park Rangers - Wolverhampton",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Wrexham - Charlton Athletic",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
@@ -6278,6 +6949,105 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Napoli - Club Brugge",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "AEK Athens - Galatasaray",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Aston Villa - PSG",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Barcellona - Manchester City",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Bayern Monaco - Slavia Praga",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Manchester Utd - Lipsia",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Roma - Sporting Lisbona",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Napoli - Club Brugge",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "West Ham - Middlesbrough",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -6441,6 +7211,39 @@
     "competizione": "Champions League",
     "evento": "Betis Siviglia - Como",
     "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Betis Siviglia - Como",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Slovan Bratislava - Shakhtar Donetsk",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Betis Siviglia - Como",
+    "paese": "USA",
     "canale": "UniMás",
     "link": "https://www.univision.com/",
     "tipo": "free"
@@ -6590,6 +7393,17 @@
   },
   {
     "data": "2026-12-09",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Lincoln City - Stoke City",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -6648,6 +7462,94 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "LASK - Fenerbahçe",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Lens - Bodø/Glimt",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Liverpool - Porto",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "PSV - Atlético Madrid",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Stoccarda - Lilla",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Southampton - Burnley",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
     "evento": "Liverpool FC - Porto",
     "paese": "USA",
     "canale": "UniMás",
@@ -6700,6 +7602,17 @@
   },
   {
     "data": "2026-12-10",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Kairat Almaty - Universitatea Craiova",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Conference League • Fase a gironi",
@@ -6741,6 +7654,204 @@
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Anderlecht - Hoffenheim",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Ararat Armenia - NEC Nijmegen",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "AZ Alkmaar - Sturm Graz",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Hapoel Beer Sheva - Juventus",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Jagiellonia Białystok - Crystal Palace",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Marsiglia - Celta Vigo",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "NK Celje - Olympiacos",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Omonia Nicosia - Celtic",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Rennes - Dinamo Zagreb",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Brann - Braga",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "FC København - Lugano",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Freiburg - Panathinaikos",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Getafe - Inter Club d'Escaldes",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Iberia 1999 - FK Crvena Zvezda",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "KuPS - CSKA Sofia",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Lincoln Red Imps FC - FC Midtjylland",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Riga FC - Atalanta",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Trabzonspor - Jablonec",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -6795,6 +7906,193 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Milan - Sunderland",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Bournemouth - Viktoria Plzeň",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Bayer Leverkusen - Beşiktaş",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Benfica - OFI Crete",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lech Poznań - Ferencváros",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Levski Sofia - Lillestrøm",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lione - Union St.Gilloise",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Real Sociedad - Torreense",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Salzburg - Sparta Praga",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "AGF - FC Twente",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Brighton - Monaco",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Egnatia - FK Kauno Žalgiris",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Hajduk Split - Nordsjælland",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Heart of Midlothian - Borac Banja Luka",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Mjällby - Pafos FC",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "St.Truiden - Ajax",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Thun - Gent",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
@@ -6964,6 +8262,17 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Amburgo - Schalke 04",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Ligue 1",
@@ -6997,6 +8306,28 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Udinese - Frosinone",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Udinese - Frosinone",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -7004,6 +8335,17 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Wrexham",
+    "paese": "USA",
+    "canale": "Paramount+ US",
+    "link": "https://www.paramountplus.com/",
     "tipo": "pay"
   },
   {
