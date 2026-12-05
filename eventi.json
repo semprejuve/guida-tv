@@ -542,17 +542,6 @@
     "data": "2026-12-05",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Chelsea - Liverpool",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "13:30",
-    "sport": "Calcio",
     "competizione": "Premier League • Ottavi di finale",
     "evento": "FC Chelsea - FC Liverpool",
     "paese": "Germania",
@@ -1521,17 +1510,6 @@
     "data": "2026-12-05",
     "ora": "18:00",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Inter",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Calcio",
     "competizione": "OUTROS CAMPEONATOS EUROPEUS",
     "evento": "Sparta Praga x Mladá Boleslav",
     "paese": "Brasile YouTube",
@@ -1807,17 +1785,6 @@
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 2 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Germania",
@@ -1916,17 +1883,6 @@
   {
     "data": "2026-12-05",
     "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -1945,17 +1901,6 @@
     "canale": "RaiPlay",
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -1988,17 +1933,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
   },
   {
@@ -2399,17 +2333,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "20:55",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Selta",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -2667,6 +2590,17 @@
     "sport": "Basket & NBA",
     "competizione": "Novo Basquete Brasil",
     "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:50",
+    "sport": "Basket & NBA",
+    "competizione": "NBB",
+    "evento": "Franca x São José",
     "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
