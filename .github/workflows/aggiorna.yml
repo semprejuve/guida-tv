@@ -8,8 +8,7 @@ on:
       - 'eventi.json'
       - 'meta.json'
   schedule:
-    - cron: '0 11 * * *'  # Ogni giorno alle ~12:00 ora italiana
-    - cron: '0 16 * * *'  # Ogni giorno alle ~17:00 ora italiana (dopo i forum pomeridiani)
+    - cron: '0 7,11,15 * * *'  # Ogni giorno alle ~08:00, 12:00 e 16:00 ora italiana
   workflow_dispatch:
 
 permissions:
@@ -24,6 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Scarica i file del sito
         uses: actions/checkout@v4
