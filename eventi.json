@@ -1312,6 +1312,17 @@
     "data": "2026-12-05",
     "ora": "14:00",
     "sport": "Calcio",
+    "competizione": "Campeonato Tcheco",
+    "evento": "Slavia Praga x Hradec Králové",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Racing Santander x Deportivo La Coruña",
     "paese": "Brasile YouTube",
@@ -4160,6 +4171,17 @@
   {
     "data": "2026-12-05",
     "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOAT (YouTube)",
+    "link": "https://www.youtube.com/@canalgoatbr",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:50",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
     "evento": "FIS Sci di fondo Coppa del Mondo: Trondheim: Sprint tecnica libera",
@@ -4178,6 +4200,17 @@
     "canale": "SuperSport 5",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -4320,17 +4353,6 @@
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "20:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "GKS Katowice - Legia Warszawa",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -5542,6 +5564,17 @@
     "canale": "Arena Tenis RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "Basket & NBA",
+    "competizione": "Novo Basquete Brasil",
+    "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
