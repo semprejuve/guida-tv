@@ -6,32 +6,37 @@
   <title>Guida TV Sport • Free & Pay</title>
   <style>
     :root {
-      --bg: #f1f5f9;
-      --surface: #ffffff;
-      --surface-alt: #f8fafc;
-      --border: #e2e8f0;
-      --border-strong: #cbd5e1;
-      --header-bg: #0f2942;
-      --header-bg2: #1a3b5c;
-      --text: #0f172a;
-      --text-dim: #334155;
-      --muted: #64748b;
-      --blue: #0284c7;
-      --blue-bg: #e0f2fe;
-      --free: #059669;
-      --free-bg: #ecfdf5;
-      --free-border: #a7f3d0;
-      --pay: #b45309;
-      --pay-bg: #fffbeb;
-      --pay-border: #fde68a;
-      --live: #dc2626;
-      --live-bg: #fef2f2;
-      --live-border: #fecaca;
-      --mag: #6d28d9;
-      --mag-bg: #f5f3ff;
-      --dazn-bg: #fefce8;
-      --dazn-border: #fde047;
-      --dazn-text: #854d0e;
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-alt: #1a2540;
+      --surface-hover: #213052;
+      --border: #24324f;
+      --border-strong: #33466b;
+      --header-bg: #080d1a;
+      --header-bg2: #12213d;
+      --text: #f1f5f9;
+      --text-dim: #cbd5e1;
+      --muted: #8b9bb4;
+      --blue: #38bdf8;
+      --blue-bg: rgba(56, 189, 248, 0.14);
+      --blue-border: rgba(56, 189, 248, 0.35);
+      --free: #34d399;
+      --free-bg: rgba(16, 185, 129, 0.14);
+      --free-border: rgba(52, 211, 153, 0.36);
+      --pay: #fbbf24;
+      --pay-bg: rgba(245, 158, 11, 0.14);
+      --pay-border: rgba(251, 191, 36, 0.36);
+      --live: #f87171;
+      --live-bg: rgba(239, 68, 68, 0.16);
+      --live-border: rgba(248, 113, 113, 0.45);
+      --mag: #c4b5fd;
+      --mag-bg: rgba(139, 92, 246, 0.15);
+      --dazn-bg: rgba(250, 204, 21, 0.12);
+      --dazn-border: rgba(250, 204, 21, 0.38);
+      --dazn-text: #fde047;
+      --soon-bg: rgba(56, 189, 248, 0.14);
+      --soon-text: #7dd3fc;
+      --soon-border: rgba(56, 189, 248, 0.35);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -39,59 +44,60 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.45;
-      padding-bottom: 56px;
+      padding-bottom: 64px;
       -webkit-font-smoothing: antialiased;
     }
     header {
       background: linear-gradient(135deg, var(--header-bg) 0%, var(--header-bg2) 100%);
-      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
       padding: 20px 16px 18px;
       text-align: center;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
     }
     header h1 {
-      font-size: 1.65rem;
+      font-size: 1.7rem;
       font-weight: 800;
       letter-spacing: -0.02em;
       margin-bottom: 4px;
     }
-    header p { color: #cbd5e1; font-size: 0.88rem; }
+    header p { color: var(--text-dim); font-size: 0.88rem; }
     .bot-status {
       display: inline-block;
-      margin-top: 8px;
+      margin-top: 9px;
       font-size: 0.78rem;
       font-weight: 600;
-      color: #a7f3d0;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(167, 243, 208, 0.35);
-      padding: 3px 11px;
+      color: var(--free);
+      background: var(--free-bg);
+      border: 1px solid var(--free-border);
+      padding: 3px 12px;
       border-radius: 999px;
     }
-    .container { max-width: 1140px; margin: 0 auto; padding: 18px 14px; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 18px 14px; }
 
-    .search-wrap { position: relative; margin-bottom: 12px; }
+    .search-wrap { position: relative; margin-bottom: 11px; }
     .search-box {
       width: 100%;
       padding: 12px 42px 12px 15px;
-      border-radius: 10px;
+      border-radius: 11px;
       border: 1px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
       font-size: 0.98rem;
       outline: none;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
       transition: border-color 0.15s, box-shadow 0.15s;
     }
-    .search-box::placeholder { color: #94a3b8; }
-    .search-box:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12); }
+    .search-box::placeholder { color: var(--muted); }
+    .search-box:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16); }
     .search-clear {
       position: absolute;
       right: 10px;
       top: 50%;
       transform: translateY(-50%);
-      background: var(--bg);
-      color: var(--muted);
-      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-dim);
+      border: 1px solid var(--border-strong);
       border-radius: 7px;
       width: 26px;
       height: 26px;
@@ -105,11 +111,40 @@
     .search-clear.visible { display: flex; }
     .search-clear:hover { color: var(--text); border-color: var(--blue); }
 
+    .quick-chips {
+      display: flex;
+      gap: 7px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      margin-bottom: 13px;
+      padding-bottom: 2px;
+    }
+    .quick-chips::-webkit-scrollbar { display: none; }
+    .quick-chip {
+      flex: 0 0 auto;
+      background: var(--surface);
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .quick-chip:hover { background: var(--surface-alt); border-color: var(--blue); color: var(--text); }
+    .quick-chip.active { background: var(--blue-bg); color: var(--blue); border-color: var(--blue); }
+    .quick-chip.fav-chip.active { background: var(--pay-bg); color: var(--pay); border-color: var(--pay); }
+    .quick-chip.live-chip.active { background: var(--live-bg); color: var(--live); border-color: var(--live); }
+
     .filters-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 10px;
-      margin-bottom: 10px;
+      margin-bottom: 11px;
     }
     .filter-section { margin-bottom: 12px; }
     .filters-grid .filter-section { margin-bottom: 0; }
@@ -134,13 +169,12 @@
       cursor: pointer;
       outline: none;
       appearance: none;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-      background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2364748b' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 6.2a.75.75 0 0 1 1.06 0L8 8.94l2.74-2.74a.75.75 0 1 1 1.06 1.06l-3.27 3.27a.75.75 0 0 1-1.06 0L4.2 7.26a.75.75 0 0 1 0-1.06z'/%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%238b9bb4' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 6.2a.75.75 0 0 1 1.06 0L8 8.94l2.74-2.74a.75.75 0 1 1 1.06 1.06l-3.27 3.27a.75.75 0 0 1-1.06 0L4.2 7.26a.75.75 0 0 1 0-1.06z'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 11px center;
     }
     .filter-select:focus, .filter-select:hover { border-color: var(--blue); }
-    .filter-select optgroup { background-color: var(--surface-alt); color: var(--header-bg); font-weight: 700; }
+    .filter-select optgroup { background-color: var(--header-bg2); color: var(--blue); font-weight: 700; }
     .filter-select option { background-color: var(--surface); color: var(--text); font-weight: 500; }
 
     .type-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
@@ -149,18 +183,18 @@
       background: var(--surface);
       color: var(--text-dim);
       border: 1px solid var(--border-strong);
-      border-radius: 9px;
+      border-radius: 10px;
       padding: 8px 12px;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
       transition: all 0.15s;
     }
     .type-pill:hover { background: var(--surface-alt); color: var(--text); }
-    .type-pill.active[data-type="tutti"] { background: var(--header-bg); color: #ffffff; border-color: var(--header-bg); }
-    .type-pill.active[data-type="free"] { background: var(--free); color: #ffffff; border-color: var(--free); }
-    .type-pill.active[data-type="pay"] { background: var(--pay); color: #ffffff; border-color: var(--pay); }
+    .type-pill.active[data-type="tutti"] { background: #1e3a5f; color: #ffffff; border-color: var(--blue); }
+    .type-pill.active[data-type="free"] { background: var(--free-bg); color: var(--free); border-color: var(--free); }
+    .type-pill.active[data-type="pay"] { background: var(--pay-bg); color: var(--pay); border-color: var(--pay); }
 
     .days-row {
       display: flex;
@@ -172,15 +206,15 @@
       padding-bottom: 3px;
       transition: opacity 0.2s;
     }
-    .days-row.dimmed { opacity: 0.45; }
+    .days-row.dimmed { opacity: 0.42; }
     .days-row::-webkit-scrollbar { display: none; }
     .day-pill {
       flex: 1 0 auto;
-      min-width: 80px;
+      min-width: 86px;
       background: var(--surface);
       color: var(--text-dim);
-      border: 1px solid var(--border-strong);
-      border-radius: 9px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
       padding: 7px 10px;
       cursor: pointer;
       text-align: center;
@@ -188,21 +222,29 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 1px;
+      gap: 2px;
       transition: all 0.15s;
     }
-    .day-pill:hover { background: var(--surface-alt); border-color: var(--blue); }
+    .day-pill:hover { background: var(--surface-alt); border-color: var(--blue); color: var(--text); }
     .day-pill .d-top { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.05em; color: var(--muted); }
     .day-pill .d-sub { font-size: 0.84rem; font-weight: 700; }
-    .day-pill.active { background: var(--blue); color: #ffffff; border-color: var(--blue); }
-    .day-pill.active .d-top { color: #e0f2fe; }
-    .day-pill.yesterday { background: var(--surface-alt); border-style: dashed; }
-    .day-pill.yesterday.active { background: #475569; border-color: #475569; border-style: solid; color: #ffffff; }
-    .day-pill.yesterday.active .d-top { color: #e2e8f0; }
+    .day-pill .d-cnt {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-alt);
+      padding: 0 6px;
+      border-radius: 999px;
+    }
+    .day-pill.active { background: #0369a1; color: #ffffff; border-color: var(--blue); }
+    .day-pill.active .d-top { color: #bae6fd; }
+    .day-pill.active .d-cnt { background: rgba(255, 255, 255, 0.18); color: #ffffff; }
+    .day-pill.yesterday { background: #0f172a; border-style: dashed; border-color: var(--border-strong); }
+    .day-pill.yesterday.active { background: #334155; border-color: #94a3b8; border-style: solid; color: #ffffff; }
 
     .toolbar-row {
       margin: 12px 0 14px;
-      padding: 8px 13px;
+      padding: 9px 14px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -215,46 +257,37 @@
       flex-wrap: wrap;
       gap: 10px;
     }
-    .toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .view-toggle {
-      display: inline-flex;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 2px;
-    }
-    .view-btn {
-      background: transparent;
-      color: var(--muted);
-      border: none;
-      border-radius: 6px;
-      padding: 4px 10px;
-      font-size: 0.78rem;
+    .toolbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .tz-badge {
+      font-size: 0.76rem;
       font-weight: 700;
-      cursor: pointer;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 6px;
     }
-    .view-btn.active { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08); }
     .reset-btn {
       background: var(--live-bg);
       color: var(--live);
       border: 1px solid var(--live-border);
       border-radius: 7px;
-      padding: 4px 9px;
+      padding: 4px 10px;
       font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
       display: none;
     }
     .reset-btn.visible { display: inline-block; }
-    .reset-btn:hover { background: #fee2e2; }
+    .reset-btn:hover { background: rgba(239, 68, 68, 0.25); }
 
     .search-banner {
       margin: 8px 0 14px;
       padding: 9px 13px;
       border-radius: 10px;
       background: var(--blue-bg);
-      border: 1px solid #bae6fd;
-      color: #075985;
+      border: 1px solid var(--blue-border);
+      color: #bae6fd;
       font-size: 0.86rem;
       font-weight: 600;
       display: flex;
@@ -284,24 +317,24 @@
       align-items: center;
       cursor: pointer;
     }
-    .concluded-toggle:hover { background: #e2e8f0; color: var(--text); }
+    .concluded-toggle:hover { background: var(--surface-hover); color: var(--text); }
     .concluded-panel { display: none; padding: 0 12px 12px; border-top: 1px solid var(--border); }
     .concluded-panel.open { display: block; padding-top: 12px; }
 
-    .day-group { margin-top: 14px; }
+    .day-group { margin-top: 16px; }
     .day-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       font-weight: 800;
-      color: var(--header-bg);
-      padding: 8px 13px;
+      color: var(--text);
+      padding: 9px 14px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-left: 4px solid var(--blue);
-      border-radius: 8px;
-      margin-bottom: 10px;
+      border-radius: 9px;
+      margin-bottom: 11px;
       text-transform: capitalize;
     }
     .day-header.mag { border-left-color: var(--mag); color: var(--mag); background: var(--mag-bg); }
@@ -309,34 +342,44 @@
 
     .events-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 11px;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 12px;
       align-items: start;
     }
     .card {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
+      border-left: 4px solid var(--sport-accent, var(--blue));
       border-radius: 12px;
-      padding: 13px 14px;
+      padding: 14px 15px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 10px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-      transition: border-color 0.15s, box-shadow 0.15s;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+      transition: transform 0.12s, border-color 0.15s, box-shadow 0.15s;
     }
-    .card:hover { border-color: var(--border-strong); box-shadow: 0 3px 8px rgba(15, 23, 42, 0.06); }
-    .card.live-card { border-color: #fca5a5; box-shadow: 0 2px 6px rgba(220, 38, 38, 0.08); }
-    .card.magazine { border-color: #ddd6fe; }
-    .card.concluded { opacity: 0.78; background: var(--surface-alt); }
+    .card:hover {
+      border-color: var(--border-strong);
+      border-left-color: var(--sport-accent, var(--blue));
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.34);
+    }
+    .card.live-card {
+      border-color: rgba(248, 113, 113, 0.55);
+      border-left-color: var(--live);
+      box-shadow: 0 4px 16px rgba(239, 68, 68, 0.14);
+    }
+    .card.magazine { border-color: rgba(196, 181, 253, 0.35); border-left-color: var(--mag); }
+    .card.concluded { opacity: 0.68; background: #0f1628; }
 
-    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .time-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .time-badge {
       font-variant-numeric: tabular-nums;
-      color: var(--header-bg);
+      color: #ffffff;
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 1.12rem;
       letter-spacing: -0.01em;
     }
     .card.concluded .time-badge { color: var(--muted); }
@@ -347,9 +390,9 @@
       background: var(--live-bg);
       color: var(--live);
       border: 1px solid var(--live-border);
-      font-size: 0.69rem;
+      font-size: 0.7rem;
       font-weight: 800;
-      padding: 2px 7px;
+      padding: 2px 8px;
       border-radius: 999px;
       letter-spacing: 0.04em;
     }
@@ -358,32 +401,84 @@
       height: 6px;
       border-radius: 50%;
       background: var(--live);
+      animation: pulseLive 1.5s infinite;
     }
-    .sport-tag {
-      font-size: 0.75rem;
-      color: var(--text-dim);
-      font-weight: 700;
-      background: var(--bg);
-      border: 1px solid var(--border);
+    @keyframes pulseLive {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .soon-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--soon-bg);
+      color: var(--soon-text);
+      border: 1px solid var(--soon-border);
+      font-size: 0.7rem;
+      font-weight: 800;
       padding: 2px 8px;
       border-radius: 999px;
-      white-space: nowrap;
     }
-    .card.magazine .sport-tag { color: var(--mag); background: var(--mag-bg); border-color: #ddd6fe; }
+
+    .card-right-top { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .sport-tag {
+      font-size: 0.87rem;
+      color: var(--sport-accent, var(--text));
+      font-weight: 800;
+      background: var(--sport-bg, var(--surface-alt));
+      border: 1px solid var(--sport-border, var(--border-strong));
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
+    }
+    .card.magazine .sport-tag { color: var(--mag); background: var(--mag-bg); border-color: rgba(196, 181, 253, 0.35); }
+
+    .fav-btn {
+      background: var(--surface-alt);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      font-size: 0.98rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .fav-btn:hover { border-color: var(--pay); color: var(--pay); }
+    .fav-btn.active { background: var(--pay-bg); color: var(--pay); border-color: var(--pay-border); }
+
+    .live-progress {
+      height: 3px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .live-progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, #ef4444, #f97316);
+      border-radius: 999px;
+    }
+
     .comp-name {
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      margin-top: 8px;
+      margin-top: 9px;
     }
     .event-title {
-      font-size: 1.02rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--text);
-      line-height: 1.32;
-      margin-top: 2px;
+      line-height: 1.33;
+      margin-top: 3px;
     }
 
     .card-tabs {
@@ -399,7 +494,7 @@
       border: 1px solid var(--border);
       background: var(--surface-alt);
       color: var(--muted);
-      font-size: 0.76rem;
+      font-size: 0.77rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.15s;
@@ -418,17 +513,17 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
-      padding: 6px 9px;
+      padding: 6px 10px;
       border-radius: 8px;
       background: var(--surface-alt);
       border: 1px solid var(--border);
       text-decoration: none;
       color: var(--text-dim);
-      font-size: 0.82rem;
+      font-size: 0.83rem;
       font-weight: 600;
       transition: border-color 0.15s, background 0.15s, color 0.15s;
     }
-    .channel-row:hover { border-color: var(--blue); background: var(--blue-bg); color: var(--text); }
+    .channel-row:hover { border-color: var(--blue); background: var(--surface-hover); color: #ffffff; }
     .channel-row.dazn { background: var(--dazn-bg); color: var(--dazn-text); border-color: var(--dazn-border); }
     .channel-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .channel-time { color: var(--muted); font-weight: 500; font-size: 0.75rem; font-variant-numeric: tabular-nums; }
@@ -450,7 +545,7 @@
       width: 100%;
       background: var(--surface-alt);
       color: var(--blue);
-      border: 1px dashed #7dd3fc;
+      border: 1px dashed var(--blue-border);
       border-radius: 7px;
       padding: 5px 8px;
       font-size: 0.77rem;
@@ -459,49 +554,6 @@
       text-align: center;
     }
     .toggle-channels-btn:hover { background: var(--blue-bg); }
-
-    /* Compact List View */
-    .events-list { display: flex; flex-direction: column; gap: 7px; }
-    .list-row {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 13px;
-      display: grid;
-      grid-template-columns: 92px 1fr minmax(220px, 340px);
-      gap: 12px;
-      align-items: center;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
-    }
-    .list-row:hover { border-color: var(--border-strong); }
-    .list-row.live-card { border-color: #fca5a5; }
-    .list-row.concluded { opacity: 0.78; background: var(--surface-alt); }
-    .list-time-col { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
-    .list-main-col { min-width: 0; }
-    .list-meta-line {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      flex-wrap: wrap;
-      font-size: 0.71rem;
-      color: var(--muted);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .list-sport-inline { color: var(--blue); font-weight: 700; }
-    .list-ev-title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-top: 2px;
-    }
-    .list-ch-col { display: flex; flex-direction: column; gap: 4px; }
-
-    @media (max-width: 740px) {
-      .list-row { grid-template-columns: 1fr; gap: 8px; }
-      .list-time-col { flex-direction: row; align-items: center; justify-content: space-between; }
-    }
 
     .empty-msg {
       text-align: center;
@@ -516,14 +568,14 @@
     .hint-btn {
       background: var(--blue-bg);
       color: var(--blue);
-      border: 1px solid #bae6fd;
-      padding: 5px 11px;
+      border: 1px solid var(--blue-border);
+      padding: 5px 12px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
     }
-    .hint-btn:hover { background: #bae6fd; }
+    .hint-btn:hover { background: rgba(56, 189, 248, 0.24); }
 
     .channels-directory {
       margin-top: 34px;
@@ -532,17 +584,39 @@
       border-radius: 12px;
       padding: 16px;
     }
-    .channels-directory h2 { font-size: 1.02rem; margin-bottom: 10px; color: var(--header-bg); }
+    .channels-directory h2 { font-size: 1.02rem; margin-bottom: 12px; color: var(--text); }
     .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; font-size: 0.83rem; }
-    .dir-box h3 { font-size: 0.86rem; margin-bottom: 5px; color: var(--blue); }
+    .dir-box h3 { font-size: 0.86rem; margin-bottom: 6px; color: var(--blue); }
     .dir-box a { display: inline-block; color: var(--text-dim); text-decoration: none; margin-right: 8px; margin-bottom: 4px; }
     .dir-box a:hover { color: var(--blue); text-decoration: underline; }
+
+    .scroll-top-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #0369a1;
+      color: #ffffff;
+      border: 1px solid var(--blue);
+      font-size: 1.15rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+    }
+    .scroll-top-btn.visible { display: flex; }
+    .scroll-top-btn:hover { background: #0284c7; }
   </style>
 </head>
 <body>
   <header>
     <h1>📺 Guida TV Sport</h1>
-    <p>Free & Pay TV (IT • EU • UK • FR • DE • USA • BR) • Satellite FTA • YouTube • DAZN Free</p>
+    <p>Free & Pay TV (IT • EU • UK • FR • DE • USA • BR) • YouTube • DAZN Free</p>
     <div id="botStatus" class="bot-status" style="display:none;"></div>
   </header>
 
@@ -550,6 +624,15 @@
     <div class="search-wrap">
       <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, programma, canale o nazione..." />
       <button type="button" id="searchClear" class="search-clear" title="Cancella ricerca">✕</button>
+    </div>
+
+    <div class="quick-chips" id="quickChips">
+      <button type="button" class="quick-chip live-chip" data-chip="live">🔴 In onda ora</button>
+      <button type="button" class="quick-chip" data-chip="it_free">🇮🇹 Free Italia</button>
+      <button type="button" class="quick-chip" data-chip="all_free">🆓 Tutto Free</button>
+      <button type="button" class="quick-chip" data-chip="dazn_free">⚡ DAZN Free</button>
+      <button type="button" class="quick-chip" data-chip="youtube">▶️ YouTube</button>
+      <button type="button" class="quick-chip fav-chip" data-chip="favs" id="favChipBtn">⭐ Preferiti (0)</button>
     </div>
 
     <div class="filters-grid">
@@ -591,11 +674,7 @@
       <span id="resultsCount">Caricamento eventi...</span>
       <div class="toolbar-right">
         <button type="button" id="resetFiltersBtn" class="reset-btn">↺ Azzera filtri</button>
-        <div class="view-toggle" id="viewToggle">
-          <button type="button" class="view-btn active" data-view="card">🟦 Card</button>
-          <button type="button" class="view-btn" data-view="list">☰ Lista</button>
-        </div>
-        <span>Ora IT</span>
+        <span class="tz-badge">🕒 Ora IT</span>
       </div>
     </div>
 
@@ -606,68 +685,70 @@
       <div class="dir-grid">
         <div class="dir-box">
           <h3>🇮🇹 Italia Free & Pay</h3>
-          <a href="https://www.raiplay.it/dirette" target="_blank">RaiPlay / Rai Sport</a>
-          <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank">Mediaset Infinity</a>
-          <a href="https://tv8.it/streaming" target="_blank">TV8</a>
-          <a href="https://www.cielotv.it/streaming.html" target="_blank">Cielo</a>
-          <a href="https://www.supertennis.tv/" target="_blank">SuperTennis</a>
-          <a href="https://www.sportitalia.it/" target="_blank">Sportitalia</a>
-          <a href="https://sport.sky.it/" target="_blank">Sky Sport / NOW</a>
-          <a href="https://www.dazn.com/it-IT/home" target="_blank">DAZN IT</a>
-          <a href="https://www.primevideo.com/" target="_blank">Prime Video IT</a>
-          <a href="https://eurovisionsport.com/" target="_blank">Eurovision Sport</a>
-          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank">LVF YT</a>
+          <a href="https://www.raiplay.it/dirette" target="_blank" rel="noopener">RaiPlay / Rai Sport</a>
+          <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank" rel="noopener">Mediaset Infinity</a>
+          <a href="https://tv8.it/streaming" target="_blank" rel="noopener">TV8</a>
+          <a href="https://www.cielotv.it/streaming.html" target="_blank" rel="noopener">Cielo</a>
+          <a href="https://www.supertennis.tv/" target="_blank" rel="noopener">SuperTennis</a>
+          <a href="https://www.sportitalia.it/" target="_blank" rel="noopener">Sportitalia</a>
+          <a href="https://sport.sky.it/" target="_blank" rel="noopener">Sky Sport / NOW</a>
+          <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener">DAZN IT</a>
+          <a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video IT</a>
+          <a href="https://eurovisionsport.com/" target="_blank" rel="noopener">Eurovision Sport</a>
+          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">LVF YT</a>
         </div>
         <div class="dir-box">
           <h3>🇪🇺 TV Europee</h3>
-          <a href="https://www.bbc.co.uk/iplayer" target="_blank">BBC iPlayer / UK</a>
-          <a href="https://www.itv.com/" target="_blank">ITV / ITVX</a>
-          <a href="https://www.skysports.com/" target="_blank">Sky Sports UK</a>
-          <a href="https://www.tntsports.co.uk/" target="_blank">TNT Sports UK</a>
-          <a href="https://www.france.tv/" target="_blank">France TV / TF1</a>
-          <a href="https://www.lequipe.fr/tv/" target="_blank">L'Équipe</a>
-          <a href="https://www.canalplus.com/sport/" target="_blank">Canal+ / beIN FR</a>
-          <a href="https://www.ardmediathek.de/live" target="_blank">ARD / ZDF / ran</a>
-          <a href="https://www.skysport.de/" target="_blank">Sky / DAZN DE</a>
-          <a href="https://www.rsi.ch/play/tv/sport" target="_blank">RSI / ORF / ServusTV</a>
-          <a href="https://www.digisport.ro/live" target="_blank">Digi / Prima Sport</a>
-          <a href="https://www.rtp.pt/play/direto/rtpdesporto1" target="_blank">RTP / DAZN PT</a>
+          <a href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener">BBC iPlayer / UK</a>
+          <a href="https://www.itv.com/" target="_blank" rel="noopener">ITV / ITVX</a>
+          <a href="https://www.skysports.com/" target="_blank" rel="noopener">Sky Sports UK</a>
+          <a href="https://www.tntsports.co.uk/" target="_blank" rel="noopener">TNT Sports UK</a>
+          <a href="https://www.france.tv/" target="_blank" rel="noopener">France TV / TF1</a>
+          <a href="https://www.lequipe.fr/tv/" target="_blank" rel="noopener">L'Équipe</a>
+          <a href="https://www.canalplus.com/sport/" target="_blank" rel="noopener">Canal+ / beIN FR</a>
+          <a href="https://www.ardmediathek.de/live" target="_blank" rel="noopener">ARD / ZDF / ran</a>
+          <a href="https://www.skysport.de/" target="_blank" rel="noopener">Sky / DAZN DE</a>
+          <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI / ORF / ServusTV</a>
+          <a href="https://www.digisport.ro/live" target="_blank" rel="noopener">Digi / Prima Sport</a>
+          <a href="https://www.rtp.pt/play/direto/rtpdesporto1" target="_blank" rel="noopener">RTP / DAZN PT</a>
         </div>
         <div class="dir-box">
           <h3>🇺🇸 🇨🇦 🇧🇷 Mondo</h3>
-          <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank">CBS Sports Golazo</a>
-          <a href="https://www.beinsports.com/en-us/bein-sports-xtra" target="_blank">beIN SPORTS XTRA</a>
-          <a href="https://www.telemundodeportes.com/" target="_blank">Telemundo / Ahora</a>
-          <a href="https://www.foxsports.com/" target="_blank">FOX / FS1 / CBS / NBC</a>
-          <a href="https://www.espn.com/watch/" target="_blank">ESPN / ESPN+</a>
-          <a href="https://www.peacocktv.com/" target="_blank">Peacock / Paramount+</a>
-          <a href="https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140" target="_blank">Fandango USA</a>
-          <a href="https://www.tsn.ca/" target="_blank">TSN / Sportsnet CA</a>
-          <a href="https://globoplay.globo.com/" target="_blank">Globo / Premiere BR</a>
-          <a href="https://cbcsport.az/canli/" target="_blank">CBC Sport / İctimai</a>
+          <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank" rel="noopener">CBS Sports Golazo</a>
+          <a href="https://www.beinsports.com/en-us/bein-sports-xtra" target="_blank" rel="noopener">beIN SPORTS XTRA</a>
+          <a href="https://www.telemundodeportes.com/" target="_blank" rel="noopener">Telemundo / Ahora</a>
+          <a href="https://www.foxsports.com/" target="_blank" rel="noopener">FOX / FS1 / CBS / NBC</a>
+          <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / ESPN+</a>
+          <a href="https://www.peacocktv.com/" target="_blank" rel="noopener">Peacock / Paramount+</a>
+          <a href="https://www.tsn.ca/" target="_blank" rel="noopener">TSN / Sportsnet CA</a>
+          <a href="https://globoplay.globo.com/" target="_blank" rel="noopener">Globo / Premiere BR</a>
+          <a href="https://cbcsport.az/canli/" target="_blank" rel="noopener">CBC Sport / İctimai</a>
         </div>
         <div class="dir-box">
           <h3>▶️ YouTube & ⚡ DAZN</h3>
-          <a href="https://www.youtube.com/@CazeTV" target="_blank">CazéTV</a>
-          <a href="https://www.youtube.com/@getv" target="_blank">GE TV</a>
-          <a href="https://www.youtube.com/@canalgoatbr" target="_blank">Canal GOAT</a>
-          <a href="https://www.youtube.com/@TNTSportsBR" target="_blank">TNT Sports BR</a>
-          <a href="https://www.youtube.com/@xsports.brasil" target="_blank">Xsports</a>
-          <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank">SportyNet</a>
-          <a href="https://www.youtube.com/@espnbrasil" target="_blank">ESPN Brasil</a>
-          <a href="https://www.youtube.com/@cnnesportes" target="_blank">CNN Esportes</a>
-          <a href="https://www.youtube.com/@LiveModeTV_PT" target="_blank">LiveModeTV PT</a>
-          <a href="https://www.youtube.com/@CayoTV" target="_blank">CayoTV ES</a>
-          <a href="https://www.youtube.com/@bundesliga" target="_blank">Bundesliga YT</a>
-          <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank">DAZN Free</a>
+          <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener">CazéTV</a>
+          <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV</a>
+          <a href="https://www.youtube.com/@canalgoatbr" target="_blank" rel="noopener">Canal GOAT</a>
+          <a href="https://www.youtube.com/@TNTSportsBR" target="_blank" rel="noopener">TNT Sports BR</a>
+          <a href="https://www.youtube.com/@xsports.brasil" target="_blank" rel="noopener">Xsports</a>
+          <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank" rel="noopener">SportyNet</a>
+          <a href="https://www.youtube.com/@espnbrasil" target="_blank" rel="noopener">ESPN Brasil</a>
+          <a href="https://www.youtube.com/@cnnesportes" target="_blank" rel="noopener">CNN Esportes</a>
+          <a href="https://www.youtube.com/@LiveModeTV_PT" target="_blank" rel="noopener">LiveModeTV PT</a>
+          <a href="https://www.youtube.com/@CayoTV" target="_blank" rel="noopener">CayoTV ES</a>
+          <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener">Bundesliga YT</a>
+          <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank" rel="noopener">DAZN Free</a>
         </div>
       </div>
     </div>
   </div>
 
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
+
   <script>
     const MAGAZINE_KEY = "Programmi & Magazine";
-    const STORAGE_KEY = "guidaTvSportFilters_v3";
+    const STORAGE_KEY = "guidaTvSportFilters_v4";
+    const FAVS_KEY = "guidaTvSportFavs_v1";
 
     const sportIcons = {
       "Calcio": "⚽", "Pallavolo": "🏐", "Basket & NBA": "🏀", "College Basket (NCAA)": "🏀🎓",
@@ -679,6 +760,32 @@
       "Triathlon": "🏊", "Vela": "⛵", "Canottaggio": "🚣",
       "Football Americano": "🏈", "College Football": "🎓", "Altri Sport": "🎯",
       "Programmi & Magazine": "📺"
+    };
+
+    const sportColors = {
+      "Calcio": "#34d399",
+      "Basket & NBA": "#fb923c",
+      "College Basket (NCAA)": "#f59e0b",
+      "Formula 1": "#f87171",
+      "MotoGP": "#fb7185",
+      "Tennis": "#a3e635",
+      "Pallavolo": "#60a5fa",
+      "Pallamano": "#38bdf8",
+      "Pallanuoto": "#22d3ee",
+      "Rugby": "#4ade80",
+      "Football Americano": "#fbbf24",
+      "College Football": "#fcd34d",
+      "Hockey su ghiaccio": "#7dd3fc",
+      "Sci Alpino": "#67e8f9",
+      "Snowboard": "#5eead4",
+      "Biathlon & Fondo": "#93c5fd",
+      "Pattinaggio": "#a5f3fc",
+      "Nuoto": "#38bdf8",
+      "Atletica": "#facc15",
+      "Ciclismo": "#fde047",
+      "Golf": "#86efac",
+      "Snooker & Darts": "#c084fc",
+      "Programmi & Magazine": "#c4b5fd"
     };
 
     const SPORT_DURATION_MINS = {
@@ -805,9 +912,16 @@
     let selectedDay = "";
     let searchQuery = "";
     let showConcluded = false;
-    let viewMode = "card";
+    let showFavoritesOnly = false;
+    let favIds = new Set();
 
-    function loadSavedFilters() {
+    function hexToRgba(hex, alpha) {
+      const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex || "#38bdf8");
+      if (!m) return `rgba(56, 189, 248, ${alpha})`;
+      return `rgba(${parseInt(m[1], 16)}, ${parseInt(m[2], 16)}, ${parseInt(m[3], 16)}, ${alpha})`;
+    }
+
+    function loadSavedState() {
       try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
         if (saved.sport) selectedSport = saved.sport;
@@ -820,9 +934,13 @@
           selectedTipo = saved.tipo;
           document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === selectedTipo));
         }
-        if (saved.view && ["card", "list"].includes(saved.view)) {
-          viewMode = saved.view;
-          document.querySelectorAll(".view-btn").forEach(b => b.classList.toggle("active", b.dataset.view === viewMode));
+      } catch (_) {}
+      try {
+        const savedFavs = JSON.parse(localStorage.getItem(FAVS_KEY) || "[]");
+        if (Array.isArray(savedFavs)) {
+          const minDate = getYesterdayStr(getRomeNow().dateStr);
+          favIds = new Set(savedFavs.filter(id => typeof id === "string" && id.slice(0, 10) >= minDate));
+          localStorage.setItem(FAVS_KEY, JSON.stringify([...favIds]));
         }
       } catch (_) {}
     }
@@ -833,9 +951,14 @@
           sport: selectedSport,
           country: selectedCountry,
           timeSlot: selectedTimeSlot,
-          tipo: selectedTipo,
-          view: viewMode
+          tipo: selectedTipo
         }));
+      } catch (_) {}
+    }
+
+    function saveFavs() {
+      try {
+        localStorage.setItem(FAVS_KEY, JSON.stringify([...favIds]));
       } catch (_) {}
     }
 
@@ -857,6 +980,12 @@
       };
     }
 
+    function getYesterdayStr(todayStr) {
+      const [y, m, d] = todayStr.split("-").map(Number);
+      const dt = new Date(Date.UTC(y, m - 1, d - 1));
+      return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, "0")}-${String(dt.getUTCDate()).padStart(2, "0")}`;
+    }
+
     function getDaysList(todayStr, hasYesterday) {
       const [y, m, d] = todayStr.split("-").map(Number);
       const days = [];
@@ -873,12 +1002,6 @@
         days.push({ dateStr, topLabel, subLabel: dayNum, isYesterday: i === -1 });
       }
       return days;
-    }
-
-    function getYesterdayStr(todayStr) {
-      const [y, m, d] = todayStr.split("-").map(Number);
-      const dt = new Date(Date.UTC(y, m - 1, d - 1));
-      return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, "0")}-${String(dt.getUTCDate()).padStart(2, "0")}`;
     }
 
     function formatDayLabel(dateStr) {
@@ -1027,6 +1150,12 @@
       return false;
     }
 
+    function getFavKey(g) {
+      const s = g.sig || {};
+      const key = s.isMatch ? s.teams.join("_") : (s.isMotor ? `${s.cls}_${s.sess}` : (s.full || normalizeTeam(g.evento)));
+      return `${g.data}|${g.sport}|${key}`;
+    }
+
     function formatDisplayTitle(ev) {
       let s = String(ev.evento || "");
       if (s.includes(" / ") && ev.sig && ev.sig.isMatch && ev.sig.cleanTitle) {
@@ -1039,6 +1168,13 @@
       return s;
     }
 
+    function formatCountdown(minsDiff) {
+      if (minsDiff <= 0 || minsDiff > 90) return "";
+      if (minsDiff < 60) return `Tra ${minsDiff} min`;
+      const h = Math.floor(minsDiff / 60), m = minsDiff % 60;
+      return m ? `Tra ${h}h ${m}m` : `Tra ${h}h`;
+    }
+
     function groupEvents(events) {
       const sorted = [...events].sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora) || channelPriority(a) - channelPriority(b));
       const byDate = {}, allGroups = [];
@@ -1048,16 +1184,18 @@
         if (!byDate[date]) byDate[date] = [];
         let target = byDate[date].find(g => g.sport === ev.sport && Math.abs(g.mins - mins) <= maxDiff && sameSignature(g.sig, sig));
         const chObj = { canale: ev.canale, paese: ev.paese, link: ev.link, ora: ev.ora, tipo: ev.tipo || "free", prio };
+        const cleanComp = ev.competizione === "Match Sconosciuto" ? ev.sport : ev.competizione;
         if (!target) {
-          target = { data: date, ora: ev.ora, mins, sport: ev.sport, competizione: ev.competizione, evento: ev.evento, sig, bestPrio: prio, channels: [chObj] };
+          target = { data: date, ora: ev.ora, mins, sport: ev.sport, competizione: cleanComp, evento: ev.evento, sig, bestPrio: prio, channels: [chObj] };
+          target.favKey = getFavKey(target);
           byDate[date].push(target);
           allGroups.push(target);
         } else {
-          const currV = (target.competizione || "").includes("•"), newV = (ev.competizione || "").includes("•");
+          const currV = (target.competizione || "").includes("•"), newV = (cleanComp || "").includes("•");
           const currSlash = (target.evento || "").includes(" / "), newSlash = (ev.evento || "").includes(" / ");
           if ((currSlash && !newSlash) || (!currV && newV) || (currV === newV && prio < target.bestPrio)) {
             if (!newSlash || currSlash) target.evento = ev.evento;
-            target.competizione = ev.competizione;
+            if (cleanComp && cleanComp !== ev.sport) target.competizione = cleanComp;
             if (prio < target.bestPrio) { target.bestPrio = prio; target.ora = ev.ora; target.mins = mins; }
           }
           if (!target.channels.some(c => c.canale === chObj.canale && c.paese === chObj.paese)) target.channels.push(chObj);
@@ -1101,12 +1239,29 @@
       return s === "Tutti" ? "🏆 Tutti gli sport" : `${sportIcons[s] || "🏅"} ${sportLabels[s] || s}`;
     }
 
+    function updateQuickChipsUI() {
+      const favCount = allEvents.length ? groupEvents(allEvents).filter(g => favIds.has(g.favKey)).length : favIds.size;
+      document.getElementById("favChipBtn").textContent = `⭐ Preferiti (${favCount})`;
+
+      document.querySelectorAll(".quick-chip").forEach(chip => {
+        const k = chip.dataset.chip;
+        let act = false;
+        if (k === "live") act = selectedTimeSlot === "live" && !showFavoritesOnly;
+        else if (k === "it_free") act = selectedCountry === "ALL_ITALIA" && selectedTipo === "free" && !showFavoritesOnly;
+        else if (k === "all_free") act = selectedCountry === "Tutti" && selectedTipo === "free" && !showFavoritesOnly && selectedTimeSlot === "tutti";
+        else if (k === "dazn_free") act = selectedCountry === "ALL_DAZN" && !showFavoritesOnly;
+        else if (k === "youtube") act = selectedCountry === "ALL_YT" && !showFavoritesOnly;
+        else if (k === "favs") act = showFavoritesOnly;
+        chip.classList.toggle("active", act);
+      });
+    }
+
     function clearSearch() {
       const inp = document.getElementById("searchInput");
       inp.value = "";
       searchQuery = "";
       document.getElementById("searchClear").classList.remove("visible");
-      renderEvents();
+      updateUI();
     }
 
     function resetAllFilters() {
@@ -1115,6 +1270,7 @@
       selectedTimeSlot = "tutti";
       selectedTipo = "tutti";
       showConcluded = false;
+      showFavoritesOnly = false;
       document.getElementById("timeSlotSelect").value = "tutti";
       document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
       document.getElementById("searchInput").value = "";
@@ -1123,6 +1279,45 @@
       selectedDay = getRomeNow().dateStr;
       saveFilters();
       updateUI();
+    }
+
+    function computeDayAndTypeCounts() {
+      const q = searchQuery.trim().toLowerCase();
+      const { dateStr: todayStr, mins: nowMins } = getRomeNow();
+      const baseFiltered = allEvents.filter(ev =>
+        (selectedSport === "Tutti" || ev.sport === selectedSport) &&
+        matchesCountry(ev, selectedCountry) &&
+        matchesSearch(ev, q)
+      );
+
+      const dayCounts = {};
+      const dayGroups = groupEvents(baseFiltered.filter(ev => matchesTipo(ev, selectedTipo)));
+      dayGroups.forEach(ev => {
+        const durMins = SPORT_DURATION_MINS[ev.sport] || 130;
+        ev.isLive = ev.data === todayStr && ev.mins <= nowMins && (nowMins - ev.mins) <= durMins;
+        if (matchesTimeSlot(ev, selectedTimeSlot)) {
+          dayCounts[ev.data] = (dayCounts[ev.data] || 0) + 1;
+        }
+      });
+
+      const currentDayEvs = baseFiltered.filter(ev => ev.data === selectedDay);
+      const countType = t => {
+        const grp = groupEvents(currentDayEvs.filter(ev => matchesTipo(ev, t)));
+        return grp.filter(ev => {
+          const durMins = SPORT_DURATION_MINS[ev.sport] || 130;
+          ev.isLive = ev.data === todayStr && ev.mins <= nowMins && (nowMins - ev.mins) <= durMins;
+          return matchesTimeSlot(ev, selectedTimeSlot);
+        }).length;
+      };
+
+      return {
+        dayCounts,
+        typeCounts: {
+          tutti: countType("tutti"),
+          free: countType("free"),
+          pay: countType("pay")
+        }
+      };
     }
 
     function renderControls() {
@@ -1171,13 +1366,13 @@
 
       addOpt(countrySelect, "Tutti", "🌍 Tutte le nazioni e piattaforme");
       if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
-      if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee & Sat FTA");
+      if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee");
       if (validMacros.includes("ALL_YT")) addOpt(countrySelect, "ALL_YT", "▶️ Tutti i canali YouTube");
       if (validMacros.includes("ALL_DAZN")) addOpt(countrySelect, "ALL_DAZN", "⚡ Tutti i DAZN Free");
 
       const sections = [
         ["🇮🇹 Italia", ["Italia"]],
-        ["🇪🇺 TV Europee & Satellite", EU_COUNTRIES],
+        ["🇪🇺 TV Europee", EU_COUNTRIES],
         ["🌍 Mondo (USA / CA / BR / Asia)", WORLD_COUNTRIES],
         ["▶️ Canali YouTube", YT_COUNTRIES],
         ["⚡ DAZN Free & ABEMA", DAZN_COUNTRIES]
@@ -1207,16 +1402,23 @@
       const daysList = getDaysList(todayStr, hasYesterday);
       if (!daysList.some(d => d.dateStr === selectedDay)) selectedDay = todayStr;
 
+      const { dayCounts, typeCounts } = computeDayAndTypeCounts();
+      document.querySelector('[data-type="tutti"]').textContent = `🌍 Tutti (${typeCounts.tutti})`;
+      document.querySelector('[data-type="free"]').textContent = `🆓 Solo Free (${typeCounts.free})`;
+      document.querySelector('[data-type="pay"]').textContent = `💎 Solo Pay TV (${typeCounts.pay})`;
+
       const dayContainer = document.getElementById("dayFilters");
       dayContainer.innerHTML = "";
       daysList.forEach(d => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = `day-pill ${d.isYesterday ? "yesterday" : ""} ${selectedDay === d.dateStr ? "active" : ""}`;
-        btn.innerHTML = `<span class="d-top">${escapeHtml(d.topLabel)}</span><span class="d-sub">${escapeHtml(d.subLabel)}</span>`;
+        const cnt = dayCounts[d.dateStr] || 0;
+        btn.innerHTML = `<span class="d-top">${escapeHtml(d.topLabel)}</span><span class="d-sub">${escapeHtml(d.subLabel)}</span><span class="d-cnt">${cnt}</span>`;
         btn.onclick = () => {
           selectedDay = d.dateStr;
           showConcluded = false;
+          showFavoritesOnly = false;
           if (selectedDay !== todayStr && selectedTimeSlot === "live") {
             selectedTimeSlot = "tutti";
             document.getElementById("timeSlotSelect").value = "tutti";
@@ -1227,6 +1429,7 @@
         };
         dayContainer.appendChild(btn);
       });
+      updateQuickChipsUI();
     }
 
     function buildChannelRowHtml(ch, mainOra) {
@@ -1281,25 +1484,45 @@
 
     function createCardElement(ev, isConcluded) {
       const isMag = ev.sport === MAGAZINE_KEY;
+      const accent = sportColors[ev.sport] || "#38bdf8";
       const card = document.createElement("div");
       card.className = `card ${isMag ? "magazine" : ""} ${!isConcluded && ev.isLive ? "live-card" : ""} ${isConcluded ? "concluded" : ""}`;
+      card.style.setProperty("--sport-accent", accent);
+      card.style.setProperty("--sport-bg", hexToRgba(accent, 0.14));
+      card.style.setProperty("--sport-border", hexToRgba(accent, 0.36));
+
       const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
       const sportTag = isMag ? "Programma" : ev.sport;
+      const isFav = favIds.has(ev.favKey);
 
       const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay");
       const payChans = ev.channels.filter(c => c.tipo === "pay");
       const hasBoth = freeChans.length > 0 && payChans.length > 0;
       const defaultTab = freeChans.length > 0 ? "free" : "pay";
 
+      let statusBadgeHtml = "";
+      let progressHtml = "";
+      if (!isConcluded && ev.isLive) {
+        const elapsedTxt = ev.elapsedMins > 0 ? ` • ${ev.elapsedMins}'` : "";
+        statusBadgeHtml = `<span class="live-badge"><span class="live-dot"></span>IN ONDA${elapsedTxt}</span>`;
+        progressHtml = `<div class="live-progress"><div class="live-progress-bar" style="width:${ev.livePct}%"></div></div>`;
+      } else if (!isConcluded && ev.countdownText) {
+        statusBadgeHtml = `<span class="soon-badge">⏱️ ${escapeHtml(ev.countdownText)}</span>`;
+      }
+
       card.innerHTML = `
         <div>
           <div class="card-top">
             <div class="time-group">
               <span class="time-badge">${escapeHtml(ev.ora)}</span>
-              ${!isConcluded && ev.isLive ? `<span class="live-badge"><span class="live-dot"></span>IN ONDA</span>` : ""}
+              ${statusBadgeHtml}
             </div>
-            <span class="sport-tag">${icon} ${escapeHtml(sportTag)}</span>
+            <div class="card-right-top">
+              <span class="sport-tag">${icon} ${escapeHtml(sportTag)}</span>
+              <button type="button" class="fav-btn ${isFav ? "active" : ""}" title="${isFav ? "Rimuovi dai preferiti" : "Aggiungi ai preferiti"}">${isFav ? "★" : "☆"}</button>
+            </div>
           </div>
+          ${progressHtml}
           <div class="comp-name">${escapeHtml(ev.competizione)}</div>
           <div class="event-title">${escapeHtml(formatDisplayTitle(ev))}</div>
         </div>
@@ -1315,64 +1538,37 @@
         </div>
       `;
 
+      const favBtn = card.querySelector(".fav-btn");
+      favBtn.addEventListener("click", () => {
+        if (favIds.has(ev.favKey)) favIds.delete(ev.favKey);
+        else favIds.add(ev.favKey);
+        saveFavs();
+        if (showFavoritesOnly) renderEvents();
+        else {
+          const activeNow = favIds.has(ev.favKey);
+          favBtn.classList.toggle("active", activeNow);
+          favBtn.textContent = activeNow ? "★" : "☆";
+          updateQuickChipsUI();
+        }
+      });
+
       bindChannelInteractions(card, hasBoth);
       return card;
     }
 
-    function createListRowElement(ev, isConcluded) {
-      const isMag = ev.sport === MAGAZINE_KEY;
-      const row = document.createElement("div");
-      row.className = `list-row ${isMag ? "magazine" : ""} ${!isConcluded && ev.isLive ? "live-card" : ""} ${isConcluded ? "concluded" : ""}`;
-      const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
-      const sportTag = isMag ? "Programma" : ev.sport;
-
-      const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay");
-      const payChans = ev.channels.filter(c => c.tipo === "pay");
-      const hasBoth = freeChans.length > 0 && payChans.length > 0;
-      const defaultTab = freeChans.length > 0 ? "free" : "pay";
-
-      row.innerHTML = `
-        <div class="list-time-col">
-          <span class="time-badge">${escapeHtml(ev.ora)}</span>
-          ${!isConcluded && ev.isLive ? `<span class="live-badge"><span class="live-dot"></span>IN ONDA</span>` : ""}
-        </div>
-        <div class="list-main-col">
-          <div class="list-meta-line">
-            <span class="list-sport-inline">${icon} ${escapeHtml(sportTag)}</span>
-            <span>•</span>
-            <span>${escapeHtml(ev.competizione)}</span>
-          </div>
-          <div class="list-ev-title">${escapeHtml(formatDisplayTitle(ev))}</div>
-        </div>
-        <div class="list-ch-col">
-          ${hasBoth ? `
-            <div class="card-tabs" style="border-top:none; padding-top:0; margin-bottom:2px;">
-              <button type="button" class="card-tab-btn active-free" data-tab="free">Free (${freeChans.length})</button>
-              <button type="button" class="card-tab-btn" data-tab="pay">Pay (${payChans.length})</button>
-            </div>
-          ` : ""}
-          ${freeChans.length > 0 ? `<div class="channel-pane ${defaultTab === "free" ? "" : "hidden"}" data-pane="free">${renderPaneHtml(freeChans, ev.ora)}</div>` : ""}
-          ${payChans.length > 0 ? `<div class="channel-pane ${defaultTab === "pay" ? "" : "hidden"}" data-pane="pay">${renderPaneHtml(payChans, ev.ora)}</div>` : ""}
-        </div>
-      `;
-
-      bindChannelInteractions(row, hasBoth);
-      return row;
-    }
-
     function renderEventsGroupContainer(events, isConcluded) {
       const wrap = document.createElement("div");
-      wrap.className = viewMode === "list" ? "events-list" : "events-grid";
-      events.forEach(ev => {
-        wrap.appendChild(viewMode === "list" ? createListRowElement(ev, isConcluded) : createCardElement(ev, isConcluded));
-      });
+      wrap.className = "events-grid";
+      events.forEach(ev => wrap.appendChild(createCardElement(ev, isConcluded)));
       return wrap;
     }
 
-    function renderEmptyWithHints(container, q, todayStr, isGlobalSearch) {
+    function renderEmptyWithHints(container, q, todayStr, isMultiDay) {
       const box = document.createElement("div");
       box.className = "empty-msg";
-      if (isGlobalSearch) {
+      if (showFavoritesOnly) {
+        box.innerHTML = `⭐ Non hai ancora salvato nessun evento nei preferiti (clicca <strong>☆</strong> su una card per aggiungerlo).`;
+      } else if (isMultiDay) {
         box.innerHTML = `😕 Nessun evento trovato per "<strong>${escapeHtml(q)}</strong>".`;
       } else {
         box.innerHTML = `😕 Nessun evento di <strong>${escapeHtml(sportLabels[selectedSport] || (selectedSport === "Tutti" ? "tutti gli sport" : selectedSport))}</strong> per <strong>${escapeHtml(formatShortDay(selectedDay, todayStr))}</strong> con questi filtri.`;
@@ -1380,7 +1576,15 @@
       const hints = document.createElement("div");
       hints.className = "hint-jumps";
       const daysAllowed = getDaysList(todayStr, true).map(d => d.dateStr);
-      if (selectedTimeSlot !== "tutti") {
+      if (showFavoritesOnly) {
+        const btnAll = document.createElement("button");
+        btnAll.type = "button";
+        btnAll.className = "hint-btn";
+        btnAll.textContent = "Mostra tutti gli eventi";
+        btnAll.onclick = () => { showFavoritesOnly = false; updateUI(); };
+        hints.appendChild(btnAll);
+      }
+      if (selectedTimeSlot !== "tutti" && !showFavoritesOnly) {
         const btnSlot = document.createElement("button");
         btnSlot.type = "button";
         btnSlot.className = "hint-btn";
@@ -1389,11 +1593,11 @@
           selectedTimeSlot = "tutti";
           document.getElementById("timeSlotSelect").value = "tutti";
           saveFilters();
-          renderEvents();
+          updateUI();
         };
         hints.appendChild(btnSlot);
       }
-      if (!isGlobalSearch) {
+      if (!isMultiDay) {
         const nextDayEv = allEvents.find(ev => (selectedSport === "Tutti" || ev.sport === selectedSport) && ev.data !== selectedDay && daysAllowed.includes(ev.data) && matchesCountry(ev, selectedCountry) && matchesTipo(ev, selectedTipo) && matchesSearch(ev, q));
         if (nextDayEv) {
           const btn = document.createElement("button");
@@ -1404,7 +1608,7 @@
           hints.appendChild(btn);
         }
       }
-      if (selectedTipo !== "tutti") {
+      if (selectedTipo !== "tutti" && !showFavoritesOnly) {
         const btnT = document.createElement("button");
         btnT.type = "button";
         btnT.className = "hint-btn";
@@ -1413,7 +1617,7 @@
           selectedTipo = "tutti";
           document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
           saveFilters();
-          renderEvents();
+          updateUI();
         };
         hints.appendChild(btnT);
       }
@@ -1438,41 +1642,52 @@
       const qRaw = searchQuery.trim();
       const q = qRaw.toLowerCase();
       const isGlobalSearch = q.length >= 2;
+      const isMultiDay = isGlobalSearch || showFavoritesOnly;
       const { dateStr: todayStr, mins: nowMins } = getRomeNow();
       const yesterdayStr = getYesterdayStr(todayStr);
       const daysAllowed = getDaysList(todayStr, allEvents.some(e => e.data === yesterdayStr)).map(d => d.dateStr);
 
-      document.getElementById("dayFilters").classList.toggle("dimmed", isGlobalSearch);
-      const hasCustomFilters = selectedSport !== "Tutti" || selectedCountry !== "Tutti" || selectedTimeSlot !== "tutti" || selectedTipo !== "tutti" || q.length > 0;
+      document.getElementById("dayFilters").classList.toggle("dimmed", isMultiDay);
+      const hasCustomFilters = showFavoritesOnly || selectedSport !== "Tutti" || selectedCountry !== "Tutti" || selectedTimeSlot !== "tutti" || selectedTipo !== "tutti" || q.length > 0;
       document.getElementById("resetFiltersBtn").classList.toggle("visible", hasCustomFilters);
 
       const filtered = allEvents.filter(ev =>
-        (selectedSport === "Tutti" || ev.sport === selectedSport) &&
-        (isGlobalSearch ? daysAllowed.includes(ev.data) : ev.data === selectedDay) &&
-        matchesCountry(ev, selectedCountry) &&
-        matchesTipo(ev, selectedTipo) &&
+        (showFavoritesOnly || selectedSport === "Tutti" || ev.sport === selectedSport) &&
+        (isMultiDay ? daysAllowed.includes(ev.data) : ev.data === selectedDay) &&
+        (showFavoritesOnly || matchesCountry(ev, selectedCountry)) &&
+        (showFavoritesOnly || matchesTipo(ev, selectedTipo)) &&
         matchesSearch(ev, q)
       );
 
-      const grouped = groupEvents(filtered);
+      let grouped = groupEvents(filtered);
+      if (showFavoritesOnly) {
+        grouped = grouped.filter(g => favIds.has(g.favKey));
+      }
+
       grouped.forEach(ev => {
         const durMins = SPORT_DURATION_MINS[ev.sport] || 130;
-        ev.isLive = ev.data === todayStr && ev.mins <= nowMins && (nowMins - ev.mins) <= durMins;
-        ev.isConcludedToday = ev.data === todayStr && (nowMins - ev.mins) > durMins;
+        const diff = nowMins - ev.mins;
+        ev.isLive = ev.data === todayStr && diff >= 0 && diff <= durMins;
+        ev.elapsedMins = ev.isLive ? diff : 0;
+        ev.livePct = ev.isLive ? Math.min(100, Math.max(4, Math.round((diff / durMins) * 100))) : 0;
+        ev.countdownText = (ev.data === todayStr && diff < 0) ? formatCountdown(-diff) : "";
+        ev.isConcludedToday = ev.data === todayStr && diff > durMins;
       });
 
-      const slotFiltered = grouped.filter(ev => matchesTimeSlot(ev, selectedTimeSlot));
+      const slotFiltered = showFavoritesOnly ? grouped : grouped.filter(ev => matchesTimeSlot(ev, selectedTimeSlot));
 
       const activeEvents = [], concludedEvents = [];
       slotFiltered.forEach(ev => {
-        if (ev.isConcludedToday && selectedTimeSlot === "tutti") {
+        if (ev.isConcludedToday && selectedTimeSlot === "tutti" && !showFavoritesOnly) {
           concludedEvents.push(ev);
         } else {
           activeEvents.push(ev);
         }
       });
 
-      if (isGlobalSearch) {
+      if (showFavoritesOnly) {
+        document.getElementById("resultsCount").textContent = `⭐ I tuoi preferiti: ${activeEvents.length} eventi`;
+      } else if (isGlobalSearch) {
         document.getElementById("resultsCount").textContent = concludedEvents.length > 0
           ? `Settimana • "${qRaw}": ${activeEvents.length} attivi • ${concludedEvents.length} conclusi`
           : `Settimana • "${qRaw}": ${activeEvents.length} eventi`;
@@ -1483,7 +1698,13 @@
       }
 
       container.innerHTML = "";
-      if (isGlobalSearch) {
+      if (showFavoritesOnly) {
+        const banner = document.createElement("div");
+        banner.className = "search-banner";
+        banner.innerHTML = `<span>⭐ Stai visualizzando i tuoi <strong>eventi preferiti</strong> della settimana</span><button type="button" class="hint-btn" id="bannerExitFavs">Mostra tutti gli eventi ✕</button>`;
+        container.appendChild(banner);
+        document.getElementById("bannerExitFavs").onclick = () => { showFavoritesOnly = false; updateUI(); };
+      } else if (isGlobalSearch) {
         const banner = document.createElement("div");
         banner.className = "search-banner";
         banner.innerHTML = `<span>🔎 Ricerca attiva su <strong>tutti i giorni</strong> per "${escapeHtml(qRaw)}"</span><button type="button" class="hint-btn" id="bannerClearSearch">Torna al singolo giorno ✕</button>`;
@@ -1491,8 +1712,10 @@
         document.getElementById("bannerClearSearch").onclick = clearSearch;
       }
 
+      updateQuickChipsUI();
+
       if (activeEvents.length === 0 && concludedEvents.length === 0) {
-        renderEmptyWithHints(container, q, todayStr, isGlobalSearch);
+        renderEmptyWithHints(container, q, todayStr, isMultiDay);
         return;
       }
 
@@ -1542,23 +1765,26 @@
 
     function updateUI() { renderControls(); renderEvents(); }
 
-    loadSavedFilters();
+    loadSavedState();
 
     document.getElementById("sportSelect").addEventListener("change", e => {
       selectedSport = e.target.value;
       showConcluded = false;
+      showFavoritesOnly = false;
       saveFilters();
       updateUI();
     });
     document.getElementById("countrySelect").addEventListener("change", e => {
       selectedCountry = e.target.value;
       showConcluded = false;
+      showFavoritesOnly = false;
       saveFilters();
-      renderEvents();
+      updateUI();
     });
     document.getElementById("timeSlotSelect").addEventListener("change", e => {
       selectedTimeSlot = e.target.value;
       showConcluded = false;
+      showFavoritesOnly = false;
       if (selectedTimeSlot === "live") {
         selectedDay = getRomeNow().dateStr;
       }
@@ -1568,7 +1794,7 @@
     document.getElementById("searchInput").addEventListener("input", e => {
       searchQuery = e.target.value;
       document.getElementById("searchClear").classList.toggle("visible", searchQuery.length > 0);
-      renderEvents();
+      updateUI();
     });
     document.getElementById("searchClear").addEventListener("click", clearSearch);
     document.getElementById("resetFiltersBtn").addEventListener("click", resetAllFilters);
@@ -1578,22 +1804,67 @@
         selectedTipo = btn.dataset.type;
         document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b === btn));
         showConcluded = false;
+        showFavoritesOnly = false;
         saveFilters();
-        renderEvents();
+        updateUI();
       });
     });
 
-    document.querySelectorAll(".view-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        viewMode = btn.dataset.view;
-        document.querySelectorAll(".view-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll(".quick-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        const k = chip.dataset.chip;
+        const todayStr = getRomeNow().dateStr;
+        if (k === "favs") {
+          showFavoritesOnly = !showFavoritesOnly;
+        } else if (k === "live") {
+          showFavoritesOnly = false;
+          selectedTimeSlot = selectedTimeSlot === "live" ? "tutti" : "live";
+          if (selectedTimeSlot === "live") selectedDay = todayStr;
+        } else if (k === "it_free") {
+          showFavoritesOnly = false;
+          if (selectedCountry === "ALL_ITALIA" && selectedTipo === "free") {
+            selectedCountry = "Tutti"; selectedTipo = "tutti";
+          } else {
+            selectedCountry = "ALL_ITALIA"; selectedTipo = "free"; selectedTimeSlot = "tutti";
+          }
+        } else if (k === "all_free") {
+          showFavoritesOnly = false;
+          if (selectedTipo === "free" && selectedCountry === "Tutti" && selectedTimeSlot === "tutti") {
+            selectedTipo = "tutti";
+          } else {
+            selectedCountry = "Tutti"; selectedTipo = "free"; selectedTimeSlot = "tutti";
+          }
+        } else if (k === "dazn_free") {
+          showFavoritesOnly = false;
+          if (selectedCountry === "ALL_DAZN") {
+            selectedCountry = "Tutti"; selectedTipo = "tutti";
+          } else {
+            selectedCountry = "ALL_DAZN"; selectedTipo = "free"; selectedTimeSlot = "tutti";
+          }
+        } else if (k === "youtube") {
+          showFavoritesOnly = false;
+          if (selectedCountry === "ALL_YT") {
+            selectedCountry = "Tutti"; selectedTipo = "tutti";
+          } else {
+            selectedCountry = "ALL_YT"; selectedTipo = "free"; selectedTimeSlot = "tutti";
+          }
+        }
+        document.getElementById("timeSlotSelect").value = selectedTimeSlot;
+        document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === selectedTipo));
+        showConcluded = false;
         saveFilters();
-        renderEvents();
+        updateUI();
       });
     });
+
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      scrollTopBtn.classList.toggle("visible", window.scrollY > 450);
+    }, { passive: true });
+    scrollTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     setInterval(() => {
-      if (allEvents.length) renderEvents();
+      if (allEvents.length) updateUI();
     }, 60000);
 
     fetch(`eventi.json?v=${Date.now()}`)
