@@ -672,17 +672,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Chelsea - Liverpool",
-    "paese": "USA",
-    "canale": "Peacock",
-    "link": "https://www.peacocktv.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "13:50",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -1343,17 +1332,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Manchester Utd - Coventry City",
-    "paese": "USA",
-    "canale": "Peacock",
-    "link": "https://www.peacocktv.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -1626,39 +1604,6 @@
     "canale": "Prima Sport 2",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Inter",
-    "paese": "USA",
-    "canale": "Paramount+ US",
-    "link": "https://www.paramountplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Inter",
-    "paese": "USA",
-    "canale": "Peacock",
-    "link": "https://www.peacocktv.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Inter",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundodeportes.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -2065,6 +2010,17 @@
     "paese": "Brasile YouTube",
     "canale": "N Sports (YouTube)",
     "link": "https://www.youtube.com/@NSports",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:35",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol • Finale",
+    "evento": "Taça das Favelas - Final Masculina",
+    "paese": "Brasile",
+    "canale": "TV Globo",
+    "link": "https://globoplay.globo.com/",
     "tipo": "free"
   },
   {
@@ -2608,28 +2564,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Celta Vigo",
-    "paese": "USA",
-    "canale": "ESPN+",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brentford - Manchester City",
-    "paese": "USA",
-    "canale": "Peacock",
-    "link": "https://www.peacocktv.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
@@ -3066,6 +3000,17 @@
     "paese": "USA",
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:40",
+    "sport": "Formula 1",
+    "competizione": "Formula 1 • GP Abu Dhabi",
+    "evento": "Formula 1 (GP Abu Dhabi)",
+    "paese": "Brasile",
+    "canale": "TV Globo",
+    "link": "https://globoplay.globo.com/",
     "tipo": "free"
   },
   {
@@ -4002,6 +3947,17 @@
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:45",
+    "sport": "Calcio",
+    "competizione": "Esporte Futebol",
+    "evento": "Grêmio - Palmeiras",
+    "paese": "Brasile",
+    "canale": "TV Globo",
+    "link": "https://globoplay.globo.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-06",
