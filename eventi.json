@@ -751,6 +751,17 @@
     "data": "2026-12-05",
     "ora": "14:00",
     "sport": "Calcio",
+    "competizione": "Campeonato Tcheco",
+    "evento": "Slavia Praga x Hradec Králové",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Racing Santander x Deportivo La Coruña",
     "paese": "Brasile YouTube",
@@ -911,6 +922,17 @@
     "canale": "HBO Max IT",
     "link": "https://www.max.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:45",
+    "sport": "Calcio",
+    "competizione": "Campeonato Grego",
+    "evento": "Panetolikos x Olympiacos",
+    "paese": "Brasile YouTube",
+    "canale": "SportyNet (YouTube)",
+    "link": "https://www.youtube.com/@SportyNetBrasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -1818,17 +1840,6 @@
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 2 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Eintracht Francoforte - Werder Brema",
     "paese": "Germania",
@@ -1927,17 +1938,6 @@
   {
     "data": "2026-12-05",
     "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -1956,17 +1956,6 @@
     "canale": "RaiPlay",
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -1999,17 +1988,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
   },
   {
@@ -2113,6 +2091,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Taça de Portugal",
+    "evento": "Belenenses x Arouca",
+    "paese": "Brasile YouTube",
+    "canale": "N Sports (YouTube)",
+    "link": "https://www.youtube.com/@NSports",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:50",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOAT (YouTube)",
+    "link": "https://www.youtube.com/@canalgoatbr",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "19:50",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -2120,6 +2120,17 @@
     "paese": "Svizzera",
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Campeonato Escocês",
+    "evento": "Dundee x Rangers",
+    "paese": "Brasile YouTube",
+    "canale": "Canal GOL Brasil (YouTube)",
+    "link": "https://www.youtube.com/@canalgolbrasil",
     "tipo": "free"
   },
   {
@@ -2637,6 +2648,17 @@
     "paese": "Brasile YouTube",
     "canale": "ESPN Brasil (YouTube)",
     "link": "https://www.youtube.com/@espnbrasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "Basket & NBA",
+    "competizione": "Novo Basquete Brasil",
+    "evento": "Caxias do Sul x Cruzeiro",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
   },
   {
