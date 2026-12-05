@@ -208,27 +208,14 @@ PAESI_TV = {
             "NBC Universo": {"alias": ["universo", "nbc universo", "universo east"], "link": "https://www.nbcuniverso.com/", "tipo": "pay"},
         },
     },
-    "Brasile (TV)": {
+    "Brasile (Extra)": {
         "paese_label": "Brasile",
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
+        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
         "canali": {
             "TV Globo": {"alias": ["globo", "tv globo", "rede globo", "globo sp", "globo rj", "globo hd"], "link": "https://globoplay.globo.com/", "tipo": "free"},
             "SBT": {"alias": ["sbt", "sbt hd", "sbt sp", "sbt rj"], "link": "https://www.sbt.com.br/ao-vivo", "tipo": "free"},
             "Record": {"alias": ["record", "record tv", "tv record", "record sp", "record rj"], "link": "https://www.playplus.com/", "tipo": "free"},
             "Band": {"alias": ["band", "band tv", "bandeirantes", "tv bandeirantes", "band sp"], "link": "https://www.band.uol.com.br/ao-vivo", "tipo": "free"},
-            "Premiere": {"alias": ["premiere", "premiere clubes", "premiere fc", "premiere 1"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
-            "Premiere 2": {"alias": ["premiere 2", "premiere 2 hd"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
-            "Premiere 3": {"alias": ["premiere 3", "premiere 3 hd"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
-            "Premiere 4": {"alias": ["premiere 4", "premiere 4 hd"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
-            "BandSports": {"alias": ["bandsports", "band sports", "bandsports hd"], "link": "https://bandsports.uol.com.br/", "sport_only": True, "tipo": "pay"},
-            "TNT BR": {"alias": ["tnt", "tnt br", "tnt brasil", "tnt hd"], "link": "https://www.tntsports.com.br/", "tipo": "pay"},
-            "Space BR": {"alias": ["space", "space br", "space brasil"], "link": "https://www.tntsports.com.br/", "tipo": "pay"},
-        },
-    },
-    "Brasile (Extra)": {
-        "paese_label": "Brasile",
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
-        "canali": {
             "Premiere": {"alias": ["premiere", "premiere clubes", "premiere 1"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 2": {"alias": ["premiere 2"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
             "Premiere 3": {"alias": ["premiere 3"], "link": "https://premiere.globo.com/", "sport_only": True, "tipo": "pay"},
@@ -289,12 +276,6 @@ PAESI_TV = {
             "RIK 2": {"ids": ["rik.2.gr"], "alias": ["rik 2", "rik2", "ρικ 2", "ρικ2"], "link": "https://tv.rik.cy/live-tv/rik-2/", "paese_override": "Cipro", "tipo": "free"},
         },
     },
-    "Cipro": {
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
-        "canali": {
-            "RIK 2": {"ids": ["rik.2.cy", "rik2.cy", "cybc2.cy", "pik2.cy"], "alias": ["rik 2", "rik2", "ρικ 2", "ρικ2", "cybc 2", "pik 2"], "link": "https://tv.rik.cy/live-tv/rik-2/", "tipo": "free"},
-        },
-    },
     "Turchia": {
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
         "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -315,12 +296,6 @@ PAESI_TV = {
         "canali": {
             "Sport 1 HU": {"ids": ["sport1.hu", "sport.1.hu", "sport1.hd.hu"], "alias": ["sport 1", "sport1", "sport 1 hd", "sport1 hd", "sport1 hu"], "link": "https://www.sport1tv.hu/", "sport_only": True, "tipo": "pay"},
             "Sport 2 HU": {"ids": ["sport2.hu", "sport.2.hu", "sport2.hd.hu"], "alias": ["sport 2", "sport2", "sport 2 hd", "sport2 hd", "sport2 hu"], "link": "https://www.sport1tv.hu/", "sport_only": True, "tipo": "pay"},
-        },
-    },
-    "Serbia": {
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz",
-        "canali": {
-            "RTS 2": {"ids": ["rts.2..rs", "rts.2.rs", "rts.2.hd.rs", "rts2.rs", "rts2.hd.rs"], "alias": ["rts 2", "rts2", "ртс 2", "ртс2", "rts 2 hd", "ртс 2 хд"], "link": "https://rtsplaneta.rs/", "tipo": "free"},
         },
     },
 }
