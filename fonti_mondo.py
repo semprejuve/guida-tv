@@ -17,7 +17,15 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         ("https://www.livesportsontv.com/channel/telemundo-deportes-ahora", "Telemundo Deportes Ahora", "USA", "https://www.youtube.com/@deportes", "free"),
         ("https://www.livesportsontv.com/channel/telemundo", "Telemundo", "USA", "https://www.telemundodeportes.com/", "free"),
         ("https://www.livesportsontv.com/channel/cbs-sports-golazo-network", "CBS Sports Golazo", "USA", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free"),
+        ("https://www.livesportsontv.com/channel/bein-sports-xtra", "beIN SPORTS XTRA", "USA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free"),
         ("https://www.livesportsontv.com/channel/fandango", "Fandango (USA)", "USA", "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140", "free"),
+        ("https://www.livesportsontv.com/channel/fox", "FOX", "USA", "https://www.foxsports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/cbs", "CBS", "USA", "https://www.cbssports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/nbc", "NBC", "USA", "https://www.nbcsports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/abc", "ABC", "USA", "https://abc.com/", "free"),
+        ("https://www.livesportsontv.com/channel/univision", "Univision", "USA", "https://www.univision.com/", "free"),
+        ("https://www.livesportsontv.com/channel/unimas", "UniMás", "USA", "https://www.univision.com/", "free"),
+        ("https://www.livesportsontv.com/channel/the-cw", "The CW", "USA", "https://www.cwtv.com/", "free"),
         ("https://www.livesportsontv.com/channel/peacock", "Peacock", "USA", "https://www.peacocktv.com/", "pay"),
         ("https://www.livesportsontv.com/channel/paramount-plus", "Paramount+ US", "USA", "https://www.paramountplus.com/", "pay"),
         ("https://www.livesportsontv.com/channel/espn-plus", "ESPN+", "USA", "https://www.espn.com/watch/", "pay"),
@@ -52,9 +60,11 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
                 if low == "today": cur_date = now_et.date(); continue
                 if low == "tomorrow": cur_date = (now_et + timedelta(days=1)).date(); continue
                 md = re.search(r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b", low)
-                if md and len(ln) < 25:
-                    m_num = mesi_en[md.group(2)]
-                    try: cur_date = datetime(now_et.year + (1 if now_et.month == 12 and m_num == 1 else 0), m_num, int(md.group(1))).date()
+                md2 = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?\b", low)
+                if (md or md2) and len(ln) < 30:
+                    m_num = mesi_en[md.group(2) if md else md2.group(1)]
+                    d_num = int(md.group(1) if md else md2.group(2))
+                    try: cur_date = datetime(now_et.year + (1 if now_et.month == 12 and m_num == 1 else 0), m_num, d_num).date()
                     except Exception: pass
                     continue
                 mt = re.match(r"^(\d{1,2}):(\d{2})\s*(am|pm)?$", low)
@@ -86,9 +96,9 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
             pass
         return out
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
     futs = [ex.submit(fetch_ch, c) for c in channels]
-    done, _ = concurrent.futures.wait(futs, timeout=28)
+    done, _ = concurrent.futures.wait(futs, timeout=35)
     for fut in done:
         try: risultati.extend(fut.result())
         except Exception: pass
@@ -109,10 +119,14 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         ("Peacock", "https://www.peacocktv.com/", "pay", r"\bpeacock\b"),
         ("Paramount+ US", "https://www.paramountplus.com/", "pay", r"\bparamount\s*\+|\bparamount\s+plus\b"),
         ("CBS Sports Golazo", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free", r"\bgolazo\b"),
+        ("beIN SPORTS XTRA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free", r"\bbein\s+sports\s+xtra\b"),
         ("CBS", "https://www.cbssports.com/", "free", r"\bcbs\b(?!\s*sports)"),
         ("NBC", "https://www.nbcsports.com/", "free", r"\bnbc\b(?!\s*universo)"),
+        ("ABC", "https://abc.com/", "free", r"\babc\b"),
         ("USA Network", "https://www.usanetwork.com/", "pay", r"\busa\s*network\b"),
         ("Telemundo", "https://www.telemundodeportes.com/", "free", r"\btelemundo\b"),
+        ("Univision", "https://www.univision.com/", "free", r"\bunivision\b"),
+        ("UniMás", "https://www.univision.com/", "free", r"\bunim[áa]s\b"),
         ("ESPN+", "https://www.espn.com/watch/", "pay", r"\bespn\s*\+|\bespn\s+plus\b|\bespn\s+select\b"),
         ("ESPN", "https://www.espn.com/watch/", "pay", r"\bespn\b(?![+\s]*2)"),
         ("ESPN2", "https://www.espn.com/watch/", "pay", r"\bespn\s*2\b"),
@@ -224,7 +238,7 @@ def scarica_youtube_streams():
                     brace = st.find("{", idx)
                     if brace != -1: yt_data, _ = json.JSONDecoder().raw_decode(st, brace); break
             if not yt_data:
-                print(f"ℹ️ YT @{handle}: nessun ytInitialData (probabile consenso/blocco IP)")
+                print(f"ℹ️ YT @{handle}: nessun ytInitialData")
                 return out
 
             renderers = []
@@ -288,12 +302,7 @@ BR_TV_SPECS = [
     ("Record", "Brasile", "https://www.playplus.com/", "free", r"\brecord\b"),
     ("Band", "Brasile", "https://www.band.uol.com.br/ao-vivo", "free", r"\bband\b(?!\s*sports)"),
     ("Premiere", "Brasile", "https://premiere.globo.com/", "pay", r"\bpremiere\b"),
-    ("ESPN BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\b(?!\s*(?:[234]|youtube|brasil\s*\())"),
-    ("ESPN 2 BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\s*2\b"),
-    ("ESPN 3 BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\s*3\b"),
-    ("ESPN 4 BR", "Brasile", "https://www.espn.com.br/", "pay", r"\bespn\s*4\b"),
     ("BandSports", "Brasile", "https://bandsports.uol.com.br/", "pay", r"\bbandsports\b"),
-    ("Prime Video BR", "Brasile", "https://www.primevideo.com/", "pay", r"\bprime\s+video\b|\bamazon\s+prime\b"),
     ("Paramount+ BR", "Brasile", "https://www.paramountplus.com/", "pay", r"\bparamount\s*\+"),
 ]
 
