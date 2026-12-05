@@ -542,6 +542,17 @@
     "data": "2026-12-05",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Chelsea - Liverpool",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League • Ottavi di finale",
     "evento": "FC Chelsea - FC Liverpool",
     "paese": "Germania",
@@ -1510,6 +1521,17 @@
     "data": "2026-12-05",
     "ora": "18:00",
     "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Inter",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "Calcio",
     "competizione": "OUTROS CAMPEONATOS EUROPEUS",
     "evento": "Sparta Praga x Mladá Boleslav",
     "paese": "Brasile YouTube",
@@ -2333,6 +2355,17 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Selta",
+    "paese": "Armenia",
+    "canale": "Fast Sports",
+    "link": "https://fasttv.am/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -2571,6 +2604,28 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Celta Vigo",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brentford - Manchester City",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
     "tipo": "pay"
   },
   {
@@ -5729,6 +5784,50 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Stoke City - West Brom",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Football",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Stoke City - West Brom",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Preston North End - Middlesbrough",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "QPR - Watford",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-12",
