@@ -662,6 +662,28 @@
   {
     "data": "2026-12-05",
     "ora": "13:30",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Lions - Bulls",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Lions - Bulls",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Bolton Wanderers - Blackburn Rovers",
@@ -1009,17 +1031,6 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "14:45",
-    "sport": "Calcio",
-    "competizione": "Campeonato Grego",
-    "evento": "Panetolikos x Olympiacos",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil",
     "tipo": "free"
   },
   {
@@ -1608,6 +1619,28 @@
   {
     "data": "2026-12-05",
     "ora": "16:00",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Sharks - Stormers",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Cardiff Blues - Ulster",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Finale",
     "evento": "SALTO CON GLI SCI (Coppa del Mondo) - Large Hill maschile a Wisla, finale",
@@ -1993,6 +2026,17 @@
   {
     "data": "2026-12-05",
     "ora": "17:00",
+    "sport": "Basket & NBA",
+    "competizione": "Euroliga de Basquete",
+    "evento": "Hapoel Tel Aviv x Virtus Bologna",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Basaksehir - Fenerbahce",
@@ -2323,6 +2367,28 @@
   {
     "data": "2026-12-05",
     "ora": "18:15",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Scarlets - Connacht",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Scarlets - Connacht",
+    "paese": "Inghilterra",
+    "canale": "S4C",
+    "link": "https://www.s4c.cymru/clic/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
     "sport": "Calcio",
     "competizione": "FA Cup",
     "evento": "Dover Athletic - Leicester City",
@@ -2412,6 +2478,17 @@
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Levante x Athletic Bilbao",
+    "paese": "Brasile YouTube",
+    "canale": "CazéTV (YouTube)",
+    "link": "https://www.youtube.com/@CazeTV",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Eintracht Frankfurt x Werder Bremen",
     "paese": "Brasile YouTube",
@@ -2440,17 +2517,6 @@
     "canale": "DAZN Free Portogallo",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 2 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -2554,17 +2620,6 @@
   {
     "data": "2026-12-05",
     "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Super-G Uomini - Beaver Creek",
@@ -2583,17 +2638,6 @@
     "canale": "RaiPlay",
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -2626,17 +2670,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 12ª Giornata",
-    "evento": "Eintracht Francoforte - Werder Brema",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
   },
   {
@@ -2839,17 +2872,6 @@
   },
   {
     "data": "2026-12-05",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Taça de Portugal",
-    "evento": "Belenenses x Arouca",
-    "paese": "Brasile YouTube",
-    "canale": "N Sports (YouTube)",
-    "link": "https://www.youtube.com/@NSports",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-05",
     "ora": "19:35",
     "sport": "Calcio",
     "competizione": "Esporte Futebol • Finale",
@@ -3044,6 +3066,28 @@
     "paese": "Inghilterra",
     "canale": "DAZN UK",
     "link": "https://www.dazn.com/en-GB/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Zebre - Munster",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Glasgow Warriors - Benetton Treviso",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -3490,6 +3534,17 @@
     "data": "2026-12-05",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Celta Vigo",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Brentford - Manchester City",
     "paese": "USA",
@@ -3594,6 +3649,17 @@
     "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "competizione": "Libertadores",
+    "evento": "Palmeiras x Fluminense",
+    "paese": "Brasile YouTube",
+    "canale": "GE TV (YouTube)",
+    "link": "https://www.youtube.com/@getv",
     "tipo": "free"
   },
   {
