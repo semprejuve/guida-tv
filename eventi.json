@@ -34,6 +34,17 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "01:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Illinois - UConn",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -53,6 +64,39 @@
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "02:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "San Diego State - Boise State",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Buffalo Sabres - Vancouver Canucks",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "03:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "North Dakota State - New Mexico",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -564,6 +608,39 @@
     "data": "2026-12-05",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Chelsea - Liverpool FC",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Match Sconosciuto",
+    "evento": "Bolton Wanderers - Blackburn Rovers",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Match Sconosciuto",
+    "evento": "Gateshead - AFC Hornchurch",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League • Ottavi di finale",
     "evento": "FC Chelsea - FC Liverpool",
     "paese": "Germania",
@@ -683,6 +760,17 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Chelsea - Liverpool FC",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "13:50",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -788,6 +876,17 @@
     "evento": "Racing Santander - Deportivo",
     "paese": "USA",
     "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Racing Santander - Deportivo La Coruña",
+    "paese": "USA",
+    "canale": "ESPN+",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
@@ -962,6 +1061,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Monza - Como",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Monza - Como",
     "paese": "Italia",
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
@@ -1081,6 +1191,61 @@
     "data": "2026-12-05",
     "ora": "15:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Augusta - 1. FC Colonia",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Freiburg - TSG 1899 Hoffenheim",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Lipsia - Magonza",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Union Berlino - Amburgo",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Bayer Leverkusen - Borussia M'gladbach",
     "paese": "Germania",
@@ -1156,6 +1321,72 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Augusta - 1. FC Colonia",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayer Leverkusen - Borussia M'gladbach",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Freiburg - TSG 1899 Hoffenheim",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Lipsia - Magonza",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Union Berlino - Amburgo",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Lipsia - Magonza",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "15:50",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -1186,6 +1417,61 @@
     "canale": "ESPN Brasil (YouTube)",
     "link": "https://www.youtube.com/@espnbrasil",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Bournemouth - Hull City",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Crystal Palace",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Leeds United - Ipswich Town",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester Utd - Coventry City",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Stoke City - Queens Park Rangers",
+    "paese": "Canada",
+    "canale": "DAZN Canada",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -1354,6 +1640,50 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Crystal Palace",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Leeds United - Ipswich Town",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester Utd - Coventry City",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Bournemouth - Hull City",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -1431,6 +1761,17 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Rayo Vallecano - Levante",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "16:20",
     "sport": "Nuoto",
     "competizione": "Mondiali • 5ª Giornata",
@@ -1450,6 +1791,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Willem II - Feyenoord",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -1640,6 +1992,127 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "Miami - Wake Forest",
+    "paese": "USA",
+    "canale": "ABC",
+    "link": "https://abc.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Inter",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "Buffalo - Toledo",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "North Dakota - Mercer",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Tennessee Tech - Youngstown State",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Merchant Marine - Cortland",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Utica College - Baldwin Wallace",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Springfield College - Endicott College",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Arizona - St. John's",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Michigan - Louisville",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Inter",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "18:15",
     "sport": "Calcio",
     "competizione": "FA Cup",
@@ -1691,6 +2164,17 @@
     "paese": "Italia",
     "canale": "HBO Max IT",
     "link": "https://www.max.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "competizione": "FA Cup",
+    "evento": "Dover Athletic - Leicester City",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -1959,6 +2443,39 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Villarreal - Real Sociedad",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Eintracht Francoforte - Werder Brema",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Florida Atlantic - St. Bonaventure",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "19:00",
     "sport": "Pallavolo",
     "competizione": "Serie A1 Femminile",
@@ -1999,6 +2516,50 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports+",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Boston Bruins",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Florida Panthers - Montreal Canadiens",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Christendom - Liberty",
+    "paese": "USA",
+    "canale": "ESPN+",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Nebraska - Creighton",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
     "tipo": "pay"
   },
   {
@@ -2113,6 +2674,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Alabama A&M - Prairie View A&M",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Wisconsin - Marquette",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "20:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
@@ -2120,6 +2703,17 @@
     "paese": "USA",
     "canale": "FS1",
     "link": "https://www.foxsports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Southern University - Fresno State",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
     "tipo": "pay"
   },
   {
@@ -2319,6 +2913,17 @@
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Lecce",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-05",
@@ -2608,6 +3213,28 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brentford - Manchester City",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:15",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "St. Mary's - Oklahoma State",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
@@ -2619,6 +3246,17 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "21:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Washington Capitals - Calgary Flames",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
     "ora": "22:00",
     "sport": "Basket & NBA",
     "competizione": "Novo Basquete Brasil",
@@ -2627,6 +3265,50 @@
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "University of Georgia - Texas",
+    "paese": "USA",
+    "canale": "ABC",
+    "link": "https://abc.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "University of Georgia - Texas",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "BYU - Northwestern",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "22:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "UNLV - San Diego State",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-05",
@@ -2655,10 +3337,43 @@
     "ora": "23:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
+    "evento": "Texas State - Houston",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "23:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
     "evento": "Houston Cougars - Texas State Bobcats",
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "23:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "SMU - DePaul",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Toronto Maple Leafs - Carolina Hurricanes",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
     "tipo": "pay"
   },
   {
@@ -2718,6 +3433,28 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "02:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas - UTSA",
+    "paese": "USA",
+    "canale": "ABC",
+    "link": "https://abc.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "02:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "Indiana - UCLA",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "03:00",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -2732,11 +3469,44 @@
     "ora": "04:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
+    "evento": "Dallas Stars - Vancouver Canucks",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
     "evento": "Dallas - Vancouver",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "04:00",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "Northern Arizona - South Dakota",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "05:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "UCLA - Gonzaga",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -3378,6 +4148,39 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia Dortmund",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia Dortmund",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia Dortmund",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "16:00",
     "sport": "Basket & NBA",
     "competizione": "Super League Basketball",
@@ -3719,6 +4522,50 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Elversberg - Stoccarda",
+    "paese": "USA",
+    "canale": "Fandango (USA)",
+    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham - Arsenal FC",
+    "paese": "USA",
+    "canale": "NBC",
+    "link": "https://www.nbcsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham - Arsenal FC",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham - Arsenal FC",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "17:45",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Copper Mountain",
@@ -3983,6 +4830,83 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Detroit Lions - Atlanta Falcons",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Cincinnati Bengals - Cleveland Browns",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Los Angeles Chargers - Tampa Bay Buccaneers",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Washington Commanders - Tennessee Titans",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Jacksonville Jaguars - Chicago Bears",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Green Bay Packers - New Orleans Saints",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: San Francisco 49ers - New York Giants",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "19:30",
     "sport": "Football Americano",
     "competizione": "NFL • Week 13",
@@ -4057,6 +4981,17 @@
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Milan - Parma",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -4192,6 +5127,28 @@
   },
   {
     "data": "2026-12-06",
+    "ora": "22:05",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Philadelphia Eagles - Arizona Cardinals",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:05",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Miami Dolphins - Denver Broncos",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "22:25",
     "sport": "Football Americano",
     "competizione": "NFL",
@@ -4211,6 +5168,28 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:25",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Carolina Panthers - Minnesota Vikings",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "22:25",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Buffalo Bills - New England Patriots",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -4261,7 +5240,40 @@
     "ora": "23:00",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
+    "evento": "Missouri - Kansas",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "23:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
     "evento": "Missouri Tigers - Kansas Jayhawks",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Edmonton Oilers - Chicago Blackhawks",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "01:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Tennessee - NC State",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
@@ -4343,6 +5355,17 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Houston Texans - Pittsburgh Steelers",
+    "paese": "USA",
+    "canale": "NBC",
+    "link": "https://www.nbcsports.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4756,6 +5779,17 @@
     "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
+    "evento": "Miami Heat - Indiana Pacers",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
@@ -4771,6 +5805,17 @@
     "paese": "USA",
     "canale": "FS1",
     "link": "https://www.foxsports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Golden State Warriors - New Orleans Pelicans",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
     "tipo": "pay"
   },
   {
@@ -4800,7 +5845,18 @@
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL",
-    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "evento": "NFL: Dallas Cowboys - Seattle Seahawks",
+    "paese": "USA",
+    "canale": "ABC",
+    "link": "https://abc.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL: Dallas Cowboys - Seattle Seahawks",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
@@ -4811,7 +5867,7 @@
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL",
-    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "evento": "NFL: Dallas Cowboys - Seattle Seahawks",
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
@@ -5225,6 +6281,94 @@
     "tipo": "pay"
   },
   {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Barcellona - Manchester City",
+    "paese": "USA",
+    "canale": "UniMás",
+    "link": "https://www.univision.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "00:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Houston - Alabama",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Boston Bruins - Florida Panthers",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Bryant - Kentucky",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Edmonton Oilers - Minnesota Wild",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "03:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Duke - University of Georgia",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "03:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Southern Cal - San Diego",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - San Jose Sharks",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
     "data": "2026-12-09",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
@@ -5289,6 +6433,17 @@
     "canale": "TNT Sports 3",
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Betis Siviglia - Como",
+    "paese": "USA",
+    "canale": "UniMás",
+    "link": "https://www.univision.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -5489,6 +6644,50 @@
     "tipo": "free"
   },
   {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Liverpool FC - Porto",
+    "paese": "USA",
+    "canale": "UniMás",
+    "link": "https://www.univision.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Pittsburgh - West Virginia",
+    "paese": "USA",
+    "canale": "ESPN2",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - New Jersey Devils",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Los Angeles Kings",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
+    "tipo": "pay"
+  },
+  {
     "data": "2026-12-10",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
@@ -5596,6 +6795,50 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Milan - Sunderland",
+    "paese": "USA",
+    "canale": "UniMás",
+    "link": "https://www.univision.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Pittsburgh Penguins - Florida Panthers",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Toronto Raptors - Milwaukee Bucks",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Washington Capitals - Seattle Kraken",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -5761,6 +7004,39 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Calgary Flames - Philadelphia Flyers",
+    "paese": "Canada",
+    "canale": "Sportsnet",
+    "link": "https://www.sportsnet.ca/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "02:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Tennessee - Purdue",
+    "paese": "USA",
+    "canale": "FOX",
+    "link": "https://www.foxsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "02:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Kansas State - Wichita State",
+    "paese": "USA",
+    "canale": "TNT",
+    "link": "https://www.tntdrama.com/",
     "tipo": "pay"
   },
   {
