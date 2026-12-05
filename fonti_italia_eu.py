@@ -143,7 +143,7 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
         if not re.search(r"\bdifferita\b|\breplica\b", pref_d) and not re.search(r"\bdifferita\b|\breplica\b", suff_d):
             is_dazn_free = bool(re.search(r"\b(?:gratis|gratuit\w*|in\s+chiaro|free|freemium|senza\s+abbonamento)\b", f"{pref_d} {suff_d}"))
             if is_dazn_free:
-                dirette.append(("DAZN Free", "https://www.dazn.com/it-IT/home", default_ora, "free"))
+                dirette.append(("DAZN App Gratis (IT)", "https://www.dazn.com/it-IT/home", default_ora, "free"))
             else:
                 dirette.append(("DAZN IT", "https://www.dazn.com/it-IT/home", default_ora, "pay"))
 
@@ -158,6 +158,64 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
             dirette.append(("RaiPlay", "https://www.raiplay.it/dirette", ora_rp, "free"))
 
     return dirette, delays
+
+
+def _parse_dazn_free_digitalnews_table(html_text):
+    out = []
+    sp = BeautifulSoup(html_text or "", "html.parser")
+    art = sp.find("article") or sp
+    for tr in art.find_all("tr"):
+        cols = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["td", "th"])]
+        if len(cols) < 3:
+            continue
+        mdt = re.match(r"^(\d{2})/(\d{2})/(\d{4})\s*[-–]\s*(\d{2}):(\d{2})$", cols[0])
+        if not mdt:
+            continue
+        try:
+            dt_ev = datetime(int(mdt.group(3)), int(mdt.group(2)), int(mdt.group(1)), int(mdt.group(4)), int(mdt.group(5)), tzinfo=ROME_TZ)
+        except Exception:
+            continue
+        if not (MIN_DT <= dt_ev <= MAX_DT):
+            continue
+        comp_raw, ev_raw = cols[1], cols[2]
+        if " - " not in ev_raw:
+            ev_raw = re.sub(r"(?<=[a-zà-öø-ÿ0-9])-(?=[A-ZÀ-ÖØ-Þ])", " - ", ev_raw)
+        txt_all = f"{comp_raw} {ev_raw}".strip()
+        if re.search(r"\b(?:tutti\s+convocati|fantacalcio\s+night)\b", txt_all, re.I):
+            out.append({
+                "data": dt_ev.strftime("%Y-%m-%d"),
+                "ora": dt_ev.strftime("%H:%M"),
+                "sport": "Programmi & Magazine",
+                "competizione": comp_raw,
+                "evento": ev_raw,
+                "paese": "DAZN Free Italia",
+                "canale": "DAZN App Gratis (IT)",
+                "link": "https://www.dazn.com/it-IT/home",
+                "tipo": "free",
+                "_live": True,
+                "_raw": txt_all,
+            })
+            continue
+        sport = classifica_sport(txt_all, txt_all, True, paese="DAZN Free Italia", canale="DAZN App Gratis (IT)")
+        if not sport or sport == "Match Sconosciuto":
+            continue
+        comp, ev_clean = arricchisci_epg(ev_raw, comp_raw, txt_all, comp_raw, sport, "DAZN Free Italia", dt=dt_ev)
+        if sport == "Snooker & Darts" and "darts" in txt_all.lower() and "londra" not in ev_clean.lower():
+            ev_clean = f"{ev_clean} (Londra)"
+        out.append({
+            "data": dt_ev.strftime("%Y-%m-%d"),
+            "ora": dt_ev.strftime("%H:%M"),
+            "sport": sport,
+            "competizione": comp,
+            "evento": ev_clean,
+            "paese": "DAZN Free Italia",
+            "canale": "DAZN App Gratis (IT)",
+            "link": "https://www.dazn.com/it-IT/home",
+            "tipo": "free",
+            "_live": True,
+            "_raw": txt_all,
+        })
+    return out
 
 
 def _scarica_questaseratv_it():
@@ -310,7 +368,7 @@ def scarica_guide_italiane():
             comp, ev_clean = arricchisci_epg(ev_full, "", "", "", sport, "Italia")
             for ch_name, ch_link, ora_ch, ch_tipo in dirette:
                 if ch_name == "TV8": tv8_dirette.append((date_str, sport, ora_ch))
-                paese_ev = "DAZN Free Italia" if ch_name == "DAZN Free" else "Italia"
+                paese_ev = "DAZN Free Italia" if ch_name == "DAZN App Gratis (IT)" else "Italia"
                 eventi.append({"data": date_str, "ora": ora_ch, "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese_ev, "canale": ch_name, "link": ch_link, "tipo": ch_tipo, "_live": True, "_raw": ev_full})
 
     for rss_url in (
@@ -392,7 +450,7 @@ def scarica_guide_italiane():
                             dirette, _ = _extract_it_channels_and_delays(ch_txt, dt_ld.strftime("%H:%M"), sport)
                             comp, ev_clean = arricchisci_epg(ev_name, "", "", "", sport, "Italia", dt=dt_ld)
                             for ch_name, ch_link, ora_ch, ch_tipo in dirette:
-                                paese_ev = "DAZN Free Italia" if ch_name == "DAZN Free" else "Italia"
+                                paese_ev = "DAZN Free Italia" if ch_name == "DAZN App Gratis (IT)" else "Italia"
                                 eventi.append({"data": dt_ld.strftime("%Y-%m-%d"), "ora": ora_ch, "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese_ev, "canale": ch_name, "link": ch_link, "tipo": ch_tipo, "_live": True, "_raw": ev_name})
                 except Exception:
                     pass
@@ -405,23 +463,29 @@ def scarica_guide_italiane():
         if r_dn.status_code != 200:
             print(f"ℹ️ Digital-News: status={r_dn.status_code}")
         else:
-            dn_links, seen_dn = [], set()
+            dn_gratis, dn_other, seen_dn = [], [], set()
             for a in BeautifulSoup(r_dn.text, "html.parser").find_all("a", href=True):
                 h = urljoin("https://www.digital-news.it/", a["href"])
                 txt_a = (a.get_text(" ", strip=True) or "").lower()
                 if h in seen_dn or "/news/" not in h.lower(): continue
-                if any(k in txt_a or k in h.lower() for k in ("palinsest", "programmazione", "serie a", "dazn", "sport in tv", "free")):
-                    seen_dn.add(h); dn_links.append(h)
+                if re.search(r"gratis|free|senza abbonamento", f"{txt_a} {h.lower()}"):
+                    seen_dn.add(h); dn_gratis.append(h)
+                elif any(k in txt_a or k in h.lower() for k in ("palinsest", "programmazione", "serie a", "dazn", "sport in tv")):
+                    seen_dn.add(h); dn_other.append(h)
             dn_before = len(eventi)
-            for u_dn in dn_links[:3]:
+            for u_dn in (dn_gratis[:2] + dn_other[:2]):
                 rp = http_get(u_dn, timeout=16)
                 if rp.status_code != 200: continue
-                sp_dn = BeautifulSoup(rp.text, "html.parser")
-                tit_dn = (sp_dn.find("h1").get_text(" ", strip=True) if sp_dn.find("h1") else "")
-                art_dt_dn = _parse_italian_article_date(tit_dn, NOW)
-                if MIN_DT.date() - timedelta(days=2) <= art_dt_dn.date() <= MAX_DT.date():
-                    parse_article_lines(art_dt_dn, _extract_html_lines(rp.text), True)
-            print(f"ℹ️ Digital-News: +{len(eventi) - dn_before} eventi")
+                tbl_evs = _parse_dazn_free_digitalnews_table(rp.text)
+                if tbl_evs:
+                    eventi.extend(tbl_evs)
+                else:
+                    sp_dn = BeautifulSoup(rp.text, "html.parser")
+                    tit_dn = (sp_dn.find("h1").get_text(" ", strip=True) if sp_dn.find("h1") else "")
+                    art_dt_dn = _parse_italian_article_date(tit_dn, NOW)
+                    if MIN_DT.date() - timedelta(days=2) <= art_dt_dn.date() <= MAX_DT.date():
+                        parse_article_lines(art_dt_dn, _extract_html_lines(rp.text), True)
+            print(f"ℹ️ Digital-News (incl. DAZN Free IT): +{len(eventi) - dn_before} eventi")
     except Exception as e:
         print(f"⚠️ Errore Digital-News: {e}")
 
