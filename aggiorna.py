@@ -10,7 +10,6 @@ import requests
 from dati_tv import *
 from fonti_italia_eu import (
     scarica_digisport_ro_online,
-    scarica_forum_sat_e_liveonsat,
     scarica_guide_italiane,
     scarica_raiplay_sport,
     scarica_rsi_play,
@@ -20,7 +19,7 @@ from fonti_italia_eu import (
 from fonti_mondo import (
     scarica_auvaromaia_br,
     scarica_azerbaijan_e_armenia,
-    scarica_fandango_usa,
+    scarica_fotmob_e_livesoccertv_usa,
     scarica_gfesporte_br,
     scarica_livesportsontv_usa_canada,
     scarica_portal_midia_esporte_br,
@@ -30,7 +29,7 @@ from fonti_mondo import (
 
 
 def scarica_calendari_reali():
-    print("📅 Scarico calendari reali (ESPN -10/+7 gg + OpenLigaDB)...")
+    print("📅 Scarico calendari reali (ESPN Calcio/US/Tennis/Rugby -10/+7 gg + OpenLigaDB)...")
     leagues = [
         ("soccer/ita.1", "Calcio", "Serie A"), ("soccer/ita.coppa_italia", "Calcio", "Coppa Italia"),
         ("soccer/eng.1", "Calcio", "Premier League"), ("soccer/eng.fa", "Calcio", "FA Cup"), ("soccer/eng.league_cup", "Calcio", "Coppa di Lega Inglese"),
@@ -49,9 +48,16 @@ def scarica_calendari_reali():
         ("football/college-football", "College Football", "NCAA Football"),
         ("hockey/nhl", "Hockey su ghiaccio", "NHL"),
         ("tennis/atp", "Tennis", "ATP"), ("tennis/wta", "Tennis", "WTA"),
+        ("rugby/270557", "Rugby", "United Rugby Championship"),
+        ("rugby/271937", "Rugby", "Champions Cup"),
+        ("rugby/272073", "Rugby", "Challenge Cup"),
+        ("rugby/270559", "Rugby", "Top 14"),
+        ("rugby/267979", "Rugby", "Premiership Rugby"),
+        ("rugby/180659", "Rugby", "Sei Nazioni"),
     ]
     start_ref = MIN_DT - timedelta(days=10)
     months = sorted({(start_ref + timedelta(days=d)).strftime("%Y%m") for d in range(18)})
+    date_range_str = f"{start_ref.strftime('%Y%m%d')}-{MAX_DT.strftime('%Y%m%d')}"
     fixtures = []
     sess = requests.Session()
     sess.headers.update({"User-Agent": HEADERS["User-Agent"]})
@@ -81,34 +87,51 @@ def scarica_calendari_reali():
             home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
             away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
             ht, at = home.get("team") or {}, away.get("team") or {}
-            t1 = (ht.get("displayName") or ht.get("shortDisplayName") or "").strip()
-            t2 = (at.get("displayName") or at.get("shortDisplayName") or "").strip()
-            if not t1 or not t2: continue
+            t1 = (ht.get("displayName") or ht.get("shortDisplayName") or ht.get("name") or "").strip()
+            t2 = (at.get("displayName") or at.get("shortDisplayName") or at.get("name") or "").strip()
+            if not t1 or not t2 or t1.upper() == "TBD" or t2.upper() == "TBD": continue
             try: dt_rome = datetime.fromisoformat(dt_raw.replace("Z", "+00:00")).astimezone(ROME_TZ)
             except Exception: continue
             if start_ref <= dt_rome <= MAX_DT:
                 k_full = tuple(sorted((norm_team_py(t1), norm_team_py(t2))))
                 s1, s2 = (ht.get("shortDisplayName") or ht.get("name") or t1), (at.get("shortDisplayName") or at.get("name") or t2)
                 k_short = tuple(sorted((norm_team_py(s1), norm_team_py(s2))))
+                keys_set = {k_full, k_short}
                 t_keys = {norm_team_py(t1), norm_team_py(t2), norm_team_py(s1), norm_team_py(s2)}
-                out.append({"dt": dt_rome, "sport": sport, "comp": comp_lbl, "t1": traduci_squadra_it(t1), "t2": traduci_squadra_it(t2), "keys_list": list({k_full, k_short}), "team_keys": t_keys})
+                if sport == "Rugby":
+                    n1 = {norm_team_py(x) for x in (t1, s1, ht.get("name") or "") if len(norm_team_py(x)) >= 4}
+                    n2 = {norm_team_py(x) for x in (t2, s2, at.get("name") or "") if len(norm_team_py(x)) >= 4}
+                    for a in n1:
+                        for b in n2:
+                            if a != b:
+                                keys_set.add(tuple(sorted((a, b))))
+                    t_keys.update(n1 | n2)
+                out.append({"dt": dt_rome, "sport": sport, "comp": comp_lbl, "t1": traduci_squadra_it(t1), "t2": traduci_squadra_it(t2), "keys_list": list(keys_set), "team_keys": t_keys})
         return out
 
-    def fetch_espn(path, sport, comp_lbl, ym):
+    def fetch_espn(path, sport, comp_lbl, date_param):
         out = []
         try:
-            r = sess.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={ym}&limit=250", timeout=(6, 12))
+            r = sess.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={date_param}&limit=250", timeout=(6, 12))
             if r.ok: out.extend(parse_espn_events(r.json(), sport, comp_lbl))
-            if not out and ym == NOW.strftime("%Y%m"):
+            if not out and (date_param == NOW.strftime("%Y%m") or path.startswith("rugby/")):
                 r2 = sess.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?limit=200", timeout=(6, 12))
                 if r2.ok: out.extend(parse_espn_events(r2.json(), sport, comp_lbl))
         except Exception:
             pass
         return out
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
-    futs = [ex.submit(fetch_espn, p, s, c, ym) for p, s, c in leagues for ym in months]
-    done, _ = concurrent.futures.wait(futs, timeout=35)
+    espn_tasks = []
+    for p, s, c in leagues:
+        if p.startswith("rugby/"):
+            espn_tasks.append((p, s, c, date_range_str))
+        else:
+            for ym in months:
+                espn_tasks.append((p, s, c, ym))
+
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
+    futs = [ex.submit(fetch_espn, p, s, c, dp) for p, s, c, dp in espn_tasks]
+    done, _ = concurrent.futures.wait(futs, timeout=45)
     for fut in done:
         try: fixtures.extend(fut.result())
         except Exception: pass
@@ -324,8 +347,9 @@ def _non_team_anchor_key(ev):
     return None
 
 
-def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None):
+def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None, tv8_differite=None, tv8_dirette=None):
     manual_ids = {id(m) for m in manuali}
+    tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     TOP_LEAGUE_COMPS = {"Serie A", "Coppa Italia", "Premier League", "FA Cup", "Coppa di Lega Inglese", "LaLiga", "Coppa del Re", "Bundesliga", "Coppa di Germania", "Ligue 1", "Eredivisie", "Liga Portugal", "Campionato Belga", "Campionato Turco", "Champions League", "Europa League", "Conference League", "NBA", "NCAA Basket", "NFL", "NCAA Football", "NHL"}
     by_pair, by_comp, top_clubs = {}, {}, set()
     for fx in real_fixtures:
@@ -361,6 +385,9 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None)
         canale = ev.get("canale", "")
 
         if re.search(r"\b(?:further\s+coverage|coverage\s+from\s+the)\b", titolo, re.I):
+            continue
+
+        if canale == "TV8" and ev.get("_epg") and _is_tv8_differita(ev.get("data", ""), sport, raw_txt, bool(ev.get("_live")), dt, tv8_differite, tv8_dirette):
             continue
 
         comp_parts = comp.split(" • ", 1)
@@ -579,6 +606,8 @@ def carica_eventi_ieri():
                     continue
                 if ev.get("canale") in removed_ch:
                     continue
+                if ev.get("sport") == "Programmi & Magazine" and ev.get("paese") != "DAZN Free Italia":
+                    continue
                 if "hyrox" in f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}".lower():
                     continue
                 k = (ev.get("data"), ev.get("ora"), ev.get("paese"), ev.get("canale"), ev.get("evento"))
@@ -597,26 +626,26 @@ def main():
     real_fixtures = scarica_calendari_reali()
     it_events, tv8_differite, tv8_dirette, it_dates = scarica_guide_italiane()
     uk_events, uk_fx = scarica_uk_live_sources()
-    sat_events, sat_fx = scarica_forum_sat_e_liveonsat()
-    real_fixtures = real_fixtures + uk_fx + sat_fx
+    real_fixtures = real_fixtures + uk_fx
 
     epg_eventi = scarica_epg_paesi(tv8_differite=tv8_differite, tv8_dirette=tv8_dirette, it_events=it_events, it_dates=it_dates)
     it_slots = {(e["data"], e["canale"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if not e.get("_epg")}
     epg_filtrati = [ev for ev in epg_eventi if not (ev.get("paese") == "Italia" and any(d == ev["data"] and c == ev["canale"] and abs((int(ev["ora"][:2]) * 60 + int(ev["ora"][3:])) - m_it) <= 30 for d, c, m_it in it_slots))]
 
     tutti = (
-        it_events + scarica_raiplay_sport() + uk_events + sat_events
+        it_events + scarica_raiplay_sport() + uk_events
         + scarica_livesportsontv_usa_canada(real_fixtures)
+        + scarica_fotmob_e_livesoccertv_usa(real_fixtures)
         + scarica_worldsoccertalk_usa(real_fixtures)
         + scarica_portal_midia_esporte_br()
         + scarica_auvaromaia_br() + scarica_gfesporte_br()
         + epg_filtrati
         + scarica_digisport_ro_online() + scarica_rsi_play() + scarica_rtp_play()
         + scarica_azerbaijan_e_armenia()
-        + scarica_fandango_usa(real_fixtures) + scarica_youtube_streams()
+        + scarica_youtube_streams()
         + manuali
     )
-    tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=it_events)
+    tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=it_events, tv8_differite=tv8_differite, tv8_dirette=tv8_dirette)
     finali = deduplica(tutti_live, manuali)
     finali_con_ieri = ieri_eventi + finali
     if finali_con_ieri:
