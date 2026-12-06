@@ -196,15 +196,13 @@ def _is_tv8_differita(date_str, sport, title_low, has_live, dt, tv8_differite, t
     if sport in ("Formula 1", "MotoGP") and not has_live: return True
     if sport == "Calcio" and not has_live and (dt.hour >= 22 or dt.hour < 18): return True
     return False
-
-
-def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_dates=None):
+    def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_dates=None):
     risultati = []
     tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     it_events, it_dates = it_events or [], it_dates or set()
     rai_sport_it_slots = {(e["data"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if e.get("canale") == "Rai Sport" and not e.get("_epg")}
     NO_ARCHIVE_SPORTS = {"Formula 1", "MotoGP", "Atletica", "Nuoto", "Vela", "Snooker & Darts", "Sci Alpino", "Snowboard", "Biathlon & Fondo", "Ciclismo", "Golf", "Tennis"}
-    PLEX_EXCLUDE_CH_RE = r"\b(?:poker|wpt|tna|wwe|impact|billiard|cornhole|fishing|hunting|poker|fubo|nascar|pbr|rodeo|golfpass|pickleball|news|weather|fox\s+soul|real\s+madrid\s+tv|chelsea|barca)\b"
+    PLEX_EXCLUDE_CH_RE = r"\b(?:poker|wpt|tna|wwe|impact|billiard|cornhole|fishing|hunting|fubo|nascar|pbr|rodeo|golfpass|pickleball|news|weather|fox\s+soul|real\s+madrid\s+tv|chelsea|barca)\b"
 
     def parse_single_feed(paese_key, cfg, epg_url):
         paese_base = cfg.get("paese_label", paese_key)
@@ -345,15 +343,6 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
     return risultati
 
 
-REMOVED_CHANNELS = {
-    "Disney+ BR", "SporTV", "SporTV 2", "SporTV 3", "Prime Video BR",
-    "ESPN BR", "ESPN 2 BR", "ESPN 3 BR", "ESPN 4 BR", "BandSports",
-    "Premiere", "Premiere 2", "Premiere 3",
-    "ESPN+", "Peacock", "DAZN UK",
-    "TSN", "Sportsnet", "Sportsnet One", "Sportsnet 360", "RDS", "Tipik",
-}
-
-
 def carica_manuali():
     if not os.path.exists("eventi_manuali.json"):
         return []
@@ -363,8 +352,7 @@ def carica_manuali():
             for ev in json.load(f):
                 if ev.get("data", "") < NOW.strftime("%Y-%m-%d"): continue
                 if ev.get("sport") == "Programmi & Magazine" and ev.get("paese") != "DAZN Free Italia": continue
-                txt_m = f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}".lower()
-                if any(b in txt_m for b in ("hyrox", "liga betclic", "taça das favelas", "taca das favelas", "super league basketball", "maratona", "marathon")): continue
+                if BANNED_EVENT_RE.search(f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"): continue
                 if ev.get("canale") in REMOVED_CHANNELS: continue
                 ev.setdefault("tipo", "free")
                 eventi.append(ev)
@@ -436,9 +424,7 @@ def _fuzzy_find_fixture(titolo, sport, dt, real_fixtures):
     for fx in cands:
         uniq[(fx["t1"], fx["t2"])] = fx
     return list(uniq.values())[0] if len(uniq) == 1 else None
-
-
-def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None, tv8_differite=None, tv8_dirette=None):
+    def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None, tv8_differite=None, tv8_dirette=None):
     manual_ids = {id(m) for m in manuali}
     tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     TOP_LEAGUE_COMPS = {"Serie A", "Coppa Italia", "Premier League", "FA Cup", "Coppa di Lega Inglese", "LaLiga", "Coppa del Re", "Bundesliga", "Coppa di Germania", "Ligue 1", "Eredivisie", "Liga Portugal", "Campionato Belga", "Campionato Turco", "Champions League", "Europa League", "Conference League", "NBA", "NCAA Basket", "NFL", "NCAA Football", "NHL"}
@@ -476,7 +462,8 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         paese = ev.get("paese", "")
         canale = ev.get("canale", "")
 
-        if re.search(r"\b(?:further\s+coverage|coverage\s+from\s+the|liga\s+betclic|ta[çc]a\s+das\s+favelas|super\s+league\s+basketball|maratona|marathon)\b", f"{comp} {titolo} {raw_txt}", re.I):
+        txt_check = f"{comp} {titolo} {raw_txt}"
+        if BANNED_EVENT_RE.search(txt_check) or re.search(r"\b(?:further\s+coverage|coverage\s+from\s+the)\b", txt_check, re.I):
             continue
 
         if canale == "TV8" and ev.get("_epg") and _is_tv8_differita(ev.get("data", ""), sport, raw_txt, bool(ev.get("_live")), dt, tv8_differite, tv8_dirette):
@@ -729,139 +716,167 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
 
     print(f"🛡️ Anti-repliche: tenuti {len(puliti)} eventi su {len(tutti)}")
     return puliti
+    import concurrent.futures
+import html as html_lib
+import json
+import re
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from urllib.parse import urljoin
+from bs4 import BeautifulSoup
+from dati_tv import *
 
 
-def deduplica(eventi, manuali=None):
-    manual_ids = {id(m) for m in (manuali or [])}
-    manual_slots = {(m.get("data", ""), m.get("sport", ""), m.get("canale", "")) for m in (manuali or [])}
-
-    def src_rank(ev):
-        if id(ev) in manual_ids: return 0
-        if not ev.get("_epg"): return 1 if ev.get("_live") else 2
-        return 3 if ev.get("_live") else 4
-
-    ordinati = sorted(eventi, key=lambda x: (src_rank(x), x.get("data", ""), x.get("ora", "")))
-    visti_exact = set()
-    visti_canale_match = {}
-    puliti = []
-
-    for ev in ordinati:
-        is_man = id(ev) in manual_ids
-        if not is_man and (ev.get("data", ""), ev.get("sport", ""), ev.get("canale", "")) in manual_slots:
-            continue
-        tb = re.sub(r"\b(fc|sc|ec|cr|ca|sv|vfb)\b", "", ev.get("evento", "").split(":", 1)[-1].lower())
-        ch_norm = re.sub(r"[^\w]", "", (ev.get("canale") or "").lower(), flags=re.UNICODE)
-        tb_norm = re.sub(r"[^\w]", "", tb, flags=re.UNICODE)[:28]
-
-        k_exact = (ev.get("data", ""), ev.get("ora", ""), ev.get("paese", ""), ch_norm, tb_norm)
-        if k_exact in visti_exact:
-            continue
-
-        pair = extract_team_pair_py(ev.get("evento", ""))
-        sig_key = pair if pair else tb_norm
-        if sig_key and not is_man:
-            mins = int(ev.get("ora", "00:00")[:2]) * 60 + int(ev.get("ora", "00:00")[3:])
-            ck = (ev.get("data", ""), ev.get("paese", ""), ch_norm, ev.get("sport", ""), sig_key)
-            prev_mins = visti_canale_match.get(ck, [])
-            if any(abs(mins - pm) <= 45 for pm in prev_mins):
-                continue
-            visti_canale_match.setdefault(ck, []).append(mins)
-
-        visti_exact.add(k_exact)
-        for k_priv in [kp for kp in ev if kp.startswith("_")]:
-            ev.pop(k_priv, None)
-        puliti.append(ev)
-
-    puliti.sort(key=lambda x: (x.get("data", ""), x.get("ora", ""), x.get("paese", ""), x.get("canale", "")))
-    return puliti
-
-
-def carica_eventi_ieri():
-    ieri_str = (NOW - timedelta(days=1)).strftime("%Y-%m-%d")
-    if not os.path.exists("eventi.json"):
-        return []
-    out, seen = [], set()
+def _parse_italian_article_date(text, fallback_dt):
+    mesi = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8, "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12}
+    m = re.search(r"\b(\d{1,2})[°º]?\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(?:\s+(202\d))?\b", (text or "").lower())
+    if not m:
+        return fallback_dt
+    g, mese = int(m.group(1)), mesi[m.group(2)]
+    anno = int(m.group(3)) if m.group(3) else fallback_dt.year
+    if not m.group(3):
+        if fallback_dt.month == 12 and mese == 1: anno += 1
+        elif fallback_dt.month == 1 and mese == 12: anno -= 1
     try:
-        with open("eventi.json", "r", encoding="utf-8") as f:
-            for ev in json.load(f):
-                if ev.get("data") != ieri_str: continue
-                if ev.get("canale") in REMOVED_CHANNELS: continue
-                if ev.get("sport") == "Programmi & Magazine" and ev.get("paese") != "DAZN Free Italia": continue
-                if any(b in f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}".lower() for b in ("hyrox", "liga betclic", "taça das favelas", "taca das favelas", "super league basketball", "maratona", "marathon")):
-                    continue
-                k = (ev.get("data"), ev.get("ora"), ev.get("paese"), ev.get("canale"), ev.get("evento"))
-                if k not in seen:
-                    seen.add(k); out.append(ev)
-        print(f"🕰️ Conservati {len(out)} eventi di ieri ({ieri_str})")
-    except Exception as e:
-        print(f"⚠️ Errore lettura storico ieri: {e}")
-    return out
+        return datetime(anno, mese, g, tzinfo=ROME_TZ)
+    except Exception:
+        return fallback_dt
 
 
-def genera_disney_it(real_fixtures):
-    out = []
-    espn_nets = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
-    for fx in real_fixtures:
-        if not (MIN_DT <= fx["dt"] <= MAX_DT):
-            continue
-        sp = fx.get("sport")
-        if (sp == "Hockey su ghiaccio" and fx.get("comp") == "NHL") or (sp in ("College Football", "College Basket (NCAA)") and (fx.get("nets", set()) & espn_nets)):
-            out.append({
-                "data": fx["dt"].strftime("%Y-%m-%d"),
-                "ora": fx["dt"].strftime("%H:%M"),
-                "sport": sp,
-                "competizione": fx["comp"],
-                "evento": f"{fx['t1']} - {fx['t2']}",
-                "paese": "Italia",
-                "canale": "Disney+ IT",
-                "link": "https://www.disneyplus.com/",
-                "tipo": "pay",
-                "_live": True,
-                "_raw": f"{fx['comp']} {fx['t1']} - {fx['t2']}",
-            })
-    print(f"✨ Disney+ IT (NHL + College): {len(out)} partite")
-    return out
+def _extract_html_lines(html_content):
+    sp = BeautifulSoup(html_content or "", "html.parser")
+    root = sp.find("article") or sp
+    for br in root.find_all("br"):
+        br.replace_with("\n")
+    lines = []
+    blocks = root.find_all(["p", "li", "h2", "h3", "h4", "tr"])
+    if blocks:
+        for blk in blocks:
+            txt = blk.get_text(" ", strip=True)
+            for sub in txt.splitlines():
+                ln = re.sub(r"\s+", " ", sub).strip()
+                if ln:
+                    lines.append(ln)
+    else:
+        for sub in root.get_text("\n").splitlines():
+            ln = re.sub(r"\s+", " ", sub).strip()
+            if ln:
+                lines.append(ln)
+    return lines
 
 
-def main():
-    ieri_eventi = carica_eventi_ieri()
-    manuali = carica_manuali()
-    real_fixtures = scarica_calendari_reali()
-    it_events, tv8_differite, tv8_dirette, it_dates = scarica_guide_italiane()
-    uk_events, uk_fx = scarica_uk_live_sources()
-    real_fixtures = real_fixtures + uk_fx
+def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
+    raw_txt = canali_txt or ""
+    low = raw_txt.lower()
+    delays, dirette, seen_names = [], [], set()
 
-    epg_eventi = scarica_epg_paesi(tv8_differite=tv8_differite, tv8_dirette=tv8_dirette, it_events=it_events, it_dates=it_dates)
-    it_slots = {(e["data"], e["canale"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if not e.get("_epg")}
-    epg_filtrati = [ev for ev in epg_eventi if not (ev.get("paese") == "Italia" and any(d == ev["data"] and c == ev["canale"] and abs((int(ev["ora"][:2]) * 60 + int(ev["ora"][3:])) - m_it) <= 30 for d, c, m_it in it_slots))]
+    if "tv8" in low:
+        if re.search(r"\bdifferita\b|\breplica\b", low):
+            m_d = re.search(r"(\d{1,2})[.:](\d{2})\s*(?:in\s+)?(?:differita|replica)\s+(?:su\s+)?tv8", low) or re.search(r"(?:differita|replica)\s+(?:su\s+)?tv8[^0-9]{0,20}(\d{1,2})[.:](\d{2})", low)
+            delays.append((sport_hint, f"{int(m_d.group(1)):02d}:{m_d.group(2)}" if m_d else ""))
+            if re.search(r"(?:diretta\s+tv\s+su\s+tv8|tv8[^.;,]{0,25}diretta)", low):
+                dirette.append(("TV8", "https://tv8.it/streaming", default_ora, "free"))
+                seen_names.add("TV8")
+        else:
+            dirette.append(("TV8", "https://tv8.it/streaming", default_ora, "free"))
+            seen_names.add("TV8")
 
-    tutti = (
-        it_events + scarica_raiplay_sport() + uk_events
-        + genera_disney_it(real_fixtures)
-        + scarica_livesportsontv_usa_canada(real_fixtures)
-        + scarica_fotmob_multi_e_livesoccertv(real_fixtures)
-        + scarica_worldsoccertalk_usa(real_fixtures)
-        + scarica_portal_midia_esporte_br()
-        + scarica_auvaromaia_br() + scarica_gfesporte_br()
-        + epg_filtrati
-        + scarica_digisport_ro_online() + scarica_rsi_play() + scarica_rtp_play()
-        + scarica_albania_sport()
-        + scarica_arena_sport_ufficiale()
-        + scarica_azerbaijan_e_armenia()
-        + scarica_icc_tv_cricket()
-        + scarica_youtube_streams()
-        + manuali
-    )
-    tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=it_events, tv8_differite=tv8_differite, tv8_dirette=tv8_dirette)
-    finali = deduplica(tutti_live, manuali)
-    finali_con_ieri = ieri_eventi + finali
-    if finali_con_ieri:
-        with open("eventi.json", "w", encoding="utf-8") as f:
-            json.dump(finali_con_ieri, f, ensure_ascii=False, indent=2)
-        with open("meta.json", "w", encoding="utf-8") as f:
-            json.dump({"ultimo_aggiornamento": NOW.strftime("%d/%m/%Y alle %H:%M"), "totale_eventi": len(finali_con_ieri)}, f, ensure_ascii=False, indent=2)
-        print(f"🎉 Salvati {len(finali_con_ieri)} eventi totali ({len(ieri_eventi)} di ieri + {len(finali)} da oggi) in eventi.json!")
+    channel_specs = [
+        ("LVF - Serie A (YouTube)", "https://www.youtube.com/@legavolleyfemminile", r"youtube\s+(?:della\s+)?(?:lega\s+volley\s+femminile|lvf)|canale\s+youtube\s+(?:della\s+)?lega|legavolleyfemminile|youtube\s+lvf", "free"),
+        ("RaiPlay Sport 1", "https://www.raiplay.it/dirette/raiplaysport1", r"rai\s*play\s*sport\s*1", "free"),
+        ("RaiPlay Sport 2", "https://www.raiplay.it/dirette/raiplaysport2", r"rai\s*play\s*sport\s*2", "free"),
+        ("RaiPlay Sport 3", "https://www.raiplay.it/dirette/raiplaysport3", r"rai\s*play\s*sport\s*3", "free"),
+        ("Rai Sport", "https://www.raiplay.it/dirette/raisport", r"rai\s*sport(?:\s*hd)?", "free"),
+        ("Rai 1", "https://www.raiplay.it/dirette/rai1", r"\brai\s*1(?:\s*hd)?\b", "free"),
+        ("Rai 2", "https://www.raiplay.it/dirette/rai2", r"\brai\s*2(?:\s*hd)?\b", "free"),
+        ("Rai 3", "https://www.raiplay.it/dirette/rai3", r"\brai\s*3(?:\s*hd)?\b", "free"),
+        ("Cielo", "https://www.cielotv.it/streaming.html", r"\bcielo(?:\s*hd)?\b", "free"),
+        ("Nove", "https://www.nove.tv/", r"\bnove(?:\s*hd)?\b", "free"),
+        ("DMAX", "https://dmax.it/", r"\bdmax(?:\s*hd)?\b", "free"),
+        ("SuperTennis", "https://www.supertennis.tv/", r"\bsupertennis\b", "free"),
+        ("Sportitalia", "https://www.sportitalia.it/", r"\bsportitalia\b", "free"),
+        ("SoloCalcio", "https://www.sportitalia.it/", r"\bsolocalcio\b", "free"),
+        ("Italia 1", "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1", r"\bitalia\s*1(?:\s*hd)?\b", "free"),
+        ("Canale 5", "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5", r"\bcanale\s*5(?:\s*hd)?\b", "free"),
+        ("20 Mediaset", "https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB", r"\b20\s*mediaset\b|\bcanale\s*20\b", "free"),
+        ("Eurovision Sport", "https://eurovisionsport.com/", r"\beurovision(?:\s*sport)?\b", "free"),
+        ("FIFA+", "https://www.plus.fifa.com/", r"\bfifa\s*\+", "free"),
+        ("Sky Sport Uno", "https://sport.sky.it/", r"\bsky\s*sport\s*(?:uno|1)\b", "pay"),
+        ("Sky Sport Calcio", "https://sport.sky.it/", r"\bsky\s*sport\s*calcio\b", "pay"),
+        ("Sky Sport F1", "https://sport.sky.it/", r"\bsky\s*sport\s*f1\b", "pay"),
+        ("Sky Sport MotoGP", "https://sport.sky.it/", r"\bsky\s*sport\s*moto\s*gp\b", "pay"),
+        ("Sky Sport Tennis", "https://sport.sky.it/", r"\bsky\s*sport\s*tennis\b", "pay"),
+        ("Sky Sport Arena", "https://sport.sky.it/", r"\bsky\s*sport\s*arena\b", "pay"),
+        ("Sky Sport Basket", "https://sport.sky.it/", r"\bsky\s*sport\s*(?:basket|nba)\b", "pay"),
+        ("Sky Sport Max", "https://sport.sky.it/", r"\bsky\s*sport\s*max\b", "pay"),
+        ("Sky Sport Mix", "https://sport.sky.it/", r"\bsky\s*sport\s*mix\b", "pay"),
+        ("Sky Sport Golf", "https://sport.sky.it/", r"\bsky\s*sport\s*golf\b", "pay"),
+        ("Eurosport 1 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*1\b", "pay"),
+        ("Eurosport 2 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*2\b", "pay"),
+        ("Discovery+", "https://www.discoveryplus.com/it/sport", r"\bdiscovery\s*\+|\bdiscovery\s+plus\b", "pay"),
+        ("Prime Video IT", "https://www.primevideo.com/", r"\bamazon\s+prime\b|\bprime\s+video\b", "pay"),
+        ("Disney+ IT", "https://www.disneyplus.com/", r"\bdisney\s*\+|\bdisney\s+plus\b", "pay"),
+        ("HBO Max IT", "https://www.max.com/", r"\bhbo\s*max\b", "pay"),
+        ("DAZN 1 IT", "https://www.dazn.com/it-IT/home", r"\bdazn\s*1\b|\bcanale\s*214\b|\bzona\s+dazn\b", "pay"),
+        ("DAZN 2 IT", "https://www.dazn.com/it-IT/home", r"\bdazn\s*2\b|\bcanale\s*215\b|\bzona\s+dazn\s*2\b", "pay"),
+    ]
 
+    for ch_name, ch_link, ch_pat, ch_tipo in channel_specs:
+        for m in re.finditer(ch_pat, low):
+            prefix, suffix = low[max(0, m.start() - 55):m.start()], low[m.end():min(len(low), m.end() + 35)]
+            if re.search(r"\bdifferita\b|\breplica\b", prefix) or re.search(r"\bdifferita\b|\breplica\b", suffix):
+                delays.append((sport_hint, default_ora))
+                continue
+            ora_ch = default_ora
+            m_dalle = re.search(r"(?:dalle|alle)?\s*(\d{1,2})[.:](\d{2})(?:\s*[-–—]\s*\d{1,2}[.:]\d{2})?[^.;,]*$", prefix) or re.search(r"^\s*\((\d{1,2})[.:](\d{2})", suffix)
+            if m_dalle and 0 <= int(m_dalle.group(1)) <= 23 and 0 <= int(m_dalle.group(2)) <= 59:
+                ora_ch = f"{int(m_dalle.group(1)):02d}:{m_dalle.group(2)}"
+            if ch_name not in seen_names:
+                dirette.append((ch_name, ch_link, ora_ch, ch_tipo))
+                seen_names.add(ch_name)
+            break
 
-if __name__ == "__main__":
-    main()
+    if not any(n.startswith("Sky Sport") for n in seen_names):
+        m_sky = re.search(r"\bsky\s*sport\b", low)
+        if m_sky:
+            pref_s, suff_s = low[max(0, m_sky.start() - 55):m_sky.start()], low[m_sky.end():min(len(low), m_sky.end() + 35)]
+            if not re.search(r"\bdifferita\b|\breplica\b", pref_s) and not re.search(r"\bdifferita\b|\breplica\b", suff_s):
+                dirette.append(("Sky Sport", "https://sport.sky.it/", default_ora, "pay"))
+                seen_names.add("Sky Sport")
+
+    if not any(n.startswith("Eurosport") for n in seen_names):
+        m_es = re.search(r"\beurosport\b", low)
+        if m_es:
+            pref_e, suff_e = low[max(0, m_es.start() - 55):m_es.start()], low[m_es.end():min(len(low), m_es.end() + 35)]
+            if not re.search(r"\bdifferita\b|\breplica\b", pref_e) and not re.search(r"\bdifferita\b|\breplica\b", suff_e):
+                dirette.append(("Eurosport IT", "https://www.discoveryplus.com/it/sport", default_ora, "pay"))
+                seen_names.add("Eurosport IT")
+
+    m_now = re.search(r"\bNOW(?:\s*TV)?\b", raw_txt) or re.search(r"\bnow\s*tv\b|\bsu\s+now\b", low)
+    if m_now:
+        pref_n, suff_n = low[max(0, m_now.start() - 55):m_now.start()], low[m_now.end():min(len(low), m_now.end() + 35)]
+        if not re.search(r"\bdifferita\b|\breplica\b", pref_n) and not re.search(r"\bdifferita\b|\breplica\b", suff_n):
+            dirette.append(("NOW", "https://www.nowtv.it/", default_ora, "pay"))
+            seen_names.add("NOW")
+
+    m_dazn = re.search(r"\bdazn\b", low)
+    if m_dazn:
+        pref_d, suff_d = low[max(0, m_dazn.start() - 55):m_dazn.start()], low[m_dazn.end():min(len(low), m_dazn.end() + 55)]
+        if not re.search(r"\bdifferita\b|\breplica\b", pref_d) and not re.search(r"\bdifferita\b|\breplica\b", suff_d):
+            is_dazn_free = bool(re.search(r"\b(?:gratis|gratuit\w*|in\s+chiaro|free|freemium|senza\s+abbonamento)\b", f"{pref_d} {suff_d}"))
+            if is_dazn_free:
+                dirette.append(("DAZN App Gratis (IT)", "https://www.dazn.com/it-IT/home", default_ora, "free"))
+            elif ("DAZN 1 IT" not in seen_names and "DAZN 2 IT" not in seen_names) or not re.match(r"^\s*[123]\b", suff_d):
+                dirette.append(("DAZN IT", "https://www.dazn.com/it-IT/home", default_ora, "pay"))
+
+    m_rp = re.search(r"\brai\s*play\b(?!\s*sport)", low)
+    if m_rp:
+        pref_rp, suff_rp = low[max(0, m_rp.start() - 55):m_rp.start()], low[m_rp.end():min(len(low), m_rp.end() + 35)]
+        if not re.search(r"\bdifferita\b|\breplica\b", pref_rp) and not re.search(r"\bdifferita\b|\breplica\b", suff_rp):
+            ora_rp = default_ora
+            m_rp_t = re.search(r"(?:dalle|alle)?\s*(\d{1,2})[.:](\d{2})(?:\s*[-–—]\s*\d{1,2}[.:]\d{2})?[^.;,]*$", pref_rp) or re.search(r"^\s*\((\d{1,2})[.:](\d{2})", suff_rp)
+            if m_rp_t and 0 <= int(m_rp_t.group(1)) <= 23 and 0 <= int(m_rp_t.group(2)) <= 59:
+                ora_rp = f"{int(m_rp_t.group(1)):02d}:{m_rp_t.group(2)}"
+            dirette.append(("RaiPlay", "https://www.raiplay.it/dirette", ora_rp, "free"))
+
+    return dirette, delays
