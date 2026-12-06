@@ -6524,61 +6524,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "11:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto • Semifinale",
-    "evento": "Rádio em direto",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 1",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto • Semifinale",
-    "evento": "Rádio em direto",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 2",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto • Semifinale",
-    "evento": "Rádio em direto",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 3",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto • Semifinale",
-    "evento": "Rádio em direto",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 4",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto • Semifinale",
-    "evento": "Rádio em direto",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 5",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto5",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "11:02",
     "sport": "UFC & MMA",
     "competizione": "UFC • 6ª Giornata",
@@ -6850,17 +6795,6 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Genoa - Torino",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -7587,17 +7521,6 @@
     "paese": "Albania",
     "canale": "SuperSport 6",
     "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Elche",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -9472,17 +9395,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "16:10",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atletik Bilbao - Real Madrid",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -10729,6 +10641,17 @@
     "ora": "17:30",
     "sport": "Calcio",
     "competizione": "Premier League",
+    "evento": "FC Krasnodar - Rubin Kazan",
+    "paese": "Serbia",
+    "canale": "Arena Sport 8 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
     "evento": "Tottenham - Arsenal",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
@@ -11228,17 +11151,6 @@
     "paese": "USA",
     "canale": "Paramount+ US",
     "link": "https://www.paramountplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:25",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Hetafe - Valensiya",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
     "tipo": "pay"
   },
   {
@@ -12223,17 +12135,6 @@
   {
     "data": "2026-12-06",
     "ora": "20:55",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid Madrid - Betis",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Beaver Creek",
     "evento": "Slalom Gigante Uomini (2ª Manche) - Beaver Creek",
@@ -13185,6 +13086,17 @@
     "evento": "MMA UFC 166",
     "paese": "Serbia",
     "canale": "Arena Fight RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Argentino",
+    "evento": "Rosario Central - Boca Juniors",
+    "paese": "Serbia",
+    "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -19430,6 +19342,17 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
     "evento": "Lens - Bodø/Glimt",
     "paese": "USA",
     "canale": "CBS Sports Network",
@@ -21682,6 +21605,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Leeds United",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -21976,6 +21910,28 @@
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Chelsea",
+    "paese": "USA",
+    "canale": "NBC",
+    "link": "https://www.nbcsports.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Chelsea",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -22507,6 +22463,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "09:55",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Val d'Isère",
+    "evento": "Slalom Uomini - Val d'Isère",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -22515,6 +22482,17 @@
     "canale": "DAZN Free Germania",
     "link": "https://www.dazn.com/de-DE/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Roma",
+    "paese": "Inghilterra",
+    "canale": "TNT Sports 3",
+    "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
