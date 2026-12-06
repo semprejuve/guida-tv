@@ -5922,7 +5922,7 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Colorado - NY Rangers",
+    "evento": "New York Rangers - Colorado Avalanche",
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
@@ -5986,34 +5986,12 @@
   {
     "data": "2026-12-06",
     "ora": "01:30",
-    "sport": "Baseball",
-    "competizione": "Baseball",
-    "evento": "Boston - Chicago Cubs",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "01:30",
     "sport": "Basket & NBA",
     "competizione": "NBA",
     "evento": "Detroit Pistons - Boston Celtics",
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Nurmagomedov - McGregor",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -6036,17 +6014,6 @@
     "paese": "Rep. Ceca",
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Nurmagomedov - McGregor",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -6092,17 +6059,6 @@
     "canale": "RSI La 2",
     "link": "https://www.rsi.ch/play/tv",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "03:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 229",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -6161,28 +6117,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "05:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Snowboard, Coppa del Mondo Mylin: PGS maschile e femminile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "05:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Snowboard, Coppa del Mondo Mylin: PGS maschile e femminile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "05:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
@@ -6191,39 +6125,6 @@
     "canale": "FOX",
     "link": "https://www.foxsports.com/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sanfrecce Hiroshima - Vissel Kobe",
-    "paese": "Inghilterra",
-    "canale": "YouTube UK",
-    "link": "https://www.youtube.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "07:05",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 3ª Giornata",
-    "evento": "UFC & MMA Short track, World Tour Shanghai: 3a giornata, finali",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "07:05",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 3ª Giornata",
-    "evento": "UFC & MMA Short track, World Tour Shanghai: 3a giornata, finali",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -6238,17 +6139,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "08:00",
-    "sport": "Atletica",
-    "competizione": "Atletica",
-    "evento": "Live: Marathon: Coverage of the Valencia Marathon",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "08:19",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Qatar",
@@ -6256,17 +6146,6 @@
     "paese": "Francia",
     "canale": "Canal+ Sport",
     "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "08:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Partizan - Cluj",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -6283,88 +6162,11 @@
   {
     "data": "2026-12-06",
     "ora": "09:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Sudamericana",
-    "evento": "Boca Juniors - Sao Paulo",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Zemun - Radnički 1923",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:00",
     "sport": "Basket & NBA",
     "competizione": "Eurolega • Finale",
     "evento": "Zalgiris - Dubai",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen LH HS138 maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen LH HS138 maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen LH HS138 maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen LH HS138 maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "09:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Partizan - Cluj",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -6403,105 +6205,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "10:15",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Mega - Zadar",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "RaiPlay Sport 1",
-    "link": "https://www.raiplay.it/dirette/raiplaysport1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Stella Rossa - Železničar",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • Finale",
-    "evento": "Virtus Bologna - Partizan",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "10:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "FIls - Lehecka",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "10:55",
     "sport": "Nuoto",
     "competizione": "Mondiali",
@@ -6513,54 +6216,10 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "11:02",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 6ª Giornata",
-    "evento": "UFC & MMA Nuoto, Mondiali in vasca corta: finali 6a giornata",
-    "paese": "Italia",
-    "canale": "Eurovision Sport",
-    "link": "https://eurovisionsport.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:02",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 6ª Giornata",
-    "evento": "UFC & MMA Nuoto, Mondiali in vasca corta: finali 6a giornata",
-    "paese": "Italia",
-    "canale": "Rai 2",
-    "link": "https://www.raiplay.it/dirette/rai2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:02",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 6ª Giornata",
-    "evento": "UFC & MMA Nuoto, Mondiali in vasca corta: finali 6a giornata",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:05",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon maschile",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "11:05",
     "sport": "Biathlon & Fondo",
-    "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -6568,101 +6227,13 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "11:15",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Mega - Zadar",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×6 km femminile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×6 km femminile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×6 km femminile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×6 km femminile",
-    "paese": "Italia",
-    "canale": "Eurovision Sport",
-    "link": "https://eurovisionsport.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×6 km femminile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Stella Rossa - Železničar",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Stella Rossa - Napredak 037",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "11:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • Finale",
-    "evento": "Virtus Bologna - Partizan",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
+    "ora": "11:40",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Castres - Lione",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -6711,39 +6282,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "12:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Fenerbahce - Trabzonspor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Radomiak - Rakow",
-    "paese": "Croazia",
-    "canale": "Arena Sport 4 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Radomiak - Rakow",
-    "paese": "Serbia",
-    "canale": "Arena Sport 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -6752,72 +6290,6 @@
     "canale": "Fast Sports",
     "link": "https://fasttv.am/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Genoa - Torino",
-    "paese": "Italia",
-    "canale": "DAZN 1 IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Genoa - Torino",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "RaiPlay Sport 1",
-    "link": "https://www.raiplay.it/dirette/raiplaysport1",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -6865,67 +6337,12 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Stella Rossa - Napredak 037",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fakel - Rostov",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Ruud - Blockx",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "12:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Burnley - Preston",
+    "evento": "Burnley - Preston North End",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Radnički 1923 - Partizan",
-    "paese": "Croazia",
-    "canale": "Arena Sport 9 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -6965,7 +6382,7 @@
   {
     "data": "2026-12-06",
     "ora": "13:00",
-    "sport": "Basket & NBA",
+    "sport": "Calcio",
     "competizione": "Basket",
     "evento": "Mykonos - Panathinaikos",
     "paese": "Serbia",
@@ -6975,32 +6392,10 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "13:00",
-    "sport": "Atletica",
-    "competizione": "Atletica",
-    "evento": "2026 Mass Participation: Cardiff Half Marathon",
-    "paese": "USA",
-    "canale": "beIN SPORTS XTRA",
-    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:05",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci di fondo, Coppa del Mondo Trondheim: 20 km skiathlon femminile",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "13:05",
     "sport": "Biathlon & Fondo",
-    "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -7052,28 +6447,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "13:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Radomiak - Rakow",
-    "paese": "Serbia",
-    "canale": "Arena Sport 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:20",
-    "sport": "Calcio",
-    "competizione": "Coppa del Belgio • Finale",
-    "evento": "Roi - Baudouin de Bruxelles",
-    "paese": "Belgio",
-    "canale": "Tipik",
-    "link": "https://auvio.rtbf.be/chaine/tipik",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "13:25",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -7082,6 +6455,17 @@
     "canale": "ORF 1",
     "link": "https://on.orf.at/live",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "13:26",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Perpignan - ASM Clermont",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -7118,28 +6502,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Fakel - Rostov",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:30",
-    "sport": "Atletica",
-    "competizione": "Atletica",
-    "evento": "2026 Mass Participation: Le Marathon des Sables",
-    "paese": "USA",
-    "canale": "beIN SPORTS XTRA",
-    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "13:40",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Abu Dhabi",
@@ -7148,61 +6510,6 @@
     "canale": "TV Globo",
     "link": "https://globoplay.globo.com/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:40",
-    "sport": "Calcio",
-    "competizione": "Sport Doc Sport",
-    "evento": "Jean - Pierre Papin",
-    "paese": "Francia",
-    "canale": "Canal+ Sport 360",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:50",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen 10 km maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:50",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen 10 km maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:50",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen 10 km maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "13:50",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Combinata nordica, Coppa del Mondo Trondheim: Gundersen 10 km maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -7328,72 +6635,6 @@
   {
     "data": "2026-12-06",
     "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: qualificazioni HS134 maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Bob, Coppa del Mondo Igls: bob a 4 maschile, 1a manche",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: qualificazioni HS134 maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Bob, Coppa del Mondo Igls: bob a 4 maschile, 1a manche",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA F1, GP Abu Dhabi: gara",
-    "paese": "Italia",
-    "canale": "Sky Sport F1",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA F1, GP Abu Dhabi: gara",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Osasuna - Elche",
@@ -7461,32 +6702,10 @@
     "data": "2026-12-06",
     "ora": "14:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Mornar - Dečić",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Basket & NBA",
     "competizione": "Basket",
     "evento": "Mykonos - Panathinaikos",
     "paese": "Serbia",
     "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Besiktas - Samsunspor",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -7500,28 +6719,6 @@
     "canale": "DAZN F1 ES",
     "link": "https://www.dazn.com/es-ES/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Muğlaspor - Antalyaspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Muğlaspor - Antalyaspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -7544,83 +6741,6 @@
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×7.5 km maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×7.5 km maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×7.5 km maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×7.5 km maschile",
-    "paese": "Italia",
-    "canale": "Eurovision Sport",
-    "link": "https://eurovisionsport.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Biathlon, Coppa del Mondo Hochfilzen: staffetta 4×7.5 km maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Viadana - Valorugby Emilia",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Viadana - Valorugby Emilia",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -7647,17 +6767,6 @@
   {
     "data": "2026-12-06",
     "ora": "14:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Efes - Turk Telekom",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:30",
     "sport": "Calcio",
     "competizione": "Eredivisie",
     "evento": "Ajax - FC Utrecht",
@@ -7679,17 +6788,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "14:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Cobolli - Zverev",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "14:45",
     "sport": "Calcio",
     "competizione": "Campeonato Grego",
@@ -7701,156 +6799,13 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "14:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Pogon - Gornik Z",
-    "paese": "Croazia",
-    "canale": "Arena Sport 6 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 3ª Giornata",
-    "evento": "UFC & MMA Speed skating, Coppa del Mondo Heerenveen: 3a giornata",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC • 3ª Giornata",
-    "evento": "UFC & MMA Speed skating, Coppa del Mondo Heerenveen: 3a giornata",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "14:55",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Maschile • 9ª Giornata",
-    "evento": "Civitanova - Trento",
-    "paese": "Italia",
-    "canale": "Rai 2",
-    "link": "https://www.raiplay.it/dirette/rai2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Sunderland",
-    "paese": "Albania",
-    "canale": "SuperSport 3",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Fulham",
-    "paese": "Albania",
-    "canale": "SuperSport 4",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Pallavolo",
-    "competizione": "SuperLega Maschile",
+    "competizione": "SuperLega",
     "evento": "Lube Civitanova - Trentino",
     "paese": "Albania",
     "canale": "SuperSport 7",
     "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Albania",
-    "canale": "Tring Sport 1",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Borac Banja Luka - Široki Brijeg",
-    "paese": "Bosnia",
-    "canale": "Arena Premium 1 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Bosnia",
-    "canale": "Arena Premium 2 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Fulham",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 2 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "NK Varaždin - HNK Gorica",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 4 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Sunderland",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 5 BA",
-    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -7879,28 +6834,6 @@
     "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Ligue 1",
     "evento": "Troyes - Lione",
     "paese": "Croazia",
@@ -7916,50 +6849,6 @@
     "evento": "Everton - Fulham",
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Borac Banja Luka - Široki Brijeg",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Borac - Široki Brijeg",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Croazia",
-    "canale": "Arena Sport 9 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -8011,29 +6900,7 @@
     "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Francia",
-    "canale": "DAZN 1 FR",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Francia",
-    "canale": "Ligue 1+",
-    "link": "https://www.ligue1plus.fr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
+    "competizione": "Premier League • 14ª Giornata",
     "evento": "Everton - Fulham",
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
@@ -8044,7 +6911,7 @@
     "data": "2026-12-06",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Premier League",
+    "competizione": "Premier League • 14ª Giornata",
     "evento": "Newcastle - Sunderland",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
@@ -8100,94 +6967,6 @@
     "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Everton - Fulham",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports+",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Sunderland",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports+",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Italia",
-    "canale": "DAZN 1 IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Fulham",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Sunderland",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Civitanova - Trento",
-    "paese": "Italia",
-    "canale": "Rai 2",
-    "link": "https://www.raiplay.it/dirette/rai2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Civitanova - Trento",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
     "evento": "Newcastle - Sunderland",
     "paese": "Italia",
     "canale": "Sky Sport Arena",
@@ -8212,195 +6991,8 @@
     "competizione": "Serie A",
     "evento": "Lazio - Atalanta",
     "paese": "Romania",
-    "canale": "Digi Sport 3",
-    "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Sunderland",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Fulham",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Mačva Šabac - FK Radnik Surdulica",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Mačva - Radnik",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Mornar - Dečić",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Mladost Lučani - FK Zemun",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Mladost - Zemun",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Spartak - Dinamo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Troyes - Lione",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A",
-    "evento": "Lube - Trentino",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -8427,36 +7019,14 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
+    "ora": "15:11",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Vannes - Bayonne",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Atalanta",
-    "paese": "USA",
-    "canale": "Paramount+ US",
-    "link": "https://www.paramountplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Lazio 2 - 2 Atalanta",
-    "paese": "USA",
-    "canale": "Telemundo Deportes Ahora",
-    "link": "https://www.youtube.com/@deportes",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -8467,17 +7037,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 3 PT",
     "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Albania",
-    "canale": "Tring Sport 3",
-    "link": "https://tring.al/",
     "tipo": "pay"
   },
   {
@@ -8517,17 +7076,6 @@
     "data": "2026-12-06",
     "ora": "15:30",
     "sport": "Calcio",
-    "competizione": "FA Cup",
-    "evento": "AFC Fylde - Luton Town",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Schalke 04 - Borussia Dortmund",
     "paese": "Francia",
@@ -8560,28 +7108,6 @@
   {
     "data": "2026-12-06",
     "ora": "15:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Bob, Coppa del Mondo Igls: bob a 4 maschile, 2a manche",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Bob, Coppa del Mondo Igls: bob a 4 maschile, 2a manche",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Schalke 04 - Borussia Dortmund",
@@ -8594,18 +7120,7 @@
     "data": "2026-12-06",
     "ora": "15:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Portogallo",
-    "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 12ª Giornata",
     "evento": "Schalke 04 - Borussia Dortmund",
     "paese": "Romania",
     "canale": "Digi Sport 4",
@@ -8621,83 +7136,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "FA Cup",
-    "evento": "AFC Fylde - Luton Town",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "FA Cup",
-    "evento": "AFC Fylde - Luton Town",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia Dortmund",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "FA Cup",
-    "evento": "AFC Fylde - Luton Town",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -8746,83 +7184,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "15:40",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Einzel - Weltcup",
-    "paese": "Germania",
-    "canale": "ZDF",
-    "link": "https://www.zdf.de/live-tv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:40",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: HS134 maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:40",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: HS134 maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:40",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: HS134 maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "15:40",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Salto con gli sci, Coppa del Mondo Wisla: HS134 maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Egnatia - Laçi",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "KF Tirana - Partizani",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "16:00",
     "sport": "Basket & NBA",
     "competizione": "Super League Basketball",
@@ -8845,94 +7206,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Scandicci - Conegliano",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Cantù - Varese",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Cantù - Varese",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Mačva - Radnik",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Hercegovac - Kolubara",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Mladost - Zemun",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Spartak - Dinamo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A",
-    "evento": "Lube - Trentino",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "16:10",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -8948,54 +7221,10 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Bosnia",
-    "canale": "Arena Premium 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -9036,17 +7265,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Francia",
-    "canale": "DAZN 1 FR",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
@@ -9067,8 +7285,8 @@
     "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Biathlon & Fondo",
-    "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -9089,7 +7307,7 @@
     "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
-    "competizione": "LaLiga",
+    "competizione": "LaLiga • 15ª Giornata",
     "evento": "Athletic Bilbao - Real Madrid",
     "paese": "Romania",
     "canale": "Digi Sport 2",
@@ -9133,32 +7351,10 @@
     "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
     "competizione": "FA Cup",
     "evento": "Crewe Alexandra - Plymouth Argyle",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -9177,17 +7373,6 @@
     "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Real Madrid",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "16:15",
-    "sport": "Calcio",
     "competizione": "FA Cup",
     "evento": "Crewe Alexandra - Plymouth Argyle",
     "paese": "Serbia",
@@ -9199,7 +7384,7 @@
     "data": "2026-12-06",
     "ora": "16:15",
     "sport": "Calcio",
-    "competizione": "LaLiga",
+    "competizione": "LaLiga • 15ª Giornata",
     "evento": "Athletic Bilbao - Real Madrid",
     "paese": "USA",
     "canale": "ESPN Deportes",
@@ -9264,7 +7449,7 @@
   {
     "data": "2026-12-06",
     "ora": "16:30",
-    "sport": "Basket & NBA",
+    "sport": "Calcio",
     "competizione": "Basket",
     "evento": "Doksa Lefkadas - Olympiacos",
     "paese": "Serbia",
@@ -9285,39 +7470,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "16:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Sinner - Jodar",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Trabzonspor - Çorum FK",
-    "paese": "Albania",
-    "canale": "SuperSport 4",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Trabzonspor - Çorum FK",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 5 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "17:00",
     "sport": "Basket & NBA",
     "competizione": "Euroliga de Basquete",
@@ -9326,17 +7478,6 @@
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Cedevita - Stella Rossa",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -9417,160 +7558,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Vallefoglia - Bergamo",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Busto Arsizio - Macerata",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Perugia - Verona",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Busto Arsizio - Macerata",
-    "paese": "Italia YouTube",
-    "canale": "LVF - Serie A (YouTube)",
-    "link": "https://www.youtube.com/@legavolleyfemminile",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Trabzonspor - Çorum FK",
-    "paese": "Romania",
-    "canale": "Prima Sport 5",
-    "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Cedevita Olimpija - Stella Rossa",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Vojvodina - Novi Pazar",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Hercegovac - Kolubara",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Sturm Graz - Austria Vienna",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Sturm - Austria Vienna",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Goppingen - Magdeburg",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Trabzonspor - Çorum FK",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Bursaspor - Boluspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Bursaspor - Boluspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "17:15",
     "sport": "Calcio",
     "competizione": "Ligue 1",
@@ -9590,17 +7577,6 @@
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Stade Rennais - Brest",
-    "paese": "Croazia",
-    "canale": "Arena Sport 10 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-06",
@@ -9716,65 +7692,10 @@
     "data": "2026-12-06",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "FK Velež Mostar - Zrinjski Mostar",
     "paese": "Croazia",
     "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Velež - Zrinjski",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Croazia",
-    "canale": "Arena Sport 9 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast - Jagiellonia",
-    "paese": "Croazia",
-    "canale": "Arena Sport 9 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -9853,17 +7774,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
     "tipo": "pay"
   },
   {
@@ -9968,50 +7878,6 @@
   {
     "data": "2026-12-06",
     "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "H30 Roménia - Macedónia do Norte",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 1",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "H30 Roménia - Macedónia do Norte",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 2",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "H30 Roménia - Macedónia do Norte",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 3",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "H30 Roménia - Macedónia do Norte",
-    "paese": "Portogallo",
-    "canale": "RTP Desporto 4",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "SV Elversberg - Stoccarda",
@@ -10057,30 +7923,8 @@
     "data": "2026-12-06",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "SV Elversberg - Stoccarda",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
     "paese": "Serbia",
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -10100,7 +7944,7 @@
   {
     "data": "2026-12-06",
     "ora": "17:30",
-    "sport": "Basket & NBA",
+    "sport": "Calcio",
     "competizione": "Basket",
     "evento": "Doksa Lefkadas - Olympiacos",
     "paese": "Serbia",
@@ -10127,50 +7971,6 @@
     "evento": "SV Elversberg - Stoccarda",
     "paese": "Serbia",
     "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Piast Gliwice - Jagiellonia Białystok",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "FC Krasnodar - Rubin Kazan",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Krasnodar - Rubin",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "FC Krasnodar - Rubin Kazan",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -10401,119 +8201,9 @@
     "competizione": "Serie A",
     "evento": "Juventus - Udinese",
     "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Milano - Chieri",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Juventus - Udinese",
-    "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Calcio, sorteggio Qualificazioni Europei 2028",
-    "paese": "Italia",
-    "canale": "Rai 2",
-    "link": "https://www.raiplay.it/dirette/rai2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Calcio, sorteggio Qualificazioni Europei 2028",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 1a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -10540,17 +8230,6 @@
   {
     "data": "2026-12-06",
     "ora": "18:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Milano - Chieri",
-    "paese": "Italia YouTube",
-    "canale": "LVF - Serie A (YouTube)",
-    "link": "https://www.youtube.com/@legavolleyfemminile",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Udinese",
@@ -10568,28 +8247,6 @@
     "paese": "Romania",
     "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Cedevita Olimpija - Stella Rossa",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Vojvodina - Novi Pazar",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -10618,43 +8275,10 @@
     "data": "2026-12-06",
     "ora": "18:00",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Sturm - Austria Vienna",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Udinese",
     "paese": "Serbia",
     "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Goppingen - Magdeburg",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "LaLiga",
-    "evento": "Baskonia - Murcia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -10959,28 +8583,6 @@
     "data": "2026-12-06",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Krasnodar - Rubin",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Blockx - Zverev",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Getafe - Valencia",
     "paese": "Spagna",
@@ -10997,28 +8599,6 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "18:55",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "NFL: Punkte - Rückstand. Zusätzliche Brisanz",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Spartak - Dubai",
-    "paese": "Croazia",
-    "canale": "Arena Sport 10 HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -11091,8 +8671,8 @@
     "data": "2026-12-06",
     "ora": "19:00",
     "sport": "Biathlon & Fondo",
-    "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -11139,17 +8719,6 @@
     "evento": "Orthez - Paris",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Basket & NBA",
-    "competizione": "LaLiga",
-    "evento": "Baskonia - Murcia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -11333,17 +8902,6 @@
     "data": "2026-12-06",
     "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Esporte Futebol",
-    "evento": "Grêmio - Palmeiras",
-    "paese": "Brasile",
-    "canale": "Premiere",
-    "link": "https://premiere.globo.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:00",
-    "sport": "Calcio",
     "competizione": "Campeonato Escocês",
     "evento": "Dundee x Rangers",
     "paese": "Brasile YouTube",
@@ -11436,28 +8994,6 @@
     "evento": "Kiel - Colonia",
     "paese": "Serbia",
     "canale": "Arena Sport 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Široki - FMP",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Sinner - Fils",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -11580,28 +9116,6 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 2",
     "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Parma",
-    "paese": "Italia",
-    "canale": "DAZN 1 IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Parma",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay"
   },
   {
@@ -11838,28 +9352,6 @@
   {
     "data": "2026-12-06",
     "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Pittsburgh Penguins - San Jose Sharks",
@@ -11867,50 +9359,6 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "HBO Max IT",
-    "link": "https://www.max.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "UFC & MMA Sci alpino, Coppa del Mondo Beaver Creek: 2a manche gigante maschile",
-    "paese": "Italia",
-    "canale": "RaiPlay",
-    "link": "https://www.raiplay.it/dirette",
-    "tipo": "free"
   },
   {
     "data": "2026-12-06",
@@ -11981,17 +9429,6 @@
   {
     "data": "2026-12-06",
     "ora": "21:00",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Tampa Bay Rays - Milwaukee Brewers, finale G5",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Betis Siviglia",
@@ -12020,6 +9457,39 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:05",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Toulon / Bordeaux - Bègles",
+    "paese": "Francia",
+    "canale": "Canal+",
+    "link": "https://www.canalplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:05",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Toulon / Bordeaux - Bègles",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:05",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Toulon - Bordeaux Begles",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -12059,17 +9529,6 @@
     "data": "2026-12-06",
     "ora": "21:30",
     "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Široki - FMP",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "21:30",
-    "sport": "Basket & NBA",
     "competizione": "NBA • Regular Season",
     "evento": "Houston Rockets - Phoenix Suns",
     "paese": "Ungheria",
@@ -12092,8 +9551,8 @@
     "data": "2026-12-06",
     "ora": "22:00",
     "sport": "Biathlon & Fondo",
-    "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -12107,17 +9566,6 @@
     "evento": "MMA UFC Fight Night",
     "paese": "Serbia",
     "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "22:00",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Tampa Bay Rays - Milwaukee Brewers, finale G5",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -12255,28 +9703,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "22:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Budućnost - Krka",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "22:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Sinner - Zverev",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "22:50",
     "sport": "Basket & NBA",
     "competizione": "NBB",
@@ -12291,7 +9717,7 @@
     "ora": "22:55",
     "sport": "Biathlon & Fondo",
     "competizione": "Biathlon & Fondo",
-    "evento": "Sci di fondo",
+    "evento": "Sci di Fondo",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -12397,28 +9823,6 @@
     "tipo": "pay"
   },
   {
-    "data": "2026-12-06",
-    "ora": "23:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Budućnost - Krka",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Melendez - Sanchez",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
     "data": "2026-12-07",
     "ora": "00:00",
     "sport": "UFC & MMA",
@@ -12442,50 +9846,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Melendez - Sanchez",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Finale",
-    "evento": "Philadelphia - Denver",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Cormier - Nelson",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Cormier - Nelson",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -12493,17 +9853,6 @@
     "paese": "Canada",
     "canale": "Sportsnet",
     "link": "https://www.sportsnet.ca/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Velasquez - Santos",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -12531,33 +9880,11 @@
   {
     "data": "2026-12-07",
     "ora": "01:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Velasquez - Santos",
+    "sport": "Pallavolo",
+    "competizione": "Serie A",
+    "evento": "Lube - Trentino",
     "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 166",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Finale",
-    "evento": "Philadelphia - Denver",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -12570,17 +9897,6 @@
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Baseball",
-    "competizione": "Baseball",
-    "evento": "Ny Yankees - Ny Mets",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -12641,22 +9957,22 @@
   {
     "data": "2026-12-07",
     "ora": "02:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 166",
+    "sport": "Calcio",
+    "competizione": "Campionato Argentino",
+    "evento": "Rosario Central - Boca Juniors",
     "paese": "Serbia",
-    "canale": "Arena Fight RS",
+    "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
     "data": "2026-12-07",
     "ora": "02:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Argentino",
-    "evento": "Rosario Central - Boca Juniors",
+    "sport": "Pallavolo",
+    "competizione": "Serie A",
+    "evento": "Lube - Trentino",
     "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -12783,13 +10099,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "08:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Potapova - Rybakina",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
+    "ora": "08:43",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Montpellier - La Rochelle",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -12811,17 +10127,6 @@
     "evento": "Besiktas - Panathinaikos",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "09:15",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Vienna - SC Derby",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -12849,28 +10154,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "10:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Enisey - Dinamo-Ak Bars",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "10:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Igokea - Cibona",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "10:30",
     "sport": "Tennis",
     "competizione": "Tennis • Finale",
@@ -12878,17 +10161,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Tennis DE",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "10:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Lajović - Rinderknech",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -12915,39 +10187,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "11:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Enisey - Dinamo-Ak Bars",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "11:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Igokea - Cibona",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "11:00",
-    "sport": "Atletica",
-    "competizione": "Atletica",
-    "evento": "2026 Mass Participation: Le Marathon des Sables",
-    "paese": "USA",
-    "canale": "beIN SPORTS XTRA",
-    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "11:50",
     "sport": "Formula 1",
     "competizione": "Formula 1 • GP Miami",
@@ -12960,33 +10199,11 @@
   {
     "data": "2026-12-07",
     "ora": "12:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Plzen - Benfica",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:00",
     "sport": "Basket & NBA",
     "competizione": "Eurolega • Finale",
     "evento": "Real Madrid - Barcellona",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Kostyuk - Potapova",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13005,54 +10222,10 @@
     "data": "2026-12-07",
     "ora": "13:00",
     "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Radnički - IMT",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Radnički Niš - FK IMT Beograd",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Radnički - IMT",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:00",
-    "sport": "Pallavolo",
     "competizione": "Champions League",
     "evento": "TENT Obrenovac - Scandicci",
     "paese": "Serbia",
     "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Dinamo Makhachkala - Krylya Sovetov",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13069,24 +10242,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Vora - Elbasani",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Ilirija - Partizan",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
+    "ora": "13:25",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Pau - Stade Français Paris",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -13104,43 +10266,10 @@
     "data": "2026-12-07",
     "ora": "14:00",
     "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Radnički - IMT",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "Radnički - IMT",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Pallavolo",
     "competizione": "Champions League",
     "evento": "TENT Obrenovac - Scandicci",
     "paese": "Serbia",
     "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Dinamo Makhachkala - Krylya Sovetov",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13157,28 +10286,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "14:30",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Zareche - Odintsovo",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Kecmanović - Atamane",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "15:00",
     "sport": "Pallavolo",
     "competizione": "Champions League",
@@ -13187,39 +10294,6 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Avtodor - Zenit",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Iğdır FK - Sivasspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "Iğdır FK - Sivasspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -13256,56 +10330,12 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "15:30",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "Zareche - Odintsovo",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Skënderbeu - Teuta Durrës",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "16:00",
     "sport": "Pallavolo",
     "competizione": "Champions League",
     "evento": "Mulhouse - Vakifbank",
     "paese": "Serbia",
     "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Avtodor - Zenit",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Andreeva - Kostyuk",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13335,32 +10365,10 @@
     "data": "2026-12-07",
     "ora": "17:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "OFK Beograd - Čukarički",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
     "competizione": "Basket",
     "evento": "Bandirma - Besiktas",
     "paese": "Serbia",
     "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "OFK Beograd - Čukarički",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13378,68 +10386,13 @@
   {
     "data": "2026-12-07",
     "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "OFK Beograd - Čukarički",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
+    "sport": "Calcio",
     "competizione": "Basket",
     "evento": "Bandirma - Besiktas",
     "paese": "Serbia",
     "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Calcio",
-    "evento": "OFK Beograd - Čukarički",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Zenit - Baltika",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "E. Erokspor - Pendikspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Futbol",
-    "evento": "E. Erokspor - Pendikspor",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -13565,17 +10518,6 @@
   {
     "data": "2026-12-07",
     "ora": "18:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Djokovic - Vacherot",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Venezia - Sassuolo",
@@ -13597,35 +10539,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Ny Islanders - Colorado",
-    "paese": "Croazia",
-    "canale": "Arena Sport 4 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Wisła Płock - Śląsk Wrocław",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Wisla P - Slask",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
+    "ora": "18:36",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "Tolosa - Racing 92",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -13633,9 +10553,20 @@
     "ora": "19:00",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
-    "evento": "Serbia - Italija",
+    "evento": "Zadar - Mega",
     "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
+    "canale": "Arena Sport 2 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Islanders - Colorado Avalanche",
+    "paese": "Croazia",
+    "canale": "Arena Sport 4 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -13708,6 +10639,17 @@
   {
     "data": "2026-12-07",
     "ora": "19:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket",
+    "evento": "Zadar - Mega",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Viborg - Sønderjyske",
@@ -13735,17 +10677,6 @@
     "evento": "Anorthosis - AEK",
     "paese": "Serbia",
     "canale": "Arena Sport 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Zenit - Baltika",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13791,6 +10722,17 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket",
+    "evento": "Zadar - Mega",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
+    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -14412,17 +11354,6 @@
   {
     "data": "2026-12-07",
     "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Tennis • Quarti di finale",
-    "evento": "Zverev - De Minaur, Quarti di finale 2",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Málaga",
@@ -14521,17 +11452,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "23:00",
-    "sport": "Tennis",
-    "competizione": "Tennis • Quarti di finale",
-    "evento": "Gea - Davidovich Fokina, Quarti di finale 1",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "23:15",
     "sport": "UFC & MMA",
     "competizione": "UFC",
@@ -14561,17 +11481,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "00:30",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Milwaukee Brewers - Tampa Bay Rays, finale G1",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -14664,17 +11573,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "01:30",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Milwaukee Brewers - Tampa Bay Rays, finale G1",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "02:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -14692,17 +11590,6 @@
     "evento": "Rakic - Manuwa",
     "paese": "Croazia",
     "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:00",
-    "sport": "Baseball",
-    "competizione": "Baseball",
-    "evento": "La Dodgers - Atlanta",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -14950,17 +11837,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "09:00",
-    "sport": "Tennis",
-    "competizione": "Tennis • Semifinale",
-    "evento": "Zverev - Davidovich Fokina, Semifinale 1",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "10:00",
     "sport": "Biathlon & Fondo",
     "competizione": "Mondiali",
@@ -14968,39 +11844,6 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "10:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Sloboda - BKK Radnički",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "10:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "CSKA - Igokea",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "10:21",
-    "sport": "MotoGP",
-    "competizione": "Moto3 • GP San Marino",
-    "evento": "Moto3 (GP San Marino)",
-    "paese": "Francia",
-    "canale": "Canal+ Sport 360",
-    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -15023,50 +11866,6 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "11:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Sloboda - BKK Radnički",
-    "paese": "Serbia",
-    "canale": "Arena Sport 10 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "11:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • Finale",
-    "evento": "Fenerbahce - Stella Rossa",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "11:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "CSKA - Igokea",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "11:00",
-    "sport": "Tennis",
-    "competizione": "Tennis • Semifinale",
-    "evento": "Jodar - Medvedev, Semifinale 2",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -15159,28 +11958,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "12:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • Finale",
-    "evento": "Fenerbahce - Stella Rossa",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Petrovac - Budućnost",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "12:30",
     "sport": "Biathlon & Fondo",
     "competizione": "Mondiali",
@@ -15214,39 +11991,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Akron - Orenburg",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Petrovac - Budućnost",
-    "paese": "Serbia",
-    "canale": "Arena Sport 9 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "13:00",
-    "sport": "Tennis",
-    "competizione": "Tennis • Finale",
-    "evento": "Davidovich Fokina - Jodar, Finale",
-    "paese": "Serbia",
-    "canale": "Arena Tenis RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "13:08",
     "sport": "Golf",
     "competizione": "Sport Golf • Finale",
@@ -15259,12 +12003,12 @@
   {
     "data": "2026-12-08",
     "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Akron - Orenburg",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA",
+    "evento": "Igokea - Cibona",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -15308,17 +12052,6 @@
     "evento": "Rosario - Boca Juniors",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Motor - Wisla",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -15898,28 +12631,6 @@
     "data": "2026-12-08",
     "ora": "19:00",
     "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Poljska - Croazia",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "19:00",
-    "sport": "MotoGP",
-    "competizione": "Moto3 • GP San Marino",
-    "evento": "Moto3 (GP San Marino)",
-    "paese": "Francia",
-    "canale": "Canal+ Sport 360",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "19:00",
-    "sport": "Basket & NBA",
     "competizione": "Basket",
     "evento": "Slovan - Borac",
     "paese": "Serbia",
@@ -16089,17 +12800,6 @@
     "evento": "Severna Makedonija - Norveška",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Champions League",
-    "evento": "Igokea - Alba",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -16515,17 +13215,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
-    "evento": "Aek - Galatasaray",
-    "paese": "Croazia",
-    "canale": "Arena Sport 10 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
     "evento": "Manchester Utd - Lipsia",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
@@ -16562,39 +13251,6 @@
     "evento": "Napoli - Club Brugge",
     "paese": "Croazia",
     "canale": "Arena Sport 6 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Bayern - Slavia Prag",
-    "paese": "Croazia",
-    "canale": "Arena Sport 7 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Roma - Sporting Lisbona",
-    "paese": "Croazia",
-    "canale": "Arena Sport 8 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "West Ham - Middlesbrough",
-    "paese": "Croazia",
-    "canale": "Arena Sport 9 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -17195,28 +13851,6 @@
   {
     "data": "2026-12-08",
     "ora": "21:00",
-    "sport": "Basket & NBA",
-    "competizione": "Champions League",
-    "evento": "Igokea - Alba",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Tenerife - London",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "Napoli - Club Brugge",
@@ -17370,17 +14004,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "22:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Tenerife - London",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "23:00",
     "sport": "UFC & MMA",
     "competizione": "UFC",
@@ -17420,28 +14043,6 @@
     "evento": "MMA UFC Fight Night",
     "paese": "Serbia",
     "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "00:00",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Bejzbol - MLB",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "00:30",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Milwaukee Brewers - Tampa Bay Rays, finale G2",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -17524,17 +14125,6 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "01:00",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Bejzbol - MLB",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "01:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -17542,17 +14132,6 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "01:30",
-    "sport": "Baseball",
-    "competizione": "Bejzbol • Finale",
-    "evento": "Milwaukee Brewers - Tampa Bay Rays, finale G2",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -17575,17 +14154,6 @@
     "paese": "USA",
     "canale": "TNT",
     "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Santos",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -17646,78 +14214,12 @@
   {
     "data": "2026-12-09",
     "ora": "02:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Santos",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Minnesota Wild - Edmonton Oilers",
     "paese": "USA",
     "canale": "TNT",
     "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Clark",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Clark",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Ladet",
-    "paese": "Croazia",
-    "canale": "Arena Fight HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Rakic - Ladet",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "03:00",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 259",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -17756,17 +14258,6 @@
   {
     "data": "2026-12-09",
     "ora": "03:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 231",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "03:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
     "evento": "Southern Cal - San Diego",
@@ -17784,17 +14275,6 @@
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "03:45",
-    "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "MMA UFC 79",
-    "paese": "Serbia",
-    "canale": "Arena Fight RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -18410,6 +14890,17 @@
     "evento": "LASK - Fenerbahce",
     "paese": "Albania",
     "canale": "Tring Sport 5",
+    "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Stoccarda - Lilla",
+    "paese": "Albania",
+    "canale": "Tring Sport 6",
     "link": "https://tring.al/",
     "tipo": "pay"
   },
@@ -20451,17 +16942,6 @@
   {
     "data": "2026-12-11",
     "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Legia Warszawa - Pogoń Szczecin",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
     "sport": "Basket & NBA",
     "competizione": "Super League Basketball",
     "evento": "Newcastle Eagles - Liverpool",
@@ -20508,17 +16988,6 @@
     "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Legia Warszawa - Pogoń Szczecin",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
     "evento": "Arbroath - Partick Thistle",
     "paese": "Inghilterra",
     "canale": "BBC Scotland",
@@ -20557,17 +17026,6 @@
     "canale": "Bundesliga (YouTube UK)",
     "link": "https://www.youtube.com/@bundesliga",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Legia Warszawa - Pogoń Szczecin",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-11",
@@ -20787,17 +17245,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Laçi - KF Tirana",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
     "tipo": "free"
   },
   {
@@ -21035,17 +17482,6 @@
     "data": "2026-12-12",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Elbasani - Skënderbeu",
-    "paese": "Albania",
-    "canale": "RTSH Sport",
-    "link": "https://tvsh.rtsh.al/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Liverpool - Leeds United",
     "paese": "Francia",
@@ -21184,6 +17620,17 @@
     "canale": "Telemundo",
     "link": "https://www.telemundodeportes.com/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Leeds United",
+    "paese": "USA",
+    "canale": "USA Network",
+    "link": "https://www.usanetwork.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-12",
@@ -22210,6 +18657,39 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "Inghilterra",
+    "canale": "Prime Video UK",
+    "link": "https://www.amazon.co.uk/gp/video/storefront",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Aston Villa",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Aston Villa",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Premier League",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "18:00",
     "sport": "Pallavolo",
     "competizione": "Serie A1 Femminile",
@@ -22217,6 +18697,28 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Penybont - Holyhead Hotspur",
+    "paese": "Inghilterra",
+    "canale": "BBC iPlayer",
+    "link": "https://www.bbc.co.uk/iplayer",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Penybont - Holyhead Hotspur",
+    "paese": "Inghilterra",
+    "canale": "S4C",
+    "link": "https://www.s4c.cymru/clic/",
     "tipo": "free"
   },
   {
