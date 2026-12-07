@@ -106,7 +106,7 @@
 
     .filters-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
       gap: 10px;
       margin-bottom: 11px;
     }
@@ -143,13 +143,13 @@
 
     .type-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
     .type-pill {
-      flex: 1 1 110px;
+      flex: 1 1 115px;
       background: var(--surface);
       color: var(--text-dim);
       border: 1px solid var(--border-strong);
       border-radius: 10px;
-      padding: 8px 12px;
-      font-size: 0.87rem;
+      padding: 8px 11px;
+      font-size: 0.86rem;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
@@ -159,6 +159,8 @@
     .type-pill.active[data-type="tutti"] { background: #1e3a5f; color: #ffffff; border-color: var(--blue); }
     .type-pill.active[data-type="free"] { background: var(--free-bg); color: var(--free); border-color: var(--free); }
     .type-pill.active[data-type="pay"] { background: var(--pay-bg); color: var(--pay); border-color: var(--pay); }
+    .type-pill.active-live { background: var(--live-bg); color: var(--live); border-color: var(--live); }
+    .type-pill.active-fav { background: var(--dazn-bg); color: var(--dazn-text); border-color: var(--dazn-border); }
 
     .days-row {
       display: flex;
@@ -337,7 +339,7 @@
     .card.magazine { border-color: rgba(196, 181, 253, 0.35); border-left-color: var(--mag); }
     .card.concluded { opacity: 0.68; background: #0f1628; }
 
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
     .time-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
     .time-badge {
       font-variant-numeric: tabular-nums;
@@ -347,6 +349,24 @@
       letter-spacing: -0.01em;
     }
     .card.concluded .time-badge { color: var(--muted); }
+    .card-right-top { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .mini-icon-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 7px;
+      width: 26px;
+      height: 26px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .mini-icon-btn:hover { border-color: var(--blue); color: var(--text); }
+    .mini-icon-btn.fav-on { color: #facc15; border-color: rgba(250, 204, 21, 0.5); background: rgba(250, 204, 21, 0.12); }
+
     .live-badge {
       display: inline-flex;
       align-items: center;
@@ -385,16 +405,15 @@
     }
 
     .sport-tag {
-      font-size: 0.9rem;
+      font-size: 0.86rem;
       color: var(--blue-light);
       font-weight: 800;
       background: var(--blue-bg);
       border: 1px solid var(--blue-border);
-      padding: 4px 12px;
+      padding: 4px 10px;
       border-radius: 999px;
       white-space: nowrap;
       letter-spacing: 0.01em;
-      flex-shrink: 0;
     }
     .card.magazine .sport-tag { color: var(--mag); background: var(--mag-bg); border-color: rgba(196, 181, 253, 0.35); }
 
@@ -562,7 +581,7 @@
 <body>
   <header>
     <h1>📺 Guida TV Sport</h1>
-    <p>Free & Pay TV (IT • EU • UK • FR • DE • ES • Balcani • USA • BR) • YouTube • DAZN • Disney+ • ICC.tv</p>
+    <p>Free & Pay TV (IT • EU • UK • FR • DE • ES • PL • PT • Balcani • USA • BR) • YouTube • DAZN • Disney+ • Prime Video • ICC.tv</p>
     <div id="botStatus" class="bot-status" style="display:none;"></div>
   </header>
 
@@ -576,11 +595,6 @@
       <div class="filter-section">
         <label class="filter-label" for="sportSelect">Sport</label>
         <select id="sportSelect" class="filter-select"></select>
-      </div>
-
-      <div class="filter-section">
-        <label class="filter-label" for="compSelect">Competizione / Torneo</label>
-        <select id="compSelect" class="filter-select"></select>
       </div>
 
       <div class="filter-section">
@@ -605,6 +619,8 @@
       <button type="button" class="type-pill active" data-type="tutti">🌍 Tutti i canali</button>
       <button type="button" class="type-pill" data-type="free">🆓 Solo Free</button>
       <button type="button" class="type-pill" data-type="pay">💎 Solo Pay TV</button>
+      <button type="button" class="type-pill" id="liveNowBtn">🔴 In onda ora</button>
+      <button type="button" class="type-pill" id="favOnlyBtn">⭐ Preferiti</button>
     </div>
 
     <div class="filter-section">
@@ -637,8 +653,9 @@
           <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener">DAZN IT</a>
           <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+ IT</a>
           <a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video IT</a>
+          <a href="https://www.discoveryplus.com/it/sport" target="_blank" rel="noopener">Discovery+ / HBO Max</a>
           <a href="https://eurovisionsport.com/" target="_blank" rel="noopener">Eurovision Sport</a>
-          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">LVF YT</a>
+          <a href="https://ehftv.com/" target="_blank" rel="noopener">EHF TV</a>
         </div>
         <div class="dir-box">
           <h3>🇪🇺 TV Europee</h3>
@@ -646,11 +663,13 @@
           <a href="https://www.itv.com/" target="_blank" rel="noopener">ITV / ITVX</a>
           <a href="https://www.skysports.com/" target="_blank" rel="noopener">Sky Sports UK</a>
           <a href="https://www.tntsports.co.uk/" target="_blank" rel="noopener">TNT Sports UK</a>
+          <a href="https://www.premiersports.com/" target="_blank" rel="noopener">Premier / Viaplay UK</a>
           <a href="https://www.canalplus.com/sport/" target="_blank" rel="noopener">Canal+ / beIN FR</a>
           <a href="https://www.ligue1plus.fr/" target="_blank" rel="noopener">Ligue 1+</a>
-          <a href="https://www.lequipe.fr/tv/" target="_blank" rel="noopener">L'Équipe / France TV</a>
           <a href="https://www.ardmediathek.de/live" target="_blank" rel="noopener">ARD / ZDF / Sky DE</a>
-          <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI / ORF / ServusTV</a>
+          <a href="https://www.movistarplus.es/" target="_blank" rel="noopener">Movistar / Teledeporte</a>
+          <a href="https://www.sporttv.pt/" target="_blank" rel="noopener">Sport TV / RTP PT</a>
+          <a href="https://sport.tvp.pl/" target="_blank" rel="noopener">TVP / Polsat / C+ PL</a>
           <a href="https://www.digisport.ro/live" target="_blank" rel="noopener">Digi / Prima Sport</a>
           <a href="https://www.tvarenasport.hr/" target="_blank" rel="noopener">Arena Sport (HR/RS/BA)</a>
           <a href="https://tring.al/" target="_blank" rel="noopener">Tring / SuperSport AL</a>
@@ -660,25 +679,26 @@
           <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank" rel="noopener">CBS Sports Golazo</a>
           <a href="https://www.beinsports.com/en-us/bein-sports-xtra" target="_blank" rel="noopener">beIN SPORTS XTRA</a>
           <a href="https://www.yahoosports.tv/" target="_blank" rel="noopener">Yahoo Sports Network</a>
-          <a href="https://www.telemundodeportes.com/" target="_blank" rel="noopener">Telemundo / Ahora</a>
+          <a href="https://www.youtube.com/@deportes" target="_blank" rel="noopener">Telemundo Deportes Ahora</a>
           <a href="https://www.tudn.com/" target="_blank" rel="noopener">TUDN USA</a>
-          <a href="https://www.foxsports.com/" target="_blank" rel="noopener">FOX / FS1 / CBS / NBC</a>
-          <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / ESPN2</a>
+          <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / ESPN2 / FS1</a>
           <a href="https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140" target="_blank" rel="noopener">Fandango USA</a>
           <a href="https://globoplay.globo.com/" target="_blank" rel="noopener">Globo / SBT / Band BR</a>
           <a href="https://cbcsport.az/canli/" target="_blank" rel="noopener">CBC Sport / İctimai</a>
+          <a href="https://www.ssportplus.com/" target="_blank" rel="noopener">S Sport / TRT Spor</a>
           <a href="https://www.icc-cricket.com/icc-tv/whats-on" target="_blank" rel="noopener">ICC.tv (Cricket)</a>
         </div>
         <div class="dir-box">
           <h3>▶️ YouTube & ⚡ DAZN</h3>
+          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">LVF YT</a>
+          <a href="https://www.youtube.com/@SkatingISU" target="_blank" rel="noopener">Skating ISU YT</a>
+          <a href="https://www.youtube.com/@issfchannel" target="_blank" rel="noopener">ISSF YT</a>
           <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener">CazéTV</a>
           <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV</a>
           <a href="https://www.youtube.com/@canalgoatbr" target="_blank" rel="noopener">Canal GOAT</a>
           <a href="https://www.youtube.com/@TNTSportsBR" target="_blank" rel="noopener">TNT Sports BR</a>
           <a href="https://www.youtube.com/@xsports.brasil" target="_blank" rel="noopener">Xsports</a>
           <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank" rel="noopener">SportyNet</a>
-          <a href="https://www.youtube.com/@espnbrasil" target="_blank" rel="noopener">ESPN Brasil</a>
-          <a href="https://www.youtube.com/@cnnesportes" target="_blank" rel="noopener">CNN Esportes</a>
           <a href="https://www.youtube.com/@LiveModeTV_PT" target="_blank" rel="noopener">LiveModeTV PT</a>
           <a href="https://www.youtube.com/@CayoTV" target="_blank" rel="noopener">CayoTV ES</a>
           <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener">Bundesliga YT</a>
@@ -691,10 +711,11 @@
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
   <script>
     const MAGAZINE_KEY = "Programmi & Magazine";
-    const STORAGE_KEY = "guidaTvSportFilters_v6";
+    const STORAGE_KEY = "guidaTvSportFilters_v7";
+    const FAVS_KEY = "guidaTvSportFavs_v1";
 
     const sportIcons = {
-      "Calcio": "⚽", "Pallavolo": "🏐", "Basket & NBA": "🏀", "College Basket (NCAA)": "🏀🎓",
+      "Calcio": "⚽", "Pallavolo": "🏐", "Basket & NBA": "🏀",
       "Formula 1": "🏎️", "MotoGP": "🏍️", "Tennis": "🎾", "Sci Alpino": "⛷️", "Snowboard": "🏂",
       "Biathlon & Fondo": "🎿", "Bob & Skeleton": "🛷", "Pattinaggio": "⛸️", "Hockey su ghiaccio": "🏒",
       "Pallamano": "🤾", "Pallanuoto": "🤽", "Rugby": "🏉", "UFC & MMA": "🥊",
@@ -707,7 +728,7 @@
     };
 
     const SPORT_DURATION_MINS = {
-      "Calcio": 125, "Basket & NBA": 155, "College Basket (NCAA)": 150,
+      "Calcio": 125, "Basket & NBA": 155,
       "Football Americano": 210, "College Football": 215, "Hockey su ghiaccio": 165,
       "Tennis": 200, "Formula 1": 150, "MotoGP": 110, "UFC & MMA": 210,
       "Cricket": 240, "Tiro a Segno": 100, "Bob & Skeleton": 90, "Baseball": 200, "Rugby": 120,
@@ -722,21 +743,21 @@
       "Italia": "🇮🇹", "Italia YouTube": "🇮🇹▶️", "Germania": "🇩🇪", "Germania YouTube": "🇩🇪▶️",
       "Francia": "🇫🇷", "Inghilterra": "🇬🇧", "Spagna": "🇪🇸", "Svizzera": "🇨🇭", "Austria": "🇦🇹",
       "Belgio": "🇧🇪", "Romania": "🇷🇴", "Portogallo": "🇵🇹", "Portogallo YouTube": "🇵🇹▶️",
-      "Spagna YouTube": "🇪🇸▶️", "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷",
+      "Spagna YouTube": "🇪🇸▶️", "Polonia": "🇵🇱", "Grecia": "🇬🇷", "Cipro": "🇨🇾", "Turchia": "🇹🇷",
       "Rep. Ceca": "🇨🇿", "Ungheria": "🇭🇺", "Serbia": "🇷🇸", "Croazia": "🇭🇷",
       "Bosnia": "🇧🇦", "Albania": "🇦🇱", "Europa": "🇪🇺",
       "Azerbaigian": "🇦🇿", "Armenia": "🇦🇲",
-      "USA": "🇺🇸", "Brasile": "🇧🇷", "Brasile YouTube": "🇧🇷▶️",
+      "USA": "🇺🇸", "Brasile": "🇧🇷", "Brasile YouTube": "🇧🇷▶️", "YouTube": "▶️",
       "Giappone ABEMA Free": "🇯🇵📺", "DAZN Free Italia": "🇮🇹⚡", "DAZN Free Belgio": "🇧🇪⚡",
       "DAZN Free Germania": "🇩🇪⚡", "DAZN Free Francia": "🇫🇷⚡", "DAZN Free Canada": "🇨🇦⚡",
       "DAZN Free Giappone": "🇯🇵⚡", "DAZN Free Spagna": "🇪🇸⚡", "DAZN Free Portogallo": "🇵🇹⚡", "DAZN Free": "⚡"
     };
 
     const ITALIA_COUNTRIES = ["Italia", "Italia YouTube", "DAZN Free Italia"];
-    const EU_COUNTRIES = ["Svizzera", "Germania", "Francia", "Inghilterra", "Spagna", "Austria", "Belgio", "Romania", "Portogallo", "Grecia", "Cipro", "Turchia", "Rep. Ceca", "Ungheria", "Serbia", "Croazia", "Bosnia", "Albania", "Europa"];
+    const EU_COUNTRIES = ["Svizzera", "Germania", "Francia", "Inghilterra", "Spagna", "Austria", "Belgio", "Romania", "Portogallo", "Polonia", "Grecia", "Cipro", "Turchia", "Rep. Ceca", "Ungheria", "Serbia", "Croazia", "Bosnia", "Albania", "Europa"];
     const WORLD_COUNTRIES = ["USA", "Brasile", "Azerbaigian", "Armenia"];
-    const YT_COUNTRIES = ["Brasile YouTube", "Portogallo YouTube", "Spagna YouTube", "Germania YouTube", "Italia YouTube"];
-    const DAZN_COUNTRIES = ["DAZN Free Italia", "DAZN Free Belgio", "DAZN Free Germania", "DAZN Free Francia", "DAZN Free Canada", "DAZN Free Spagna", "DAZN Free Portogallo", "DAZN Free Giappone", "Giappone ABEMA Free"];
+    const YT_COUNTRIES = ["Italia YouTube", "Spagna YouTube", "Germania YouTube", "Portogallo YouTube", "Brasile YouTube", "YouTube"];
+    const DAZN_COUNTRIES = ["DAZN Free Italia", "DAZN Free Belgio", "DAZN Free Germania", "DAZN Free Francia", "DAZN Free Spagna", "DAZN Free Portogallo", "DAZN Free Canada", "DAZN Free Giappone", "Giappone ABEMA Free"];
 
     const CYR_MAP = {
       "а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"e","ж":"zh","з":"z","и":"i","й":"y",
@@ -770,11 +791,15 @@
       "athletic bilbao":"athletic","athletic club":"athletic","bilbao":"athletic","villareal":"villarreal","villarreal":"villarreal","celta vigo":"celtavigo","celta de vigo":"celtavigo","selta":"celtavigo",
       "real jaen":"jaen","jaen":"jaen","atletico paso":"atleticopaso","atl paso":"atleticopaso",
       "betis siviglia":"realbetis","real betis":"realbetis","deportivo coruna":"deportivo","deportivo la coruna":"deportivo","deportivo":"deportivo",
+      "morabanc andorra":"andorra","bc andorra":"andorra","andorra":"andorra",
+      "basquet girona":"girona","fiatc girona":"girona","girona":"girona","leyma coruna":"coruna","coruna":"coruna",
       "inter":"inter","internazionale":"inter","inter milan":"inter","inter milano":"inter","internazionale milano":"inter",
-      "milan":"milan","ac milan":"milan","mailand":"milan","juventus":"juventus","yuventus":"juventus",
-      "genoa":"genoa","genua":"genoa","dzhenoa":"genoa","torino":"torino","turin":"torino","napoli":"napoli","neapel":"napoli",
-      "roma":"roma","rom":"roma","atalanta":"atalanta","bologna":"bologna","hellas verona":"verona","verona":"verona",
+      "milan":"milan","ac milan":"milan","mailand":"milan","juventus":"juventus","juventus torino":"juventus","yuventus":"juventus",
+      "genoa":"genoa","genua":"genoa","genoa 1893":"genoa","janov":"genoa","dzhenoa":"genoa",
+      "torino":"torino","ac torino":"torino","turin":"torino","napoli":"napoli","neapel":"napoli",
+      "roma":"roma","rom":"roma","atalanta":"atalanta","bologna":"bologna","hellas verona":"verona","verona":"verona","rana verona":"verona",
       "parma calcio 1913":"parma","parma calcio":"parma","parma":"parma","fiorentina":"fiorentina","florenz":"fiorentina",
+      "udinese":"udinese","udinese calcio":"udinese",
       "venezia":"venezia","umana reyer venezia":"venezia","reyer venezia":"venezia","venedig":"venezia","derthona":"derthona","tortona":"derthona","bertram derthona":"derthona",
       "psg":"psg","paris saint germain":"psg","paris sg":"psg","pszh":"psg",
       "manchester city":"mancity","man city":"mancity","manchester siti":"mancity",
@@ -804,33 +829,34 @@
       "zebre":"zebre","zebre parma":"zebre","benetton":"benetton","benetton treviso":"benetton","benetton rugby":"benetton","munster":"munster","munster rugby":"munster",
       "granda volley cuneo":"cuneo","honda olivero cuneo":"cuneo","cuneo":"cuneo","savino del bene scandicci":"scandicci","scandicci":"scandicci",
       "prosecco doc imoco conegliano":"conegliano","imoco conegliano":"conegliano","conegliano":"conegliano",
-      "numia vero volley milano":"milano","vero volley milano":"milano","allianz milano":"milano","igor gorgonzola novara":"novara","novara":"novara"
+      "numia vero volley milano":"milano","vero volley milano":"milano","allianz milano":"milano","olimpia milano":"milano",
+      "igor gorgonzola novara":"novara","novara":"novara",
+      "cucine lube civitanova":"civitanova","lube civitanova":"civitanova","lube":"civitanova","civitanova":"civitanova",
+      "itas trentino":"trento","trentino":"trento","trento":"trento",
+      "sir susa vim perugia":"perugia","sir susa scai perugia":"perugia","perugia":"perugia",
+      "valsa group modena":"modena","modena":"modena","gas sales bluenergy piacenza":"piacenza","gas sales piacenza":"piacenza","piacenza":"piacenza",
+      "eurotek uyba busto arsizio":"bustoarsizio","uyba busto arsizio":"bustoarsizio","busto arsizio":"bustoarsizio",
+      "reale mutua fenera chieri":"chieri","chieri":"chieri","megabox vallefoglia":"vallefoglia","vallefoglia":"vallefoglia"
     };
 
-    const GENERIC_COMP_RE = /^(?:match\s+sconosciuto|calcio|basket|basket\s*&\s*nba|basketball|basquetebol|basquete|pallavolo|volley|pallamano|pallanuoto|rugby|nuoto|atletica|tennis|golf|hockey|hockey\s+su\s+ghiaccio|cricket|tiro\s+a\s+segno|ufc\s*&\s*mma|baseball|ciclismo|pattinaggio|snooker\s*&\s*darts|sci\s+alpino|snowboard|biathlon\s*&\s*fondo|sport(?:\s+\w+)?|sports(?:\s+\w+)?|esporte(?:\s+\w+)?)$/i;
-
+    const GENERIC_COMP_RE = /^(?:match\s+sconosciuto|calcio|basket|basket\s*&\s*nba|basketball|basquetebol|basquete|pallavolo|volley|pallamano|pallanuoto|rugby|nuoto|atletica|tennis|golf|hockey|hockey\s+su\s+ghiaccio|cricket|tiro\s+a\s+segno|bob\s*&\s*skeleton|ufc\s*&\s*mma|baseball|ciclismo|pattinaggio|snooker\s*&\s*darts|sci\s+alpino|snowboard|biathlon\s*&\s*fondo|sport(?:\s+\w+)?|sports(?:\s+\w+)?|esporte(?:\s+\w+)?)$/i;
     const PREVIEW_CHANNELS_COUNT = 3;
 
     let allEvents = [];
     let selectedSport = "Tutti";
-    let selectedComp = "Tutti";
     let selectedCountry = "Tutti";
     let selectedTimeSlot = "tutti";
     let selectedTipo = "tutti";
+    let onlyFavorites = false;
     let selectedDay = "";
     let searchQuery = "";
     let showConcluded = false;
+    let lastRenderedDay = "";
+    let favKeys = new Set();
 
     function isGenericComp(comp, sport) {
       const c = String(comp || "").trim();
       return !c || c.toLowerCase() === String(sport || "").toLowerCase() || GENERIC_COMP_RE.test(c);
-    }
-
-    function getBaseComp(ev) {
-      const raw = String(ev.competizione || "").trim();
-      if (isGenericComp(raw, ev.sport)) return "";
-      const base = raw.split(" • ")[0].trim();
-      return isGenericComp(base, ev.sport) ? "" : base;
     }
 
     function formatDisplayComp(ev) {
@@ -845,7 +871,6 @@
       try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
         if (saved.sport) selectedSport = saved.sport;
-        if (saved.comp) selectedComp = saved.comp;
         if (saved.country) selectedCountry = saved.country;
         if (saved.timeSlot && ["tutti", "live", "mattina", "pomeriggio", "sera", "notte"].includes(saved.timeSlot)) {
           selectedTimeSlot = saved.timeSlot;
@@ -853,21 +878,33 @@
         }
         if (saved.tipo && ["tutti", "free", "pay"].includes(saved.tipo)) {
           selectedTipo = saved.tipo;
-          document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === selectedTipo));
+          document.querySelectorAll(".type-pill[data-type]").forEach(b => b.classList.toggle("active", b.dataset.type === selectedTipo));
         }
+        if (saved.onlyFavorites) onlyFavorites = true;
       } catch (_) {}
+      try {
+        favKeys = new Set(JSON.parse(localStorage.getItem(FAVS_KEY) || "[]"));
+      } catch (_) { favKeys = new Set(); }
     }
 
     function saveFilters() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          sport: selectedSport, comp: selectedComp, country: selectedCountry, timeSlot: selectedTimeSlot, tipo: selectedTipo
+          sport: selectedSport, country: selectedCountry, timeSlot: selectedTimeSlot, tipo: selectedTipo, onlyFavorites
         }));
       } catch (_) {}
     }
 
+    function saveFavs() {
+      try { localStorage.setItem(FAVS_KEY, JSON.stringify([...favKeys])); } catch (_) {}
+    }
+
     function escapeHtml(str) {
       return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function normSearch(str) {
+      return String(str || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     }
 
     function getRomeNow() {
@@ -903,8 +940,7 @@
     }
 
     function formatDayLabel(dateStr) {
-      const todayStr = getRomeNow().dateStr;
-      const yesterdayStr = getYesterdayStr(todayStr);
+      const todayStr = getRomeNow().dateStr, yesterdayStr = getYesterdayStr(todayStr);
       const [y, m, d] = dateStr.split("-").map(Number);
       const label = new Date(y, m - 1, d).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
       if (dateStr === todayStr) return `OGGI • ${label}`;
@@ -950,8 +986,8 @@
       let s = cyrillicToLatin(String(raw || "").replace(/\([^)]*\)/g, " ").toLowerCase())
         .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[&'’]/g, " ")
         .replace(/,\s*flutlicht.*$/g, " ")
-        .replace(/\b(?:turul\s*\d+|handbal|baschet|volei|fotbal|ao\s+vivo|direto|reyer|bertram|umana)\b/g, " ")
-        .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|1|rb)\b/g, " ")
+        .replace(/\b(?:turul\s*\d+|handbal|baschet|volei|fotbal|calcio|basquet|baloncesto|ao\s+vivo|direto|reyer|bertram|umana|cucine|lube|itas|sir\s+susa|valsa\s+group|gas\s+sales|bluenergy|allianz|numia|vero\s+volley|prosecco\s+doc|imoco|savino\s+del\s+bene|honda\s+olivero|igor\s+gorgonzola|eurotek|uyba|ilerna|morabanc|fiatc|hiopos|leyma|casademont)\b/g, " ")
+        .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|bc|1|rb)\b/g, " ")
         .replace(/\b(?:04|05|07|96|98|18\d{2}|19\d{2})\b/g, " ")
         .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
       if (TEAM_ALIASES[s]) s = TEAM_ALIASES[s];
@@ -995,27 +1031,33 @@
     }
 
     function getEventSignature(ev) {
-      if (ev.sport === "Sci Alpino" || ev.sport === "Snowboard") {
-        const raw = `${ev.competizione || ""} ${ev.evento || ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      if (ev.sport === "Sci Alpino" || ev.sport === "Snowboard" || ev.sport === "Bob & Skeleton") {
+        const raw = normSearch(`${ev.competizione || ""} ${ev.evento || ""}`);
         let disc = "race";
         if (/big\s*air/.test(raw)) disc = "bigair";
         else if (/slopestyle/.test(raw)) disc = "slopestyle";
         else if (/half[-\s]*pipe/.test(raw)) disc = "halfpipe";
         else if (/snowboard\s*cross|boardercross|sbx/.test(raw)) disc = "sbx";
+        else if (/gigante\s+parallelo|pgs/.test(raw)) disc = "pgs";
         else if (/riesenslalom|slalom\s+geant|slalom\s+gigante|gigante/.test(raw)) disc = "gigante";
         else if (/super[-\s]*g/.test(raw)) disc = "superg";
         else if (/discesa|abfahrt|descente|downhill/.test(raw)) disc = "discesa";
         else if (/slalom/.test(raw)) disc = "slalom";
+        else if (/skeleton/.test(raw)) disc = "skeleton";
+        else if (/slittino|luge/.test(raw)) disc = "luge";
+        else if (/monobob/.test(raw)) disc = "monobob";
+        else if (/bob\s*a\s*4/.test(raw)) disc = "bob4";
+        else if (/bob\s*a\s*2/.test(raw)) disc = "bob2";
         const gen = /uomini.*donne|donne.*uomini/.test(raw) ? "" : (/donne|femminil|frauen|damen|dames|femmes|women/.test(raw) ? "F" : (/uomini|maschil|manner|herren|messieurs|hommes|men/.test(raw) ? "M" : ""));
         const run = /1[aª]?\s*manche|1\.?\s*lauf|1ere\s*manche/.test(raw) ? "1" : (/2[aª]?\s*manche|2\.?\s*lauf|2eme\s*manche/.test(raw) ? "2" : "");
         return { isMatch: false, full: `winter_${disc}_${gen}_${run}` };
       }
       if (ev.sport === "Nuoto") {
-        const raw = `${ev.competizione || ""} ${ev.evento || ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        const raw = normSearch(`${ev.competizione || ""} ${ev.evento || ""}`);
         if (/mondial|vasca corta|25m/.test(raw)) return { isMatch: false, full: `swim_mondiali_${/mattut/.test(raw) ? "M" : "S"}` };
       }
       if (ev.sport === "MotoGP" || ev.sport === "Formula 1") {
-        const raw = `${ev.competizione || ""} ${ev.evento || ""}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        const raw = normSearch(`${ev.competizione || ""} ${ev.evento || ""}`);
         if (/moto3.*moto2|moto2.*motogp|all\s*classes/.test(raw)) return { isMatch: false, full: normalizeTeam(ev.evento) };
         let cls = /formula\s*e/.test(raw) ? "fe" : (ev.sport === "Formula 1" ? "f1" : "motogp");
         if (/moto\s*3/.test(raw)) cls = "moto3";
@@ -1029,7 +1071,6 @@
         else if (/libere|practice|fp[1234]/.test(raw)) sess = "libere";
         return { isMotor: true, cls, sess };
       }
-
       const rawEv = String(ev.evento || "").trim();
       if (rawEv.includes(" / ")) {
         const segs = rawEv.split(/\s+\/\s+/).map(extractPairFromClean);
@@ -1037,6 +1078,12 @@
         return { isMatch: false, full: normalizeTeam(rawEv) };
       }
       return extractPairFromClean(rawEv);
+    }
+
+    function getFavKey(ev) {
+      if (ev.sig && ev.sig.isMatch) return `m:${ev.sig.teams.join("|")}`;
+      if (ev.sig && ev.sig.isMotor) return `mot:${ev.sig.cls}`;
+      return `e:${ev.sport}|${normalizeTeam(ev.evento)}`;
     }
 
     function oneSideFuzzy(x, y) {
@@ -1069,12 +1116,37 @@
       return m ? `Tra ${h}h ${m}m` : `Tra ${h}h`;
     }
 
+    function downloadIcs(ev) {
+      const [y, m, d] = ev.data.split("-").map(Number), [hh, mm] = ev.ora.split(":").map(Number);
+      const dur = SPORT_DURATION_MINS[ev.sport] || 120;
+      const startDt = new Date(Date.UTC(y, m - 1, d, hh, mm)), endDt = new Date(startDt.getTime() + dur * 60000);
+      const fmt = dt => `${dt.getUTCFullYear()}${String(dt.getUTCMonth() + 1).padStart(2, "0")}${String(dt.getUTCDate()).padStart(2, "0")}T${String(dt.getUTCHours()).padStart(2, "0")}${String(dt.getUTCMinutes()).padStart(2, "0")}00`;
+      const escIcs = s => String(s || "").replace(/[\\,;]/g, ch => "\\" + ch).replace(/\n/g, "\\n");
+      const chList = ev.channels.slice(0, 8).map(c => `${c.canale} (${c.paese})`).join("\\n");
+      const ics = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GuidaTVSport//IT", "BEGIN:VEVENT",
+        `UID:${ev.data}-${ev.ora}-${normalizeTeam(ev.evento).slice(0, 18)}@guidatvsport`,
+        `DTSTAMP:${fmt(new Date())}Z`,
+        `DTSTART;TZID=Europe/Rome:${fmt(startDt)}`,
+        `DTEND;TZID=Europe/Rome:${fmt(endDt)}`,
+        `SUMMARY:${escIcs(formatDisplayTitle(ev))} (${escIcs(ev.sport)})`,
+        `DESCRIPTION:${escIcs(ev.competizione ? ev.competizione + "\\n" : "")}Canali:\\n${chList}`,
+        "END:VEVENT", "END:VCALENDAR"
+      ].join("\r\n");
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${ev.data}-${normalizeTeam(ev.evento).slice(0, 24) || "evento"}.ics`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    }
+
     function groupEvents(events) {
       const sorted = [...events].sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora) || channelPriority(a) - channelPriority(b));
       const byDate = {}, allGroups = [];
       sorted.forEach(ev => {
         const date = ev.data || "", mins = timeToMinutes(ev.ora), sig = getEventSignature(ev), prio = channelPriority(ev);
-        const maxDiff = ["MotoGP", "Formula 1", "Sci Alpino", "Snowboard", "Nuoto"].includes(ev.sport) ? 75 : 45;
+        const maxDiff = ["MotoGP", "Formula 1", "Sci Alpino", "Snowboard", "Bob & Skeleton", "Nuoto"].includes(ev.sport) ? 75 : 45;
         if (!byDate[date]) byDate[date] = [];
         let target = byDate[date].find(g => g.sport === ev.sport && Math.abs(g.mins - mins) <= maxDiff && sameSignature(g.sig, sig));
         const chObj = { canale: ev.canale, paese: ev.paese, link: ev.link, ora: ev.ora, tipo: ev.tipo || "free", prio };
@@ -1094,7 +1166,10 @@
           if (!target.channels.some(c => c.canale === chObj.canale && c.paese === chObj.paese)) target.channels.push(chObj);
         }
       });
-      allGroups.forEach(g => g.channels.sort((a, b) => a.prio - b.prio || (a.canale || "").localeCompare(b.canale || "")));
+      allGroups.forEach(g => {
+        g.channels.sort((a, b) => a.prio - b.prio || (a.canale || "").localeCompare(b.canale || ""));
+        g.favKey = getFavKey(g);
+      });
       return allGroups.sort((a, b) => (a.data + a.ora).localeCompare(b.data + b.ora));
     }
 
@@ -1102,9 +1177,6 @@
       const p = ev.paese || "";
       if (sel === "Tutti") return true;
       if (sel === "ALL_ITALIA") return ITALIA_COUNTRIES.includes(p);
-      if (sel === "ALL_EU") return EU_COUNTRIES.includes(p);
-      if (sel === "ALL_YT") return YT_COUNTRIES.includes(p);
-      if (sel === "ALL_DAZN") return p.startsWith("DAZN Free");
       return p === sel;
     }
 
@@ -1122,9 +1194,9 @@
       return true;
     }
 
-    function matchesSearch(ev, q) {
-      if (!q) return true;
-      return [ev.evento, ev.competizione, ev.canale, ev.sport, ev.paese].some(v => (v || "").toLowerCase().includes(q));
+    function matchesSearch(ev, qNorm) {
+      if (!qNorm) return true;
+      return [ev.evento, ev.competizione, ev.canale, ev.sport, ev.paese].some(v => normSearch(v).includes(qNorm));
     }
 
     function sportDisplayName(s) {
@@ -1140,13 +1212,13 @@
 
     function resetAllFilters() {
       selectedSport = "Tutti";
-      selectedComp = "Tutti";
       selectedCountry = "Tutti";
       selectedTimeSlot = "tutti";
       selectedTipo = "tutti";
+      onlyFavorites = false;
       showConcluded = false;
       document.getElementById("timeSlotSelect").value = "tutti";
-      document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
+      document.querySelectorAll(".type-pill[data-type]").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
       document.getElementById("searchInput").value = "";
       searchQuery = "";
       document.getElementById("searchClear").classList.remove("visible");
@@ -1156,30 +1228,34 @@
     }
 
     function computeDayAndTypeCounts() {
-      const q = searchQuery.trim().toLowerCase();
+      const qNorm = normSearch(searchQuery.trim());
       const { dateStr: todayStr, mins: nowMins } = getRomeNow();
       const baseFiltered = allEvents.filter(ev =>
         (selectedSport === "Tutti" || ev.sport === selectedSport) &&
-        (selectedComp === "Tutti" || getBaseComp(ev) === selectedComp) &&
         matchesCountry(ev, selectedCountry) &&
-        matchesSearch(ev, q)
+        matchesSearch(ev, qNorm)
       );
 
-      const dayCounts = {};
-      groupEvents(baseFiltered.filter(ev => matchesTipo(ev, selectedTipo))).forEach(ev => {
+      const applyLiveAndFav = evList => evList.filter(ev => {
         const durMins = SPORT_DURATION_MINS[ev.sport] || 130;
         ev.isLive = ev.data === todayStr && ev.mins <= nowMins && (nowMins - ev.mins) <= durMins;
-        if (matchesTimeSlot(ev, selectedTimeSlot)) dayCounts[ev.data] = (dayCounts[ev.data] || 0) + 1;
+        if (onlyFavorites && !favKeys.has(ev.favKey)) return false;
+        return matchesTimeSlot(ev, selectedTimeSlot);
+      });
+
+      const dayCounts = {};
+      applyLiveAndFav(groupEvents(baseFiltered.filter(ev => matchesTipo(ev, selectedTipo)))).forEach(ev => {
+        dayCounts[ev.data] = (dayCounts[ev.data] || 0) + 1;
       });
 
       const currentDayEvs = baseFiltered.filter(ev => ev.data === selectedDay);
-      const countType = t => groupEvents(currentDayEvs.filter(ev => matchesTipo(ev, t))).filter(ev => {
+      const countType = t => applyLiveAndFav(groupEvents(currentDayEvs.filter(ev => matchesTipo(ev, t)))).length;
+      const liveNowTotal = groupEvents(baseFiltered.filter(ev => ev.data === todayStr && matchesTipo(ev, selectedTipo))).filter(ev => {
         const durMins = SPORT_DURATION_MINS[ev.sport] || 130;
-        ev.isLive = ev.data === todayStr && ev.mins <= nowMins && (nowMins - ev.mins) <= durMins;
-        return matchesTimeSlot(ev, selectedTimeSlot);
+        return ev.mins <= nowMins && (nowMins - ev.mins) <= durMins && (!onlyFavorites || favKeys.has(ev.favKey));
       }).length;
 
-      return { dayCounts, typeCounts: { tutti: countType("tutti"), free: countType("free"), pay: countType("pay") } };
+      return { dayCounts, liveNowTotal, typeCounts: { tutti: countType("tutti"), free: countType("free"), pay: countType("pay") } };
     }
 
     function renderControls() {
@@ -1194,65 +1270,33 @@
       sportSelect.innerHTML = `<option value="Tutti">🏆 Tutti gli sport</option>`;
       uniqueSports.forEach(s => {
         const opt = document.createElement("option");
-        opt.value = s;
-        opt.textContent = sportDisplayName(s);
+        opt.value = s; opt.textContent = sportDisplayName(s);
         sportSelect.appendChild(opt);
       });
       sportSelect.value = selectedSport;
 
-      const compSelect = document.getElementById("compSelect");
-      const sportEvents = selectedSport === "Tutti" ? allEvents : allEvents.filter(e => e.sport === selectedSport);
-      const compCounts = {};
-      groupEvents(sportEvents).forEach(g => {
-        const cName = getBaseComp(g);
-        if (cName) compCounts[cName] = (compCounts[cName] || 0) + 1;
-      });
-      const uniqueComps = Object.keys(compCounts).sort((a, b) => (compCounts[b] - compCounts[a]) || a.localeCompare(b));
-      if (selectedComp !== "Tutti" && !uniqueComps.includes(selectedComp)) selectedComp = "Tutti";
-
-      compSelect.innerHTML = `<option value="Tutti">🏅 Tutte le competizioni (${uniqueComps.length})</option>`;
-      uniqueComps.forEach(c => {
-        const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = `${c} (${compCounts[c]})`;
-        compSelect.appendChild(opt);
-      });
-      compSelect.value = selectedComp;
-
       const countrySelect = document.getElementById("countrySelect");
-      const compEvents = selectedComp === "Tutti" ? sportEvents : sportEvents.filter(e => getBaseComp(e) === selectedComp);
-      const uniqueCountries = [...new Set(compEvents.map(e => e.paese))];
+      const sportEvents = selectedSport === "Tutti" ? allEvents : allEvents.filter(e => e.sport === selectedSport);
+      const uniqueCountries = [...new Set(sportEvents.map(e => e.paese))];
       const itPresent = uniqueCountries.filter(c => ITALIA_COUNTRIES.includes(c));
-      const euPresent = uniqueCountries.filter(c => EU_COUNTRIES.includes(c));
-      const ytPresent = uniqueCountries.filter(c => YT_COUNTRIES.includes(c));
-      const daznPresent = uniqueCountries.filter(c => c.startsWith("DAZN Free"));
-
-      const validMacros = ["Tutti"];
-      if (itPresent.length > 1) validMacros.push("ALL_ITALIA");
-      if (euPresent.length > 1) validMacros.push("ALL_EU");
-      if (ytPresent.length > 1) validMacros.push("ALL_YT");
-      if (daznPresent.length > 1) validMacros.push("ALL_DAZN");
-
-      if (!validMacros.includes(selectedCountry) && !uniqueCountries.includes(selectedCountry)) selectedCountry = "Tutti";
+      if (selectedCountry !== "Tutti" && !(selectedCountry === "ALL_ITALIA" && itPresent.length > 1) && !uniqueCountries.includes(selectedCountry)) {
+        selectedCountry = "Tutti";
+      }
 
       countrySelect.innerHTML = "";
       const addOpt = (parent, val, txt) => {
         const opt = document.createElement("option");
-        opt.value = val;
-        opt.textContent = txt;
+        opt.value = val; opt.textContent = txt;
         parent.appendChild(opt);
       };
 
       addOpt(countrySelect, "Tutti", "🌍 Tutte le nazioni e piattaforme");
-      if (validMacros.includes("ALL_ITALIA")) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
-      if (validMacros.includes("ALL_EU")) addOpt(countrySelect, "ALL_EU", "🇪🇺 Tutte le TV Europee");
-      if (validMacros.includes("ALL_YT")) addOpt(countrySelect, "ALL_YT", "▶️ Tutti i canali YouTube");
-      if (validMacros.includes("ALL_DAZN")) addOpt(countrySelect, "ALL_DAZN", "⚡ Tutti i DAZN Free");
+      if (itPresent.length > 1) addOpt(countrySelect, "ALL_ITALIA", "🇮🇹 Tutto Italia (TV + Play + YT + DAZN)");
 
       const sections = [
         ["🇮🇹 Italia", ["Italia"]],
         ["🇪🇺 TV Europee", EU_COUNTRIES],
-        ["🌍 Mondo (USA / BR / Asia)", WORLD_COUNTRIES],
+        ["🌍 Mondo", WORLD_COUNTRIES],
         ["▶️ Canali YouTube", YT_COUNTRIES],
         ["⚡ DAZN Free & ABEMA", DAZN_COUNTRIES]
       ];
@@ -1275,16 +1319,22 @@
       }
       countrySelect.value = selectedCountry;
 
-      const todayStr = getRomeNow().dateStr;
-      const yesterdayStr = getYesterdayStr(todayStr);
-      const hasYesterday = allEvents.some(e => e.data === yesterdayStr);
-      const daysList = getDaysList(todayStr, hasYesterday);
+      const todayStr = getRomeNow().dateStr, yesterdayStr = getYesterdayStr(todayStr);
+      const daysList = getDaysList(todayStr, allEvents.some(e => e.data === yesterdayStr));
       if (!daysList.some(d => d.dateStr === selectedDay)) selectedDay = todayStr;
 
-      const { dayCounts, typeCounts } = computeDayAndTypeCounts();
+      const { dayCounts, liveNowTotal, typeCounts } = computeDayAndTypeCounts();
       document.querySelector('[data-type="tutti"]').textContent = `🌍 Tutti (${typeCounts.tutti})`;
       document.querySelector('[data-type="free"]').textContent = `🆓 Solo Free (${typeCounts.free})`;
       document.querySelector('[data-type="pay"]').textContent = `💎 Solo Pay TV (${typeCounts.pay})`;
+
+      const liveBtn = document.getElementById("liveNowBtn");
+      liveBtn.textContent = `🔴 In onda ora (${liveNowTotal})`;
+      liveBtn.classList.toggle("active-live", selectedTimeSlot === "live");
+
+      const favBtn = document.getElementById("favOnlyBtn");
+      favBtn.textContent = `⭐ Preferiti${favKeys.size ? ` (${favKeys.size})` : ""}`;
+      favBtn.classList.toggle("active-fav", onlyFavorites);
 
       const dayContainer = document.getElementById("dayFilters");
       dayContainer.innerHTML = "";
@@ -1292,15 +1342,11 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = `day-pill ${d.isYesterday ? "yesterday" : ""} ${selectedDay === d.dateStr ? "active" : ""}`;
-        const cnt = dayCounts[d.dateStr] || 0;
-        btn.innerHTML = `<span class="d-top">${escapeHtml(d.topLabel)}</span><span class="d-sub">${escapeHtml(d.subLabel)}</span><span class="d-cnt">${cnt}</span>`;
+        btn.innerHTML = `<span class="d-top">${escapeHtml(d.topLabel)}</span><span class="d-sub">${escapeHtml(d.subLabel)}</span><span class="d-cnt">${dayCounts[d.dateStr] || 0}</span>`;
         btn.onclick = () => {
-          selectedDay = d.dateStr;
-          showConcluded = false;
+          selectedDay = d.dateStr; showConcluded = false;
           if (selectedDay !== todayStr && selectedTimeSlot === "live") {
-            selectedTimeSlot = "tutti";
-            document.getElementById("timeSlotSelect").value = "tutti";
-            saveFilters();
+            selectedTimeSlot = "tutti"; document.getElementById("timeSlotSelect").value = "tutti"; saveFilters();
           }
           if (searchQuery.trim().length >= 2) clearSearch();
           else updateUI();
@@ -1314,19 +1360,16 @@
       const isPay = (ch.tipo || "free") === "pay";
       const flag = countryFlags[ch.paese] || "📺";
       const timeNote = ch.ora && ch.ora !== mainOra ? ` <span class="channel-time">• ${escapeHtml(ch.ora)}</span>` : "";
-      const badgeCls = isPay ? "pay" : "free";
-      const badgeTxt = isPay ? "PAY ↗" : "FREE ↗";
       return `
         <a class="channel-row ${isDazn ? "dazn" : ""}" href="${escapeHtml(ch.link || "#")}" target="_blank" rel="noopener">
           <span class="channel-name">${flag} ${escapeHtml(ch.canale)}${timeNote}</span>
-          <span class="ch-badge ${badgeCls}">${badgeTxt}</span>
+          <span class="ch-badge ${isPay ? "pay" : "free"}">${isPay ? "PAY ↗" : "FREE ↗"}</span>
         </a>
       `;
     }
 
     function renderPaneHtml(channels, mainOra) {
-      const preview = channels.slice(0, PREVIEW_CHANNELS_COUNT);
-      const extra = channels.slice(PREVIEW_CHANNELS_COUNT);
+      const preview = channels.slice(0, PREVIEW_CHANNELS_COUNT), extra = channels.slice(PREVIEW_CHANNELS_COUNT);
       const moreText = extra.length === 1 ? "+ 1 altro canale ▾" : `+ ${extra.length} altri canali ▾`;
       return `
         ${preview.map(ch => buildChannelRowHtml(ch, mainOra)).join("")}
@@ -1343,10 +1386,8 @@
         });
       });
       if (hasBoth) {
-        const btnFree = rootEl.querySelector('[data-tab="free"]');
-        const btnPay = rootEl.querySelector('[data-tab="pay"]');
-        const paneFree = rootEl.querySelector('[data-pane="free"]');
-        const panePay = rootEl.querySelector('[data-pane="pay"]');
+        const btnFree = rootEl.querySelector('[data-tab="free"]'), btnPay = rootEl.querySelector('[data-tab="pay"]');
+        const paneFree = rootEl.querySelector('[data-pane="free"]'), panePay = rootEl.querySelector('[data-pane="pay"]');
         btnFree.addEventListener("click", () => {
           btnFree.classList.add("active-free"); btnPay.classList.remove("active-pay");
           paneFree.classList.remove("hidden"); panePay.classList.add("hidden");
@@ -1359,17 +1400,18 @@
     }
 
     function createCardElement(ev, isConcluded) {
-      const isMag = ev.sport === MAGAZINE_KEY;
+      const isMag = ev.sport === MAGAZINE_KEY, isFav = favKeys.has(ev.favKey);
       const card = document.createElement("div");
       card.className = `card ${isMag ? "magazine" : ""} ${!isConcluded && ev.isLive ? "live-card" : ""} ${isConcluded ? "concluded" : ""}`;
+      if (!isConcluded) {
+        card.dataset.evDate = ev.data;
+        card.dataset.evMins = String(ev.mins);
+        card.dataset.evDur = String(SPORT_DURATION_MINS[ev.sport] || 130);
+      }
 
-      const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅");
-      const sportTag = isMag ? "Programma" : ev.sport;
-
-      const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay");
-      const payChans = ev.channels.filter(c => c.tipo === "pay");
-      const hasBoth = freeChans.length > 0 && payChans.length > 0;
-      const defaultTab = freeChans.length > 0 ? "free" : "pay";
+      const icon = isMag ? "📺" : (sportIcons[ev.sport] || "🏅"), sportTag = isMag ? "Programma" : ev.sport;
+      const freeChans = ev.channels.filter(c => (c.tipo || "free") !== "pay"), payChans = ev.channels.filter(c => c.tipo === "pay");
+      const hasBoth = freeChans.length > 0 && payChans.length > 0, defaultTab = freeChans.length > 0 ? "free" : "pay";
 
       let statusBadgeHtml = "", progressHtml = "";
       if (!isConcluded && ev.isLive) {
@@ -1381,6 +1423,7 @@
       }
 
       const compHtml = ev.competizione ? `<div class="comp-name">${escapeHtml(ev.competizione)}</div>` : "";
+      const calBtnHtml = !isConcluded ? `<button type="button" class="mini-icon-btn cal-btn" title="Aggiungi al calendario">📅</button>` : "";
 
       card.innerHTML = `
         <div>
@@ -1389,7 +1432,11 @@
               <span class="time-badge">${escapeHtml(ev.ora)}</span>
               ${statusBadgeHtml}
             </div>
-            <span class="sport-tag">${icon} ${escapeHtml(sportTag)}</span>
+            <div class="card-right-top">
+              <button type="button" class="mini-icon-btn fav-btn ${isFav ? "fav-on" : ""}" title="${isFav ? "Rimuovi dai preferiti" : "Aggiungi ai preferiti"}">${isFav ? "★" : "☆"}</button>
+              ${calBtnHtml}
+              <span class="sport-tag">${icon} ${escapeHtml(sportTag)}</span>
+            </div>
           </div>
           ${progressHtml}
           ${compHtml}
@@ -1407,6 +1454,22 @@
         </div>
       `;
 
+      const favBtn = card.querySelector(".fav-btn");
+      favBtn.addEventListener("click", () => {
+        if (favKeys.has(ev.favKey)) favKeys.delete(ev.favKey);
+        else favKeys.add(ev.favKey);
+        saveFavs();
+        if (onlyFavorites) updateUI();
+        else {
+          const on = favKeys.has(ev.favKey);
+          favBtn.classList.toggle("fav-on", on);
+          favBtn.textContent = on ? "★" : "☆";
+          document.getElementById("favOnlyBtn").textContent = `⭐ Preferiti${favKeys.size ? ` (${favKeys.size})` : ""}`;
+        }
+      });
+      const calBtn = card.querySelector(".cal-btn");
+      if (calBtn) calBtn.addEventListener("click", () => downloadIcs(ev));
+
       bindChannelInteractions(card, hasBoth);
       return card;
     }
@@ -1418,23 +1481,21 @@
       return wrap;
     }
 
-    function renderEmptyWithHints(container, q, todayStr, isGlobalSearch) {
+    function renderEmptyWithHints(container, q, qNorm, todayStr, isGlobalSearch) {
       const box = document.createElement("div");
       box.className = "empty-msg";
-      if (isGlobalSearch) {
-        box.innerHTML = `😕 Nessun evento trovato per "<strong>${escapeHtml(q)}</strong>".`;
-      } else {
-        const compNote = selectedComp !== "Tutti" ? ` (${escapeHtml(selectedComp)})` : "";
-        box.innerHTML = `😕 Nessun evento di <strong>${escapeHtml(sportLabels[selectedSport] || (selectedSport === "Tutti" ? "tutti gli sport" : selectedSport))}</strong>${compNote} per <strong>${escapeHtml(formatShortDay(selectedDay, todayStr))}</strong> con questi filtri.`;
-      }
+      if (isGlobalSearch) box.innerHTML = `😕 Nessun evento trovato per "<strong>${escapeHtml(q)}</strong>".`;
+      else if (onlyFavorites) box.innerHTML = `⭐ Nessun evento tra i tuoi <strong>preferiti</strong> per <strong>${escapeHtml(formatShortDay(selectedDay, todayStr))}</strong> (clicca ☆ su una card per aggiungerla).`;
+      else box.innerHTML = `😕 Nessun evento di <strong>${escapeHtml(sportLabels[selectedSport] || (selectedSport === "Tutti" ? "tutti gli sport" : selectedSport))}</strong> per <strong>${escapeHtml(formatShortDay(selectedDay, todayStr))}</strong> con questi filtri.`;
+
       const hints = document.createElement("div");
       hints.className = "hint-jumps";
       const daysAllowed = getDaysList(todayStr, true).map(d => d.dateStr);
-      if (selectedComp !== "Tutti") {
-        const btnComp = document.createElement("button");
-        btnComp.type = "button"; btnComp.className = "hint-btn"; btnComp.textContent = "Tutte le competizioni";
-        btnComp.onclick = () => { selectedComp = "Tutti"; saveFilters(); updateUI(); };
-        hints.appendChild(btnComp);
+      if (onlyFavorites) {
+        const bFav = document.createElement("button");
+        bFav.type = "button"; bFav.className = "hint-btn"; bFav.textContent = "Mostra tutti gli eventi";
+        bFav.onclick = () => { onlyFavorites = false; saveFilters(); updateUI(); };
+        hints.appendChild(bFav);
       }
       if (selectedTimeSlot !== "tutti") {
         const btnSlot = document.createElement("button");
@@ -1442,8 +1503,8 @@
         btnSlot.onclick = () => { selectedTimeSlot = "tutti"; document.getElementById("timeSlotSelect").value = "tutti"; saveFilters(); updateUI(); };
         hints.appendChild(btnSlot);
       }
-      if (!isGlobalSearch) {
-        const nextDayEv = allEvents.find(ev => (selectedSport === "Tutti" || ev.sport === selectedSport) && (selectedComp === "Tutti" || getBaseComp(ev) === selectedComp) && ev.data !== selectedDay && daysAllowed.includes(ev.data) && matchesCountry(ev, selectedCountry) && matchesTipo(ev, selectedTipo) && matchesSearch(ev, q));
+      if (!isGlobalSearch && !onlyFavorites) {
+        const nextDayEv = allEvents.find(ev => (selectedSport === "Tutti" || ev.sport === selectedSport) && ev.data !== selectedDay && daysAllowed.includes(ev.data) && matchesCountry(ev, selectedCountry) && matchesTipo(ev, selectedTipo) && matchesSearch(ev, qNorm));
         if (nextDayEv) {
           const btn = document.createElement("button");
           btn.type = "button"; btn.className = "hint-btn"; btn.textContent = `Vedi ${formatShortDay(nextDayEv.data, todayStr)}`;
@@ -1456,18 +1517,18 @@
         btnT.type = "button"; btnT.className = "hint-btn"; btnT.textContent = "Mostra Free & Pay insieme";
         btnT.onclick = () => {
           selectedTipo = "tutti";
-          document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
+          document.querySelectorAll(".type-pill[data-type]").forEach(b => b.classList.toggle("active", b.dataset.type === "tutti"));
           saveFilters(); updateUI();
         };
         hints.appendChild(btnT);
       }
-      if (selectedSport !== "Tutti" && q.length >= 2) {
+      if (selectedSport !== "Tutti" && qNorm.length >= 2) {
         const other = {};
-        allEvents.forEach(ev => { if (ev.sport !== selectedSport && matchesSearch(ev, q) && daysAllowed.includes(ev.data)) other[ev.sport] = (other[ev.sport] || 0) + 1; });
+        allEvents.forEach(ev => { if (ev.sport !== selectedSport && matchesSearch(ev, qNorm) && daysAllowed.includes(ev.data)) other[ev.sport] = (other[ev.sport] || 0) + 1; });
         Object.keys(other).forEach(sp => {
           const btn = document.createElement("button");
           btn.type = "button"; btn.className = "hint-btn"; btn.textContent = `Cerca in ${sportDisplayName(sp)} (${other[sp]})`;
-          btn.onclick = () => { selectedSport = sp; selectedComp = "Tutti"; selectedCountry = "Tutti"; showConcluded = false; saveFilters(); updateUI(); };
+          btn.onclick = () => { selectedSport = sp; selectedCountry = "Tutti"; showConcluded = false; saveFilters(); updateUI(); };
           hints.appendChild(btn);
         });
       }
@@ -1477,24 +1538,24 @@
 
     function renderEvents() {
       const container = document.getElementById("eventsContainer");
-      const qRaw = searchQuery.trim(), q = qRaw.toLowerCase(), isGlobalSearch = q.length >= 2;
+      const qRaw = searchQuery.trim(), qNorm = normSearch(qRaw), isGlobalSearch = qRaw.length >= 2;
       const { dateStr: todayStr, mins: nowMins } = getRomeNow(), yesterdayStr = getYesterdayStr(todayStr);
+      lastRenderedDay = todayStr;
       const daysAllowed = getDaysList(todayStr, allEvents.some(e => e.data === yesterdayStr)).map(d => d.dateStr);
 
       document.getElementById("dayFilters").classList.toggle("dimmed", isGlobalSearch);
-      const hasCustomFilters = selectedSport !== "Tutti" || selectedComp !== "Tutti" || selectedCountry !== "Tutti" || selectedTimeSlot !== "tutti" || selectedTipo !== "tutti" || q.length > 0;
+      const hasCustomFilters = selectedSport !== "Tutti" || selectedCountry !== "Tutti" || selectedTimeSlot !== "tutti" || selectedTipo !== "tutti" || onlyFavorites || qRaw.length > 0;
       document.getElementById("resetFiltersBtn").classList.toggle("visible", hasCustomFilters);
 
       const filtered = allEvents.filter(ev =>
         (selectedSport === "Tutti" || ev.sport === selectedSport) &&
-        (selectedComp === "Tutti" || getBaseComp(ev) === selectedComp) &&
         (isGlobalSearch ? daysAllowed.includes(ev.data) : ev.data === selectedDay) &&
         matchesCountry(ev, selectedCountry) &&
         matchesTipo(ev, selectedTipo) &&
-        matchesSearch(ev, q)
+        matchesSearch(ev, qNorm)
       );
 
-      const grouped = groupEvents(filtered);
+      const grouped = groupEvents(filtered).filter(ev => !onlyFavorites || favKeys.has(ev.favKey));
       grouped.forEach(ev => {
         const durMins = SPORT_DURATION_MINS[ev.sport] || 130, diff = nowMins - ev.mins;
         ev.isLive = ev.data === todayStr && diff >= 0 && diff <= durMins;
@@ -1511,7 +1572,7 @@
         else activeEvents.push(ev);
       });
 
-      const titleScope = selectedComp !== "Tutti" ? `${sportDisplayName(selectedSport)} • ${selectedComp}` : sportDisplayName(selectedSport);
+      const titleScope = sportDisplayName(selectedSport) + (onlyFavorites ? " • ⭐ Preferiti" : "");
       if (isGlobalSearch) {
         document.getElementById("resultsCount").textContent = concludedEvents.length > 0
           ? `Settimana • "${qRaw}": ${activeEvents.length} attivi • ${concludedEvents.length} conclusi`
@@ -1532,7 +1593,7 @@
       }
 
       if (activeEvents.length === 0 && concludedEvents.length === 0) {
-        renderEmptyWithHints(container, q, todayStr, isGlobalSearch);
+        renderEmptyWithHints(container, qRaw, qNorm, todayStr, isGlobalSearch);
         return;
       }
 
@@ -1576,17 +1637,56 @@
       });
     }
 
+    function refreshLiveBadgesOnly() {
+      if (!allEvents.length) return;
+      const { dateStr: todayStr, mins: nowMins } = getRomeNow();
+      if (lastRenderedDay && todayStr !== lastRenderedDay) { updateUI(); return; }
+      document.querySelectorAll(".card[data-ev-date]").forEach(card => {
+        if (card.dataset.evDate !== todayStr) return;
+        const evMins = parseInt(card.dataset.evMins, 10), durMins = parseInt(card.dataset.evDur, 10) || 130, diff = nowMins - evMins;
+        const timeGroup = card.querySelector(".time-group"), topBlock = card.firstElementChild;
+        let progEl = topBlock.querySelector(".live-progress");
+        const oldBadge = timeGroup.querySelector(".live-badge, .soon-badge");
+        if (diff >= 0 && diff <= durMins) {
+          card.classList.add("live-card");
+          const pct = Math.min(100, Math.max(4, Math.round((diff / durMins) * 100))), elapsedTxt = diff > 0 ? ` • ${diff}'` : "";
+          if (oldBadge && oldBadge.classList.contains("live-badge")) oldBadge.innerHTML = `<span class="live-dot"></span>IN ONDA${elapsedTxt}`;
+          else { if (oldBadge) oldBadge.remove(); timeGroup.insertAdjacentHTML("beforeend", `<span class="live-badge"><span class="live-dot"></span>IN ONDA${elapsedTxt}</span>`); }
+          if (!progEl) { progEl = document.createElement("div"); progEl.className = "live-progress"; progEl.innerHTML = `<div class="live-progress-bar"></div>`; topBlock.querySelector(".card-top").after(progEl); }
+          progEl.firstElementChild.style.width = `${pct}%`;
+        } else if (diff < 0) {
+          const cd = formatCountdown(-diff);
+          if (cd) {
+            if (oldBadge && oldBadge.classList.contains("soon-badge")) oldBadge.textContent = `⏱️ ${cd}`;
+            else { if (oldBadge) oldBadge.remove(); timeGroup.insertAdjacentHTML("beforeend", `<span class="soon-badge">⏱️ ${escapeHtml(cd)}</span>`); }
+          }
+        } else if (diff > durMins) {
+          card.classList.remove("live-card"); card.classList.add("concluded");
+          if (oldBadge) oldBadge.remove();
+          if (progEl) progEl.remove();
+        }
+      });
+    }
+
     function updateUI() { renderControls(); renderEvents(); }
 
     loadSavedState();
 
-    document.getElementById("sportSelect").addEventListener("change", e => { selectedSport = e.target.value; selectedComp = "Tutti"; showConcluded = false; saveFilters(); updateUI(); });
-    document.getElementById("compSelect").addEventListener("change", e => { selectedComp = e.target.value; showConcluded = false; saveFilters(); updateUI(); });
+    document.getElementById("sportSelect").addEventListener("change", e => { selectedSport = e.target.value; showConcluded = false; saveFilters(); updateUI(); });
     document.getElementById("countrySelect").addEventListener("change", e => { selectedCountry = e.target.value; showConcluded = false; saveFilters(); updateUI(); });
     document.getElementById("timeSlotSelect").addEventListener("change", e => {
       selectedTimeSlot = e.target.value; showConcluded = false;
       if (selectedTimeSlot === "live") selectedDay = getRomeNow().dateStr;
       saveFilters(); updateUI();
+    });
+    document.getElementById("liveNowBtn").addEventListener("click", () => {
+      selectedTimeSlot = selectedTimeSlot === "live" ? "tutti" : "live";
+      document.getElementById("timeSlotSelect").value = selectedTimeSlot;
+      if (selectedTimeSlot === "live") selectedDay = getRomeNow().dateStr;
+      showConcluded = false; saveFilters(); updateUI();
+    });
+    document.getElementById("favOnlyBtn").addEventListener("click", () => {
+      onlyFavorites = !onlyFavorites; showConcluded = false; saveFilters(); updateUI();
     });
     document.getElementById("searchInput").addEventListener("input", e => {
       searchQuery = e.target.value;
@@ -1596,10 +1696,10 @@
     document.getElementById("searchClear").addEventListener("click", clearSearch);
     document.getElementById("resetFiltersBtn").addEventListener("click", resetAllFilters);
 
-    document.querySelectorAll(".type-pill").forEach(btn => {
+    document.querySelectorAll(".type-pill[data-type]").forEach(btn => {
       btn.addEventListener("click", () => {
         selectedTipo = btn.dataset.type;
-        document.querySelectorAll(".type-pill").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".type-pill[data-type]").forEach(b => b.classList.toggle("active", b === btn));
         showConcluded = false; saveFilters(); updateUI();
       });
     });
@@ -1608,12 +1708,12 @@
     window.addEventListener("scroll", () => { scrollTopBtn.classList.toggle("visible", window.scrollY > 450); }, { passive: true });
     scrollTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-    setInterval(() => { if (allEvents.length) updateUI(); }, 60000);
+    setInterval(refreshLiveBadgesOnly, 60000);
 
     fetch(`eventi.json?v=${Date.now()}`)
       .then(res => res.json())
       .then(data => {
-        allEvents = data.filter(ev => !(ev.sport === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia"));
+        allEvents = data.filter(ev => !(ev.sport === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia") && ev.sport !== "College Basket (NCAA)");
         updateUI();
       })
       .catch(() => {
