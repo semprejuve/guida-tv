@@ -4346,50 +4346,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "17:53",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Turchia - Spagna",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:53",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Eslovénia - Montenegro",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:53",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Polónia - Ucrânia",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:53",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "18H00 Grécia - Danimarca",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "17:55",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
@@ -4409,6 +4365,50 @@
     "canale": "Polsat Sport Premium 5",
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:09",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:09",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Polónia - Ucrânia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:09",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "19H00 Islândia - Ungheria",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:09",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "18H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4651,6 +4651,50 @@
     "canale": "Eurosport 1 PT",
     "link": "https://www.eurosport.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "18H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "18H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "18H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "18H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
