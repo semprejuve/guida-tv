@@ -294,9 +294,9 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         "paese_label": "USA",
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "canali": {
-            "CBS Sports Golazo": _ch("https://www.cbssports.com/watch/cbs-sports-golazo-network/", ["cbs sports golazo network", "cbs sports golazo"], ["cbs.sports.golazo.network.plex", "cbs-sports-golazo-network"], True),
-            "beIN SPORTS XTRA": _ch("https://www.beinsports.com/en-us/bein-sports-xtra", ["bein sports xtra", "bein sports xtra en espanol"], ["bein.sports.xtra.plex", "bein-sports-xtra"], True),
-            "Yahoo Sports Network": _ch("https://www.yahoosports.tv/", ["yahoo! sports network", "yahoo sports network"], ["yahoo!.sports.network.plex", "yahoo.sports.network.plex"], True),
+            "CBS Sports Golazo": {"ids": ["cbs.sports.golazo.network.plex", "cbs-sports-golazo-network"], "alias": ["cbs sports golazo network", "cbs sports golazo"], "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "sport_only": True, "tipo": "free"},
+            "beIN SPORTS XTRA": {"ids": ["bein.sports.xtra.plex", "bein-sports-xtra"], "alias": ["bein sports xtra", "bein sports xtra en espanol"], "link": "https://www.beinsports.com/en-us/bein-sports-xtra", "sport_only": True, "tipo": "free"},
+            "Yahoo Sports Network": {"ids": ["yahoo!.sports.network.plex", "yahoo.sports.network.plex"], "alias": ["yahoo! sports network", "yahoo sports network"], "link": "https://www.yahoosports.tv/", "sport_only": True, "tipo": "free"},
         },
     }
 
