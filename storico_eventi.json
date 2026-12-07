@@ -19608,5 +19608,45 @@
       "trento"
     ],
     "comp": "Champions League"
+  },
+  {
+    "data": "2026-11-28",
+    "ora": "21:30",
+    "sport": "College Football",
+    "pair": [
+      "duke",
+      "wakeforest"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-11-28",
+    "ora": "22:00",
+    "sport": "College Football",
+    "pair": [
+      "northtexasmeangreen",
+      "uabblazers"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "viktoriaplze"
+    ],
+    "comp": "Europa League • Fase a gironi"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "pair": [
+      "gloriabistrita",
+      "politimisoara"
+    ],
+    "comp": "Calcio"
   }
 ]
