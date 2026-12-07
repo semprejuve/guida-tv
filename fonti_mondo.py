@@ -1,7 +1,7 @@
 import concurrent.futures, json, re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import parsedate_to_datetim
 from urllib.parse import quote_plus, urljoin
 import requests
 from bs4 import BeautifulSoup
