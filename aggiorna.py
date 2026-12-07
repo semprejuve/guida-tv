@@ -6,7 +6,6 @@ from difflib import SequenceMatcher
 from bs4 import BeautifulSoup
 import requests
 from dati_tv import *
-from dati_tv import _ch
 from fonti_italia_eu import (
     scarica_albania_sport, scarica_arena_sport_ufficiale, scarica_digisport_ro_online,
     scarica_ertflix_gr, scarica_guide_italiane, scarica_raiplay_sport, scarica_rsi_play,
@@ -428,28 +427,28 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         return res
 
     fast_chans_us = {
-        "Yahoo Sports Network": _ch("https://www.yahoosports.tv/", ["yahoo! sports network", "yahoo sports network", "yahoo sports"], ["yahoo!.sports.network.plex", "yahoo.sports.network.plex"], True),
-        "CBS Sports Golazo": _ch("https://www.cbssports.com/watch/cbs-sports-golazo-network/", ["cbs sports golazo network", "cbs sports golazo"], ["cbs.sports.golazo.network.plex", "cbs-sports-golazo-network"], True),
-        "beIN SPORTS XTRA": _ch("https://www.beinsports.com/en-us/bein-sports-xtra", ["bein sports xtra", "bein sports xtra en espanol"], ["bein.sports.xtra.plex", "bein-sports-xtra"], True),
-        "FIFA+": _ch("https://www.plus.fifa.com/", ["fifa+", "fifa plus"], ["fifa+.plex", "fifa.plus"], True),
-        "Eurovision Sport": _ch("https://eurovisionsport.com/", ["eurovision sport"], sport_only=True),
+        "Yahoo Sports Network": {"link": "https://www.yahoosports.tv/", "tipo": "free", "sport_only": True, "alias": ["yahoo! sports network", "yahoo sports network", "yahoo sports"], "ids": ["yahoo!.sports.network.plex", "yahoo.sports.network.plex"]},
+        "CBS Sports Golazo": {"link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "tipo": "free", "sport_only": True, "alias": ["cbs sports golazo network", "cbs sports golazo"], "ids": ["cbs.sports.golazo.network.plex", "cbs-sports-golazo-network"]},
+        "beIN SPORTS XTRA": {"link": "https://www.beinsports.com/en-us/bein-sports-xtra", "tipo": "free", "sport_only": True, "alias": ["bein sports xtra", "bein sports xtra en espanol"], "ids": ["bein.sports.xtra.plex", "bein-sports-xtra"]},
+        "FIFA+": {"link": "https://www.plus.fifa.com/", "tipo": "free", "sport_only": True, "alias": ["fifa+", "fifa plus"], "ids": ["fifa+.plex", "fifa.plus"]},
+        "Eurovision Sport": {"link": "https://eurovisionsport.com/", "tipo": "free", "sport_only": True, "alias": ["eurovision sport"]},
     }
 
     feeds = dict(PAESI_TV)
     feeds["USA (Plex Free)"] = {"paese_label": "USA", "is_fast": True, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz", "canali": fast_chans_us}
     feeds["Rakuten TV Free"] = {"paese_label": "Europa", "is_fast": True, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz", "canali": {
-        "FIFA+": _ch("https://www.plus.fifa.com/", ["fifa+", "fifa plus"], sport_only=True),
-        "Eurovision Sport": _ch("https://eurovisionsport.com/", ["eurovision sport"], sport_only=True),
-        "Free Live Sports": _ch("https://www.rakuten.tv/", ["free live sports"], sport_only=True),
+        "FIFA+": {"link": "https://www.plus.fifa.com/", "tipo": "free", "sport_only": True, "alias": ["fifa+", "fifa plus"]},
+        "Eurovision Sport": {"link": "https://eurovisionsport.com/", "tipo": "free", "sport_only": True, "alias": ["eurovision sport"]},
+        "Free Live Sports": {"link": "https://www.rakuten.tv/", "tipo": "free", "sport_only": True, "alias": ["free live sports"]},
     }}
     for f_key, f_lbl, slug in (
         ("Pluto TV USA", "USA", "us"), ("Pluto TV Italia", "Italia", "it"), ("Pluto TV UK", "Inghilterra", "gb"),
         ("Pluto TV Argentina", "Argentina", "ar"), ("Pluto TV Messico", "Messico", "mx"), ("Pluto TV Brasile", "Brasile", "br"),
     ):
         feeds[f_key] = {"paese_label": f_lbl, "is_fast": True, "epg_url": f"https://i.mjh.nz/PlutoTV/{slug}.xml.gz", "canali": fast_chans_us if slug == "us" else {
-            "Pluto TV Deportes": _ch("https://pluto.tv/", ["pluto tv deportes", "deportes pluto", "telefe deportes"], sport_only=True),
-            "Pluto TV Sports": _ch("https://pluto.tv/", ["pluto tv sports", "pluto sports"], sport_only=True),
-            "FIFA+": _ch("https://www.plus.fifa.com/", ["fifa+", "fifa plus"], sport_only=True),
+            "Pluto TV Deportes": {"link": "https://pluto.tv/", "tipo": "free", "sport_only": True, "alias": ["pluto tv deportes", "deportes pluto", "telefe deportes"]},
+            "Pluto TV Sports": {"link": "https://pluto.tv/", "tipo": "free", "sport_only": True, "alias": ["pluto tv sports", "pluto sports"]},
+            "FIFA+": {"link": "https://www.plus.fifa.com/", "tipo": "free", "sport_only": True, "alias": ["fifa+", "fifa plus"]},
         }}
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
