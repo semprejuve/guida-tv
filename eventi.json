@@ -3972,17 +3972,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Playoff",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "USA",
-    "canale": "NBC",
-    "link": "https://www.nbcsports.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "03:25",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -4078,50 +4067,6 @@
     "paese": "Portogallo",
     "canale": "Canal 11",
     "link": "https://www.canal11.pt/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:52",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H30 Turquia - Spagna",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:52",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H30 Eslovénia - Montenegro",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:52",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H00 Polónia - Ucrânia",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:52",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H00 Grécia - Danimarca",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
     "tipo": "free"
   },
   {
@@ -4236,6 +4181,50 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "16:58",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "Turchia - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:58",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:58",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H00 Polónia - Ucrânia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:58",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -4255,6 +4244,50 @@
     "canale": "Sport TV 3",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 1",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 2",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 3",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Desporto 4",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4385,17 +4418,6 @@
     "evento": "Venezia - Sassuolo",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Venezia - Sassuolo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -4616,17 +4638,6 @@
     "evento": "Guiseley - Notts County",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "FA Cup • Finale",
-    "evento": "Guiseley - Notts County",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -4865,17 +4876,6 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Calcio • 17ª Giornata",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
@@ -5085,6 +5085,17 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "LaLiga • 15ª Giornata",
+    "evento": "Siviglia - Málaga",
+    "paese": "Serbia",
+    "canale": "Arena Premium 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Calcio • 17ª Giornata",
     "evento": "Hibernian - Rangers",
     "paese": "Serbia",
@@ -5096,30 +5107,8 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Calcio • 17ª Giornata",
     "evento": "Hibernian - Rangers",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
     "paese": "Serbia",
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -5789,17 +5778,6 @@
     "data": "2026-12-08",
     "ora": "18:45",
     "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Villarreal - Sabah FK",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Viking FK - Feyenoord",
     "paese": "Croazia",
@@ -5816,6 +5794,17 @@
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
     "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "Francia",
+    "canale": "Canal+ Live 2",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -6046,39 +6035,6 @@
     "evento": "Viking FK - Feyenoord",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Villarreal - Sabah FK",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Viking FK - Feyenoord",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Villarreal - Sabah FK",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -6608,28 +6564,6 @@
     "paese": "Albania",
     "canale": "Tring Sport 6",
     "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "AEK Athens - Galatasaray",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • 6ª Giornata",
-    "evento": "Paris Saint - Germain",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -7801,6 +7735,17 @@
   {
     "data": "2026-12-09",
     "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts",
     "evento": "Turniej Shoot Out - 1. dzień",
@@ -7812,12 +7757,45 @@
   {
     "data": "2026-12-09",
     "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker",
     "evento": "Shoot Out - Ronda 1",
     "paese": "Portogallo",
     "canale": "Eurosport 1 PT",
     "link": "https://www.eurosport.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Spagna",
+    "canale": "M+ Deportes 2",
+    "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
   {
@@ -7852,6 +7830,39 @@
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "15:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Jan Kumstat - Rei Sakamoto",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "15:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Jan Kumstat - Rei Sakamoto",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "15:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Jan Kumstat - Rei Sakamoto",
+    "paese": "Spagna",
+    "canale": "M+ Deportes 2",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -8023,9 +8034,9 @@
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Slovan Bratislava - Shakhtar Donetsk",
+    "evento": "Betis Siviglia - Como",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
+    "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -8056,7 +8067,7 @@
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Betis Siviglia - Como",
+    "evento": "Slovan Bratislava - Shakhtar Donetsk",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -8350,6 +8361,39 @@
   },
   {
     "data": "2026-12-09",
+    "ora": "19:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Darwin Blanch - Federico Cina",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 3",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "19:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Darwin Blanch - Federico Cina",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "19:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Darwin Blanch - Federico Cina",
+    "paese": "Spagna",
+    "canale": "M+ Deportes 2",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
     "ora": "19:55",
     "sport": "Calcio",
     "competizione": "Futebol",
@@ -8512,50 +8556,6 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Barrow AFC - Tamworth",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Gateshead - FC Halifax Town",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Scunthorpe United - AFC Fylde",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Yeovil Town - Wealdstone",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -8759,6 +8759,17 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "LASK - Fenerbahce",
     "paese": "Croazia",
@@ -8771,7 +8782,29 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
-    "evento": "Stoccarda - Lilla",
+    "evento": "Lens - Bodø/Glimt",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Liverpool - Porto",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "PSV - Atlético Madrid",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -8792,17 +8825,6 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Arsenal - Real Madrid",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "LASK - Fenerbahce",
     "paese": "Croazia",
@@ -8870,29 +8892,7 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League",
-    "evento": "Lens - Bodø/Glimt",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Liverpool - Porto",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "PSV - Atlético Madrid",
+    "evento": "Stoccarda - Lilla",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -9017,6 +9017,17 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
   {
@@ -9259,6 +9270,17 @@
     "paese": "Portogallo",
     "canale": "Eurosport 2 PT",
     "link": "https://www.eurosport.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -9784,6 +9806,17 @@
     "sport": "Calcio",
     "competizione": "Conference League",
     "evento": "Kairat Almaty - Universitatea Craiova",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Kairat Almaty - Universitatea Craiova",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -9898,6 +9931,72 @@
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Stade Rennais - Dinamo Zagreb",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Stade Rennais - Dinamo Zagreb",
+    "paese": "Croazia",
+    "canale": "Arena Sport 2 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Marsiglia - Celta Vigo",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Hapoel Be'er Sheva - Juventus",
+    "paese": "Croazia",
+    "canale": "Arena Sport 4 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Friburgo - Panathinaikos",
+    "paese": "Croazia",
+    "canale": "Arena Sport 5 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "NK Celje - Olympiacos",
+    "paese": "Croazia",
+    "canale": "Arena Sport 6 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -10288,6 +10387,28 @@
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "NK Celje - Olympiacos",
+    "paese": "Serbia",
+    "canale": "Arena Sport 5 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Trabzonspor - Jablonec",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
     "competizione": "Conference League",
     "evento": "FC Copenhagen - Lugano",
     "paese": "Svizzera",
@@ -10557,6 +10678,50 @@
     "paese": "Polonia",
     "canale": "Polsat Sport Premium 6",
     "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Hajduk Split - FC Nordsjælland",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Milan - Sunderland",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Brighton - AS Monaco",
+    "paese": "Croazia",
+    "canale": "Arena Sport 4 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Bayer Leverkusen - Besiktas",
+    "paese": "Croazia",
+    "canale": "Arena Sport 6 HR",
+    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -10974,6 +11139,28 @@
     "evento": "Bournemouth - Viktoria Plzen",
     "paese": "Serbia",
     "canale": "Arena Sport 4 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lione - Union St.-Gilloise",
+    "paese": "Serbia",
+    "canale": "Arena Sport 5 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "St.Truiden - Ajax",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -11864,17 +12051,6 @@
     "competizione": "Bundesliga",
     "evento": "Borussia Dortmund - Augusta",
     "paese": "Francia",
-    "canale": "beIN SPORTS MAX 5",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia Dortmund - Augusta",
-    "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
@@ -12213,6 +12389,17 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Chelsea",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Málaga - Barcellona",
     "paese": "DAZN Free Germania",
@@ -12251,17 +12438,6 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Manchester City - Chelsea",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -12493,6 +12669,17 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
@@ -13214,6 +13401,28 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Arsenal - Bournemouth",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brighton - Everton",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Lincoln City - Norwich City",
     "paese": "Inghilterra",
@@ -13493,6 +13702,17 @@
     "evento": "Coventry City - Aston Villa",
     "paese": "Inghilterra",
     "canale": "Sky Sports Premier League",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Aston Villa",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
     "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
