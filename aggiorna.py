@@ -6,6 +6,7 @@ from difflib import SequenceMatcher
 from bs4 import BeautifulSoup
 import requests
 from dati_tv import *
+from dati_tv import _ch
 from fonti_italia_eu import (
     scarica_albania_sport, scarica_arena_sport_ufficiale, scarica_digisport_ro_online,
     scarica_ertflix_gr, scarica_guide_italiane, scarica_raiplay_sport, scarica_rsi_play,
@@ -38,7 +39,7 @@ def carica_storico_match():
     return past_items
 
 
-def salva_storico_match(real_fixtures, finali):
+def salva_storico_match(real_fixtures, finali, past_history=None):
     cutoff = MIN_DT - timedelta(days=14)
     seen, out = set(), []
 
@@ -49,7 +50,7 @@ def salva_storico_match(real_fixtures, finali):
         seen.add(k)
         out.append({"data": dt_ev.strftime("%Y-%m-%d"), "ora": dt_ev.strftime("%H:%M"), "sport": sp, "pair": list(k[2]), "comp": comp})
 
-    for item in carica_storico_match():
+    for item in (past_history or []):
         add_rec(item["dt"], item["sport"], item["pair"], item.get("comp", ""))
     for fx in real_fixtures:
         if fx.get("sport") and fx.get("keys_list") and fx.get("comp") != "__EXCLUDED__":
@@ -952,7 +953,7 @@ def main():
     )
     tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=it_events, tv8_differite=tv8_differite, tv8_dirette=tv8_dirette, past_history=past_history)
     finali = deduplica(tutti_live, manuali)
-    salva_storico_match(real_fixtures, finali)
+    salva_storico_match(real_fixtures, finali, past_history=past_history)
     finali_con_ieri = ieri_eventi + finali
     if finali_con_ieri:
         with open("eventi.json", "w", encoding="utf-8") as f: json.dump(finali_con_ieri, f, ensure_ascii=False, indent=2)
