@@ -4060,6 +4060,17 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Eslováquia - Germania",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "18:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -4302,7 +4313,7 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "19:45",
+    "ora": "19:49",
     "sport": "Pallamano",
     "competizione": "Pallamano",
     "evento": "Islanda - Ungheria",
@@ -4313,35 +4324,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "19:45",
+    "ora": "19:49",
     "sport": "Pallamano",
     "competizione": "Pallamano",
     "evento": "Grecia - Danimarca",
     "paese": "Portogallo",
     "canale": "RTP Play",
     "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:45",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Francia - Ilhas Faroé",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:45",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Eslováquia - Germania",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
     "tipo": "free"
   },
   {
@@ -4409,6 +4398,17 @@
     "canale": "HBO Max IT",
     "link": "https://www.max.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Francia - Ilhas Faroé",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
