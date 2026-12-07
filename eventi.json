@@ -4027,50 +4027,6 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "09:37",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H30 Turquia - Spagna",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "09:37",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H30 Eslovénia - Montenegro",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "09:37",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H00 Polónia - Ucrânia",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "09:37",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "H00 Grécia - Danimarca",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "10:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts",
@@ -4126,6 +4082,50 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "12:52",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Turquia - Spagna",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:52",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H30 Eslovénia - Montenegro",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:52",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H00 Polónia - Ucrânia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:52",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "H00 Grécia - Danimarca",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "13:00",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
@@ -4156,17 +4156,6 @@
     "canale": "Polsat Sport Premium 6",
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "13:45",
-    "sport": "Tiro a Segno",
-    "competizione": "Tiro a Segno",
-    "evento": "Tiro a segno",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4222,17 +4211,6 @@
     "canale": "Polsat Sport Premium 5",
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:15",
-    "sport": "Tiro a Segno",
-    "competizione": "Tiro a Segno",
-    "evento": "Tiro a segno",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4780,17 +4758,6 @@
     "competizione": "Serie A",
     "evento": "Fiorentina - Cagliari",
     "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiorentina - Cagliari",
-    "paese": "Romania",
     "canale": "Prima Sport 2",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
@@ -5102,17 +5069,6 @@
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -10178,6 +10134,17 @@
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Riga FC - Atalanta",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
     "competizione": "Europa League • Fase a gironi",
     "evento": "Jagiellonia Bialystok - Crystal Palace",
     "paese": "Italia",
@@ -10730,6 +10697,17 @@
     "sport": "Calcio",
     "competizione": "Europa League",
     "evento": "Bayer Leverkusen - Besiktas",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Salzburg - Sparta Praga",
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/",
@@ -11485,6 +11463,17 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Hamburg SV - Schalke 04",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -11591,6 +11580,17 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports+",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Elche - Siviglia",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -11808,6 +11808,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Levante - Deportivo Alavés",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Levante - Deportivo Alavés",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
@@ -11892,6 +11903,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia Dortmund - Augusta",
+    "paese": "Portogallo",
+    "canale": "DAZN 3 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -11911,6 +11933,17 @@
     "canale": "Canal+ Foot",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Leeds United",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -11965,6 +11998,17 @@
     "paese": "Italia",
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Leeds United",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -12053,6 +12097,17 @@
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Villarreal - Rayo Vallecano",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -12334,6 +12389,39 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Chelsea",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Málaga - Barcellona",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia M'gladbach - Eintracht Francoforte",
+    "paese": "Portogallo",
+    "canale": "DAZN 3 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Málaga - Barcellona",
     "paese": "USA",
@@ -12526,6 +12614,17 @@
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Betis Siviglia - Racing Santander",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -12860,6 +12959,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Roma",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "13:30",
     "sport": "Snooker & Darts",
     "competizione": "PDC World Darts Championship",
@@ -13104,6 +13214,17 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Lincoln City - Norwich City",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Bournemouth",
     "paese": "Italia",
@@ -13176,6 +13297,17 @@
     "canale": "Paramount+ US",
     "link": "https://www.paramountplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -13385,6 +13517,17 @@
     "canale": "Sky Sport Max",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "USA",
+    "canale": "Telemundo",
+    "link": "https://www.telemundodeportes.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
