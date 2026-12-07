@@ -19508,5 +19508,35 @@
       "wakeforest"
     ],
     "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "goldenstatewarriors",
+      "utahjazz"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "predators",
+      "senators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "austria",
+      "repceca"
+    ],
+    "comp": "Pallamano"
   }
 ]
