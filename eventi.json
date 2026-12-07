@@ -4227,28 +4227,6 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership • 17ª Giornata",
-    "evento": "Hibernian - Rangers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership • 17ª Giornata",
-    "evento": "Hibernian - Rangers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Málaga",
     "paese": "DAZN Free Portogallo",
@@ -4276,17 +4254,6 @@
     "paese": "Germania",
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership • 17ª Giornata",
-    "evento": "Hibernian - Rangers",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
     "tipo": "pay"
   },
   {
@@ -4425,17 +4392,6 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership • 17ª Giornata",
-    "evento": "Hibernian - Rangers",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Siviglia - Málaga",
     "paese": "Spagna",
@@ -4485,17 +4441,6 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership • 17ª Giornata",
-    "evento": "Hibernian - Rangers",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
     "tipo": "pay"
   },
   {
@@ -5564,6 +5509,17 @@
     "canale": "Arena Sport 4 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Barcellona - Manchester City",
+    "paese": "Brasile",
+    "canale": "SBT",
+    "link": "https://www.sbt.com.br/ao-vivo",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -8715,6 +8671,28 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "Svizzera",
+    "canale": "RTS 2",
+    "link": "https://www.rts.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "Svizzera",
+    "canale": "SRF zwei",
+    "link": "https://www.srf.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Southampton - Burnley",
     "paese": "Turchia",
@@ -9084,6 +9062,17 @@
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Anderlecht - TSG Hoffenheim",
+    "paese": "Belgio",
+    "canale": "VRT Canvas",
+    "link": "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -10093,6 +10082,17 @@
     "competizione": "Conference League",
     "evento": "Copenaghen - FC Lugano",
     "paese": "Svizzera",
+    "canale": "RSI La 2",
+    "link": "https://www.rsi.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Copenaghen - FC Lugano",
+    "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
     "tipo": "free"
@@ -10104,8 +10104,30 @@
     "competizione": "Conference League",
     "evento": "Copenaghen - FC Lugano",
     "paese": "Svizzera",
+    "canale": "RTS 2",
+    "link": "https://www.rts.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Copenaghen - FC Lugano",
+    "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Copenaghen - FC Lugano",
+    "paese": "Svizzera",
+    "canale": "SRF zwei",
+    "link": "https://www.srf.ch/play/tv",
     "tipo": "free"
   },
   {
@@ -10184,6 +10206,28 @@
     "canale": "SuperSport 4",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Salzburg - Sparta Praga",
+    "paese": "Austria",
+    "canale": "ServusTV",
+    "link": "https://www.servustv.com/sport/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lione - Union St.-Gilloise",
+    "paese": "Belgio",
+    "canale": "VRT Canvas",
+    "link": "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
