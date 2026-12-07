@@ -386,7 +386,7 @@ def _fuzzy_find_fixture(titolo, sport, dt, real_fixtures):
     cands = [fx for fx in real_fixtures if fx.get("t1") and fx.get("t2") and (not fx["sport"] or fx["sport"] == sport) and -45 <= (dt - fx["dt"]).total_seconds() / 60 <= 45 and _sides_match_fuzzy(s1, s2, fx["t1"], fx["t2"])]
     uniq = {(fx["t1"], fx["t2"]): fx for fx in cands}
     return list(uniq.values())[0] if len(uniq) == 1 else None
-    def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None, tv8_differite=None, tv8_dirette=None):
+def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None, tv8_differite=None, tv8_dirette=None):
     manual_ids = {id(m) for m in manuali}
     tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     TOP_LEAGUE_COMPS = {"Serie A", "Coppa Italia", "Premier League", "FA Cup", "Coppa di Lega Inglese", "LaLiga", "Coppa del Re", "Bundesliga", "Coppa di Germania", "Ligue 1", "Eredivisie", "Liga Portugal", "Campionato Belga", "Campionato Turco", "Champions League", "Europa League", "Conference League", "NBA", "NFL", "NCAA Football", "NHL"}
