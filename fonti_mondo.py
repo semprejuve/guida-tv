@@ -12,6 +12,7 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
     risultati = []
     print("🇺🇸 Controllo LiveSportsOnTV (USA)...")
     channels = [
+        ("https://www.livesportsontv.com/channel/yahoo-sports-network", "Yahoo Sports Network", "USA", "https://www.yahoosports.tv/", "free"),
         ("https://www.livesportsontv.com/channel/cbs-sports-golazo-network", "CBS Sports Golazo", "USA", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free"),
         ("https://www.livesportsontv.com/channel/bein-sports-xtra", "beIN SPORTS XTRA", "USA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free"),
         ("https://www.livesportsontv.com/channel/fandango", "Fandango (USA)", "USA", "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140", "free"),
@@ -23,6 +24,7 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         ("https://www.livesportsontv.com/channel/espn", "ESPN", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/espn2", "ESPN2", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/fs1", "FS1", "USA", "https://www.foxsports.com/", "pay"),
+        ("https://www.livesportsontv.com/channel/fs2", "FS2", "USA", "https://www.foxsports.com/", "pay"),
         ("https://www.livesportsontv.com/channel/usa-network", "USA Network", "USA", "https://www.usanetwork.com/", "pay"),
         ("https://www.livesportsontv.com/channel/tnt", "TNT", "USA", "https://www.tntdrama.com/", "pay"),
         ("https://www.livesportsontv.com/channel/nba-tv", "NBA TV", "USA", "https://www.nba.com/watch/nbatv", "pay"),
@@ -105,6 +107,7 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
 
 FOTMOB_COUNTRY_SPECS = {
     "us": ("USA", [
+        ("Yahoo Sports Network", "https://www.yahoosports.tv/", "free", r"yahoo\s*sports"),
         ("CBS Sports Golazo", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free", r"golazo"),
         ("Telemundo Deportes Ahora", "https://www.youtube.com/@deportes", "free", r"telemundo\s+deportes\s+ahora"),
         ("beIN SPORTS XTRA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free", r"bein\s+sports?\s+xtra"),
@@ -142,8 +145,6 @@ FOTMOB_COUNTRY_SPECS = {
         ("L'Équipe", "https://www.lequipe.fr/tv/", "free", r"l['’]?[ée]quipe"),
         ("RMC Sport 1", "https://rmcsport.bfmtv.com/", "pay", r"rmc\s*sport\s*1"),
         ("RMC Sport 2", "https://rmcsport.bfmtv.com/", "pay", r"rmc\s*sport\s*2"),
-        ("Eurosport 1 FR", "https://www.eurosport.fr/", "pay", r"eurosport\s*1"),
-        ("Eurosport 2 FR", "https://www.eurosport.fr/", "pay", r"eurosport\s*2"),
     ]),
     "it": ("Italia", [
         ("Como TV", "https://tv.comofootball.com/", "free", r"como\s*tv"),
@@ -227,8 +228,6 @@ FOTMOB_COUNTRY_SPECS = {
         ("Polsat Sport 2", "https://www.polsatsport.pl/", "pay", r"polsat\s*sport\s*(?:2|extra)"),
         ("Polsat Sport 3", "https://www.polsatsport.pl/", "pay", r"polsat\s*sport\s*(?:3|news)"),
         *[(f"Polsat Sport Premium {i}", "https://www.polsatsport.pl/", "pay", rf"polsat\s*sport\s*premium\s*{i}\b") for i in range(1, 7)],
-        ("Eurosport 1 PL", "https://eurosport.tvn24.pl/", "pay", r"eurosport\s*1"),
-        ("Eurosport 2 PL", "https://eurosport.tvn24.pl/", "pay", r"eurosport\s*2"),
     ]),
     "tr": ("Turchia", [
         ("TRT Spor", "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor", "free", r"trt\s*spor(?!\s*y)"),
@@ -245,7 +244,7 @@ FOTMOB_COUNTRY_SPECS = {
         ("Sky Sports Main Event", "https://www.skysports.com/", "pay", r"sky\s*sports\s*main\s*event"),
         ("Sky Sports Premier League", "https://www.skysports.com/", "pay", r"sky\s*sports\s*premier\s*league"),
         ("Sky Sports Football", "https://www.skysports.com/", "pay", r"sky\s*sports\s*football"),
-        ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sports\s*cricket"),
+        ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*cricket"),
         *[(f"TNT Sports {i}", "https://www.tntsports.co.uk/", "pay", rf"tnt\s*sports\s*{i}\b") for i in range(1, 5)],
         ("Premier Sports 1", "https://www.premiersports.com/", "pay", r"premier\s*sports\s*1"),
         ("Premier Sports 2", "https://www.premiersports.com/", "pay", r"premier\s*sports\s*2"),
@@ -255,13 +254,13 @@ FOTMOB_COUNTRY_SPECS = {
     ]),
     "cz": ("Rep. Ceca", [
         ("ČT sport", "https://sport.ceskatelevize.cz/", "free", r"[čc]t\s*sport"),
-        ("Sport 1 CZ", "https://www.sport1tv.cz/", "pay", r"sport\s*1"),
-        ("Sport 2 CZ", "https://www.sport1tv.cz/", "pay", r"sport\s*2"),
+        ("Sport 1 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*1\b"),
+        ("Sport 2 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*2\b"),
     ]),
     "hu": ("Ungheria", [
         ("M4 Sport", "https://mediaklikk.hu/m4-sport/", "free", r"m4\s*sport"),
-        ("Sport 1 HU", "https://www.sport1tv.hu/", "pay", r"sport\s*1"),
-        ("Sport 2 HU", "https://www.sport1tv.hu/", "pay", r"sport\s*2"),
+        ("Sport 1 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*1\b"),
+        ("Sport 2 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*2\b"),
     ]),
     "gr": ("Grecia", [
         ("ERT 1", "https://www.ertflix.gr/", "free", r"ert\s*1|ερτ\s*1"),
@@ -269,6 +268,8 @@ FOTMOB_COUNTRY_SPECS = {
         ("ERT 3", "https://www.ertflix.gr/", "free", r"ert\s*3|ερτ\s*3"),
         ("ERT Sports 1", "https://www.ertflix.gr/", "free", r"ert\s*sports|ερτ\s*σπορ"),
         ("ANT1", "https://www.antenna.gr/live", "free", r"ant1|αντ1"),
+        ("OPEN", "https://www.tvopen.gr/live", "free", r"\bopen\b"),
+        ("MEGA", "https://www.megatv.com/live/", "free", r"\bmega\b"),
     ]),
     "ro": ("Romania", [
         *[(f"Digi Sport {i}", f"https://www.digisport.ro/live/digisport-{i}", "pay", rf"digi\s*sport\s*{i}\b") for i in range(1, 5)],
@@ -289,15 +290,15 @@ FOTMOB_COUNTRY_SPECS = {
         *[(f"Arena Premium {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*(?:sport\s*)?premium\s*{i}\b") for i in range(1, 4)],
         *[(f"Arena Sport {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 7)],
     ]),
-    "mx": ("Messico", [
-        ("Azteca 7", "https://www.tvazteca.com/azteca7/envivo", "free", r"azteca\s*7|azteca\s*deportes"),
-        ("Canal 5 MX", "https://www.canal5.mx/", "free", r"canal\s*5"),
-        ("Las Estrellas", "https://www.lasestrellas.tv/", "free", r"las\s*estrellas"),
-    ]),
-    "ar": ("Argentina", [
-        ("Telefe", "https://mitelefe.com/vivo/", "free", r"telefe"),
-        ("TV Pública AR", "https://www.tvpublica.com.ar/vivo/", "free", r"tv\s*p[úu]blica"),
-    ]),
+    "se": ("Svezia", [("SVT 1", "https://www.svtplay.se/kanaler/svt1", "free", r"svt\s*1"), ("SVT 2", "https://www.svtplay.se/kanaler/svt2", "free", r"svt\s*2")]),
+    "no": ("Norvegia", [("NRK 1", "https://tv.nrk.no/direkte/nrk1", "free", r"nrk\s*1"), ("NRK 2", "https://tv.nrk.no/direkte/nrk2", "free", r"nrk\s*2")]),
+    "dk": ("Danimarca", [("DR 1", "https://www.dr.dk/drtv/kanal/dr1", "free", r"dr\s*1"), ("DR 2", "https://www.dr.dk/drtv/kanal/dr2", "free", r"dr\s*2")]),
+    "ie": ("Irlanda", [("RTÉ One", "https://www.rte.ie/player/", "free", r"rt[ée]\s*(?:one|1)"), ("RTÉ2", "https://www.rte.ie/player/", "free", r"rt[ée]\s*2"), ("TG4", "https://www.tg4.ie/en/player/watch-live/", "free", r"tg4")]),
+    "au": ("Australia", [("SBS", "https://www.sbs.com.au/ondemand/live", "free", r"^sbs\b"), ("Channel 7", "https://7plus.com.au/live-tv", "free", r"channel\s*7|7plus"), ("Channel 9", "https://www.9now.com.au/live-tv", "free", r"channel\s*9|9now")]),
+    "mx": ("Messico", [("Azteca 7", "https://www.tvazteca.com/azteca7/envivo", "free", r"azteca\s*7|azteca\s*deportes"), ("Canal 5 MX", "https://www.canal5.mx/", "free", r"canal\s*5"), ("Las Estrellas", "https://www.lasestrellas.tv/", "free", r"las\s*estrellas")]),
+    "ar": ("Argentina", [("Telefe", "https://mitelefe.com/vivo/", "free", r"telefe"), ("TV Pública AR", "https://www.tvpublica.com.ar/vivo/", "free", r"tv\s*p[úu]blica")]),
+    "cl": ("Cile", [("Chilevisión", "https://www.chilevision.cl/senal-online", "free", r"chilevisi[óo]n|chv"), ("TVN Chile", "https://www.tvn.cl/en-vivo", "free", r"^tvn\b")]),
+    "co": ("Colombia", [("Caracol TV", "https://www.caracoltv.com/senal-vivo", "free", r"caracol"), ("Canal RCN", "https://www.canalrcn.com/senal-en-vivo", "free", r"\brcn\b")]),
 }
 
 
@@ -423,6 +424,7 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         if fx["sport"] == "Calcio":
             for pk in fx["keys_list"]: by_pair_fx.setdefault(pk, []).append(fx)
     us_specs = [
+        ("Yahoo Sports Network", "https://www.yahoosports.tv/", "free", r"\byahoo\s*sports\b"),
         ("CBS Sports Golazo", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free", r"\bgolazo\b"),
         ("beIN SPORTS XTRA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free", r"\bbein\s+sports\s+xtra\b"),
         ("ABC", "https://abc.com/", "free", r"\babc\b"),
@@ -433,6 +435,7 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         ("ESPN", "https://www.espn.com/watch/", "pay", r"\bespn\b(?![+\s]*2)"),
         ("ESPN2", "https://www.espn.com/watch/", "pay", r"\bespn\s*2\b"),
         ("FS1", "https://www.foxsports.com/", "pay", r"\bfs1\b|\bfox\s+sports\s+1\b"),
+        ("FS2", "https://www.foxsports.com/", "pay", r"\bfs2\b|\bfox\s+sports\s+2\b"),
     ]
     try:
         r = http_get("https://worldsoccertalk.com/wp-json/wp/v2/posts?per_page=10&orderby=date&order=desc", timeout=20)
@@ -488,6 +491,9 @@ def scarica_youtube_streams():
         ("Azteca Deportes (YouTube)", "Messico YouTube", "aztecadeportes", "https://www.youtube.com/@aztecadeportes", True, ""),
         ("Itatiaia Esporte (YouTube)", "Brasile YouTube", "itatiaiaesporte", "https://www.youtube.com/@itatiaiaesporte", True, ""),
         ("CazéTV (YouTube)", "Brasile YouTube", "CazeTV", "https://www.youtube.com/@CazeTV", True, ""),
+        ("GE TV (YouTube)", "Brasile YouTube", "getv", "https://www.youtube.com/@getv", True, ""),
+        ("SportyNet (YouTube)", "Brasile YouTube", "SportyNetBrasil", "https://www.youtube.com/@SportyNetBrasil", True, ""),
+        ("Xsports (YouTube)", "Brasile YouTube", "xsports.brasil", "https://www.youtube.com/@xsports.brasil", True, ""),
         ("Canal GOAT (YouTube)", "Brasile YouTube", "canalgoatbr", "https://www.youtube.com/@canalgoatbr", True, ""),
         ("TNT Sports (YouTube)", "Brasile YouTube", "TNTSportsBR", "https://www.youtube.com/@TNTSportsBR", True, ""),
         ("ESPN Brasil (YouTube)", "Brasile YouTube", "espnbrasil", "https://www.youtube.com/@espnbrasil", True, ""),
