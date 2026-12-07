@@ -732,8 +732,8 @@ def infer_auto_channel_meta(nome_canale, paese):
     )
     link = next((u for pat, u in link_map if re.search(pat, low)), f"https://www.google.com/search?q={quote_plus(nome_canale + ' live streaming')}")
     return is_sport_ch, tipo, link
-    
-    BANNED_EVENT_RE = re.compile(
+
+BANNED_EVENT_RE = re.compile(
     r"\b(?:hyrox|liga\s+betclic|ta[çc]a\s+das\s+favelas|taca\s+das\s+favelas|super\s+league\s+basketball|maratona|marathon|"
     r"nedbank\s+golf\s+challenge|hero\s+world\s+challenge|golf\s+challenge|cricket\s+reload|tnt\s+sports\s+reload|"
     r"the\s+ultimate\s+fighter|wbbl\s*hlts|radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne)\b",
