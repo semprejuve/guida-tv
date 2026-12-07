@@ -19318,5 +19318,145 @@
       "svizzera"
     ],
     "comp": "Pallamano"
+  },
+  {
+    "data": "2026-11-28",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeunited",
+      "stjohnstone"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-11-29",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "biesheim",
+      "racingbesancon"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "flyers",
+      "jets"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-11-30",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "croatiau17",
+      "uruguayu17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "doverathletic",
+      "leicestercity"
+    ],
+    "comp": "FA Cup"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "republicofirelandu17",
+      "spainu17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "argentina",
+      "spain"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "hullcity",
+      "nottinghamforest"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "hull",
+      "spurs"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "21:20",
+    "sport": "Tennis",
+    "pair": [
+      "falkowska",
+      "kostovic"
+    ],
+    "comp": "Open Angers Loire Trélazé"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "nets",
+      "pelicans"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-11-28",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "cambuur",
+      "spartarotterdam"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-11-29",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "barracascentral",
+      "rosariocentral"
+    ],
+    "comp": "Campionato Argentino"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "bears",
+      "dolphins"
+    ],
+    "comp": "NFL"
   }
 ]
