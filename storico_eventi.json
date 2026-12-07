@@ -19458,5 +19458,55 @@
       "dolphins"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newjerseydevils",
+      "ottawasenators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:20",
+    "sport": "Tennis",
+    "pair": [
+      "falei",
+      "shuai"
+    ],
+    "comp": "Open Angers Loire Trélazé"
+  },
+  {
+    "data": "2026-11-29",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "baltimoreravens",
+      "houstontexans"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-11-28",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "fiu",
+      "samhouston"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "miami",
+      "wakeforest"
+    ],
+    "comp": "NCAA Football"
   }
 ]
