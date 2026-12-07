@@ -8,7 +8,7 @@ on:
       - 'eventi.json'
       - 'meta.json'
   schedule:
-    - cron: '0 7,11,15 * * *'  # Ogni giorno alle ~08:00, 12:00 e 16:00 ora italiana
+    - cron: '0 7,11,15,18 * * *'  # Ogni giorno alle ~08:00, 12:00, 16:00 e 19:00 ora italiana
   workflow_dispatch:
 
 permissions:
@@ -58,9 +58,16 @@ jobs:
           fi
 
       - name: Prepara pubblicazione sito
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          if [ -f eventi.json ]; then cp eventi.json _site/; fi
+          if [ -f meta.json ]; then cp meta.json _site/; fi
+
+      - name: Carica artifact GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
   deploy:
     environment:
