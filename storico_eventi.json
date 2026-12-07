@@ -19648,5 +19648,45 @@
       "politimisoara"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:10",
+    "sport": "Calcio",
+    "pair": [
+      "footballborussiadortmund",
+      "inter"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "11:00",
+    "sport": "Bob & Skeleton",
+    "pair": [
+      "innsbruck",
+      "monobobdonne"
+    ],
+    "comp": "Coppa del Mondo • Innsbruck"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Bob & Skeleton",
+    "pair": [
+      "bobuomini",
+      "innsbruck"
+    ],
+    "comp": "Coppa del Mondo • Innsbruck"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "09:00",
+    "sport": "Bob & Skeleton",
+    "pair": [
+      "bobdonne",
+      "innsbruck"
+    ],
+    "comp": "Coppa del Mondo • Innsbruck"
   }
 ]
