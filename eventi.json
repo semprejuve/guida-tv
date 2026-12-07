@@ -1134,17 +1134,6 @@
   },
   {
     "data": "2026-12-06",
-    "ora": "14:15",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Turniej UK Championship - mecz finałowy",
-    "paese": "Polonia",
-    "canale": "Eurosport 2 PL",
-    "link": "https://eurosport.tvn24.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
     "ora": "14:25",
     "sport": "Calcio",
     "competizione": "magazyn piłkarski",
@@ -2296,17 +2285,6 @@
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 14ª Giornata",
-    "evento": "Tottenham - Arsenal",
-    "paese": "USA",
-    "canale": "CNBC",
-    "link": "https://www.nbcsports.com/",
     "tipo": "pay"
   },
   {
@@ -3543,24 +3521,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "El Clásico Independiente - River",
-    "paese": "USA",
-    "canale": "Fox Deportes",
-    "link": "https://www.google.com/search?q=Fox+Deportes+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
+    "ora": "01:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
-    "evento": "New York Knicks - Washington Wizards",
-    "paese": "USA",
-    "canale": "MSG Plus",
-    "link": "https://www.google.com/search?q=MSG+Plus+streaming",
+    "evento": "Oklahoma City Thunder - Los Angeles Lakers",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
     "tipo": "free"
   },
   {
@@ -3591,9 +3558,9 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Chicago Blackhawks - Edmonton Oilers",
-    "paese": "USA",
-    "canale": "CHSN Chicago Sports Network",
-    "link": "https://www.google.com/search?q=CHSN+Chicago+Sports+Network+streaming",
+    "paese": "Svezia",
+    "canale": "[VSPOVIS] V Sport Vinter",
+    "link": "https://www.google.com/search?q=%5BVSPOVIS%5D+V+Sport+Vinter+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3604,7 +3571,7 @@
     "evento": "Rosario Central - Boca Juniors",
     "paese": "Brasile",
     "canale": "ESPN",
-    "link": "https://www.google.com/search?q=ESPN+streaming",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3646,6 +3613,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Anaheim Ducks - Winnipeg Jets",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Anaheim Ducks - Winnipeg Jets",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -3680,41 +3658,19 @@
     "competizione": "NHL",
     "evento": "Seattle Kraken - Buffalo Sabres",
     "paese": "USA",
-    "canale": "MSG Plus (Zone 2)",
-    "link": "https://www.google.com/search?q=MSG+Plus+%28Zone+2%29+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Seattle Kraken - Buffalo Sabres",
-    "paese": "USA",
-    "canale": "MSG Plus - Syracuse",
-    "link": "https://www.google.com/search?q=MSG+Plus+-+Syracuse+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Seattle Kraken - Buffalo Sabres",
-    "paese": "USA",
-    "canale": "MSG Zone 3",
-    "link": "https://www.google.com/search?q=MSG+Zone+3+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Seattle Kraken - Buffalo Sabres",
-    "paese": "USA",
     "canale": "NHL Network",
-    "link": "https://www.google.com/search?q=NHL+Network+streaming",
+    "link": "https://www.google.com/search?q=NHL+Network+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Pittsburgh Steelers - Houston Texans",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3725,7 +3681,7 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Austria",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -3736,7 +3692,18 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Belgio",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Pittsburgh Steelers - Houston Texans",
+    "paese": "Finlandia",
+    "canale": "RTL",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -3802,7 +3769,7 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Inghilterra",
     "canale": "Sky Sports NFL",
-    "link": "https://www.google.com/search?q=Sky+Sports+NFL+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+NFL+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3813,8 +3780,30 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Inghilterra",
     "canale": "SkySp ActionHD",
-    "link": "https://www.google.com/search?q=SkySp+ActionHD+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp+ActionHD+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Pittsburgh Steelers - Houston Texans",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Action",
+    "link": "https://www.google.com/search?q=Sky+Sports+Action+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Pittsburgh Steelers - Houston Texans",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.google.com/search?q=Sky+Sports+Main+Event+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-07",
@@ -3825,17 +3814,6 @@
     "paese": "Italia",
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "Messico",
-    "canale": "ESPN MX",
-    "link": "https://www.google.com/search?q=ESPN+MX+streaming",
     "tipo": "pay"
   },
   {
@@ -3857,7 +3835,7 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Portogallo",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -3868,7 +3846,7 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 1",
-    "link": "https://www.google.com/search?q=Sky+Sports+1+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3879,18 +3857,7 @@
     "evento": "Pittsburgh Steelers - Houston Texans",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 3",
-    "link": "https://www.google.com/search?q=Sky+Sports+3+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
+    "link": "https://www.google.com/search?q=Sky+Sports+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -3906,101 +3873,24 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "USA",
-    "canale": "NBC East Stream",
-    "link": "https://www.google.com/search?q=NBC+East+Stream+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "USA",
-    "canale": "NBC West Stream",
-    "link": "https://www.google.com/search?q=NBC+West+Stream+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Pittsburgh Steelers - Houston Texans",
-    "paese": "USA",
-    "canale": "UNIVERSO",
-    "link": "https://www.google.com/search?q=UNIVERSO+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "02:30",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 2 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+2+D+live+streaming",
     "tipo": "pay"
   },
   {
     "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Sacramento Kings",
-    "paese": "USA",
-    "canale": "Altitude Sports",
-    "link": "https://www.google.com/search?q=Altitude+Sports+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Sacramento Kings",
-    "paese": "USA",
-    "canale": "NBA League Pass 10",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+10+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Sacramento Kings",
-    "paese": "USA",
-    "canale": "NBA League Pass 9",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+9+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Sacramento Kings",
-    "paese": "USA",
-    "canale": "NBC Sports California Outer Market",
-    "link": "https://www.google.com/search?q=NBC+Sports+California+Outer+Market+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Sacramento Kings",
-    "paese": "USA",
-    "canale": "NBC Sports California Plus",
-    "link": "https://www.google.com/search?q=NBC+Sports+California+Plus+streaming",
+    "ora": "06:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC",
+    "evento": "Oliveira - Lopes",
+    "paese": "Nuova Zelanda",
+    "canale": "Sky Arena",
+    "link": "https://www.google.com/search?q=Sky+Arena+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4011,7 +3901,7 @@
     "evento": "Discesa Libera - Beaver Creek",
     "paese": "Ungheria",
     "canale": "Eurosport",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4022,7 +3912,7 @@
     "evento": "Sci Alpino - Beaver Creek",
     "paese": "Ungheria",
     "canale": "Eurosport",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4035,6 +3925,17 @@
     "canale": "Sky Sport Mix DE",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "ODI - South Africa v Bangladesh G3",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4066,8 +3967,30 @@
     "evento": "Sudafrica - Bangladesh",
     "paese": "Inghilterra",
     "canale": "SkySpCricket",
-    "link": "https://www.google.com/search?q=SkySpCricket+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySpCricket+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:00",
+    "sport": "Cricket",
+    "competizione": "One Day International • 3° Match",
+    "evento": "One - Day International Cricket",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Cricket",
+    "link": "https://www.google.com/search?q=Sky+Sports+Cricket+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "12:00",
+    "sport": "Cricket",
+    "competizione": "One Day International • 3° Match",
+    "evento": "One - Day International Cricket",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.google.com/search?q=Sky+Sports+Main+Event+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-07",
@@ -4077,7 +4000,7 @@
     "evento": "Sudafrica - Bangladesh",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 1",
-    "link": "https://www.google.com/search?q=Sky+Sports+1+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4088,19 +4011,8 @@
     "evento": "Sudafrica - Bangladesh",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 2",
-    "link": "https://www.google.com/search?q=Sky+Sports+2+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+2+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:30",
-    "sport": "Cricket",
-    "competizione": "One Day International",
-    "evento": "One - Day International Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4121,7 +4033,7 @@
     "evento": "Giappone U17 - Francia U17",
     "paese": "USA",
     "canale": "Fox Soccer Plus",
-    "link": "https://www.google.com/search?q=Fox+Soccer+Plus+streaming",
+    "link": "https://www.google.com/search?q=Fox+Soccer+Plus+live+streaming",
     "tipo": "free"
   },
   {
@@ -4134,6 +4046,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "15:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "MI Emirates v Gulf Giants",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-07",
@@ -4176,19 +4099,8 @@
     "evento": "Italia U17 - Brasile U17",
     "paese": "USA",
     "canale": "FS2 Fox Sports 2",
-    "link": "https://www.google.com/search?q=FS2+Fox+Sports+2+streaming",
+    "link": "https://www.google.com/search?q=FS2+Fox+Sports+2+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:20",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow 2 Xtra",
-    "link": "https://www.google.com/search?q=Willow+2+Xtra+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4209,7 +4121,7 @@
     "evento": "Megarida - Layrio",
     "paese": "Grecia",
     "canale": "ΕΡΤ2",
-    "link": "https://www.ertflix.gr/",
+    "link": "https://www.google.com/search?q=%CE%95%CE%A1%CE%A42+live+streaming",
     "tipo": "free"
   },
   {
@@ -4231,7 +4143,7 @@
     "evento": "Mali U17 - Senegal U17",
     "paese": "USA",
     "canale": "Fox Soccer Plus",
-    "link": "https://www.google.com/search?q=Fox+Soccer+Plus+streaming",
+    "link": "https://www.google.com/search?q=Fox+Soccer+Plus+live+streaming",
     "tipo": "free"
   },
   {
@@ -4252,19 +4164,8 @@
     "competizione": "Basket",
     "evento": "badirma - besiktas",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "badirma - besiktas",
-    "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4286,7 +4187,7 @@
     "evento": "Spagna U17 - Argentina U17",
     "paese": "USA",
     "canale": "FS2 Fox Sports 2",
-    "link": "https://www.google.com/search?q=FS2+Fox+Sports+2+streaming",
+    "link": "https://www.google.com/search?q=FS2+Fox+Sports+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4302,24 +4203,13 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "17:20",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Slovinsko - Čierna Hora Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Panaitolikos - Atromitos",
     "paese": "Grecia",
     "canale": "Magenta Sport 1 L",
-    "link": "https://www.google.com/search?q=Magenta+Sport+1+L+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+1+L+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4438,17 +4328,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Venetsiya - Sassuolo",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Venetsiya - Sassuolo",
     "paese": "Romania",
     "canale": "Digi Sport 2",
     "link": "https://www.digisport.ro/live/digisport-2",
@@ -4517,19 +4396,8 @@
     "evento": "NLA Damen -Sm'Aesch Pfeffingen - Raiffeisen Volley Toggenburg",
     "paese": "Svizzera",
     "canale": "Swiss Sport TV",
-    "link": "https://www.google.com/search?q=Swiss+Sport+TV+streaming",
+    "link": "https://www.google.com/search?q=Swiss+Sport+TV+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:40",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow 2 Xtra",
-    "link": "https://www.google.com/search?q=Willow+2+Xtra+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -4539,7 +4407,7 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "Austria",
     "canale": "RTL NITRO",
-    "link": "https://www.google.com/search?q=RTL+NITRO+streaming",
+    "link": "https://www.google.com/search?q=RTL+NITRO+live+streaming",
     "tipo": "free"
   },
   {
@@ -4550,7 +4418,18 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "Belgio",
     "canale": "ITV4",
-    "link": "https://www.google.com/search?q=ITV4+streaming",
+    "link": "https://www.google.com/search?q=ITV4+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Islanders - Colorado Avalanche",
+    "paese": "Canada",
+    "canale": "GAME 2",
+    "link": "https://www.google.com/search?q=GAME+2+live+streaming",
     "tipo": "free"
   },
   {
@@ -4572,7 +4451,7 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "Germania",
     "canale": "Sky Sport Austria 1",
-    "link": "https://www.google.com/search?q=Sky+Sport+Austria+1+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sport+Austria+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4593,19 +4472,8 @@
     "competizione": "Calcio",
     "evento": "Anorthosi - AEK Larnakas",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 2",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Anorthosi - AEK Larnakas",
-    "paese": "Grecia",
     "canale": "Magenta Sport 2",
-    "link": "https://www.google.com/search?q=Magenta+Sport+2+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -4627,7 +4495,18 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "Rep. Ceca",
     "canale": "TV DAJTO",
-    "link": "https://www.google.com/search?q=TV+DAJTO+streaming",
+    "link": "https://www.google.com/search?q=TV+DAJTO+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Islanders - Colorado Avalanche",
+    "paese": "Svezia",
+    "canale": "[TV6HD] TV6",
+    "link": "https://www.google.com/search?q=%5BTV6HD%5D+TV6+live+streaming",
     "tipo": "free"
   },
   {
@@ -4638,51 +4517,7 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "Svizzera",
     "canale": "ITV4",
-    "link": "https://www.google.com/search?q=ITV4+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Islanders - Colorado Avalanche",
-    "paese": "USA",
-    "canale": "Altitude Sports",
-    "link": "https://www.google.com/search?q=Altitude+Sports+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Islanders - Colorado Avalanche",
-    "paese": "USA",
-    "canale": "MSG Plus",
-    "link": "https://www.google.com/search?q=MSG+Plus+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Islanders - Colorado Avalanche",
-    "paese": "USA",
-    "canale": "MSG Plus (Zone 2)",
-    "link": "https://www.google.com/search?q=MSG+Plus+%28Zone+2%29+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Islanders - Colorado Avalanche",
-    "paese": "USA",
-    "canale": "MSG Plus - Syracuse",
-    "link": "https://www.google.com/search?q=MSG+Plus+-+Syracuse+streaming",
+    "link": "https://www.google.com/search?q=ITV4+live+streaming",
     "tipo": "free"
   },
   {
@@ -4693,37 +4528,15 @@
     "evento": "New York Islanders - Colorado Avalanche",
     "paese": "USA",
     "canale": "NHL Network",
-    "link": "https://www.google.com/search?q=NHL+Network+streaming",
+    "link": "https://www.google.com/search?q=NHL+Network+live+streaming",
     "tipo": "pay"
   },
   {
     "data": "2026-12-07",
-    "ora": "19:50",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Islanda - Maďarsko Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport 2",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+2+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
     "ora": "20:00",
     "sport": "Pallamano",
     "competizione": "Pallamano",
-    "evento": "Islanda - Ungheria",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Grecia - Danimarca",
+    "evento": "Macedonia del Nord - Norvegia",
     "paese": "Portogallo",
     "canale": "RTP Play",
     "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
@@ -4748,7 +4561,7 @@
     "evento": "Guiseley - Notts County",
     "paese": "Inghilterra",
     "canale": "BBC R5SX",
-    "link": "https://www.google.com/search?q=BBC+R5SX+streaming",
+    "link": "https://www.google.com/search?q=BBC+R5SX+live+streaming",
     "tipo": "free"
   },
   {
@@ -4794,17 +4607,6 @@
     "canale": "HBO Max IT",
     "link": "https://www.max.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Francia - Ilhas Faroé",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -5056,7 +4858,7 @@
     "evento": "SPFL - Přímý",
     "paese": "Rep. Ceca",
     "canale": "Premier Sport 2",
-    "link": "https://www.google.com/search?q=Premier+Sport+2+streaming",
+    "link": "https://www.google.com/search?q=Premier+Sport+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5209,19 +5011,8 @@
     "competizione": "Calcio",
     "evento": "Chibernian - Reidzers",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Chibernian - Reidzers",
-    "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5232,7 +5023,7 @@
     "evento": "Siviglia - Málaga",
     "paese": "Grecia",
     "canale": "Magenta Sport 3 L",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+L+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+L+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5243,7 +5034,7 @@
     "evento": "Chibernian - Reidzers",
     "paese": "Grecia",
     "canale": "Magenta Sport Start",
-    "link": "https://www.google.com/search?q=Magenta+Sport+Start+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+Start+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5278,6 +5069,17 @@
     "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga • 15ª Giornata",
+    "evento": "Siviglia - Málaga",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 1",
+    "link": "https://www.google.com/search?q=Premier+Sports+1+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-07",
@@ -5348,23 +5150,34 @@
   {
     "data": "2026-12-07",
     "ora": "21:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Islanda - Ungheria",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Francia - Ilhas Faroé",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Scottish Premiership • 17ª Giornata",
     "evento": "Hibernian - Rangers",
     "paese": "Portogallo",
     "canale": "Sport TV 3",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
-    "paese": "Rep. Ceca",
-    "canale": "Nova Sport 4",
-    "link": "https://sport.nova.cz/",
     "tipo": "pay"
   },
   {
@@ -5528,19 +5341,8 @@
     "competizione": "Liga Portugal",
     "evento": "Alverca - Moreirense",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Alverca - Moreirense",
-    "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5573,8 +5375,8 @@
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Inghilterra",
     "canale": "SkySp+",
-    "link": "https://www.google.com/search?q=SkySp%2B+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp%2B+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5584,8 +5386,8 @@
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Inghilterra",
     "canale": "SkySp+HD",
-    "link": "https://www.google.com/search?q=SkySp%2BHD+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp%2BHD+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5595,8 +5397,19 @@
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 1",
-    "link": "https://www.google.com/search?q=Sky+Sports+1+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+1+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Regular Season",
+    "evento": "Indiana Pacers - Miami Heat",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -5606,7 +5419,7 @@
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Belgio",
     "canale": "DAZN 1",
-    "link": "https://www.dazn.com/",
+    "link": "https://www.google.com/search?q=DAZN+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5617,7 +5430,7 @@
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Brasile",
     "canale": "ESPN 4",
-    "link": "https://www.google.com/search?q=ESPN+4+streaming",
+    "link": "https://www.google.com/search?q=ESPN+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5649,19 +5462,8 @@
     "competizione": "NBA",
     "evento": "Idiana Peisers - Maiami Chit",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Idiana Peisers - Maiami Chit",
-    "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5673,6 +5475,28 @@
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Rangers - New Jersey Devils",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Regular Season",
+    "evento": "Indiana Pacers - Miami Heat",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.google.com/search?q=Sky+Sports+Main+Event+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5713,11 +5537,11 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "New York Rangers - New Jersey Devils",
-    "paese": "USA",
-    "canale": "MSG Plus",
-    "link": "https://www.google.com/search?q=MSG+Plus+streaming",
-    "tipo": "free"
+    "evento": "Tampa Bay Lightning - Columbus Blue Jackets",
+    "paese": "Svezia",
+    "canale": "[VIASPOH] V Sport Premium",
+    "link": "https://www.google.com/search?q=%5BVIASPOH%5D+V+Sport+Premium+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5725,10 +5549,10 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "New York Rangers - New Jersey Devils",
-    "paese": "USA",
-    "canale": "MSG Plus - Syracuse",
-    "link": "https://www.google.com/search?q=MSG+Plus+-+Syracuse+streaming",
-    "tipo": "free"
+    "paese": "Svezia",
+    "canale": "[VSPOVIS] V Sport Vinter",
+    "link": "https://www.google.com/search?q=%5BVSPOVIS%5D+V+Sport+Vinter+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5745,45 +5569,23 @@
     "data": "2026-12-08",
     "ora": "01:30",
     "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Toronto Raptors - Charlotte Hornets",
+    "paese": "Canada",
+    "canale": "RDS2",
+    "link": "https://www.google.com/search?q=RDS2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
     "competizione": "Basketball",
     "evento": "Pelicans Pre - Game",
     "paese": "USA",
     "canale": "Gulf Coast Sports and Entertainment Network",
     "link": "https://www.ertflix.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Toronto Raptors - Charlotte Hornets",
-    "paese": "USA",
-    "canale": "NBA League Pass 1",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+1+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Toronto Raptors - Charlotte Hornets",
-    "paese": "USA",
-    "canale": "NBA League Pass 2",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+2+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Toronto Raptors - Charlotte Hornets",
-    "paese": "USA",
-    "canale": "NBA League Pass/MLS Direct Kick HDTV",
-    "link": "https://www.google.com/search?q=NBA+League+Pass%2FMLS+Direct+Kick+HDTV+streaming",
-    "tipo": "pay"
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -5794,51 +5596,7 @@
     "paese": "USA",
     "canale": "Gulf Coast Sports and Entertainment Network",
     "link": "https://www.ertflix.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "New Orleans Pelicans - Golden State Warriors",
-    "paese": "USA",
-    "canale": "NBA League Pass 5",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+5+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "New Orleans Pelicans - Golden State Warriors",
-    "paese": "USA",
-    "canale": "NBA League Pass 6",
-    "link": "https://www.google.com/search?q=NBA+League+Pass+6+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "New Orleans Pelicans - Golden State Warriors",
-    "paese": "USA",
-    "canale": "NBC Sports Bay Area",
-    "link": "https://www.google.com/search?q=NBC+Sports+Bay+Area+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "New Orleans Pelicans - Golden State Warriors",
-    "paese": "USA",
-    "canale": "NBC Sports Bay Area Outer Market",
-    "link": "https://www.google.com/search?q=NBC+Sports+Bay+Area+Outer+Market+streaming",
-    "tipo": "pay"
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -5848,7 +5606,18 @@
     "evento": "NFL: Football - Bühne",
     "paese": "Austria",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:10",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "NFL: Football - Bühne",
+    "paese": "Finlandia",
+    "canale": "RTL",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -5859,8 +5628,19 @@
     "evento": "NFL: Football - Bühne",
     "paese": "Portogallo",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5870,7 +5650,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Belgio",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -5881,7 +5661,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Brasile",
     "canale": "ESPN 2",
-    "link": "https://www.google.com/search?q=ESPN+2+streaming",
+    "link": "https://www.google.com/search?q=ESPN+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5892,8 +5672,151 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CFPL - A Channel London",
+    "link": "https://www.google.com/search?q=CFPL+-+A+Channel+London+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CFTK",
+    "link": "https://www.google.com/search?q=CFTK+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CJDC",
+    "link": "https://www.google.com/search?q=CJDC+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - Atlantic",
+    "link": "https://www.google.com/search?q=CTV+Two+-+Atlantic+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - Barrie",
+    "link": "https://www.google.com/search?q=CTV+Two+-+Barrie+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - London/Windsor",
+    "link": "https://www.google.com/search?q=CTV+Two+-+London%2FWindsor+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - Ottawa",
+    "link": "https://www.google.com/search?q=CTV+Two+-+Ottawa+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - Toronto",
+    "link": "https://www.google.com/search?q=CTV+Two+-+Toronto+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two - Vancouver/Victoria",
+    "link": "https://www.google.com/search?q=CTV+Two+-+Vancouver%2FVictoria+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "CTV Two Alberta",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "KOMO-DT",
+    "link": "https://www.google.com/search?q=KOMO-DT+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "WCVB Satellite",
+    "link": "https://www.google.com/search?q=WCVB+Satellite+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Canada",
+    "canale": "WCVB-DT",
+    "link": "https://www.google.com/search?q=WCVB-DT+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -5958,7 +5881,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Inghilterra",
     "canale": "Sky Sports NFL",
-    "link": "https://www.google.com/search?q=Sky+Sports+NFL+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+NFL+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5969,8 +5892,8 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Inghilterra",
     "canale": "SkySp ActionHD",
-    "link": "https://www.google.com/search?q=SkySp+ActionHD+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp+ActionHD+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -5978,9 +5901,20 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 13",
     "evento": "Seattle Seahawks - Dallas Cowboys",
-    "paese": "Messico",
-    "canale": "ESPN MX",
-    "link": "https://www.google.com/search?q=ESPN+MX+streaming",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Action",
+    "link": "https://www.google.com/search?q=Sky+Sports+Action+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 13",
+    "evento": "Seattle Seahawks - Dallas Cowboys",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.google.com/search?q=Sky+Sports+Main+Event+live+streaming",
     "tipo": "pay"
   },
   {
@@ -5991,7 +5925,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Polonia",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
     "tipo": "free"
   },
   {
@@ -6002,7 +5936,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 1",
-    "link": "https://www.google.com/search?q=Sky+Sports+1+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sports+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6013,18 +5947,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "Rep. Ceca",
     "canale": "Sky Sports 3",
-    "link": "https://www.google.com/search?q=Sky+Sports+3+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 13",
-    "evento": "Seattle Seahawks - Dallas Cowboys",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
+    "link": "https://www.google.com/search?q=Sky+Sports+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6057,7 +5980,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "USA",
     "canale": "ABC National Feed",
-    "link": "https://www.google.com/search?q=ABC+National+Feed+streaming",
+    "link": "https://www.google.com/search?q=ABC+National+Feed+live+streaming",
     "tipo": "free"
   },
   {
@@ -6068,7 +5991,7 @@
     "evento": "Seattle Seahawks - Dallas Cowboys",
     "paese": "USA",
     "canale": "ABC National Feed Pacific",
-    "link": "https://www.google.com/search?q=ABC+National+Feed+Pacific+streaming",
+    "link": "https://www.google.com/search?q=ABC+National+Feed+Pacific+live+streaming",
     "tipo": "free"
   },
   {
@@ -6110,6 +6033,28 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Vancouver Canucks - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 7",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Vancouver Canucks - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 8",
+    "link": "https://www.google.com/search?q=GAME+8+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Vancouver Canucks - Washington Capitals",
     "paese": "Germania",
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
@@ -6143,10 +6088,21 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Vancouver Canucks - Washington Capitals",
+    "paese": "Svezia",
+    "canale": "[VSSPXHD] V Sport Extra",
+    "link": "https://www.google.com/search?q=%5BVSSPXHD%5D+V+Sport+Extra+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Vancouver Canucks - Washington Capitals",
     "paese": "USA",
     "canale": "Monumental Sports Network",
-    "link": "https://www.google.com/search?q=Monumental+Sports+Network+streaming",
-    "tipo": "pay"
+    "link": "https://www.google.com/search?q=Monumental+Sports+Network+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -6177,19 +6133,8 @@
     "competizione": "Liga Endesa",
     "evento": "bartselona - Geida",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "12:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "bartselona - Geida",
-    "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6244,7 +6189,7 @@
     "evento": "NEC Red Rockets Kawasaki - Ezcacibasi Peron Istanbul (skupina A)",
     "paese": "Rep. Ceca",
     "canale": "STVR Šport",
-    "link": "https://www.google.com/search?q=STVR+%C5%A0port+streaming",
+    "link": "https://www.google.com/search?q=STVR+%C5%A0port+live+streaming",
     "tipo": "free"
   },
   {
@@ -6257,6 +6202,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "15:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "Dubai Capitals - Sharjah Warriorz",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -6277,7 +6233,7 @@
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 1 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+1+D+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6289,17 +6245,6 @@
     "paese": "Portogallo",
     "canale": "A Bola TV",
     "link": "https://www.abola.pt/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "15:20",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
     "tipo": "free"
   },
   {
@@ -6353,19 +6298,8 @@
     "competizione": "Liga Endesa",
     "evento": "Koroynia - Real Madritis",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Liga Endesa",
-    "evento": "Koroynia - Real Madritis",
-    "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6376,7 +6310,7 @@
     "evento": "bachtsesechir - botevgrad",
     "paese": "Grecia",
     "canale": "Novasports5HD",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports5HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -6387,7 +6321,7 @@
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 2 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+2+D+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6420,7 +6354,7 @@
     "evento": "Futbal - Orange",
     "paese": "Rep. Ceca",
     "canale": "STVR Šport",
-    "link": "https://www.google.com/search?q=STVR+%C5%A0port+streaming",
+    "link": "https://www.google.com/search?q=STVR+%C5%A0port+live+streaming",
     "tipo": "free"
   },
   {
@@ -6447,36 +6381,14 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "17:50",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Slovacchia - Nemecko Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "17:57",
     "sport": "Pallavolo",
     "competizione": "Voleibol • Finale",
     "evento": "Jogo De Voleibol - Tsv Hartberg",
     "paese": "Portogallo",
     "canale": "BTV1",
-    "link": "https://www.google.com/search?q=BTV1+streaming",
+    "link": "https://www.google.com/search?q=BTV1+live+streaming",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Champions League",
-    "evento": "Galatasarai - Panathinaikos",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -6486,7 +6398,7 @@
     "evento": "Galatasarai - Panathinaikos",
     "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6497,8 +6409,8 @@
     "evento": "Aluron CMC Warta Zawiercie - Guaguas Las Palmas",
     "paese": "Messico",
     "canale": "Claro Sports 1",
-    "link": "https://www.google.com/search?q=Claro+Sports+1+streaming",
-    "tipo": "pay"
+    "link": "https://www.google.com/search?q=Claro+Sports+1+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -6518,31 +6430,9 @@
     "competizione": "Champions League",
     "evento": "Peristeri - Moyrthia",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Champions League",
-    "evento": "Peristeri - Moyrthia",
-    "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:40",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -6607,7 +6497,7 @@
     "evento": "Viking FK - Feyenoord",
     "paese": "Brasile",
     "canale": "SPACE",
-    "link": "https://www.google.com/search?q=SPACE+streaming",
+    "link": "https://www.google.com/search?q=SPACE+live+streaming",
     "tipo": "free"
   },
   {
@@ -6618,7 +6508,18 @@
     "evento": "Villarreal - Sabah FK",
     "paese": "Brasile",
     "canale": "TNT",
-    "link": "https://www.google.com/search?q=TNT+streaming",
+    "link": "https://www.google.com/search?q=TNT+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "Canada",
+    "canale": "One Soccer",
+    "link": "https://www.google.com/search?q=One+Soccer+live+streaming",
     "tipo": "free"
   },
   {
@@ -6716,30 +6617,8 @@
     "competizione": "Champions League",
     "evento": "Vigiareal - Sabach",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Viking FK - Feyenoord",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 7",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Vigiareal - Sabach",
-    "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -6750,7 +6629,7 @@
     "evento": "Viking FK - Feyenoord",
     "paese": "Grecia",
     "canale": "Magenta Sport 7",
-    "link": "https://www.google.com/search?q=Magenta+Sport+7+streaming",
+    "link": "https://7plus.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -6772,7 +6651,29 @@
     "evento": "Villarreal - Sabah FK",
     "paese": "Inghilterra",
     "canale": "Virgin Media Two",
-    "link": "https://www.google.com/search?q=Virgin+Media+Two+streaming",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 4",
+    "link": "https://www.google.com/search?q=TNT+Sports+4+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "Irlanda",
+    "canale": "Virgin Media Two",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
     "tipo": "free"
   },
   {
@@ -7052,35 +6953,24 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "18:50",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "BC Prievidza - Benfica Lisabon Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport 2",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+2+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "19:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "PAOK - bosna",
-    "paese": "Grecia",
-    "canale": "Novasports Prime",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "19:27",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
     "evento": "SLB - FIBA Europe Cup",
     "paese": "Portogallo",
     "canale": "BTV1",
-    "link": "https://www.google.com/search?q=BTV1+streaming",
+    "link": "https://www.google.com/search?q=BTV1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Manchester Utd - Lipsia",
+    "paese": "Irlanda",
+    "canale": "MUTV",
+    "link": "https://www.google.com/search?q=MUTV+live+streaming",
     "tipo": "free"
   },
   {
@@ -7102,8 +6992,19 @@
     "evento": "Le Man - dertona",
     "paese": "Grecia",
     "canale": "Novasports4HD",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports4HD+live+streaming",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Manchester Utd - Lipsia",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 2",
+    "link": "https://www.google.com/search?q=TNT+Sports+2+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -7140,20 +7041,9 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "20:20",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Serbia - Švédsko Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "20:25",
     "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
+    "competizione": "Champions League",
     "evento": "Manchester Utd - Lipsia",
     "paese": "Germania",
     "canale": "DAZN 1 DE",
@@ -7168,8 +7058,8 @@
     "evento": "West Brom - Cardiff City",
     "paese": "Inghilterra",
     "canale": "SkySp+",
-    "link": "https://www.google.com/search?q=SkySp%2B+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp%2B+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -7179,8 +7069,8 @@
     "evento": "West Brom - Cardiff City",
     "paese": "Inghilterra",
     "canale": "SkySp+HD",
-    "link": "https://www.google.com/search?q=SkySp%2BHD+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=SkySp%2BHD+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -7190,7 +7080,7 @@
     "evento": "Sporting CP (Fase De Liga - 6.ªj)",
     "paese": "Portogallo",
     "canale": "Sporting TV",
-    "link": "https://www.google.com/search?q=Sporting+TV+streaming",
+    "link": "https://www.google.com/search?q=Sporting+TV+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7241,17 +7131,6 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Albania",
-    "canale": "Tring Sport 1",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Roma - Sporting Lisbona",
     "paese": "Albania",
@@ -7267,17 +7146,6 @@
     "evento": "Napoli - Club Brugge",
     "paese": "Albania",
     "canale": "Tring Sport 1",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Albania",
-    "canale": "Tring Sport 4",
     "link": "https://tring.al/",
     "tipo": "pay"
   },
@@ -7344,19 +7212,8 @@
     "evento": "West Ham - Middlesbrough",
     "paese": "Brasile",
     "canale": "ESPN",
-    "link": "https://www.google.com/search?q=ESPN+streaming",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Brasile",
-    "canale": "SPACE",
-    "link": "https://www.google.com/search?q=SPACE+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -7366,8 +7223,8 @@
     "evento": "Barcellona - Manchester City",
     "paese": "Brasile",
     "canale": "TNT",
-    "link": "https://www.google.com/search?q=TNT+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=TNT+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-08",
@@ -7377,28 +7234,6 @@
     "evento": "Barcellona - Manchester City",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -7454,17 +7289,6 @@
     "evento": "Barcellona - Manchester City",
     "paese": "Francia",
     "canale": "Canal+ Live 2",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Francia",
-    "canale": "Canal+ Live 4",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
@@ -7563,96 +7387,8 @@
     "competizione": "Champions League",
     "evento": "AEK - Galatasarai",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "AEK - Galatasarai",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 2",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "bartselona - Madsester Siti",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Aston Vila - Pari Sen Zermen",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Roma - Sporting Lisbona",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Madsester Giounaited - Leipsia",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 7",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "bagern Monachou - Slavia Pragas",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 8",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Napoli - Klab briz",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 9",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "AEK - Galatasarai",
-    "paese": "Grecia",
     "canale": "Magenta Sport",
-    "link": "https://www.google.com/search?q=Magenta+Sport+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7663,7 +7399,7 @@
     "evento": "AEK - Galatasarai",
     "paese": "Grecia",
     "canale": "Magenta Sport 2",
-    "link": "https://www.google.com/search?q=Magenta+Sport+2+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7674,7 +7410,7 @@
     "evento": "bartselona - Madsester Siti",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7685,7 +7421,7 @@
     "evento": "Aston Vila - Pari Sen Zermen",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7696,7 +7432,7 @@
     "evento": "Roma - Sporting Lisbona",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7707,7 +7443,7 @@
     "evento": "Madsester Giounaited - Leipsia",
     "paese": "Grecia",
     "canale": "Magenta Sport 7",
-    "link": "https://www.google.com/search?q=Magenta+Sport+7+streaming",
+    "link": "https://7plus.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -7718,7 +7454,7 @@
     "evento": "bagern Monachou - Slavia Pragas",
     "paese": "Grecia",
     "canale": "Magenta Sport 8",
-    "link": "https://www.google.com/search?q=Magenta+Sport+8+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+8+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7729,7 +7465,7 @@
     "evento": "Napoli - Klab briz",
     "paese": "Grecia",
     "canale": "Magenta Sport 9",
-    "link": "https://www.google.com/search?q=Magenta+Sport+9+streaming",
+    "link": "https://www.9now.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -7740,19 +7476,8 @@
     "evento": "bartselona - Madsester Siti",
     "paese": "Grecia",
     "canale": "Magenta Sport Start",
-    "link": "https://www.google.com/search?q=Magenta+Sport+Start+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+Start+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Tenerifi - Lodon Laions",
-    "paese": "Grecia",
-    "canale": "Novasports Start",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -7803,11 +7528,11 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
+    "evento": "Barcellona - Manchester City",
     "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
+    "canale": "Virgin Media Two",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -7815,9 +7540,9 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
-    "paese": "Inghilterra",
+    "paese": "Irlanda",
     "canale": "Virgin Media Two",
-    "link": "https://www.google.com/search?q=Virgin+Media+Two+streaming",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
     "tipo": "free"
   },
   {
@@ -7859,17 +7584,6 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -7960,7 +7674,7 @@
     "evento": "Barcellona - Manchester City",
     "paese": "Messico",
     "canale": "ESPN 2",
-    "link": "https://www.google.com/search?q=ESPN+2+streaming",
+    "link": "https://www.google.com/search?q=ESPN+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -7993,17 +7707,6 @@
     "evento": "Aston Villa - PSG",
     "paese": "Polonia",
     "canale": "Canal+ Extra 2 PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Polonia",
-    "canale": "Canal+ Extra 3 PL",
     "link": "https://www.canalplus.com/pl/",
     "tipo": "pay"
   },
@@ -8078,17 +7781,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Portogallo",
-    "canale": "DAZN 2 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Aston Villa - PSG",
     "paese": "Portogallo",
     "canale": "DAZN 3 PT",
@@ -8144,17 +7836,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Romania",
-    "canale": "Digi Sport 3",
-    "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "Romania",
     "canale": "Prima Sport 1",
@@ -8169,17 +7850,6 @@
     "evento": "Aston Villa - PSG",
     "paese": "Romania",
     "canale": "Prima Sport 2",
-    "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Romania",
-    "canale": "Prima Sport 3",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
   },
@@ -8224,17 +7894,6 @@
     "evento": "Napoli - Club Brugge",
     "paese": "Serbia",
     "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8330,17 +7989,6 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones 4",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Roma - Sporting Lisbona",
     "paese": "Spagna",
@@ -8356,17 +8004,6 @@
     "evento": "Napoli - Club Brugge",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 4",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones 5",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
@@ -8401,6 +8038,28 @@
     "paese": "Spagna",
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Aston Villa - PSG",
+    "paese": "Svezia",
+    "canale": "[VIAFOHD] V Sport Fotboll",
+    "link": "https://www.google.com/search?q=%5BVIAFOHD%5D+V+Sport+Fotboll+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Roma - Sporting Lisbona",
+    "paese": "Svezia",
+    "canale": "[VSSPXHD] V Sport Extra",
+    "link": "https://www.google.com/search?q=%5BVSSPXHD%5D+V+Sport+Extra+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8471,17 +8130,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Manchester Utd - Lipsia",
-    "paese": "Ungheria",
-    "canale": "Sport 2 HU",
-    "link": "https://www.sport1tv.hu/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "22:10",
     "sport": "Pallavolo",
     "competizione": "Champions League",
@@ -8510,7 +8158,7 @@
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 1 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+1+D+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8532,8 +8180,19 @@
     "evento": "Osasco - União Corinthians",
     "paese": "Brasile",
     "canale": "ESPN 2",
-    "link": "https://www.google.com/search?q=ESPN+2+streaming",
+    "link": "https://www.google.com/search?q=ESPN+2+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "00:30",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA",
+    "evento": "Alabama - Houston",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -8543,7 +8202,7 @@
     "evento": "Alabama - Houston",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8556,6 +8215,61 @@
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Philadelphia Flyers",
+    "paese": "Canada",
+    "canale": "GAME 10",
+    "link": "https://www.google.com/search?q=GAME+10+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Vegas Golden Knights",
+    "paese": "Canada",
+    "canale": "GAME 2",
+    "link": "https://www.google.com/search?q=GAME+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Philadelphia Flyers",
+    "paese": "Canada",
+    "canale": "GAME 9",
+    "link": "https://www.9now.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Vegas Golden Knights",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 1",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Philadelphia Flyers",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 4",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+4+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -8640,10 +8354,43 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Winnipeg Jets - Philadelphia Flyers",
-    "paese": "USA",
-    "canale": "NBC Sports Philadelphia",
-    "link": "https://www.google.com/search?q=NBC+Sports+Philadelphia+streaming",
+    "paese": "Svezia",
+    "canale": "[VIASPHD] V Sport 1",
+    "link": "https://www.google.com/search?q=%5BVIASPHD%5D+V+Sport+1+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Anaheim Ducks",
+    "paese": "Svezia",
+    "canale": "[VSPOVIS] V Sport Vinter",
+    "link": "https://www.google.com/search?q=%5BVSPOVIS%5D+V+Sport+Vinter+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Pittsburgh Penguins - Chicago Blackhawks",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:30",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket Daily - AUS v NZL First Test Day 1",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -8662,9 +8409,9 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Pittsburgh Penguins - Chicago Blackhawks",
-    "paese": "USA",
-    "canale": "CHSN Chicago Sports Network",
-    "link": "https://www.google.com/search?q=CHSN+Chicago+Sports+Network+streaming",
+    "paese": "Svezia",
+    "canale": "[VIASPOH] V Sport Premium",
+    "link": "https://www.google.com/search?q=%5BVIASPOH%5D+V+Sport+Premium+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8686,7 +8433,51 @@
     "evento": "Pittsburgh Penguins - Chicago Blackhawks",
     "paese": "USA",
     "canale": "TNT HD (Pacific)",
-    "link": "https://www.google.com/search?q=TNT+HD+%28Pacific%29+streaming",
+    "link": "https://www.google.com/search?q=TNT+HD+%28Pacific%29+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Calgary Flames - Nashville Predators",
+    "paese": "Canada",
+    "canale": "GAME 11",
+    "link": "https://www.google.com/search?q=GAME+11+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Edmonton Oilers",
+    "paese": "Canada",
+    "canale": "GAME 12",
+    "link": "https://www.google.com/search?q=GAME+12+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "St. Louis Blues - Colorado Avalanche",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 5",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+5+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Calgary Flames - Nashville Predators",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 6",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+6+live+streaming",
     "tipo": "free"
   },
   {
@@ -8721,6 +8512,17 @@
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Edmonton Oilers",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -8774,8 +8576,19 @@
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 2 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+2+D+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "03:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA",
+    "evento": "Geórgia - Duke",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -8785,29 +8598,40 @@
     "evento": "Geórgia - Duke",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
     "data": "2026-12-09",
     "ora": "03:00",
     "sport": "Cricket",
-    "competizione": "Music & Radio",
+    "competizione": "TEST • 1° Match",
     "evento": "Australia - Nuova Zelanda",
     "paese": "Inghilterra",
     "canale": "BBC R5SX",
-    "link": "https://www.google.com/search?q=BBC+R5SX+streaming",
+    "link": "https://www.google.com/search?q=BBC+R5SX+live+streaming",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "03:00",
+    "sport": "Cricket",
+    "competizione": "TEST • 1° Match",
+    "evento": "Australia - Nuova Zelanda",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
     "ora": "03:20",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: Test Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 1 S1",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
     "tipo": "free"
   },
   {
@@ -8838,6 +8662,105 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 10",
+    "link": "https://www.google.com/search?q=GAME+10+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 13",
+    "link": "https://www.google.com/search?q=GAME+13+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 14",
+    "link": "https://www.google.com/search?q=GAME+14+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 2",
+    "link": "https://www.google.com/search?q=GAME+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 4",
+    "link": "https://www.google.com/search?q=GAME+4+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 5",
+    "link": "https://www.google.com/search?q=GAME+5+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 7",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
+    "paese": "Canada",
+    "canale": "GAME 8",
+    "link": "https://www.google.com/search?q=GAME+8+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "San Jose Sharks - Seattle Kraken",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
@@ -8860,20 +8783,9 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "San Jose Sharks - Seattle Kraken",
-    "paese": "USA",
-    "canale": "NBC Sports California",
-    "link": "https://www.google.com/search?q=NBC+Sports+California+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "04:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "San Jose Sharks - Seattle Kraken",
-    "paese": "USA",
-    "canale": "NBC Sports California Outer Market",
-    "link": "https://www.google.com/search?q=NBC+Sports+California+Outer+Market+streaming",
+    "paese": "Svezia",
+    "canale": "[VSPOVIS] V Sport Vinter",
+    "link": "https://www.google.com/search?q=%5BVSPOVIS%5D+V+Sport+Vinter+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8881,10 +8793,10 @@
     "ora": "06:00",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: Test Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 1 S2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
     "tipo": "free"
   },
   {
@@ -8892,10 +8804,21 @@
     "ora": "08:20",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: Test Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 1 S3",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "10:50",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "Australia - NZL Day 1 Wrap. A",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
     "tipo": "free"
   },
   {
@@ -8906,7 +8829,7 @@
     "evento": "Pierluigi Basile - Moise Kouame",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8927,19 +8850,8 @@
     "competizione": "Next Gen ATP Finals",
     "evento": "Pierluigi Basile - Moise Kouame",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Pierluigi Basile - Moise Kouame",
-    "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8950,7 +8862,7 @@
     "evento": "Pierluigi Basile - Moise Kouame",
     "paese": "Inghilterra",
     "canale": "Ayozat TV",
-    "link": "https://www.google.com/search?q=Ayozat+TV+streaming",
+    "link": "https://www.google.com/search?q=Ayozat+TV+live+streaming",
     "tipo": "free"
   },
   {
@@ -8962,6 +8874,17 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports Tennis",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Tennis",
+    "link": "https://www.google.com/search?q=Sky+Sports+Tennis+live+streaming",
     "tipo": "pay"
   },
   {
@@ -8994,7 +8917,7 @@
     "evento": "ATP Finals - Přímý",
     "paese": "Rep. Ceca",
     "canale": "Premier Sport 1",
-    "link": "https://www.google.com/search?q=Premier+Sport+1+streaming",
+    "link": "https://www.google.com/search?q=Premier+Sport+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9007,6 +8930,17 @@
     "canale": "M+ Deportes 2",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "14:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Pierluigi Basile - Moise Kouame",
+    "paese": "Svezia",
+    "canale": "[TV4TESV] TV4 Tennis",
+    "link": "https://www.google.com/search?q=%5BTV4TESV%5D+TV4+Tennis+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -9032,14 +8966,14 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "15:20",
+    "ora": "15:00",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
-    "tipo": "free"
+    "evento": "Sharjah Warriorz - Abu Dhabi Knight Riders",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -9060,7 +8994,7 @@
     "evento": "Jan Kumstat - Rei Sakamoto",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9081,19 +9015,8 @@
     "competizione": "Next Gen ATP Finals",
     "evento": "Jan Kumstat - Rei Sakamoto",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "15:30",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Jan Kumstat - Rei Sakamoto",
-    "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9126,7 +9049,7 @@
     "evento": "Zirineios AON - Olympiacos",
     "paese": "Grecia",
     "canale": "ΕΡΤ2",
-    "link": "https://www.ertflix.gr/",
+    "link": "https://www.google.com/search?q=%CE%95%CE%A1%CE%A42+live+streaming",
     "tipo": "free"
   },
   {
@@ -9137,8 +9060,8 @@
     "evento": "Ziraat Bankasi - Montpellier",
     "paese": "Messico",
     "canale": "Claro Sports 1",
-    "link": "https://www.google.com/search?q=Claro+Sports+1+streaming",
-    "tipo": "pay"
+    "link": "https://www.google.com/search?q=Claro+Sports+1+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -9149,17 +9072,6 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "17:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Szolnok - Patrioti Levice Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport 2",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+2+streaming",
     "tipo": "free"
   },
   {
@@ -9213,19 +9125,8 @@
     "competizione": "Champions League",
     "evento": "Trabzonspor - Ritas Vilnious",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Champions League",
-    "evento": "Trabzonspor - Ritas Vilnious",
-    "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9236,7 +9137,7 @@
     "evento": "Lietkabelis - Roma",
     "paese": "Grecia",
     "canale": "Novasports5HD",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports5HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -9260,17 +9161,6 @@
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:40",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Live: International League T20 Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -9313,7 +9203,7 @@
     "evento": "Slovan Bratislava - Shakhtar Donetsk",
     "paese": "Brasile",
     "canale": "SPACE",
-    "link": "https://www.google.com/search?q=SPACE+streaming",
+    "link": "https://www.google.com/search?q=SPACE+live+streaming",
     "tipo": "free"
   },
   {
@@ -9324,8 +9214,8 @@
     "evento": "Betis Siviglia - Como",
     "paese": "Brasile",
     "canale": "TNT",
-    "link": "https://www.google.com/search?q=TNT+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=TNT+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -9422,30 +9312,8 @@
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 2",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Slovan Bratislava - Shakhtar Donetsk",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Betis Siviglia - Como",
-    "paese": "Grecia",
     "canale": "Magenta Sport 2",
-    "link": "https://www.google.com/search?q=Magenta+Sport+2+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9456,7 +9324,7 @@
     "evento": "Slovan Bratislava - Shakhtar Donetsk",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9489,7 +9357,29 @@
     "evento": "Betis Siviglia - Como",
     "paese": "Inghilterra",
     "canale": "Virgin Media Two",
-    "link": "https://www.google.com/search?q=Virgin+Media+Two+streaming",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 3",
+    "link": "https://www.google.com/search?q=TNT+Sports+3+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
+    "paese": "Irlanda",
+    "canale": "Virgin Media Two",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
     "tipo": "free"
   },
   {
@@ -9555,7 +9445,7 @@
     "evento": "Betis Siviglia - Como",
     "paese": "Messico",
     "canale": "ESPN 2",
-    "link": "https://www.google.com/search?q=ESPN+2+streaming",
+    "link": "https://www.google.com/search?q=ESPN+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9720,7 +9610,7 @@
     "evento": "Betis Siviglia - Como",
     "paese": "USA",
     "canale": "UniMas HD (Pacific)",
-    "link": "https://www.google.com/search?q=UniMas+HD+%28Pacific%29+streaming",
+    "link": "https://www.google.com/search?q=UniMas+HD+%28Pacific%29+live+streaming",
     "tipo": "free"
   },
   {
@@ -9775,7 +9665,7 @@
     "evento": "oulm - Manresa",
     "paese": "Grecia",
     "canale": "Novasports4HD",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports4HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -9786,18 +9676,7 @@
     "evento": "Darwin Blanch - Federico Cina",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "19:30",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Darwin Blanch - Federico Cina",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9808,7 +9687,7 @@
     "evento": "Darwin Blanch - Federico Cina",
     "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9819,7 +9698,7 @@
     "evento": "Darwin Blanch - Federico Cina",
     "paese": "Inghilterra",
     "canale": "Ayozat TV",
-    "link": "https://www.google.com/search?q=Ayozat+TV+streaming",
+    "link": "https://www.google.com/search?q=Ayozat+TV+live+streaming",
     "tipo": "free"
   },
   {
@@ -9831,6 +9710,17 @@
     "paese": "Inghilterra",
     "canale": "Sky Sports Tennis",
     "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "19:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Darwin Blanch - Federico Cina",
+    "paese": "Irlanda",
+    "canale": "Sky Sports Tennis",
+    "link": "https://www.google.com/search?q=Sky+Sports+Tennis+live+streaming",
     "tipo": "pay"
   },
   {
@@ -9868,14 +9758,14 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "19:55",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
-    "evento": "Pallacanestro Varese - BMA365 Bamberg Baskets",
-    "paese": "Rep. Ceca",
-    "canale": "Nova Sport 1",
-    "link": "https://sport.nova.cz/",
-    "tipo": "pay"
+    "ora": "19:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Darwin Blanch - Federico Cina",
+    "paese": "Svezia",
+    "canale": "[TV4TESV] TV4 Tennis",
+    "link": "https://www.google.com/search?q=%5BTV4TESV%5D+TV4+Tennis+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -9951,19 +9841,8 @@
     "evento": "Rayo Vallecano - Athletic Bilbao",
     "paese": "Grecia",
     "canale": "Magenta Sport 3 L",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+L+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+L+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "Chapoel Ierousalim - tsedevita Olibia",
-    "paese": "Grecia",
-    "canale": "Novasports Start",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -10044,17 +9923,6 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "20:20",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Ukrajina - Francúzsko Priamy",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+streaming",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "20:25",
     "sport": "Calcio",
     "competizione": "Champions League",
@@ -10083,19 +9951,8 @@
     "evento": "Voleibol Cev Cup - Sporting Lisbona",
     "paese": "Portogallo",
     "canale": "Sporting TV",
-    "link": "https://www.google.com/search?q=Sporting+TV+streaming",
+    "link": "https://www.google.com/search?q=Sporting+TV+live+streaming",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "20:25",
-    "sport": "Pallavolo",
-    "competizione": "Champions League",
-    "evento": "Verona - Tours Vb",
-    "paese": "Rep. Ceca",
-    "canale": "JOJ Šport 2",
-    "link": "https://www.google.com/search?q=JOJ+%C5%A0port+2+streaming",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -10121,24 +9978,13 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket",
-    "evento": "boyrgos - Aris",
-    "paese": "Grecia",
-    "canale": "Novasports Prime",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "20:50",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Nord - Pas",
     "paese": "Germania",
     "canale": "Sky Sport Austria 6",
-    "link": "https://www.google.com/search?q=Sky+Sport+Austria+6+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sport+Austria+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10281,7 +10127,7 @@
     "evento": "Arsenal - Real Madrid",
     "paese": "Belgio",
     "canale": "VTM 2",
-    "link": "https://www.google.com/search?q=VTM+2+streaming",
+    "link": "https://www.google.com/search?q=VTM+2+live+streaming",
     "tipo": "free"
   },
   {
@@ -10325,7 +10171,7 @@
     "evento": "Joel Josef Schwaerzler - Martin Landaluce",
     "paese": "Brasile",
     "canale": "ESPN 3",
-    "link": "https://www.google.com/search?q=ESPN+3+streaming",
+    "link": "https://www.google.com/search?q=ESPN+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10336,7 +10182,7 @@
     "evento": "Southampton - Burnley",
     "paese": "Brasile",
     "canale": "ESPN 4",
-    "link": "https://www.google.com/search?q=ESPN+4+streaming",
+    "link": "https://www.google.com/search?q=ESPN+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10347,7 +10193,7 @@
     "evento": "PSV - Atlético Madrid",
     "paese": "Brasile",
     "canale": "SPACE",
-    "link": "https://www.google.com/search?q=SPACE+streaming",
+    "link": "https://www.google.com/search?q=SPACE+live+streaming",
     "tipo": "free"
   },
   {
@@ -10358,7 +10204,18 @@
     "evento": "Liverpool - Porto",
     "paese": "Brasile",
     "canale": "TNT",
-    "link": "https://www.google.com/search?q=TNT+streaming",
+    "link": "https://www.google.com/search?q=TNT+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "PSV - Atlético Madrid",
+    "paese": "Canada",
+    "canale": "One Soccer",
+    "link": "https://www.google.com/search?q=One+Soccer+live+streaming",
     "tipo": "free"
   },
   {
@@ -10654,107 +10511,8 @@
     "competizione": "Champions League • Fase a gironi",
     "evento": "Arsenal - Real Madrid",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Arsenal - Real Madrid",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 2",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "dortmoud - Ider",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Liverpool - Porto",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "PSV Aidchofen - Atletiko Madritis",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Stoutgardi - Lil",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 7",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Lens - Bodø/Glimt",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 8",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "Lidser - Fenerbachtse",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 9",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Arsenal - Real Madrid",
-    "paese": "Grecia",
     "canale": "MEGA",
-    "link": "https://www.google.com/search?q=MEGA+streaming",
+    "link": "https://www.google.com/search?q=MEGA+live+streaming",
     "tipo": "free"
   },
   {
@@ -10765,7 +10523,7 @@
     "evento": "Arsenal - Real Madrid",
     "paese": "Grecia",
     "canale": "Magenta Sport",
-    "link": "https://www.google.com/search?q=Magenta+Sport+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10776,7 +10534,7 @@
     "evento": "Arsenal - Real Madrid",
     "paese": "Grecia",
     "canale": "Magenta Sport 2",
-    "link": "https://www.google.com/search?q=Magenta+Sport+2+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10787,7 +10545,7 @@
     "evento": "dortmoud - Ider",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10798,7 +10556,7 @@
     "evento": "Liverpool - Porto",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10809,7 +10567,7 @@
     "evento": "PSV Aidchofen - Atletiko Madritis",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10820,7 +10578,7 @@
     "evento": "Joel Josef Schwaerzler - Martin Landaluce",
     "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10831,7 +10589,7 @@
     "evento": "Stoutgardi - Lil",
     "paese": "Grecia",
     "canale": "Magenta Sport 7",
-    "link": "https://www.google.com/search?q=Magenta+Sport+7+streaming",
+    "link": "https://7plus.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -10842,7 +10600,7 @@
     "evento": "Lens - Bodø/Glimt",
     "paese": "Grecia",
     "canale": "Magenta Sport 8",
-    "link": "https://www.google.com/search?q=Magenta+Sport+8+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+8+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10853,7 +10611,7 @@
     "evento": "Lidser - Fenerbachtse",
     "paese": "Grecia",
     "canale": "Magenta Sport 9",
-    "link": "https://www.google.com/search?q=Magenta+Sport+9+streaming",
+    "link": "https://www.9now.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -10864,7 +10622,7 @@
     "evento": "dortmoud - Ider",
     "paese": "Grecia",
     "canale": "Magenta Sport Start",
-    "link": "https://www.google.com/search?q=Magenta+Sport+Start+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+Start+live+streaming",
     "tipo": "pay"
   },
   {
@@ -10919,7 +10677,40 @@
     "evento": "Liverpool - Porto",
     "paese": "Inghilterra",
     "canale": "Virgin Media Two",
-    "link": "https://www.google.com/search?q=Virgin+Media+Two+streaming",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 1",
+    "link": "https://www.google.com/search?q=Premier+Sports+1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Irlanda",
+    "canale": "RTE Two",
+    "link": "https://www.rte.ie/player/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Liverpool - Porto",
+    "paese": "Irlanda",
+    "canale": "Virgin Media Two",
+    "link": "https://www.google.com/search?q=Virgin+Media+Two+live+streaming",
     "tipo": "free"
   },
   {
@@ -10930,7 +10721,7 @@
     "evento": "Radiocronaca - Borussia Dortmund-Inter",
     "paese": "Italia",
     "canale": "Inter TV",
-    "link": "https://www.google.com/search?q=Inter+TV+streaming",
+    "link": "https://www.google.com/search?q=Inter+TV+live+streaming",
     "tipo": "free"
   },
   {
@@ -11040,7 +10831,7 @@
     "evento": "PSV - Atlético Madrid",
     "paese": "Messico",
     "canale": "ESPN 2",
-    "link": "https://www.google.com/search?q=ESPN+2+streaming",
+    "link": "https://www.google.com/search?q=ESPN+2+live+streaming",
     "tipo": "pay"
   },
   {
@@ -11542,6 +11333,17 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Liverpool - Porto",
+    "paese": "Svezia",
+    "canale": "[VIASPHD] V Sport 1",
+    "link": "https://www.google.com/search?q=%5BVIASPHD%5D+V+Sport+1+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Borussia Dortmund - Inter",
     "paese": "Svizzera",
@@ -11612,7 +11414,7 @@
     "evento": "Liverpool - Porto",
     "paese": "USA",
     "canale": "UniMas HD (Pacific)",
-    "link": "https://www.google.com/search?q=UniMas+HD+%28Pacific%29+streaming",
+    "link": "https://www.google.com/search?q=UniMas+HD+%28Pacific%29+live+streaming",
     "tipo": "free"
   },
   {
@@ -11656,8 +11458,30 @@
     "evento": "FIS Skispringen Weltcup: Wisla: Einzelspringen: Männer: HS 134",
     "paese": "Svizzera",
     "canale": "Eurosport 1 D",
-    "link": "https://www.eurosport.com/",
+    "link": "https://www.google.com/search?q=Eurosport+1+D+live+streaming",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New Jersey Devils - Detroit Red Wings",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New Jersey Devils - Detroit Red Wings",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 1",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+1+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -11698,6 +11522,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "New Jersey Devils - Detroit Red Wings",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New Jersey Devils - Detroit Red Wings",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -11733,8 +11568,8 @@
     "evento": "New Jersey Devils - Detroit Red Wings",
     "paese": "USA",
     "canale": "truTV HD (Pacific)",
-    "link": "https://www.google.com/search?q=truTV+HD+%28Pacific%29+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=truTV+HD+%28Pacific%29+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -11749,13 +11584,57 @@
   },
   {
     "data": "2026-12-10",
+    "ora": "02:00",
+    "sport": "Cricket",
+    "competizione": "TEST • 1° Match",
+    "evento": "LIVE: Test Cricket Daily - Australia v New Zealand 1st Test Day 2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
     "ora": "03:20",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: Test Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 2 S1",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Los Angeles Kings - San Jose Sharks",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "03:30",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "W T20 - NZL v BAN G1",
+    "paese": "Australia",
+    "canale": "Fox Sports 505",
+    "link": "https://www.google.com/search?q=Fox+Sports+505+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Los Angeles Kings - San Jose Sharks",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 1",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+1+live+streaming",
     "tipo": "free"
   },
   {
@@ -11786,6 +11665,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Los Angeles Kings - San Jose Sharks",
+    "paese": "Svezia",
+    "canale": "[VIASPOH] V Sport Premium",
+    "link": "https://www.google.com/search?q=%5BVIASPOH%5D+V+Sport+Premium+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Los Angeles Kings - San Jose Sharks",
     "paese": "USA",
     "canale": "TNT",
     "link": "https://www.tntdrama.com/",
@@ -11799,8 +11689,8 @@
     "evento": "Los Angeles Kings - San Jose Sharks",
     "paese": "USA",
     "canale": "TNT HD (Pacific)",
-    "link": "https://www.google.com/search?q=TNT+HD+%28Pacific%29+streaming",
-    "tipo": "free"
+    "link": "https://www.google.com/search?q=TNT+HD+%28Pacific%29+live+streaming",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -11821,7 +11711,18 @@
     "evento": "Los Angeles Kings - San Jose Sharks",
     "paese": "USA",
     "canale": "truTV HD (Pacific)",
-    "link": "https://www.google.com/search?q=truTV+HD+%28Pacific%29+streaming",
+    "link": "https://www.google.com/search?q=truTV+HD+%28Pacific%29+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "05:20",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - The Big Break Day 2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
     "tipo": "free"
   },
   {
@@ -11829,10 +11730,10 @@
     "ora": "06:00",
     "sport": "Cricket",
     "competizione": "Cricket",
-    "evento": "Live: Test Cricket",
-    "paese": "USA",
-    "canale": "Willow Cricket",
-    "link": "https://www.google.com/search?q=Willow+Cricket+streaming",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 2 S2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
     "tipo": "free"
   },
   {
@@ -11848,6 +11749,28 @@
   },
   {
     "data": "2026-12-10",
+    "ora": "08:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - Tea Day 2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "08:20",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 2 S3",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
     "ora": "09:30",
     "sport": "Golf",
     "competizione": "Golf",
@@ -11856,6 +11779,17 @@
     "canale": "Polsat Sport Premium 5",
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "10:50",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "Australia - NZL Day 2 Wrap. A",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -11892,6 +11826,17 @@
   },
   {
     "data": "2026-12-10",
+    "ora": "15:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "Dubai Capitals - Gulf Giants",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 2",
+    "link": "https://www.google.com/search?q=TNT+Sports+2+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
     "ora": "16:30",
     "sport": "Calcio",
     "competizione": "Conference League",
@@ -11908,19 +11853,8 @@
     "competizione": "Conference League",
     "evento": "Kairat Almaty - Universitatea Craiova",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Kairat Almaty - Universitatea Craiova",
-    "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12008,7 +11942,7 @@
     "evento": "Baden - Württemberg",
     "paese": "Germania",
     "canale": "Sky Sport Austria 5",
-    "link": "https://www.google.com/search?q=Sky+Sport+Austria+5+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sport+Austria+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12246,67 +12180,12 @@
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "tselie - Olympiacos",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
     "competizione": "Conference League",
     "evento": "Friburgo - Panathinaikos",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Omonoia - Seltik",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Marseig - Thelta",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 7",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Chapoel ber Seva - Giouvedous",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 8",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Giagelonia - Kristal Palas",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 9",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
+    "canale": "ANT1",
+    "link": "https://www.antenna.gr/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -12316,7 +12195,7 @@
     "evento": "tselie - Olympiacos",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12327,7 +12206,7 @@
     "evento": "Friburgo - Panathinaikos",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12338,7 +12217,7 @@
     "evento": "Omonoia - Seltik",
     "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12349,7 +12228,7 @@
     "evento": "Marseig - Thelta",
     "paese": "Grecia",
     "canale": "Magenta Sport 7",
-    "link": "https://www.google.com/search?q=Magenta+Sport+7+streaming",
+    "link": "https://7plus.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -12360,7 +12239,7 @@
     "evento": "Chapoel ber Seva - Giouvedous",
     "paese": "Grecia",
     "canale": "Magenta Sport 8",
-    "link": "https://www.google.com/search?q=Magenta+Sport+8+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+8+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12371,7 +12250,7 @@
     "evento": "Giagelonia - Kristal Palas",
     "paese": "Grecia",
     "canale": "Magenta Sport 9",
-    "link": "https://www.google.com/search?q=Magenta+Sport+9+streaming",
+    "link": "https://www.9now.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -12382,7 +12261,7 @@
     "evento": "tselie - Olympiacos",
     "paese": "Grecia",
     "canale": "Magenta Sport Start",
-    "link": "https://www.google.com/search?q=Magenta+Sport+Start+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+Start+live+streaming",
     "tipo": "pay"
   },
   {
@@ -12416,6 +12295,39 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Omonia Nicosia - Celtic",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 1",
+    "link": "https://www.google.com/search?q=Premier+Sports+1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Jagiellonia Bialystok - Crystal Palace",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Jagiellonia Bialystok - Crystal Palace",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13152,7 +13064,7 @@
     "evento": "Zalgiris Kaounas - baskonia",
     "paese": "Grecia",
     "canale": "Novasports5HD",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports5HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -13163,18 +13075,7 @@
     "evento": "Chapoel Tel Aviv - Vilerban",
     "paese": "Grecia",
     "canale": "Novasports2HD",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Valenthia - Erythros Asteras",
-    "paese": "Grecia",
-    "canale": "Novasports Prime",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports2HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -13185,18 +13086,7 @@
     "evento": "Armani Milano - bagern Monachou",
     "paese": "Grecia",
     "canale": "Novasports3HD",
-    "link": "https://www.novasports.gr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Pari - Real Madritis",
-    "paese": "Grecia",
-    "canale": "Novasports Start",
-    "link": "https://www.novasports.gr/",
+    "link": "https://www.google.com/search?q=Novasports3HD+live+streaming",
     "tipo": "free"
   },
   {
@@ -13416,7 +13306,7 @@
     "evento": "Salzburg - Sparta Praga",
     "paese": "Germania",
     "canale": "Servus TV Österreich",
-    "link": "https://www.google.com/search?q=Servus+TV+%C3%96sterreich+streaming",
+    "link": "https://www.google.com/search?q=Servus+TV+%C3%96sterreich+live+streaming",
     "tipo": "free"
   },
   {
@@ -13438,7 +13328,7 @@
     "evento": "Brighton - AS Monaco",
     "paese": "Germania",
     "canale": "Sky Sport Austria 5",
-    "link": "https://www.google.com/search?q=Sky+Sport+Austria+5+streaming",
+    "link": "https://www.google.com/search?q=Sky+Sport+Austria+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13459,96 +13349,8 @@
     "competizione": "Europa League",
     "evento": "benfika - OFI",
     "paese": "Grecia",
-    "canale": "COSMOTE Sport",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League • Fase a gironi",
-    "evento": "Bournemouth - Viktoria Plzen",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 3",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "Lion - ounion Sen-Zilouaz",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 4",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "benfika - OFI",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 5",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League • Fase a gironi",
-    "evento": "Milan - Sunderland",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 6",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League • 6ª Giornata",
-    "evento": "Bayer Leverkusen - Besiktas",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 7",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "braiton - Monako",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 8",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Mjällby AIF - Pafos",
-    "paese": "Grecia",
-    "canale": "COSMOTE Sport 9",
-    "link": "https://www.cosmotetv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League",
-    "evento": "benfika - OFI",
-    "paese": "Grecia",
     "canale": "Magenta Sport",
-    "link": "https://www.google.com/search?q=Magenta+Sport+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13559,7 +13361,7 @@
     "evento": "Bournemouth - Viktoria Plzen",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
-    "link": "https://www.google.com/search?q=Magenta+Sport+3+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13570,7 +13372,7 @@
     "evento": "Lion - ounion Sen-Zilouaz",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
-    "link": "https://www.google.com/search?q=Magenta+Sport+4+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13581,7 +13383,7 @@
     "evento": "benfika - OFI",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
-    "link": "https://www.google.com/search?q=Magenta+Sport+5+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+5+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13592,7 +13394,7 @@
     "evento": "Milan - Sunderland",
     "paese": "Grecia",
     "canale": "Magenta Sport 6",
-    "link": "https://www.google.com/search?q=Magenta+Sport+6+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+6+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13603,7 +13405,7 @@
     "evento": "Bayer Leverkusen - Besiktas",
     "paese": "Grecia",
     "canale": "Magenta Sport 7",
-    "link": "https://www.google.com/search?q=Magenta+Sport+7+streaming",
+    "link": "https://7plus.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -13614,7 +13416,7 @@
     "evento": "braiton - Monako",
     "paese": "Grecia",
     "canale": "Magenta Sport 8",
-    "link": "https://www.google.com/search?q=Magenta+Sport+8+streaming",
+    "link": "https://www.google.com/search?q=Magenta+Sport+8+live+streaming",
     "tipo": "pay"
   },
   {
@@ -13625,7 +13427,7 @@
     "evento": "Mjällby AIF - Pafos",
     "paese": "Grecia",
     "canale": "Magenta Sport 9",
-    "link": "https://www.google.com/search?q=Magenta+Sport+9+streaming",
+    "link": "https://www.9now.com.au/live-tv",
     "tipo": "pay"
   },
   {
@@ -13681,6 +13483,50 @@
     "paese": "Inghilterra",
     "canale": "TNT Sports 4",
     "link": "https://www.tntsports.co.uk/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Milan - Sunderland",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 1",
+    "link": "https://www.google.com/search?q=Premier+Sports+1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Bournemouth - Viktoria Plzen",
+    "paese": "Irlanda",
+    "canale": "Premier Sports 2",
+    "link": "https://www.google.com/search?q=Premier+Sports+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Bournemouth - Viktoria Plzen",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 1",
+    "link": "https://www.google.com/search?q=TNT+Sports+1+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Heart of Midlothian - Borac Banja Luka",
+    "paese": "Irlanda",
+    "canale": "TNT Sports 4",
+    "link": "https://www.google.com/search?q=TNT+Sports+4+live+streaming",
     "tipo": "pay"
   },
   {
@@ -14382,6 +14228,105 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Florida Panthers - Pittsburgh Penguins",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Chicago Blackhawks",
+    "paese": "Canada",
+    "canale": "GAME 10",
+    "link": "https://www.google.com/search?q=GAME+10+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Anaheim Ducks",
+    "paese": "Canada",
+    "canale": "GAME 2",
+    "link": "https://www.google.com/search?q=GAME+2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Columbus Blue Jackets - Minnesota Wild",
+    "paese": "Canada",
+    "canale": "GAME 7",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Columbus Blue Jackets - Minnesota Wild",
+    "paese": "Canada",
+    "canale": "GAME 8",
+    "link": "https://www.google.com/search?q=GAME+8+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Chicago Blackhawks",
+    "paese": "Canada",
+    "canale": "GAME 9",
+    "link": "https://www.9now.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Anaheim Ducks",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 1",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+1+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Columbus Blue Jackets - Minnesota Wild",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 4",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+4+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Winnipeg Jets - Chicago Blackhawks",
+    "paese": "Canada",
+    "canale": "NHL Centre Ice HD 5",
+    "link": "https://www.google.com/search?q=NHL+Centre+Ice+HD+5+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Florida Panthers - Pittsburgh Penguins",
     "paese": "Germania",
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
@@ -14492,10 +14437,406 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Florida Panthers - Pittsburgh Penguins",
+    "paese": "Svezia",
+    "canale": "[VIASPHD] V Sport 1",
+    "link": "https://www.google.com/search?q=%5BVIASPHD%5D+V+Sport+1+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Anaheim Ducks",
+    "paese": "Svezia",
+    "canale": "[VIASPOH] V Sport Premium",
+    "link": "https://www.google.com/search?q=%5BVIASPOH%5D+V+Sport+Premium+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Buffalo Sabres - Edmonton Oilers",
+    "paese": "Svezia",
+    "canale": "[VSPOVIS] V Sport Vinter",
+    "link": "https://www.google.com/search?q=%5BVSPOVIS%5D+V+Sport+Vinter+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Florida Panthers - Pittsburgh Penguins",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:00",
+    "sport": "Cricket",
+    "competizione": "TEST • 1° Match",
+    "evento": "LIVE: Test Cricket Daily - Australia v New Zealand 1st Test Day 3",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Adelaide",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Brisbane",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Hobart",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Melbourne",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Perth",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "7mate Sydney",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CFCF",
+    "link": "https://www.google.com/search?q=CFCF+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CFCF-DT",
+    "link": "https://www.google.com/search?q=CFCF-DT+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CJCB",
+    "link": "https://www.google.com/search?q=CJCB+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CJOH-DT",
+    "link": "https://www.google.com/search?q=CJOH-DT+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CKCO",
+    "link": "https://www.google.com/search?q=CKCO+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CKCW",
+    "link": "https://www.google.com/search?q=CKCW+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CKLT",
+    "link": "https://www.google.com/search?q=CKLT+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CKPR Thunder Bay",
+    "link": "https://www.google.com/search?q=CKPR+Thunder+Bay+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Calgary",
+    "link": "https://www.google.com/search?q=CTV+Calgary+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Edmonton",
+    "link": "https://www.google.com/search?q=CTV+Edmonton+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Halifax",
+    "link": "https://www.google.com/search?q=CTV+Halifax+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Prince Albert",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Regina",
+    "link": "https://www.google.com/search?q=CTV+Regina+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Saskatoon",
+    "link": "https://www.google.com/search?q=CTV+Saskatoon+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Toronto",
+    "link": "https://www.google.com/search?q=CTV+Toronto+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Vancouver",
+    "link": "https://www.google.com/search?q=CTV+Vancouver+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Winnipeg",
+    "link": "https://www.google.com/search?q=CTV+Winnipeg+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "CTV Yorkton",
+    "link": "https://www.google.com/search?q=CTV+Yorkton+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "MCTV/CTV North Bay",
+    "link": "https://www.google.com/search?q=MCTV%2FCTV+North+Bay+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "MCTV/CTV Sault Ste. Marie",
+    "link": "https://www.google.com/search?q=MCTV%2FCTV+Sault+Ste.+Marie+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "MCTV/CTV Sudbury Ch.5",
+    "link": "https://www.google.com/search?q=MCTV%2FCTV+Sudbury+Ch.5+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "MCTV/CTV Timmins",
+    "link": "https://www.google.com/search?q=MCTV%2FCTV+Timmins+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "Réseau des Sports Info",
+    "link": "https://www.google.com/search?q=R%C3%A9seau+des+Sports+Info+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "WCVB Satellite",
+    "link": "https://www.google.com/search?q=WCVB+Satellite+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "New England Patriots - Minnesota Vikings",
+    "paese": "Canada",
+    "canale": "WCVB-DT",
+    "link": "https://www.google.com/search?q=WCVB-DT+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -14505,7 +14846,29 @@
     "evento": "New England Patriots - Minnesota Vikings",
     "paese": "Polonia",
     "canale": "RTL",
-    "link": "https://www.google.com/search?q=RTL+streaming",
+    "link": "https://www.google.com/search?q=RTL+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Vancouver Canucks - Nashville Predators",
+    "paese": "Canada",
+    "canale": "GAME 13",
+    "link": "https://www.google.com/search?q=GAME+13+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Vancouver Canucks - Nashville Predators",
+    "paese": "Canada",
+    "canale": "GAME 14",
+    "link": "https://www.google.com/search?q=GAME+14+live+streaming",
     "tipo": "free"
   },
   {
@@ -14532,6 +14895,83 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "03:20",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 3 S1",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 10",
+    "link": "https://www.google.com/search?q=GAME+10+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 4",
+    "link": "https://www.google.com/search?q=GAME+4+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 5",
+    "link": "https://www.google.com/search?q=GAME+5+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 6",
+    "link": "https://www.google.com/search?q=GAME+6+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 7",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Seattle Kraken - Washington Capitals",
+    "paese": "Canada",
+    "canale": "GAME 8",
+    "link": "https://www.google.com/search?q=GAME+8+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "03:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -14554,6 +14994,50 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Golden State Warriors - Denver Nuggets",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "05:20",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - The Big Break Day 3",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "06:00",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "LIVE: Test Cricket - AUS v NZL First Test Day 3 S2",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "08:00",
+    "sport": "Cricket",
+    "competizione": "TEST • 1° Match",
+    "evento": "LIVE: Test Cricket - Australia v New Zealand 1st Test Day 3 Tea Break",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "09:30",
     "sport": "Golf",
     "competizione": "Golf",
@@ -14562,6 +15046,17 @@
     "canale": "Polsat Sport Premium 5",
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "10:50",
+    "sport": "Cricket",
+    "competizione": "Cricket",
+    "evento": "Australia - NZL Day 3 Wrap. The",
+    "paese": "Australia",
+    "canale": "Fox Cricket",
+    "link": "https://www.google.com/search?q=Fox+Cricket+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -14606,17 +15101,6 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "19:00",
-    "sport": "Golf",
-    "competizione": "Golf",
-    "evento": "Grant Thornton Invitational - 1. runda",
-    "paese": "Polonia",
-    "canale": "Eurosport 2 PL",
-    "link": "https://eurosport.tvn24.pl/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-11",
@@ -14938,14 +15422,14 @@
     "tipo": "pay"
   },
   {
-    "data": "2026-12-11",
-    "ora": "22:00",
-    "sport": "Triathlon",
-    "competizione": "Triathlon",
-    "evento": "T100 World Tour - Doha",
-    "paese": "Polonia",
-    "canale": "Eurosport 2 PL",
-    "link": "https://eurosport.tvn24.pl/",
+    "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Carolina Hurricanes - New York Islanders",
+    "paese": "Australia",
+    "canale": "ESPN",
+    "link": "https://www.google.com/search?q=ESPN+live+streaming",
     "tipo": "pay"
   },
   {
@@ -14991,6 +15475,17 @@
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "04:30",
+    "sport": "College Football",
+    "competizione": "College Football",
+    "evento": "College Football - FCS Football Championship",
+    "paese": "Australia",
+    "canale": "ESPN2",
+    "link": "https://www.google.com/search?q=ESPN2+live+streaming",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -15199,6 +15694,17 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia Dortmund - Augusta",
+    "paese": "Australia",
+    "canale": "beIN Sports 3",
+    "link": "https://www.google.com/search?q=beIN+Sports+3+live+streaming",
     "tipo": "pay"
   },
   {
@@ -17817,6 +18323,39 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Tottenham",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Tottenham",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Premier League",
+    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
