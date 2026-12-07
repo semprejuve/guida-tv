@@ -19538,5 +19538,75 @@
       "repceca"
     ],
     "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "copenaghen",
+      "lugano"
+    ],
+    "comp": "Conference League"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "01:49",
+    "sport": "Calcio",
+    "pair": [
+      "bocajuniors",
+      "meias"
+    ],
+    "comp": "Campionato Argentino • Semifinale"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "14:35",
+    "sport": "Basket & NBA",
+    "pair": [
+      "d6",
+      "fibawaslfinal8"
+    ],
+    "comp": "Basket & NBA • Finale"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "pair": [
+      "independiente",
+      "sfriverplate"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "germany",
+      "slovakia"
+    ],
+    "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "galatasaray",
+      "panathinaikos"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "22:10",
+    "sport": "Pallavolo",
+    "pair": [
+      "civitanova",
+      "trento"
+    ],
+    "comp": "Champions League"
   }
 ]
