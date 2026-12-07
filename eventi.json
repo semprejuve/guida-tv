@@ -4027,6 +4027,17 @@
   },
   {
     "data": "2026-12-07",
+    "ora": "11:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Basketball - Liga de",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
     "ora": "12:00",
     "sport": "Cricket",
     "competizione": "One Day International • 3° Match",
@@ -4698,7 +4709,7 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "19:54",
+    "ora": "20:00",
     "sport": "Pallamano",
     "competizione": "Pallamano",
     "evento": "Islanda - Ungheria",
@@ -4709,7 +4720,7 @@
   },
   {
     "data": "2026-12-07",
-    "ora": "19:54",
+    "ora": "20:00",
     "sport": "Pallamano",
     "competizione": "Pallamano",
     "evento": "Grecia - Danimarca",
@@ -5132,7 +5143,7 @@
     "competizione": "Scottish Premiership • 17ª Giornata",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -5437,6 +5448,17 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Scottish Premiership • 17ª Giornata",
+    "evento": "Hibernian - Rangers",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "LaLiga • 15ª Giornata",
     "evento": "Siviglia - Málaga",
     "paese": "Spagna",
@@ -5530,17 +5552,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "00:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Basketball - Liga de",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
   {
@@ -7231,17 +7242,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Albania",
-    "canale": "Tring Sport 1",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Manchester Utd - Lipsia",
     "paese": "Albania",
     "canale": "Tring Sport 1",
@@ -7267,17 +7267,6 @@
     "evento": "Napoli - Club Brugge",
     "paese": "Albania",
     "canale": "Tring Sport 1",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Albania",
-    "canale": "Tring Sport 3",
     "link": "https://tring.al/",
     "tipo": "pay"
   },
@@ -7462,31 +7451,9 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Francia",
-    "canale": "Canal+ Live 2",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "Francia",
     "canale": "Canal+ Live 2",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Francia",
-    "canale": "Canal+ Live 3",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
@@ -7847,17 +7814,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "Inghilterra",
     "canale": "Virgin Media Two",
@@ -7903,17 +7859,6 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -8122,17 +8067,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Polonia",
-    "canale": "Canal+ Sport PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
@@ -8158,17 +8092,6 @@
     "evento": "Aston Villa - PSG",
     "paese": "Portogallo",
     "canale": "DAZN 3 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Portogallo",
-    "canale": "DAZN 4 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
@@ -8232,17 +8155,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Romania",
-    "canale": "Digi Sport 4",
-    "link": "https://www.digisport.ro/live/digisport-4",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "Romania",
     "canale": "Prima Sport 1",
@@ -8268,17 +8180,6 @@
     "evento": "Manchester Utd - Lipsia",
     "paese": "Romania",
     "canale": "Prima Sport 3",
-    "link": "https://www.primaplay.ro/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Romania",
-    "canale": "Prima Sport 4",
     "link": "https://www.primaplay.ro/",
     "tipo": "pay"
   },
@@ -8345,17 +8246,6 @@
     "evento": "AEK Athens - Galatasaray",
     "paese": "Serbia",
     "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Serbia",
-    "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8441,17 +8331,6 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones 4",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
     "evento": "Manchester Utd - Lipsia",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 4",
@@ -8488,17 +8367,6 @@
     "evento": "Manchester Utd - Lipsia",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 5",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Bayern Monaco - Slavia Praga",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones 6",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
@@ -9466,7 +9334,29 @@
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
     "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Slovan Bratislava - Shakhtar Donetsk",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -9478,28 +9368,6 @@
     "evento": "Slovan Bratislava - Shakhtar Donetsk",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Betis Siviglia - Como",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Slovan Bratislava - Shakhtar Donetsk",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10531,6 +10399,17 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
+    "evento": "PSV - Atlético Madrid",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
     "evento": "Borussia Dortmund - Inter",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
@@ -10543,17 +10422,6 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Arsenal - Real Madrid",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "LASK - Fenerbahce",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -10618,8 +10486,8 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "PSV - Atlético Madrid",
+    "competizione": "Champions League",
+    "evento": "LASK - Fenerbahce",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -12141,39 +12009,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Austria 5",
     "link": "https://www.google.com/search?q=Sky+Sport+Austria+5+streaming",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Conference League • Fase a gironi",
-    "evento": "Riga FC - Atalanta",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League • Fase a gironi",
-    "evento": "Marsiglia - Celta Vigo",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 4 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Friburgo - Panathinaikos",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 5 BA",
-    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -17972,6 +17807,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Buffalo Sabres",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
