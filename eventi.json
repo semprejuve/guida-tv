@@ -1982,6 +1982,28 @@
   {
     "data": "2026-12-08",
     "ora": "20:30",
+    "sport": "Pallavolo",
+    "competizione": "Champions League",
+    "evento": "Civitanova - Trento",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "competizione": "Champions League",
+    "evento": "Civitanova - Trento",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:30",
     "sport": "Pallamano",
     "competizione": "Europei Femminile",
     "evento": "Croazia - Olanda",
@@ -3570,7 +3592,7 @@
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -8178,6 +8200,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Udinese - Frosinone",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Udinese - Frosinone",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -8743,6 +8776,17 @@
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Cagliari - Venezia",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -9344,6 +9388,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Sassuolo",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Sassuolo",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -9821,6 +9876,17 @@
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -10433,6 +10499,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lazio - Roma",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Roma",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -10690,6 +10767,17 @@
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11412,6 +11500,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -11819,6 +11918,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -12072,6 +12182,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Genoa",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -12153,6 +12274,17 @@
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Danimarca",
+    "canale": "TV 2 DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
