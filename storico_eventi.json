@@ -20978,5 +20978,35 @@
       "espanyollligafmoeve"
     ],
     "comp": "Calcio • 13ª Giornata"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "pair": [
+      "boca",
+      "platense"
+    ],
+    "comp": "Coppa d'Argentina"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:15",
+    "sport": "Pallavolo",
+    "pair": [
+      "dinamobucarest",
+      "perugia"
+    ],
+    "comp": "Champions League Maschile"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "maaseik",
+      "projektwarszawa"
+    ],
+    "comp": "Champions League"
   }
 ]
