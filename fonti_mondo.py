@@ -1,4 +1,4 @@
-import concurrent.futures, json, r
+import concurrent.futures, json, re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
