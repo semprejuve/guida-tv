@@ -1145,17 +1145,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Benevento - Padova",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "13:00",
     "sport": "Basket & NBA",
     "competizione": "Liga Endesa",
@@ -1361,6 +1350,17 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "17:56",
+    "sport": "Calcio",
+    "competizione": "Calcio • 13ª Giornata",
+    "evento": "Barcellona - RCD Espanyol Lliga F Moeve",
+    "paese": "Spagna",
+    "canale": "RTVE Play",
+    "link": "https://www.rtve.es/play/videos/directo/deportes/futbol-lliga-f-barca-espanyol-catala/",
     "tipo": "free"
   },
   {
@@ -1940,7 +1940,7 @@
     "ora": "20:00",
     "sport": "Basket & NBA",
     "competizione": "Eurocup",
-    "evento": "PAOK - Bosna",
+    "evento": "PAOK Thessaloniki - BOSNA BH Telecom Sarajevo",
     "paese": "Polonia",
     "canale": "Polsat Sport Premium 6",
     "link": "https://www.polsatsport.pl/",
@@ -1962,7 +1962,7 @@
     "ora": "20:00",
     "sport": "Basket & NBA",
     "competizione": "Eurocup",
-    "evento": "PAOK - Bosna",
+    "evento": "PAOK Thessaloniki - BOSNA BH Telecom Sarajevo",
     "paese": "Serbia",
     "canale": "Arena Premium 5 RS",
     "link": "https://www.tvarenasport.com/",
@@ -2863,17 +2863,6 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League",
-    "evento": "AEK Athens - Galatasaray",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Aston Villa - PSG",
     "paese": "Spagna",
@@ -2935,6 +2924,28 @@
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "AEK Athens - Galatasaray",
+    "paese": "Spagna",
+    "canale": "Teledeporte",
+    "link": "https://www.rtve.es/play/videos/directo/teledeporte/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Napoli - Club Brugge",
+    "paese": "Spagna",
+    "canale": "Teledeporte",
+    "link": "https://www.rtve.es/play/videos/directo/teledeporte/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -3496,6 +3507,17 @@
     "canale": "DAZN App Gratis (ES)",
     "link": "https://www.dazn.com/es-ES/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "competizione": "Eurocup",
+    "evento": "Tofas - Bourg",
+    "paese": "Serbia",
+    "canale": "Arena Sport 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -4260,17 +4282,6 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Borussia Dortmund - Inter",
     "paese": "Albania",
@@ -4491,17 +4502,6 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 4",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "LASK - Fenerbahce",
     "paese": "Germania",
@@ -4530,28 +4530,6 @@
     "canale": "MEGA",
     "link": "https://www.megatv.com/live/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -4815,17 +4793,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 4 PT",
     "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -5195,17 +5162,6 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Burnley",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Borussia Dortmund - Inter",
     "paese": "USA",
@@ -5453,6 +5409,28 @@
     "paese": "Malta",
     "canale": "TVMsport+",
     "link": "https://tvmi.mt/live/2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Senegal U17",
+    "paese": "Spagna",
+    "canale": "RTVE Play",
+    "link": "https://www.rtve.es/play/videos/directos/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Senegal U17",
+    "paese": "Spagna",
+    "canale": "Teledeporte",
+    "link": "https://www.rtve.es/play/videos/directo/teledeporte/",
     "tipo": "free"
   },
   {
@@ -8110,30 +8088,8 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Arbroath - Partick Thistle",
-    "paese": "Inghilterra",
-    "canale": "BBC Scotland",
-    "link": "https://www.bbc.co.uk/iplayer/live/bbcscotland",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Amburgo - Schalke 04",
-    "paese": "Inghilterra",
-    "canale": "BBC iPlayer",
-    "link": "https://www.bbc.co.uk/iplayer",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Arbroath - Partick Thistle",
     "paese": "Inghilterra",
     "canale": "BBC iPlayer",
     "link": "https://www.bbc.co.uk/iplayer",
@@ -8351,39 +8307,6 @@
   {
     "data": "2026-12-11",
     "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bolton Wanderers - Wrexham",
-    "paese": "Germania",
-    "canale": "Sky Sport Premier League",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bolton Wanderers - Wrexham",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bolton Wanderers - Wrexham",
-    "paese": "Italia",
-    "canale": "Como TV",
-    "link": "https://tv.comofootball.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "21:00",
     "sport": "Golf",
     "competizione": "Golf",
     "evento": "AfrAsia Bank Millennium Open - 2ª Giornata",
@@ -8407,17 +8330,6 @@
     "data": "2026-12-11",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bolton Wanderers - Wrexham",
-    "paese": "Portogallo",
-    "canale": "Sport TV 5",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Elche - Siviglia",
     "paese": "Serbia",
@@ -8431,17 +8343,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Elche - Siviglia",
-    "paese": "Slovacchia",
-    "canale": "STVR :Šport",
-    "link": "https://www.stvr.sk/televizia/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Bolton Wanderers - Wrexham",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
