@@ -1334,7 +1334,7 @@
     "data": "2026-12-08",
     "ora": "16:15",
     "sport": "Pallanuoto",
-    "competizione": "Pallanuoto • 12ª Giornata",
+    "competizione": "Pallanuoto",
     "evento": "Pro Recco - Brescia",
     "paese": "Italia",
     "canale": "Rai Sport",
@@ -1345,7 +1345,7 @@
     "data": "2026-12-08",
     "ora": "16:15",
     "sport": "Pallanuoto",
-    "competizione": "Pallanuoto • 12ª Giornata",
+    "competizione": "Pallanuoto",
     "evento": "Pro Recco - Brescia",
     "paese": "Italia",
     "canale": "RaiPlay",
@@ -1465,17 +1465,6 @@
   {
     "data": "2026-12-08",
     "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "VÔLEI – CHAMPIONS LEAGUE MASCULINA",
-    "evento": "Galatasaray x Panathinaikos",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "18:00",
     "sport": "Pallamano",
     "competizione": "Europei Femminile",
     "evento": "Serbia - Svezia",
@@ -1488,7 +1477,7 @@
     "data": "2026-12-08",
     "ora": "18:00",
     "sport": "Pallavolo",
-    "competizione": "SuperLega • 9ª Giornata",
+    "competizione": "SuperLega",
     "evento": "Monza - Cisterna",
     "paese": "Italia",
     "canale": "DAZN IT",
@@ -1510,7 +1499,7 @@
     "data": "2026-12-08",
     "ora": "18:00",
     "sport": "Pallavolo",
-    "competizione": "SuperLega • 9ª Giornata",
+    "competizione": "SuperLega",
     "evento": "Monza - Cisterna",
     "paese": "Italia",
     "canale": "Rai Sport",
@@ -1521,7 +1510,7 @@
     "data": "2026-12-08",
     "ora": "18:00",
     "sport": "Pallavolo",
-    "competizione": "SuperLega • 9ª Giornata",
+    "competizione": "SuperLega",
     "evento": "Monza - Cisterna",
     "paese": "Italia",
     "canale": "RaiPlay",
@@ -1906,6 +1895,28 @@
     "data": "2026-12-08",
     "ora": "18:45",
     "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Viking FK - Feyenoord",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Villarreal - Sabah FK",
     "paese": "Spagna",
@@ -1945,6 +1956,28 @@
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Viking FK - Feyenoord",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Villarreal - Sabah FK",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -2263,6 +2296,17 @@
     "paese": "Brasile",
     "canale": "SBT",
     "link": "https://www.sbt.com.br/ao-vivo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Aston Villa - PSG",
+    "paese": "Brasile YouTube",
+    "canale": "TNT Sports (YouTube)",
+    "link": "https://www.youtube.com/@TNTSportsBR",
     "tipo": "free"
   },
   {
@@ -2962,6 +3006,39 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Aston Villa - PSG",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Barcellona - Manchester City",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Manchester Utd - Lipsia",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Champions League",
     "evento": "AEK Athens - Galatasaray",
     "paese": "Spagna",
@@ -3133,6 +3210,61 @@
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "AEK Athens - Galatasaray",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Barcellona - Manchester City",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Manchester Utd - Lipsia",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Roma - Sporting Lisbona",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Napoli - Club Brugge",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -3408,6 +3540,83 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "10:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "VEF Riga - CSM CSU Raiffeisen Oradea",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=x4tWTfpqgpU",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "10:30",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "Zastal Zielona Gora - Girona",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=PUyV0SRx1lg",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "11:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "King Szczecin - Keravnos BC",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=uzgVkXUfSxQ",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "11:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "BC Bashkimi - Bigbank/Kalev",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=ZKUTz-SePuQ",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "11:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "Dziki Warszawa - Iraklis BC",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=UyB4OOy42_4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "11:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "MZT Skopje Aerodrom - Fitness First Wurzburg Baskets",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=4Uu9Hzx4KtM",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "BC Split - VET-CONCEPT Gladiators Trier",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=EACCgW25r3c",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -3954,6 +4163,28 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Slovan Bratislava - Shakhtar Donetsk",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 3",
     "link": "https://www.movistarplus.es/",
@@ -3991,6 +4222,28 @@
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Slovan Bratislava - Shakhtar Donetsk",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -4233,6 +4486,17 @@
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:05",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Evropi - UEFA Ligi",
+    "paese": "Serbia",
+    "canale": "RTS 1",
+    "link": "https://rtsplaneta.rs/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -5293,6 +5557,50 @@
   {
     "data": "2026-12-09",
     "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Liverpool - Porto",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "PSV - Atlético Madrid",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
     "sport": "Tennis",
     "competizione": "Next Gen ATP Finals",
     "evento": "Joel Josef Schwaerzler - Martin Landaluce",
@@ -5547,6 +5855,61 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Borussia Dortmund - Inter",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "LASK - Fenerbahce",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Lens - Bodo/Glimt",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Liverpool - Porto",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Stoccarda - Lilla",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Liverpool - Porto",
     "paese": "Ungheria",
@@ -5695,6 +6058,17 @@
     "paese": "Polonia",
     "canale": "TVP Sport",
     "link": "https://sport.tvp.pl/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "08:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Regular Season",
+    "evento": "Gence BC - Rilski Sportist",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=cXvN5HTq_2w",
     "tipo": "free"
   },
   {
@@ -5978,10 +6352,32 @@
     "sport": "Calcio",
     "competizione": "Conference League • 5ª Giornata",
     "evento": "Kairat Almaty - Universitatea Craiova",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Conference League • 5ª Giornata",
+    "evento": "Kairat Almaty - Universitatea Craiova",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 2",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Conference League • 5ª Giornata",
+    "evento": "Kairat Almaty - Universitatea Craiova",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -6059,6 +6455,17 @@
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Anderlecht - TSG Hoffenheim",
+    "paese": "Belgio",
+    "canale": "Tipik",
+    "link": "https://auvio.rtbf.be/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -6845,6 +7252,28 @@
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Marsiglia - Celta Vigo",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Trabzonspor - Jablonec",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
     "competizione": "Europa League",
     "evento": "Ararat-Armenia - NEC Nijmegen",
     "paese": "Spagna",
@@ -7242,6 +7671,182 @@
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Europa League • 6ª Giornata",
+    "evento": "Anderlecht - TSG Hoffenheim",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Ararat-Armenia - NEC Nijmegen",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "AZ Alkmaar - SK Sturm Graz",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Hapoel Be'er Sheva - Juventus",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Jagiellonia Bialystok - Crystal Palace",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Marsiglia - Celta Vigo",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Omonia Nicosia - Celtic",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Rennes - Dinamo Zagabria",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "SK Brann - Braga",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Copenaghen - FC Lugano",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Friburgo - Panathinaikos",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Getafe - Inter Club d'Escaldes",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "KuPS - CSKA Sofia",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Lincoln Red Imps - FC Midtjylland",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Riga FC - Atalanta",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Trabzonspor - Jablonec",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
     "evento": "Marsiglia - Celta Vigo",
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
@@ -7422,6 +8027,17 @@
     "paese": "Austria",
     "canale": "ServusTV",
     "link": "https://www.servustv.com/sport/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Lione - Union St.-Gilloise",
+    "paese": "Belgio",
+    "canale": "Tipik",
+    "link": "https://auvio.rtbf.be/",
     "tipo": "free"
   },
   {
@@ -8254,6 +8870,50 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Europa League • Fase a gironi",
+    "evento": "Milan - Sunderland",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Bournemouth - Viktoria Plzeň",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Bayer Leverkusen - Besiktas",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lech Poznan - Ferencvaros",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
     "evento": "Bournemouth - Viktoria Plzeň",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones",
@@ -8583,6 +9243,160 @@
     "data": "2026-12-10",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Europa League • Fase a gironi",
+    "evento": "Milan - Sunderland",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Bayer Leverkusen - Besiktas",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Benfica - OFI Crete",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Lech Poznan - Ferencvaros",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Levski Sofia - Lillestrom",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Salzburg - Sparta Praga",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "AGF - FC Twente",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Brighton - AS Monaco",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Egnatia - Kauno Zalgiris",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Hajduk Split - FC Nordsjælland",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Heart of Midlothian - Borac Banja Luka",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Mjällby AIF - Pafos",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Sint Truidense VV - Ajax",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Thun - Gent",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Europa League",
     "evento": "Lech Poznan - Ferencvaros",
     "paese": "Ungheria",
@@ -8867,6 +9681,17 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "12:51",
+    "sport": "Ginnastica",
+    "competizione": "Kinderen Avontuur",
+    "evento": "Zin in Zappelin: Ondersteboven: Turnen",
+    "paese": "Olanda",
+    "canale": "NPO 3",
+    "link": "https://npo.nl/start/live/npo-3",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -8940,17 +9765,6 @@
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "18:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek",
-    "evento": "Discesa Libera Donne - Beaver Creek",
-    "paese": "Svizzera",
-    "canale": "RTS Play",
-    "link": "https://www.rts.ch/play/tv/sport",
     "tipo": "free"
   },
   {
@@ -9051,6 +9865,17 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Amburgo - Schalke 04",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -9199,6 +10024,17 @@
     "data": "2026-12-11",
     "ora": "20:45",
     "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Auxerre - Tolosa",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:45",
+    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Udinese - Frosinone",
     "paese": "Turchia",
@@ -9300,6 +10136,28 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Elche - Siviglia",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Wrexham",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Elche - Siviglia",
     "paese": "Spagna",
     "canale": "M+ LaLiga",
     "link": "https://www.movistarplus.es/",
@@ -9384,6 +10242,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - New York Rangers",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "03:00",
     "sport": "College Football",
     "competizione": "College Football",
@@ -9435,6 +10304,17 @@
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "11:35",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Finale",
+    "evento": "Pool Phase - Session 1",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=cM8mzGwZ-vk",
     "tipo": "free"
   },
   {
@@ -9560,6 +10440,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Stoke City - West Bromwich Albion",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "14:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -9612,6 +10503,17 @@
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Levante - Deportivo Alavés",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -9715,6 +10617,39 @@
   {
     "data": "2026-12-12",
     "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Cagliari - Venezia",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Artis Brno - Baník Ostrava",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Mladá Boleslav - Pardubice",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Innsbruck",
     "evento": "Bob Uomini - Innsbruck",
@@ -9806,10 +10741,32 @@
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Borussia Dortmund - Augusta",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia Dortmund - Augusta",
     "paese": "Spagna",
     "canale": "M+ Vamos",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:50",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Finale",
+    "evento": "Pool Phase - Session 2",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=BF_mq7BGn7E",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -9981,6 +10938,28 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
+    "evento": "Fulham - Brentford",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Leeds United",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
     "evento": "Liverpool - Leeds United",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
@@ -10041,6 +11020,17 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Villarreal - Rayo Vallecano",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -10165,6 +11155,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "PSG - Paris FC",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -10228,6 +11229,39 @@
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Zeleziarne Podbrezová - Žilina",
+    "paese": "Slovacchia",
+    "canale": "Dajto",
+    "link": "https://voyo.markiza.sk/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Sassuolo",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Hradec Králové - FC Zbrojovka Brno",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -10510,6 +11544,39 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Manchester City - Chelsea",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Málaga - Barcellona",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia M'gladbach - Eintracht Francoforte",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Chelsea",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -10561,17 +11628,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "18:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Discesa Libera Donne",
-    "paese": "Svizzera",
-    "canale": "RTS Play",
-    "link": "https://www.rts.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -10601,6 +11657,17 @@
     "paese": "Portogallo",
     "canale": "Sport TV 2",
     "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Boston Bruins - New Jersey Devils",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
   },
   {
@@ -10884,6 +11951,39 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Como - Bologna",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Angers SCO - Strasburgo",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Nizza - Lens",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
     "paese": "Spagna",
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
@@ -10943,6 +12043,17 @@
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Betis Siviglia - Racing Santander",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -11012,6 +12123,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Gil Vicente - Sporting Lisbona",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "23:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -11074,6 +12196,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Edmonton Oilers",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
   },
   {
@@ -11188,6 +12321,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "11:30",
+    "sport": "Basket & NBA",
+    "competizione": "Basket & NBA • Quarti di finale",
+    "evento": "Quarter - Finals",
+    "paese": "YouTube",
+    "canale": "FIBA (YouTube)",
+    "link": "https://www.youtube.com/watch?v=8opfV23V3nE",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "12:05",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo",
@@ -11228,6 +12372,17 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - Telstar",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
     "tipo": "free"
   },
   {
@@ -11331,6 +12486,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sigma Olomouc - Slovácko",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "13:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -11412,6 +12578,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Valencia",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Atlético Madrid - Valencia",
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
@@ -11448,6 +12625,17 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "FC Groningen - Feyenoord",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
     "tipo": "free"
   },
   {
@@ -11775,6 +12963,72 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Bournemouth",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brighton - Everton",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Sunderland - Nottingham Forest",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lorient - Lilla",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Jablonec - Bohemians 1905",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Arsenal - Bournemouth",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -11848,6 +13102,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Magonza - Friburgo",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "15:45",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -11914,6 +13179,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "Hibernian - Rangers",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -11955,6 +13231,17 @@
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo A Coruña - Athletic Bilbao",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12013,6 +13300,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "16:45",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "AZ Alkmaar - NEC Nijmegen",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "17:00",
     "sport": "Pallavolo",
     "competizione": "Serie A1 Femminile",
@@ -12032,6 +13330,17 @@
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Viking - Hamarkameratene",
+    "paese": "Norvegia",
+    "canale": "TV 2 Direkte",
+    "link": "https://play.tv2.no/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12065,6 +13374,17 @@
     "canale": "Eleven Sports 4 PL",
     "link": "https://www.elevensports.pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Stade Rennais - AS Monaco",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12204,6 +13524,28 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Coventry City - Aston Villa",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Aston Villa",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -12314,6 +13656,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Slavia Praga - Slovan Liberec",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -12391,21 +13755,21 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Sociedad - Getafe",
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:54",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Super-G Donne",
-    "paese": "Svizzera",
-    "canale": "RTS Play",
-    "link": "https://www.rts.ch/play/tv/sport",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12431,6 +13795,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Carolina Hurricanes - Boston Bruins",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "19:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
@@ -12450,6 +13825,17 @@
     "canale": "Eleven Sports 4 PL",
     "link": "https://www.elevensports.pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12567,6 +13953,28 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Crystal Palace - Manchester Utd",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Ajax - SC Cambuur",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Crystal Palace - Manchester Utd",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -12655,6 +14063,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lione - Marsiglia",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -12703,6 +14133,17 @@
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Madrid - Osasuna",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12794,6 +14235,17 @@
   },
   {
     "data": "2026-12-14",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "FC Zlín - Viktoria Plzeň",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -12820,10 +14272,32 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Genoa",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Teplice - Sparta Praga",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -12845,6 +14319,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Buffalo Sabres",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
   },
   {
@@ -12879,6 +14364,17 @@
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -12983,6 +14479,28 @@
     "data": "2026-12-14",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Tottenham",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Espanyol - Celta Vigo",
     "paese": "Spagna",
@@ -13011,6 +14529,17 @@
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Benfica - Braga",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-15",
