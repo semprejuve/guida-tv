@@ -20218,5 +20218,155 @@
       "vancouvercanucks"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "flyers",
+      "panthers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "brooklynnets",
+      "detroitpistons"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "76ers",
+      "magic"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "celtics",
+      "wizards"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bucks",
+      "mavericks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "knicks",
+      "rockets"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "lakers",
+      "pelicans"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "pair": [
+      "manunited",
+      "newcastle"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "jaguars",
+      "steelers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "09:30",
+    "sport": "Calcio",
+    "pair": [
+      "adelaideunited",
+      "brisbaneroar"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "elvetia",
+      "romania"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "sirokibrijeg",
+      "velezmostar"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "slogadoboj",
+      "zrinjskimostar"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "radnikbijeljina",
+      "zeljeznicar"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "celikzenica",
+      "sarajevo"
+    ],
+    "comp": "Premier League"
   }
 ]
