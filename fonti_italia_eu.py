@@ -547,9 +547,10 @@ def scarica_rsi_play():
 
         for it in items:
             if not isinstance(it, dict): continue
-            title = re.sub(r"^(?:FOOTBALL|SKI(?:\s+ALPIN)?|TENNIS|BASKET(?:BALL)?|HOCKEY|VOLLEYBALL|HANDBALL)\s+", "", _norm_apos(it.get("title") or "").strip(), flags=re.I).strip()
-            lead = _norm_apos(it.get("lead") or it.get("description") or "").strip()
-            cat = _norm_apos((it.get("category") or {}).get("title", "") if isinstance(it.get("category"), dict) else ((it.get("show") or {}).get("title", "") if isinstance(it.get("show"), dict) else "")).strip()
+            norm_s = lambda x: (x or "").replace("’", "'").replace("‘", "'").replace("´", "'").strip()
+            title = re.sub(r"^(?:FOOTBALL|SKI(?:\s+ALPIN)?|TENNIS|BASKET(?:BALL)?|HOCKEY|VOLLEYBALL|HANDBALL)\s+", "", norm_s(it.get("title")), flags=re.I).strip()
+            lead = norm_s(it.get("lead") or it.get("description"))
+            cat = norm_s((it.get("category") or {}).get("title", "") if isinstance(it.get("category"), dict) else ((it.get("show") or {}).get("title", "") if isinstance(it.get("show"), dict) else ""))
             raw_dt = it.get("validFrom") or it.get("startDate") or it.get("date") or ""
             if not title or not raw_dt: continue
             try: dt = datetime.fromisoformat(raw_dt.replace("Z", "+00:00")).astimezone(ROME_TZ)
