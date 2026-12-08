@@ -20368,5 +20368,135 @@
       "sarajevo"
     ],
     "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "hornets",
+      "raptors"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "goldenstatewarriors",
+      "memphisgrizzlies"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "03:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "atlantahawks",
+      "phoenixsuns"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "nashville",
+      "stlouisblues"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "12:05",
+    "sport": "Calcio",
+    "pair": [
+      "futbal",
+      "highlightynike"
+    ],
+    "comp": "Futbal"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "13:05",
+    "sport": "Calcio",
+    "pair": [
+      "futbal",
+      "futbalsk"
+    ],
+    "comp": "Šport"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "17:10",
+    "sport": "Calcio",
+    "pair": [
+      "slovanbratislava",
+      "spartakmyjava"
+    ],
+    "comp": "Šport"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "22:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "mackenzie",
+      "pinheiros"
+    ],
+    "comp": "VÔLEI – SUPERLIGA FEMININA"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "dinamobucuresti",
+      "sirsicomamoniniperugia"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:55",
+    "sport": "Pallavolo",
+    "pair": [
+      "sesibauru",
+      "zetysuvctaldykorgan"
+    ],
+    "comp": "Šport • Fase a gironi"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:05",
+    "sport": "Calcio",
+    "pair": [
+      "evropi",
+      "uefaligi"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:25",
+    "sport": "Calcio",
+    "pair": [
+      "gillois",
+      "lessaint"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:55",
+    "sport": "Pallavolo",
+    "pair": [
+      "sesibauru",
+      "vakifbankistanbul"
+    ],
+    "comp": "Šport • Fase a gironi"
   }
 ]

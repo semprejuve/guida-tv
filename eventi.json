@@ -368,17 +368,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Venezia - Sassuolo",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Venezia - Sassuolo",
     "paese": "Brasile YouTube",
     "canale": "ESPN Brasil (YouTube)",
     "link": "https://www.youtube.com/@espnbrasil",
@@ -674,17 +663,6 @@
     "data": "2026-12-07",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "LaLiga • 15ª Giornata",
-    "evento": "Siviglia - Málaga",
-    "paese": "Armenia",
-    "canale": "Fast Sports",
-    "link": "https://fasttv.am/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Scottish Premiership • 17ª Giornata",
     "evento": "Hibernian - Rangers",
     "paese": "Brasile YouTube",
@@ -961,6 +939,17 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
+    "evento": "Nashville - St. Louis",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
     "evento": "New York Rangers - New Jersey Devils",
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
@@ -1211,6 +1200,17 @@
   },
   {
     "data": "2026-12-08",
+    "ora": "12:05",
+    "sport": "Calcio",
+    "competizione": "Futbal",
+    "evento": "Futbal - Highlighty Niké",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie BKT",
@@ -1230,6 +1230,28 @@
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "13:05",
+    "sport": "Calcio",
+    "competizione": "Šport",
+    "evento": "Futbal - FutbalSK (magazín)",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "13:55",
+    "sport": "Pallavolo",
+    "competizione": "Šport • Fase a gironi",
+    "evento": "NEC Red Rockets Kawasaki - Ezcacibasi Peron Istanbul (skupina A)",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -1376,6 +1398,17 @@
   },
   {
     "data": "2026-12-08",
+    "ora": "17:10",
+    "sport": "Calcio",
+    "competizione": "Šport",
+    "evento": "Slovan Bratislava - Spartak Myjava",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
     "ora": "17:15",
     "sport": "Calcio",
     "competizione": "Serie BKT",
@@ -1428,6 +1461,17 @@
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "competizione": "VÔLEI – CHAMPIONS LEAGUE MASCULINA",
+    "evento": "Galatasaray x Panathinaikos",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -2676,17 +2720,6 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Roma - Sporting Lisbona",
-    "paese": "Polonia",
-    "canale": "Canal+ Extra 4 PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Aston Villa - PSG",
     "paese": "Polonia",
@@ -3094,34 +3127,12 @@
     "data": "2026-12-08",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Roma - Sporting Lisbona",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Barcellona - Manchester City",
     "paese": "USA",
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Barcellona - Manchester City",
-    "paese": "USA",
-    "canale": "UniMás",
-    "link": "https://www.univision.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -3158,13 +3169,13 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "22:44",
-    "sport": "Calcio",
-    "competizione": "Futebol • Finale",
-    "evento": "Benfica - Estoril Praia",
-    "paese": "Portogallo",
-    "canale": "CMTV",
-    "link": "https://www.cmjornal.pt/cmtv",
+    "ora": "22:30",
+    "sport": "Pallavolo",
+    "competizione": "VÔLEI – SUPERLIGA FEMININA",
+    "evento": "Mackenzie x Pinheiros",
+    "paese": "Brasile YouTube",
+    "canale": "GE TV (YouTube)",
+    "link": "https://www.youtube.com/@getv",
     "tipo": "free"
   },
   {
@@ -3176,6 +3187,17 @@
     "paese": "Svizzera",
     "canale": "RSI La 1",
     "link": "https://www.rsi.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Atlanta Hawks - Boston Celtics",
+    "paese": "Finlandia",
+    "canale": "Kutonen",
+    "link": "https://www.discoveryplus.fi/",
     "tipo": "free"
   },
   {
@@ -3334,14 +3356,14 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Edmonton Oilers",
-    "paese": "USA",
-    "canale": "TNT",
-    "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Memphis Grizzlies - San Antonio Spurs",
+    "paese": "Finlandia",
+    "canale": "Kutonen",
+    "link": "https://www.discoveryplus.fi/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -3386,17 +3408,6 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "10:59",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "The Agenda Setters: Cricket",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -3484,17 +3495,6 @@
     "paese": "Portogallo",
     "canale": "A Bola TV",
     "link": "https://www.abola.pt/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "15:25",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci di Fondo",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
   },
   {
@@ -3998,17 +3998,6 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
-    "paese": "USA",
-    "canale": "UniMás",
-    "link": "https://www.univision.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Betis Siviglia - Como",
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/",
@@ -4247,17 +4236,6 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "20:10",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "FOOTBALL Borussia Dortmund - Inter",
-    "paese": "Svizzera",
-    "canale": "RTS Play",
-    "link": "https://www.rts.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "20:25",
     "sport": "Calcio",
     "competizione": "Champions League",
@@ -4298,6 +4276,28 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "competizione": "Champions League",
+    "evento": "Sir Sicoma Monini Perugia - Dinamo Bucuresti",
+    "paese": "Romania",
+    "canale": "TVR Sport",
+    "link": "https://www.tvrplus.ro/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:55",
+    "sport": "Pallavolo",
+    "competizione": "Šport • Fase a gironi",
+    "evento": "SESI Volei Bauru - Žetysu VC Taldykorgan (skupina B)",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
     "tipo": "free"
   },
   {
@@ -5282,6 +5282,17 @@
   {
     "data": "2026-12-09",
     "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Serbia",
+    "canale": "RTS 1",
+    "link": "https://rtsplaneta.rs/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
     "sport": "Tennis",
     "competizione": "Next Gen ATP Finals",
     "evento": "Joel Josef Schwaerzler - Martin Landaluce",
@@ -5525,34 +5536,12 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Champions League • 6ª Giornata",
-    "evento": "Lens - Bodo/Glimt",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Liverpool - Porto",
     "paese": "USA",
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • Fase a gironi",
-    "evento": "Liverpool - Porto",
-    "paese": "USA",
-    "canale": "UniMás",
-    "link": "https://www.univision.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -5575,6 +5564,17 @@
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:05",
+    "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "Evropi - UEFA Ligi",
+    "paese": "Serbia",
+    "canale": "RTS 1",
+    "link": "https://rtsplaneta.rs/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -5644,28 +5644,6 @@
   },
   {
     "data": "2026-12-10",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Detroit Red Wings",
-    "paese": "USA",
-    "canale": "TNT",
-    "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Detroit Red Wings",
-    "paese": "USA",
-    "canale": "truTV",
-    "link": "https://www.trutv.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
     "ora": "01:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -5706,28 +5684,6 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "03:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Los Angeles Kings - San Jose Sharks",
-    "paese": "USA",
-    "canale": "TNT",
-    "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "03:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Los Angeles Kings - San Jose Sharks",
-    "paese": "USA",
-    "canale": "truTV",
-    "link": "https://www.trutv.com/",
     "tipo": "pay"
   },
   {
@@ -5773,17 +5729,6 @@
     "canale": "Eurosport 2 IT",
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "10:59",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Unfiltered: Cricket: Ricky Ponting",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -6084,6 +6029,28 @@
   },
   {
     "data": "2026-12-10",
+    "ora": "18:40",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Efes - Fenerbahçe",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:40",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Efes - Fenerbahçe",
+    "paese": "USA",
+    "canale": "Yahoo Sports Network",
+    "link": "https://www.yahoosports.tv/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Conference League",
@@ -6103,17 +6070,6 @@
     "canale": "VRT Canvas",
     "link": "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Iberia 1999 - Stella Rossa",
-    "paese": "Bosnia",
-    "canale": "Arena Premium 2 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -6823,28 +6779,6 @@
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
-    "competizione": "Conference League",
-    "evento": "Iberia 1999 - Stella Rossa",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Fenerbahce - Efes",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
     "competizione": "Europa League • 6ª Giornata",
     "evento": "Anderlecht - TSG Hoffenheim",
     "paese": "Serbia",
@@ -7132,17 +7066,6 @@
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Conference League",
-    "evento": "Iberia 1999 - Stella Rossa",
-    "paese": "Spagna",
-    "canale": "M+ Liga de Campeones 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Conference League",
     "evento": "KuPS - CSKA Sofia",
     "paese": "Spagna",
     "canale": "M+ Liga de Campeones 3",
@@ -7310,17 +7233,6 @@
     "competizione": "Europa League • 6ª Giornata",
     "evento": "Marsiglia - Celta Vigo",
     "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League • 6ª Giornata",
-    "evento": "Marsiglia - Celta Vigo",
-    "paese": "USA",
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
@@ -7349,17 +7261,6 @@
   },
   {
     "data": "2026-12-10",
-    "ora": "19:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Fenerbahce - Efes",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
     "ora": "20:00",
     "sport": "Basket & NBA",
     "competizione": "Eurolega",
@@ -7368,6 +7269,17 @@
     "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:25",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Les Saint - Gillois",
+    "paese": "Belgio",
+    "canale": "Tipik",
+    "link": "https://auvio.rtbf.be/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -7445,6 +7357,17 @@
     "canale": "Canal+ Live 8",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:55",
+    "sport": "Pallavolo",
+    "competizione": "Šport • Fase a gironi",
+    "evento": "SESI Volei Bauru - VakifBank SK Istanbul (skupina B)",
+    "paese": "Slovacchia",
+    "canale": "STVR :Šport",
+    "link": "https://www.stvr.sk/televizia/sport",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -8649,34 +8572,12 @@
     "data": "2026-12-10",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Europa League • 6ª Giornata",
-    "evento": "Lione - Union St.-Gilloise",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Europa League • Fase a gironi",
     "evento": "Milan - Sunderland",
     "paese": "USA",
     "canale": "TUDN",
     "link": "https://www.tudn.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Europa League • Fase a gironi",
-    "evento": "Milan - Sunderland",
-    "paese": "USA",
-    "canale": "UniMás",
-    "link": "https://www.univision.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -8966,17 +8867,6 @@
   },
   {
     "data": "2026-12-11",
-    "ora": "10:59",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "The Agenda Setters: Cricket",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -9006,6 +8896,17 @@
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "15:45",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Cross-country skiing",
+    "evento": "Live: Längdskidor: Skiclassics",
+    "paese": "Svezia",
+    "canale": "Kanal 5 SE",
+    "link": "https://www.discoveryplus.se/",
     "tipo": "free"
   },
   {
@@ -9497,7 +9398,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
@@ -9508,7 +9409,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "RTS Play",
     "link": "https://www.rts.ch/play/tv/sport",
@@ -9519,7 +9420,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Gigante Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
@@ -9562,8 +9463,8 @@
     "data": "2026-12-12",
     "ora": "12:55",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Val d",
-    "evento": "Slalom Gigante Uomini (2ª Manche) - Val d",
+    "competizione": "Coppa del Mondo • Val d'Isère",
+    "evento": "Slalom Gigante Uomini (2ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
@@ -10088,17 +9989,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Liverpool - Leeds United",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -10349,17 +10239,6 @@
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:00",
-    "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "South Carolina State - Prairie View A&M",
-    "paese": "USA",
-    "canale": "ABC",
-    "link": "https://abc.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -11221,17 +11100,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "02:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Miami Heat - New York Knicks",
-    "paese": "USA",
-    "canale": "ABC",
-    "link": "https://abc.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "03:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -11279,7 +11147,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "RSI Play",
     "link": "https://www.rsi.ch/play/tv/sport",
@@ -11290,7 +11158,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "RTS Play",
     "link": "https://www.rts.ch/play/tv/sport",
@@ -11301,7 +11169,7 @@
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
-    "evento": "Slalom Uomini (1ª Manche) - Val d",
+    "evento": "Slalom Uomini (1ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
@@ -11454,8 +11322,8 @@
     "data": "2026-12-13",
     "ora": "12:55",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Val d",
-    "evento": "Slalom Uomini (2ª Manche) - Val d",
+    "competizione": "Coppa del Mondo • Val d'Isère",
+    "evento": "Slalom Uomini (2ª Manche) - Val d'Isère",
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
@@ -11936,28 +11804,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Inter - Torino",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brighton - Everton",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
@@ -12365,17 +12211,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Coventry City - Aston Villa",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -12739,17 +12574,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Crystal Palace - Manchester Utd",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -12922,28 +12746,6 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
     "link": "https://www.elevensports.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Stati Uniti - Jamaica",
-    "paese": "USA",
-    "canale": "TNT",
-    "link": "https://www.tntdrama.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Stati Uniti - Jamaica",
-    "paese": "USA",
-    "canale": "truTV",
-    "link": "https://www.trutv.com/",
     "tipo": "pay"
   },
   {
@@ -13186,17 +12988,6 @@
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Tottenham",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
     "tipo": "pay"
   },
   {
