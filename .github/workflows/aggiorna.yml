@@ -1,4 +1,4 @@
-name: Aggiorna Guida TV Sport
+name: Aggiorna Guida TV Sportiva
 
 on:
   push:
@@ -9,7 +9,7 @@ on:
       - 'meta.json'
       - 'storico_eventi.json'
   schedule:
-    - cron: '0 6,9,12,17,20 * * *'  # Ogni giorno alle 07:00, 10:00, 13:00, 18:00 e 21:00 ora italiana (CET; con ora legale CEST scalare -1h in UTC)
+    - cron: '10 6,9,13,18,21 * * *'  # 07:10, 10:10, 14:10, 19:10, 22:10 CET (prende entrambi i refresh di epgshare01 delle 05:38 e 17:38 UTC)
   workflow_dispatch:
 
 permissions:
