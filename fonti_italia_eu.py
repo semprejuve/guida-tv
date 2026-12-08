@@ -1034,7 +1034,7 @@ def scarica_ct_sport_plus():
 
 def scarica_destination_calcio(real_fixtures=None):
     risultati, seen = [], set()
-    print("🇮🇹🏴󠁧󠁢󠁥󠁮󠁧󠁿 Controllo Destination Calcio TV (Serie BKT gratis)...")
+    print("🇮🇹🇬🇧 Controllo Destination Calcio TV (Serie BKT gratis)...")
     mesi_en = {
         "january": 1, "jan": 1, "february": 2, "feb": 2, "march": 3, "mar": 3,
         "april": 4, "apr": 4, "may": 5, "june": 6, "jun": 6, "july": 7, "jul": 7,
