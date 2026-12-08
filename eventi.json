@@ -1776,6 +1776,17 @@
     "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Viking FK - Feyenoord",
+    "paese": "Serbia",
+    "canale": "Arena Sport 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • 6ª Giornata",
+    "evento": "Viking FK - Feyenoord",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -3559,7 +3570,7 @@
     "competizione": "Champions League • Fase a gironi",
     "evento": "Betis Siviglia - Como",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -5552,6 +5563,17 @@
     "paese": "Italia",
     "canale": "Eurosport 2 IT",
     "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Francia U17 - Italia U17",
+    "paese": "USA",
+    "canale": "FS2",
+    "link": "https://www.foxsports.com/",
     "tipo": "pay"
   },
   {
@@ -8828,7 +8850,7 @@
     "competizione": "LaLiga",
     "evento": "Levante - Deportivo Alavés",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8839,7 +8861,7 @@
     "competizione": "LaLiga",
     "evento": "Levante - Deportivo Alavés",
     "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8949,7 +8971,7 @@
     "competizione": "Serie A",
     "evento": "Cagliari - Venezia",
     "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -9323,7 +9345,7 @@
     "competizione": "LaLiga",
     "evento": "Villarreal - Rayo Vallecano",
     "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -9512,28 +9534,6 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
     "link": "https://www.elevensports.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lecce - Sassuolo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lecce - Sassuolo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -10136,6 +10136,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Como - Bologna",
+    "paese": "Serbia",
+    "canale": "Arena Sport 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
     "paese": "Spagna",
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
@@ -10698,7 +10720,7 @@
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Valencia",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10830,7 +10852,7 @@
     "competizione": "Serie A",
     "evento": "Inter - Torino",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10838,8 +10860,8 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Lorient - Lilla",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -11104,28 +11126,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Magonza - Friburgo",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Magonza - Friburgo",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Magonza - Friburgo",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 7",
     "link": "https://www.beinsports.com/fr-fr",
@@ -11171,7 +11171,7 @@
     "competizione": "Calcio • Finale",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -11182,7 +11182,7 @@
     "competizione": "Calcio • Finale",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -11443,28 +11443,6 @@
     "data": "2026-12-13",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "TSG Hoffenheim - Bayern Monaco",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "TSG Hoffenheim - Bayern Monaco",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Coventry City - Aston Villa",
     "paese": "Francia",
@@ -11602,28 +11580,6 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Parma - Fiorentina",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Parma - Fiorentina",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
   {
