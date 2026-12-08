@@ -850,22 +850,11 @@
     "data": "2026-12-08",
     "ora": "00:30",
     "sport": "Basket & NBA",
-    "competizione": "NBA • Regular Season",
+    "competizione": "NBA",
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Inghilterra",
     "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "Indiana Pacers - Miami Heat",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
   {
@@ -916,22 +905,11 @@
     "data": "2026-12-08",
     "ora": "01:00",
     "sport": "Basket & NBA",
-    "competizione": "NBA • Regular Season",
+    "competizione": "NBA",
     "evento": "Indiana Pacers - Miami Heat",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-08",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "Indiana Pacers - Miami Heat",
-    "paese": "Ungheria",
-    "canale": "Sport 1 HU",
-    "link": "https://www.sport1tv.hu/",
     "tipo": "pay"
   },
   {
@@ -1112,6 +1090,28 @@
   },
   {
     "data": "2026-12-08",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie BKT",
+    "evento": "Benevento - Padova",
+    "paese": "Europa",
+    "canale": "Destination Calcio TV",
+    "link": "https://tv.destinationcalcio.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie BKT",
+    "evento": "Benevento - Padova",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
     "ora": "13:55",
     "sport": "Pallavolo",
     "competizione": "Mondiale per Club Femminile • Fase a gironi • Gruppo A",
@@ -1222,17 +1222,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminile",
-    "evento": "Svizzera - Romania",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "17:56",
     "sport": "Calcio",
     "competizione": "Calcio • 13ª Giornata",
@@ -1329,6 +1318,17 @@
     "canale": "Tring Sport 2",
     "link": "https://tring.al/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "UEFA Çempionlar Liqası. Vilyarreal - Sabah",
+    "paese": "Azerbaigian",
+    "canale": "İctimai TV",
+    "link": "https://itv.az/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -1783,6 +1783,28 @@
   },
   {
     "data": "2026-12-08",
+    "ora": "20:07",
+    "sport": "Pallavolo",
+    "competizione": "Pallavolo",
+    "evento": "Kuutio Homes Pafiakos PAFOS - Knack ROESELARE",
+    "paese": "YouTube",
+    "canale": "CEV Volleyball (YouTube)",
+    "link": "https://www.youtube.com/watch?v=sRdMeCiGERo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:07",
+    "sport": "Pallavolo",
+    "competizione": "Challenge Cup",
+    "evento": "PARNU VC - SWD Powervolleys DUREN",
+    "paese": "YouTube",
+    "canale": "CEV Volleyball (YouTube)",
+    "link": "https://www.youtube.com/watch?v=_XaQbUOVYj4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
     "ora": "20:15",
     "sport": "Basket & NBA",
     "competizione": "Bundesliga",
@@ -1894,6 +1916,28 @@
   {
     "data": "2026-12-08",
     "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Ucraina - Francia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Croazia - Países Baixos",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:30",
     "sport": "Pallavolo",
     "competizione": "Champions League Maschile",
     "evento": "Civitanova - Trento",
@@ -1901,6 +1945,17 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "UEFA Çempionlar Liqası. Barselona - Mançester Siti",
+    "paese": "Azerbaigian",
+    "canale": "İctimai TV",
+    "link": "https://itv.az/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-08",
@@ -2924,6 +2979,17 @@
     "canale": "Prime Video IT",
     "link": "https://www.primevideo.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Atlanta Hawks - Boston Celtics",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -4097,6 +4163,17 @@
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Arsenal - Real Madrid",
+    "paese": "Azerbaigian",
+    "canale": "İctimai TV",
+    "link": "https://itv.az/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
     "paese": "Bosnia",
     "canale": "Arena Premium 1 BA",
     "link": "https://www.tvarenasport.ba/",
@@ -4321,6 +4398,17 @@
     "canale": "TNT Sports 2",
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Irlanda",
+    "canale": "RTÉ2",
+    "link": "https://www.rte.ie/player/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-09",
@@ -5153,9 +5241,42 @@
     "sport": "Calcio",
     "competizione": "Mondiali Under 17",
     "evento": "Spagna U17 - Senegal U17",
+    "paese": "Grecia",
+    "canale": "ERT 2",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Senegal U17",
     "paese": "Malta",
     "canale": "TVMsport+",
     "link": "https://tvmi.mt/live/2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Senegal U17",
+    "paese": "Spagna",
+    "canale": "RTVE Play",
+    "link": "https://www.rtve.es/play/videos/directos/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Senegal U17",
+    "paese": "Spagna",
+    "canale": "Teledeporte",
+    "link": "https://www.rtve.es/play/videos/directo/teledeporte/",
     "tipo": "free"
   },
   {
@@ -5256,6 +5377,17 @@
     "canale": "Eurosport 2 IT",
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Francia U17 - Italia U17",
+    "paese": "Grecia",
+    "canale": "ERT 2",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-10",
@@ -6724,6 +6856,17 @@
     "data": "2026-12-10",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Europa League",
+    "evento": "Real Sociedad - Torreense",
+    "paese": "Francia",
+    "canale": "Canal+ Live 8",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Conference League • Fase a gironi",
     "evento": "Sint Truidense VV - Ajax",
     "paese": "Francia",
@@ -7725,7 +7868,7 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Germania",
     "canale": "RTL",
@@ -7736,7 +7879,18 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Inghilterra",
     "canale": "BBC iPlayer",
@@ -7747,7 +7901,7 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Inghilterra",
     "canale": "Bundesliga (YouTube UK)",
@@ -7758,7 +7912,7 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
@@ -7769,7 +7923,7 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
@@ -7780,7 +7934,7 @@
     "data": "2026-12-11",
     "ora": "20:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
+    "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
@@ -7966,6 +8120,17 @@
   {
     "data": "2026-12-11",
     "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Elche - Siviglia",
+    "paese": "Messico",
+    "canale": "Canal 5 MX",
+    "link": "https://www.canal5.mx/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
     "sport": "Golf",
     "competizione": "Golf",
     "evento": "AfrAsia Bank Millennium Open - 2ª Giornata",
@@ -8086,6 +8251,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "09:30",
+    "sport": "Golf",
+    "competizione": "Golf",
+    "evento": "AfrAsia Bank Millennium Open - 3ª Giornata",
+    "paese": "Polonia",
+    "canale": "Polsat Sport Premium 5",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "09:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Val d'Isère",
@@ -8137,6 +8313,17 @@
     "paese": "YouTube",
     "canale": "FIBA (YouTube)",
     "link": "https://www.youtube.com/watch?v=cM8mzGwZ-vk",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "12:10",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon: Coppa del Mondo w Annecy-Le Grand Bornand - Inseguimento Donne",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
     "tipo": "free"
   },
   {
@@ -8311,7 +8498,7 @@
     "competizione": "LaLiga",
     "evento": "Levante - Deportivo Alavés",
     "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
+    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8322,7 +8509,7 @@
     "competizione": "LaLiga",
     "evento": "Levante - Deportivo Alavés",
     "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8357,6 +8544,17 @@
     "paese": "Ungheria",
     "canale": "M4 Sport",
     "link": "https://mediaklikk.hu/m4-sport/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:40",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon: Coppa del Mondo w Annecy-Le Grand Bornand - Inseguimento Uomini",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
     "tipo": "free"
   },
   {
@@ -8938,7 +9136,7 @@
     "competizione": "Ligue 1",
     "evento": "PSG - Paris FC",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -8949,7 +9147,7 @@
     "competizione": "Ligue 1",
     "evento": "PSG - Paris FC",
     "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -9016,6 +9214,17 @@
     "evento": "Lecce - Sassuolo",
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
+    "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Sassuolo",
+    "paese": "Polonia",
+    "canale": "Eleven Sports 4 PL",
     "link": "https://www.elevensports.pl/",
     "tipo": "pay"
   },
@@ -9802,6 +10011,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "22:30",
+    "sport": "Golf",
+    "competizione": "Golf",
+    "evento": "AfrAsia Bank Millennium Open - 3ª Giornata",
+    "paese": "Polonia",
+    "canale": "Polsat Sport Premium 5",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "23:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -9872,6 +10092,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Ottawa Senators - Edmonton Oilers",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Edmonton Oilers",
     "paese": "USA",
     "canale": "NHL Network",
     "link": "https://www.nhl.com/info/nhl-network",
@@ -9901,6 +10132,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "02:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Miami Heat - New York Knicks",
+    "paese": "Polonia",
+    "canale": "Metro",
+    "link": "https://player.pl/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "03:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -9908,6 +10150,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "03:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC",
+    "evento": "Charles Oliveira - Diego Lopes",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 1",
+    "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
   },
   {
@@ -10082,7 +10335,7 @@
     "competizione": "Serie A",
     "evento": "Lazio - Roma",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10214,7 +10467,7 @@
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Valencia",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10225,7 +10478,7 @@
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Valencia",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10357,7 +10610,7 @@
     "competizione": "Serie A",
     "evento": "Inter - Torino",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10368,7 +10621,7 @@
     "competizione": "Serie A",
     "evento": "Inter - Torino",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10764,7 +11017,7 @@
     "competizione": "LaLiga",
     "evento": "Deportivo A Coruña - Athletic Bilbao",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -12175,6 +12428,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Coppa del Re",
+    "evento": "Zamora CF - Betis Siviglia",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
