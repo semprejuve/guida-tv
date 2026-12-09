@@ -716,17 +716,6 @@
   },
   {
     "data": "2026-12-08",
-    "ora": "20:15",
-    "sport": "Basket & NBA",
-    "competizione": "Bundesliga",
-    "evento": "Dukes Klosterneuburg - Unger Steel Gunners Oberwart",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-08",
     "ora": "20:25",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
@@ -1522,28 +1511,6 @@
     "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Washington - Vancouver",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Edmonton Oilers",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
     "evento": "St. Louis Blues - Colorado Avalanche",
     "paese": "Italia",
     "canale": "Disney+ IT",
@@ -1592,17 +1559,6 @@
     "paese": "Italia",
     "canale": "Prime Video IT",
     "link": "https://www.primevideo.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "04:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "San Jose Sharks - Seattle Kraken",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -1736,17 +1692,6 @@
     "canale": "Tennis Channel 2",
     "link": "https://www.tennischannel.com/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio Sport",
-    "evento": "Barcellona - Atl Madrid",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -2099,17 +2044,6 @@
     "canale": "ČT sport",
     "link": "https://sport.ceskatelevize.cz/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Calcio Sport",
-    "evento": "Basaksehir - Fenerbahce",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -2950,17 +2884,6 @@
   {
     "data": "2026-12-09",
     "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Arsenal - Real Madrid",
@@ -3269,17 +3192,6 @@
   {
     "data": "2026-12-09",
     "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Champions League • Fase a gironi",
     "evento": "Liverpool - Porto",
@@ -3463,17 +3375,6 @@
     "canale": "RTS 1",
     "link": "https://rtsplaneta.rs/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -3663,6 +3564,50 @@
     "tipo": "pay"
   },
   {
+    "data": "2026-12-09",
+    "ora": "21:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 3",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:30",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals",
+    "evento": "Joel Josef Schwaerzler - Martin Landaluce",
+    "paese": "Spagna",
+    "canale": "M+ Deportes 2",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay"
+  },
+  {
     "data": "2026-12-10",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -3693,17 +3638,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey Devils - Detroit Red Wings",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -3759,17 +3693,6 @@
     "paese": "Germania",
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "03:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Los Angeles Kings - San Jose Sharks",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -4178,17 +4101,6 @@
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Europa League • 6ª Giornata",
-    "evento": "Hapoel Be'er Sheva - Juventus",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-10",
@@ -6296,17 +6208,6 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Ottawa Senators - Vegas Golden Knights",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
     "evento": "Buffalo Sabres - Edmonton Oilers",
     "paese": "Italia",
     "canale": "Disney+ IT",
@@ -6531,17 +6432,6 @@
     "paese": "Germania",
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - St. Louis Blues",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -7022,7 +6912,7 @@
     "ora": "20:30",
     "sport": "Rugby",
     "competizione": "Champions Cup",
-    "evento": "Stade Francais Paris - Northampton Saints",
+    "evento": "Stade Francais - Northampton",
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
@@ -7286,7 +7176,7 @@
     "ora": "21:00",
     "sport": "Rugby",
     "competizione": "Champions Cup",
-    "evento": "Stade Francais Paris - Northampton Saints",
+    "evento": "Stade Francais - Northampton",
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -9017,6 +8907,17 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia M'gladbach - Eintracht Francoforte",
+    "paese": "Germania",
+    "canale": "DAZN 1 DE",
+    "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
   },
   {
@@ -12905,9 +12806,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -12916,9 +12817,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
