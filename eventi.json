@@ -2511,7 +2511,7 @@
     "data": "2026-12-09",
     "ora": "20:30",
     "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
+    "competizione": "Pallavolo • 13ª Giornata",
     "evento": "Macerata - Novara",
     "paese": "Italia",
     "canale": "DAZN IT",
@@ -2555,7 +2555,7 @@
     "data": "2026-12-09",
     "ora": "20:30",
     "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
+    "competizione": "Pallavolo • 13ª Giornata",
     "evento": "Macerata - Novara",
     "paese": "Italia",
     "canale": "Rai Sport",
@@ -2566,7 +2566,7 @@
     "data": "2026-12-09",
     "ora": "20:30",
     "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
+    "competizione": "Pallavolo • 13ª Giornata",
     "evento": "Macerata - Novara",
     "paese": "Italia",
     "canale": "RaiPlay",
@@ -2703,6 +2703,17 @@
     "paese": "Azerbaigian",
     "canale": "İctimai TV",
     "link": "https://itv.az/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Arsenal - Real Madrid",
+    "paese": "Belgio",
+    "canale": "VTM",
+    "link": "https://vtm.be/vtmgo/live-kijken",
     "tipo": "free"
   },
   {
@@ -3611,6 +3622,17 @@
     "data": "2026-12-09",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Champions League",
+    "evento": "LASK Linz - Fenerbahce",
+    "paese": "Turchia",
+    "canale": "TRT 1",
+    "link": "https://www.trtizle.com/canli/tv/trt-1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Champions League • 6ª Giornata",
     "evento": "Borussia Dortmund - Inter",
     "paese": "USA",
@@ -3770,17 +3792,6 @@
     "paese": "Polonia",
     "canale": "TVP Sport",
     "link": "https://sport.tvp.pl/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-10",
-    "ora": "08:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA • Regular Season",
-    "evento": "Gence BC - Rilski Sportist",
-    "paese": "YouTube",
-    "canale": "FIBA (YouTube)",
-    "link": "https://www.youtube.com/watch?v=cXvN5HTq_2w",
     "tipo": "free"
   },
   {
@@ -5266,6 +5277,17 @@
     "paese": "Austria",
     "canale": "ServusTV",
     "link": "https://www.servustv.com/sport/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Europa League • 6ª Giornata",
+    "evento": "Bayer Leverkusen - Besiktas",
+    "paese": "Belgio",
+    "canale": "RTL TVI",
+    "link": "https://www.rtlplay.be/",
     "tipo": "free"
   },
   {
@@ -6946,6 +6968,17 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
+    "paese": "Belgio",
+    "canale": "RTL TVI",
+    "link": "https://www.rtlplay.be/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/",
@@ -7587,17 +7620,6 @@
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "11:35",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA • Finale",
-    "evento": "Pool Phase - Session 1",
-    "paese": "YouTube",
-    "canale": "FIBA (YouTube)",
-    "link": "https://www.youtube.com/watch?v=cM8mzGwZ-vk",
     "tipo": "free"
   },
   {
@@ -8258,17 +8280,6 @@
     "paese": "USA",
     "canale": "Telemundo Deportes Ahora",
     "link": "https://www.youtube.com/@deportes",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "15:50",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA • Finale",
-    "evento": "Pool Phase - Session 2",
-    "paese": "YouTube",
-    "canale": "FIBA (YouTube)",
-    "link": "https://www.youtube.com/watch?v=BF_mq7BGn7E",
     "tipo": "free"
   },
   {
@@ -9012,17 +9023,6 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Manchester City - Chelsea",
     "paese": "Germania",
@@ -9304,17 +9304,6 @@
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "USA",
-    "canale": "Fandango (USA)",
-    "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -10128,17 +10117,6 @@
     "paese": "Svizzera",
     "canale": "SRF Play",
     "link": "https://www.srf.ch/play/tv/sport",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "11:30",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA • Quarti di finale",
-    "evento": "Quarter - Finals",
-    "paese": "YouTube",
-    "canale": "FIBA (YouTube)",
-    "link": "https://www.youtube.com/watch?v=8opfV23V3nE",
     "tipo": "free"
   },
   {
