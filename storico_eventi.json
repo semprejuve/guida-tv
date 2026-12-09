@@ -22128,5 +22128,115 @@
       "romania"
     ],
     "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "mafra",
+      "vianense"
+    ],
+    "comp": "Coppa di Portogallo"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "cavaliers",
+      "spurs"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "nuggets",
+      "trailblazers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "islanders",
+      "mammoth"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "kennesawst",
+      "tulsa"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "bucaramangaesfinalista",
+      "papelondemillonarios"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "franciacopamundial",
+      "italy"
+    ],
+    "comp": "Mondiali • Semifinale"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "pair": [
+      "ange",
+      "yoanbonny"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:45",
+    "sport": "Calcio",
+    "pair": [
+      "asterastripolisb",
+      "gsmarko"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "pair": [
+      "atleticocp",
+      "sporting"
+    ],
+    "comp": "Coppa di Portogallo • Finale"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "13:30",
+    "sport": "Snooker & Darts",
+    "pair": [
+      "day6session",
+      "worlddartschampionship"
+    ],
+    "comp": "PDC World Darts Championship"
   }
 ]
