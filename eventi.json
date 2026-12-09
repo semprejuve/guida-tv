@@ -1695,50 +1695,6 @@
   },
   {
     "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "Badminton",
-    "competizione": "Badminton • Fase a gironi • Gruppo B",
-    "evento": "Kunlavut Vitidsarn (THA) [4] - Lakshya Sen (IND) [6]",
-    "paese": "YouTube",
-    "canale": "BWF TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=ku0FirWC8OA",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "02:00",
-    "sport": "Badminton",
-    "competizione": "Badminton • Fase a gironi • Gruppo A",
-    "evento": "Chen Yu Fei (CHN) [4] - Pusarla V. Sindhu (IND) [6]",
-    "paese": "YouTube",
-    "canale": "BWF TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=MbM6D8PTsVg",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "03:00",
-    "sport": "Badminton",
-    "competizione": "Badminton",
-    "evento": "Akane Yamaguchi (JPN) [1] - Pornpawee Chochuwong (THA) [8]",
-    "paese": "YouTube",
-    "canale": "BWF TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=NeAJ9SLOG_Q",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "03:00",
-    "sport": "Badminton",
-    "competizione": "Badminton • Fase a gironi • Gruppo B",
-    "evento": "Liang/Wang (CHN) [5] - Chen/Liu (CHN) [8]",
-    "paese": "YouTube",
-    "canale": "BWF TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=J5UGtlDDGJs",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
     "ora": "03:30",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -1796,17 +1752,6 @@
     "data": "2026-12-09",
     "ora": "04:00",
     "sport": "Badminton",
-    "competizione": "Badminton • Fase a gironi • Gruppo B",
-    "evento": "Kim/Seo (KOR) [2] - Alfian/Fikri (INA) [4]",
-    "paese": "YouTube",
-    "canale": "BWF TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=XasJIRgJ61s",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-09",
-    "ora": "04:00",
-    "sport": "Badminton",
     "competizione": "Badminton",
     "evento": "Feng/Huang (CHN) [1] - Puavaranukroh/Paewsampran (THA) [7]",
     "paese": "YouTube",
@@ -1823,6 +1768,50 @@
     "paese": "Europa",
     "canale": "ICC.tv",
     "link": "https://www.icc-cricket.com/icc-tv/whats-on",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "05:00",
+    "sport": "Badminton",
+    "competizione": "Badminton • Fase a gironi • Gruppo B",
+    "evento": "Anders Antonsen (DEN) [2] - Alex Lanier (FRA) [8]",
+    "paese": "YouTube",
+    "canale": "BWF TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=oehIOLKyAvM",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "05:00",
+    "sport": "Badminton",
+    "competizione": "Badminton",
+    "evento": "Iwanaga/Nakanishi (JPN) [3] - Pratiwi/Ramadhanti (INA) [7]",
+    "paese": "YouTube",
+    "canale": "BWF TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=F_hV-H5cBMs",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "06:00",
+    "sport": "Badminton",
+    "competizione": "Badminton • Fase a gironi • Gruppo A",
+    "evento": "Tan/Muralitharan (MAS) [1] - Baek/Lee (KOR) [8]",
+    "paese": "YouTube",
+    "canale": "BWF TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=CiUYKIa-O64",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "06:00",
+    "sport": "Badminton",
+    "competizione": "Badminton • Fase a gironi • Gruppo A",
+    "evento": "Christiansen/Bøje (DEN) [3] - Ye/Chan (TPE) [5]",
+    "paese": "YouTube",
+    "canale": "BWF TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=BPd_523v79w",
     "tipo": "free"
   },
   {
@@ -2110,6 +2099,17 @@
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile",
+    "evento": "Danimarca - Romania",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-09",
@@ -2472,6 +2472,17 @@
     "paese": "Romania",
     "canale": "Digi Sport 2",
     "link": "https://www.digisport.ro/live/digisport-2",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Champions League • Fase a gironi",
+    "evento": "Betis Siviglia - Como",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live",
     "tipo": "pay"
   },
   {
@@ -7096,6 +7107,17 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "09:00",
+    "sport": "Pattinaggio",
+    "competizione": "Mondiali",
+    "evento": "Day 1 | World Cup Session | ISU Speed Skating World Cup | Stavanger 2026",
+    "paese": "YouTube",
+    "canale": "Skating ISU (YouTube)",
+    "link": "https://www.youtube.com/watch?v=s4T5M2rZfPc",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "09:30",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Innsbruck",
@@ -7528,7 +7550,7 @@
     "ora": "20:30",
     "sport": "Rugby",
     "competizione": "Champions Cup",
-    "evento": "Stade Francais - Northampton",
+    "evento": "Stade Francais Paris - Northampton Saints",
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
@@ -7825,7 +7847,7 @@
     "ora": "21:00",
     "sport": "Rugby",
     "competizione": "Champions Cup",
-    "evento": "Stade Francais - Northampton",
+    "evento": "Stade Francais Paris - Northampton Saints",
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -8083,6 +8105,17 @@
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "06:15",
+    "sport": "Pattinaggio",
+    "competizione": "Mondiali",
+    "evento": "Day 2 | World Cup Session | ISU Speed Skating World Cup | Stavanger 2026",
+    "paese": "YouTube",
+    "canale": "Skating ISU (YouTube)",
+    "link": "https://www.youtube.com/watch?v=g3XuNzba1xk",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -8518,6 +8551,17 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
+    "evento": "1. FC Colonia - Lipsia",
+    "paese": "Albania",
+    "canale": "Tring Sport 5",
+    "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
     "evento": "Paderborn - SV Elversberg",
     "paese": "Albania",
     "canale": "Tring Sport 6",
@@ -8532,6 +8576,17 @@
     "evento": "Borussia Dortmund - Augusta",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "1. FC Colonia - Lipsia",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 7",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
   },
@@ -8565,6 +8620,17 @@
     "evento": "Borussia Dortmund - Augusta",
     "paese": "Polonia",
     "canale": "Eleven Sports 1 PL",
+    "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "1. FC Colonia - Lipsia",
+    "paese": "Polonia",
+    "canale": "Eleven Sports 2 PL",
     "link": "https://www.elevensports.pl/",
     "tipo": "pay"
   },
@@ -8760,7 +8826,7 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Fulham - Brentford",
+    "evento": "Liverpool - Leeds United",
     "paese": "Polonia",
     "canale": "Canal+ Extra 1 PL",
     "link": "https://www.canalplus.com/pl/",
@@ -8771,9 +8837,9 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Liverpool - Leeds United",
+    "evento": "Fulham - Brentford",
     "paese": "Polonia",
-    "canale": "Canal+ Extra 1 PL",
+    "canale": "Canal+ Extra 3 PL",
     "link": "https://www.canalplus.com/pl/",
     "tipo": "pay"
   },
@@ -9259,17 +9325,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
   },
   {
@@ -10110,6 +10165,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "06:15",
+    "sport": "Pattinaggio",
+    "competizione": "Mondiali",
+    "evento": "Day 3 | World Cup Session | ISU Speed Skating World Cup | Stavanger 2026",
+    "paese": "YouTube",
+    "canale": "Skating ISU (YouTube)",
+    "link": "https://www.youtube.com/watch?v=K_MMRiYlXQ0",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "09:00",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Innsbruck",
@@ -10217,6 +10283,28 @@
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - Telstar",
+    "paese": "Polonia",
+    "canale": "Polsat Sport Premium 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - Telstar",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -10433,6 +10521,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Atlético Madrid - Valencia",
+    "paese": "Portogallo",
+    "canale": "DAZN 3 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Atlético Madrid - Valencia",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -10499,6 +10598,17 @@
     "sport": "Calcio",
     "competizione": "Eredivisie",
     "evento": "FC Groningen - Feyenoord",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "FC Groningen - Feyenoord",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -10544,7 +10654,7 @@
     "competizione": "Serie A",
     "evento": "Inter - Torino",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10555,7 +10665,7 @@
     "competizione": "Ligue 1",
     "evento": "Lorient - Lilla",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10794,6 +10904,61 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "Polonia",
+    "canale": "Polsat Sport Premium 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Arsenal - Bournemouth",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brighton - Everton",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lorient - Lilla",
+    "paese": "Portogallo",
+    "canale": "Sport TV 5",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Bournemouth",
     "paese": "Spagna",
@@ -10830,7 +10995,7 @@
     "competizione": "Bundesliga",
     "evento": "Magonza - Friburgo",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10841,7 +11006,7 @@
     "competizione": "Bundesliga",
     "evento": "Magonza - Friburgo",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10896,7 +11061,7 @@
     "competizione": "Calcio • Finale",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10907,7 +11072,7 @@
     "competizione": "Calcio • Finale",
     "evento": "Hibernian - Rangers",
     "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -10942,6 +11107,28 @@
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "Hibernian - Rangers",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "Hibernian - Rangers",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -11005,6 +11192,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo A Coruña - Athletic Bilbao",
+    "paese": "Portogallo",
+    "canale": "DAZN 3 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo A Coruña - Athletic Bilbao",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -11030,6 +11228,17 @@
     "paese": "Spagna",
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Casa Pia - C.D. Nacional",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -11100,6 +11309,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco",
+    "evento": "Fenerbahce - Trabzonspor",
+    "paese": "Portogallo",
+    "canale": "Sport TV 6",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "17:15",
     "sport": "Calcio",
     "competizione": "Ligue 1",
@@ -11129,6 +11349,17 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 4 PL",
     "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Stade Rennais - AS Monaco",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -11280,6 +11511,28 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Coventry City - Aston Villa",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Aston Villa",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -11325,7 +11578,7 @@
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -11421,6 +11674,17 @@
     "data": "2026-12-13",
     "ora": "18:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Slavia Praga - Slovan Liberec",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 3",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
     "paese": "Slovacchia",
@@ -11457,7 +11721,7 @@
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
+    "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -11468,7 +11732,7 @@
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -11514,6 +11778,17 @@
     "paese": "Polonia",
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Sociedad - Getafe",
+    "paese": "Portogallo",
+    "canale": "DAZN 3 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -11574,6 +11849,17 @@
   {
     "data": "2026-12-13",
     "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Vitória de Guimaraes - Alverca",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Carolina Hurricanes - Boston Bruins",
@@ -11602,6 +11888,17 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 4 PL",
     "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Portogallo",
+    "canale": "DAZN 4 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -11723,6 +12020,28 @@
     "paese": "Polonia",
     "canale": "Canal+ Extra 1 PL",
     "link": "https://www.canalplus.com/pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Ajax - SC Cambuur",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 3",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Crystal Palace - Manchester Utd",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -11852,6 +12171,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
+    "paese": "Portogallo",
+    "canale": "Sport TV 4",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lione - Marsiglia",
+    "paese": "Portogallo",
+    "canale": "Sport TV 7",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -11929,6 +12270,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Madrid - Osasuna",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Madrid - Osasuna",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -11987,6 +12339,17 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
     "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Porto - Estrela da Amadora",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -12057,6 +12420,17 @@
   },
   {
     "data": "2026-12-14",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco",
+    "evento": "Gaziantep FK - Besiktas",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -12094,6 +12468,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Genoa",
+    "paese": "Polonia",
+    "canale": "Eleven Sports 1 PL",
+    "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -12108,6 +12504,17 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Teplice - Sparta Praga",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 3",
+    "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
   },
   {
@@ -12196,6 +12603,39 @@
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Polonia",
+    "canale": "Eleven Sports 1 PL",
+    "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
     "tipo": "pay"
   },
   {
@@ -12306,6 +12746,50 @@
     "paese": "Italia",
     "canale": "Sky Sport Arena",
     "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Tottenham",
+    "paese": "Polonia",
+    "canale": "Canal+ Extra 1 PL",
+    "link": "https://www.canalplus.com/pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Polonia",
+    "canale": "Canal+ Sport PL",
+    "link": "https://www.canalplus.com/pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Tottenham",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Portogallo",
+    "canale": "DAZN 2 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -12578,6 +13062,17 @@
     "sport": "Calcio",
     "competizione": "Coppa Italia",
     "evento": "Bologna - Palermo",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Bologna - Palermo",
     "paese": "Slovacchia",
     "canale": "STVR :Šport",
     "link": "https://www.stvr.sk/televizia/sport",
@@ -12718,9 +13213,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -12729,9 +13224,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",

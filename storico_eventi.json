@@ -22018,5 +22018,115 @@
       "washingtoncapitals"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "celtics",
+      "spurs"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonbruins",
+      "floridapanthers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "devils",
+      "nyrangers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "lightning",
+      "penguins"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "nashvillepredators",
+      "seattlekraken"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "koln",
+      "leipzig"
+    ],
+    "comp": "Bundesliga"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "05:00",
+    "sport": "Badminton",
+    "pair": [
+      "alexlanier8",
+      "andersantonsen2"
+    ],
+    "comp": "Badminton • Fase a gironi • Gruppo B"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "05:00",
+    "sport": "Badminton",
+    "pair": [
+      "iwanaganakanishi3",
+      "pratiwiramadhanti7"
+    ],
+    "comp": "Badminton"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "06:00",
+    "sport": "Badminton",
+    "pair": [
+      "baeklee8",
+      "tanmuralitharan"
+    ],
+    "comp": "Badminton • Fase a gironi • Gruppo A"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "06:00",
+    "sport": "Badminton",
+    "pair": [
+      "christiansenboje3",
+      "yechan5"
+    ],
+    "comp": "Badminton • Fase a gironi • Gruppo A"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "romania"
+    ],
+    "comp": "Europei Femminile"
   }
 ]
