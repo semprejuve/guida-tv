@@ -886,6 +886,8 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
             pass
     ex.shutdown(wait=True)
     return risultati
+
+
 def carica_manuali():
     if not os.path.exists("eventi_manuali.json"):
         return []
