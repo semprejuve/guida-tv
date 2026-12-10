@@ -25828,5 +25828,105 @@
       "remis"
     ],
     "comp": "Calcio • 15ª Giornata"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:30",
+    "sport": "College Football",
+    "pair": [
+      "fresnost",
+      "southalabama"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "01:30",
+    "sport": "Calcio",
+    "pair": [
+      "",
+      "vasco"
+    ],
+    "comp": "Brasileirão"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "copenaghen",
+      "craiova"
+    ],
+    "comp": "Conference League"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "deguimaraes",
+      "estoril"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "",
+      "alverca"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "celtics",
+      "wizards"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "athleticbilbao",
+      "granada"
+    ],
+    "comp": "Coppa del Re"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "besiktasfuzul",
+      "dubaibasket"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "21:45",
+    "sport": "Basket & NBA",
+    "pair": [
+      "parisbasket",
+      "realmadrid"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "napolibasket",
+      "slaskwroclaw"
+    ],
+    "comp": "Eurocup"
   }
 ]

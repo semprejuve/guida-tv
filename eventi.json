@@ -8220,6 +8220,17 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia M'gladbach - Eintracht Francoforte",
+    "paese": "Germania",
+    "canale": "DAZN 1 DE",
+    "link": "https://www.dazn.com/de-DE/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Manchester City - Chelsea",
     "paese": "Germania",
@@ -12796,6 +12807,17 @@
     "data": "2026-12-13",
     "ora": "20:45",
     "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Lione - Marsiglia",
+    "paese": "Albania",
+    "canale": "SuperSport 4",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
     "paese": "Albania",
@@ -12952,6 +12974,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
+    "paese": "Russia",
+    "canale": "Match TV",
+    "link": "https://matchtv.ru/on-air",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
     "paese": "Serbia",
     "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
@@ -12977,6 +13010,28 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Madrid - Osasuna",
+    "paese": "Albania",
+    "canale": "SuperSport 2",
+    "link": "https://www.digitalb.al/",
     "tipo": "pay"
   },
   {
