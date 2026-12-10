@@ -23718,5 +23718,65 @@
       "kunlavutvitidsarn4"
     ],
     "comp": "Badminton • Fase a gironi • Gruppo B"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "brooklynnets",
+      "dallasmavericks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "neworleanspelicans",
+      "newyorkknicks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "cina",
+      "landaluce"
+    ],
+    "comp": "Next Gen ATP Finals"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "13:45",
+    "sport": "Calcio",
+    "pair": [
+      "hellassyros",
+      "panionios"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "11:55",
+    "sport": "Sci Alpino",
+    "pair": [
+      "discesaliberauomini",
+      "valgardena"
+    ],
+    "comp": "Coppa del Mondo • Val Gardena"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "13:30",
+    "sport": "Snooker & Darts",
+    "pair": [
+      "day7session",
+      "worlddartschampionship"
+    ],
+    "comp": "PDC World Darts Championship"
   }
 ]
