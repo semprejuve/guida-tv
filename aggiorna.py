@@ -18,7 +18,9 @@ from fonti_italia_eu import (
     scarica_ct_sport_plus,
     scarica_destination_calcio,
     scarica_digisport_ro_online,
+    scarica_ehf_handball_calendar,
     scarica_ertflix_gr,
+    scarica_euroleague_tv_listings,
     scarica_guide_italiane,
     scarica_raiplay_sport,
     scarica_rsi_play,
@@ -30,15 +32,19 @@ from fonti_italia_eu import (
 from fonti_mondo import (
     scarica_auvaromaia_br,
     scarica_azerbaijan,
+    scarica_cricket_fixtures,
     scarica_fotmob_multi_e_livesoccertv,
     scarica_futebolnatv_br,
     scarica_futnatv_br,
     scarica_gfesporte_br,
     scarica_icc_tv_cricket,
+    scarica_idman_az,
     scarica_livesportsontv_usa_canada,
     scarica_mantosdofutebol_br,
     scarica_olimpiadatododia_br,
+    scarica_plus_fifa_free,
     scarica_portal_midia_esporte_br,
+    scarica_qazsport_kz,
     scarica_sporekrani_tr,
     scarica_streamlister_fast,
     scarica_sudafrica_free,
@@ -57,6 +63,24 @@ STREAMING_MULTI_CHANS = {
     "NOW", "DAZN IT", "Discovery+", "HBO Max IT", "Prime Video IT", "Disney+ IT",
     "Ligue 1+", "Canal+", "RTL", "BBC iPlayer", "Prime Video UK",
 }
+ASIAN_COUNTRIES = {
+    "Indonesia", "Corea del Sud", "Malesia", "Singapore", "Filippine",
+    "Hong Kong", "Vietnam", "Thailandia", "Giappone", "India", "Kazakistan",
+}
+EURO_WINTER_VENUES_RE = re.compile(
+    r"\b(?:hochfilzen|annecy|le\s+grand[- ]bornand|val\s+d['’]?is[èe]re|val\s+gardena|alta\s+badia|madonna\s+di\s+campiglio|"
+    r"cortina|kronplatz|bormio|tarvisio|anterselva|antholz|val\s+thorens|arosa|san\s+candido|innichen|reiteralm|"
+    r"st\.?\s*moritz|adelboden|wengen|crans[- ]montana|davos|scuol|carezza|lenzerheide|engelberg|zermatt|klosters|"
+    r"kitzb[üu]hel|schladming|s[öo]lden|gurgl|flachau|lienz|semmering|saalbach|zauchensee|bad\s+gastein|innsbruck|igls|bergisel|"
+    r"garmisch|oberhof|ruhpolding|oberstdorf|willingen|klingenthal|winterberg|altenberg|kranjska\s+gora|rogla|planica|"
+    r"[öo]stersund|ostersund|[åa]re|idre|lillehammer|oslo|holmenkollen|kvitfjell|trondheim|stavanger|levi|ruka|kuusamo|kontiolahti|"
+    r"nov[ée]\s+m[ěe]sto|nove\s+mesto|pokljuka|heerenveen|wis[łl]a|wisla|zakopane|sigulda|vikersund|bansko|sierra\s+nevada|soldeu|la\s+plagne|cervinia|chur)\b",
+    re.I,
+)
+ASIAN_WINTER_VENUES_RE = re.compile(
+    r"\b(?:chongqing|pechino|beijing|peking|pekinie|cina|china|snow\s+ruyi|zhangjiakou|chongli|secret\s+garden|mylin|harbin|shanghai|sapporo|giappone|japan|corea|korea|pyeongchang)\b",
+    re.I,
+)
 
 
 def _clean_ch_name(name):
@@ -127,6 +151,7 @@ def _scarica_calendari_volley(start_ref):
         "gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6,
         "luglio": 7, "agosto": 8, "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12,
     }
+    mesi_en = {"jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3, "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "september": 9, "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12}
 
     def add_v(dt_v, comp_v, t1, t2):
         if not dt_v or not (start_ref <= dt_v <= MAX_DT):
@@ -224,7 +249,7 @@ def _scarica_calendari_volley(start_ref):
             for tr in sp.find_all("tr"):
                 cols = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["td", "th"])]
                 txt_r = " | ".join(cols)
-                mdt = re.search(r"(\d{1,2})/(\d{1,2})(?:/(202\d))?[^0-9]{1,8}(\d{1,2}):(\d{2})", txt_r)
+                mdt = re.search(r"(\d{1,2})[./](\d{1,2})(?:[./](202\d))?[^0-9]{1,8}(\d{1,2}):(\d{2})", txt_r)
                 if not mdt or len(cols) < 4:
                     continue
                 yr = int(mdt.group(3)) if mdt.group(3) else (NOW.year + (1 if NOW.month == 12 and int(mdt.group(2)) == 1 else 0))
@@ -237,6 +262,44 @@ def _scarica_calendari_volley(start_ref):
                     add_v(dt_c, comp_eff, teams[0], teams[1])
     except Exception:
         pass
+
+    for vw_slug, vw_comp in (("club-world-championship-women", "Mondiale per Club Femminile"), ("club-world-championship-men", "Mondiale per Club Maschile")):
+        try:
+            rv = http_get(f"https://en.volleyballworld.com/volleyball/competitions/{vw_slug}/schedule/", timeout=14, impersonate=True)
+            if rv.status_code != 200:
+                continue
+            spv = BeautifulSoup(rv.text, "html.parser")
+            for sc in spv.find_all("script"):
+                st = sc.string or ""
+                if "matches" in st.lower() and ("startDate" in st or "matchDateUtc" in st or "utcDate" in st):
+                    for m_js in re.finditer(r'\{[^{}]*"(?:matchDateUtc|startDate|utcDate)"\s*:\s*"([^"]+)"[^{}]*\}', st):
+                        try:
+                            dt_vw = datetime.fromisoformat(m_js.group(1).replace("Z", "+00:00")).astimezone(ROME_TZ)
+                        except Exception:
+                            continue
+                        blk = st[max(0, m_js.start() - 400):min(len(st), m_js.end() + 400)]
+                        names = re.findall(r'"(?:teamName|name|shortName)"\s*:\s*"([^"]{2,40})"', blk)
+                        if len(names) >= 2:
+                            add_v(dt_vw, vw_comp, names[0], names[1])
+            lines_vw = [re.sub(r"\s+", " ", x).strip() for x in spv.get_text("\n").splitlines() if x.strip()]
+            cur_d = NOW.date()
+            for i, ln in enumerate(lines_vw):
+                md = re.search(r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", ln.lower())
+                if md and len(ln) < 35:
+                    m_num = mesi_en[md.group(2)]
+                    yr = NOW.year + (1 if NOW.month == 12 and m_num == 1 else 0)
+                    try:
+                        cur_d = datetime(yr, m_num, int(md.group(1))).date()
+                    except Exception:
+                        pass
+                    continue
+                mt = re.match(r"^(\d{1,2}):(\d{2})$", ln)
+                if mt and i >= 1 and i + 1 < len(lines_vw):
+                    t1, t2 = lines_vw[i - 1], lines_vw[i + 1]
+                    if 2 <= len(t1) <= 38 and 2 <= len(t2) <= 38 and not re.search(r"\d{1,2}:\d{2}|pool|round|match", f"{t1} {t2}".lower()):
+                        add_v(datetime(cur_d.year, cur_d.month, cur_d.day, int(mt.group(1)), int(mt.group(2)), tzinfo=ROME_TZ), vw_comp, t1, t2)
+        except Exception:
+            pass
     return out
 
 
@@ -273,7 +336,7 @@ def _scarica_bcl_calendar(start_ref):
 
 
 def scarica_calendari_reali():
-    print("📅 Scarico calendari reali (ESPN + OpenLigaDB + FotMob + EuroLeague/ACB/BCL + Volley -10/+7 gg)...")
+    print("📅 Scarico calendari reali (ESPN + OpenLigaDB + FotMob + EuroLeague/ACB/BCL + Volley + EHF Handball + Cricket)...")
     leagues = [
         ("soccer/ita.1", "Calcio", "Serie A"), ("soccer/ita.coppa_italia", "Calcio", "Coppa Italia"), ("soccer/ita.serie_b", "Calcio", "Serie BKT"),
         ("soccer/eng.1", "Calcio", "Premier League"), ("soccer/eng.fa", "Calcio", "FA Cup"), ("soccer/eng.league_cup", "Calcio", "Coppa di Lega Inglese"),
@@ -438,8 +501,9 @@ def scarica_calendari_reali():
                 is_excl = (
                     (re.search(SECONDA_DIVISIONE_REGEX, low_lg) and not re.search(r"\b(?:u-?17|under\s*17|u-?20|under\s*20)\b", low_lg))
                     or (ccode == "ENG" and re.search(r"\b(?:championship|league\s+one|league\s+two|national\s+league|wsl)\b", low_lg))
+                    or (ccode == "ESP" and re.search(r"\b(?:primera\s+federaci|segunda\s+federaci|rfef)\b", low_lg))
                     or (ccode == "TUR" and re.search(r"\b(?:1\.\s*lig|2\.\s*lig|3\.\s*lig)\b", low_lg))
-                    or (ccode in ("POL", "DEN", "CYP", "ROU", "COL", "MNE") and not re.search(EURO_CUPS_REGEX, low_lg) and not re.search(r"\b(?:libertadores|sudamericana|copa\s+am[ée]rica)\b", low_lg))
+                    or (ccode in ("POL", "DEN", "CYP", "ROU", "COL", "MNE", "SUI", "BIH", "NIR", "WAL") and not re.search(EURO_CUPS_REGEX, low_lg) and not re.search(r"\b(?:libertadores|sudamericana|copa\s+am[ée]rica)\b", low_lg))
                     or (ccode == "INT" and re.search(r"\b(?:youth\s+league|u-?19|u-?21|u-?23)\b", low_lg))
                     or bool(re.search(CALCIO_FEMMINILE_REGEX, low_lg))
                 )
@@ -487,8 +551,11 @@ def scarica_calendari_reali():
                     except Exception:
                         continue
                     if start_ref <= dt_rome <= MAX_DT:
-                        k1, k2 = norm_team_py(h), norm_team_py(a)
-                        fixtures.append({"dt": dt_rome, "sport": "Basket & NBA", "comp": comp_lbl, "t1": traduci_squadra_it(h), "t2": traduci_squadra_it(a), "keys_list": [tuple(sorted((k1, k2)))], "team_keys": {k1, k2}, "nets": set()})
+                        t1_it, t2_it = traduci_squadra_it(h), traduci_squadra_it(a)
+                        k1, k2 = norm_team_py(t1_it), norm_team_py(t2_it)
+                        k1_raw, k2_raw = norm_team_py(h), norm_team_py(a)
+                        keys_b = {tuple(sorted((k1, k2))), tuple(sorted((k1_raw, k2_raw)))}
+                        fixtures.append({"dt": dt_rome, "sport": "Basket & NBA", "comp": comp_lbl, "t1": t1_it, "t2": t2_it, "keys_list": list(keys_b), "team_keys": {k1, k2, k1_raw, k2_raw}, "nets": set()})
         except Exception:
             pass
 
@@ -528,12 +595,14 @@ def scarica_calendari_reali():
 
     fixtures.extend(_scarica_bcl_calendar(start_ref))
     fixtures.extend(_scarica_calendari_volley(start_ref))
+    fixtures.extend(scarica_ehf_handball_calendar(start_ref))
+    fixtures.extend(scarica_cricket_fixtures(start_ref))
     print(f"✅ Calendari reali base caricati: {len(fixtures)} partite")
     return fixtures
 
 
 def _is_tv8_differita(date_str, sport, title_low, has_live, dt, tv8_differite, tv8_dirette):
-    if re.search(r"\bdifferit|\breplica\b|\bsintesi\b|\bhighlights\b", title_low):
+    if re.search(r"\bdifferit|\breplica\b|\bsintesi\b|\bhighlights\b|\bhiglights\b", title_low):
         return True
     mins = dt.hour * 60 + dt.minute
     for d_str, sp_l, o_l in tv8_dirette:
@@ -560,7 +629,8 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
     tv8_differite, tv8_dirette = tv8_differite or [], tv8_dirette or []
     it_events, it_dates = it_events or [], it_dates or set()
     rai_sport_it_slots = {(e["data"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if e.get("canale") == "Rai Sport" and not e.get("_epg")}
-    NO_ARCHIVE_SPORTS = {"Formula 1", "MotoGP", "Atletica", "Nuoto", "Vela", "Snooker & Darts", "Sci Alpino", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio", "Ciclismo", "Golf", "Tennis", "Tiro a Segno"}
+    NO_ARCHIVE_SPORTS = {"Formula 1", "MotoGP", "Atletica", "Nuoto", "Vela", "Snooker & Darts", "Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio", "Ciclismo", "Golf", "Tennis", "Tiro a Segno"}
+    STRICT_TITLE_LIVE_CHANS = {"Eurosport 1 IT", "Eurosport 2 IT", "Eurosport 1 DE", "Eurosport 2 DE", "TVP Sport", "Sky Sports F1", "Sky Sport F1", "Sky Sport MotoGP", "Sky Sport Golf", "Sky Sport Tennis", "Sky Sport Tennis DE"}
 
     def parse_single_feed(paese_key, cfg, epg_url):
         paese_base = cfg.get("paese_label", paese_key)
@@ -642,7 +712,8 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                     title_sub, full_text = f"{title} {sub_title}".strip(), f"{title} {sub_title} {cats} {desc}".strip()
                                     low_txt = full_text.lower()
                                     desc_live_head = re.sub(r"\b(?:emisi[óo]n\s+en\s+directo\s+de\s+teledeporte|programaci[óo]n\s+en\s+directo)\b", "", desc[:150].lower())
-                                    has_live = bool(re.search(LIVE_WORDS_REGEX, f"{title} {sub_title} {desc_live_head}".lower()))
+                                    live_src = f"{title} {sub_title}".lower() if nc in STRICT_TITLE_LIVE_CHANS else f"{title} {sub_title} {desc_live_head}".lower()
+                                    has_live = bool(re.search(LIVE_WORDS_REGEX, live_src))
 
                                     skip = False
                                     if is_auto and not is_fast and not has_live:
@@ -653,7 +724,7 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                         skip = True
                                     elif nc in ("Eurosport 1 DE", "Eurosport 2 DE", "Eurosport 1 IT", "Eurosport 2 IT") and not has_live:
                                         skip = True
-                                    elif nc in ("Sky Sport F1", "Sky Sport MotoGP", "Sky Sport Golf", "Sky Sport Tennis", "Sky Sport Tennis DE") and not has_live:
+                                    elif nc in ("Sky Sport F1", "Sky Sports F1", "Sky Sport MotoGP", "Sky Sport Golf", "Sky Sport Tennis", "Sky Sport Tennis DE") and not has_live:
                                         skip = True
                                     elif nc.startswith("Arena Fight") and not has_live:
                                         skip = True
@@ -666,26 +737,32 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                     elif nc in ("Sky Sport Mix DE", "Sky Sport Top Event") and not has_live and re.search(r"\b(?:formula\s*1|formel\s*1|\bf1\b|motogp|moto\s*[23]|superbike)\b", low_txt):
                                         skip = True
                                     elif (dt.hour * 60 + dt.minute) < 510 and not has_live:
-                                        is_night_us = bool(re.search(r"\b(?:nfl|nba|nhl|lnh|eishockey|mlb|ufc|usa|giappone|tokyo|japan|china|cina|copper\s+mountain|killington|beaver\s+creek|aspen|qatar|brasile|argentin)\b", low_txt))
-                                        is_team_pair = sport_only and extract_team_pair_py(title_sub) is not None and not re.search(REPLAY_REGEX, low_txt)
-                                        if not is_night_us and not is_team_pair:
+                                        is_night_us = bool(re.search(r"\b(?:nfl|nba|nhl|lnh|eishockey|mlb|ufc|usa|giappone|tokyo|japan|china|cina|chongqing|pechino|beijing|copper\s+mountain|killington|beaver\s+creek|aspen|qatar|brasile|argentin|cricket|australia|perth|melbourne|sydney|brisbane|adelaide|pyeongchang)\b", low_txt))
+                                        is_team_pair = (sport_only or paese_eff in ASIAN_COUNTRIES) and extract_team_pair_py(title_sub) is not None and not re.search(REPLAY_REGEX, low_txt)
+                                        is_asian_day = paese_eff in ASIAN_COUNTRIES and not re.search(REPLAY_REGEX, low_txt) and bool(re.search(r"\b(?:badminton|bwf|motogp|formula\s*1|champions|europa|mondiali|world\s+cup|asian|afc|vnl|isu|cricket|test)\b", low_txt))
+                                        if not is_night_us and not is_team_pair and not is_asian_day:
                                             skip = True
 
                                     if not skip:
                                         sport = classifica_sport(title_sub, full_text, sport_only, paese=paese_eff, cats_text=cats, canale=nc)
                                         if sport and title and not (is_auto and sport == "Match Sconosciuto"):
                                             d_str, mins_day, low_all = dt.strftime("%Y-%m-%d"), dt.hour * 60 + dt.minute, low_txt
-                                            if nc == "TV8" and _is_tv8_differita(d_str, sport, f"{title} {sub_title} {desc}".lower(), has_live, dt, tv8_differite, tv8_dirette):
+                                            if sport in ("Biathlon & Fondo", "Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Pattinaggio") and mins_day < 510 and EURO_WINTER_VENUES_RE.search(low_all) and not ASIAN_WINTER_VENUES_RE.search(low_all):
                                                 pass
-                                            elif nc == "Rai Sport" and d_str in it_dates and sport in ("Nuoto", "Atletica", "Pattinaggio", "Sci Alpino", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Ciclismo", "Tiro a Segno") and not any(d == d_str and abs(mins_day - m_oa) <= 35 for d, m_oa in rai_sport_it_slots):
+                                            elif nc == "TV8" and _is_tv8_differita(d_str, sport, f"{title} {sub_title} {desc}".lower(), has_live, dt, tv8_differite, tv8_dirette):
+                                                pass
+                                            elif nc == "Rai Sport" and d_str in it_dates and not any(d == d_str and abs(mins_day - m_oa) <= 35 for d, m_oa in rai_sport_it_slots) and (
+                                                sport in ("Nuoto", "Atletica", "Pattinaggio", "Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Ciclismo", "Tiro a Segno")
+                                                or (not has_live and dt.hour < 14)
+                                            ):
                                                 pass
                                             elif sport == "Tiro a Segno" and (not has_live or dt.hour >= 20 or dt.hour < 8):
                                                 pass
-                                            elif nc in ("Das Erste", "ZDF") and sport in ("Sci Alpino", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton") and not has_live:
+                                            elif nc in ("Das Erste", "ZDF") and sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton") and not has_live:
                                                 pass
                                             elif paese_eff == "Italia" and tipo_ch == "pay" and not has_live and sport in NO_ARCHIVE_SPORTS:
                                                 pass
-                                            elif sport == "Pallamano" and (not has_live or dt.hour < 9 or dt.hour >= 23):
+                                            elif sport == "Pallamano" and (dt.hour < 9 or dt.hour >= 23):
                                                 pass
                                             elif sport == "Ciclismo" and (not has_live or dt.hour < 9 or dt.hour >= 20):
                                                 pass
@@ -695,13 +772,13 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                                 pass
                                             elif sport == "MotoGP" and nc in ("RSI La 1", "RSI La 2", "DF1") and re.search(r"\bmoto\s*3\b", f"{title} {sub_title}".lower()) and dt.hour >= 14:
                                                 pass
-                                            elif sport == "Calcio" and 0 <= dt.hour < 12 and not has_live and not re.search(r"\b(?:argentin|boca|river|racing|independiente|san lorenzo|brasile|brasil|flamengo|palmeiras|botafogo|corinthians|sao paulo|libertadores|sudamericana)\b", low_all):
+                                            elif sport == "Calcio" and 0 <= dt.hour < 12 and not has_live and paese_eff not in ASIAN_COUNTRIES and not re.search(r"\b(?:argentin|boca|river|racing|independiente|san lorenzo|brasile|brasil|flamengo|palmeiras|botafogo|corinthians|sao paulo|libertadores|sudamericana)\b", low_all):
                                                 pass
                                             elif nc in ("Sportitalia", "SoloCalcio") and sport == "Calcio" and re.search(r"\b(?:premier\s+league|champions\s+league|europa\s+league|conference\s+league|bundesliga|laliga|la\s+liga|ligue\s*1|eredivisie|serie\s+a|serie\s+b|coppa\s+italia|fa\s+cup|dfb)\b", low_all):
                                                 pass
                                             else:
                                                 title_eff = title
-                                                if (is_fast or nc == "Yahoo Sports Network") and not extract_team_pair_py(f"{title} {sub_title}"):
+                                                if (is_fast or sport_only) and not extract_team_pair_py(f"{title} {sub_title}"):
                                                     m_desc_fast = estrai_match_da_testo(desc[:320])
                                                     if m_desc_fast:
                                                         title_eff = m_desc_fast
@@ -809,8 +886,6 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
             pass
     ex.shutdown(wait=True)
     return risultati
-
-
 def carica_manuali():
     if not os.path.exists("eventi_manuali.json"):
         return []
@@ -843,25 +918,66 @@ def _non_team_anchor_key(ev):
         sess = "gara" if re.search(r"\b(?:gara|race|e-?prix)\b", low) and "sprint" not in low else ("quali" if "qualif" in low else ("sprint" if "sprint" in low else ""))
         if sess in ("gara", "quali", "sprint"):
             return ("motor", cls, sess)
-    elif sport in ("Sci Alpino", "Snowboard", "Bob & Skeleton"):
+    elif sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton"):
         disc = "race"
-        for kw, lbl in (("big air", "bigair"), ("slopestyle", "slopestyle"), ("halfpipe", "halfpipe"), ("snowboard cross", "sbx"), ("gigante parallelo", "pgs"), ("slalom parallelo", "psl"), ("slalom gigante", "gs"), ("super-g", "sg"), ("discesa", "dh"), ("slalom", "sl"), ("combinata", "comb"), ("skeleton", "skeleton"), ("slittino", "luge"), ("monobob", "monobob"), ("bob a 4", "bob4"), ("bob a 2", "bob2")):
+        for kw, lbl in (
+            ("ski cross", "skicross"), ("skicross", "skicross"), ("dual moguls", "dualmoguls"), ("moguls", "moguls"), ("aerials", "aerials"),
+            ("big air", "bigair"), ("slopestyle", "slopestyle"), ("halfpipe", "halfpipe"), ("snowboard cross", "sbx"),
+            ("gigante parallelo", "pgs"), ("slalom parallelo", "psl"), ("slalom gigante", "gs"), ("super-g", "sg"),
+            ("discesa", "dh"), ("slalom", "sl"), ("combinata", "comb"), ("skeleton", "skeleton"), ("slittino", "luge"),
+            ("monobob", "monobob"), ("bob a 4", "bob4"), ("bob a 2", "bob2"),
+        ):
             if kw in low:
                 disc = lbl
                 break
         gen = "MF" if "uomini & donne" in low else ("F" if "donne" in low else ("M" if "uomini" in low else ""))
         manche = "1" if "1ª manche" in low else ("2" if "2ª manche" in low else "")
+        if not manche and sport == "Sci Alpino" and disc in ("sl", "gs") and not re.search(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|sun\s+valley)\b", low):
+            try:
+                hh, mm = int(ev["ora"][:2]), int(ev["ora"][3:])
+                mins_d = hh * 60 + mm
+                if 480 <= mins_d < 705:
+                    manche = "1"
+                elif 720 <= mins_d <= 930:
+                    manche = "2"
+            except Exception:
+                pass
         if disc != "race":
             return ("winter", sport, disc, gen, manche)
     elif sport == "Biathlon & Fondo":
         disc = "race"
-        for kw, lbl in (("staffetta", "relay"), ("inseguimento", "pursuit"), ("sprint", "sprint"), ("skiathlon", "skiathlon"), ("mass start", "mass"), ("individuale", "ind"), ("gundersen", "gund"), ("salto", "jump")):
+        for kw, lbl in (
+            ("staffetta mista", "mixrelay"), ("staffetta", "relay"), ("inseguimento", "pursuit"), ("sprint", "sprint"),
+            ("skiathlon", "skiathlon"), ("mass start", "mass"), ("individuale", "ind"), ("combinata nordica", "nordic"),
+            ("salto con gli sci", "jump"), ("ski classics", "classics"), ("sci di fondo", "xc"),
+        ):
             if kw in low:
                 disc = lbl
                 break
-        gen = "F" if re.search(r"\b(?:donne|femminile)\b", low) else ("M" if re.search(r"\b(?:uomini|maschile)\b", low) else "")
+        gen = "MF" if "mista" in low else ("F" if re.search(r"\b(?:donne|femminile)\b", low) else ("M" if re.search(r"\b(?:uomini|maschile)\b", low) else ""))
         if disc != "race":
             return ("winter", sport, disc, gen, "")
+    elif sport == "Pattinaggio":
+        tier = "jr" if "junior" in low else "sr"
+        if re.search(r"\b(?:short\s+track|shor\s*track)\b", low):
+            return ("winter", "Pattinaggio", f"shorttrack_{tier}", "", "")
+        if re.search(r"\b(?:speed\s+skating|velocit[àa]|500m|1000m|1500m|3000m|5000m|10000m)\b", low):
+            day_m = re.search(r"\bday\s*(\d)\b", low)
+            return ("winter", "Pattinaggio", f"speed_{day_m.group(1) if day_m else 'd'}", "", "")
+        seg = ""
+        if re.search(r"\b(?:rhythm\s+dance|danza\s+ritmica)\b", low):
+            seg = "rhythm"
+        elif re.search(r"\b(?:free\s+dance|danza\s+libera)\b", low):
+            seg = "freedance"
+        elif re.search(r"\b(?:short|corto)\b", low):
+            seg = "short"
+        elif re.search(r"\b(?:free|libero)\b", low):
+            seg = "free"
+        elif re.search(r"\bgala\b", low):
+            seg = "gala"
+        cat = "pairs" if re.search(r"\b(?:coppie|pairs)\b", low) else ("F" if re.search(r"\b(?:donne|femminil|women|ladies)\b", low) else ("M" if re.search(r"\b(?:uomini|maschil|men)\b", low) else ("dance" if "danza" in low or "dance" in low else "")))
+        if seg and (cat or seg in ("rhythm", "freedance", "gala")):
+            return ("winter", "Pattinaggio", f"fig_{tier}_{seg}", cat, "")
     elif sport == "Nuoto" and ("mondiali" in low or "vasca corta" in low):
         return ("swim", "mondiali", "matt" if "mattutina" in low else "ser")
     return None
@@ -941,7 +1057,7 @@ def _title_rank(ev):
         r += 10
     elif paese in ("Azerbaigian",):
         r -= 20
-    if re.search(r"\b(?:venetsiya|hlts|mecz)\b", tit.lower()) or re.match(r"^(?:h\d{2}|live:|diretta:|antevis[aã]o|football\s+)", tit.lower()):
+    if re.search(r"\b(?:venetsiya|hlts|higlights|mecz)\b", tit.lower()) or re.match(r"^(?:h\d{2}|live:|diretta:|antevis[aã]o|football\s+)", tit.lower()):
         r -= 25
     return r
 
@@ -970,7 +1086,7 @@ def _risolvi_multiplex_e_conflitti(eventi):
         if len(uniq_pairs) >= 3:
             for _, ev in items:
                 drop_ids.add(id(ev))
-            if ch in ("M+ Liga de Campeones 4", "Canal+ Extra 4 PL") or ("M+ Liga de Campeones" in ch and items[0][1].get("competizione", "").startswith(("Europa League", "Conference League"))):
+            if ch in ("M+ Liga de Campeones 4", "Canal+ Extra 4 PL", "Sky Sport 251", "Sky Sport Uno") or ("M+ Liga de Campeones" in ch and items[0][1].get("competizione", "").startswith(("Europa League", "Conference League", "Europa & Conference"))):
                 first = items[0][1]
                 comp_base = first.get("competizione", "Calcio").split(" • ")[0]
                 extra_multiplex.append({"data": d_str, "ora": first["ora"], "sport": "Calcio", "competizione": comp_base, "evento": f"Diretta Gol • {comp_base}", "paese": paese, "canale": ch, "link": first.get("link", "#"), "tipo": first.get("tipo", "pay"), "_live": True})
@@ -997,16 +1113,24 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         "Champions League", "Europa League", "Conference League", "NBA", "NFL", "NCAA Football", "NHL",
         "Eurolega", "Eurocup", "Basketball Champions League", "Liga Endesa", "SuperLega", "Serie A1 Femminile",
     }
+    FULL_CALENDAR_COMPS = {
+        "Serie A", "Coppa Italia", "Serie BKT", "Premier League", "FA Cup", "Coppa di Lega Inglese",
+        "LaLiga", "Coppa del Re", "Bundesliga", "Coppa di Germania", "Ligue 1", "Coppa di Francia",
+        "Eredivisie", "Liga Portugal", "Champions League", "Europa League", "Conference League",
+        "NBA", "NFL", "NHL", "Eurolega", "Eurocup", "Basketball Champions League",
+    }
     NAT_TEAM_KEYS = {norm_team_py(k) for k in ("Italia", "Germania", "Francia", "Spagna", "Inghilterra", "Portogallo", "Olanda", "Belgio", "Svizzera", "Austria", "Polonia", "Svezia", "Norvegia", "Danimarca", "Finlandia", "Scozia", "Irlanda", "Galles", "Croazia", "Serbia", "Ucraina", "Turchia", "Grecia", "Slovenia", "Montenegro", "Islanda", "Ungheria", "Romania", "Rep. Ceca", "Slovacchia", "Stati Uniti", "Brasile", "Argentina", "Giamaica", "Sudafrica", "Bangladesh")}
     STRICT_FREE_WORLD = {
         "Svezia", "Norvegia", "Danimarca", "Finlandia", "Irlanda", "Olanda", "Slovacchia", "Lussemburgo", "Lituania",
         "Lettonia", "Ucraina", "Slovenia", "Estonia", "Islanda", "Georgia", "Macedonia del Nord", "Montenegro",
-        "Moldavia", "Israele", "Australia", "Nuova Zelanda", "Canada", "Giappone", "Messico", "Argentina", "Cile",
-        "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana", "Sudafrica", "Nigeria", "Kenya",
+        "Moldavia", "Israele", "Russia", "Australia", "Nuova Zelanda", "Canada", "Giappone", "Corea del Sud",
+        "Indonesia", "Malesia", "Singapore", "Filippine", "Hong Kong", "Vietnam", "Thailandia", "Kazakistan",
+        "Messico", "Argentina", "Cile", "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana",
+        "El Salvador", "Panama", "Honduras", "Guatemala", "Sudafrica", "Ghana", "Senegal", "Nigeria", "Kenya",
         "Emirati Arabi", "Egitto", "India", "Bulgaria", "Cipro", "Malta",
     }
-    LATAM_COUNTRIES = {"Messico", "Argentina", "Cile", "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana"}
-    AFRICA_COUNTRIES = {"Sudafrica", "Nigeria", "Kenya"}
+    LATAM_COUNTRIES = {"Messico", "Argentina", "Cile", "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana", "El Salvador", "Panama", "Honduras", "Guatemala"}
+    AFRICA_COUNTRIES = {"Sudafrica", "Ghana", "Senegal", "Nigeria", "Kenya"}
 
     by_pair, by_comp, top_clubs, tennis_fx, past_match_dts, excluded_pairs, euro_cup_night_slots = {}, {}, set(), [], {}, {}, set()
     for fx in real_fixtures:
@@ -1036,13 +1160,15 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         return datetime.strptime(f"{ev['data']} {ev['ora']}", "%Y-%m-%d %H:%M").replace(tzinfo=ROME_TZ)
 
     it_live_slots = {(e["data"], e["canale"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in (it_events or []) if not e.get("_epg")}
+    rai_sport_it_slots = {(e["data"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in (it_events or []) if e.get("canale") == "Rai Sport" and not e.get("_epg")}
+    it_dates_live = {e["data"] for e in (it_events or []) if not e.get("_epg")}
     it_shooting_dts = [ev_dt(e) for e in tutti if e.get("sport") == "Tiro a Segno" and (e.get("canale") == "ISSF (YouTube)" or (e.get("paese") == "Italia" and not e.get("_epg")))]
     it_f1_dts = [ev_dt(e) for e in tutti if e.get("sport") == "Formula 1" and (e.get("canale") == "Sky Sport F1" or (e.get("paese") == "Italia" and not e.get("_epg")))]
     it_snooker_dts = [ev_dt(e) for e in tutti if e.get("sport") == "Snooker & Darts" and "snooker" in f"{e.get('competizione','')} {e.get('evento','')} {e.get('_raw','')}".lower() and (e.get("canale") in ("Discovery+", "HBO Max IT", "Eurosport 1 IT", "Eurosport 2 IT") or (e.get("paese") == "Italia" and not e.get("_epg")))]
 
     MATCH_SPORTS = {"Calcio", "Basket & NBA", "Football Americano", "College Football", "Pallavolo", "Pallanuoto", "Pallamano", "Rugby", "Hockey su ghiaccio", "Baseball"}
     OUTSIDE_EU_FOOTBALL_RE = r"\b(?:brasile|brasileir|coppa\s+del\s+brasile|libertadores|sudamericana|argentin|copa\s+argentina|uruguay|uruguaio|boca|river|racing|independiente|san\s+lorenzo|flamengo|palmeiras|botafogo|corinthians|sao paulo|rosario\s+central|platense|asia|giappone|corea|concacaf)\b"
-    WINTER_SPORTS = {"Sci Alpino", "Snowboard", "Bob & Skeleton", "Pattinaggio"}
+    WINTER_SPORTS = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Biathlon & Fondo", "Pattinaggio"}
     IT_WINTER_CHANS = {"Discovery+", "HBO Max IT", "Eurosport 1 IT", "Eurosport 2 IT", "Rai Sport", "Rai 2", "RaiPlay", "RaiPlay Sport 1", "RaiPlay Sport 2", "RaiPlay Sport 3", "DAZN IT", "Skating ISU (YouTube)"}
 
     fase1 = []
@@ -1073,12 +1199,18 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
             continue
         if re.match(r"^(?:direct|diretta|live)$", titolo.strip(), re.I):
             continue
+        if sport == "Golf" and not re.search(GOLF_MAJORS_REGEX, txt_check, re.I):
+            continue
         if canale == "TV8" and ev.get("_epg") and _is_tv8_differita(ev.get("data", ""), sport, raw_txt, bool(ev.get("_live")), dt, tv8_differite, tv8_dirette):
             continue
+        if canale == "Rai Sport" and ev.get("_epg") and not ev.get("_live") and ev["data"] in it_dates_live:
+            mins_r = dt.hour * 60 + dt.minute
+            if not any(d == ev["data"] and abs(mins_r - m_oa) <= 35 for d, m_oa in rai_sport_it_slots) and dt.hour < 14:
+                continue
 
         comp_parts = comp.split(" • ", 1)
         comp_base = comp_parts[0].strip()
-        if comp_base == "Match Sconosciuto" or re.match(r"^(?:sport\w*|sports\w*|esporte\w*|:?[šs]port|basquete|basquetebol|basket-?ball|voleibol|v[ôo]lei|futebol|fu[ßs]ball|futbolli.*|entertainment.*|kinderen.*)$", comp_base, re.I):
+        if comp_base == "Match Sconosciuto" or re.match(r"^(?:sport\w*(?:\s+[a-z\s-]+)?|sports\w*(?:\s+[a-z\s-]+)?|esporte\w*(?:\s+[a-z\s-]+)?|:?[šs]port|basquete|basquetebol|basket-?ball|voleibol|v[ôo]lei|voleybol|futebol|fu[ßs]ball|futbolli.*|entertainment.*|kinderen.*)$", comp_base, re.I):
             comp_base = sport
             comp = ev["competizione"] = f"{sport}{f' • {comp_parts[1].strip()}' if len(comp_parts) > 1 else ''}"
         comp_stage = f" • {comp_parts[1].strip()}" if len(comp_parts) > 1 else ""
@@ -1089,14 +1221,14 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
             continue
         if sport in ("Formula 1", "MotoGP") and re.match(r"^(?:formula\s*1|motogp|moto\s*[23]|superbike)$", titolo.strip(), re.I) and not ev.get("_live"):
             continue
-        if sport == "Pallavolo" and (dt.hour < 13 or dt.hour >= 23) and not re.search(r"\b(?:vnl|mondial|club\s+world|mundial\s+de\s+clubes|skupina|gruppo|world\s+cup|olimp|vak[ıi]fbank|eczac|zhetysu|bauru|red\s+rockets)\b", f"{comp} {raw_txt}".lower()):
+        if sport == "Pallavolo" and (dt.hour < 13 or dt.hour >= 23) and not re.search(r"\b(?:vnl|mondial|club\s+world|mundial\s+de\s+clubes|d[üu]nya\s+kul[üu]pler|skupina|gruppo|world\s+cup|olimp|vak[ıi]fbank|eczac|zhetysu|bauru|red\s+rockets|praia|osasco|alianza|ahly|orlando\s+valkyries)\b", f"{comp} {raw_txt}".lower()):
             continue
         if sport == "Basket & NBA":
             if comp_base in ("Eurolega", "Eurocup", "Champions League", "Basketball Champions League") and dt.hour < 13 and paese != "USA":
                 continue
             if comp_base in ("Serie A", "Liga Endesa") and dt.hour < 11:
                 continue
-        if sport == "Pallamano" and ev.get("_epg") and (not ev.get("_live") or dt.hour < 9 or dt.hour >= 23):
+        if sport == "Pallamano" and ev.get("_epg") and (dt.hour < 9 or dt.hour >= 23):
             continue
         if sport == "Ciclismo" and ev.get("_epg") and (not ev.get("_live") or dt.hour < 9 or dt.hour >= 20):
             continue
@@ -1142,17 +1274,22 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
 
         if sport == "Match Sconosciuto":
             if pair and pair in by_pair:
-                fx0 = next((x for x in by_pair[pair] if x.get("sport") and x.get("comp")), next((x for x in by_pair[pair] if x.get("sport")), by_pair[pair][0]))
-                if not fx0["sport"]:
+                fx_cands = [x for x in by_pair[pair] if -45 <= (dt - x["dt"]).total_seconds() / 60 <= 45]
+                if not fx_cands:
+                    continue
+                fx0 = next((x for x in fx_cands if x.get("sport") and x.get("comp")), next((x for x in fx_cands if x.get("sport")), fx_cands[0]))
+                if not fx0["sport"] or fx0.get("comp") == "__EXCLUDED__":
                     continue
                 sport = ev["sport"] = fx0["sport"]
                 comp_base = fx0["comp"] if fx0["comp"] else sport
                 comp = ev["competizione"] = f"{comp_base}{comp_stage}"
+                if fx0.get("t1") and fx0.get("t2"):
+                    ev["evento"] = f"{fx0['t1']} - {fx0['t2']}"
                 if sport == "Hockey su ghiaccio" and not re.search(HOCKEY_ALLOWED_REGEX, f"{comp} {raw_txt}".lower()):
                     continue
                 if sport == "Calcio" and re.search(ROMANIA_CALCIO_REGEX, raw_txt) and not re.search(EURO_CUPS_REGEX, raw_txt):
                     continue
-                if sport == "Calcio" and (re.search(US_SOCCER_REGEX, raw_txt) or re.search(AFRICA_ARAB_CALCIO_REGEX, raw_txt) or re.search(COLOMBIA_CALCIO_REGEX, raw_txt) or re.search(MONTENEGRO_CALCIO_REGEX, raw_txt)):
+                if sport == "Calcio" and (re.search(US_SOCCER_REGEX, raw_txt) or re.search(AFRICA_ARAB_CALCIO_REGEX, raw_txt) or re.search(COLOMBIA_CALCIO_REGEX, raw_txt) or re.search(MONTENEGRO_CALCIO_REGEX, raw_txt) or re.search(UK_MINOR_CALCIO_REGEX, raw_txt) or re.search(SPAIN_MINOR_CALCIO_REGEX, raw_txt) or re.search(BOSNIA_CALCIO_REGEX, raw_txt)):
                     continue
                 if sport == "Pallanuoto" and not re.search(ITALIAN_WATERPOLO_REGEX, raw_txt):
                     continue
@@ -1218,7 +1355,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
                 if not fx_list:
                     if sport == "Hockey su ghiaccio" and not re.search(HOCKEY_ALLOWED_REGEX, f"{comp} {raw_txt}".lower()):
                         continue
-                    if sport == "Calcio" and (re.search(US_SOCCER_REGEX, raw_txt) or re.search(AFRICA_ARAB_CALCIO_REGEX, raw_txt) or re.search(COLOMBIA_CALCIO_REGEX, raw_txt) or re.search(MONTENEGRO_CALCIO_REGEX, raw_txt)):
+                    if sport == "Calcio" and (re.search(US_SOCCER_REGEX, raw_txt) or re.search(AFRICA_ARAB_CALCIO_REGEX, raw_txt) or re.search(COLOMBIA_CALCIO_REGEX, raw_txt) or re.search(MONTENEGRO_CALCIO_REGEX, raw_txt) or re.search(UK_MINOR_CALCIO_REGEX, raw_txt) or re.search(SPAIN_MINOR_CALCIO_REGEX, raw_txt) or re.search(BOSNIA_CALCIO_REGEX, raw_txt)):
                         continue
         elif pair and (sport, pair) in past_match_dts:
             if any((dt - pdt).total_seconds() > 14400 for pdt in past_match_dts[(sport, pair)]):
@@ -1226,26 +1363,23 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         elif pair and (sport, pair[0]) in top_clubs and (sport, pair[1]) in top_clubs:
             continue
         elif (sport, comp_base) in by_comp and len(by_comp[(sport, comp_base)]) >= 3:
+            if pair and comp_base in FULL_CALENDAR_COMPS and "Diretta Gol" not in ev.get("evento", "") and "RedZone" not in ev.get("evento", ""):
+                continue
             if not any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 45 for fx in by_comp[(sport, comp_base)]):
                 continue
 
-        # NHL da EPG (Sky DE, DAZN DE, beIN FR, Premier Sports UK, Arena HR): deve combaciare col calendario reale NHL (= Disney+ IT)
         if sport == "Hockey su ghiaccio" and ev.get("_epg") and (comp_base == "NHL" or re.search(r"\b(?:nhl|lnh)\b", raw_txt)) and not confirmed_by_espn:
             continue
 
-        # Anti UEFA Youth League: match tra due club di Champions/Europa/Conference nella stessa giornata tra le 11:00 e le 17:59
         if sport == "Calcio" and pair and not confirmed_by_espn and (ev["data"], pair) in euro_cup_night_slots and 11 <= dt.hour < 18:
             continue
 
-        # Anti repliche diurne di calcio sudamericano
         if sport == "Calcio" and not confirmed_by_espn and 5 <= dt.hour < 18 and re.search(OUTSIDE_EU_FOOTBALL_RE, f"{comp} {ev.get('evento', '')} {raw_txt}".lower()):
             continue
 
-        # Romania: solo calcio confermato
         if paese == "Romania" and sport == "Calcio" and not confirmed_by_espn:
             continue
 
-        # Turchia: solo NBA / Eurolega / Eurocup / Mondiali / Europei confermati
         if paese == "Turchia" and sport == "Basket & NBA" and not confirmed_by_espn and not re.search(r"\b(?:mondiali|europei|eurobasket|world\s+cup)\b", raw_txt):
             continue
 
@@ -1262,10 +1396,15 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
             if paese == "Polonia" and sport in ("Calcio", "Basket & NBA", "Pallavolo"):
                 continue
             if paese in STRICT_FREE_WORLD and sport in ("Calcio", "Basket & NBA"):
-                is_latam_cup = paese in LATAM_COUNTRIES and bool(re.search(r"\b(?:libertadores|sudamericana|eliminat|qualificazioni|mondiali|world\s+cup|copa\s+am[ée]rica|nba|eurolega)\b", raw_txt))
-                is_af_intl = paese in AFRICA_COUNTRIES and bool(re.search(r"\b(?:premier\s+league|serie\s+a|laliga|bundesliga|champions|europa|caf|afcon|mondiali|world\s+cup|nba)\b", raw_txt))
-                if not re.search(EURO_CUPS_REGEX, raw_txt) and not is_latam_cup and not is_af_intl:
-                    continue
+                if sport == "Basket & NBA":
+                    if not re.search(BASKET_INTL_REGEX, raw_txt):
+                        continue
+                else:
+                    is_latam_cup = paese in LATAM_COUNTRIES and bool(re.search(r"\b(?:libertadores|sudamericana|eliminat|qualificazioni|mondiali|world\s+cup|copa\s+am[ée]rica|u-?17|u-?20)\b", raw_txt))
+                    is_af_intl = paese in AFRICA_COUNTRIES and bool(re.search(r"\b(?:premier\s+league|serie\s+a|laliga|bundesliga|champions|europa|caf|afcon|mondiali|world\s+cup|u-?17|u-?20)\b", raw_txt))
+                    is_top_eu = bool(re.search(r"\b(?:premier\s+league|serie\s+a|laliga|la\s+liga|bundesliga|ligue\s*1|fa\s+cup|coppa\s+italia|copa\s+del\s+rey|dfb|asian\s+cup|afc\s+champions|u-?17|u-?20)\b", raw_txt))
+                    if not re.search(EURO_CUPS_REGEX, raw_txt) and not is_latam_cup and not is_af_intl and not is_top_eu:
+                        continue
             if sport == "Calcio" and pair and pair[0] in NAT_TEAM_KEYS and pair[1] in NAT_TEAM_KEYS:
                 continue
 
@@ -1291,7 +1430,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
 
         if sport == "Calcio" and (dt.hour >= 23 or dt.hour < 11 or (dt.hour == 11 and dt.minute < 30)):
             has_real_now = pair and pair in by_pair and any(-45 <= (dt - fx["dt"]).total_seconds() / 60 <= 35 for fx in by_pair[pair])
-            if not has_real_now and not re.search(OUTSIDE_EU_FOOTBALL_RE, f"{comp} {ev.get('evento', '')} {paese}".lower()):
+            if not has_real_now and paese not in ASIAN_COUNTRIES and not re.search(OUTSIDE_EU_FOOTBALL_RE, f"{comp} {ev.get('evento', '')} {paese}".lower()):
                 continue
 
         if sport in MATCH_SPORTS and not pair and "Diretta Gol" not in ev.get("evento", "") and "RedZone" not in ev.get("evento", "") and " / " not in ev.get("evento", ""):
@@ -1299,10 +1438,11 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
                 continue
         if sport == "Tennis" and not pair and not re.search(r"\b(?:coppa\s+davis|billie\s+jean\s+king|united\s+cup)\b", f"{comp} {ev.get('evento', '')}".lower()):
             continue
-        if sport in ("Nuoto", "Pattinaggio", "Atletica", "Ciclismo", "Biathlon & Fondo", "Golf", "Snooker & Darts", "Badminton", "Ginnastica", "Scherma", "Triathlon", "Vela", "Canottaggio", "Tiro a Segno", "Bob & Skeleton"):
-            ev_full_low = f"{comp} {ev.get('evento', '')}".lower()
-            has_place = bool(re.search(r"(?:\b(?:a|di|in|da)\s+[a-z]{3,}|[•-]|\b(?:meeting|grand\s+prix|gran\s+premio|tappa|pechino|beijing|cina|italia|torino|milano|roma|firenze|osaka|tokyo|helsinki|anversa|berlino|parigi|londra|zurigo|ginevra|oberhof|ruhpolding|antholz|anterselva|lenzerheide|holmenkollen|trondheim|planica|innsbruck|bischofshofen|garmisch|oberstdorf|cortina|val\s+di\s+fiemme|dobbiaco|davos|ruka|lillehammer|hochfilzen|östersund|ostersund|annecy|pokljuka|heerenveen|shanghai|wisla|engelberg|willingen|klingenthal|zakopane|vikersund|igls|pdc|world\s+darts|ally\s+pally|vasca\s+corta|25m|skating|carabina|pistola|skeet|trap|fossa|bob|skeleton|slittino|fioretto|spada|sciabola|fencing)\b)", ev_full_low))
-            if not has_place or re.match(r"^(?:tenis|tennis|atletica(?:\s+leggera)?|nuoto|ciclismo|pattinaggio(?:\s+di\s+figura)?|golf|scherma|sport)$", (ev.get("evento") or "").strip(), re.I):
+        if sport in ("Nuoto", "Pattinaggio", "Atletica", "Ciclismo", "Biathlon & Fondo", "Sci Freestyle", "Golf", "Snooker & Darts", "Badminton", "Ginnastica", "Scherma", "Triathlon", "Vela", "Canottaggio", "Tiro a Segno", "Bob & Skeleton"):
+            ev_full_orig = f"{comp} {ev.get('evento', '')}"
+            ev_full_low = ev_full_orig.lower()
+            has_place = bool(re.search(r"(?:\b(?:di|in|da)\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]{2,}|\ba\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]{2,}|[•-]|\b(?:meeting|grand\s+prix|gran\s+premio|tappa|pechino|beijing|chongqing|cina|italia|torino|milano|roma|firenze|osaka|tokyo|helsinki|anversa|berlino|parigi|londra|zurigo|ginevra|oberhof|ruhpolding|antholz|anterselva|lenzerheide|holmenkollen|trondheim|planica|innsbruck|bischofshofen|garmisch|oberstdorf|cortina|val\s+di\s+fiemme|dobbiaco|davos|ruka|lillehammer|hochfilzen|östersund|ostersund|annecy|pokljuka|heerenveen|shanghai|wisla|engelberg|willingen|klingenthal|zakopane|vikersund|igls|val\s+thorens|arosa|san\s+candido|innichen|stavanger|pdc|world\s+darts|ally\s+pally|vasca\s+corta|25m|skating|carabina|pistola|skeet|trap|fossa|bob|skeleton|slittino|fioretto|spada|sciabola|fencing|the\s+masters|pga\s+championship|the\s+open|ryder\s+cup|bwf)\b)", ev_full_orig, re.I))
+            if not has_place or re.match(r"^(?:tenis|tennis|atletica(?:\s+leggera)?|nuoto|ciclismo|pattinaggio(?:\s+di\s+figura)?|golf|scherma|sport|sci\s+freestyle)$", (ev.get("evento") or "").strip(), re.I):
                 continue
 
         ev["competizione"] = traduci_testo_it(ev.get("competizione", ""))
@@ -1317,7 +1457,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         dt = ev_dt(ev)
         is_lv = bool(ev.get("_live")) or (id(ev) in manual_ids)
         sp, pair = ev.get("sport", ""), extract_team_pair_py(ev.get("evento", ""))
-        if sp in WINTER_SPORTS and (not ev.get("_epg") or (ev.get("canale") in IT_WINTER_CHANS and is_lv)):
+        if sp in WINTER_SPORTS and ((not ev.get("_epg")) or (ev.get("canale") in IT_WINTER_CHANS and is_lv and ev.get("canale") not in ("Eurosport 1 IT", "Eurosport 2 IT"))):
             winter_it_slots.setdefault((sp, ev["data"]), []).append(dt)
         if pair:
             match_times.setdefault((sp, pair), []).append((dt, is_lv))
@@ -1325,7 +1465,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
             ntk = _non_team_anchor_key(ev)
             if ntk:
                 non_team_times.setdefault(ntk, []).append((dt, is_lv))
-                if ntk[0] == "winter" and (not ev.get("_epg") or (ev.get("canale") in IT_WINTER_CHANS and is_lv)):
+                if ntk[0] == "winter" and ((not ev.get("_epg")) or (ev.get("canale") in IT_WINTER_CHANS and is_lv and ev.get("canale") not in ("Eurosport 1 IT", "Eurosport 2 IT"))):
                     nt_winter_it_dts.setdefault(ntk, []).append(dt)
 
     all_winter_it_dts = [d for dts in winter_it_slots.values() for d in dts]
@@ -1347,6 +1487,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
     for ev in fase1:
         if id(ev) not in manual_ids:
             dt, sp, pair = ev_dt(ev), ev.get("sport", ""), extract_team_pair_py(ev.get("evento", ""))
+            ev_low = f"{ev.get('competizione', '')} {ev.get('evento', '')} {ev.get('_raw', '')}".lower()
             if pair and (sp, pair) in anchors:
                 if (dt - anchors[(sp, pair)]).total_seconds() / 60 > 40:
                     continue
@@ -1359,19 +1500,26 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
                     elif ntk[0] == "winter" and ev.get("_epg"):
                         if ntk in nt_winter_it_dts and not any(abs((dt - ldt).total_seconds() / 60) <= 75 for ldt in nt_winter_it_dts[ntk]):
                             continue
-                        elif ntk in nt_anchors and not ev.get("_live") and not any(abs((dt - ldt).total_seconds() / 60) <= 75 for ldt in nt_anchors[ntk]):
+                        elif ntk in nt_anchors and not any(abs((dt - ldt).total_seconds() / 60) <= 75 for ldt in nt_anchors[ntk]):
                             continue
                         elif dt.hour < 4 and all_winter_it_dts and not any(abs((dt - idt).total_seconds() / 60) <= 75 for idt in all_winter_it_dts):
                             continue
                         elif (dt.hour < 4 or dt.hour >= 22) and not ev.get("_live"):
                             continue
-                    elif ntk[0] == "swim" and dt.hour >= 22 and not ev.get("_live"):
-                        continue
-            if sp in ("Pattinaggio", "Bob & Skeleton") and ev.get("_epg") and ev.get("canale") not in IT_WINTER_CHANS:
-                day_it = winter_it_slots.get((sp, ev["data"]), [])
-                if not any(abs((dt - idt).total_seconds() / 60) <= 90 for idt in day_it):
+            if sp in WINTER_SPORTS and ev.get("_epg"):
+                if dt.hour < 8 and EURO_WINTER_VENUES_RE.search(ev_low) and not ASIAN_WINTER_VENUES_RE.search(ev_low):
                     continue
-            elif sp in WINTER_SPORTS and ev.get("_epg") and ev.get("canale") not in IT_WINTER_CHANS:
+                if (dt.hour >= 18 or dt.hour < 2) and ASIAN_WINTER_VENUES_RE.search(ev_low):
+                    day_it = winter_it_slots.get((sp, ev["data"]), [])
+                    if not any(abs((dt - idt).total_seconds() / 60) <= 75 for idt in day_it):
+                        continue
+            if sp in ("Pattinaggio", "Bob & Skeleton") and ev.get("_epg") and (ev.get("canale") not in IT_WINTER_CHANS or ev.get("canale") in ("Eurosport 1 IT", "Eurosport 2 IT")):
+                day_it = winter_it_slots.get((sp, ev["data"]), [])
+                if day_it and not any(abs((dt - idt).total_seconds() / 60) <= 90 for idt in day_it):
+                    continue
+                elif not day_it and ev.get("canale") not in IT_WINTER_CHANS:
+                    continue
+            elif sp in WINTER_SPORTS and ev.get("_epg") and (ev.get("canale") not in IT_WINTER_CHANS or ev.get("canale") in ("Eurosport 1 IT", "Eurosport 2 IT")):
                 day_it = winter_it_slots.get((sp, ev["data"]), [])
                 if day_it and not any(abs((dt - idt).total_seconds() / 60) <= 75 for idt in day_it):
                     continue
@@ -1401,7 +1549,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
                 if cl["ntk"] == ntk and abs((dt - cl["dt"]).total_seconds()) <= 4500:
                     cl["items"].append(ev)
                     if is_it_pref and not cl["it_pref"]:
-                        cl["best_title"], cl["best_comp"], cl["it_pref"], cl["title_rank"] = tit, ev.get("competizione", ""), True, trank
+                        cl["best_title"], cl["best_comp"], cl["it_pref"], cl["title_rank"], cl["dt"] = tit, ev.get("competizione", ""), True, trank, dt
                     else:
                         if "•" in ev.get("competizione", "") and "•" not in cl["best_comp"]:
                             cl["best_comp"] = ev.get("competizione", "")
@@ -1418,7 +1566,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
                         ev["evento"] = cl["best_title"]
                     if cl["best_comp"] and cl["best_comp"] != cl["sport"]:
                         ev["competizione"] = cl["best_comp"]
-                    if cl["sides"] and abs((ev_dt(ev) - cl["dt"]).total_seconds()) <= 1200:
+                    if (cl["sides"] or cl["ntk"]) and abs((ev_dt(ev) - cl["dt"]).total_seconds()) <= 1200:
                         ev["data"], ev["ora"] = cl["dt"].strftime("%Y-%m-%d"), cl["dt"].strftime("%H:%M")
 
     puliti = _risolvi_multiplex_e_conflitti(puliti)
@@ -1470,6 +1618,56 @@ def deduplica(eventi, manuali=None):
     return puliti
 
 
+def _sanitize_saved_event(ev):
+    ch = _clean_ch_name(ev.get("canale", ""))
+    paese = ev.get("paese", "")
+    if not ch or is_channel_blocked(ch, paese) or _is_foreign_domestic(ch, paese):
+        return None
+    if ev.get("tipo") == "pay" and paese not in ALLOWED_PAY_COUNTRIES:
+        return None
+    if ev.get("sport") == "College Basket (NCAA)":
+        return None
+    if ev.get("sport") == "Programmi & Magazine" and paese != "DAZN Free Italia":
+        return None
+    full_t = f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"
+    low_t = full_t.lower()
+    if BANNED_EVENT_RE.search(full_t) or ha_anno_passato(low_t) or re.search(SECONDA_DIVISIONE_REGEX, low_t):
+        return None
+    if re.search(BR_VOLLEY_EXCL_REGEX, low_t) or re.search(ROMANIA_CALCIO_REGEX, low_t) or re.search(COLOMBIA_CALCIO_REGEX, low_t) or re.search(MONTENEGRO_CALCIO_REGEX, low_t) or re.search(AUSTRIA_BASKET_REGEX, low_t):
+        return None
+    if not re.search(EURO_CUPS_REGEX, low_t) and (re.search(UK_MINOR_CALCIO_REGEX, low_t) or re.search(SPAIN_MINOR_CALCIO_REGEX, low_t) or re.search(BOSNIA_CALCIO_REGEX, low_t) or re.search(SWISS_CLUBS_REGEX, low_t)):
+        return None
+    if ev.get("sport") == "Golf" and not re.search(GOLF_MAJORS_REGEX, low_t):
+        return None
+    if ev.get("sport") == "Calcio" and re.search(r"\b(?:verona\s*-\s*tours|eisenach\s*-\s*hannover)\b", low_t):
+        return None
+    if ev.get("sport") == "Tiro a Segno" and ev.get("ora", "00:00") >= "20:00":
+        return None
+    if ev.get("sport") == "Basket & NBA" and paese == "Turchia" and not re.search(r"\b(?:nba|eurolega|euroleague|evroliga|avrupa\s+ligi|eurocup)\b", low_t):
+        return None
+    if any(p in low_t for p in PAROLE_DA_ESCLUDERE):
+        return None
+    if re.search(r"\baustralian\s+open\b", low_t) and NOW.month not in (1, 2):
+        return None
+    if re.search(r"\broland\s+garros\b", low_t) and NOW.month not in (5, 6):
+        return None
+    if re.search(r"\bwimbledon\b", low_t) and NOW.month not in (6, 7):
+        return None
+    if ev.get("sport") != "Programmi & Magazine" and re.search(MAGAZINE_ALWAYS_REGEX, low_t):
+        return None
+    if ev.get("evento", "").startswith("UFC & MMA ") and ev.get("sport") == "UFC & MMA":
+        return None
+    if re.search(r"\b(?:meias|semifinal|finale|quarti|ottavi)\b", (ev.get("evento") or "").split(" - ")[-1], re.I) and " - " in (ev.get("evento") or ""):
+        return None
+    if "voleibol" in (ev.get("competizione") or "").lower() and ev.get("sport") == "Calcio":
+        ev["sport"] = "Pallavolo"
+        ev["competizione"] = "Pallavolo"
+    ev["canale"] = ch
+    ev["competizione"] = traduci_testo_it(ev.get("competizione", ""))
+    ev["evento"] = traduci_evento_it(ev.get("evento", ""), is_cricket=(ev.get("sport") == "Cricket"))
+    return ev
+
+
 def carica_eventi_ieri():
     ieri_str = (NOW - timedelta(days=1)).strftime("%Y-%m-%d")
     if not os.path.exists("eventi.json"):
@@ -1477,54 +1675,45 @@ def carica_eventi_ieri():
     out, seen = [], set()
     try:
         with open("eventi.json", "r", encoding="utf-8") as f:
-            for ev in json.load(f):
-                ch = _clean_ch_name(ev.get("canale", ""))
-                paese = ev.get("paese", "")
-                if ev.get("data") != ieri_str or is_channel_blocked(ch, paese) or _is_foreign_domestic(ch, paese):
+            for raw_ev in json.load(f):
+                if raw_ev.get("data") != ieri_str:
                     continue
-                if ev.get("tipo") == "pay" and paese not in ALLOWED_PAY_COUNTRIES:
+                ev = _sanitize_saved_event(dict(raw_ev))
+                if not ev:
                     continue
-                if ev.get("sport") == "College Basket (NCAA)":
-                    continue
-                if ev.get("sport") == "Programmi & Magazine" and paese != "DAZN Free Italia":
-                    continue
-                full_t = f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"
-                low_t = full_t.lower()
-                if BANNED_EVENT_RE.search(full_t) or ha_anno_passato(low_t) or re.search(SECONDA_DIVISIONE_REGEX, low_t):
-                    continue
-                if re.search(BR_VOLLEY_EXCL_REGEX, low_t) or re.search(ROMANIA_CALCIO_REGEX, low_t) or re.search(COLOMBIA_CALCIO_REGEX, low_t) or re.search(MONTENEGRO_CALCIO_REGEX, low_t) or re.search(AUSTRIA_BASKET_REGEX, low_t):
-                    continue
-                if ev.get("sport") == "Tiro a Segno" and ev.get("ora", "00:00") >= "20:00":
-                    continue
-                if ev.get("sport") == "Basket & NBA" and paese == "Turchia" and not re.search(r"\b(?:nba|eurolega|euroleague|eurocup)\b", low_t):
-                    continue
-                if any(p in low_t for p in PAROLE_DA_ESCLUDERE):
-                    continue
-                if re.search(r"\baustralian\s+open\b", low_t) and NOW.month not in (1, 2):
-                    continue
-                if re.search(r"\broland\s+garros\b", low_t) and NOW.month not in (5, 6):
-                    continue
-                if re.search(r"\bwimbledon\b", low_t) and NOW.month not in (6, 7):
-                    continue
-                if ev.get("sport") != "Programmi & Magazine" and re.search(MAGAZINE_ALWAYS_REGEX, low_t):
-                    continue
-                if ev.get("evento", "").startswith("UFC & MMA ") and ev.get("sport") == "UFC & MMA":
-                    continue
-                if re.search(r"\b(?:meias|semifinal|finale|quarti|ottavi)\b", (ev.get("evento") or "").split(" - ")[-1], re.I) and " - " in (ev.get("evento") or ""):
-                    continue
-                if "voleibol" in (ev.get("competizione") or "").lower() and ev.get("sport") == "Calcio":
-                    ev["sport"] = "Pallavolo"
-                    ev["competizione"] = "Pallavolo"
-                ev["canale"] = ch
-                ev["competizione"] = traduci_testo_it(ev.get("competizione", ""))
-                ev["evento"] = traduci_evento_it(ev.get("evento", ""), is_cricket=(ev.get("sport") == "Cricket"))
-                k = (ev.get("data"), ev.get("ora"), paese, ch, ev.get("evento"))
+                k = (ev.get("data"), ev.get("ora"), ev.get("paese"), ev.get("canale"), ev.get("evento"))
                 if k not in seen:
                     seen.add(k)
                     out.append(ev)
         print(f"🕰️ Conservati {len(out)} eventi di ieri ({ieri_str})")
     except Exception as e:
         print(f"⚠️ Errore lettura storico ieri: {e}")
+    return out
+
+
+def carica_oggi_passati():
+    oggi_str = NOW.strftime("%Y-%m-%d")
+    ora_now = NOW.strftime("%H:%M")
+    if not os.path.exists("eventi.json"):
+        return []
+    out, seen = [], set()
+    try:
+        with open("eventi.json", "r", encoding="utf-8") as f:
+            for raw_ev in json.load(f):
+                if raw_ev.get("data") != oggi_str or raw_ev.get("ora", "99:99") >= ora_now:
+                    continue
+                ev = _sanitize_saved_event(dict(raw_ev))
+                if not ev:
+                    continue
+                ev["_live"] = True
+                k = (ev.get("data"), ev.get("ora"), ev.get("paese"), ev.get("canale"), ev.get("evento"))
+                if k not in seen:
+                    seen.add(k)
+                    out.append(ev)
+        if out:
+            print(f"📌 Recuperati {len(out)} eventi di oggi già iniziati da eventi.json")
+    except Exception as e:
+        print(f"⚠️ Errore lettura eventi passati di oggi: {e}")
     return out
 
 
@@ -1579,22 +1768,25 @@ def genera_prime_video_it(real_fixtures):
 
 def main():
     ieri_eventi = carica_eventi_ieri()
+    oggi_passati = carica_oggi_passati()
     past_history = carica_storico_match()
     manuali = carica_manuali()
     real_fixtures = scarica_calendari_reali()
     it_events, tv8_differite, tv8_dirette, it_dates = scarica_guide_italiane()
     uk_events, uk_fx = scarica_uk_live_sources()
-    real_fixtures = real_fixtures + uk_fx
+    el_events, el_fx = scarica_euroleague_tv_listings(real_fixtures)
+    real_fixtures = real_fixtures + uk_fx + el_fx
 
     epg_eventi = scarica_epg_paesi(tv8_differite=tv8_differite, tv8_dirette=tv8_dirette, it_events=it_events, it_dates=it_dates)
     it_slots = {(e["data"], e["canale"], int(e["ora"][:2]) * 60 + int(e["ora"][3:])) for e in it_events if not e.get("_epg")}
     epg_filtrati = [ev for ev in epg_eventi if not (ev.get("paese") == "Italia" and any(d == ev["data"] and c == ev["canale"] and abs((int(ev["ora"][:2]) * 60 + int(ev["ora"][3:])) - m_it) <= 30 for d, c, m_it in it_slots))]
 
     tutti = (
-        it_events + scarica_raiplay_sport() + uk_events
+        it_events + scarica_raiplay_sport() + uk_events + el_events
         + scarica_destination_calcio(real_fixtures)
         + genera_serie_b_it(real_fixtures)
         + genera_disney_it(real_fixtures) + genera_prime_video_it(real_fixtures)
+        + scarica_plus_fifa_free(real_fixtures)
         + scarica_livesportsontv_usa_canada(real_fixtures) + scarica_streamlister_fast(real_fixtures)
         + scarica_fotmob_multi_e_livesoccertv(real_fixtures) + scarica_worldsoccertalk_usa(real_fixtures)
         + scarica_xsports_br() + scarica_futebolnatv_br() + scarica_olimpiadatododia_br()
@@ -1603,11 +1795,12 @@ def main():
         + epg_filtrati + scarica_digisport_ro_online() + scarica_rsi_play() + scarica_rtp_play()
         + scarica_rtve_play() + scarica_ct_sport_plus() + scarica_sporteurope_free()
         + scarica_ertflix_gr() + scarica_albania_sport() + scarica_arena_sport_ufficiale()
-        + scarica_sporekrani_tr() + scarica_azerbaijan() + scarica_sudafrica_free()
+        + scarica_sporekrani_tr() + scarica_azerbaijan() + scarica_idman_az()
+        + scarica_qazsport_kz() + scarica_sudafrica_free()
         + scarica_icc_tv_cricket() + scarica_youtube_streams() + manuali
     )
     tutti_live = filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=it_events, tv8_differite=tv8_differite, tv8_dirette=tv8_dirette, past_history=past_history)
-    finali = deduplica(tutti_live, manuali)
+    finali = deduplica(tutti_live + oggi_passati, manuali)
     salva_storico_match(real_fixtures, finali, past_history=past_history)
     finali_con_ieri = ieri_eventi + finali
     if finali_con_ieri:
