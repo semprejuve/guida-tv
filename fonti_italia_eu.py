@@ -3,7 +3,7 @@ import html as html_lib
 import json
 import re
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
@@ -118,7 +118,7 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
         ("Sky Sport Max", "https://sport.sky.it/", r"\bsky\s*sport\s*max\b", "pay"),
         ("Sky Sport Mix", "https://sport.sky.it/", r"\bsky\s*sport\s*mix\b", "pay"),
         ("Sky Sport Golf", "https://sport.sky.it/", r"\bsky\s*sport\s*golf\b", "pay"),
-        ("Sky Sport 259", "https://sport.sky.it/", r"\bsky\s*sport\s*259\b|\bcanale\s*259\b", "pay"),
+        *[(f"Sky Sport {i}", "https://sport.sky.it/", rf"\bsky\s*sport\s*{i}\b|\bcanale\s*{i}\b", "pay") for i in range(251, 260)],
         ("Eurosport 1 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*1\b", "pay"),
         ("Eurosport 2 IT", "https://www.discoveryplus.com/it/sport", r"\beurosport\s*2\b", "pay"),
         ("Discovery+", "https://www.discoveryplus.com/it/sport", r"\bdiscovery\s*\+|\bdiscovery\s+plus\b", "pay"),
@@ -323,9 +323,9 @@ def _scarica_questaseratv_it():
                         continue
                     if ch_name == "SuperTennis" and not has_live and (hh < 9 or extract_team_pair_py(body) is None or re.search(REPLAY_REGEX, body.lower())):
                         continue
-                    if ch_name == "Rai Sport" and (hh < 9 or hh >= 22) and not has_live:
+                    if ch_name == "Rai Sport" and not has_live and (hh < 14 or hh >= 22):
                         continue
-                    if not has_live and re.match(r"^(?:sci\s+di\s+fondo|sci\s+alpino|snowboard|biathlon|nuoto|atletica|ciclismo)$", body.strip(), re.I):
+                    if not has_live and re.match(r"^(?:sci\s+di\s+fondo|sci\s+alpino|sci\s+freestyle|snowboard|biathlon|nuoto|atletica|ciclismo)$", body.strip(), re.I):
                         continue
                     sport = classifica_sport(body, body, sport_only, paese="Italia", canale=ch_name)
                     if not sport or sport == "Match Sconosciuto":
@@ -365,6 +365,8 @@ def _hint_sport_from_title(tit):
         return "Scherma"
     if "tiro a segno" in low or "tiro a volo" in low or "carabina" in low or "pistola" in low or "issf" in low:
         return "Tiro a Segno"
+    if "pallanuoto" in low or "waterpolo" in low or "water polo" in low:
+        return "Pallanuoto"
     if "volley" in low or "pallavolo" in low:
         return "Pallavolo"
     if "basket" in low or "pallacanestro" in low or "nba" in low or "eurocup" in low or "eurolega" in low:
@@ -381,6 +383,8 @@ def _hint_sport_from_title(tit):
         return "UFC & MMA"
     if "tennis" in low or "next gen" in low:
         return "Tennis"
+    if "ski cross" in low or "skicross" in low or "freestyle" in low:
+        return "Sci Freestyle"
     if "sci alpino" in low:
         return "Sci Alpino"
     if "biathlon" in low or "sci di fondo" in low:
@@ -478,7 +482,7 @@ def scarica_guide_italiane():
                     tv8_differite.append((date_str, sp_d, ora_d, f"{ev_full} {canali_txt}".lower()))
             if not is_daily_schedule:
                 continue
-            comp, ev_clean = arricchisci_epg(ev_full, "", "", "", sport, "Italia")
+            comp, ev_clean = arricchisci_epg(ev_full, "", "", "", sport, "Italia", dt=ev_dt_eff)
             for ch_name, ch_link, ora_ch, ch_tipo in dirette:
                 if ch_name == "TV8":
                     tv8_dirette.append((date_str, sport, ora_ch))
@@ -512,7 +516,7 @@ def scarica_guide_italiane():
                 low_t = tit.lower()
                 if re.search(r"\b(?:pagelle|risultati|classifica|cronaca|moviola|highlights|infortunio|calciomercato)\b", low_t):
                     continue
-                if not re.search(r"sport in tv|oggi|domani|dove vedere|in tv|orari|programma|youtube|raiplay|sky sport|disney\+|dazn|prime video|icc|issf|skating|snooker|speed skating|short track|bob|formula 1|\bf1\b|como tv|fencing|scherma|eurocup|supertennis|next gen|serie b", low_t):
+                if not re.search(r"sport in tv|oggi|domani|dove vedere|in tv|orari|programma|youtube|raiplay|sky sport|disney\+|dazn|prime video|icc|issf|skating|snooker|speed skating|short track|bob|formula 1|\bf1\b|como tv|fencing|scherma|eurocup|supertennis|next gen|serie b|ski\s*cross|freestyle|pallanuoto|diretta gol", low_t):
                     continue
                 seen_oa_urls.add(link_it)
                 art_dt = _parse_italian_article_date(tit, NOW)
@@ -534,7 +538,7 @@ def scarica_guide_italiane():
                 low_h, txt_l = h.lower(), (a.get_text(" ", strip=True) or "").lower()
                 if h in seen_l or h in seen_oa_urls or any(x in low_h for x in ("/category/", "/tag/", "/feed", "#")):
                     continue
-                if re.search(r"/202\d/", low_h) and any(k in f"{low_h} {txt_l}" for k in ("sport-in-tv", "dove-vedere", "in-tv", "orari", "tv8", "volley", "basket", "tiro", "disney", "youtube", "icc", "issf", "skating", "pallamano", "bob", "snooker", "speed-skating", "formula-1", "under-17", "fencing", "scherma", "eurocup", "supertennis", "serie-b")):
+                if re.search(r"/202\d/", low_h) and any(k in f"{low_h} {txt_l}" for k in ("sport-in-tv", "dove-vedere", "in-tv", "orari", "tv8", "volley", "basket", "tiro", "disney", "youtube", "icc", "issf", "skating", "pallamano", "bob", "snooker", "speed-skating", "formula-1", "under-17", "fencing", "scherma", "eurocup", "supertennis", "serie-b", "ski-cross", "skicross", "freestyle", "pallanuoto", "diretta-gol")):
                     seen_l.add(h)
                     art_links.append(h)
             for u in art_links[:8]:
@@ -1313,7 +1317,7 @@ def _parse_uk_channels(txt, comp_hint=""):
         ("Sky Sports Main Event", "https://www.skysports.com/", "pay", r"sky\s*sports\s*main\s*event"),
         ("Sky Sports Premier League", "https://www.skysports.com/", "pay", r"sky\s*sports\s*premier\s*league"),
         ("Sky Sports Football", "https://www.skysports.com/", "pay", r"sky\s*sports\s*football"),
-        ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sports\s*cricket"),
+        ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*cricket"),
         ("TNT Sports 1", "https://www.tntsports.co.uk/", "pay", r"tnt\s*sports\s*1"),
         ("TNT Sports 2", "https://www.tntsports.co.uk/", "pay", r"tnt\s*sports\s*2"),
         ("TNT Sports 3", "https://www.tntsports.co.uk/", "pay", r"tnt\s*sports\s*3"),
@@ -1341,6 +1345,8 @@ def _parse_uk_channels(txt, comp_hint=""):
 
 def _is_uk_excluded_comp(txt):
     low = (txt or "").lower()
+    if re.search(UK_MINOR_CALCIO_REGEX, low) and not re.search(EURO_CUPS_REGEX, low):
+        return True
     if re.search(r"\b(?:sky\s*bet\s+)?(?:championship|league\s+one|league\s+two|national\s+league|efl\s+trophy|vertu\s+trophy|scottish\s+championship|women'?s?\s+super\s+league|wsl)\b", low):
         if not re.search(r"\b(?:world|european|united\s+rugby|champions|darts|snooker|one\s+day)\b", low):
             return True
@@ -1392,7 +1398,7 @@ def scarica_uk_live_sources():
                     ch_parts.append(lines[j])
                 ch_text, full_t = " ".join(ch_parts), f"football {comp_hint} {t1} vs {t2}".strip()
                 k1, k2 = norm_team_py(t1), norm_team_py(t2)
-                if _is_uk_excluded_comp(comp_hint) or classifica_sport(full_t, full_t, True, paese="Inghilterra") != "Calcio":
+                if _is_uk_excluded_comp(f"{comp_hint} {t1} {t2}") or classifica_sport(full_t, full_t, True, paese="Inghilterra") != "Calcio":
                     extra_fx.append({"dt": dt_r, "sport": "Calcio", "comp": "__EXCLUDED__", "t1": traduci_squadra_it(t1), "t2": traduci_squadra_it(t2), "keys_list": [tuple(sorted((k1, k2)))], "team_keys": set()})
                     continue
                 extra_fx.append({"dt": dt_r, "sport": "Calcio", "comp": "", "t1": traduci_squadra_it(t1), "t2": traduci_squadra_it(t2), "keys_list": [tuple(sorted((k1, k2)))], "team_keys": set()})
@@ -1415,22 +1421,26 @@ def scarica_uk_live_sources():
                 continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             for i, ln in enumerate(lines):
-                mt = re.match(r"^(\d{2}):(\d{2})$", ln)
-                if not mt or i == 0:
+                mt_only = re.match(r"^(\d{2}):(\d{2})$", ln)
+                mt_same = re.match(r"^(\d{2}):(\d{2})\s+(.+)$", ln)
+                if mt_only and i > 0:
+                    hh, mm, cand = int(mt_only.group(1)), int(mt_only.group(2)), lines[i - 1]
+                elif mt_same:
+                    hh, mm, cand = int(mt_same.group(1)), int(mt_same.group(2)), mt_same.group(3).strip()
+                else:
                     continue
-                cand = lines[i - 1]
-                if re.search(r"\b(?:highlights|hlts|replay|preview|review|goals)\b", cand, re.I):
+                if re.search(r"\b(?:highlights|hlts|higlights|replay|preview|review|goals)\b", cand, re.I):
                     continue
                 pair = extract_team_pair_py(cand)
                 if not pair:
                     continue
-                dt_r = datetime(target_uk.year, target_uk.month, target_uk.day, int(mt.group(1)), int(mt.group(2)), tzinfo=LONDON_TZ).astimezone(ROME_TZ)
+                dt_r = datetime(target_uk.year, target_uk.month, target_uk.day, hh, mm, tzinfo=LONDON_TZ).astimezone(ROME_TZ)
                 if not (MIN_DT <= dt_r <= MAX_DT):
                     continue
                 block = " ".join(lines[max(0, i - 1):min(len(lines), i + 4)])
                 parts = re.split(r"\s+[-–—]\s+", estrai_match_da_testo(cand) or "", maxsplit=1)
                 sport = classifica_sport(cand, block, True, paese="Inghilterra")
-                if _is_uk_excluded_comp(block) or not sport or sport == "Match Sconosciuto":
+                if _is_uk_excluded_comp(f"{cand} {block}") or not sport or sport == "Match Sconosciuto":
                     if len(parts) == 2:
                         extra_fx.append({"dt": dt_r, "sport": sport or "Calcio", "comp": "__EXCLUDED__", "t1": traduci_squadra_it(parts[0]), "t2": traduci_squadra_it(parts[1]), "keys_list": [pair], "team_keys": set()})
                     continue
@@ -1458,7 +1468,7 @@ def scarica_albania_sport():
         "maj": 5, "qer": 6, "qershor": 6, "kor": 7, "korrik": 7, "gus": 8, "gusht": 8,
         "sht": 9, "shtator": 9, "tet": 10, "tetor": 10, "nën": 11, "nen": 11, "nentor": 11, "nëntor": 11, "dhj": 12, "dhjetor": 12, "dec": 12,
     }
-    print("🇦🇱 Controllo Tring Sport & Art Sport Albania...")
+    print("🇦🇱 Controllo Tring Sport, Art Sport & RTSH Sport Albania...")
     try:
         tring_urls = ["https://tring.al/", "https://tring.al/kalendari-sportiv/"]
         r_home = http_get("https://tring.al/", timeout=18)
@@ -1518,15 +1528,18 @@ def scarica_albania_sport():
     except Exception as e:
         print(f"⚠️ Errore Tring Sport AL: {e}")
 
-    for i in range(1, 7):
-        ch_art = f"Art Sport {i}"
-        if is_channel_blocked(ch_art, "Albania"):
+    al_tvprofil_targets = [
+        ("https://tvprofil.com/al/kanalet/rtsh-sport", "RTSH Sport", "https://tvsh.rtsh.al/", "free"),
+        *[(f"https://tvprofil.com/al/kanalet/art-sport-{i}", f"Art Sport {i}", "https://artmotion.net/", "pay") for i in range(1, 7)],
+    ]
+    for tp_url, ch_al, ch_link_al, tipo_al in al_tvprofil_targets:
+        if is_channel_blocked(ch_al, "Albania"):
             continue
         try:
-            r_art = http_get(f"https://tvprofil.com/al/kanalet/art-sport-{i}", timeout=10)
-            if r_art.status_code == 200 and "art sport" in r_art.text.lower():
+            r_al = http_get(tp_url, timeout=10)
+            if r_al.status_code == 200 and ch_al.split()[0].lower() in r_al.text.lower():
                 cur_date, prev_hh, rollover = NOW.astimezone(TIRANE_TZ).date(), None, 0
-                for raw in BeautifulSoup(r_art.text, "html.parser").get_text("\n").splitlines():
+                for raw in BeautifulSoup(r_al.text, "html.parser").get_text("\n").splitlines():
                     mt = re.match(r"^(\d{2}):(\d{2})\s+(.+)$", re.sub(r"\s+", " ", raw).strip())
                     if not mt:
                         continue
@@ -1535,25 +1548,63 @@ def scarica_albania_sport():
                         rollover += 1
                     prev_hh = hh
                     has_live = bool(re.search(LIVE_WORDS_REGEX, tit.lower()))
-                    sport = classifica_sport(tit, tit, True, paese="Albania", canale=ch_art)
+                    sport = classifica_sport(tit, tit, True, paese="Albania", canale=ch_al)
                     if not sport:
                         continue
                     d_real = cur_date + timedelta(days=rollover)
                     dt_it = datetime(d_real.year, d_real.month, d_real.day, hh, mm, tzinfo=TIRANE_TZ).astimezone(ROME_TZ)
                     if MIN_DT <= dt_it <= MAX_DT:
                         comp, ev_clean = arricchisci_epg(tit, "", "", "", sport, "Albania", dt=dt_it)
-                        k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ch_art, ev_clean.lower())
+                        k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ch_al, ev_clean.lower())
                         if k not in seen_al:
                             seen_al.add(k)
                             risultati.append({
                                 "data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"),
                                 "sport": sport, "competizione": comp, "evento": ev_clean,
-                                "paese": "Albania", "canale": ch_art, "link": "https://artmotion.net/",
-                                "tipo": "pay", "_live": has_live, "_raw": tit,
+                                "paese": "Albania", "canale": ch_al, "link": ch_link_al,
+                                "tipo": tipo_al, "_live": has_live, "_raw": tit,
                             })
         except Exception:
             pass
-    print(f"✅ Albania Live (Tring + Art Sport): {len(risultati)} eventi")
+
+    try:
+        r_rtsh = http_get("https://rtsh.al/guida-tv/", timeout=14, impersonate=True)
+        if r_rtsh.status_code == 200:
+            lines_r = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r_rtsh.text, "html.parser").get_text("\n").splitlines() if x.strip()]
+            in_rtsh_sp, cur_date = False, NOW.astimezone(TIRANE_TZ).date()
+            for ln in lines_r:
+                low = ln.lower()
+                if "rtsh sport" in low and len(ln) < 30:
+                    in_rtsh_sp = True
+                    continue
+                if in_rtsh_sp and re.match(r"^rtsh\s+(?:1|2|3|shqip|muzik|film|f[ëe]mij)", low) and len(ln) < 30:
+                    in_rtsh_sp = False
+                    continue
+                if not in_rtsh_sp:
+                    continue
+                mt = re.match(r"^(\d{1,2}):(\d{2})\s+(.+)$", ln)
+                if not mt:
+                    continue
+                hh, mm, tit = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
+                has_live = bool(re.search(LIVE_WORDS_REGEX, tit.lower()))
+                sport = classifica_sport(tit, tit, True, paese="Albania", canale="RTSH Sport")
+                if not sport:
+                    continue
+                dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=TIRANE_TZ).astimezone(ROME_TZ)
+                if MIN_DT <= dt_it <= MAX_DT:
+                    comp, ev_clean = arricchisci_epg(tit, "", "", "", sport, "Albania", dt=dt_it)
+                    k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), "RTSH Sport", ev_clean.lower())
+                    if k not in seen_al:
+                        seen_al.add(k)
+                        risultati.append({
+                            "data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"),
+                            "sport": sport, "competizione": comp, "evento": ev_clean,
+                            "paese": "Albania", "canale": "RTSH Sport", "link": "https://tvsh.rtsh.al/",
+                            "tipo": "free", "_live": has_live, "_raw": tit,
+                        })
+    except Exception:
+        pass
+    print(f"✅ Albania Live (Tring + Art + RTSH Sport): {len(risultati)} eventi")
     return risultati
 
 
@@ -1619,3 +1670,215 @@ def scarica_arena_sport_ufficiale():
             pass
     print(f"✅ Arena Sport Ufficiale (Uživo): {len(risultati)} eventi")
     return risultati
+
+
+def scarica_ehf_handball_calendar(start_ref):
+    out, seen_h = [], set()
+    mesi_en = {"jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3, "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "september": 9, "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12}
+
+    def add_hb(dt_h, comp_h, t1, t2):
+        if not dt_h or not (start_ref <= dt_h <= MAX_DT):
+            return
+        t1_it, t2_it = traduci_squadra_it(t1), traduci_squadra_it(t2)
+        k1, k2 = norm_team_py(t1_it), norm_team_py(t2_it)
+        if len(k1) < 2 or len(k2) < 2 or k1 == k2:
+            return
+        pair = tuple(sorted((k1, k2)))
+        uk = (dt_h.strftime("%Y-%m-%d %H:%M"), comp_h, pair)
+        if uk in seen_h:
+            return
+        seen_h.add(uk)
+        out.append({"dt": dt_h, "sport": "Pallamano", "comp": comp_h, "t1": t1_it, "t2": t2_it, "keys_list": [pair], "team_keys": {k1, k2}, "nets": set()})
+
+    seas_yr = NOW.year if NOW.month >= 8 else NOW.year - 1
+    seas_str = f"{seas_yr}-{(seas_yr + 1) % 100:02d}"
+    ehf_pages = [
+        ("https://ehfeuro.eurohandball.com/women/2026/matches/", "Europei Femminili"),
+        ("https://ehfeuro.eurohandball.com/men/2026/matches/", "Europei Maschili"),
+        (f"https://ehfcl.eurohandball.com/men/{seas_str}/matches/", "Champions League Maschile"),
+        (f"https://ehfcl.eurohandball.com/women/{seas_str}/matches/", "Champions League Femminile"),
+        (f"https://ehfel.eurohandball.com/men/{seas_str}/matches/", "Europa League Maschile"),
+        (f"https://ehfel.eurohandball.com/women/{seas_str}/matches/", "Europa League Femminile"),
+    ]
+    for url, comp_lbl in ehf_pages:
+        try:
+            r = http_get(url, timeout=14, impersonate=True)
+            if r.status_code != 200:
+                continue
+            sp = BeautifulSoup(r.text, "html.parser")
+            lines = [re.sub(r"\s+", " ", x).strip() for x in sp.get_text("\n").splitlines() if x.strip()]
+            cur_d = NOW.date()
+            for i, ln in enumerate(lines):
+                md_en = re.search(r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:\s+(202\d))?\b", ln.lower())
+                md_dot = re.search(r"\b(\d{1,2})\.(\d{1,2})\.(202\d)\b", ln)
+                if md_dot:
+                    try:
+                        cur_d = datetime(int(md_dot.group(3)), int(md_dot.group(2)), int(md_dot.group(1))).date()
+                    except Exception:
+                        pass
+                elif md_en and len(ln) < 40:
+                    m_num = mesi_en[md_en.group(2)]
+                    yr = int(md_en.group(3)) if md_en.group(3) else (NOW.year + (1 if NOW.month == 12 and m_num == 1 else 0))
+                    try:
+                        cur_d = datetime(yr, m_num, int(md_en.group(1))).date()
+                    except Exception:
+                        pass
+                mt = re.match(r"^(\d{1,2}):(\d{2})(?:\s*(?:CET|CEST|UTC))?$", ln, re.I)
+                if mt and i >= 1 and i + 1 < len(lines):
+                    hh, mm = int(mt.group(1)), int(mt.group(2))
+                    if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                        continue
+                    t1, t2 = lines[i - 1], lines[i + 1]
+                    if re.match(r"^(?:vs\.?|-)$", t2, re.I) and i + 2 < len(lines):
+                        t2 = lines[i + 2]
+                    if 2 <= len(t1) <= 40 and 2 <= len(t2) <= 40 and not re.search(r"\d{1,2}:\d{2}|round|group|stage", f"{t1} {t2}".lower()):
+                        add_hb(datetime(cur_d.year, cur_d.month, cur_d.day, hh, mm, tzinfo=ROME_TZ), comp_lbl, t1, t2)
+        except Exception:
+            pass
+    print(f"✅ EHF Handball Calendar: {len(out)} partite")
+    return out
+
+
+def scarica_euroleague_tv_listings(real_fixtures=None):
+    risultati, extra_fx, seen = [], [], set()
+    print("🏀 Controllo TV Listings ufficiali Eurolega & EuroCup (euroleaguebasketball.net)...")
+    by_el_pair = {}
+    for fx in (real_fixtures or []):
+        if fx.get("sport") == "Basket & NBA" and fx.get("comp") in ("Eurolega", "Eurocup"):
+            for pk in fx.get("keys_list", []):
+                by_el_pair.setdefault(pk, []).append(fx)
+
+    mesi_en = {"jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3, "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "september": 9, "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12}
+
+    def map_el_country_channels(c_name, bc_str):
+        c_low = c_name.strip().lower()
+        b_low = bc_str.lower()
+        out_ch = []
+        if "italy" in c_low:
+            sky_map = [
+                ("Sky Sport Basket", r"basket"),
+                ("Sky Sport Max", r"\bmax\b"),
+                ("Sky Sport Mix", r"\bmix\b"),
+                ("Sky Sport Uno", r"uno|1\b"),
+                ("Sky Sport Arena", r"arena"),
+            ]
+            matched_sky = [nm for nm, pat in sky_map if re.search(pat, b_low)]
+            if not matched_sky and "sky" in b_low:
+                matched_sky = ["Sky Sport Basket"]
+            for nm in matched_sky:
+                out_ch.append(("Italia", nm, "https://sport.sky.it/", "pay"))
+            if matched_sky or "now" in b_low:
+                out_ch.append(("Italia", "NOW", "https://www.nowtv.it/", "pay"))
+        elif "france" in c_low:
+            for i in range(1, 4):
+                if re.search(rf"\bbein(?:\s+sports?)?\s*{i}\b", b_low):
+                    out_ch.append(("Francia", f"beIN SPORTS {i} FR", "https://www.beinsports.com/fr-fr", "pay"))
+            for i in range(4, 11):
+                if re.search(rf"\bbein(?:\s+sports?)?\s*max\s*{i}\b", b_low):
+                    out_ch.append(("Francia", f"beIN SPORTS MAX {i}", "https://www.beinsports.com/fr-fr", "pay"))
+            if re.search(r"l['’]?[ée]quipe", b_low):
+                out_ch.append(("Francia", "L'Équipe", "https://www.lequipe.fr/tv/", "free"))
+        elif "albania" in c_low:
+            if "rtsh" in b_low:
+                out_ch.append(("Albania", "RTSH Sport", "https://tvsh.rtsh.al/", "free"))
+        elif "azerbaijan" in c_low:
+            if "idman" in b_low:
+                out_ch.append(("Azerbaigian", "İdman TV", "https://idmantv.az/", "free"))
+        elif "usa" in c_low or "united states" in c_low:
+            if "yahoo" in b_low:
+                out_ch.append(("USA", "Yahoo Sports Network", "https://www.yahoosports.tv/", "free"))
+            if "telemundo" in b_low:
+                out_ch.append(("USA", "Telemundo Deportes Ahora", "https://www.youtube.com/@deportes", "free"))
+        elif "brazil" in c_low:
+            if "xsports" in b_low or "x sports" in b_low:
+                out_ch.append(("Brasile", "Xsports", "https://www.xsports.com.br/", "free"))
+                out_ch.append(("Brasile YouTube", "Xsports (YouTube)", "https://www.youtube.com/@xsports.brasil", "free"))
+        elif "turkey" in c_low or "türkiye" in c_low:
+            if re.search(r"s\s*sport\s*2", b_low):
+                out_ch.append(("Turchia", "S Sport 2", "https://www.ssportplus.com/", "pay"))
+            elif "s sport" in b_low or "saran" in b_low:
+                out_ch.append(("Turchia", "S Sport", "https://www.ssportplus.com/", "pay"))
+        elif "lithuania" in c_low:
+            if re.search(r"\btv\s*3\b", b_low):
+                out_ch.append(("Lituania", "TV3 LT", "https://play.tv3.lt/", "free"))
+            if re.search(r"\btv\s*6\b", b_low):
+                out_ch.append(("Lituania", "TV6 LT", "https://play.tv3.lt/", "free"))
+        elif "latvia" in c_low:
+            if re.search(r"\btv\s*6\b", b_low):
+                out_ch.append(("Lettonia", "TV6 LV", "https://play.tv3.lv/", "free"))
+            if re.search(r"\btv\s*3\b", b_low):
+                out_ch.append(("Lettonia", "TV3 LV", "https://play.tv3.lv/", "free"))
+        elif "spain" in c_low:
+            if "vamos" in b_low:
+                out_ch.append(("Spagna", "M+ Vamos", "https://www.movistarplus.es/", "pay"))
+            for i in range(1, 7):
+                if re.search(rf"deportes?\s*{i}\b", b_low):
+                    out_ch.append(("Spagna", f"M+ Deportes {i}", "https://www.movistarplus.es/", "pay"))
+        elif "hungary" in c_low:
+            if "m4" in b_low:
+                out_ch.append(("Ungheria", "M4 Sport", "https://mediaklikk.hu/m4-sport/", "free"))
+        elif "czech" in c_low:
+            if re.search(r"[čc]t\s*sport", b_low):
+                out_ch.append(("Rep. Ceca", "ČT sport", "https://sport.ceskatelevize.cz/", "free"))
+        return out_ch
+
+    for url, comp_lbl in (
+        ("https://www.euroleaguebasketball.net/en/euroleague/tv-listings/", "Eurolega"),
+        ("https://www.euroleaguebasketball.net/en/eurocup/tv-listings/", "Eurocup"),
+    ):
+        try:
+            r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "en-US,en;q=0.9"}, timeout=18, impersonate=True)
+            if r.status_code != 200:
+                continue
+            lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
+            cur_date, cur_match = None, None
+            for ln in lines:
+                md = re.match(r"^(\d{1,2})\s+(january|february|march|april|may|june|july|august|september|october|november|december)\s+(202\d)\b", ln.lower())
+                if md:
+                    try:
+                        cur_date = datetime(int(md.group(3)), mesi_en[md.group(2)], int(md.group(1))).date()
+                    except Exception:
+                        cur_date = None
+                    cur_match = None
+                    continue
+                m_vs = re.match(r"^(.{3,45}?)\s+(?:vs\.?|[-–—])\s+(.{3,45}?)$", ln, re.I)
+                if m_vs and ":" not in ln and cur_date:
+                    t1_raw, t2_raw = m_vs.group(1).strip(), m_vs.group(2).strip()
+                    pair = tuple(sorted((norm_team_py(t1_raw), norm_team_py(t2_raw))))
+                    if len(pair[0]) < 2 or len(pair[1]) < 2 or pair[0] == pair[1]:
+                        continue
+                    cands = [fx for fx in by_el_pair.get(pair, []) if fx["dt"].date() == cur_date]
+                    if not cands:
+                        cands = [fx for fx in by_el_pair.get(pair, []) if abs((fx["dt"].date() - cur_date).days) <= 1]
+                    if cands:
+                        fx0 = cands[0]
+                        cur_match = (fx0["dt"], fx0["t1"], fx0["t2"], fx0["comp"] or comp_lbl)
+                    else:
+                        dt_def = datetime(cur_date.year, cur_date.month, cur_date.day, 20, 0, tzinfo=ROME_TZ)
+                        t1_it, t2_it = traduci_squadra_it(t1_raw), traduci_squadra_it(t2_raw)
+                        cur_match = (dt_def, t1_it, t2_it, comp_lbl)
+                        extra_fx.append({"dt": dt_def, "sport": "Basket & NBA", "comp": comp_lbl, "t1": t1_it, "t2": t2_it, "keys_list": [pair], "team_keys": set(pair), "nets": set()})
+                    continue
+                if cur_match and ":" in ln:
+                    c_part, b_part = [x.strip() for x in ln.split(":", 1)]
+                    dt_m, t1_m, t2_m, cmp_m = cur_match
+                    if not (MIN_DT <= dt_m <= MAX_DT):
+                        continue
+                    for paese_m, cname_m, clink_m, tipo_m in map_el_country_channels(c_part, b_part):
+                        if is_channel_blocked(cname_m, paese_m):
+                            continue
+                        ev_tit = f"{t1_m} - {t2_m}"
+                        k = (dt_m.strftime("%Y-%m-%d"), dt_m.strftime("%H:%M"), paese_m, cname_m, ev_tit.lower())
+                        if k not in seen:
+                            seen.add(k)
+                            risultati.append({
+                                "data": dt_m.strftime("%Y-%m-%d"), "ora": dt_m.strftime("%H:%M"),
+                                "sport": "Basket & NBA", "competizione": cmp_m, "evento": ev_tit,
+                                "paese": paese_m, "canale": cname_m, "link": clink_m,
+                                "tipo": tipo_m, "_live": True, "_raw": f"{cmp_m} {ev_tit}",
+                            })
+        except Exception as e:
+            print(f"⚠️ Errore EuroLeague TV Listings {url}: {e}")
+
+    print(f"✅ EuroLeague/EuroCup TV Listings: {len(risultati)} eventi")
+    return risultati, extra_fx
