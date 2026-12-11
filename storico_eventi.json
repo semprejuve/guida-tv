@@ -28001,21 +28001,41 @@
   },
   {
     "data": "2026-12-02",
-    "ora": "02:00",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "bostonceltics",
-      "colorado"
+      "florida",
+      "newyorkknicks"
     ],
     "comp": "NHL"
   },
   {
     "data": "2026-12-02",
-    "ora": "04:00",
+    "ora": "01:30",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "losangeles",
-      "vegas"
+      "newjersey",
+      "sanjose"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "pittsburgh",
+      "stlouisblues"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "utahjazz",
+      "winnipeg"
     ],
     "comp": "NHL"
   },
@@ -28031,11 +28051,71 @@
   },
   {
     "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newjersey",
+      "ottawa"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "colorado",
+      "detroitpistons"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "columbus"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newyorkknicks",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
     "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "buffalo",
-      "calgary"
+      "chicagobulls",
+      "nashville"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "edmonton",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "utahjazz",
+      "vegas"
     ],
     "comp": "NHL"
   },
@@ -28051,71 +28131,51 @@
   },
   {
     "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "nashville"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "21:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newjersey",
+      "pittsburgh"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-06",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "newyorkknicks",
-      "sanjose"
+      "carolina",
+      "torontoraptors"
     ],
     "comp": "NHL"
   },
   {
-    "data": "2026-12-05",
-    "ora": "02:00",
+    "data": "2026-12-06",
+    "ora": "04:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "chicagobulls",
-      "stlouisblues"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-05",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "buffalo",
+      "dallasmavericks",
       "vancouver"
     ],
     "comp": "NHL"
   },
   {
-    "data": "2026-12-06",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "ottawa",
-      "tampabay"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "minnesotatimberwolves",
-      "philadelphia76ers"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-07",
-    "ora": "01:00",
+    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "montreal",
-      "ottawa"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "buffalo",
-      "seattle"
+      "colorado",
+      "newyorkknicks"
     ],
     "comp": "NHL"
   },
@@ -28134,18 +28194,28 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "carolina",
-      "newyorkknicks"
+      "anaheim",
+      "ottawa"
     ],
     "comp": "NHL"
   },
   {
     "data": "2026-12-09",
-    "ora": "02:00",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "calgary",
-      "nashville"
+      "bostonceltics",
+      "florida"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "chicagobulls",
+      "pittsburgh"
     ],
     "comp": "NHL"
   },
@@ -28174,18 +28244,8 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "florida",
-      "pittsburgh"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "stlouisblues",
-      "utahjazz"
+      "ottawa",
+      "vegas"
     ],
     "comp": "NHL"
   },
@@ -28204,8 +28264,8 @@
     "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "bostonceltics",
-      "newjersey"
+      "columbus",
+      "montreal"
     ],
     "comp": "NHL"
   },
@@ -28221,11 +28281,11 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "03:00",
+    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "colorado",
-      "washingtonwizards"
+      "bostonceltics",
+      "carolina"
     ],
     "comp": "NHL"
   },
@@ -28234,8 +28294,8 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "buffalo",
-      "calgary"
+      "bostonceltics",
+      "florida"
     ],
     "comp": "NHL"
   },
@@ -28251,11 +28311,51 @@
   },
   {
     "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "columbus"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "stlouisblues",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "torontoraptors"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dallasmavericks",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-17",
     "ora": "01:30",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "detroitpistons",
-      "losangeles"
+      "newyorkknicks",
+      "philadelphia76ers"
     ],
     "comp": "NHL"
   },
@@ -28264,8 +28364,18 @@
     "ora": "03:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "anaheim",
-      "vancouver"
+      "colorado",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "losangeles",
+      "pittsburgh"
     ],
     "comp": "NHL"
   },
@@ -28281,163 +28391,13 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "20:45",
-    "sport": "Calcio",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
     "pair": [
-      "nantes",
-      "versailles"
+      "newjersey",
+      "torontoraptors"
     ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "racing92",
-      "realbetis"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-04",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "kansascity",
-      "losangeles"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "newyorkknicks",
-      "sanfrancisco"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "losangeles",
-      "tampabay"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "22:05",
-    "sport": "Football Americano",
-    "pair": [
-      "denvernuggets",
-      "miamiheat"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "minnesotatimberwolves",
-      "newengland"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "atlantahawks",
-      "clevelandcavaliers"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "detroitpistons",
-      "tennessee"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "chicagobulls",
-      "miamiheat"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "denvernuggets",
-      "newyorkknicks"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "indianapolis",
-      "philadelphia76ers"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "baltimore",
-      "tampabay"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "pair": [
-      "newyorkknicks",
-      "seattle"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "pair": [
-      "buffalo",
-      "greenbay"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "jacksonville",
-      "pittsburgh"
-    ],
-    "comp": "NFL"
+    "comp": "NHL"
   },
   {
     "data": "2026-12-02",
@@ -28460,16 +28420,6 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "losangeles",
-      "oklahomacitythunder"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-15",
     "ora": "04:00",
     "sport": "Basket & NBA",
@@ -28480,24 +28430,144 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-12-17",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "nantes",
+      "versailles"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "atlantahawks",
+      "detroitpistons"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "greenbay",
+      "neworleanspelicans"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:00",
+    "sport": "Football Americano",
     "pair": [
       "losangeles",
-      "minnesotatimberwolves"
+      "tampabay"
     ],
-    "comp": "NBA"
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "houstonrockets",
+      "pittsburgh"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "minnesotatimberwolves",
+      "newengland"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "cincinnati",
+      "kansascity"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "atlantahawks",
+      "clevelandcavaliers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "22:25",
+    "sport": "Football Americano",
+    "pair": [
+      "newyorkknicks",
+      "seattle"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "jacksonville",
+      "pittsburgh"
+    ],
+    "comp": "NFL"
   },
   {
     "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
+    "ora": "02:15",
+    "sport": "Football Americano",
     "pair": [
-      "baskonia",
-      "paris"
+      "losangeles",
+      "sanfrancisco"
     ],
-    "comp": "Eurolega"
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "abudhabiknightriders",
+      "desertvipers"
+    ],
+    "comp": "International League T20"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "nepalunder19s",
+      "unitedarabemiratesunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladeshunder19s",
+      "srilankaunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
   },
   {
     "data": "2026-12-11",

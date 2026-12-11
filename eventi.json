@@ -3481,6 +3481,17 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
+    "paese": "El Salvador",
+    "canale": "Tubi Centroamérica",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/",
@@ -4489,6 +4500,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Gwangju FC - Seoul E-Land FC",
+    "paese": "Corea del Sud",
+    "canale": "KBS2",
+    "link": "https://onair.kbs.co.kr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "06:15",
     "sport": "Pattinaggio",
     "competizione": "Mondiali",
@@ -5318,6 +5340,17 @@
     "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Liverpool - Leeds United",
+    "paese": "Costa Rica",
+    "canale": "Teletica 7",
+    "link": "https://www.teletica.com/en-vivo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Liverpool - Leeds United",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -5344,6 +5377,17 @@
     "canale": "Arena Sport 6 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Liverpool - Leeds United",
+    "paese": "El Salvador",
+    "canale": "Canal 4 SV",
+    "link": "https://www.tcsgo.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -5498,6 +5542,17 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Liverpool - Leeds United",
+    "paese": "Nigeria",
+    "canale": "SportyTV",
+    "link": "https://www.sportytv.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -11086,17 +11141,6 @@
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 13ª Giornata",
-    "evento": "Werder Brema - Bayer Leverkusen",
-    "paese": "Sudafrica",
-    "canale": "SABC 3",
-    "link": "https://www.sabcplus.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
