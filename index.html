@@ -39,6 +39,14 @@
     .bot-status { color:var(--blue-light); background:var(--blue-bg); border:1px solid var(--blue-border); }
 
     .container { max-width:1220px; margin:0 auto; padding:16px 14px; }
+
+    .main-tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; background:var(--surface); padding:6px; border-radius:13px; border:1px solid var(--border-strong); }
+    .main-tab-btn { flex:1 1 160px; background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:10px 12px; font-size:.9rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; }
+    .main-tab-btn:hover { background:var(--surface-alt); color:#fff; }
+    .main-tab-btn.active { background:linear-gradient(135deg,#0369a1,#059669); color:#fff; border-color:var(--blue-border); box-shadow:0 3px 10px rgba(0,0,0,.35); }
+    .tab-section { display:none; }
+    .tab-section.active { display:block; }
+
     .search-wrap { position:relative; margin-bottom:13px; }
     .search-box {
       width:100%; padding:13px 44px 13px 16px; border-radius:12px; border:1px solid var(--border-strong);
@@ -66,9 +74,9 @@
     .type-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
     .type-pill { flex:1 1 108px; background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 10px; font-size:.84rem; font-weight:700; cursor:pointer; text-align:center; }
     .type-pill:hover { background:var(--surface-alt); color:#fff; }
-    .type-pill.active[data-type="tutti"] { background:#1e3a5f; color:#fff; border-color:var(--blue); }
-    .type-pill.active[data-type="free"] { background:var(--free-bg); color:var(--free); border-color:var(--free); }
-    .type-pill.active[data-type="pay"] { background:var(--pay-bg); color:var(--pay); border-color:var(--pay); }
+    .type-pill.active[data-type="tutti"], .type-pill.active-blue { background:#1e3a5f; color:#fff; border-color:var(--blue); }
+    .type-pill.active[data-type="free"], .type-pill.active-free { background:var(--free-bg); color:var(--free); border-color:var(--free); }
+    .type-pill.active[data-type="pay"], .type-pill.active-pay { background:var(--pay-bg); color:var(--pay); border-color:var(--pay); }
     .type-pill.active-live { background:var(--live-bg); color:var(--live); border-color:var(--live); }
     .type-pill.active-fav { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
 
@@ -171,7 +179,7 @@
     .tl-main { min-width:0; }
     .tl-meta { font-size:.74rem; color:var(--muted); font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .tl-title { font-size:.96rem; font-weight:700; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-    .tl-chans { display:flex; flex-wrap:wrap; gap:5px; max-width:390px; justify-end; justify-content:flex-end; }
+    .tl-chans { display:flex; flex-wrap:wrap; gap:5px; max-width:390px; justify-content:flex-end; }
     .tl-pill { display:inline-flex; align-items:center; gap:4px; padding:3px 8px; border-radius:6px; font-size:.74rem; font-weight:700; text-decoration:none; border:1px solid var(--border-strong); background:var(--surface-alt); color:var(--text-dim); cursor:pointer; }
     .tl-pill:hover { filter:brightness(1.18); }
     .tl-pill.free { border-color:var(--free-border); color:var(--free); background:var(--free-bg); }
@@ -184,6 +192,23 @@
       .tl-main { grid-column:1/-1; }
       .tl-chans { grid-column:1/-1; max-width:none; justify-content:flex-start; }
     }
+
+    .extra-card { background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--blue); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:8px; }
+    .extra-card.rec { border-left-color:var(--pay); }
+    .extra-card.podio { border-left-color:var(--free); }
+    .extra-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; font-size:.76rem; color:var(--muted); font-weight:700; }
+    .extra-title { font-size:1.02rem; font-weight:800; color:var(--text); line-height:1.35; text-decoration:none; }
+    .extra-title:hover { color:var(--blue-light); text-decoration:underline; }
+    .extra-desc { font-size:.85rem; color:var(--text-dim); line-height:1.45; }
+    .hl-list { list-style:none; display:flex; flex-direction:column; gap:7px; margin-top:4px; }
+    .hl-list li { font-size:.85rem; padding:7px 9px; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); }
+    .hl-list a { color:var(--text); text-decoration:none; font-weight:600; display:block; }
+    .hl-list a:hover { color:var(--blue-light); }
+    .stat-chips { display:flex; gap:6px; flex-wrap:wrap; }
+    .stat-chip { font-size:.75rem; font-weight:800; padding:3px 9px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border-strong); color:var(--text-dim); }
+    .stat-chip.rating { background:var(--free-bg); color:var(--free); border-color:var(--free-border); }
+    .stat-chip.age { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
+    .stat-chip.ga { background:var(--blue-bg); color:var(--blue-light); border-color:var(--blue-border); }
 
     .empty-msg { text-align:center; padding:28px 18px; background:var(--surface); border:1px solid var(--border); border-radius:12px; color:var(--muted); margin-top:12px; }
     .hint-jumps { margin-top:12px; display:flex; justify-content:center; flex-wrap:wrap; gap:8px; }
@@ -217,158 +242,209 @@
   </header>
 
   <div class="container">
-    <div class="search-wrap">
-      <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, programma, canale o nazione..." />
-      <button type="button" id="searchClear" class="search-clear" title="Cancella ricerca">✕</button>
-    </div>
+    <nav class="main-tabs">
+      <button type="button" class="main-tab-btn active" data-section="tabGuida">📺 Palinsesto TV</button>
+      <button type="button" class="main-tab-btn" data-section="tabDiritti">📰 Diritti TV &amp; Media</button>
+      <button type="button" class="main-tab-btn" data-section="tabOlimpici">🏅 Sport Olimpici</button>
+      <button type="button" class="main-tab-btn" data-section="tabTalenti">⚽ Talenti Calcio</button>
+    </nav>
 
-    <div class="filters-grid">
-      <div><label class="filter-label" for="sportSelect">Sport</label><select id="sportSelect" class="filter-select"></select></div>
-      <div><label class="filter-label" for="countrySelect">Nazione / Piattaforma</label><select id="countrySelect" class="filter-select"></select></div>
-      <div>
-        <label class="filter-label" for="timeSlotSelect">Fascia Oraria</label>
-        <select id="timeSlotSelect" class="filter-select">
-          <option value="tutti">🕒 Tutto il giorno (00:00 – 23:59)</option>
-          <option value="live">🔴 In onda ora</option>
-          <option value="next2h">⏱️ Prossime 2 ore (+ Live)</option>
-          <option value="mattina">🌅 Mattina (06:00 – 12:59)</option>
-          <option value="pomeriggio">☀️ Pomeriggio (13:00 – 17:59)</option>
-          <option value="sera">🌙 Sera (18:00 – 23:59)</option>
-          <option value="notte">🦉 Notte (00:00 – 05:59)</option>
-        </select>
+    <section id="tabGuida" class="tab-section active">
+      <div class="search-wrap">
+        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, programma, canale o nazione..." />
+        <button type="button" id="searchClear" class="search-clear" title="Cancella ricerca">✕</button>
       </div>
-    </div>
 
-    <div class="type-row" id="typeFilters">
-      <button type="button" class="type-pill active" data-type="tutti">🌍 Tutti i canali</button>
-      <button type="button" class="type-pill" data-type="free">🆓 Solo Free</button>
-      <button type="button" class="type-pill" data-type="pay">💎 Solo Pay TV</button>
-      <button type="button" class="type-pill" id="liveNowBtn">🔴 In onda ora</button>
-      <button type="button" class="type-pill" id="favOnlyBtn">⭐ Preferiti</button>
-    </div>
-
-    <div style="margin-bottom:12px;">
-      <span class="filter-label">Giorno</span>
-      <div class="days-row" id="dayFilters"></div>
-    </div>
-
-    <div class="toolbar-row">
-      <span id="resultsCount">Caricamento eventi...</span>
-      <div class="toolbar-right">
-        <div class="view-switch">
-          <button type="button" class="view-btn active" id="viewCardsBtn">⊞ Schede</button>
-          <button type="button" class="view-btn" id="viewTimelineBtn">☰ Timeline</button>
-        </div>
-        <button type="button" id="resetFiltersBtn" class="reset-btn">↺ Azzera</button>
-        <span class="tz-badge">🕒 Ora IT</span>
-      </div>
-    </div>
-
-    <div id="eventsContainer"></div>
-
-    <div class="channels-directory">
-      <h2>🔗 Accesso rapido ai canali ufficiali</h2>
-      <div class="dir-grid">
-        <div class="dir-box">
-          <h3>🇮🇹 Italia &amp; San Marino</h3>
-          <a href="https://www.raiplay.it/dirette" target="_blank" rel="noopener">RaiPlay / Rai Sport</a>
-          <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank" rel="noopener">Mediaset Infinity</a>
-          <a href="https://tv8.it/streaming" target="_blank" rel="noopener">TV8</a>
-          <a href="https://www.cielotv.it/streaming.html" target="_blank" rel="noopener">Cielo</a>
-          <a href="https://www.supertennis.tv/" target="_blank" rel="noopener">SuperTennis</a>
-          <a href="https://www.sportitalia.it/" target="_blank" rel="noopener">Sportitalia</a>
-          <a href="https://tv.comofootball.com/" target="_blank" rel="noopener">Como TV</a>
-          <a href="https://www.sanmarinortv.sm/programmi/web-tv" target="_blank" rel="noopener">San Marino RTV</a>
-          <a href="https://sport.sky.it/" target="_blank" rel="noopener">Sky Sport / NOW</a>
-          <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener">DAZN IT / App Gratis</a>
-          <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+ IT</a>
-          <a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video IT</a>
-          <a href="https://www.discoveryplus.com/it/sport" target="_blank" rel="noopener">Discovery+ / HBO Max</a>
-          <a href="https://eurovisionsport.com/" target="_blank" rel="noopener">Eurovision Sport</a>
-          <a href="https://fencingtv.com/" target="_blank" rel="noopener">Fencing TV</a>
-          <a href="https://www.olympics.com/it/" target="_blank" rel="noopener">Olympics.com</a>
-          <a href="https://tv.destinationcalcio.com/" target="_blank" rel="noopener">Destination Calcio TV</a>
-        </div>
-        <div class="dir-box">
-          <h3>🇪🇺 TV Europee Free &amp; Pay</h3>
-          <a href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener">BBC iPlayer / UK</a>
-          <a href="https://www.itv.com/" target="_blank" rel="noopener">ITV / Sky / TNT UK</a>
-          <a href="https://www.canalplus.com/sport/" target="_blank" rel="noopener">Canal+ / France TV / L'Équipe</a>
-          <a href="https://www.ardmediathek.de/live" target="_blank" rel="noopener">ARD / ZDF / RTL / Sky DE</a>
-          <a href="https://sporteurope.tv/livestreams" target="_blank" rel="noopener">Sporteurope.TV</a>
-          <a href="https://www.rtve.es/play/videos/directos/" target="_blank" rel="noopener">RTVE / Teledeporte / Movistar</a>
-          <a href="https://www.rtp.pt/play/direto" target="_blank" rel="noopener">RTP Play / Sport TV PT</a>
-          <a href="https://auvio.rtbf.be/" target="_blank" rel="noopener">RTBF / VRT / VTM 2 / Club RTL</a>
-          <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI / SRF / RTS CH</a>
-          <a href="https://on.orf.at/live" target="_blank" rel="noopener">ORF / ServusTV AT</a>
-          <a href="https://sport.ceskatelevize.cz/" target="_blank" rel="noopener">ČT sport / Plus CZ</a>
-          <a href="https://mediaklikk.hu/m4-sport/" target="_blank" rel="noopener">M4 Sport HU</a>
-          <a href="https://www.tvrplus.ro/" target="_blank" rel="noopener">TVR / Digi / Prima RO</a>
-          <a href="https://wesport.md/" target="_blank" rel="noopener">Moldova 1 / We Sport MD</a>
-          <a href="https://hrti.hrt.hr/" target="_blank" rel="noopener">HRT / RTS / BHT / Arena</a>
-          <a href="https://tvsh.rtsh.al/" target="_blank" rel="noopener">RTSH Sport / Tring / Art AL</a>
-          <a href="https://play.tv3.lt/" target="_blank" rel="noopener">LRT / TV3 / TV6 LT-LV</a>
-          <a href="https://www.rtvslo.si/tv/vzivo/tvs2" target="_blank" rel="noopener">SLO 2 / ETV / Suspilne UA</a>
-          <a href="https://www.svtplay.se/" target="_blank" rel="noopener">SVT / NRK / DR / Yle</a>
-          <a href="https://www.ertflix.gr/" target="_blank" rel="noopener">ERTFlix GR / CyBC CY</a>
-          <a href="https://www.sporekrani.com/" target="_blank" rel="noopener">TRT 1 / TRT Spor / HT Spor TR</a>
-          <a href="https://sport.tvp.pl/" target="_blank" rel="noopener">TVP / Polsat / C+ PL</a>
-          <a href="https://matchtv.ru/on-air" target="_blank" rel="noopener">Match TV RU</a>
-        </div>
-        <div class="dir-box">
-          <h3>🌏 Asia &amp; Oceania Free</h3>
-          <a href="https://qazsporttv.kz/ru/live" target="_blank" rel="noopener">Qazsport / Qazaqstan KZ</a>
-          <a href="https://klik.tvri.go.id/" target="_blank" rel="noopener">TVRI / TVRI Sport / RCTI ID</a>
-          <a href="https://rtmklik.rtm.gov.my/" target="_blank" rel="noopener">Sukan RTM / TV1-3 MY</a>
-          <a href="https://www.mewatch.sg/channels/channel-5/97098" target="_blank" rel="noopener">Channel 5 / Suria SG</a>
-          <a href="https://onair.kbs.co.kr/" target="_blank" rel="noopener">KBS / MBC / SBS KR</a>
-          <a href="https://www.pptvhd36.com/live" target="_blank" rel="noopener">PPTV HD 36 / Thairath TH</a>
-          <a href="https://vtvgo.vn/" target="_blank" rel="noopener">VTV1–5 VN</a>
-          <a href="https://hoy.tv/live?channel=77" target="_blank" rel="noopener">HOY TV / RTHK 32 HK</a>
-          <a href="https://pilipinaslive.com/" target="_blank" rel="noopener">One Sports / TV5 PH</a>
-          <a href="https://tver.jp/live" target="_blank" rel="noopener">NHK / TV Asahi / TV Tokyo JP</a>
-          <a href="https://www.threenow.co.nz/live-tv-guide" target="_blank" rel="noopener">SBS / 7 / 9 / ThreeNow / Sky Open</a>
-        </div>
-        <div class="dir-box">
-          <h3>🇺🇸 🌎 Americhe &amp; Africa</h3>
-          <a href="https://www.yahoosports.tv/" target="_blank" rel="noopener">Yahoo Sports Network</a>
-          <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank" rel="noopener">CBS Sports Golazo</a>
-          <a href="https://www.beinsports.com/en-us/bein-sports-xtra" target="_blank" rel="noopener">beIN SPORTS XTRA</a>
-          <a href="https://www.tennischannel.com/" target="_blank" rel="noopener">Tennis Channel 2</a>
-          <a href="https://therokuchannel.roku.com/" target="_blank" rel="noopener">Roku Sports Channel</a>
-          <a href="https://www.fubosportsnetwork.com/" target="_blank" rel="noopener">Fubo Sports Network</a>
-          <a href="https://www.youtube.com/@deportes" target="_blank" rel="noopener">Telemundo Deportes Ahora</a>
-          <a href="https://tubitv.com/live" target="_blank" rel="noopener">Tubi MX (FOX on Tubi) / ViX</a>
-          <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / FS1 / NBA / NFL / NHL / MLB</a>
-          <a href="https://globoplay.globo.com/" target="_blank" rel="noopener">Globo / SBT / Band / Xsports BR</a>
-          <a href="https://www.tvazteca.com/aztecadeportes" target="_blank" rel="noopener">Azteca 7 / Telefe / Canal 4 SV</a>
-          <a href="https://www.sabcsport.com/tv-schedule" target="_blank" rel="noopener">SABC / AfroSport / SportyTV</a>
-          <a href="https://www.gbcghanaonline.com/" target="_blank" rel="noopener">GTV Sports+ GH / RTS SN</a>
-          <a href="https://shoof.alkass.net/" target="_blank" rel="noopener">Alkass / AD Sports / İdman TV</a>
-          <a href="https://www.icc-cricket.com/icc-tv/whats-on" target="_blank" rel="noopener">ICC.tv (Cricket)</a>
-        </div>
-        <div class="dir-box">
-          <h3>▶️ YouTube &amp; ⚡ DAZN Free</h3>
-          <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">LVF YT</a>
-          <a href="https://www.youtube.com/@SkatingISU" target="_blank" rel="noopener">Skating ISU YT</a>
-          <a href="https://www.youtube.com/@issfchannel" target="_blank" rel="noopener">ISSF YT</a>
-          <a href="https://www.youtube.com/@FIEvideo" target="_blank" rel="noopener">FIE Fencing YT</a>
-          <a href="https://www.youtube.com/@bwf" target="_blank" rel="noopener">BWF Badminton YT</a>
-          <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener">CazéTV</a>
-          <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV</a>
-          <a href="https://www.youtube.com/@cnnesportes" target="_blank" rel="noopener">CNN Esportes YT</a>
-          <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank" rel="noopener">SportyNet YT</a>
-          <a href="https://www.youtube.com/@xsports.brasil" target="_blank" rel="noopener">Xsports YT</a>
-          <a href="https://www.youtube.com/@canalgoatbr" target="_blank" rel="noopener">Canal GOAT</a>
-          <a href="https://www.youtube.com/@TNTSportsBR" target="_blank" rel="noopener">TNT Sports BR YT</a>
-          <a href="https://www.youtube.com/@sportytvafrica" target="_blank" rel="noopener">SportyTV / CAF YT</a>
-          <a href="https://www.youtube.com/@OFCfootball" target="_blank" rel="noopener">OFC Oceania YT</a>
-          <a href="https://www.youtube.com/@telefe" target="_blank" rel="noopener">Telefe / TV Pública YT</a>
-          <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener">Bundesliga YT</a>
-          <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank" rel="noopener">DAZN Free</a>
+      <div class="filters-grid">
+        <div><label class="filter-label" for="sportSelect">Sport</label><select id="sportSelect" class="filter-select"></select></div>
+        <div><label class="filter-label" for="countrySelect">Nazione / Piattaforma</label><select id="countrySelect" class="filter-select"></select></div>
+        <div>
+          <label class="filter-label" for="timeSlotSelect">Fascia Oraria</label>
+          <select id="timeSlotSelect" class="filter-select">
+            <option value="tutti">🕒 Tutto il giorno (00:00 – 23:59)</option>
+            <option value="live">🔴 In onda ora</option>
+            <option value="next2h">⏱️ Prossime 2 ore (+ Live)</option>
+            <option value="mattina">🌅 Mattina (06:00 – 12:59)</option>
+            <option value="pomeriggio">☀️ Pomeriggio (13:00 – 17:59)</option>
+            <option value="sera">🌙 Sera (18:00 – 23:59)</option>
+            <option value="notte">🦉 Notte (00:00 – 05:59)</option>
+          </select>
         </div>
       </div>
-    </div>
+
+      <div class="type-row" id="typeFilters">
+        <button type="button" class="type-pill active" data-type="tutti">🌍 Tutti i canali</button>
+        <button type="button" class="type-pill" data-type="free">🆓 Solo Free</button>
+        <button type="button" class="type-pill" data-type="pay">💎 Solo Pay TV</button>
+        <button type="button" class="type-pill" id="liveNowBtn">🔴 In onda ora</button>
+        <button type="button" class="type-pill" id="favOnlyBtn">⭐ Preferiti</button>
+      </div>
+
+      <div style="margin-bottom:12px;">
+        <span class="filter-label">Giorno</span>
+        <div class="days-row" id="dayFilters"></div>
+      </div>
+
+      <div class="toolbar-row">
+        <span id="resultsCount">Caricamento eventi...</span>
+        <div class="toolbar-right">
+          <div class="view-switch">
+            <button type="button" class="view-btn active" id="viewCardsBtn">⊞ Schede</button>
+            <button type="button" class="view-btn" id="viewTimelineBtn">☰ Timeline</button>
+          </div>
+          <button type="button" id="resetFiltersBtn" class="reset-btn">↺ Azzera</button>
+          <span class="tz-badge">🕒 Ora IT</span>
+        </div>
+      </div>
+
+      <div id="eventsContainer"></div>
+
+      <div class="channels-directory">
+        <h2>🔗 Accesso rapido ai canali ufficiali</h2>
+        <div class="dir-grid">
+          <div class="dir-box">
+            <h3>🇮🇹 Italia &amp; San Marino</h3>
+            <a href="https://www.raiplay.it/dirette" target="_blank" rel="noopener">RaiPlay / Rai Sport</a>
+            <a href="https://mediasetinfinity.mediaset.it/diretta" target="_blank" rel="noopener">Mediaset Infinity</a>
+            <a href="https://tv8.it/streaming" target="_blank" rel="noopener">TV8</a>
+            <a href="https://www.cielotv.it/streaming.html" target="_blank" rel="noopener">Cielo</a>
+            <a href="https://www.supertennis.tv/" target="_blank" rel="noopener">SuperTennis</a>
+            <a href="https://www.sportitalia.it/" target="_blank" rel="noopener">Sportitalia</a>
+            <a href="https://tv.comofootball.com/" target="_blank" rel="noopener">Como TV</a>
+            <a href="https://www.sanmarinortv.sm/programmi/web-tv" target="_blank" rel="noopener">San Marino RTV</a>
+            <a href="https://www.federnuoto.it/" target="_blank" rel="noopener">FIN TV</a>
+            <a href="https://sport.sky.it/" target="_blank" rel="noopener">Sky Sport / NOW</a>
+            <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener">DAZN IT / App Gratis</a>
+            <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+ IT</a>
+            <a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video IT</a>
+            <a href="https://www.discoveryplus.com/it/sport" target="_blank" rel="noopener">Discovery+ / HBO Max</a>
+            <a href="https://eurovisionsport.com/" target="_blank" rel="noopener">Eurovision Sport</a>
+            <a href="https://fencingtv.com/" target="_blank" rel="noopener">Fencing TV</a>
+            <a href="https://www.olympics.com/it/" target="_blank" rel="noopener">Olympics.com</a>
+            <a href="https://tv.destinationcalcio.com/" target="_blank" rel="noopener">Destination Calcio TV</a>
+          </div>
+          <div class="dir-box">
+            <h3>🇪🇺 TV Europee Free &amp; Pay</h3>
+            <a href="https://www.bbc.co.uk/iplayer" target="_blank" rel="noopener">BBC iPlayer / UK</a>
+            <a href="https://www.itv.com/" target="_blank" rel="noopener">ITV / Sky / TNT UK</a>
+            <a href="https://www.canalplus.com/sport/" target="_blank" rel="noopener">Canal+ / France TV / L'Équipe</a>
+            <a href="https://www.ardmediathek.de/live" target="_blank" rel="noopener">ARD / ZDF / RTL / Sky DE</a>
+            <a href="https://sporteurope.tv/livestreams" target="_blank" rel="noopener">Sporteurope.TV</a>
+            <a href="https://www.rtve.es/play/videos/directos/" target="_blank" rel="noopener">RTVE / Teledeporte / Movistar</a>
+            <a href="https://www.rtp.pt/play/direto" target="_blank" rel="noopener">RTP Play / Sport TV PT</a>
+            <a href="https://auvio.rtbf.be/" target="_blank" rel="noopener">RTBF / VRT / VTM 2 / Club RTL</a>
+            <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI / SRF / RTS CH</a>
+            <a href="https://on.orf.at/live" target="_blank" rel="noopener">ORF / ServusTV AT</a>
+            <a href="https://sport.ceskatelevize.cz/" target="_blank" rel="noopener">ČT sport / Plus CZ</a>
+            <a href="https://mediaklikk.hu/m4-sport/" target="_blank" rel="noopener">M4 Sport HU</a>
+            <a href="https://www.tvrplus.ro/" target="_blank" rel="noopener">TVR / Digi / Prima RO</a>
+            <a href="https://wesport.md/" target="_blank" rel="noopener">Moldova 1 / We Sport MD</a>
+            <a href="https://hrti.hrt.hr/" target="_blank" rel="noopener">HRT / RTS / BHT / Arena</a>
+            <a href="https://tvsh.rtsh.al/" target="_blank" rel="noopener">RTSH Sport / Tring / Art AL</a>
+            <a href="https://play.tv3.lt/" target="_blank" rel="noopener">LRT / TV3 / TV6 LT-LV</a>
+            <a href="https://www.rtvslo.si/tv/vzivo/tvs2" target="_blank" rel="noopener">SLO 2 / ETV / Suspilne UA</a>
+            <a href="https://www.svtplay.se/" target="_blank" rel="noopener">SVT / NRK / DR / Yle</a>
+            <a href="https://www.ertflix.gr/" target="_blank" rel="noopener">ERTFlix GR / CyBC CY</a>
+            <a href="https://www.sporekrani.com/" target="_blank" rel="noopener">TRT 1 / TRT Spor / HT Spor TR</a>
+            <a href="https://sport.tvp.pl/" target="_blank" rel="noopener">TVP / Polsat / C+ PL</a>
+            <a href="https://matchtv.ru/on-air" target="_blank" rel="noopener">Match TV RU</a>
+          </div>
+          <div class="dir-box">
+            <h3>🌏 Asia &amp; Oceania Free</h3>
+            <a href="https://abema.tv/" target="_blank" rel="noopener">ABEMA TV Free (JP)</a>
+            <a href="https://qazsporttv.kz/ru/live" target="_blank" rel="noopener">Qazsport / Qazaqstan KZ</a>
+            <a href="https://klik.tvri.go.id/" target="_blank" rel="noopener">TVRI / TVRI Sport / RCTI ID</a>
+            <a href="https://rtmklik.rtm.gov.my/" target="_blank" rel="noopener">Sukan RTM / TV1-3 MY</a>
+            <a href="https://www.mewatch.sg/channels/channel-5/97098" target="_blank" rel="noopener">Channel 5 / Suria SG</a>
+            <a href="https://onair.kbs.co.kr/" target="_blank" rel="noopener">KBS / MBC / SBS KR</a>
+            <a href="https://www.pptvhd36.com/live" target="_blank" rel="noopener">PPTV HD 36 / Thairath TH</a>
+            <a href="https://vtvgo.vn/" target="_blank" rel="noopener">VTV1–5 VN</a>
+            <a href="https://hoy.tv/live?channel=77" target="_blank" rel="noopener">HOY TV / RTHK 32 HK</a>
+            <a href="https://pilipinaslive.com/" target="_blank" rel="noopener">One Sports / TV5 PH</a>
+            <a href="https://tver.jp/live" target="_blank" rel="noopener">NHK / TV Asahi / TV Tokyo JP</a>
+            <a href="https://www.threenow.co.nz/live-tv-guide" target="_blank" rel="noopener">SBS / 7 / 9 / ThreeNow / Sky Open</a>
+          </div>
+          <div class="dir-box">
+            <h3>🇺🇸 🌎 Americhe &amp; Africa</h3>
+            <a href="https://www.cbc.ca/sports/streaming-schedule" target="_blank" rel="noopener">CBC Sports CA (Free)</a>
+            <a href="https://www.yahoosports.tv/" target="_blank" rel="noopener">Yahoo Sports Network</a>
+            <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank" rel="noopener">CBS Sports Golazo</a>
+            <a href="https://www.beinsports.com/en-us/bein-sports-xtra" target="_blank" rel="noopener">beIN SPORTS XTRA</a>
+            <a href="https://www.tennischannel.com/" target="_blank" rel="noopener">Tennis Channel 2</a>
+            <a href="https://therokuchannel.roku.com/" target="_blank" rel="noopener">Roku Sports Channel</a>
+            <a href="https://www.fubosportsnetwork.com/" target="_blank" rel="noopener">Fubo Sports Network</a>
+            <a href="https://www.youtube.com/@deportes" target="_blank" rel="noopener">Telemundo Deportes Ahora</a>
+            <a href="https://tubitv.com/live" target="_blank" rel="noopener">Tubi MX / Centroamérica / ViX</a>
+            <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / FS1 / NBA / NFL / NHL / MLB</a>
+            <a href="https://globoplay.globo.com/" target="_blank" rel="noopener">Globo / SBT / Band / Xsports BR</a>
+            <a href="https://www.tvazteca.com/aztecadeportes" target="_blank" rel="noopener">Azteca 7 / Telefe / Canal 4 SV</a>
+            <a href="https://www.sabcsport.com/tv-schedule" target="_blank" rel="noopener">SABC / AfroSport / SportyTV</a>
+            <a href="https://www.gbcghanaonline.com/" target="_blank" rel="noopener">GTV Sports+ GH / RTS SN</a>
+            <a href="https://shoof.alkass.net/" target="_blank" rel="noopener">Alkass / AD Sports / İdman TV</a>
+            <a href="https://www.icc-cricket.com/icc-tv/whats-on" target="_blank" rel="noopener">ICC.tv (Cricket)</a>
+          </div>
+          <div class="dir-box">
+            <h3>▶️ YouTube &amp; ⚡ DAZN Free</h3>
+            <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">LVF YT</a>
+            <a href="https://www.youtube.com/@SkatingISU" target="_blank" rel="noopener">Skating ISU YT</a>
+            <a href="https://www.youtube.com/@issfchannel" target="_blank" rel="noopener">ISSF YT</a>
+            <a href="https://www.youtube.com/@FIEvideo" target="_blank" rel="noopener">FIE Fencing YT</a>
+            <a href="https://www.youtube.com/@RCTISports" target="_blank" rel="noopener">RCTI Sports YT</a>
+            <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener">CazéTV</a>
+            <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV</a>
+            <a href="https://www.youtube.com/@cnnesportes" target="_blank" rel="noopener">CNN Esportes YT</a>
+            <a href="https://www.youtube.com/@SportyNetBrasil" target="_blank" rel="noopener">SportyNet YT</a>
+            <a href="https://www.youtube.com/@xsports.brasil" target="_blank" rel="noopener">Xsports YT</a>
+            <a href="https://www.youtube.com/@canalgoatbr" target="_blank" rel="noopener">Canal GOAT</a>
+            <a href="https://www.youtube.com/@TNTSportsBR" target="_blank" rel="noopener">TNT Sports BR YT</a>
+            <a href="https://www.youtube.com/@sportytvafrica" target="_blank" rel="noopener">SportyTV / CAF YT</a>
+            <a href="https://www.youtube.com/@OFCfootball" target="_blank" rel="noopener">OFC Oceania YT</a>
+            <a href="https://www.youtube.com/@telefe" target="_blank" rel="noopener">Telefe / TV Pública YT</a>
+            <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener">Bundesliga YT</a>
+            <a href="https://www.dazn.com/it-IT/help/articles/dazn-freemium" target="_blank" rel="noopener">DAZN Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tabDiritti" class="tab-section">
+      <div class="search-wrap">
+        <input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca piattaforma, lega, accordo TV o nazione (es. DAZN, Sky, Serie A, NBA)..." />
+      </div>
+      <div class="type-row" id="dirittiFilters">
+        <button type="button" class="type-pill active-blue" data-dcat="Tutti">🌍 Tutte le notizie</button>
+        <button type="button" class="type-pill" data-dcat="Calcio">⚽ Calcio</button>
+        <button type="button" class="type-pill" data-dcat="Motori">🏎️ Motori</button>
+        <button type="button" class="type-pill" data-dcat="Sport USA & Basket">🏀 USA &amp; Basket</button>
+        <button type="button" class="type-pill" data-dcat="Olimpici & Altri">🏅 Olimpici</button>
+        <button type="button" class="type-pill" data-dcat="Media & OTT">📡 Media &amp; OTT</button>
+      </div>
+      <div class="toolbar-row"><span id="dirittiStatus">Seleziona questa sezione per caricare le notizie sui diritti TV...</span></div>
+      <div id="dirittiContainer" class="events-grid"></div>
+    </section>
+
+    <section id="tabOlimpici" class="tab-section">
+      <div class="type-row" id="olimpiciFilters">
+        <button type="button" class="type-pill active-blue" data-olim="tutti">🏅 Riepilogo Settimana</button>
+        <button type="button" class="type-pill" data-olim="podio">🇮🇹 Solo Podi &amp; Medaglie Azzurre</button>
+        <button type="button" class="type-pill" data-olim="record">⚡ Solo Record</button>
+      </div>
+      <div class="toolbar-row"><span id="olimpiciStatus">Caricamento riassunti Sport Olimpici verso LA 2028...</span></div>
+      <div id="olimpiciContainer"></div>
+    </section>
+
+    <section id="tabTalenti" class="tab-section">
+      <div class="type-row" id="talentiFilters">
+        <button type="button" class="type-pill active-free" data-tal="u21">🌟 Giovani Talenti U21</button>
+        <button type="button" class="type-pill" data-tal="top">🔥 Top Performer Settimana</button>
+        <button type="button" class="type-pill" data-tal="news">📝 Rassegna Scouting</button>
+      </div>
+      <div class="search-wrap" style="margin-top:4px;">
+        <input type="text" id="talentiSearch" class="search-box" placeholder="🔍 Filtra per giocatore, squadra o campionato..." />
+      </div>
+      <div class="toolbar-row"><span id="talentiStatus">Caricamento statistiche giocatori e talenti U21...</span></div>
+      <div id="talentiContainer" class="events-grid"></div>
+    </section>
   </div>
 
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
@@ -394,11 +470,14 @@
       "Sportklub PL","SportsGrid","Qello Concerts","M+ Golf","Canal 11","Eurosport 1 PT","Eurosport 2 PT","Eurosport 1 FR","Eurosport 2 FR","Eurosport 1 ES","Eurosport 2 ES","Eurosport 1 PL","Eurosport 2 PL",
       "Sport TV+","Sky Sports+","JOJ Sport","JOJ Sport 1","JOJ Sport 2","JOJ Šport","RTP Desporto 1","RTP Desporto 2","RTP Desporto 3","RTP Desporto 4","RTP Desporto 5",
       "BBC R5SX","Inter TV","BTV","BTV1","Sporting TV","Porto Canal","MUTV","One Soccer","TV4 Tennis","NHL Centre Ice",
-      "Match! Football 1","Match! Football 2","Match! Football 3","Match! Premier","Match! Arena","Match! Game","Match! Strana","SPOTV","SPOTV 2","One Sports+"
+      "Match! Football 1","Match! Football 2","Match! Football 3","Match! Premier","Match! Arena","Match! Game","Match! Strana","SPOTV","SPOTV 2","One Sports+",
+      "Outside","Outside TV","Outside+","Canal 5 MX","BWF TV (YouTube)"
     ]);
-    const BLOCKED_CH_RE = /^(?:abc(?:\s+(?:east|west|hd|network|news|\d+))?|tnt(?:\s+(?:east|west|hd|drama))?|unim[áa]s|trutv|usa\s*network|espnu|espn\s*u|cbs\s*sports?\s*(?:network|net|hq)|nfl\s*channel|f1\s*channel|pga\s*tour|uefa\s*champions\s+league|mlb(?:\s*channel)?|nba(?:\s*fast)?(?:\s*channel)?|nhl(?:\s*channel)?|fox\s*sports?(?:\s*now)?|si\s*tv|tennis\+|pfl(?:\s+mma)?|team\s+usa\s+tv|azteca\s+deportes\s+network|canela(?:\.tv)?\s*deportes?|estrella(?:\s*tv)?\s*deportes?|fuel\s*tv|ryz\b.*|hbcugo\b.*|acc\s*(?:digital|network)\b.*|big\s*12\b.*|speed\s*sport\b.*|racing\s*america\b.*|floracing\b.*|scripps\s*sports?\b.*|one\s+championship\s+tv|vix\s+premium|fast\s*sports?)$|\b(?:a\s*bola\s*tv|univision|tudn|stvr\s*:?[šs]port|tv\s*2\s*dk|ehf\s*\.?\s*tv|ayozat\w*|claro\s*sports?|v[ôo]lei\s*brasil|cev\s*volleyball\s*\(youtube\)|lfctv|gallop\s*tv|msg\w*|chsn|fox\s*(?:deportes|cricket|soccer)|willow\w*|altitude|nba\s*league\s*pass|joj\s*[sš]port|cosmote|novasports?|nova\s*sport|sportklub|sportsgrid|qello|espn\s*(?:mx|deportes|br|\+|u)|espn\s*brasil(?!\s*\(youtube\))|nbc\w*|cnbc|universo|telemundo(?!\s+deportes\s+ahora)|rds\d*|peacock|bbc\s*r5|inter\s*tv|btv\d*|sporting\s*tv|porto\s*canal|match!\s*(?:football|premier|arena|game|strana)|матч!\s*(?:футбол|премьер|арена|игра|страна)|spotv\w*|one\s*sports\+)/i;
+    const BLOCKED_CH_RE = /^(?:abc(?:\s+(?:east|west|hd|network|news|\d+))?|tnt(?:\s+(?:east|west|hd|drama))?|unim[áa]s|trutv|usa\s*network|espnu|espn\s*u|cbs\s*sports?\s*(?:network|net|hq)|nfl\s*channel|f1\s*channel|pga\s*tour|uefa\s*champions\s+league|mlb(?:\s*channel)?|nba(?:\s*fast)?(?:\s*channel)?|nhl(?:\s*channel)?|fox\s*sports?(?:\s*now)?|si\s*tv|tennis\+|pfl(?:\s+mma)?|team\s+usa\s+tv|azteca\s+deportes\s+network|canela(?:\.tv)?\s*deportes?|estrella(?:\s*tv)?\s*deportes?|fuel\s*tv|ryz\b.*|hbcugo\b.*|acc\s*(?:digital|network)\b.*|big\s*12\b.*|speed\s*sport\b.*|racing\s*america\b.*|floracing\b.*|scripps\s*sports?\b.*|one\s+championship\s+tv|vix\s+premium|fast\s*sports?|outside(?:\s*(?:tv|\+))?|canal\s*5\s*mx)$|\b(?:a\s*bola\s*tv|univision|tudn|stvr\s*:?[šs]port|tv\s*2\s*dk|ehf\s*\.?\s*tv|ayozat\w*|claro\s*sports?|v[ôo]lei\s*brasil|cev\s*volleyball\s*\(youtube\)|bwf\s*tv|lfctv|gallop\s*tv|msg\w*|chsn|fox\s*(?:deportes|cricket|soccer)|willow\w*|altitude|nba\s*league\s*pass|joj\s*[sš]port|cosmote|novasports?|nova\s*sport|sportklub|sportsgrid|qello|espn\s*(?:mx|deportes|br|\+|u)|espn\s*brasil(?!\s*\(youtube\))|nbc\w*|cnbc|universo|telemundo(?!\s+deportes\s+ahora)|rds\d*|peacock|bbc\s*r5|inter\s*tv|btv\d*|sporting\s*tv|porto\s*canal|match!\s*(?:football|premier|arena|game|strana)|матч!\s*(?:футбол|премьер|арена|игра|страна)|spotv\w*|one\s*sports\+)/i;
     const PAY_FORCE_RE = /\b(?:sky\s*sp\w*(?!\s*open)|dazn\s*[1-9]|dazn\s+(?:it|de|fr|es|pt|laliga|f1)|espn\d*|eurosport|bein(?!\s*sports?\s*xtra)|tnt\s*sport|premier\s*sport|viaplay|arena\s*(?:sport|premium|fight)|supersport|tring\s*sport|art\s*sport|digi\s*sport|prima\s*sport|canal\+|movistar|m\+\s*|sport\s*tv|eleven\s*sports|polsat\s*sport|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|s\s*sport|sportdigital|tudn|prime\s*video|disney\+|discovery\+|hbo\s*max|spotv\w*|one\s*sports\+)/i;
-    const BAD_EVENT_RE = /\b(?:radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|baden\s*-\s*w[üu]rttemberg|basketball\s*-\s*liga\s+de|big\s*10|music\s*&\s*radio|liga\s+w[łl]oska\s*-\s*mecz|australian\s+open\s*-\s*dia|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|dukes\s+klosterneuburg|gunners\s+oberwart|binicilik|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey)\b/i;
+    const BAD_EVENT_RE = /\b(?:radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|baden\s*-\s*w[üu]rttemberg|basketball\s*-\s*liga\s+de|big\s*10|music\s*&\s*radio|liga\s+w[łl]oska\s*-\s*mecz|australian\s+open\s*-\s*dia|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|london\s+city\s+lionesses|dukes\s+klosterneuburg|gunners\s+oberwart|binicilik|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey|bristol\s+flyers|leicester\s+riders|cheshire\s+phoenix|eisenach|ostrowia|wetzlar|im\s+west|hinnehmen|gelingt\s+zuhause|wiedergutmachung|remis\s*[-–—]|freccette\s*-\s*prima|retransmisja)\b/i;
+    const JUNIOR_EXCL_RE = /\b(?:junior|junioren|juniorky|juniorzy)\b/i;
+    const ALBANIA_CALCIO_RE = /\b(?:feronikeli|drenica|ballkani|llapi|prishtina|pristina|drita|gjilani|malisheva|dukagjini|ferizaj|tirana|partizani|vllaznia|egnatia|teuta|sk[ëe]nderbeu|elbasani|dinamo\s+city)\b/i;
     const GOLF_MAJORS_RE = /\b(?:the\s+masters|masters\s+tournament|augusta\s+national|pga\s+championship|u\.?s\.?\s+open|the\s+open(?:\s+championship)?|british\s+open|ryder\s+cup|solheim\s+cup|presidents\s+cup)\b/i;
     const UK_SP_MINOR_RE = /\b(?:bangor|linfield|glentoran|larne|penybont|holyhead|cymru\s+premier|irish\s+premiership|irish\s+cup|welsh\s+cup|celta\s+fortuna|villarreal\s+(?:cf\s+)?b|[áa]guilas\s+fc|primera\s+rfef|segunda\s+rfef|[šs]iroki\s+brijeg|vele[žz]|zrinjski|sloga\s+doboj|[žz]eljezni[čc]ar|radnik\s+bijeljina)\b/i;
     const EURO_CUPS_CLIENT_RE = /\b(?:champions\s+league|europa\s+league|conference\s+league|nations\s+league|mondiali|europei|world\s+cup)\b/i;
@@ -407,7 +486,7 @@
       "Calcio":"⚽","Pallavolo":"🏐","Basket & NBA":"🏀","Formula 1":"🏎️","MotoGP":"🏍️","Tennis":"🎾","Sci Alpino":"⛷️","Sci Freestyle":"🎿","Snowboard":"🏂",
       "Biathlon & Fondo":"🎿","Bob & Skeleton":"🛷","Pattinaggio":"⛸️","Hockey su ghiaccio":"🏒","Pallamano":"🤾","Pallanuoto":"🤽",
       "Rugby":"🏉","UFC & MMA":"🥊","Cricket":"🏏","Tiro a Segno":"🎯","Nuoto":"🏊","Atletica":"🏃","Ciclismo":"🚴",
-      "Baseball":"⚾","Golf":"⛳","Snooker & Darts":"🎱","Badminton":"🏸","Ginnastica":"🤸","Scherma":"🤺","Triathlon":"🏊",
+      "Baseball":"⚾","Golf":"⛳","Snooker & Darts":"🎱","Ginnastica":"🤸","Scherma":"🤺",
       "Vela":"⛵","Canottaggio":"🚣","Football Americano":"🏈","College Football":"🎓","Programmi & Magazine":"📺"
     };
     const SPORT_ACCENTS = {
@@ -430,7 +509,7 @@
       "Slovacchia":"🇸🇰","Lussemburgo":"🇱🇺","Lituania":"🇱🇹","Lettonia":"🇱🇻","Ucraina":"🇺🇦","Russia":"🇷🇺","Slovenia":"🇸🇮","Estonia":"🇪🇪","Islanda":"🇮🇸",
       "Georgia":"🇬🇪","Macedonia del Nord":"🇲🇰","Montenegro":"🇲🇪","Ungheria":"🇭🇺","Serbia":"🇷🇸","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱",
       "Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰","Finlandia":"🇫🇮","Europa":"🇪🇺","Azerbaigian":"🇦🇿","Iran":"🇮🇷","Qatar":"🇶🇦",
-      "Kazakistan":"🇰🇿","Indonesia":"🇮🇩","Corea del Sud":"🇰🇷","Malesia":"🇲🇾","Singapore":"🇸🇬","Filippine":"🇵🇭","Hong Kong":"🇭🇰","Vietnam":"🇻🇳","Thailandia":"🇹🇭",
+      "Kazakistan":"🇰🇿","Indonesia":"🇮🇩","Indonesia YouTube":"🇮🇩▶️","Corea del Sud":"🇰🇷","Malesia":"🇲🇾","Singapore":"🇸🇬","Filippine":"🇵🇭","Hong Kong":"🇭🇰","Vietnam":"🇻🇳","Thailandia":"🇹🇭",
       "Sudafrica":"🇿🇦","Sudafrica YouTube":"🇿🇦▶️","Ghana":"🇬🇭","Senegal":"🇸🇳","Nigeria":"🇳🇬","Kenya":"🇰🇪","Africa YouTube":"🌍▶️","Emirati Arabi":"🇦🇪",
       "Egitto":"🇪🇬","India":"🇮🇳","USA":"🇺🇸","Canada":"🇨🇦","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿","Oceania YouTube":"🌏▶️","Giappone":"🇯🇵",
       "Brasile":"🇧🇷","Brasile YouTube":"🇧🇷▶️","Messico":"🇲🇽","Messico YouTube":"🇲🇽▶️","Argentina":"🇦🇷","Argentina YouTube":"🇦🇷▶️","Uruguay":"🇺🇾","Cile":"🇨🇱",
@@ -443,7 +522,7 @@
     const ASIA_OCEANIA_COUNTRIES = ["Kazakistan","Indonesia","Corea del Sud","Malesia","Singapore","Filippine","Hong Kong","Vietnam","Thailandia","Giappone","India","Australia","Nuova Zelanda"];
     const AMERICAS_AFRICA_COUNTRIES = ["USA","Canada","Brasile","Messico","Argentina","Uruguay","Cile","Colombia","Perù","Ecuador","Costa Rica","Rep. Dominicana","El Salvador","Honduras","Guatemala","Panama","Azerbaigian","Iran","Qatar","Sudafrica","Ghana","Senegal","Nigeria","Kenya","Emirati Arabi","Egitto"];
     const WORLD_COUNTRIES = [...ASIA_OCEANIA_COUNTRIES, ...AMERICAS_AFRICA_COUNTRIES];
-    const YT_COUNTRIES = ["Italia YouTube","Spagna YouTube","Germania YouTube","Portogallo YouTube","Brasile YouTube","Argentina YouTube","Colombia YouTube","Sudafrica YouTube","Africa YouTube","Oceania YouTube","Messico YouTube","Sudamerica YouTube","YouTube"];
+    const YT_COUNTRIES = ["Italia YouTube","Spagna YouTube","Germania YouTube","Portogallo YouTube","Brasile YouTube","Argentina YouTube","Colombia YouTube","Indonesia YouTube","Sudafrica YouTube","Africa YouTube","Oceania YouTube","Messico YouTube","Sudamerica YouTube","YouTube"];
     const DAZN_COUNTRIES = ["DAZN Free Italia","DAZN Free Belgio","DAZN Free Germania","DAZN Free Francia","DAZN Free Spagna","DAZN Free Portogallo","DAZN Free Canada","DAZN Free Giappone","Giappone ABEMA Free"];
 
     const CYR_MAP = {"а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"e","ж":"zh","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"h","ц":"ts","ч":"ch","ш":"sh","щ":"shch","ъ":"","ы":"y","ь":"","э":"e","ю":"yu","я":"ya","і":"i","ј":"j","љ":"lj","њ":"nj","ћ":"c","џ":"dz","ђ":"dj"};
@@ -453,17 +532,18 @@
       "francia":"francia","frankreich":"francia","france":"francia","franca":"francia","spagna":"spagna","spanien":"spagna","espagne":"spagna","spain":"spagna","espanha":"spagna","espana":"spagna",
       "portogallo":"portogallo","portugal":"portogallo","inghilterra":"inghilterra","england":"inghilterra","angleterre":"inghilterra","inglaterra":"inghilterra","eng":"inghilterra",
       "svizzera":"svizzera","schweiz":"svizzera","suisse":"svizzera","switzerland":"svizzera","elvetia":"svizzera",
-      "olanda":"olanda","netherlands":"olanda","niederlande":"olanda","holanda":"olanda","paesi bassi":"olanda","ned":"olanda",
+      "olanda":"olanda","netherlands":"olanda","niederlande":"olanda","holanda":"olanda","paesi bassi":"olanda","paises baixos":"olanda","ned":"olanda",
       "belgio":"belgio","belgium":"belgio","turchia":"turchia","turkiye":"turchia","turkey":"turchia","turquia":"turchia","tur":"turchia",
       "svezia":"svezia","sweden":"svezia","suecia":"svezia","szwecja":"svezia","ucraina":"ucraina","ukraine":"ucraina","ucrania":"ucraina","ukraina":"ucraina",
       "slovenia":"slovenia","eslovenia":"slovenia","slovacchia":"slovacchia","slovakia":"slovacchia","eslovakia":"slovacchia","slovensko":"slovacchia",
       "islanda":"islanda","islandia":"islanda","iceland":"islanda","ungheria":"ungheria","hungary":"ungheria","hungria":"ungheria","norvegia":"norvegia","norway":"norvegia",
       "danimarca":"danimarca","denmark":"danimarca","dinamarca":"danimarca","grecia":"grecia","greece":"grecia","polonia":"polonia","poland":"polonia","polska":"polonia",
-      "romania":"romania","romenia":"romania","austria":"austria","faroe":"faroe","ilhas faroe":"faroe","isole faroe":"faroe","faroe islands":"faroe","macedonia del nord":"macedoniadelnord","north macedonia":"macedoniadelnord",
+      "romania":"romania","romenia":"romania","rumunsko":"romania","montenegro":"montenegro","cerna hora":"montenegro","austria":"austria","faroe":"faroe","isole faroe":"faroe","wyspy owcze":"faroe","macedonia del nord":"macedoniadelnord",
       "sudafrica":"sudafrica","south africa":"sudafrica","sa":"sudafrica","rsa":"sudafrica","bangladesh":"bangladesh","ban":"bangladesh","giamaica":"giamaica","jamaica":"giamaica",
       "australia":"australia","australian":"australia","aus":"australia","nuova zelanda":"nuovazelanda","new zealand":"nuovazelanda","nz":"nuovazelanda","nzl":"nuovazelanda",
       "stati uniti":"usa","united states":"usa","etats unis":"usa","usa":"usa","brasile":"brasile","brazil":"brasile","brasil":"brasile","argentina":"argentina",
       "bayern monaco":"bayern","bayern munich":"bayern","bayern munchen":"bayern","b munique":"bayern","munique":"bayern","bayern":"bayern",
+      "schalke 04":"schalke04","fc schalke 04":"schalke04","s04":"schalke04",
       "barcellona":"barcelona","barcelona":"barcelona","barca":"barcelona","barselona":"barcelona","real madrid":"realmadrid","real madryt":"realmadrid",
       "atletico madrid":"atleticomadrid","siviglia":"sevilla","sevilla":"sevilla","sevilha":"sevilla","betis siviglia":"realbetis","real betis":"realbetis","betis seville":"realbetis","betis":"realbetis",
       "getafe":"getafe","hetafe":"getafe","valencia":"valencia","valensiya":"valencia","valencia basket":"valencia","estoril":"estoril","estoril praia":"estoril",
@@ -480,6 +560,8 @@
       "anadolu efes":"anadoluefes","efes":"anadoluefes","fenerbahce":"fenerbahce","fenerbahce beko":"fenerbahce","fenerbahce tarkin":"fenerbahce",
       "hapoel tel aviv":"hapoeltelaviv","hapoel ibi tel aviv":"hapoeltelaviv","maccabi tel aviv":"maccabitelaviv","maccabi rapyd tel aviv":"maccabitelaviv",
       "slavia praga":"slaviapraga","sparta praga":"spartapraga","shakhtar donetsk":"shakhtardonetsk","sahtar":"shakhtardonetsk","szachtar donieck":"shakhtardonetsk","slovan bratislava":"slovanbratislava","slovan":"slovanbratislava",
+      "bordeaux begles":"bordeauxbegles","ubb":"bordeauxbegles","dhl stormers":"stormers","stormers":"stormers","section paloise":"pau","pau":"pau","stade francais paris":"stadefrancais","stade francais":"stadefrancais",
+      "miami":"miamiheat","miami heat":"miamiheat","new york":"newyorkknicks","new york knicks":"newyorkknicks","boston":"bostonceltics","boston celtics":"bostonceltics",
       "bodo glimt":"bodoglimt","forca lleida":"lleida","lleida":"lleida","racing santander":"racing","baskonia":"baskonia","kosner baskonia vitoria gasteiz":"baskonia",
       "trentino itas":"trento","itas trentino":"trento","trentino":"trento","trento":"trento","lube j p myne civitanova":"civitanova","lube civitanova":"civitanova","civitanova":"civitanova",
       "eczacibasi":"eczacibasi","ezcacibasi peron istanbul":"eczacibasi","vakifbank":"vakifbank","zhetysu":"zhetysu","sesi volei bauru":"sesibauru","sesi bauru":"sesibauru","bauru":"sesibauru",
@@ -487,7 +569,7 @@
       "ok stip":"okstip","stip":"okstip","lietkabelis":"lietkabelis","7bet lietkabelis panevezys":"lietkabelis","turk telekom ankara":"turktelekom","turk telekom":"turktelekom",
       "kobenhavn":"copenaghen","copenaghen":"copenaghen","copenhagen":"copenaghen"
     };
-    const GENERIC_COMP_RE = /^(?:match\s+sconosciuto|calcio(?:\s+de\s+base)?|basket|basket\s*&\s*nba|basketball|basket-?ball|basquetebol|basquete|pallavolo|volley|voleibol|voleybol|pallamano|pallanuoto|rugby|nuoto|atletica|tennis|golf|hockey|hockey\s+su\s+ghiaccio|cricket|tiro\s+a\s+segno|bob\s*&\s*skeleton|ufc\s*&\s*mma|baseball|ciclismo|pattinaggio|snooker\s*&\s*darts|sci\s+alpino|sci\s+freestyle|snowboard|biathlon\s*&\s*fondo|scherma|futebol|futbol|fu[ßs]ball|futbolli.*|sport\s+mag.*|entertainment.*|kinderen.*|:?[šs]port|sport(?:\s+[\w-]+){0,3}|sports(?:\s+[\w-]+){0,3}|esporte(?:\s+[\w-]+){0,3})$/i;
+    const GENERIC_COMP_RE = /^(?:match\s+sconosciuto|calcio(?:\s+de\s+base)?|basket|basket\s*&\s*nba|basketball|basket-?ball|basquetebol|basquete|pallavolo|volley|voleibol|voleybol|pallamano|pallanuoto|rugby|nuoto|atletica|tennis|golf|hockey|hockey\s+su\s+ghiaccio|cricket|tiro\s+a\s+segno|bob\s*&\s*skeleton|ufc\s*&\s*mma|baseball|ciclismo|pattinaggio|snooker\s*&\s*darts|sci\s+alpino|sci\s+freestyle|snowboard|biathlon\s*&\s*fondo|scherma|futebol|futbol|fu[ßs]ball|futbolli.*|[ée]l[őo]\s*k[öo]zvet[íi]t[ée]s|sport\s+mag.*|entertainment.*|kinderen.*|:?[šs]port|sport(?:\s+[\w-]+){0,3}|sports(?:\s+[\w-]+){0,3}|esporte(?:\s+[\w-]+){0,3})$/i;
     let allEvents = [], selectedSport = "Tutti", selectedCountry = "Tutti", selectedTimeSlot = "tutti", selectedTipo = "tutti", onlyFavorites = false, viewMode = "cards", selectedDay = "", searchQuery = "", showConcluded = false, lastRenderedDay = "", favKeys = new Set();
 
     function showToast(msg) {
@@ -591,7 +673,7 @@
       let s = foldChars(toLatin(String(raw||"").replace(/\([^)]*\)/g," "))).replace(/[&'’]/g," ")
         .replace(/,\s*flutlicht.*$/g," ").replace(/\b(?:turul\s*\d+|handbal|baschet|volei|voleybol|fotbal|calcio|basquet|baloncesto|ao\s+vivo|direto|reyer|bertram|umana|cucine|lube|itas|sir\s+susa|valsa\s+group|gas\s+sales|bluenergy|allianz|numia|vero\s+volley|prosecco\s+doc|imoco|savino\s+del\s+bene|honda\s+olivero|igor\s+gorgonzola|eurotek|uyba|morabanc|fiatc|hiopos|leyma|7bet|ugd|tarkin|beko|aktor|kosner|ibi|rapyd|olidata|segafredo|ea7|emporio|armani|meridianbet|mozzart|bet|ldlc|piraeus|istanbul|belgrade|beograd|vitoria|gasteiz|basketball)\b/g," ")
         .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|bc|ok|1|rb)\b/g," ")
-        .replace(/\b(?:04|05|07|96|98|18\d{2}|19\d{2})\b/g," ").replace(/[^a-z0-9\s]/g," ").replace(/\s+/g," ").trim();
+        .replace(/\b(?:05|07|96|98|18\d{2}|19\d{2})\b/g," ").replace(/[^a-z0-9\s]/g," ").replace(/\s+/g," ").trim();
       if (TEAM_ALIASES[s]) s = TEAM_ALIASES[s];
       return s.replace(/\s+/g,"");
     }
@@ -637,6 +719,7 @@
         else if (/staffetta|relay|staffel|relais|sztafeta/.test(raw)) disc="staffetta";
         else if (/inseguimento|pursuit|verfolgung|poursuite|dochodzenie/.test(raw)) disc="inseguimento";
         else if (/mass\s*start|massenstart|startu\s+wspolnego|masowy/.test(raw)) disc="massstart";
+        else if (/team\s+sprint/.test(raw)) disc="teamsprint";
         else if (/sprint/.test(raw)) disc="sprint"; else if (/skiathlon/.test(raw)) disc="skiathlon";
         else if (/individuale|individual|einzel|individuel/.test(raw)) disc="individuale";
         else if (/ski\s*classics/.test(raw)) disc="classics";
@@ -652,9 +735,9 @@
         if (/short\s*track/.test(raw)) return { isMatch:false, full:`skate_st_${tier}` };
         if (/speed\s*skating|velocita/.test(raw)) return { isMatch:false, full:`skate_sp_${(/day\s*(\d)/.exec(raw)||[])[1]||"d"}` };
         let seg="";
-        if (/rhythm\s*dance/.test(raw)) seg="rhythm"; else if (/free\s*dance/.test(raw)) seg="freedance";
-        else if (/short|corto/.test(raw)) seg="short"; else if (/free|libero/.test(raw)) seg="free";
-        const cat=/coppie|pairs/.test(raw)?"P":(/donne|femminil|women/.test(raw)?"F":(/uomini|maschil|men/.test(raw)?"M":""));
+        if (/rhythm\s*dance|rhythmustanz/.test(raw)) seg="rhythm"; else if (/free\s*dance|kurtanz/.test(raw)) seg="freedance";
+        else if (/short|corto|kurzprogramm/.test(raw)) seg="short"; else if (/free|libero|kur/.test(raw)) seg="free";
+        const cat=/coppie|pairs|paare/.test(raw)?"P":(/donne|femminil|women|damen|frauen/.test(raw)?"F":(/uomini|maschil|men|herren|manner/.test(raw)?"M":""));
         if (seg) return { isMatch:false, full:`skate_fig_${tier}_${seg}_${cat}` };
       }
       if (ev.sport==="Nuoto") {
@@ -690,7 +773,7 @@
     function cleanChannelLabel(ch) { return String(ch||"").replace(/^\s*\[[^\]]+\]\s*/,"").trim(); }
 
     function formatDisplayTitle(ev) {
-      let s = String(ev.evento||"").replace(/,\s*flutlicht.*$/i,"").replace(/^(?:H\d{2}|FOOTBALL)\s+/i,"").replace(/^(?:Europei|Mondiali)(?:\s+femminili|\s+maschili)?,\s*/i,"").replace(/^(?:Qualificazioni\s+Mondiali|ICC\s+Cricket)\s*[,:-]\s*/i,"").trim();
+      let s = String(ev.evento||"").replace(/\s*\(\s*[lL]\s*\)\s*/g," ").replace(/,\s*flutlicht.*$/i,"").replace(/^(?:H\d{2}|FOOTBALL)\s+/i,"").replace(/^(?:Europei|Mondiali)(?:\s+femminili|\s+maschili)?,\s*/i,"").replace(/^(?:Qualificazioni\s+Mondiali|ICC\s+Cricket)\s*[,:-]\s*/i,"").trim();
       if (!s.includes(" / ")) s = s.replace(/\s+(?:-|–|x|×)\s+/i," — ");
       return s;
     }
@@ -766,7 +849,7 @@
       if (sel==="ALL_ITALIA") return ITALIA_COUNTRIES.includes(ev.paese||"");
       if (sel==="ALL_EU") return EU_COUNTRIES.includes(ev.paese||"");
       if (sel==="ALL_ASIA") return ASIA_OCEANIA_COUNTRIES.includes(ev.paese||"");
-      if (sel==="ALL_FAST_YT") return YT_COUNTRIES.includes(ev.paese||"") || DAZN_COUNTRIES.includes(ev.paese||"") || (ev.paese==="USA" && (ev.tipo||"free")==="free");
+      if (sel==="ALL_FAST_YT") return YT_COUNTRIES.includes(ev.paese||"") || DAZN_COUNTRIES.includes(ev.paese||"") || ev.canale==="CBC Sports (Stream)" || ev.canale==="Tubi MX" || ev.canale==="Tubi Centroamérica" || (ev.paese==="USA" && (ev.tipo||"free")==="free");
       return ev.paese===sel;
     }
     function matchesTipo(ev, tipoSel) { return tipoSel==="tutti" || (ev.tipo||"free")===tipoSel; }
@@ -830,7 +913,7 @@
       if (itPresent.length>1) addOpt(countrySelect,"ALL_ITALIA","🇮🇹 Tutto Italia (TV + Play + Como + YT + DAZN)");
       addOpt(countrySelect,"ALL_EU","🇪🇺 Tutta Europa (TV Estere)");
       addOpt(countrySelect,"ALL_ASIA","🌏 Tutta Asia & Oceania (TV Free)");
-      addOpt(countrySelect,"ALL_FAST_YT","⚡ Tutti i FAST & YouTube");
+      addOpt(countrySelect,"ALL_FAST_YT","⚡ Tutti i Free/FAST & YouTube");
       const placed=new Set();
       [["🇮🇹 Italia & San Marino",ITALIA_COUNTRIES],["🇪🇺 TV Europee",EU_COUNTRIES],["🌏 Asia & Oceania",ASIA_OCEANIA_COUNTRIES],["🌎 Americhe & Africa",AMERICAS_AFRICA_COUNTRIES],["▶️ Canali YouTube",YT_COUNTRIES],["⚡ DAZN Free & ABEMA",DAZN_COUNTRIES]].forEach(([lbl,list])=>{
         const items=list.filter(c=>uniqueCountries.includes(c)&&!placed.has(c));
@@ -1065,16 +1148,18 @@
     function sanitizeEvent(ev) {
       const ch = cleanChannelLabel(ev.canale);
       if (!ch || (ev.paese||"").toLowerCase()==="armenia" || REMOVED_CHANNELS.has(ch) || BLOCKED_CH_RE.test(ch)) return null;
+      if (ev.paese === "Messico" && /\bcanal\s*5\b/i.test(ch)) return null;
       if (ch.toLowerCase()==="tv6" && !["Svezia","Lituania","Lettonia"].includes(ev.paese)) return null;
       if (/eurosport/i.test(ch) && !["Italia","Germania"].includes(ev.paese)) return null;
       if (ev.sport === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia") return null;
-      if (ev.sport === "College Basket (NCAA)") return null;
+      if (["College Basket (NCAA)","Badminton","Triathlon"].includes(ev.sport)) return null;
       if (ev.sport === "Calcio" && (/voleibol|v[ôo]lei/i.test(ev.competizione||"") || /\b(?:verona\s*-\s*tours|eisenach\s*-\s*hannover)\b/i.test(ev.evento||""))) return null;
       if (ev.sport === "Tiro a Segno" && ev.paese !== "YouTube" && (ev.ora >= "20:00" || ev.ora < "08:00")) return null;
       if (ev.paese === "Turchia" && ev.sport === "Basket & NBA" && !/nba|eurolega|eurocup|avrupa|mondiali|europei/i.test(ev.competizione||"")) return null;
       const fullTxt = `${ev.competizione||""} ${ev.evento||""}`;
+      if (JUNIOR_EXCL_RE.test(fullTxt)) return null;
       if (ev.sport === "Golf" && !GOLF_MAJORS_RE.test(fullTxt)) return null;
-      if (!EURO_CUPS_CLIENT_RE.test(fullTxt) && UK_SP_MINOR_RE.test(fullTxt)) return null;
+      if (!EURO_CUPS_CLIENT_RE.test(fullTxt) && (UK_SP_MINOR_RE.test(fullTxt) || (ev.sport==="Calcio" && ALBANIA_CALCIO_RE.test(fullTxt)))) return null;
       if (BAD_EVENT_RE.test(fullTxt)) return null;
       if ((ev.evento||"").includes(" - ") && /\b(?:meias|semifinal|finale|quarti|ottavi)\b/i.test((ev.evento||"").split(" - ").pop()||"")) return null;
       const tipo = PAY_FORCE_RE.test(ch) && !(ev.paese||"").startsWith("DAZN Free") ? "pay" : (ev.tipo || "free");
@@ -1089,6 +1174,139 @@
     fetch(`meta.json?v=${Date.now()}`).then(r=>r.ok?r.json():null).then(meta=>{
       if (meta && meta.ultimo_aggiornamento) { const el=document.getElementById("botStatus"); el.textContent=`🤖 Aggiornato ${meta.ultimo_aggiornamento}`; el.style.display="inline-flex"; }
     }).catch(()=>{});
+
+    // =========================================================================
+    // TAB EXTRA: DIRITTI TV, SPORT OLIMPICI, TALENTI CALCIO
+    // =========================================================================
+    let dirittiData = null, dirittiCat = "Tutti", dirittiQ = "";
+    let olimpiciData = null, olimMode = "tutti";
+    let talentiData = null, talMode = "u21", talQ = "";
+
+    document.querySelectorAll(".main-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".main-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-section").forEach(s => s.classList.remove("active"));
+        btn.classList.add("active");
+        const secId = btn.dataset.section;
+        document.getElementById(secId).classList.add("active");
+        if (secId === "tabDiritti" && !dirittiData) loadDiritti();
+        if (secId === "tabOlimpici" && !olimpiciData) loadOlimpici();
+        if (secId === "tabTalenti" && !talentiData) loadTalenti();
+      });
+    });
+
+    function loadDiritti() {
+      fetch(`diritti_tv.json?v=${Date.now()}`).then(r=>r.json()).then(d => { dirittiData = d; renderDiritti(); })
+        .catch(()=>{ document.getElementById("dirittiContainer").innerHTML=`<div class="empty-msg">📰 Nessuna notizia ancora disponibile (attendi il prossimo aggiornamento del bot).</div>`; });
+    }
+    function renderDiritti() {
+      if (!dirittiData) return;
+      const q = normSearch(dirittiQ.trim());
+      const items = (dirittiData.items||[]).filter(x => (dirittiCat==="Tutti"||x.categoria===dirittiCat) && (!q || normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x.categoria}`).includes(q)));
+      document.getElementById("dirittiStatus").textContent = `📰 ${items.length} notizie sui diritti sportivi • Aggiornato ${dirittiData.aggiornato||""}`;
+      const c = document.getElementById("dirittiContainer");
+      c.innerHTML = items.length ? items.map(x => `
+        <div class="extra-card">
+          <div class="extra-meta">
+            <span>📡 ${escapeHtml(x.fonte)} • ${escapeHtml(x.categoria)}</span>
+            <span class="ch-badge ${x.lingua==="IT"?"free":"pay"}">${escapeHtml(x.lingua)} • ${escapeHtml(x.data)}</span>
+          </div>
+          <a class="extra-title" href="${escapeHtml(x.link)}" target="_blank" rel="noopener">${escapeHtml(x.titolo)} ↗</a>
+          ${x.riassunto?`<div class="extra-desc">${escapeHtml(x.riassunto)}</div>`:""}
+        </div>`).join("") : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+    }
+    document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(btn => btn.addEventListener("click", () => {
+      dirittiCat = btn.dataset.dcat;
+      document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b => b.classList.toggle("active-blue", b===btn));
+      renderDiritti();
+    }));
+    document.getElementById("dirittiSearch").addEventListener("input", e => { dirittiQ = e.target.value; renderDiritti(); });
+
+    function loadOlimpici() {
+      fetch(`sport_olimpici.json?v=${Date.now()}`).then(r=>r.json()).then(d => { olimpiciData = d; renderOlimpici(); })
+        .catch(()=>{ document.getElementById("olimpiciContainer").innerHTML=`<div class="empty-msg">🏅 Sezione in attesa del primo aggiornamento automatico.</div>`; });
+    }
+    function renderOlimpici() {
+      if (!olimpiciData) return;
+      const c = document.getElementById("olimpiciContainer");
+      if (olimMode === "tutti") {
+        const riass = olimpiciData.riassunti || [];
+        document.getElementById("olimpiciStatus").textContent = `🏅 ${riass.length} discipline olimpiche riassunte (ultimi 7 gg) • Aggiornato ${olimpiciData.aggiornato||""}`;
+        c.innerHTML = riass.length ? `<div class="events-grid">${riass.map(d => `
+          <div class="extra-card ${d.record?"rec":(d.podi_ita?"podio":"")}">
+            <div class="extra-meta">
+              <span style="color:var(--blue-light);font-size:.9rem;">🏅 ${escapeHtml(d.disciplina)}</span>
+              <span>${d.podi_ita?`🇮🇹 ${d.podi_ita} podi `:""}${d.record?`⚡ ${d.record} record`:""}</span>
+            </div>
+            <ul class="hl-list">
+              ${(d.highlights||[]).map(h => `<li><a href="${escapeHtml(h.link)}" target="_blank" rel="noopener">${h.record?"⚡ ":""}${h.podio_ita?"🇮🇹 ":""}${escapeHtml(h.titolo)} <span style="color:var(--muted);font-size:.74rem;">(${escapeHtml(h.data)})</span></a></li>`).join("")}
+            </ul>
+          </div>`).join("")}</div>` : `<div class="empty-msg">Nessun risultato olimpico recente trovato.</div>`;
+      } else {
+        const arts = (olimpiciData.articoli||[]).filter(a => olimMode==="podio" ? a.podio_ita : a.record);
+        document.getElementById("olimpiciStatus").textContent = `🏅 ${arts.length} highlights (${olimMode==="podio"?"Podi & Medaglie Azzurre":"Record"}) • Aggiornato ${olimpiciData.aggiornato||""}`;
+        c.innerHTML = arts.length ? `<div class="events-grid">${arts.map(a => `
+          <div class="extra-card ${a.record?"rec":"podio"}">
+            <div class="extra-meta">
+              <span>${escapeHtml(a.disciplina)} • ${escapeHtml(a.fonte)}</span>
+              <span>${escapeHtml(a.data)}</span>
+            </div>
+            <a class="extra-title" href="${escapeHtml(a.link)}" target="_blank" rel="noopener">${a.record?"⚡ ":""}${a.podio_ita?"🇮🇹 ":""}${escapeHtml(a.titolo)} ↗</a>
+            ${a.riassunto?`<div class="extra-desc">${escapeHtml(a.riassunto)}</div>`:""}
+          </div>`).join("")}</div>` : `<div class="empty-msg">Nessun elemento in questa vista negli ultimi 7 giorni.</div>`;
+      }
+    }
+    document.querySelectorAll("#olimpiciFilters [data-olim]").forEach(btn => btn.addEventListener("click", () => {
+      olimMode = btn.dataset.olim;
+      document.querySelectorAll("#olimpiciFilters [data-olim]").forEach(b => b.classList.toggle("active-blue", b===btn));
+      renderOlimpici();
+    }));
+
+    function loadTalenti() {
+      fetch(`talenti_calcio.json?v=${Date.now()}`).then(r=>r.json()).then(d => { talentiData = d; renderTalenti(); })
+        .catch(()=>{ document.getElementById("talentiContainer").innerHTML=`<div class="empty-msg">⚽ Sezione in attesa del primo aggiornamento automatico.</div>`; });
+    }
+    function renderTalenti() {
+      if (!talentiData) return;
+      const c = document.getElementById("talentiContainer"), q = normSearch(talQ.trim());
+      if (talMode === "news") {
+        const ns = (talentiData.scouting_news||[]).filter(n => !q || normSearch(`${n.titolo} ${n.riassunto}`).includes(q));
+        document.getElementById("talentiStatus").textContent = `📝 ${ns.length} articoli scouting • Aggiornato ${talentiData.aggiornato||""}`;
+        c.innerHTML = ns.length ? ns.map(n => `
+          <div class="extra-card">
+            <div class="extra-meta"><span>📝 Scouting</span><span>${escapeHtml(n.data)}</span></div>
+            <a class="extra-title" href="${escapeHtml(n.link)}" target="_blank" rel="noopener">${escapeHtml(n.titolo)} ↗</a>
+            ${n.riassunto?`<div class="extra-desc">${escapeHtml(n.riassunto)}</div>`:""}
+          </div>`).join("") : `<div class="empty-msg">Nessun articolo scouting disponibile.</div>`;
+        return;
+      }
+      const list = (talMode==="u21" ? talentiData.giovani_talenti : talentiData.top_performer) || [];
+      const filt = list.filter(p => !q || normSearch(`${p.nome} ${p.squadra} ${p.competizione} ${p.partita}`).includes(q));
+      document.getElementById("talentiStatus").textContent = `${talMode==="u21"?"🌟 Giovani Talenti U21":"🔥 Top Performer"}: ${filt.length} giocatori in evidenza • Aggiornato ${talentiData.aggiornato||""}`;
+      c.innerHTML = filt.length ? filt.map(p => `
+        <div class="extra-card ${talMode==="u21"?"podio":""}">
+          <div class="extra-meta">
+            <span>${escapeHtml(p.competizione)} • ${escapeHtml(p.data)}</span>
+            <span class="stat-chip rating">★ ${escapeHtml(p.voto)}</span>
+          </div>
+          <div class="extra-title">${escapeHtml(p.nome)} <span style="color:var(--muted);font-size:.84rem;font-weight:600;">(${escapeHtml(p.squadra)})</span></div>
+          <div class="stat-chips">
+            ${p.eta?`<span class="stat-chip age">${escapeHtml(p.eta)} anni</span>`:""}
+            ${p.ruolo?`<span class="stat-chip">${escapeHtml(p.ruolo)}</span>`:""}
+            ${p.gol>0?`<span class="stat-chip ga">⚽ ${p.gol} Gol</span>`:""}
+            ${p.assist>0?`<span class="stat-chip ga">🎯 ${p.assist} Assist</span>`:""}
+            ${p.minuti?`<span class="stat-chip">⏱️ ${p.minuti}'</span>`:""}
+          </div>
+          <div class="extra-desc">Partita: ${escapeHtml(p.partita)}</div>
+        </div>`).join("") : `<div class="empty-msg">Nessun giocatore trovato con questi criteri.</div>`;
+    }
+    document.querySelectorAll("#talentiFilters [data-tal]").forEach(btn => btn.addEventListener("click", () => {
+      talMode = btn.dataset.tal;
+      document.querySelectorAll("#talentiFilters [data-tal]").forEach(b => b.classList.remove("active-free","active-blue","active-pay"));
+      btn.classList.add(talMode==="u21"?"active-free":(talMode==="top"?"active-pay":"active-blue"));
+      renderTalenti();
+    }));
+    document.getElementById("talentiSearch").addEventListener("input", e => { talQ = e.target.value; renderTalenti(); });
   </script>
 </body>
 </html>
