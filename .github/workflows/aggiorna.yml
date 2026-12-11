@@ -8,6 +8,10 @@ on:
       - 'eventi.json'
       - 'meta.json'
       - 'storico_eventi.json'
+      - 'diritti_tv.json'
+      - 'sport_olimpici.json'
+      - 'talenti_calcio.json'
+      - 'cache_giocatori.json'
   schedule:
     - cron: '10 6,9,13,18,21 * * *'  # 07:10, 10:10, 14:10, 19:10, 22:10 CET (prende entrambi i refresh di epgshare01 delle 05:38 e 17:38 UTC)
   workflow_dispatch:
@@ -37,36 +41,38 @@ jobs:
       - name: Installa librerie
         run: pip install requests beautifulsoup4 curl_cffi
 
-      - name: Esegui il robottino
+      - name: Esegui il robottino Guida TV
         run: python aggiorna.py
 
-      - name: Salva eventi aggiornati
+      - name: Esegui sezioni extra (Diritti TV, Olimpici, Talenti Calcio)
+        run: python sezioni_extra.py || echo "⚠️ Errore parziale sezioni extra (non bloccante)"
+
+      - name: Salva file aggiornati
         run: |
-          if [ -f eventi.json ]; then cp eventi.json /tmp/ev_new.json; fi
-          if [ -f meta.json ]; then cp meta.json /tmp/meta_new.json; fi
-          if [ -f storico_eventi.json ]; then cp storico_eventi.json /tmp/storico_new.json; fi
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json talenti_calcio.json cache_giocatori.json; do
+            if [ -f "$f" ]; then cp "$f" "/tmp/new_$f"; fi
+          done
           git fetch origin main
           git checkout -f -B main origin/main
-          if [ -f /tmp/ev_new.json ]; then mv /tmp/ev_new.json eventi.json; fi
-          if [ -f /tmp/meta_new.json ]; then mv /tmp/meta_new.json meta.json; fi
-          if [ -f /tmp/storico_new.json ]; then mv /tmp/storico_new.json storico_eventi.json; fi
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json talenti_calcio.json cache_giocatori.json; do
+            if [ -f "/tmp/new_$f" ]; then mv "/tmp/new_$f" "$f"; git add "$f"; fi
+          done
           git config user.name "Robottino Guida TV"
           git config user.email "bot@users.noreply.github.com"
-          git add eventi.json meta.json
-          if [ -f storico_eventi.json ]; then git add storico_eventi.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "🤖 Aggiornamento automatico palinsesti"
+            git commit -m "🤖 Aggiornamento automatico palinsesti e sezioni extra"
             git push origin main
           else
-            echo "Nessuna modifica agli eventi."
+            echo "Nessuna modifica ai file dati."
           fi
 
       - name: Prepara pubblicazione sito
         run: |
           mkdir -p _site
           cp index.html _site/
-          if [ -f eventi.json ]; then cp eventi.json _site/; fi
-          if [ -f meta.json ]; then cp meta.json _site/; fi
+          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json talenti_calcio.json; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
 
       - name: Carica artifact GitHub Pages
         uses: actions/upload-pages-artifact@v3
