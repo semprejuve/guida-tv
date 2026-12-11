@@ -27998,5 +27998,95 @@
       "tbd"
     ],
     "comp": "FIFA Intercontinental Cup"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "fulham",
+      "sanantoniospurs"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "arsenal",
+      "sanantoniospurs"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "racing92",
+      "realbetis"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "nantes",
+      "versailles"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "21:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "baskonia",
+      "paris"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "abudhabiknightriders",
+      "desertvipers"
+    ],
+    "comp": "International League T20"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "nepalunder19s",
+      "unitedarabemiratesunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladeshunder19s",
+      "srilankaunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "spain"
+    ],
+    "comp": "Pallamano"
   }
 ]
