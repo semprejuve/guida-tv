@@ -617,7 +617,7 @@ def _scarica_yahoo_euroleague_articles(real_fixtures=None):
         except Exception:
             pass
 
- yq_gn = quote_plus('"Yahoo Sports Network" EuroLeague when:7d')
+    yq_gn = quote_plus('"Yahoo Sports Network" EuroLeague when:7d')
     yq_bn = quote_plus('"Yahoo Sports Network" EuroLeague')
     for rss_q in (
         f"https://news.google.com/rss/search?q={yq_gn}&hl=en-US&gl=US&ceid=US:en",
