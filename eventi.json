@@ -3268,50 +3268,6 @@
   },
   {
     "data": "2026-12-11",
-    "ora": "13:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "evento": "Skeleton Donne - Innsbruck",
-    "paese": "Austria",
-    "canale": "ORF 1",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "13:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "evento": "Skeleton Donne - Innsbruck",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "13:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "evento": "Skeleton Donne - Innsbruck",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "13:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "evento": "Skeleton Donne - Innsbruck",
-    "paese": "Polonia",
-    "canale": "Polsat Sport 3",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
     "ora": "13:45",
     "sport": "Pattinaggio",
     "competizione": "Eiskunstlauf",
@@ -3754,17 +3710,6 @@
     "data": "2026-12-11",
     "ora": "20:00",
     "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
     "competizione": "Mondiali",
     "evento": "FRECCETTE - prima",
     "paese": "Italia",
@@ -3931,6 +3876,17 @@
     "ora": "20:30",
     "sport": "Pallamano",
     "competizione": "Pallamano",
+    "evento": "Países Baixos - Francia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
     "evento": "Olanda - Francia",
     "paese": "Rep. Ceca",
     "canale": "ČT sport",
@@ -4090,17 +4046,6 @@
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Auxerre - Tolosa",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -5102,17 +5047,6 @@
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 2 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -7186,39 +7120,6 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Málaga - Barcellona",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Rugby",
-    "competizione": "Challenge Cup",
-    "evento": "Benetton Treviso - Lione",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Leinster - Sale Sharks",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Manchester City - Chelsea",
     "paese": "Francia",
@@ -7291,17 +7192,6 @@
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Giappone ABEMA Free",
-    "canale": "ABEMA Free (JP)",
-    "link": "https://abema.tv/feature/8uTS3SadDwvqMH?moduleType=0",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -7763,17 +7653,6 @@
     "paese": "Ungheria",
     "canale": "M4 Sport",
     "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 2 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
   },
   {
@@ -9388,17 +9267,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lazio - Roma",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Roma",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -9634,17 +9502,6 @@
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 3 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11266,17 +11123,6 @@
   {
     "data": "2026-12-13",
     "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Novara - Busto Arsizio",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Mondiali Under 17",
     "evento": "Spagna U17 - Italia U17",
@@ -11416,17 +11262,6 @@
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Rennes - Monaco",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11845,17 +11680,6 @@
     "canale": "Arena Sport 4 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "S. Giovanni in Marignano - Vallefoglia",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12545,17 +12369,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Werder Brema - Bayer Leverkusen",
-    "paese": "Sudafrica",
-    "canale": "SABC 3",
-    "link": "https://www.sabcplus.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 13ª Giornata",
-    "evento": "Werder Brema - Bayer Leverkusen",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -12648,17 +12461,6 @@
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 3 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12952,17 +12754,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
-    "paese": "DAZN Free Germania",
-    "canale": "DAZN Free Germania",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Napoli - Milan",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -13154,17 +12945,6 @@
     "canale": "Arena Premium 3 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -13619,17 +13399,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "14:50",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -13847,17 +13616,6 @@
     "canale": "DAZN 1 DE",
     "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 4 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -14444,17 +14202,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 5 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "16:10",
     "sport": "Pallamano",
     "competizione": "Europei",
@@ -14462,17 +14209,6 @@
     "paese": "Polonia",
     "canale": "TVP Sport",
     "link": "https://sport.tvp.pl/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 5 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
   },
   {
@@ -14507,17 +14243,6 @@
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Bologna - Palermo",
-    "paese": "DAZN Free Belgio",
-    "canale": "DAZN Free Belgio",
-    "link": "https://www.dazn.com/en-BE/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-15",
@@ -14829,17 +14554,6 @@
   },
   {
     "data": "2026-12-16",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 6 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Coppa d'Olanda",
@@ -14870,17 +14584,6 @@
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 6 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-16",
@@ -15280,28 +14983,6 @@
   },
   {
     "data": "2026-12-17",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 7 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 7 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
     "ora": "20:00",
     "sport": "Calcio",
     "competizione": "Coppa di Portogallo",
@@ -15579,8 +15260,41 @@
     "data": "2026-12-17",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Conference League • Fase a gironi",
+    "evento": "Ajax - Getafe",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Conference League",
     "evento": "Atalanta - Mjällby AIF",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "FC Lugano - Sint-Truiden",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "AS Monaco - Lincoln Red Imps",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -15941,17 +15655,6 @@
   {
     "data": "2026-12-18",
     "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 8 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "13:30",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina",
     "evento": "Monobob Donne - Cortina",
@@ -15996,17 +15699,6 @@
   {
     "data": "2026-12-18",
     "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Ottawa Senators - Chicago Blackhawks",
@@ -16025,390 +15717,5 @@
     "canale": "NHL Network",
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 8 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 9 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 9 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 10 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Cuneo - Talmassons",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Busto Arsizio - Conegliano",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Milano - Macerata",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 10 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 11 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 11 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 12 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 12 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 13 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 13 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Bergamo - Busto Arsizio",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 14 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Vallefoglia - Brescia",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "competizione": "Serie A1 Femminile",
-    "evento": "Chieri - Cuneo",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 14 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 15 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 15 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 16 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 16 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 17 Session 1 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "World Darts Championship - Day 17 Session 2 (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   }
 ]
