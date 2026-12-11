@@ -3822,17 +3822,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
-    "paese": "Iran",
-    "canale": "Persiana Sports 1",
-    "link": "https://www.google.com/search?q=Persiana+Sports+1+live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 13ª Giornata",
-    "evento": "Amburgo - Schalke 04",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -3870,17 +3859,6 @@
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-11",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Países Baixos - Francia",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -6097,6 +6075,17 @@
     "data": "2026-12-12",
     "ora": "16:00",
     "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Fulham - Brentford",
+    "paese": "Francia",
+    "canale": "Canal+ Live 2",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Ipswich Town - Newcastle",
     "paese": "Francia",
@@ -6377,6 +6366,17 @@
     "paese": "Sudafrica",
     "canale": "SABC 3",
     "link": "https://www.sabcplus.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Wolverhampton - Millwall",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
     "tipo": "free"
   },
   {
@@ -7005,6 +7005,17 @@
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Sassuolo",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -8061,6 +8072,17 @@
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -10847,6 +10869,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "Hibernian - Rangers",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "16:05",
     "sport": "Rugby",
     "competizione": "United Rugby Championship",
@@ -11152,6 +11185,17 @@
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Mondiali Under 17",
+    "evento": "Spagna U17 - Italia U17",
+    "paese": "Grecia",
+    "canale": "ERT 2",
+    "link": "https://www.ertflix.gr/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11801,6 +11845,17 @@
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -13568,6 +13623,39 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Genoa",
+    "paese": "Romania",
+    "canale": "Digi Sport 2",
+    "link": "https://www.digisport.ro/live/digisport-2",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "Russia",
+    "canale": "Match TV",
+    "link": "https://matchtv.ru/on-air",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "Serbia",
+    "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
@@ -13594,6 +13682,28 @@
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -13825,6 +13935,17 @@
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -14511,9 +14632,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -14522,9 +14643,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -14870,6 +14991,17 @@
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Lega Inglese • Quarti di finale",
+    "evento": "Liverpool - Bournemouth",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-16",
