@@ -27048,5 +27048,35 @@
       "ottawasenators"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "kumstat",
+      "tbd"
+    ],
+    "comp": "Next Gen ATP Finals"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "reisakamoto",
+      "tbd"
+    ],
+    "comp": "Next Gen ATP Finals"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:30",
+    "sport": "Bob & Skeleton",
+    "pair": [
+      "cortina",
+      "monobobdonne"
+    ],
+    "comp": "Coppa del Mondo • Cortina"
   }
 ]
