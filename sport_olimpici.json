@@ -1,5 +1,5 @@
 {
-  "aggiornato": "11/12/2026 alle 23:01",
+  "aggiornato": "11/12/2026 alle 23:22",
   "riassunti": [
     {
       "disciplina": "Nuoto & Tuffi",
@@ -290,18 +290,18 @@
       ]
     },
     {
-      "disciplina": "Tiro, Canottaggio & Vela",
+      "disciplina": "Ciclismo",
       "totale": 1,
-      "podi_ita": 1,
+      "podi_ita": 0,
       "record": 0,
       "highlights": [
         {
-          "titolo": "FOCUS – TIRO | Monna: la mente dietro il bronzo olimpico",
-          "riassunto": "Dal poligono di Carovigno al podio olimpico di Parigi 2024: la storia di Paolo Monna, uno dei protagonisti del tiro a segno italiano. Ha iniziato a sparare a otto anni, conquistando i primi risultati internazionali da junior. Nel 2024 ha…",
+          "titolo": "Ciclismo, annunciate le licenze UCI per il 2027: le squadre World Tour e Professional, c’è un’esclusione!",
+          "riassunto": "L’Unione Ciclistica Internazionale ha comunicato le licenze World Tour e Professional per il 2027. La grande notizia è l’assenza del Team PicNic PostNL: la formazione olandese non figura al massima livello del panorama mondiale e neanche…",
           "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/focus-tiro-monna-la-mente-dietro-il-bronzo-olimpico/",
+          "link": "https://www.oasport.it/2026/12/ciclismo-annunciate-le-licenze-uci-per-il-2027-le-squadre-world-tour-e-professional-ce-unesclusione/",
           "record": false,
-          "podio_ita": true
+          "podio_ita": false
         }
       ]
     }
@@ -363,18 +363,6 @@
       "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: tre azzurre in top10, Goggia a 0.13 dal podio. Bentornata Teresa Runggaldier!",
       "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 20.37 Appuntamento a domani alle 19.00 per la seconda discesa a Beaver Creek, con la Diretta testuale che sarà a cura di Enrico Spada. Un saluto sportivo. 20.35 Italia anche oggi senza podio…",
       "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-debutto-stagionale-per-goggia-e-pirovano-nella-velocita/",
-      "record": false,
-      "podio_ita": true,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-11",
-      "ora": "20:25",
-      "disciplina": "Tiro, Canottaggio & Vela",
-      "fonte": "OA",
-      "titolo": "FOCUS – TIRO | Monna: la mente dietro il bronzo olimpico",
-      "riassunto": "Dal poligono di Carovigno al podio olimpico di Parigi 2024: la storia di Paolo Monna, uno dei protagonisti del tiro a segno italiano. Ha iniziato a sparare a otto anni, conquistando i primi risultati internazionali da junior. Nel 2024 ha…",
-      "link": "https://www.oasport.it/2026/12/focus-tiro-monna-la-mente-dietro-il-bronzo-olimpico/",
       "record": false,
       "podio_ita": true,
       "italiani": true
@@ -582,6 +570,18 @@
       "record": false,
       "podio_ita": true,
       "italiani": true
+    },
+    {
+      "data": "2026-12-11",
+      "ora": "23:11",
+      "disciplina": "Ciclismo",
+      "fonte": "OA",
+      "titolo": "Ciclismo, annunciate le licenze UCI per il 2027: le squadre World Tour e Professional, c’è un’esclusione!",
+      "riassunto": "L’Unione Ciclistica Internazionale ha comunicato le licenze World Tour e Professional per il 2027. La grande notizia è l’assenza del Team PicNic PostNL: la formazione olandese non figura al massima livello del panorama mondiale e neanche…",
+      "link": "https://www.oasport.it/2026/12/ciclismo-annunciate-le-licenze-uci-per-il-2027-le-squadre-world-tour-e-professional-ce-unesclusione/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": false
     },
     {
       "data": "2026-12-11",

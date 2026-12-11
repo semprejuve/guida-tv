@@ -4533,17 +4533,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "06:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Gwangju FC - Seoul E-Land FC",
-    "paese": "Corea del Sud",
-    "canale": "KBS2",
-    "link": "https://onair.kbs.co.kr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "06:15",
     "sport": "Pattinaggio",
     "competizione": "Mondiali",
@@ -4956,7 +4945,7 @@
     "competizione": "Serie A",
     "evento": "Cagliari - Venezia",
     "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
+    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -5417,17 +5406,6 @@
     "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Liverpool - Leeds United",
-    "paese": "El Salvador",
-    "canale": "Canal 4 SV",
-    "link": "https://www.tcsgo.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 15ª Giornata",
-    "evento": "Liverpool - Leeds United",
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
@@ -5575,17 +5553,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 15ª Giornata",
-    "evento": "Liverpool - Leeds United",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -6133,7 +6100,7 @@
     "competizione": "Ligue 1",
     "evento": "PSG - Paris FC",
     "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
+    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -9518,17 +9485,6 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Inter - Torino",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Arsenal - Bournemouth",
     "paese": "Spagna",
@@ -9643,6 +9599,17 @@
     "evento": "Magonza - Friburgo",
     "paese": "Serbia",
     "canale": "Arena Premium 4 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Magonza - Friburgo",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -10453,6 +10420,17 @@
     "data": "2026-12-13",
     "ora": "17:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Coventry City - Aston Villa",
     "paese": "Spagna",
@@ -10655,6 +10633,17 @@
     "evento": "Parma - Fiorentina",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
+    "paese": "Serbia",
+    "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -11163,6 +11152,17 @@
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Sudafrica",
+    "canale": "SABC 3",
+    "link": "https://www.sabcplus.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -12633,6 +12633,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Monza",
+    "paese": "Romania",
+    "canale": "Digi Sport 2",
+    "link": "https://www.digisport.ro/live/digisport-2",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -12677,6 +12688,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Monza",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
@@ -12691,6 +12713,28 @@
     "paese": "Albania",
     "canale": "Art Sport 1",
     "link": "https://artmotion.net/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Albania",
+    "canale": "SuperSport 2",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Hull City - Tottenham",
+    "paese": "Albania",
+    "canale": "SuperSport 3",
+    "link": "https://www.digitalb.al/",
     "tipo": "pay"
   },
   {
@@ -12864,8 +12908,41 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Espanyol - Celta Vigo",
+    "paese": "Romania",
+    "canale": "Digi Sport 3",
+    "link": "https://www.digisport.ro/live/digisport-3",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Hull City - Tottenham",
+    "paese": "Serbia",
+    "canale": "Arena Premium 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -12915,6 +12992,17 @@
   },
   {
     "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
     "ora": "21:15",
     "sport": "Calcio",
     "competizione": "Liga Portugal • 14ª Giornata",
@@ -12952,8 +13040,30 @@
     "sport": "Calcio",
     "competizione": "Liga Portugal • 14ª Giornata",
     "evento": "Benfica - Braga",
+    "paese": "Romania",
+    "canale": "Digi Sport 4",
+    "link": "https://www.digisport.ro/live/digisport-4",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal • 14ª Giornata",
+    "evento": "Benfica - Braga",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal • 14ª Giornata",
+    "evento": "Benfica - Braga",
+    "paese": "Serbia",
+    "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -13293,6 +13403,17 @@
     "sport": "Calcio",
     "competizione": "Coppa Italia • Ottavi di finale",
     "evento": "Bologna - Palermo",
+    "paese": "Serbia",
+    "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia • Ottavi di finale",
+    "evento": "Bologna - Palermo",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -13577,8 +13698,8 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Coppa d'Olanda",
-    "evento": "PSV - Vitesse",
+    "competizione": "Coppa Italia • Ottavi di finale",
+    "evento": "Napoli - Fiorentina",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -13797,8 +13918,8 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Coppa d'Olanda",
-    "evento": "PSV - Vitesse",
+    "competizione": "Coppa Italia • Ottavi di finale",
+    "evento": "Napoli - Fiorentina",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -14000,6 +14121,17 @@
     "paese": "Belgio",
     "canale": "RTL TVI",
     "link": "https://www.rtlplay.be/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Gent - SK Brann",
+    "paese": "Belgio",
+    "canale": "Tipik",
+    "link": "https://auvio.rtbf.be/",
     "tipo": "free"
   },
   {
