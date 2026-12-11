@@ -3481,6 +3481,17 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Amburgo - Schalke 04",
+    "paese": "Costa Rica",
+    "canale": "Tubi Centroamérica",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
     "paese": "El Salvador",
     "canale": "Tubi Centroamérica",
     "link": "https://tubitv.com/live",
@@ -3507,6 +3518,17 @@
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
+    "paese": "Guatemala",
+    "canale": "Tubi Centroamérica",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -3595,6 +3617,17 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Amburgo - Schalke 04",
+    "paese": "Panama",
+    "canale": "Tubi Centroamérica",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-11",
@@ -11148,6 +11181,17 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 13ª Giornata",
     "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Sudafrica",
+    "canale": "SABC 3",
+    "link": "https://www.sabcplus.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Werder Brema - Bayer Leverkusen",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -12611,6 +12655,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Monza",
+    "paese": "Romania",
+    "canale": "Digi Sport 2",
+    "link": "https://www.digisport.ro/live/digisport-2",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -12646,6 +12701,17 @@
     "evento": "Juventus - Monza",
     "paese": "Turchia",
     "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
@@ -12842,6 +12908,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Espanyol - Celta Vigo",
+    "paese": "Romania",
+    "canale": "Digi Sport 3",
+    "link": "https://www.digisport.ro/live/digisport-3",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -12893,6 +12970,17 @@
   },
   {
     "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
     "ora": "21:15",
     "sport": "Calcio",
     "competizione": "Liga Portugal • 14ª Giornata",
@@ -12922,6 +13010,17 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 2 PL",
     "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal • 14ª Giornata",
+    "evento": "Benfica - Braga",
+    "paese": "Romania",
+    "canale": "Digi Sport 4",
+    "link": "https://www.digisport.ro/live/digisport-4",
     "tipo": "pay"
   },
   {
@@ -13087,17 +13186,6 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Valencia - Dubai Basket",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
     "tipo": "free"
   },
   {
@@ -13555,8 +13643,8 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Coppa d'Olanda",
-    "evento": "PSV - Vitesse",
+    "competizione": "Coppa Italia • Ottavi di finale",
+    "evento": "Napoli - Fiorentina",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -14693,17 +14781,6 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Bayern Monaco - Werder Brema",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
     "tipo": "free"
   },
   {
