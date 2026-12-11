@@ -26728,5 +26728,75 @@
       "uniaodeleiria"
     ],
     "comp": "Coppa di Portogallo"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "hurricanes",
+      "mammoth"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladesh",
+      "newzealand"
+    ],
+    "comp": "Bangladesh Women tour of New Zealand 2026/27"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "auckland",
+      "otago"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "canterbury",
+      "centraldistricts"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "northerndistricts",
+      "wellington"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "11:55",
+    "sport": "Sci Alpino",
+    "pair": [
+      "slalomgiganteuomini",
+      "valgardena"
+    ],
+    "comp": "Coppa del Mondo • Val Gardena"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:30",
+    "sport": "Snooker & Darts",
+    "pair": [
+      "day8session",
+      "worlddartschampionship"
+    ],
+    "comp": "PDC World Darts Championship"
   }
 ]
