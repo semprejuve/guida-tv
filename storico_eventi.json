@@ -30320,16 +30320,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "minnesotatimberwolves",
-      "philadelphia76ers"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-19",
     "ora": "14:00",
     "sport": "Calcio",
@@ -30341,13 +30331,43 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
+    "ora": "14:30",
+    "sport": "Rugby",
     "pair": [
-      "bb",
-      "erzurum"
+      "lyon",
+      "toulon"
     ],
-    "comp": "Campionato Turco"
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "pair": [
+      "domenica13dicembre",
+      "ore"
+    ],
+    "comp": "Serie A Élite"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "pair": [
+      "reggioemilia",
+      "stadiomirabello"
+    ],
+    "comp": "Serie A Élite"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "pair": [
+      "petrarca",
+      "valorugby"
+    ],
+    "comp": "Serie A Élite"
   },
   {
     "data": "2026-12-12",
