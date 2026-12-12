@@ -2080,17 +2080,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "13:00",
-    "sport": "Pattinaggio",
-    "competizione": "Pattinaggio • Finale",
-    "evento": "Pattinaggio artistico: Finále GP Čína",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "13:30",
     "sport": "Snooker & Darts",
     "competizione": "PDC World Darts Championship",
@@ -2148,8 +2137,8 @@
     "data": "2026-12-12",
     "ora": "14:00",
     "sport": "Pattinaggio",
-    "competizione": "Pattinaggio",
-    "evento": "ISU Figure Skating Grand Prix Final: Exhibition Gala Today Today",
+    "competizione": "Grand Prix",
+    "evento": "Pattinaggio Artistico • Gala",
     "paese": "Canada",
     "canale": "CBC Sports (Stream)",
     "link": "https://www.cbc.ca/sports/streaming-schedule",
@@ -2230,6 +2219,17 @@
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:00",
+    "sport": "Pattinaggio",
+    "competizione": "Grand Prix • Chongqing (Cina)",
+    "evento": "Pattinaggio - Chongqing (Cina)",
+    "paese": "Romania",
+    "canale": "Digi Sport 2",
+    "link": "https://www.digisport.ro/live/digisport-2",
     "tipo": "pay"
   },
   {
@@ -2344,17 +2344,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "14:15",
-    "sport": "Pattinaggio",
-    "competizione": "Mondiali",
-    "evento": "DAY 2 - Stavanger Today Today",
-    "paese": "Canada",
-    "canale": "CBC Sports (Stream)",
-    "link": "https://www.cbc.ca/sports/streaming-schedule",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "14:30",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -2428,6 +2417,17 @@
     "paese": "Polonia",
     "canale": "Eleven Sports 3 PL",
     "link": "https://www.elevensports.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Pattinaggio",
+    "competizione": "Grand Prix • Chongqing (Cina)",
+    "evento": "Pattinaggio - Chongqing (Cina)",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
     "tipo": "pay"
   },
   {
@@ -2975,17 +2975,6 @@
     "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Liverpool - Leeds United",
-    "paese": "El Salvador",
-    "canale": "Canal 4 SV",
-    "link": "https://www.tcsgo.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 15ª Giornata",
-    "evento": "Liverpool - Leeds United",
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
@@ -3133,17 +3122,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 15ª Giornata",
-    "evento": "Liverpool - Leeds United",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -4133,17 +4111,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
   },
   {
@@ -6151,17 +6118,6 @@
   {
     "data": "2026-12-13",
     "ora": "04:00",
-    "sport": "Pattinaggio",
-    "competizione": "Pattinaggio",
-    "evento": "CBC Sports Primetime: ISU Figure Skating Grand Prix Final Today Today",
-    "paese": "Canada",
-    "canale": "CBC Sports (Stream)",
-    "link": "https://www.cbc.ca/sports/streaming-schedule",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "04:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Seattle Kraken - Nashville Predators",
@@ -6213,17 +6169,6 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "06:15",
-    "sport": "Pattinaggio",
-    "competizione": "Mondiali",
-    "evento": "Day 3 | World Cup Session | ISU Speed Skating World Cup | Stavanger 2026",
-    "paese": "YouTube",
-    "canale": "Skating ISU (YouTube)",
-    "link": "https://www.youtube.com/watch?v=K_MMRiYlXQ0",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -6818,17 +6763,6 @@
     "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "14:45",
-    "sport": "Pattinaggio",
-    "competizione": "Mondiali",
-    "evento": "DAY 3 - Stavanger Sun Dec 13 Sun",
-    "paese": "Canada",
-    "canale": "CBC Sports (Stream)",
-    "link": "https://www.cbc.ca/sports/streaming-schedule",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -7646,149 +7580,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Albania",
-    "canale": "SuperSport 6",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Italia",
-    "canale": "Como TV",
-    "link": "https://tv.comofootball.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Polonia",
-    "canale": "Polsat Sport 2",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Polonia",
-    "canale": "Polsat Sport Premium 5",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Romania",
-    "canale": "Digi Sport 3",
-    "link": "https://www.digisport.ro/live/digisport-3",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Hibernian - Rangers",
-    "paese": "USA",
-    "canale": "CBS Sports Golazo",
-    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "16:05",
     "sport": "Rugby",
     "competizione": "Champions Cup",
@@ -7892,17 +7683,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo A Coruña - Athletic Bilbao",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo A Coruña - Athletic Bilbao",
     "paese": "Polonia",
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
@@ -7973,17 +7753,6 @@
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo A Coruña - Athletic Bilbao",
-    "paese": "Sudafrica",
-    "canale": "SportyTV",
-    "link": "https://www.openview.co.za/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -9249,6 +9018,17 @@
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Sudafrica",
+    "canale": "SABC 3",
+    "link": "https://www.sabcplus.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11793,10 +11573,10 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "17:55",
+    "ora": "18:00",
     "sport": "Basket & NBA",
     "competizione": "Eurolega",
-    "evento": "Zalgiris - Maccabi",
+    "evento": "Maccabi Tel Aviv - Zalgiris",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
@@ -11833,6 +11613,28 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Valencia - Dubai Basket",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Valencia - Dubai Basket",
+    "paese": "USA",
+    "canale": "Yahoo Sports Network",
+    "link": "https://www.yahoosports.tv/",
     "tipo": "free"
   },
   {
@@ -11900,6 +11702,17 @@
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Lega Inglese • Quarti di finale",
+    "evento": "Manchester City - Bradford City",
+    "paese": "Grecia",
+    "canale": "Action 24",
+    "link": "https://www.action24.gr/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-15",
@@ -12190,9 +12003,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -12201,9 +12014,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -14038,9 +13851,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -14049,9 +13862,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
