@@ -30921,23 +30921,53 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "18:30",
+    "ora": "18:45",
     "sport": "Calcio",
     "pair": [
-      "osasuna",
-      "villarreal"
+      "fortunasittard",
+      "spartarotterdam"
     ],
-    "comp": "LaLiga"
+    "comp": "Eredivisie"
   },
   {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-13",
+    "ora": "10:30",
+    "sport": "Tennis",
     "pair": [
-      "minnesotatimberwolves",
-      "philadelphia76ers"
+      "anetakucmova",
+      "minliu"
     ],
-    "comp": "NHL"
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Tennis",
+    "pair": [
+      "livboulard",
+      "minahodzic"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "13:30",
+    "sport": "Tennis",
+    "pair": [
+      "anetalaboutkova",
+      "ekaterinakazionova"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Tennis",
+    "pair": [
+      "dianamartynov",
+      "tinanadinesmith"
+    ],
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-19",
@@ -30951,43 +30981,33 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "auxerre",
-      "cosnoise"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "bournemouth",
-      "coventrycity"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "fulham",
-      "leeds"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-19",
     "ora": "18:30",
     "sport": "Calcio",
     "pair": [
-      "liverpool",
-      "tottenham"
+      "osasuna",
+      "villarreal"
     ],
-    "comp": "Premier League"
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "cerclebruggeksv",
+      "zultewaregem"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "lehavre",
+      "racing92"
+    ],
+    "comp": "Coppa di Francia"
   },
   {
     "data": "2026-12-19",
@@ -31014,30 +31034,470 @@
     "ora": "16:00",
     "sport": "Calcio",
     "pair": [
-      "dundeeutd",
-      "kilmarnock"
+      "bournemouth",
+      "coventrycity"
     ],
-    "comp": "Scottish Premiership"
+    "comp": "Premier League"
   },
   {
     "data": "2026-12-19",
-    "ora": "18:15",
+    "ora": "16:00",
     "sport": "Calcio",
     "pair": [
-      "cerclebruggeksv",
-      "zultewaregem"
+      "fulham",
+      "leeds"
     ],
-    "comp": "Campionato Belga"
+    "comp": "Premier League"
   },
   {
-    "data": "2026-12-13",
-    "ora": "02:30",
-    "sport": "Cricket",
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
     "pair": [
-      "cambodia",
-      "indonesia"
+      "hull",
+      "mancity"
     ],
-    "comp": "Cambodia tour of Indonesia 2026/27"
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "liverpool",
+      "tottenham"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "iceland",
+      "slovenia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "montenegro"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "iceland",
+      "montenegro"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "slovenia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "slovenia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "north",
+      "switzerland"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "norway",
+      "romania"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "north",
+      "romania"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "norway",
+      "switzerland"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "macedoniadelnord",
+      "norway"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "pair": [
+      "greece",
+      "turkey"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "spain"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "pair": [
+      "greece",
+      "spain"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "turkey"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "16:30",
+    "sport": "Pallamano",
+    "pair": [
+      "spain",
+      "turkey"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "austria",
+      "croazia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "czech",
+      "netherlands"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "repceca"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "austria",
+      "netherlands"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "austria",
+      "czech"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "poland"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "faroe",
+      "ukraine"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "poland",
+      "ukraine"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "faroe",
+      "france"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "faroe",
+      "poland"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "ukraine"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "germany",
+      "sweden"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "serbia",
+      "slovakia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "slovakia",
+      "sweden"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "germany",
+      "serbia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "germany",
+      "slovakia"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "spain"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "romania"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "norway"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "romania",
+      "spain"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "montenegro"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "norway"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "germany"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "france"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "germany",
+      "netherlands"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "poland",
+      "sweden"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "napolibasket",
+      "previewroma"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "napolibasket",
+      "roma"
+    ],
+    "comp": "Serie A"
   },
   {
     "data": "2026-12-18",
@@ -31101,6 +31561,46 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "conversano",
+      "leno"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "casalgrandepadana",
+      "trapani"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "ferrara",
+      "padova"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "cassano",
+      "teramo"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Basket & NBA",
     "pair": [
@@ -31111,33 +31611,13 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "anadoluefes",
-      "galatasaray"
-    ],
-    "comp": "Basket & NBA"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
+    "ora": "19:00",
     "sport": "Calcio",
     "pair": [
-      "aellemesou",
-      "anorthosi"
+      "brixen",
+      "salerno"
     ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "apollonlemesou",
-      "arislemesou"
-    ],
-    "comp": "Calcio"
+    "comp": "Serie A1 Femminile"
   },
   {
     "data": "2026-12-13",
@@ -31160,16 +31640,6 @@
     "comp": "Grand Prix (Finali) • Chongqing (Cina)"
   },
   {
-    "data": "2026-12-14",
-    "ora": "16:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "mourthia",
-      "peristeri"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
     "data": "2026-12-15",
     "ora": "09:00",
     "sport": "Cricket",
@@ -31178,36 +31648,6 @@
       "sydneysixers"
     ],
     "comp": "Big Bash League"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "14:50",
-    "sport": "Pallamano",
-    "pair": [
-      "romania",
-      "spain"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "pair": [
-      "denmark",
-      "montenegro"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "pair": [
-      "hungary",
-      "norway"
-    ],
-    "comp": "Pallamano"
   },
   {
     "data": "2026-12-16",
