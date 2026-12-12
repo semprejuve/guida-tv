@@ -3096,6 +3096,17 @@
     "sport": "Calcio",
     "competizione": "Premier League • Finale",
     "evento": "Liverpool - Leeds United",
+    "paese": "Costa Rica",
+    "canale": "Teletica 7",
+    "link": "https://www.teletica.com/en-vivo",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • Finale",
+    "evento": "Liverpool - Leeds United",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -3440,6 +3451,17 @@
     "paese": "Sudafrica",
     "canale": "SABC 3",
     "link": "https://www.sabcplus.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Wolverhampton - Millwall",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
     "tipo": "free"
   },
   {
@@ -4200,6 +4222,17 @@
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Sassuolo",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -5767,6 +5800,28 @@
     "data": "2026-12-12",
     "ora": "20:45",
     "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Como - Bologna",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Ligue 1",
+    "evento": "Angers - Strasburgo",
+    "paese": "USA",
+    "canale": "Tubi USA",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:45",
+    "sport": "Calcio",
     "competizione": "Ligue 1",
     "evento": "Angers - Strasburgo",
     "paese": "USA",
@@ -6312,6 +6367,17 @@
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Argentino • Finale",
+    "evento": "Rosario Central - River Plate",
+    "paese": "USA",
+    "canale": "ViX Gratis",
+    "link": "https://vix.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -8255,6 +8321,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo A Coruña - Athletic Bilbao",
+    "paese": "Sudafrica",
+    "canale": "SportyTV",
+    "link": "https://www.openview.co.za/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo A Coruña - Athletic Bilbao",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -8358,6 +8435,17 @@
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Viking - Hamarkameratene",
+    "paese": "Norvegia",
+    "canale": "TV 2 Direkte",
+    "link": "https://play.tv2.no/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -8988,6 +9076,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "18:15",
     "sport": "Basket & NBA",
     "competizione": "Serie A",
@@ -9491,6 +9590,17 @@
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 13ª Giornata",
+    "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Sudafrica",
+    "canale": "SABC 3",
+    "link": "https://www.sabcplus.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -11045,6 +11155,17 @@
   },
   {
     "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Genoa",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
     "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -11361,6 +11482,17 @@
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -12057,28 +12189,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurocup",
-    "evento": "Napoli Basket - Slask Wroclaw",
-    "paese": "Polonia",
-    "canale": "Polsat Sport 3",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurocup",
-    "evento": "Napoli Basket - Slask Wroclaw",
-    "paese": "Polonia",
-    "canale": "Polsat Sport Premium 6",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "20:30",
     "sport": "Basket & NBA",
     "competizione": "Eurolega",
@@ -12465,9 +12575,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -12476,9 +12586,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -12851,6 +12961,17 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Coppa di Lega Inglese • Quarti di finale",
+    "evento": "Liverpool - Bournemouth",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Coppa Italia • Ottavi di finale",
     "evento": "Napoli - Fiorentina",
     "paese": "USA",
@@ -12879,6 +13000,17 @@
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Sporting Lisbona - Atlético CP",
+    "paese": "USA",
+    "canale": "Tubi USA",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-16",
@@ -13000,6 +13132,39 @@
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Kauno Zalgiris - Friburgo",
+    "paese": "Belgio",
+    "canale": "RTL TVI",
+    "link": "https://www.rtlplay.be/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Gent - SK Brann",
+    "paese": "Belgio",
+    "canale": "Tipik",
+    "link": "https://auvio.rtbf.be/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "FC Lugano - Sint-Truiden",
+    "paese": "Belgio",
+    "canale": "VRT Canvas",
+    "link": "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-17",
@@ -13789,6 +13954,17 @@
     "competizione": "Coppa di Francia",
     "evento": "Nizza - Tolosa",
     "paese": "USA",
+    "canale": "Tubi USA",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Francia",
+    "evento": "Nizza - Tolosa",
+    "paese": "USA",
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
     "tipo": "free"
@@ -14163,6 +14339,17 @@
     "competizione": "Coppa di Francia",
     "evento": "Stade Bordelais - Lorient",
     "paese": "USA",
+    "canale": "Tubi USA",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Francia",
+    "evento": "Stade Bordelais - Lorient",
+    "paese": "USA",
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
     "tipo": "free"
@@ -14236,9 +14423,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -14247,9 +14434,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",

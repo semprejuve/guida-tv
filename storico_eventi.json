@@ -29598,5 +29598,75 @@
       "philadelphiaflyers"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "anaheim",
+      "seattle"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "losangeles",
+      "utahjazz"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newjerseydevils",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "sanjose",
+      "seattle"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "flyers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "ducks",
+      "wild"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-02",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "",
+      "dundeeutd"
+    ],
+    "comp": "Scottish Premiership"
   }
 ]
