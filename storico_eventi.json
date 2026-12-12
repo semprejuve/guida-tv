@@ -30921,341 +30921,21 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "18:30",
+    "ora": "18:45",
     "sport": "Calcio",
     "pair": [
-      "osasuna",
-      "villarreal"
+      "fortunasittard",
+      "spartarotterdam"
     ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-06",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "minnesotatimberwolves",
-      "philadelphia76ers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "bostonceltics",
-      "newjersey"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "auxerre",
-      "cosnoise"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "bournemouth",
-      "coventrycity"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "fulham",
-      "leeds"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "liverpool",
-      "tottenham"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "dortmund",
-      "leipzig"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "iowa",
-      "tennessee"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "dundeeutd",
-      "kilmarnock"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "pair": [
-      "cerclebruggeksv",
-      "zultewaregem"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "02:30",
-    "sport": "Cricket",
-    "pair": [
-      "cambodia",
-      "indonesia"
-    ],
-    "comp": "Cambodia tour of Indonesia 2026/27"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "pair": [
-      "perthglory",
-      "sydney"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "05:00",
-    "sport": "Calcio",
-    "pair": [
-      "auckland",
-      "wellingtonphoenix"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "07:00",
-    "sport": "Calcio",
-    "pair": [
-      "brisbaneroar",
-      "westernsydneywanderers"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "pair": [
-      "melbournecity",
-      "melbournevictory"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "anadoluefes",
-      "turktelekom"
-    ],
-    "comp": "Basket & NBA"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "10:59",
-    "sport": "Cricket",
-    "pair": [
-      "melbournerenegades",
-      "perth"
-    ],
-    "comp": "Big Bash League"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "anadoluefes",
-      "galatasarai"
-    ],
-    "comp": "Basket & NBA"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "anadoluefes",
-      "galatasaray"
-    ],
-    "comp": "Basket & NBA"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "aellemesou",
-      "anorthosi"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "apollonlemesou",
-      "arislemesou"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Pattinaggio",
-    "pair": [
-      "chongqing",
-      "danzaritmica"
-    ],
-    "comp": "Grand Prix (Finali) • Chongqing (Cina)"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:45",
-    "sport": "Pattinaggio",
-    "pair": [
-      "chongqing",
-      "danzalibera"
-    ],
-    "comp": "Grand Prix (Finali) • Chongqing (Cina)"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "16:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "mourthia",
-      "peristeri"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "pair": [
-      "brisbane",
-      "sydneysixers"
-    ],
-    "comp": "Big Bash League"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "14:50",
-    "sport": "Pallamano",
-    "pair": [
-      "romania",
-      "spain"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "pair": [
-      "denmark",
-      "montenegro"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "pair": [
-      "hungary",
-      "norway"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "pair": [
-      "adelaide",
-      "sydneythunder"
-    ],
-    "comp": "Big Bash League"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "brest",
-      "chateaubriant"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "lehavre",
-      "racing92"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "stpaulenjarez",
-      "troyes"
-    ],
-    "comp": "Coppa di Francia"
+    "comp": "Eredivisie"
   },
   {
     "data": "2026-12-13",
     "ora": "10:30",
     "sport": "Tennis",
     "pair": [
-      "kucmova",
-      "liu"
+      "anetakucmova",
+      "minliu"
     ],
     "comp": "Open BLS de Limoges"
   },
@@ -31284,28 +30964,18 @@
     "ora": "15:00",
     "sport": "Tennis",
     "pair": [
-      "martynov",
-      "smith"
+      "dianamartynov",
+      "tinanadinesmith"
     ],
     "comp": "Open BLS de Limoges"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "pair": [
-      "fortunasittard",
-      "spartarotterdam"
-    ],
-    "comp": "Eredivisie"
   },
   {
     "data": "2026-12-19",
     "ora": "18:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "bostonbruins",
-      "newjerseydevils"
+      "bostonceltics",
+      "newjersey"
     ],
     "comp": "NHL"
   },
@@ -31314,8 +30984,88 @@
     "ora": "18:30",
     "sport": "Calcio",
     "pair": [
+      "osasuna",
+      "villarreal"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "cerclebruggeksv",
+      "zultewaregem"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "lehavre",
+      "racing92"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "dortmund",
+      "leipzig"
+    ],
+    "comp": "Bundesliga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "iowa",
+      "tennessee"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "coventrycity"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "fulham",
+      "leeds"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "hull",
+      "mancity"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
       "liverpool",
-      "sanantoniospurs"
+      "tottenham"
     ],
     "comp": "Premier League"
   },
@@ -31661,6 +31411,36 @@
   },
   {
     "data": "2026-12-15",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "romania",
+      "spain"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "montenegro"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "norway"
+    ],
+    "comp": "Europei Femminili"
+  },
+  {
+    "data": "2026-12-15",
     "ora": "20:30",
     "sport": "Pallamano",
     "pair": [
@@ -31720,14 +31500,64 @@
     "comp": "Serie A"
   },
   {
-    "data": "2026-12-12",
-    "ora": "14:00",
-    "sport": "Pattinaggio",
+    "data": "2026-12-18",
+    "ora": "09:40",
+    "sport": "Calcio",
     "pair": [
-      "chongqing",
-      "gala"
+      "perthglory",
+      "sydney"
     ],
-    "comp": "Grand Prix (Finali) • Chongqing (Cina)"
+    "comp": ""
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "05:00",
+    "sport": "Calcio",
+    "pair": [
+      "auckland",
+      "wellingtonphoenix"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "brisbaneroar",
+      "westernsydneywanderers"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "09:40",
+    "sport": "Calcio",
+    "pair": [
+      "melbournecity",
+      "melbournevictory"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "anadoluefes",
+      "turktelekom"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:59",
+    "sport": "Cricket",
+    "pair": [
+      "melbournerenegades",
+      "perth"
+    ],
+    "comp": "Big Bash League"
   },
   {
     "data": "2026-12-12",
@@ -31771,6 +31601,16 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "anadoluefes",
+      "galatasarai"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "19:00",
     "sport": "Calcio",
     "pair": [
@@ -31781,23 +31621,43 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "10:30",
-    "sport": "Tennis",
+    "ora": "21:00",
+    "sport": "Pattinaggio",
     "pair": [
-      "anetakucmova",
-      "minliu"
+      "chongqing",
+      "danzaritmica"
     ],
-    "comp": "Open BLS de Limoges"
+    "comp": "Grand Prix (Finali) • Chongqing (Cina)"
   },
   {
     "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Tennis",
+    "ora": "21:45",
+    "sport": "Pattinaggio",
     "pair": [
-      "dianamartynov",
-      "tinanadinesmith"
+      "chongqing",
+      "danzalibera"
     ],
-    "comp": "Open BLS de Limoges"
+    "comp": "Grand Prix (Finali) • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "brisbane",
+      "sydneysixers"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "adelaide",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
   },
   {
     "data": "2026-12-19",
@@ -31811,13 +31671,13 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
+    "ora": "18:30",
+    "sport": "Calcio",
     "pair": [
-      "calgary",
-      "florida"
+      "liverpool",
+      "sanantoniospurs"
     ],
-    "comp": "NHL"
+    "comp": "Premier League"
   },
   {
     "data": "2026-12-05",
@@ -31825,7 +31685,7 @@
     "sport": "Calcio",
     "pair": [
       "perthglory",
-      "westernsydneywanderers"
+      "westernsydney"
     ],
     "comp": "A-League Men"
   },
@@ -31834,8 +31694,8 @@
     "ora": "03:00",
     "sport": "Calcio",
     "pair": [
-      "adelaideunited",
-      "wellingtonphoenix"
+      "adelaideutd",
+      "wellington"
     ],
     "comp": "A-League Men"
   },
@@ -31851,6 +31711,16 @@
   },
   {
     "data": "2026-12-11",
+    "ora": "09:40",
+    "sport": "Calcio",
+    "pair": [
+      "adelaideutd",
+      "macarthur"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-11",
     "ora": "11:45",
     "sport": "Calcio",
     "pair": [
@@ -31860,32 +31730,22 @@
     "comp": "A-League Men"
   },
   {
-    "data": "2026-12-12",
-    "ora": "07:00",
+    "data": "2026-12-15",
+    "ora": "09:30",
     "sport": "Calcio",
     "pair": [
-      "brisbane",
-      "ccmariners"
+      "adelaideutd",
+      "brisbane"
     ],
     "comp": "A-League Men"
   },
   {
-    "data": "2026-12-12",
-    "ora": "09:40",
+    "data": "2026-12-19",
+    "ora": "05:00",
     "sport": "Calcio",
     "pair": [
-      "melbournev",
-      "newcastlejets"
-    ],
-    "comp": "A-League Men"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "09:00",
-    "sport": "Calcio",
-    "pair": [
-      "wellington",
-      "westernsydney"
+      "auckland",
+      "wellington"
     ],
     "comp": "A-League Men"
   },
@@ -31898,6 +31758,56 @@
       "melbournev"
     ],
     "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "10:30",
+    "sport": "Tennis",
+    "pair": [
+      "kucmova",
+      "liu"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "flames",
+      "panthers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "stpaulenjarez",
+      "troyes"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "auxerre",
+      "cosnoise"
+    ],
+    "comp": "Coppa di Francia"
   },
   {
     "data": "2026-12-13",
@@ -31928,5 +31838,115 @@
       "floridapanthers"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "13:30",
+    "sport": "Tennis",
+    "pair": [
+      "kazionova",
+      "laboutkova"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Tennis",
+    "pair": [
+      "martynov",
+      "smith"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeutd",
+      "kilmarnock"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonbruins",
+      "newjerseydevils"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "fortuna",
+      "sparta"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "brest",
+      "chateaubriant"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "09:40",
+    "sport": "Calcio",
+    "pair": [
+      "perthglory",
+      "westernsydneywanderers"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "melbournev",
+      "sydney"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "brisbane",
+      "ccmariners"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "brisbane",
+      "westernsydney"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "02:30",
+    "sport": "Cricket",
+    "pair": [
+      "cambodia",
+      "indonesia"
+    ],
+    "comp": "Cambodia tour of Indonesia 2026/27"
   }
 ]
