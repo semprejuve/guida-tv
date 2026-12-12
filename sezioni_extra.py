@@ -1,879 +1,1096 @@
-import concurrent.futures
-import html as html_lib
-import json
 import os
 import re
+import json
+import time
+import email.utils
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
-from urllib.parse import quote_plus, unquote
+from datetime import datetime, timedelta
+from urllib.parse import quote_plus
+from zoneinfo import ZoneInfo
+
 from bs4 import BeautifulSoup
-from dati_tv import HEADERS, NOW, PAESI_TV, ROME_TZ, YT_HEADERS, http_get
+from dati_tv import PAESI_TV, http_get, carica_stato_canali
 
-CACHE_TRANSL_FILE = "cache_traduzioni.json"
+TZ_ROMA = ZoneInfo("Europe/Rome")
+NOW = datetime.now(TZ_ROMA)
+TODAY_STR = NOW.strftime("%Y-%m-%d")
+
+# Data di partenza pulita per lo storico Sport Olimpici (evita vecchi record sporchi)
+OLIMPICI_START_DATE = "2026-12-12"
+
+OUTPUT_DIRITTI = "diritti_tv.json"
+OUTPUT_OLIMPICI = "sport_olimpici.json"
 OLIMPICI_STORICO_FILE = "olimpici_storico.json"
+CACHE_TRANSL_FILE = "cache_traduzioni.json"
 
-WIKI_HEADERS = {
-    "User-Agent": "GuidaTVSportivaBot/1.0 (https://github.com/; python-requests)",
-    "Accept-Language": "en-US,en;q=0.9",
+MONTHS_EN_IT = {
+    "january": 1, "jan": 1, "february": 2, "feb": 2, "march": 3, "mar": 3,
+    "april": 4, "apr": 4, "may": 5, "june": 6, "jun": 6, "july": 7, "jul": 7,
+    "august": 8, "aug": 8, "september": 9, "sep": 9, "sept": 9,
+    "october": 10, "oct": 10, "november": 11, "nov": 11, "december": 12, "dec": 12,
+    "gennaio": 1, "gen": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5,
+    "giugno": 6, "luglio": 7, "agosto": 8, "settembre": 9, "set": 9,
+    "ottobre": 10, "ott": 10, "novembre": 11, "dicembre": 12, "dic": 12,
 }
 
-
-def _clean_text(s, max_len=240):
-    txt = re.sub(r"\s+", " ", BeautifulSoup(html_lib.unescape(s or ""), "html.parser").get_text(" ")).strip()
-    if len(txt) > max_len:
-        txt = txt[: max_len - 1].rsplit(" ", 1)[0].rstrip(" .,-;:") + "…"
-    return txt
-
-
-def _parse_pub_dt(raw):
-    if not raw:
-        return None
-    try:
-        dt = parsedate_to_datetime(raw.strip())
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(ROME_TZ)
-    except Exception:
-        try:
-            dt = datetime.fromisoformat(raw.strip().replace("Z", "+00:00"))
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=timezone.utc)
-            return dt.astimezone(ROME_TZ)
-        except Exception:
-            return None
-
-
-def _fetch_rss_items(url, limit=25, timeout=14):
-    items = []
-    try:
-        r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=timeout, impersonate=True)
-        if r.status_code != 200 or ("<item" not in r.text and "<entry" not in r.text):
-            return items
-        root = ET.fromstring(r.content)
-        ns = {"c": "http://purl.org/rss/1.0/modules/content/", "atom": "http://www.w3.org/2005/Atom"}
-        rss_items = root.findall("./channel/item")
-        if rss_items:
-            for it in rss_items[:limit]:
-                tit = html_lib.unescape((it.findtext("title") or "").strip())
-                lnk = (it.findtext("link") or "").strip()
-                pub = (it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or "").strip()
-                desc = it.findtext("description") or it.findtext("c:encoded", namespaces=ns) or ""
-                cats = " ".join((c.text or "") for c in it.findall("category"))
-                dt_parsed = _parse_pub_dt(pub)
-                if tit and lnk and dt_parsed is not None:
-                    items.append({"titolo": tit, "link": lnk, "dt": dt_parsed, "desc": desc, "cats": cats})
-        else:
-            for ent in root.findall("./atom:entry", ns)[:limit]:
-                tit = html_lib.unescape((ent.findtext("atom:title", namespaces=ns) or "").strip())
-                lnk_el = ent.find("atom:link", ns)
-                lnk = (lnk_el.attrib.get("href") if lnk_el is not None else "") or ""
-                pub = (ent.findtext("atom:published", namespaces=ns) or ent.findtext("atom:updated", namespaces=ns) or "").strip()
-                desc = ent.findtext("atom:summary", namespaces=ns) or ent.findtext("atom:content", namespaces=ns) or ""
-                dt_parsed = _parse_pub_dt(pub)
-                if tit and lnk and dt_parsed is not None:
-                    items.append({"titolo": tit, "link": lnk, "dt": dt_parsed, "desc": desc, "cats": ""})
-    except Exception:
-        pass
-    return items
-
-
 # ==============================================================================
-# TRADUZIONE AUTOMATICA IN ITALIANO (CON CACHE PERSISTENTE)
+# CACHE TRADUZIONI (Google Translate light senza dipendenze pesanti)
 # ==============================================================================
-def _load_json_dict(path):
-    if os.path.exists(path):
+def _load_transl_cache():
+    if os.path.exists(CACHE_TRANSL_FILE):
         try:
-            with open(path, "r", encoding="utf-8") as f:
+            with open(CACHE_TRANSL_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
-                return data if isinstance(data, dict) else {}
+                if isinstance(data, dict):
+                    return data
         except Exception:
             pass
     return {}
 
 
-def _save_json_dict(path, obj):
+def _save_transl_cache(cache):
     try:
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(obj, f, ensure_ascii=False, indent=2)
+        if len(cache) > 5000:
+            items = list(cache.items())[-3500:]
+            cache = dict(items)
+        with open(CACHE_TRANSL_FILE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, indent=2)
     except Exception:
         pass
 
 
-def _translate_to_it(text, cache):
-    s = (text or "").strip()
-    if not s or len(s) < 4:
-        return s
-    if s in cache:
-        return cache[s]
-    try:
-        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t&q={quote_plus(s[:500])}"
-        r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=8, impersonate=False)
-        if r.status_code == 200 and r.text.strip().startswith("["):
-            data = r.json()
-            tr = "".join(part[0] for part in (data[0] or []) if isinstance(part, list) and part[0]).strip()
-            if tr:
-                cache[s] = tr
-                return tr
-    except Exception:
-        pass
-    return s
+def _looks_italian(text):
+    low = f" {text.lower()} "
+    it_hits = sum(1 for w in (
+        " il ", " la ", " lo ", " gli ", " le ", " della ", " delle ", " degli ",
+        " per ", " con ", " sulla ", " sulle ", " su ", " in diretta ", " diritti ",
+        " rinnova ", " acquisisce ", " esclusiva ", " fino al ", " campionato ",
+        " stagione ", " partita ", " partite ", " gare ", " trasmetter", " accordo ",
+    ) if w in low)
+    foreign_hits = sum(1 for w in (
+        " the ", " with ", " and ", " rights ", " deal ", " broadcast ", " secures ",
+        " acquires ", " extends ", " pulls out ", " walks away ", " derechos ",
+        " droits ", " sobre ", " pour ", " avec ", " rechte ", " sichert ", " über ",
+        " für ", " pokal ", " sender ", " ausstieg ", " verlängert ", " zurück ",
+    ) if w in low)
+    return it_hits >= 2 and foreign_hits == 0
 
 
-# ==============================================================================
-# 1) DIRITTI TV & MEDIA (MIRATO AI CANALI DELLA GUIDA + ANTEPRIME IN ITALIANO)
-# ==============================================================================
-def _build_guide_channel_patterns():
-    return [
-        ("Sky Sport", r"\bsky(?:\s*sports?)?\b"),
-        ("DAZN", r"\bdazn\b"),
-        ("NOW", r"\bnow\s*tv\b"),
-        ("Rai", r"\brai(?:\s*sport|\s*play|\s*[123])?\b"),
-        ("Mediaset", r"\b(?:mediaset|canale\s*5|italia\s*1|infinity)\b"),
-        ("TV8", r"\btv8\b"),
-        ("Discovery / Eurosport / HBO Max", r"\b(?:discovery\+?|eurosport|hbo\s*max|warner\s*bros|wbd)\b"),
-        ("Prime Video", r"\b(?:prime\s*video|amazon)\b"),
-        ("Disney+", r"\bdisney\s*\+"),
-        ("Eurovision Sport", r"\b(?:eurovision\s*sport|ebu)\b"),
-        ("Sportitalia", r"\bsportitalia\b"),
-        ("SuperTennis", r"\bsupertennis\b"),
-        ("Como TV", r"\bcomo\s*tv\b"),
-        ("Sportface", r"\bsportface\b"),
-        ("The Rugby Channel", r"\bthe\s+rugby\s+channel\b"),
-        ("Fencing TV", r"\bfencing\s*tv\b"),
-        ("Canal+", r"\bcanal\s*\+|\bcanal\s*plus\b"),
-        ("L'Équipe", r"\bl['’]?[ée]quipe\b"),
-        ("Ligue 1+", r"\bligue\s*1\s*\+"),
-        ("beIN Sports", r"\bbein(?:\s*sports?)?\b"),
-        ("Movistar Plus+", r"\bmovistar\b"),
-        ("RTVE / Teledeporte", r"\b(?:rtve|teledeporte)\b"),
-        ("ARD / ZDF", r"\b(?:ard|das\s*erste|zdf)\b"),
-        ("RTL / Sat.1 / ProSieben / Sport1", r"\b(?:rtl|sat\.?1|prosieben|sport1|df1)\b"),
-        ("BBC / ITV / Channel 4", r"\b(?:bbc|itv|channel\s*[45]|s4c)\b"),
-        ("TNT Sports / Premier Sports", r"\b(?:tnt\s*sports?|premier\s*sports?|viaplay)\b"),
-        ("Sport TV / RTP", r"\b(?:sport\s*tv|rtp)\b"),
-        ("TVP / Polsat / Eleven", r"\b(?:tvp\s*sport|polsat\s*sport|eleven\s*sports)\b"),
-        ("Digi / Prima Sport", r"\b(?:digi\s*sport|prima\s*sport)\b"),
-        ("Magenta Sport / ERT", r"\b(?:magenta\s*sport|cosmote|ertflix|\bert\b)\b"),
-        ("TRT / S Sport", r"\b(?:trt\s*spor|trt\s*1|s\s*sport)\b"),
-        ("ČT sport / M4 Sport", r"\b(?:čt\s*sport|ct\s*sport|m4\s*sport)\b"),
-        ("SRG / RSI / ORF / ServusTV", r"\b(?:rsi|srf|rts|srg|orf|servus\s*tv)\b"),
-        ("SVT / NRK / DR / Yle / RTÉ", r"\b(?:svt|nrk|dr\b|yle|rt[ée])\b"),
-        ("Arena / SuperSport", r"\b(?:arena\s*sport|supersport|tring|rtsh)\b"),
-        ("ESPN / FOX / Roku", r"\b(?:espn(?:\s*deportes)?|fox(?:\s*sports|\s*deportes)?|fs1|roku|fanduel|cbs\s*sports?\s*golazo|telemundo)\b"),
-        ("CBC / ABEMA / Globo / CazéTV", r"\b(?:cbc\s*sports?|abema|globo|caz[ée]\s*tv|xsports|sbt|band|sabc|qazsport|idman|fifa\+)\b"),
-    ]
-
-
-def _has_stale_month_ref(text):
-    mesi_it = {
-        "gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6,
-        "luglio": 7, "agosto": 8, "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12,
-    }
-    low = (text or "").lower()
-    for m_name, m_num in mesi_it.items():
-        if re.search(rf"\b{m_name}\s+{NOW.year}\b", low) and m_num < NOW.month - 1:
-            return True
-    return False
-
-
-def genera_diritti_tv():
-    print("📰 Raccolta notizie Diritti TV mirata ai canali della guida (con traduzione IT)...")
-    cutoff = NOW - timedelta(days=14)
-    rights_kw = re.compile(
-        r"\b(?:rights|diritti(?:\s+tv|\s+audiovisiv\w*)?|broadcast\w*|media\s+rights|tv\s+deal|pay[\s-]*tv|free[\s-]*to[\s-]*air|"
-        r"in\s+chiaro|accordo|rinnov\w*|acquis\w*|bando|asta|assegnat\w*|emittent\w*|ascolti|audience|"
-        r"sublicens\w*|simulcast|extension|renews?|secures?|retains?|lands?|snaps\s+up|deal)\b",
-        re.I,
-    )
-    sport_ctx_kw = re.compile(
-        r"\b(?:sport\w*|calcio|football|soccer|serie\s*a|serie\s*b|champions|europa\s+league|conference|premier\s+league|laliga|bundesliga|ligue\s*1|"
-        r"nba|nfl|nhl|mlb|formula\s*1|\bf1\b|motogp|tennis|atp|wta|olimp\w*|olympic\w*|fifa|uefa|rugby|volley|ciclismo|golf|ufc|biathlon|ski|sci|winter)\b",
-        re.I,
-    )
-    exclude_kw = re.compile(
-        r"\b(?:palinsest\w*|telecronist\w*|guida\s+tv|dove\s+vedere|a\s+che\s+ora|orari\s+e\s+dirette|\d+[ªa°]?\s+giornata|"
-        r"diretta\s+rai\s+sport|in\s+tv\s+(?:oggi|stasera)|programma\s+di\s+(?:oggi|domani|luned[ìi]|marted[ìi]|mercoled[ìi]|gioved[ìi]|venerd[ìi]|sabato|domenica)|"
-        r"probabili\s+formazioni|pagelle|oroscopo|meteo|gossip|sanremo|grande\s+fratello|isola\s+dei\s+famosi|podcast|promo\s+code|betting)\b",
-        re.I,
-    )
-
-    guide_patterns = _build_guide_channel_patterns()
-
-    gn_guide = quote_plus('("DAZN" OR "Sky Sport" OR "Rai" OR "Eurosport" OR "Eurovision Sport" OR "Discovery" OR "Canal+" OR "BBC" OR "TNT Sports" OR "Movistar" OR "RTL" OR "ESPN" OR "ABEMA") (rights OR broadcast OR deal OR renewal OR "diritti tv") when:10d')
-    gn_sb = quote_plus("site:sportbusiness.com (rights OR broadcast OR deal OR media) when:10d")
-    gn_sc = quote_plus("site:sportcal.com (rights OR broadcast OR deal OR media) when:10d")
-    gn_sp_at = quote_plus("(site:sportspromedia.com OR site:advanced-television.com) (rights OR broadcast OR deal OR streaming) when:10d")
-
-    sources = [
-        ("Calcio e Finanza", "IT", "https://www.calcioefinanza.it/feed/"),
-        ("Digital-News", "IT", "https://www.digital-news.it/rss/"),
-        ("Broadband TV News", "EN", "https://www.broadbandtvnews.com/feed/"),
-        ("SportsPro / AdvTV", "EN", f"https://news.google.com/rss/search?q={gn_sp_at}&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("SportBusiness", "EN", "https://www.sportbusiness.com/feed/"),
-        ("SportBusiness", "EN", f"https://news.google.com/rss/search?q={gn_sb}&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("Sportcal", "EN", "https://www.sportcal.com/feed/"),
-        ("Sportcal", "EN", f"https://news.google.com/rss/search?q={gn_sc}&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("Media & TV Guide", "EN", f"https://news.google.com/rss/search?q={gn_guide}&hl=en-GB&gl=GB&ceid=GB:en"),
-    ]
-
-    def tag_news(txt_low):
-        if re.search(r"\b(?:calcio|football|soccer|serie\s*a|serie\s*b|premier|laliga|bundesliga|ligue\s*1|champions|europa\s+league|uefa|fifa|lega)\b", txt_low):
-            return "Calcio"
-        if re.search(r"\b(?:formula\s*1|\bf1\b|motogp|motorsport)\b", txt_low):
-            return "Motori"
-        if re.search(r"\b(?:nba|euroleague|eurolega|nfl|nhl|mlb)\b", txt_low):
-            return "Sport USA & Basket"
-        if re.search(r"\b(?:olimp\w*|olympic|tennis|rugby|golf|cycling|ciclismo|winter|ski|sci|biathlon|isu)\b", txt_low):
-            return "Olimpici & Altri"
-        return "Media & OTT"
-
-    raw_selected, seen_tit = [], set()
-    for src_name, lang, url in sources:
-        items = _fetch_rss_items(url, limit=30)
-        for it in items:
-            if it["dt"] < cutoff:
-                continue
-            tit_c = _clean_text(it["titolo"], 180)
-            desc_c = _clean_text(it["desc"], 240)
-            full = f"{tit_c} {desc_c} {it['cats']}"
-            if exclude_kw.search(full) or _has_stale_month_ref(tit_c):
-                continue
-            if not rights_kw.search(full) or not sport_ctx_kw.search(full):
-                continue
-            matched_chs = [lbl for lbl, pat in guide_patterns if re.search(pat, full, re.I)]
-            if not matched_chs:
-                continue
-            tk = re.sub(r"[^\w]", "", tit_c.lower())[:55]
-            if tk in seen_tit:
-                continue
-            seen_tit.add(tk)
-            raw_selected.append({
-                "data": it["dt"].strftime("%Y-%m-%d"),
-                "ora": it["dt"].strftime("%H:%M"),
-                "fonte": src_name,
-                "lingua_orig": lang,
-                "categoria": tag_news(full.lower()),
-                "canali": matched_chs[:4],
-                "titolo_orig": tit_c,
-                "riassunto_orig": desc_c if desc_c and desc_c.lower() != tit_c.lower() else "",
-                "link": it["link"],
-                "_ts": int(it["dt"].timestamp()),
-            })
-
-    raw_selected.sort(key=lambda x: x["_ts"], reverse=True)
-    raw_selected = raw_selected[:55]
-
-    tr_cache = _load_json_dict(CACHE_TRANSL_FILE)
-    out = []
-    for item in raw_selected:
-        lang = item.pop("lingua_orig")
-        tit_o = item.pop("titolo_orig")
-        desc_o = item.pop("riassunto_orig")
-        item.pop("_ts", None)
-        if lang != "IT":
-            item["titolo"] = _translate_to_it(tit_o, tr_cache)
-            item["riassunto"] = _translate_to_it(desc_o, tr_cache) if desc_o else ""
-            item["lingua"] = f"{lang} → IT"
-        else:
-            item["titolo"] = tit_o
-            item["riassunto"] = desc_o
-            item["lingua"] = "IT"
-        out.append(item)
-
-    if len(tr_cache) > 900:
-        keys = list(tr_cache.keys())[-900:]
-        tr_cache = {k: tr_cache[k] for k in keys}
-    _save_json_dict(CACHE_TRANSL_FILE, tr_cache)
-
-    with open("diritti_tv.json", "w", encoding="utf-8") as f:
-        json.dump({"aggiornato": NOW.strftime("%d/%m/%Y alle %H:%M"), "items": out}, f, ensure_ascii=False, indent=2)
-    print(f"✅ diritti_tv.json salvato: {len(out)} notizie mirate ai canali della guida (in italiano)")
-    return out
-# ==============================================================================
-# 2) SPORT OLIMPICI & INVERNALI (RISULTATI GARE + STORICO STAGIONE + VITTORIE)
-# ==============================================================================
-COUNTRY_TO_NOC = {
-    "italy": "ITA", "italia": "ITA", "norway": "NOR", "norvegia": "NOR", "france": "FRA", "francia": "FRA",
-    "germany": "GER", "germania": "GER", "austria": "AUT", "switzerland": "SUI", "svizzera": "SUI",
-    "sweden": "SWE", "svezia": "SWE", "finland": "FIN", "finlandia": "FIN",
-    "united states": "USA", "usa": "USA", "u.s.": "USA", "canada": "CAN",
-    "japan": "JPN", "giappone": "JPN", "china": "CHN", "cina": "CHN", "people's republic of china": "CHN",
-    "south korea": "KOR", "republic of korea": "KOR", "korea": "KOR", "corea del sud": "KOR",
-    "netherlands": "NED", "olanda": "NED", "the netherlands": "NED",
-    "great britain": "GBR", "united kingdom": "GBR", "gran bretagna": "GBR",
-    "poland": "POL", "polonia": "POL", "slovenia": "SLO", "czech republic": "CZE", "czechia": "CZE",
-    "slovakia": "SVK", "slovak republic": "SVK", "croatia": "CRO", "croazia": "CRO",
-    "spain": "ESP", "spagna": "ESP", "belgium": "BEL", "belgio": "BEL", "new zealand": "NZL",
-    "australia": "AUS", "brazil": "BRA", "brasile": "BRA", "estonia": "EST", "latvia": "LAT",
-    "lithuania": "LTU", "ukraine": "UKR", "ucraina": "UKR", "kazakhstan": "KAZ", "bulgaria": "BUL",
-    "romania": "ROU", "georgia": "GEO", "hungary": "HUN", "ungheria": "HUN", "denmark": "DEN",
-    "russia": "RUS", "belarus": "BLR", "individual neutral athletes": "AIN", "neutral": "AIN",
-    "andorra": "AND", "albania": "ALB", "greece": "GRE", "turkey": "TUR", "türkiye": "TUR", "turkiye": "TUR",
-    "bosnia and herzegovina": "BIH", "serbia": "SRB", "liechtenstein": "LIE", "chinese taipei": "TPE",
-}
-_COUNTRY_ITEMS_SORTED = sorted(COUNTRY_TO_NOC.items(), key=lambda kv: len(kv[0]), reverse=True)
-
-_MONTHS_EN = {
-    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3, "apr": 4, "april": 4,
-    "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7, "aug": 8, "august": 8,
-    "sep": 9, "sept": 9, "september": 9, "oct": 10, "october": 10, "nov": 11, "november": 11,
-    "dec": 12, "december": 12,
-}
-_MONTH_RE_PART = r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t|tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
-_NON_ATHLETE_RE = re.compile(r"[€$£¥%]|\b(?:\d+(?:st|nd|rd|th)|pts?|points?|eur|usd|chf)\b|^\s*[\d,.\s]+\s*$", re.I)
-
-
-def _country_to_noc(txt):
-    low = re.sub(r"[^a-zà-ü0-9'\s.-]", " ", (txt or "").lower()).strip()
-    if not low:
+def _translate_rights_text(text, cache):
+    txt = re.sub(r"\s+", " ", (text or "")).strip()
+    if not txt:
         return ""
-    if re.fullmatch(r"[a-z]{3}", low) and low.upper() in COUNTRY_TO_NOC.values():
-        return low.upper()
-    for k, v in _COUNTRY_ITEMS_SORTED:
-        if re.search(rf"(?:^|\b){re.escape(k)}(?:\b|$)", low):
-            return v
-    return ""
+    if _looks_italian(txt):
+        return txt
+    if txt in cache:
+        return cache[txt]
+
+    try:
+        url = (
+            "https://translate.googleapis.com/translate_a/single"
+            f"?client=gtx&sl=auto&tl=it&dt=t&q={quote_plus(txt[:700])}"
+        )
+        raw = http_get(url, timeout=8, impersonate=False)
+        if raw:
+            s = raw.decode("utf-8", errors="replace") if isinstance(raw, bytes) else raw
+            arr = json.loads(s)
+            if isinstance(arr, list) and arr and isinstance(arr[0], list):
+                tr = "".join(seg[0] for seg in arr[0] if isinstance(seg, list) and seg and seg[0])
+                tr = re.sub(r"\s+", " ", tr).strip()
+                if tr:
+                    cache[txt] = tr
+                    return tr
+    except Exception:
+        pass
+    return txt
 
 
-def _infer_season_year(m_num, explicit_yr, season_start_yr):
-    if explicit_yr:
-        return int(explicit_yr)
-    return season_start_yr if m_num >= 8 else (season_start_yr + 1)
+# ==============================================================================
+# HELPER TESTI, XML E DATE
+# ==============================================================================
+def _clean_html(txt):
+    if not txt:
+        return ""
+    soup = BeautifulSoup(txt, "html.parser")
+    out = re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).strip()
+    out = re.sub(r"\s+([,.;:!?])", r"\1", out)
+    return out
 
 
-def _parse_wiki_date(txt, default_year=None):
-    if default_year is None:
-        default_year = NOW.year if NOW.month >= 8 else (NOW.year - 1)
-    s = re.sub(r"\[[^\]]*\]", "", (txt or "").strip())
+def _parse_pubdate(s):
     if not s:
         return None
-    m_iso = re.search(r"\b(202\d)-(\d{2})-(\d{2})\b", s)
-    if m_iso:
-        return m_iso.group(0)
-
-    # Intervallo cross-mese EN: "October 30 – November 1, 2026" -> data finale
-    m_cm = re.search(rf"\b{_MONTH_RE_PART}\s+\d{{1,2}}\s*[–—-]\s*{_MONTH_RE_PART}\s+(\d{{1,2}})(?:,\s*(202\d))?\b", s, re.I)
-    if m_cm:
+    s = s.strip()
+    try:
+        dt = email.utils.parsedate_to_datetime(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=TZ_ROMA)
+        return dt.astimezone(TZ_ROMA)
+    except Exception:
+        pass
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})(?:[T\s](\d{2}):(\d{2}))?", s)
+    if m:
         try:
-            m_num = _MONTHS_EN[m_cm.group(2).lower()[:4] if m_cm.group(2).lower().startswith("sept") else m_cm.group(2).lower()[:3]]
-            yr = _infer_season_year(m_num, m_cm.group(4), default_year)
-            return datetime(yr, m_num, int(m_cm.group(3))).strftime("%Y-%m-%d")
+            y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            hh = int(m.group(4) or 12)
+            mm = int(m.group(5) or 0)
+            return datetime(y, mo, d, hh, mm, tzinfo=TZ_ROMA)
         except Exception:
             pass
-
-    # Intervallo stesso mese EN: "November 27–29, 2026" -> data finale
-    m_sm = re.search(rf"\b{_MONTH_RE_PART}\s+\d{{1,2}}\s*[–—-]\s*(\d{{1,2}})(?:,\s*(202\d))?\b", s, re.I)
-    if m_sm:
+    m_de = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", s)
+    if m_de:
         try:
-            m_num = _MONTHS_EN[m_sm.group(1).lower()[:4] if m_sm.group(1).lower().startswith("sept") else m_sm.group(1).lower()[:3]]
-            yr = _infer_season_year(m_num, m_sm.group(3), default_year)
-            return datetime(yr, m_num, int(m_sm.group(2))).strftime("%Y-%m-%d")
-        except Exception:
-            pass
-
-    # Intervallo giorno-mese EU: "27–29 November 2026" o "30 October – 1 November 2026" -> data finale
-    m_eucm = re.search(rf"\b\d{{1,2}}\s+{_MONTH_RE_PART}\s*[–—-]\s*(\d{{1,2}})\s+{_MONTH_RE_PART}(?:\s+(202\d))?\b", s, re.I)
-    if m_eucm:
-        try:
-            m_num = _MONTHS_EN[m_eucm.group(3).lower()[:4] if m_eucm.group(3).lower().startswith("sept") else m_eucm.group(3).lower()[:3]]
-            yr = _infer_season_year(m_num, m_eucm.group(4), default_year)
-            return datetime(yr, m_num, int(m_eucm.group(2))).strftime("%Y-%m-%d")
-        except Exception:
-            pass
-
-    m_eusm = re.search(rf"\b\d{{1,2}}\s*[–—-]\s*(\d{{1,2}})\s+{_MONTH_RE_PART}(?:\s+(202\d))?\b", s, re.I)
-    if m_eusm:
-        try:
-            m_num = _MONTHS_EN[m_eusm.group(2).lower()[:4] if m_eusm.group(2).lower().startswith("sept") else m_eusm.group(2).lower()[:3]]
-            yr = _infer_season_year(m_num, m_eusm.group(3), default_year)
-            return datetime(yr, m_num, int(m_eusm.group(1))).strftime("%Y-%m-%d")
-        except Exception:
-            pass
-
-    # Data singola: "12 December 2026" / "December 12, 2026"
-    m1 = re.search(rf"\b(\d{{1,2}})\s+{_MONTH_RE_PART}(?:\s+(202\d))?\b", s, re.I)
-    if m1:
-        try:
-            m_num = _MONTHS_EN[m1.group(2).lower()[:4] if m1.group(2).lower().startswith("sept") else m1.group(2).lower()[:3]]
-            yr = _infer_season_year(m_num, m1.group(3), default_year)
-            return datetime(yr, m_num, int(m1.group(1))).strftime("%Y-%m-%d")
-        except Exception:
-            pass
-    m2 = re.search(rf"\b{_MONTH_RE_PART}\s+(\d{{1,2}})(?:,\s*(202\d))?\b", s, re.I)
-    if m2:
-        try:
-            m_num = _MONTHS_EN[m2.group(1).lower()[:4] if m2.group(1).lower().startswith("sept") else m2.group(1).lower()[:3]]
-            yr = _infer_season_year(m_num, m2.group(3), default_year)
-            return datetime(yr, m_num, int(m2.group(2))).strftime("%Y-%m-%d")
+            d, mo, y = int(m_de.group(1)), int(m_de.group(2)), int(m_de.group(3))
+            return datetime(y, mo, d, 12, 0, tzinfo=TZ_ROMA)
         except Exception:
             pass
     return None
 
 
-def _extract_noc_from_element(el):
-    if el is None:
-        return ""
-    for img in el.find_all("img"):
-        alt = (img.get("alt") or "").strip()
-        if alt:
-            noc = _country_to_noc(alt)
-            if noc:
-                return noc
-        src = unquote(img.get("src") or img.get("data-src") or "")
-        m_flag = re.search(r"Flag_of_(?:the_)?([^./()]+?)(?:\.|_\()", src, re.I)
-        if m_flag:
-            noc = _country_to_noc(m_flag.group(1).replace("_", " "))
-            if noc:
-                return noc
-    for sp in el.find_all(["span", "a"]):
-        for attr in ("title", "aria-label"):
-            val = (sp.get(attr) or "").strip()
-            if val:
-                noc = _country_to_noc(val)
-                if noc:
-                    return noc
-        href = unquote(sp.get("href") or "")
-        m_hf = re.search(r"File:Flag_of_(?:the_)?([^./()]+)", href, re.I)
-        if m_hf:
-            noc = _country_to_noc(m_hf.group(1).replace("_", " "))
-            if noc:
-                return noc
-    txt = re.sub(r"\[[^\]]*\]", "", el.get_text(" ", strip=True))
-    m_noc = re.search(r"[\[(]([A-Z]{3})[\])]", txt)
-    if m_noc and m_noc.group(1) in COUNTRY_TO_NOC.values():
-        return m_noc.group(1)
-    return _country_to_noc(txt)
+def _local_tag(el):
+    return el.tag.split("}", 1)[-1].lower() if isinstance(el.tag, str) else ""
 
 
-def _parse_wiki_athlete_cell(td):
-    if td is None:
-        return "", "", False
-    cell_copy = BeautifulSoup(str(td), "html.parser")
-    for sup in cell_copy.find_all(["sup", "style"]):
-        sup.decompose()
+def _extract_rss_items(xml_text):
+    items = []
+    if not xml_text:
+        return items
+    try:
+        root = ET.fromstring(xml_text.strip().encode("utf-8", errors="ignore"))
+    except Exception:
+        return items
 
-    noc = _extract_noc_from_element(cell_copy)
-    raw_txt = re.sub(r"\s+", " ", cell_copy.get_text(" ", strip=True)).strip()
-    if not raw_txt or raw_txt in ("-", "—", "–", "N/A", "TBD", "Cancelled", "Canceled"):
-        return "", noc, False
-    if _NON_ATHLETE_RE.search(raw_txt):
-        return "", "", False
+    rtag = _local_tag(root)
+    if rtag == "feed":
+        for entry in root.iter():
+            if _local_tag(entry) != "entry":
+                continue
+            title = desc = link = pub = source = ""
+            for ch in entry:
+                t = _local_tag(ch)
+                if t == "title" and ch.text:
+                    title = _clean_html(ch.text)
+                elif t in ("summary", "content") and ch.text and not desc:
+                    desc = _clean_html(ch.text)
+                elif t == "link":
+                    href = ch.attrib.get("href") or (ch.text or "")
+                    if href and (not link or ch.attrib.get("rel", "alternate") == "alternate"):
+                        link = href.strip()
+                elif t in ("published", "updated") and ch.text and not pub:
+                    pub = ch.text.strip()
+            if title and link:
+                items.append({
+                    "title": title, "desc": desc, "url": link, "pub": pub, "source": source
+                })
+    else:
+        for it in root.iter():
+            if _local_tag(it) != "item":
+                continue
+            title = desc = link = pub = source = ""
+            for ch in it:
+                t = _local_tag(ch)
+                if t == "title" and ch.text:
+                    title = _clean_html(ch.text)
+                elif t in ("description", "encoded") and ch.text and not desc:
+                    desc = _clean_html(ch.text)
+                elif t == "link" and ch.text and not link:
+                    link = ch.text.strip()
+                elif t in ("pubdate", "date", "published") and ch.text and not pub:
+                    pub = ch.text.strip()
+                elif t == "source" and ch.text:
+                    source = _clean_html(ch.text)
+            if title and link:
+                items.append({
+                    "title": title, "desc": desc, "url": link, "pub": pub, "source": source
+                })
+    return items
 
-    # Caso team/staffetta con nomi numerati ("Norway I: 1. Lars Heggen 2. Johannes Høsflot Klæbo")
-    if re.search(r"\b1\.\s*[A-Z]", raw_txt) and re.search(r"\b2\.\s*[A-Z]", raw_txt):
-        players = re.findall(r"\b\d+\.\s*([A-ZÀ-ÖØ-Þ][^\d,;()]{2,35}?)(?=\s+\d+\.|$)", raw_txt)
-        team_label = re.split(r"\s*\b1\.", raw_txt, maxsplit=1)[0].strip(" :")
-        if players:
-            clean_pl = [re.sub(r"\s*\([^)]*\)", "", p).strip() for p in players[:2]]
-            lbl = f"{team_label} ({' / '.join(clean_pl)})" if team_label else " / ".join(clean_pl)
-            return lbl[:70], noc, True
 
-    links = [
-        a for a in cell_copy.find_all("a")
-        if a.get_text(strip=True) and "flagicon" not in " ".join(a.parent.get("class", []) if a.parent else [])
+# ==============================================================================
+# 1. NOTIZIE DIRITTI TV (SOLO CANALI/PIATTAFORME PRESENTI NELLA GUIDA)
+# ==============================================================================
+def _build_guide_channel_patterns():
+    """Costruisce mappa (label, regex) dai canali guida + varianti anche brevi (RTL, ARD, Sportdigital, LBA TV, ecc.)."""
+    patterns = [
+        ("DAZN", r"\bdazn\b"),
+        ("Sky Sport", r"\bsky\s*(?:sport|sports|calcio|f1|motogp|tennis|arena|atlantic|deutschland|italia|uk)?\b"),
+        ("NOW", r"\bnow\s*tv\b|\bsu\s+now\b"),
+        ("Rai Sport", r"\brai(?:\s*sport|\s*1|\s*2|\s*3|\s*play)?\b"),
+        ("Mediaset", r"\bmediaset(?:\s*infinity)?\b|\bcanale\s*5\b|\bitali[ae]?\s*1\b|\b20\s*mediaset\b"),
+        ("TV8", r"\btv8\b"),
+        ("Nove", r"\bcanale\s*nove\b|\bnove\b(?=\s+(?:trasmett|acquis|diritti|moto|serie|olimpi))"),
+        ("Discovery+", r"\bdiscovery\s*\+|\bdiscovery\s+plus\b|\bwbd\b|\bwarner\s+bros\.?\s*discovery\b"),
+        ("Eurosport", r"\beurosport\b"),
+        ("HBO Max", r"\bhbo\s*max\b"),
+        ("Prime Video", r"\b(?:amazon\s+)?prime\s+video\b"),
+        ("Disney+", r"\bdisney\s*\+|\bdisney\s+plus\b"),
+        ("Netflix", r"\bnetflix\b"),
+        ("Apple TV", r"\bapple\s*tv\+?\b"),
+        ("Paramount+", r"\bparamount\s*\+|\bparamount\s+plus\b"),
+        ("Sportitalia", r"\bsportitalia\b|\bsolo\s*calcio\b"),
+        ("SuperTennis", r"\bsupertennis\b"),
+        ("LBA TV", r"\blba\s*tv\b"),
+        ("PallamanoTV", r"\bpallamano\s*tv\b"),
+        ("Vivo Azzurro TV", r"\bvivo\s+azzurro\s*tv\b"),
+        ("Fencing TV", r"\bfencing\s*tv\b"),
+        ("Eurovision Sport", r"\beurovision\s*sport\b"),
+        ("BasketballTV", r"\bbasketball\s*tv\b"),
+        ("Sportdigital", r"\bsportdigital(?:\s*(?:fussball|fußball|1\+|2|edge))?\b"),
+        ("RTL", r"\brtl(?:\s*(?:deutschland|nitro|up|\+|television))?\b"),
+        ("MagentaSport", r"\bmagentasport\b|\bmagenta\s+sport\b"),
+        ("Dyn", r"\bdyn(?:\s+sport|\s+media)?\b"),
+        ("DF1", r"\bdf1\b"),
+        ("Sport1", r"\bsport\s*1\b"),
+        ("ProSieben", r"\bprosieben(?:\s*maxx)?\b"),
+        ("SAT.1", r"\bsat\.?\s*1\b"),
+        ("ARD / ZDF", r"\bard\b|\bzdf\b|\bdas\s+erste\b"),
+        ("ORF", r"\borf(?:\s*1|\s*sport)?\b"),
+        ("ServusTV", r"\bservus\s*tv\b"),
+        ("SRG / RSI / SRF / RTS", r"\b(?:srg|srf|rsi|rts)(?:\s*(?:1|2|info|sport))?\b"),
+        ("ESPN", r"\bespn(?:\+| plus| deportes)?\b"),
+        ("FOX Sports", r"\bfox\s+sports?\b"),
+        ("NBC / Peacock", r"\bnbc(?:\s+sports)?\b|\bpeacock\b"),
+        ("CBS / Paramount+", r"\bcbs(?:\s+sports)?\b"),
+        ("ABC", r"\babc\s+sports\b"),
+        ("TNT Sports", r"\btnt\s+sports?\b"),
+        ("BBC", r"\bbbc(?:\s+sport|\s+one|\s+two|\s+iplayer)?\b"),
+        ("ITV", r"\bitv(?:\s*1|\s*4|\s*x|\s+sport)?\b"),
+        ("Channel 4", r"\bchannel\s*4\b"),
+        ("Canal+", r"\bcanal\s*\+|\bcanal\s+plus\b"),
+        ("beIN Sports", r"\bbein\s*sports?\b"),
+        ("L'Équipe", r"\bl['’]?[eé]quipe\b"),
+        ("France TV", r"\bfrance\s*(?:t[eé]l[eé]visions?|tv|2|3|4)\b"),
+        ("TF1", r"\btf1\b"),
+        ("M6", r"\bm6\b(?=\s+(?:droits|diffuse|coupe|cdm|euro|match|nfl))"),
+        ("RMC Sport", r"\brmc\s+sport\b"),
+        ("Movistar+", r"\bmovistar(?:\s*\+|\s+plus)?\b"),
+        ("RTVE / Teledeporte", r"\brtve\b|\btve\b|\bteledeporte\b"),
+        ("Gol Play", r"\bgol\s*play\b"),
+        ("Sport TV", r"\bsport\s*tv\b"),
+        ("RTP", r"\brtp(?:\s*1|\s*2|\s*play|\s*desporto)?\b"),
+        ("Digi Sport", r"\bdigi\s*sport\b"),
+        ("Prima Sport", r"\bprima\s*sport\b"),
+        ("Arena Sport", r"\barena\s*sport\b"),
+        ("Sport Klub", r"\bsport\s*klub\b"),
+        ("TVP Sport", r"\btvp(?:\s*sport)?\b"),
+        ("Eleven Sports", r"\beleven\s*sports?\b"),
+        ("Polsat Sport", r"\bpolsat\s*sport\b"),
+        ("ČT sport", r"\b(?:čt|ct)\s*sport\b"),
+        ("ERT", r"\bert(?:\s*flix|\s*world|\s*[123])?\b"),
+        ("TRT Spor", r"\btrt(?:\s*spor|\s*[13])?\b"),
+        ("M4 Sport", r"\bm4\s*sport\b"),
+        ("Nova Sports", r"\bnova\s*sports?\b"),
+        ("Viaplay", r"\bviaplay\b"),
+        ("Fubo", r"\bfubo(?:\s*tv)?\b"),
+        ("Globo / SporTV", r"\b(?:tv\s+)?globo\b|\bsportv\b|\bge\s*tv\b"),
+        ("CazéTV", r"\bcaz[eé]\s*tv\b"),
+        ("Canal GOAT", r"\bcanal\s*goat\b"),
+        ("Xsports", r"\bxsports\b"),
+        ("Band / BandSports", r"\bbandsports\b"),
+        ("SBT", r"\bsbt\b"),
+        ("Record", r"\brecord(?:\s+tv|\s+news)?\b"),
+        ("CBC Sports", r"\bcbc\s+sports?\b"),
+        ("TSN / Sportsnet", r"\btsn\b|\bsportsnet\b"),
+        ("FIFA+", r"\bfifa\s*\+|\bfifa\s+plus\b"),
+        ("NBA TV", r"\bnba\s+tv\b|\bnba\s+league\s+pass\b"),
+        ("NFL Network", r"\bnfl\s+network\b"),
+        ("YouTube Sport", r"\byoutube\b(?=.{0,45}(?:diritti|rights|trasmess|broadcast|esclusiv|gratis|free))"),
+        ("Pluto TV", r"\bpluto\s+tv\b"),
+        ("Roku", r"\broku\b"),
+        ("Samsung TV Plus", r"\bsamsung\s+tv\s*(?:\+|plus)\b"),
     ]
-    main_txt = links[0].get_text(" ", strip=True) if links else raw_txt
-    name = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", main_txt).strip()
-    name = re.sub(r"\s+", " ", name).strip(" ,.-")
-    if not name or _NON_ATHLETE_RE.search(name):
-        return "", "", False
 
-    is_team = bool(_country_to_noc(re.sub(r"\s+(?:I{1,3}|[12])$", "", name)))
-    if not noc and is_team:
-        noc = _country_to_noc(re.sub(r"\s+(?:I{1,3}|[12])$", "", name))
-    return name, noc, is_team
+    seen_lbls = {p[0].lower() for p in patterns}
+    blocked = {"live", "sport", "sports", "tv", "free", "extra", "plus", "play", "uno", "due", "news", "max", "one", "two", "hd"}
 
-
-def _expand_wiki_table(tbl):
-    """Espande correttamente rowspan e colspan di una wikitable in una griglia 2D."""
-    grid = []
-    pending = {}  # (r_idx, c_idx) -> (cell_tag, is_colspan_continuation)
-    rows = tbl.find_all("tr")
-    for r_idx, tr in enumerate(rows):
-        row_cells = []
-        c_idx = 0
-        cells = tr.find_all(["th", "td"], recursive=False)
-        if not cells:
+    for p_name, p_data in PAESI_TV.items():
+        if any(x in p_name for x in ("Free", "Pluto", "Plex", "Roku", "Samsung", "Rakuten", "Whale", "Distro")):
             continue
-        it_cells = iter(cells)
-        while True:
-            if (r_idx, c_idx) in pending:
-                tag, _ = pending.pop((r_idx, c_idx))
-                row_cells.append(tag)
-                c_idx += 1
-                continue
-            try:
-                cell = next(it_cells)
-            except StopIteration:
-                break
-            try:
-                rs = max(1, int(cell.get("rowspan") or 1))
-            except Exception:
-                rs = 1
-            try:
-                cs = max(1, int(cell.get("colspan") or 1))
-            except Exception:
-                cs = 1
-            for dc in range(cs):
-                col_pos = c_idx + dc
-                tag_ref = cell if dc == 0 else None
-                row_cells.append(tag_ref)
-                for dr in range(1, rs):
-                    pending[(r_idx + dr, col_pos)] = (tag_ref, dc > 0)
-            c_idx += cs
-        if row_cells:
-            grid.append((tr, row_cells))
-    return grid
+        for _, lbl, _, _ in p_data.get("mappa", []):
+            clean = re.sub(r"\s*\([^)]*\)", "", lbl).strip()
+            clean = re.sub(r"\s+\d+$", "", clean).strip()
+            clean = re.sub(r"\s+(?:IT|UK|DE|FR|ES|US|BR|PT|PL|RO|GR|RS|HR|HU|CZ|SK|AL|BG|NL|BE|CH|AT|SE|NO|DK|FI|AU|NZ|CA|TR|AR|MX)$", "", clean).strip()
+            low = clean.lower()
+            if len(clean) >= 4 and low not in blocked and low not in seen_lbls and not any(low in s or s in low for s in seen_lbls):
+                seen_lbls.add(low)
+                patterns.append((clean, r"\b" + re.escape(clean.lower()) + r"\b"))
+
+    auto_chs = carica_stato_canali().get("auto_channels", {})
+    for info in auto_chs.values():
+        lbl = re.sub(r"\s*\([^)]*\)", "", info.get("label", "")).strip()
+        low = lbl.lower()
+        if len(lbl) >= 4 and low not in blocked and low not in seen_lbls:
+            seen_lbls.add(low)
+            patterns.append((lbl, r"\b" + re.escape(low) + r"\b"))
+
+    return patterns
 
 
-def _clean_wiki_venue(v_txt, season_start_yr):
-    v = re.sub(r"\[[^\]]*\]", "", v_txt or "").strip()
-    v = re.sub(r"\([^)]*\d+%[^)]*\)", "", v)
-    v = re.sub(r"\s+", " ", v).strip(" ,.-")
-    if not v or _parse_wiki_date(v, season_start_yr):
-        return ""
-    for cname in sorted(COUNTRY_TO_NOC.keys(), key=len, reverse=True):
-        if len(cname) >= 4 and v.lower().startswith(cname + " ") and len(v) > len(cname) + 3:
-            v = v[len(cname):].strip(" ,.-")
-            break
-    return v
+RIGHTS_KW_RE = re.compile(
+    r"\b(?:"
+    r"diritti\s+tv|diritti\s+audiovisivi|diritti\s+sportivi|diritti\s+di\s+trasmissione|"
+    r"diritti\s+media|diritti\s+streaming|esclusiva|co-?esclusiva|sub-?licenza|sublicenza|"
+    r"acquisisce|acquistat[oiae]|si\s+aggiudica|rinnov[ao]|rinnovat[oa]|non\s+rinnov\w*|rinuncia|"
+    r"bando\s+diritti|diritti\s+del(?:la|le|lo)|in\s+chiaro|gratis\s+su|trasmess[oa]\s+su|"
+    r"broadcast\s+rights|media\s+rights|tv\s+rights|streaming\s+rights|exclusive\s+rights|"
+    r"acquires?\s+rights|secures?\s+rights|lands?\s+rights|extends?\s+deal|renews?\s+(?:deal|rights)|"
+    r"new\s+broadcast|broadcast\s+deal|sub-?licens(?:e|ing)|pulls?\s+out|walks?\s+away|withdraws?|"
+    r"droits\s+tv|droits\s+télé|droits\s+audiovisuels|droits\s+de\s+diffusion|acquiert|prolonge|renouvelle|"
+    r"derechos\s+tv|derechos\s+audiovisuales|derechos\s+de\s+emisión|adquiere|renueva|"
+    r"direitos\s+de\s+transmissão|direitos\s+tv|adquire|renova|"
+    r"übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|senderechte|pokalrechte|free-tv-rechte|"
+    r"sublizenz|ausstieg|bieter\w*|zurückzieh\w*|verlänger\w*|sichert\s+sich|"
+    r"yayın\s+hakları|yayın\s+ihalesi|satın\s+aldı"
+    r")\b|rechte\b",
+    re.I,
+)
+
+SPORT_OR_COMP_RE = re.compile(
+    r"\b(?:"
+    r"serie\s*a|serie\s*b|serie\s*c|champions\s+league|europa\s+league|conference\s+league|"
+    r"premier\s+league|la\s*liga|laliga|bundesliga|ligue\s*1|coupe\s+de\s+france|coppa\s+italia|"
+    r"copa\s+del\s+rey|fa\s+cup|carabao|efl|dfb[\s\-]*pokal|türkiye\s+kupas[ıi]|allianz\s+cup|ta[çc]a|"
+    r"libertadores|sudamericana|brasileir[ãa]o|mundial|mondiali|world\s+cup|europei|euro\s*20\d\d|"
+    r"olimpiadi|olympics?|olympia|formula\s*1|formel[\s\-]*1|formule\s*1|f1\b|motogp|superbike|wsbk|"
+    r"formula\s*e|wrc|motorsport|nba|wnba|eurolega|euroleague|eurocup|lba\b|legabasket|ncaa|fiba|"
+    r"tennis|atp|wta|slam|wimbledon|roland\s+garros|us\s+open|australian\s+open|davis|bjk\s+cup|"
+    r"volley|pallavolo|superlega|cev|rugby|sei\s+nazioni|six\s+nations|top\s*14|urc|"
+    r"nfl|nhl|mlb|mls|golf|pga|ryder\s+cup|ciclismo|cycling|giro\s+d['’]italia|tour\s+de\s+france|"
+    r"sci|biathlon|nuoto|atletica|athletics|pallamano|handball|scherma|fencing|wintersport|"
+    r"eishockey|boxe|boxing|ufc|mma|darts|freccette|snooker|calcio|football|soccer|fußball|fussball|"
+    r"basket|basketball|pallacanestro|sport\s+rights|pokal"
+    r")\b",
+    re.I,
+)
+
+BAD_NEWS_RE = re.compile(
+    r"\b(?:"
+    r"probabili\s+formazioni|pagelle|voti|moviola|calciomercato|fantacalcio|pronostico|"
+    r"quote\s+scommesse|odds|prediction|lineups|starting\s+xi|injury\s+report|"
+    r"how\s+to\s+watch|where\s+to\s+watch|watch\s+live|live\s+stream\s+free|"
+    r"dove\s+veder(?:la|lo|e)\s+in\s+tv|ecco\s+dove\s+vedere|"
+    r"so\s+sehen\s+sie|wo\s+läuft|jetzt\s+im\s+tv|"
+    r"tv\s+schedule\s+today|palinsesto\s+di\s+oggi|sport\s+in\s+tv\s+oggi|"
+    r"ascolti\s+tv|auditel|share\s+tv|tv\s+ratings|"
+    r"coupon|promo\s+code|black\s+friday|discount|sconto|abbonamento\s+in\s+offerta|"
+    r"recensione|review|smartphone|smart\s+tv|router|fibra\s+ottica|tariffa|giga"
+    r")\b",
+    re.I,
+)
 
 
-def _clean_wiki_race_name(ev_txt, default_lbl):
-    s = re.sub(r"\[[^\]]*\]", "", ev_txt or "").strip()
-    s = re.sub(r"\s+", " ", s)
-    if not s:
-        return default_lbl
-    s = re.sub(r"\b(DH|SL|GS|SG|AC|KB)\s+\d{2,4}\b", r"\1", s, flags=re.I)
-    m_code = re.fullmatch(r"(DH|SL|GS|SG|AC|KB)(?:\s*\(([MF])\))?", s, re.I)
-    if m_code:
-        code_map = {"DH": "Discesa Libera", "SL": "Slalom", "GS": "Slalom Gigante", "SG": "Super-G", "AC": "Combinata", "KB": "Combinata"}
-        base = code_map.get(m_code.group(1).upper(), m_code.group(1).upper())
-        return f"{base} ({m_code.group(2)})" if m_code.group(2) else base
-    return s
-
-
-def _parse_wiki_season_races(url, sport_name, comp_label):
-    out = []
-    season_start_yr = NOW.year if NOW.month >= 8 else (NOW.year - 1)
-    try:
-        r = http_get(url, headers=WIKI_HEADERS, timeout=16, impersonate=False)
-        if r.status_code != 200:
-            return out
-        sp = BeautifulSoup(r.text, "html.parser")
-        tables = sp.find_all("table", class_="wikitable")
-
-        # Pass 1: raccoglie mappa Evento -> Data dalle tabelle calendario/tappe (es. Grand Prix)
-        event_dates_map = {}
-        for tbl in tables:
-            grid = _expand_wiki_table(tbl)
-            if len(grid) < 2:
-                continue
-            hdrs = [re.sub(r"\s+", " ", c.get_text(" ", strip=True) if c else "").lower() for c in grid[0][1]]
-            c_dt = next((i for i, h in enumerate(hdrs) if "date" in h), -1)
-            c_ev = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("event", "competition", "stage", "grand prix", "venue", "location"))), -1)
-            if c_dt >= 0 and c_ev >= 0:
-                for _, cells in grid[1:]:
-                    if c_dt < len(cells) and c_ev < len(cells) and cells[c_dt] and cells[c_ev]:
-                        dt_found = _parse_wiki_date(cells[c_dt].get_text(" ", strip=True), season_start_yr)
-                        ev_key = re.sub(r"\[[^\]]*\]", "", cells[c_ev].get_text(" ", strip=True)).lower().strip()
-                        if dt_found and ev_key and len(ev_key) >= 4:
-                            event_dates_map[ev_key] = dt_found
-                            ev_key_noyr = re.sub(r"\b202\d(?:[–-]2\d)?\b", "", ev_key).strip()
-                            if len(ev_key_noyr) >= 4:
-                                event_dates_map.setdefault(ev_key_noyr, dt_found)
-
-        # Pass 2: tabelle podi
-        for tbl in tables:
-            grid = _expand_wiki_table(tbl)
-            if len(grid) < 2:
-                continue
-
-            # Controllo doppia riga intestazione se presente rowspan
-            has_rs2 = any(int(th.get("rowspan") or 1) >= 2 for th in grid[0][0].find_all("th") if th.get("rowspan"))
-            if has_rs2 and len(grid) >= 3:
-                hdrs = []
-                for idx in range(max(len(grid[0][1]), len(grid[1][1]))):
-                    p0 = grid[0][1][idx].get_text(" ", strip=True) if idx < len(grid[0][1]) and grid[0][1][idx] else ""
-                    p1 = grid[1][1][idx].get_text(" ", strip=True) if idx < len(grid[1][1]) and grid[1][1][idx] else ""
-                    hdrs.append(re.sub(r"\s+", " ", f"{p0} {p1}").strip().lower())
-                data_start = 2
-            else:
-                hdrs = [re.sub(r"\s+", " ", c.get_text(" ", strip=True) if c else "").lower() for c in grid[0][1]]
-                data_start = 1
-
-            hdr_joined = " | ".join(hdrs)
-            col_date = next((i for i, h in enumerate(hdrs) if "date" in h), -1)
-            col_venue = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("venue", "location", "place", "resort", "city", "site"))), -1)
-            col_event = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("event", "discipline", "type", "distance", "race", "hill", "competition"))), -1)
-            col_1st = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("winner", "1st", "gold", "first"))), -1)
-            col_2nd = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("second", "2nd", "silver", "runner-up"))), -1)
-            col_3rd = next((i for i, h in enumerate(hdrs) if any(k in h for k in ("third", "3rd", "bronze"))), -1)
-
-            if col_1st == -1 or (col_2nd == -1 and col_3rd == -1):
-                continue
-            # Esclude tabelle montepremi / distribuzione punti (es. "Prize money", "1st | 2nd | 3rd | 4th | 5th")
-            if any(k in hdr_joined for k in ("prize", "payout", "money", "distribution", "points")) or (any("4th" in h or "5th" in h for h in hdrs) and col_date == -1):
-                continue
-
-            sec_heading = ""
-            prev_h = tbl.find_previous(["h2", "h3", "h4"])
-            if prev_h:
-                sec_heading = re.sub(r"\[edit\]", "", prev_h.get_text(" ", strip=True)).strip()
-            cap = tbl.find("caption")
-            cap_txt = cap.get_text(" ", strip=True) if cap else ""
-            heading_date = _parse_wiki_date(cap_txt, season_start_yr) or _parse_wiki_date(sec_heading, season_start_yr)
-            if not heading_date and sec_heading:
-                sec_low = sec_heading.lower()
-                heading_date = next((d for k, d in event_dates_map.items() if k in sec_low), None)
-
-            gen_hint = ""
-            if re.search(r"\b(?:women|ladies)\b", f"{sec_heading} {cap_txt}", re.I):
-                gen_hint = "D"
-            elif re.search(r"\b(?:men)\b", f"{sec_heading} {cap_txt}", re.I):
-                gen_hint = "U"
-            elif re.search(r"\b(?:pair|ice\s*dance|mixed|team)\b", f"{sec_heading} {cap_txt}", re.I):
-                gen_hint = "Misto"
-
-            cur_date, cur_venue = heading_date, ""
-            for tr, cells in grid[data_start:]:
-                # Ignora righe di separazione / cancellazione con colspan largo
-                if any(int(td.get("colspan") or 1) >= 4 for td in tr.find_all(["td", "th"], recursive=False)):
-                    continue
-                if len(cells) <= col_1st:
-                    continue
-
-                if col_date >= 0 and col_date < len(cells) and cells[col_date]:
-                    d_parsed = _parse_wiki_date(cells[col_date].get_text(" ", strip=True), season_start_yr)
-                    if d_parsed:
-                        cur_date = d_parsed
-                    else:
-                        cur_date = heading_date
-
-                if col_venue >= 0 and col_venue < len(cells) and cells[col_venue]:
-                    v_cleaned = _clean_wiki_venue(cells[col_venue].get_text(" ", strip=True), season_start_yr)
-                    if v_cleaned:
-                        cur_venue = v_cleaned
-
-                ev_raw = re.sub(r"\[[^\]]*\]", "", cells[col_event].get_text(" ", strip=True)).strip() if (col_event >= 0 and col_event < len(cells) and cells[col_event]) else ""
-                ev_name = _clean_wiki_race_name(ev_raw, sec_heading or sport_name)
-
-                # Se manca col_date, prova a risalire dalla mappa tappe tramite nome evento o luogo
-                race_date = cur_date
-                if col_date == -1:
-                    ev_low = ev_raw.lower()
-                    race_date = (
-                        event_dates_map.get(ev_low)
-                        or next((d for k, d in event_dates_map.items() if k in ev_low or ev_low in k), None)
-                        or _parse_wiki_date(ev_raw, season_start_yr)
-                        or heading_date
-                    )
-                if not race_date or race_date > NOW.strftime("%Y-%m-%d"):
-                    continue
-
-                w1, n1, team1 = _parse_wiki_athlete_cell(cells[col_1st])
-                w2, n2, team2 = _parse_wiki_athlete_cell(cells[col_2nd]) if (col_2nd >= 0 and col_2nd < len(cells)) else ("", "", False)
-                w3, n3, team3 = _parse_wiki_athlete_cell(cells[col_3rd]) if (col_3rd >= 0 and col_3rd < len(cells)) else ("", "", False)
-                if not w1:
-                    continue
-
-                is_team_race = bool(team1 or team2 or team3 or re.search(r"\b(?:team|relay|staffetta|mixed\s+relay|ice\s+dance|pairs)\b", f"{ev_name} {sec_heading}", re.I))
-                if gen_hint and not re.search(r"\((?:U|D|Misto)\)|\b(?:Men|Women|Ladies|Uomini|Donne|Pairs|Dance)\b", ev_name, re.I):
-                    ev_name = f"{ev_name} ({gen_hint})"
-
-                venue_lbl = cur_venue if cur_venue else (ev_name if "grand prix" in ev_name.lower() else "")
-                comp_full = f"{comp_label} • {venue_lbl}" if venue_lbl and venue_lbl.lower() not in comp_label.lower() else comp_label
-                has_ita = any(n == "ITA" for n in (n1, n2, n3))
-                slug_id = re.sub(r"[^a-z0-9]+", "_", f"{sport_name}_{race_date}_{venue_lbl}_{ev_name}_{w1}".lower()).strip("_")[:95]
-                out.append({
-                    "id": slug_id,
-                    "data": race_date,
-                    "sport": sport_name,
-                    "competizione": comp_full,
-                    "luogo": venue_lbl,
-                    "gara": ev_name,
-                    "atleta": w1,
-                    "naz": n1,
-                    "argento": w2,
-                    "naz2": n2,
-                    "bronzo": w3,
-                    "naz3": n3,
-                    "has_ita": has_ita,
-                    "is_team": is_team_race,
-                })
-    except Exception:
-        pass
-    return out
-
-
-def _format_ibu_name(full_name):
-    parts = (full_name or "").strip().split()
-    if len(parts) >= 2 and parts[0].isupper():
-        return f"{' '.join(parts[1:])} {parts[0].title()}"
-    return (full_name or "").strip()
-
-
-def _parse_biathlon_ibu_api():
-    out = []
-    season_yr = NOW.year if NOW.month >= 8 else (NOW.year - 1)
-    season_id = f"{str(season_yr)[-2:]}{str(season_yr + 1)[-2:]}"
-    try:
-        r_ev = http_get(f"https://biathlonresults.com/modules/sportapi/api/Events?SeasonId={season_id}&Level=1", headers=HEADERS, timeout=14, impersonate=False)
-        if r_ev.status_code != 200:
-            return out
-        events = [e for e in (r_ev.json() or []) if (e.get("StartDate") or "")[:10] <= NOW.strftime("%Y-%m-%d")]
-        for ev in events:
-            ev_id = ev.get("EventId")
-            venue = (ev.get("ShortDescription") or ev.get("Description") or "").strip()
-            r_cp = http_get(f"https://biathlonresults.com/modules/sportapi/api/Competitions?EventId={ev_id}", headers=HEADERS, timeout=14, impersonate=False)
-            if r_cp.status_code != 200:
-                continue
-            for cp in (r_cp.json() or []):
-                dt_s = (cp.get("StartTime") or "")[:10]
-                if not dt_s or dt_s > NOW.strftime("%Y-%m-%d"):
-                    continue
-                race_id = cp.get("RaceId")
-                desc = (cp.get("ShortDescription") or cp.get("Description") or "Biathlon").strip()
-                is_team = bool(re.search(r"\b(?:relay|staffetta|mixed)\b", desc, re.I))
-                r_res = http_get(f"https://biathlonresults.com/modules/sportapi/api/Results?RaceId={race_id}", headers=HEADERS, timeout=14, impersonate=False)
-                if r_res.status_code != 200:
-                    continue
-                res_list = (r_res.json() or {}).get("Results") or []
-                if len(res_list) < 3:
-                    continue
-                p1, p2, p3 = res_list[0], res_list[1], res_list[2]
-                w1 = _format_ibu_name(p1.get("Name") or p1.get("ShortName"))
-                w2 = _format_ibu_name(p2.get("Name") or p2.get("ShortName"))
-                w3 = _format_ibu_name(p3.get("Name") or p3.get("ShortName"))
-                n1, n2, n3 = (p1.get("Nat") or "").upper(), (p2.get("Nat") or "").upper(), (p3.get("Nat") or "").upper()
-                if not w1:
-                    continue
-                slug_id = re.sub(r"[^a-z0-9]+", "_", f"biathlon_{dt_s}_{venue}_{desc}_{w1}".lower()).strip("_")[:95]
-                out.append({
-                    "id": slug_id,
-                    "data": dt_s,
-                    "sport": "Biathlon",
-                    "competizione": f"Coppa del Mondo • {venue}" if venue else "Coppa del Mondo",
-                    "luogo": venue,
-                    "gara": desc,
-                    "atleta": w1,
-                    "naz": n1,
-                    "argento": w2,
-                    "naz2": n2,
-                    "bronzo": w3,
-                    "naz3": n3,
-                    "has_ita": any(n == "ITA" for n in (n1, n2, n3)),
-                    "is_team": is_team,
-                })
-    except Exception:
-        pass
-    return out
-
-
-def _is_valid_olympic_record(g):
-    if not isinstance(g, dict):
+def _is_rights_article(title, desc):
+    full = f"{title} {desc}"
+    has_rights = bool(RIGHTS_KW_RE.search(full))
+    if BAD_NEWS_RE.search(title) and not re.search(
+        r"\b(?:diritti|rights|droits|derechos|acquis|rinnov|ausstieg|sichert)\b|rechte\b",
+        title,
+        re.I,
+    ):
         return False
-    w1, w2, w3 = (g.get("atleta") or "").strip(), (g.get("argento") or "").strip(), (g.get("bronzo") or "").strip()
-    if not w1 or not g.get("data") or not g.get("sport"):
+    if not has_rights:
         return False
-    if any(_NON_ATHLETE_RE.search(x) for x in (w1, w2, w3) if x):
-        return False
-    luogo = (g.get("luogo") or "").strip()
-    if luogo and _parse_wiki_date(luogo, NOW.year if NOW.month >= 8 else (NOW.year - 1)):
-        return False
-    # Scarta vecchi record GP pattinaggio con data finta NOW (2026-12-12) se non sono Grand Prix Final
-    if g.get("sport") == "Pattinaggio Artistico" and g.get("data") == "2026-12-12" and "final" not in f"{g.get('gara','')} {g.get('luogo','')}".lower():
+    if not SPORT_OR_COMP_RE.search(full):
         return False
     return True
 
 
-def genera_sport_olimpici():
-    print("🏔️ Raccolta risultati gare Sport Olimpici & Invernali (stagione corrente + classifica vittorie)...")
-    s_yr = NOW.year if NOW.month >= 8 else (NOW.year - 1)
-    season_wiki = f"{s_yr}–{str(s_yr + 1)[-2:]}"
+def _scarica_sportdigital_presse():
+    """Legge i comunicati stampa ufficiali di Sportdigital (spesso non indicizzati in tempo reale su RSS)."""
+    out = []
+    try:
+        raw = http_get("https://www.sportdigital.de/presse", timeout=14, impersonate=True)
+        if not raw:
+            return out
+        html = raw.decode("utf-8", errors="replace") if isinstance(raw, bytes) else raw
+        soup = BeautifulSoup(html, "html.parser")
+        seen_t = set()
+        for blk in soup.find_all(["div", "li", "article", "p"]):
+            txt = re.sub(r"\s+", " ", blk.get_text(" ", strip=True)).strip()
+            if len(txt) < 25 or len(txt) > 360:
+                continue
+            m = re.match(r"^(\d{1,2}\.\d{1,2}\.\d{4})\s*[:\-–]?\s*(.+)$", txt)
+            if not m:
+                continue
+            d_str, headline = m.group(1), m.group(2).strip()
+            headline = re.sub(r"\s*PDF-Download.*$", "", headline, flags=re.I).strip()
+            if len(headline) < 15 or headline.lower() in seen_t:
+                continue
+            if not re.search(r"sportdigital|pokal|cup|liga|rechte|fußball|fussball|coupe|türkiye|league|rugby|wsl", headline, re.I):
+                continue
+            seen_t.add(headline.lower())
+            out.append({
+                "title": f"Sportdigital: {headline}",
+                "desc": "Comunicato ufficiale Sportdigital sui nuovi diritti TV acquisiti.",
+                "url": "https://www.sportdigital.de/presse",
+                "pub": d_str,
+                "source": "Sportdigital Presse",
+            })
+    except Exception:
+        pass
+    return out
 
-    wiki_sources = [
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Alpine_Ski_World_Cup", "Sci Alpino", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Cross-Country_World_Cup", "Sci di Fondo", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Ski_Jumping_World_Cup", "Salto con gli Sci", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Nordic_Combined_World_Cup", "Combinata Nordica", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Freestyle_Ski_World_Cup", "Sci Freestyle", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_FIS_Snowboard_World_Cup", "Snowboard", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_Bobsleigh_World_Cup", "Bob", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_Skeleton_World_Cup", "Skeleton", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_Luge_World_Cup", "Slittino", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_ISU_Speed_Skating_World_Cup", "Pattinaggio di Velocità", "Coppa del Mondo"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_ISU_Short_Track_World_Tour", "Short Track", "World Tour"),
-        (f"https://en.wikipedia.org/wiki/{season_wiki}_ISU_Grand_Prix_of_Figure_Skating", "Pattinaggio Artistico", "Grand Prix ISU"),
+
+def aggiorna_diritti_tv():
+    print("📰 Aggiorno sezione Diritti TV (fonti media-sport + canali guida)...")
+    guide_patterns = _build_guide_channel_patterns()
+    transl_cache = _load_transl_cache()
+
+    rss_sources = [
+        ("Digital-News", "https://www.digital-news.it/rss/"),
+        ("Calcio e Finanza", "https://www.calcioefinanza.it/feed/"),
+        ("SportCalcioNews", "https://www.sportcalcionews.it/feed/"),
+        ("OA Sport", "https://www.oasport.it/feed/"),
+        ("Broadband TV News", "https://www.broadbandtvnews.com/feed/"),
+        ("World Soccer Talk", "https://worldsoccertalk.com/feed/"),
+        ("Awful Announcing", "https://awfulannouncing.com/feed"),
+        ("SportsPro", "https://www.sportspromedia.com/feed/"),
+        ("Sportcal", "https://www.sportcal.com/feed/"),
+        ("Digitalfernsehen.de", "https://www.digitalfernsehen.de/feed/"),
+        ("Quotenmeter.de", "https://www.quotenmeter.de/rss/news.xml"),
+        ("Motorsport-Total.com", "https://www.motorsport-total.com/rss_f1.xml"),
+        ("MediaSportif FR", "https://www.mediasportif.fr/feed/"),
+        ("L'Équipe Médias", "https://www.lequipe.fr/rss/actu_rss_Medias.xml"),
+        ("MundoPlus ES", "https://www.mundoplus.tv/feed/"),
+        ("Futebol na TV BR", "https://www.futebolnatv.com.br/feed/"),
+        ("MKT Esportivo BR", "https://www.mktesportivo.com/feed/"),
+        ("Maquina do Esporte BR", "https://maquinadoesporte.com.br/feed/"),
     ]
 
-    nuove_gare = []
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
-    futs = {ex.submit(_parse_wiki_season_races, u, sp, cp): sp for u, sp, cp in wiki_sources}
-    futs[ex.submit(_parse_biathlon_ibu_api)] = "Biathlon"
-    done, not_done = concurrent.futures.wait(futs, timeout=45)
-    for fut in done:
+    gn_guide = [
+        ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('("diritti tv" OR "diritti televisivi" OR "in chiaro") (DAZN OR Sky OR Rai OR Mediaset OR Prime Video OR Eurosport OR Discovery OR Sportitalia OR SuperTennis OR "LBA TV" OR PallamanoTV)') + "&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('("diritti tv" OR acquisisce OR rinnova OR esclusiva) (Serie A OR Champions OR Formula 1 OR MotoGP OR NBA OR Tennis OR Sport)') + "&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News EN", "https://news.google.com/rss/search?q=" + quote_plus('("broadcast rights" OR "TV rights" OR "media rights") (DAZN OR Sky OR ESPN OR BBC OR ITV OR TNT OR NBC OR CBS OR FOX OR Prime OR Sportdigital OR RTL)') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+        ("Google News DE", "https://news.google.com/rss/search?q=" + quote_plus('(RTL OR Sky OR DAZN OR ARD OR ZDF OR Sportdigital OR MagentaSport OR Dyn) (Übertragungsrechte OR TV-Rechte OR Senderechte OR Formel-1-Rechte OR Pokalrechte OR Rechte)') + "&hl=de&gl=DE&ceid=DE:de"),
+        ("Google News DE", "https://news.google.com/rss/search?q=" + quote_plus('("RTL" "Formel 1" Rechte) OR ("Sportdigital" Rechte Pokal) OR ("Sportdigital" "Coupe de France")') + "&hl=de&gl=DE&ceid=DE:de"),
+        ("Google News ES", "https://news.google.com/rss/search?q=" + quote_plus('("derechos tv" OR "derechos de emisión" OR "derechos audiovisuales") (DAZN OR Movistar OR RTVE OR Teledeporte OR LaLiga)') + "&hl=es&gl=ES&ceid=ES:es"),
+        ("Google News FR", "https://news.google.com/rss/search?q=" + quote_plus('("droits tv" OR "droits télé" OR "droits de diffusion") (Canal+ OR beIN OR DAZN OR L\'Équipe OR France Télévisions OR TF1)') + "&hl=fr&gl=FR&ceid=FR:fr"),
+        ("Google News BR", "https://news.google.com/rss/search?q=" + quote_plus('("direitos de transmissão" OR "direitos de TV") (Globo OR CazéTV OR ESPN OR Cazé OR SBT OR Record OR Xsports OR GOAT)') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419"),
+        ("Google News TR", "https://news.google.com/rss/search?q=" + quote_plus('("yayın hakları") (TRT OR beIN OR S Sport OR Exxen OR TV8 OR A Spor)') + "&hl=tr&gl=TR&ceid=TR:tr"),
+    ]
+
+    all_feeds = rss_sources + gn_guide
+    cutoff_dt = NOW - timedelta(days=30)
+
+    raw_items = []
+    for src_name, url in all_feeds:
+        raw = http_get(url, timeout=16, impersonate=False)
+        if not raw:
+            continue
+        txt = raw.decode("utf-8", errors="replace") if isinstance(raw, bytes) else raw
+        for it in _extract_rss_items(txt):
+            if not it["source"]:
+                it["source"] = src_name
+            raw_items.append(it)
+
+    raw_items.extend(_scarica_sportdigital_presse())
+
+    existing_by_url = {}
+    if os.path.exists(OUTPUT_DIRITTI):
         try:
-            nuove_gare.extend(fut.result())
+            with open(OUTPUT_DIRITTI, "r", encoding="utf-8") as f:
+                old_d = json.load(f)
+                for n in old_d.get("notizie", []):
+                    if n.get("url"):
+                        existing_by_url[n["url"]] = n
         except Exception:
             pass
-    if not_done:
-        skipped = [futs[f] for f in not_done]
-        print(f"⚠️ Timeout parziale sport olimpici ({len(skipped)}): {', '.join(skipped)}")
-    ex.shutdown(wait=False, cancel_futures=True)
 
-    raw_storico = _load_json_dict(OLIMPICI_STORICO_FILE)
-    storico = {k: v for k, v in raw_storico.items() if _is_valid_olympic_record(v)}
-    purged = len(raw_storico) - len(storico)
-    if purged > 0:
-        print(f"🧹 Rimossi {purged} record non validi dallo storico olimpico")
+    results = []
+    seen_titles = set()
+    seen_urls = set()
 
-    for g in nuove_gare:
-        if _is_valid_olympic_record(g):
-            storico[g["id"]] = g
+    for it in raw_items:
+        title = it["title"]
+        desc = it["desc"]
+        url = it["url"]
+        if not title or not url:
+            continue
 
-    tutte_gare = sorted(storico.values(), key=lambda x: (x.get("data", ""), x.get("sport", ""), x.get("gara", "")), reverse=True)
-    _save_json_dict(OLIMPICI_STORICO_FILE, storico)
+        if " - " in title and it["source"].startswith("Google News"):
+            parts = title.rsplit(" - ", 1)
+            if len(parts[1]) <= 40:
+                title = parts[0].strip()
+                it["source"] = parts[1].strip()
 
-    cutoff_14 = (NOW - timedelta(days=14)).strftime("%Y-%m-%d")
-    gare_recenti = [g for g in tutte_gare if g.get("data", "") >= cutoff_14]
+        desc_clean = desc
+        if desc_clean.lower().startswith(title.lower()[:40]):
+            desc_clean = desc_clean[len(title):].strip(" -–—:.")
+        if len(desc_clean) > 220:
+            desc_clean = desc_clean[:217].rsplit(" ", 1)[0] + "..."
+
+        dt = _parse_pubdate(it["pub"]) or NOW
+        if dt < cutoff_dt:
+            continue
+
+        full = f"{title} {desc_clean}"
+        if not _is_rights_article(title, desc_clean):
+            continue
+
+        matched_chs = []
+        for lbl, pat in guide_patterns:
+            if re.search(pat, full, re.I):
+                if lbl not in matched_chs:
+                    matched_chs.append(lbl)
+        if not matched_chs:
+            continue
+
+        t_norm = re.sub(r"[^a-z0-9]", "", title.lower())[:55]
+        if url in seen_urls or t_norm in seen_titles:
+            continue
+        seen_urls.add(url)
+        seen_titles.add(t_norm)
+
+        old_item = existing_by_url.get(url)
+        if old_item and old_item.get("titolo") and _looks_italian(old_item["titolo"]):
+            titolo_it = old_item["titolo"]
+            riassunto_it = old_item.get("riassunto", "")
+        else:
+            titolo_it = _translate_rights_text(title, transl_cache)
+            riassunto_it = _translate_rights_text(desc_clean, transl_cache) if desc_clean else ""
+
+        results.append({
+            "titolo": titolo_it,
+            "titolo_orig": title if titolo_it != title else "",
+            "riassunto": riassunto_it,
+            "url": url,
+            "fonte": it["source"],
+            "data_str": dt.strftime("%d/%m/%Y"),
+            "ts": int(dt.timestamp()),
+            "canali": matched_chs[:5],
+            "lingua": "IT" if _looks_italian(title) else "Tradotta in IT",
+        })
+
+    for old_item in existing_by_url.values():
+        u = old_item.get("url", "")
+        ts = old_item.get("ts", 0)
+        if not u or u in seen_urls or ts < int(cutoff_dt.timestamp()):
+            continue
+        full_old = f"{old_item.get('titolo', '')} {old_item.get('titolo_orig', '')} {old_item.get('riassunto', '')}"
+        if not _is_rights_article(old_item.get("titolo", ""), old_item.get("riassunto", "")):
+            continue
+        matched_chs = [lbl for lbl, pat in guide_patterns if re.search(pat, full_old, re.I)]
+        if not matched_chs:
+            continue
+        old_item["canali"] = matched_chs[:5]
+        t_norm = re.sub(r"[^a-z0-9]", "", old_item.get("titolo", "").lower())[:55]
+        if t_norm not in seen_titles:
+            seen_urls.add(u)
+            seen_titles.add(t_norm)
+            results.append(old_item)
+
+    results.sort(key=lambda x: x.get("ts", 0), reverse=True)
+    results = results[:60]
+
+    _save_transl_cache(transl_cache)
+
+    out_diritti = {
+        "aggiornato": NOW.strftime("%Y-%m-%d %H:%M"),
+        "totale": len(results),
+        "notizie": results,
+    }
+    with open(OUTPUT_DIRITTI, "w", encoding="utf-8") as f:
+        json.dump(out_diritti, f, ensure_ascii=False, indent=2)
+    print(f"📰 Salvate {len(results)} notizie Diritti TV in {OUTPUT_DIRITTI}")
+
+# ==============================================================================
+# 2. SPORT OLIMPICI (PODI & VITTORIE — STORICO PULITO DAL 2026-12-12)
+# ==============================================================================
+WIKI_OLY_HEADERS = {
+    "User-Agent": "GuidaTVSportivaBot/1.0 (https://github.com/semprejuve/guida-tv)",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+BAD_OLY_TEXT_RE = re.compile(
+    r"\b(?:cancelled|canceled|postponed|rescheduled|abandoned|not\s+held|no\s+race|due\s+to|"
+    r"snowfall|lack\s+of\s+snow|strong\s+winds?|high\s+winds?|fog|rain|weather|warm\s+weather|"
+    r"tbd|tba|n/a|none|event|date|winner|second|third|notes|venue|location|discipline|"
+    r"val\s+gardena|beaver\s+creek|alta\s+badia|st\.?\s*moritz|cortina|chongqing|titisee)\b",
+    re.I,
+)
+
+
+def _clean_wiki_text(el):
+    if el is None:
+        return ""
+    for sup in el.find_all(["sup", "span"], class_=re.compile(r"reference|sortkey|mw-editsection", re.I)):
+        sup.decompose()
+    for sup in el.find_all("sup"):
+        sup.decompose()
+    txt = re.sub(r"\[[^\]]+\]", "", el.get_text(" ", strip=True))
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt
+
+
+def _extract_athlete_and_noc(cell_el, cell_txt):
+    txt = re.sub(r"\s*\(\s*[A-Z]{3}\s*\)\s*", " ", cell_txt or "").strip()
+    txt = re.sub(r"\s+", " ", txt).strip(" ,;-–—")
+    naz = ""
+    if cell_el is not None:
+        for sp in cell_el.find_all(["span", "a"]):
+            st = (sp.get_text(" ", strip=True) or "").strip()
+            if re.match(r"^[A-Z]{3}$", st):
+                naz = st
+                break
+        if not naz:
+            for img in cell_el.find_all("img", alt=True):
+                alt = (img.get("alt") or "").strip()
+                if re.match(r"^[A-Z]{3}$", alt):
+                    naz = alt
+                    break
+    if not naz:
+        m_noc = re.search(r"\b([A-Z]{3})\b", cell_txt or "")
+        if m_noc:
+            naz = m_noc.group(1)
+            txt = re.sub(rf"\b{naz}\b", "", txt).strip(" ()-,")
+    txt = re.sub(r"^(?:1\.|2\.|3\.|1st|2nd|3rd)\s+", "", txt).strip()
+    txt = re.sub(r"\s+\d{1,2}[:.]\d{2}(?:[:.]\d+)?$", "", txt).strip()
+    if len(txt) < 2 or BAD_OLY_TEXT_RE.search(txt):
+        return "", ""
+    return txt, naz
+
+
+def _parse_wiki_date(txt, default_year=2026):
+    s = re.sub(r"\s+", " ", (txt or "")).strip()
+    if not s:
+        return None
+    m_iso = re.search(r"\b(202[5-9])-(\d{2})-(\d{2})\b", s)
+    if m_iso:
+        return f"{m_iso.group(1)}-{m_iso.group(2)}-{m_iso.group(3)}"
+
+    m1 = re.search(
+        r"\b(\d{1,2})\s+(january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)(?:\s+(202\d))?\b",
+        s,
+        re.I,
+    )
+    if m1:
+        d_num = int(m1.group(1))
+        m_num = MONTHS_EN_IT.get(m1.group(2).lower())
+        yr = int(m1.group(3)) if m1.group(3) else (2026 if m_num >= 10 else 2027)
+        if m_num:
+            try:
+                return datetime(yr, m_num, d_num).strftime("%Y-%m-%d")
+            except Exception:
+                return None
+
+    m2 = re.search(
+        r"\b(january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(202\d))?\b",
+        s,
+        re.I,
+    )
+    if m2:
+        m_num = MONTHS_EN_IT.get(m2.group(1).lower())
+        d_num = int(m2.group(2))
+        yr = int(m2.group(3)) if m2.group(3) else (2026 if m_num >= 10 else 2027)
+        if m_num:
+            try:
+                return datetime(yr, m_num, d_num).strftime("%Y-%m-%d")
+            except Exception:
+                return None
+    return None
+
+
+def _is_valid_olympic_record(rec):
+    if not isinstance(rec, dict):
+        return False
+    d_str = (rec.get("data") or "").strip()
+    if not re.match(r"^202\d-\d{2}-\d{2}$", d_str):
+        return False
+    if d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+        return False
+    gara = (rec.get("gara") or "").strip()
+    if not gara or re.search(r"\b(?:cnx|cancelled|canceled|postponed)\b", gara, re.I):
+        return False
+    podio = rec.get("podio") or []
+    if not podio or not isinstance(podio, list):
+        return False
+    oro = podio[0].get("atleta", "").strip() if podio else ""
+    if len(oro) < 3 or BAD_OLY_TEXT_RE.search(oro):
+        return False
+    luogo = (rec.get("luogo") or "").strip().lower()
+    if luogo and oro.lower() == luogo:
+        return False
+    return True
+
+
+def _expand_wiki_table(tbl):
+    """Espande rowspan e colspan preservando sia testo che elemento HTML della cella."""
+    rows = tbl.find_all("tr")
+    grid = []
+    span_map = {}
+    for r_idx, tr in enumerate(rows):
+        cells = tr.find_all(["th", "td"])
+        row_cells = []
+        c_idx = 0
+        while True:
+            while (r_idx, c_idx) in span_map:
+                row_cells.append(span_map.pop((r_idx, c_idx)))
+            if not cells:
+                break
+            cell = cells.pop(0)
+            cs = int(cell.get("colspan", 1) or 1)
+            rs = int(cell.get("rowspan", 1) or 1)
+            txt = _clean_wiki_text(cell)
+            item = (txt, cell)
+            for dc in range(cs):
+                cur_c = c_idx + dc
+                row_cells.append(item)
+                for dr in range(1, rs):
+                    span_map[(r_idx + dr, cur_c)] = item
+            c_idx += cs
+        while (r_idx, c_idx) in span_map:
+            row_cells.append(span_map.pop((r_idx, c_idx)))
+        if row_cells:
+            grid.append(row_cells)
+    return grid
+
+
+def _normalize_winter_event_name(ev_raw, disc):
+    s = re.sub(r"\s+", " ", (ev_raw or "")).strip(" -–—:")
+    if disc == "Salto con gli Sci":
+        s = re.sub(r"^\(\s*", "", s)
+        s = re.sub(r"\s*\(\s+", " (", s)
+        if re.match(r"^[A-ZÀ-ÿ\s-]+HS\d+", s) and not re.search(r"\b(?:Individual|Team|Super|Mixed)\b", s, re.I):
+            m_hs = re.search(r"(HS\d+)", s, re.I)
+            s = f"{m_hs.group(1).upper()} Individuale" if m_hs else s
+    s = re.sub(r"\b(Men'?s|Men)\b", "(U)", s, flags=re.I)
+    s = re.sub(r"\b(Women'?s|Women|Ladies)\b", "(D)", s, flags=re.I)
+    s = re.sub(r"\bMixed\b", "(Misto)", s, flags=re.I)
+    s = re.sub(r"\(\s*\(U\)\s*\)", "(U)", s)
+    s = re.sub(r"\(\s*\(D\)\s*\)", "(D)", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
+    out = []
+    try:
+        r = http_get(url, headers=WIKI_OLY_HEADERS, timeout=18, impersonate=False)
+        if not r or r.status_code != 200:
+            return out
+        sp = BeautifulSoup(r.text, "html.parser")
+        for tbl in sp.find_all("table", class_=re.compile(r"wikitable")):
+            grid = _expand_wiki_table(tbl)
+            if len(grid) < 2:
+                continue
+            hdr = [c[0].lower() for c in grid[0]]
+            idx_date = next((i for i, h in enumerate(hdr) if "date" in h), -1)
+            idx_venue = next((i for i, h in enumerate(hdr) if any(k in h for k in ("venue", "location", "site", "place", "city"))), -1)
+            idx_ev = next((i for i, h in enumerate(hdr) if any(k in h for k in ("event", "discipline", "race", "distance"))), -1)
+            idx_1 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("winner", "1st", "gold"))), -1)
+            idx_2 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("second", "2nd", "silver"))), -1)
+            idx_3 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("third", "3rd", "bronze"))), -1)
+            if idx_date == -1 or idx_1 == -1:
+                continue
+
+            page_text_low = sp.find("h1").get_text(" ", strip=True).lower() if sp.find("h1") else ""
+            gen_hint = "(D)" if "women" in page_text_low else ("(U)" if "men" in page_text_low else "")
+
+            for row in grid[1:]:
+                if max(idx_date, idx_1) >= len(row):
+                    continue
+                d_str = _parse_wiki_date(row[idx_date][0])
+                if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+                    continue
+                row_full_low = " ".join(c[0].lower() for c in row)
+                if re.search(r"\b(?:cancelled|canceled|postponed|rescheduled|cnx)\b", row_full_low):
+                    continue
+
+                luogo = row[idx_venue][0] if 0 <= idx_venue < len(row) else ""
+                luogo = re.sub(r"\(\s+", "(", luogo).strip()
+                ev_raw = row[idx_ev][0] if 0 <= idx_ev < len(row) else disc
+                ev_name = _normalize_winter_event_name(ev_raw or disc, disc)
+                if gen_hint and "(U)" not in ev_name and "(D)" not in ev_name and "(Misto)" not in ev_name:
+                    ev_name = f"{ev_name} {gen_hint}".strip()
+
+                p1_name, p1_noc = _extract_athlete_and_noc(row[idx_1][1], row[idx_1][0])
+                if not p1_name:
+                    continue
+                p2_name, p2_noc = _extract_athlete_and_noc(row[idx_2][1], row[idx_2][0]) if 0 <= idx_2 < len(row) else ("", "")
+                p3_name, p3_noc = _extract_athlete_and_noc(row[idx_3][1], row[idx_3][0]) if 0 <= idx_3 < len(row) else ("", "")
+
+                podio = [{"medaglia": "oro", "atleta": p1_name, "naz": p1_noc, "tempo": "", "wr": False}]
+                if p2_name:
+                    podio.append({"medaglia": "argento", "atleta": p2_name, "naz": p2_noc, "tempo": "", "wr": False})
+                if p3_name:
+                    podio.append({"medaglia": "bronzo", "atleta": p3_name, "naz": p3_noc, "tempo": "", "wr": False})
+
+                has_ita = any(p["naz"] == "ITA" for p in podio)
+                slug = re.sub(r"[^a-z0-9]+", "_", f"{disc}_{d_str}_{luogo}_{ev_name}_{p1_name}".lower()).strip("_")
+                rec = {
+                    "id": slug,
+                    "data": d_str,
+                    "disciplina": disc,
+                    "competizione": comp,
+                    "gara": ev_name,
+                    "luogo": luogo,
+                    "has_ita": has_ita,
+                    "has_wr": False,
+                    "podio": podio,
+                }
+                if _is_valid_olympic_record(rec):
+                    out.append(rec)
+    except Exception as e:
+        print(f"⚠️ Errore Wiki {disc}: {e}")
+    return out
+
+
+def _parse_biathlon_ibu_api():
+    """Legge risultati ufficiali IBU (biathlonresults.com) solo da OLIMPICI_START_DATE in poi."""
+    out = []
+    hdrs = {"User-Agent": WIKI_OLY_HEADERS["User-Agent"], "Accept": "application/json"}
+    base_hosts = ("https://biathlonresults.com/modules/sportapi/api", "https://api.biathlonresults.com/modules/sportapi/api")
+    active_base = None
+    season_id = "2627"
+
+    for base in base_hosts:
+        try:
+            rs = http_get(f"{base}/Seasons", headers=hdrs, timeout=12, impersonate=False)
+            if rs and rs.status_code == 200 and rs.text.strip().startswith("["):
+                active_base = base
+                for s in rs.json():
+                    desc_s = str(s.get("Description") or "")
+                    if "2026/2027" in desc_s or "26/27" in desc_s or s.get("IsActive") is True:
+                        season_id = s.get("SeasonId") or season_id
+                        if "2026" in desc_s:
+                            break
+                break
+        except Exception:
+            pass
+
+    if not active_base:
+        return out
+
+    try:
+        re_ev = http_get(f"{active_base}/Events?SeasonId={season_id}&Level=1", headers=hdrs, timeout=15, impersonate=False)
+        if not re_ev or re_ev.status_code != 200 or not re_ev.text.strip().startswith("["):
+            return out
+        events = re_ev.json()
+        for ev in events:
+            ev_id = ev.get("EventId")
+            ev_end = str(ev.get("EndDate") or "")[:10]
+            ev_start = str(ev.get("StartDate") or "")[:10]
+            luogo = (ev.get("ShortDescription") or ev.get("Description") or "").strip()
+            if not ev_id or (ev_end and ev_end < OLIMPICI_START_DATE) or (ev_start and ev_start > TODAY_STR):
+                continue
+
+            rc = http_get(f"{active_base}/Competitions?EventId={ev_id}", headers=hdrs, timeout=15, impersonate=False)
+            if not rc or rc.status_code != 200 or not rc.text.strip().startswith("["):
+                continue
+            for comp in rc.json():
+                race_id = comp.get("RaceId")
+                st_str = str(comp.get("StartTime") or "")[:10]
+                if not race_id or not st_str or st_str < OLIMPICI_START_DATE or st_str > TODAY_STR:
+                    continue
+                gara_desc = (comp.get("ShortDescription") or comp.get("Description") or "").strip()
+                rr = http_get(f"{active_base}/Results?RaceId={race_id}", headers=hdrs, timeout=15, impersonate=False)
+                if not rr or rr.status_code != 200 or not rr.text.strip().startswith("{"):
+                    continue
+                res_list = rr.json().get("Results") or []
+                podio_raw = []
+                for r_item in res_list:
+                    rk_s = str(r_item.get("Rank") or r_item.get("ResultOrder") or "").strip().rstrip(".")
+                    if not rk_s.isdigit():
+                        continue
+                    rk = int(rk_s)
+                    if 1 <= rk <= 3:
+                        nm = (r_item.get("Name") or r_item.get("ShortName") or "").strip()
+                        nat = (r_item.get("Nat") or "").strip().upper()
+                        tm = (r_item.get("TotalTime") or "").strip()
+                        if nm:
+                            podio_raw.append((rk, nm, nat, tm))
+                podio_raw.sort(key=lambda x: x[0])
+                if len(podio_raw) < 3:
+                    continue
+                med_names = {1: "oro", 2: "argento", 3: "bronzo"}
+                podio = [
+                    {"medaglia": med_names[rk], "atleta": nm, "naz": nat, "tempo": tm, "wr": False}
+                    for rk, nm, nat, tm in podio_raw[:3]
+                ]
+                rec = {
+                    "id": f"ibu_{race_id}",
+                    "data": st_str,
+                    "disciplina": "Biathlon",
+                    "competizione": "Coppa del Mondo",
+                    "gara": gara_desc,
+                    "luogo": luogo,
+                    "has_ita": any(p["naz"] == "ITA" for p in podio),
+                    "has_wr": False,
+                    "podio": podio,
+                }
+                if _is_valid_olympic_record(rec):
+                    out.append(rec)
+    except Exception as e:
+        print(f"⚠️ Errore Biathlon IBU API: {e}")
+    return out
+
+
+def _parse_isu_grand_prix():
+    """Legge podi Grand Prix Finale Pattinaggio Artistico solo se con data >= OLIMPICI_START_DATE."""
+    out = []
+    url = "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"
+    try:
+        r = http_get(url, headers=WIKI_OLY_HEADERS, timeout=18, impersonate=False)
+        if not r or r.status_code != 200:
+            return out
+        sp = BeautifulSoup(r.text, "html.parser")
+        for tbl in sp.find_all("table", class_=re.compile(r"wikitable")):
+            grid = _expand_wiki_table(tbl)
+            if len(grid) < 2:
+                continue
+            hdr = [c[0].lower() for c in grid[0]]
+            if not any("gold" in h or "1st" in h for h in hdr):
+                continue
+            idx_ev = next((i for i, h in enumerate(hdr) if any(k in h for k in ("event", "discipline", "competition"))), 0)
+            idx_d = next((i for i, h in enumerate(hdr) if "date" in h), -1)
+            idx_1 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("gold", "1st"))), -1)
+            idx_2 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("silver", "2nd"))), -1)
+            idx_3 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("bronze", "3rd"))), -1)
+            if idx_1 == -1 or idx_d == -1:
+                continue
+            for row in grid[1:]:
+                if max(idx_1, idx_d) >= len(row):
+                    continue
+                d_str = _parse_wiki_date(row[idx_d][0])
+                if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+                    continue
+                ev_name = row[idx_ev][0] if idx_ev < len(row) else "Grand Prix Final"
+                p1_n, p1_c = _extract_athlete_and_noc(row[idx_1][1], row[idx_1][0])
+                p2_n, p2_c = _extract_athlete_and_noc(row[idx_2][1], row[idx_2][0]) if 0 <= idx_2 < len(row) else ("", "")
+                p3_n, p3_c = _extract_athlete_and_noc(row[idx_3][1], row[idx_3][0]) if 0 <= idx_3 < len(row) else ("", "")
+                if not p1_n:
+                    continue
+                podio = [{"medaglia": "oro", "atleta": p1_n, "naz": p1_c, "tempo": "", "wr": False}]
+                if p2_n:
+                    podio.append({"medaglia": "argento", "atleta": p2_n, "naz": p2_c, "tempo": "", "wr": False})
+                if p3_n:
+                    podio.append({"medaglia": "bronzo", "atleta": p3_n, "naz": p3_c, "tempo": "", "wr": False})
+                rec = {
+                    "id": re.sub(r"[^a-z0-9]+", "_", f"fig_{d_str}_{ev_name}_{p1_n}".lower()).strip("_"),
+                    "data": d_str,
+                    "disciplina": "Pattinaggio Artistico",
+                    "competizione": "ISU Grand Prix Final",
+                    "gara": ev_name,
+                    "luogo": "Chongqing",
+                    "has_ita": any(p["naz"] == "ITA" for p in podio),
+                    "has_wr": False,
+                    "podio": podio,
+                }
+                if _is_valid_olympic_record(rec):
+                    out.append(rec)
+    except Exception as e:
+        print(f"⚠️ Errore Wiki ISU GP: {e}")
+    return out
+
+
+def aggiorna_sport_olimpici():
+    print(f"🏅 Aggiorno sezione Sport Olimpici (storico pulito dal {OLIMPICI_START_DATE})...")
+    wiki_sources = [
+        ("Sci Alpino", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"),
+        ("Sci di Fondo", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Cross-Country_World_Cup"),
+        ("Salto con gli Sci", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"),
+        ("Combinata Nordica", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Nordic_Combined_World_Cup"),
+        ("Snowboard", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Snowboard_World_Cup"),
+        ("Sci Freestyle", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Freestyle_Ski_World_Cup"),
+        ("Biathlon", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"),
+        ("Speed Skating", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Speed_Skating_World_Cup"),
+        ("Short Track", "World Tour", "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Short_Track_World_Tour"),
+        ("Bob", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bobsleigh_World_Cup"),
+        ("Skeleton", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Skeleton_World_Cup"),
+        ("Slittino", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Luge_World_Cup"),
+    ]
+
+    storico = {}
+    if os.path.exists(OLIMPICI_STORICO_FILE):
+        try:
+            with open(OLIMPICI_STORICO_FILE, "r", encoding="utf-8") as f:
+                raw_st = json.load(f)
+                if isinstance(raw_st, dict):
+                    for k, rec in raw_st.items():
+                        if _is_valid_olympic_record(rec):
+                            storico[k] = rec
+        except Exception:
+            pass
+
+    nuove = []
+    for disc, comp, w_url in wiki_sources:
+        nuove.extend(_parse_wiki_season_races(w_url, disc, comp))
+    nuove.extend(_parse_biathlon_ibu_api())
+    nuove.extend(_parse_isu_grand_prix())
+
+    # Deduplica per stessa gara/giorno/disciplina (gestisce pareggi al 1° posto senza doppioni)
+    by_race_sig = {}
+    for rec in list(storico.values()) + nuove:
+        if not _is_valid_olympic_record(rec):
+            continue
+        sig = (rec["data"], rec["disciplina"], re.sub(r"[^a-z0-9]", "", rec["gara"].lower()))
+        if sig not in by_race_sig:
+            by_race_sig[sig] = rec
+        else:
+            existing = by_race_sig[sig]
+            p_ex = existing["podio"][0]["atleta"]
+            p_new = rec["podio"][0]["atleta"]
+            if p_new not in p_ex and len(rec["podio"]) >= len(existing["podio"]):
+                if not (rec["podio"][1]["atleta"] if len(rec["podio"]) > 1 else ""):
+                    # Pari merito al 1° posto: unisce i vincitori
+                    existing["podio"][0]["atleta"] = f"{p_ex} / {p_new}"
+                    existing["has_ita"] = existing["has_ita"] or rec["has_ita"]
+                else:
+                    by_race_sig[sig] = rec
+
+    clean_storico = {r["id"]: r for r in by_race_sig.values()}
+    with open(OLIMPICI_STORICO_FILE, "w", encoding="utf-8") as f:
+        json.dump(clean_storico, f, ensure_ascii=False, indent=2)
+
+    all_races = sorted(clean_storico.values(), key=lambda x: (x["data"], x["disciplina"], x["gara"]), reverse=True)
 
     wins = {}
-    for g in tutte_gare:
-        if g.get("is_team"):
-            continue
-        ath = (g.get("atleta") or "").strip()
-        if not ath or _NON_ATHLETE_RE.search(ath) or _country_to_noc(ath):
-            continue
-        k = (ath, g.get("naz", ""), g.get("sport", ""))
-        wins[k] = wins.get(k, 0) + 1
-    classifica_vittorie = sorted(
-        [{"atleta": k[0], "naz": k[1], "sport": k[2], "vittorie": v} for k, v in wins.items()],
-        key=lambda x: (-x["vittorie"], x["atleta"]),
-    )
+    for r in all_races:
+        podio = r.get("podio") or []
+        disc = r["disciplina"]
+        for p in podio:
+            med = p.get("medaglia", "")
+            names = [x.strip() for x in p.get("atleta", "").split(" / ") if x.strip()]
+            naz = p.get("naz", "")
+            for nm in names:
+                if not nm or BAD_OLY_TEXT_RE.search(nm):
+                    continue
+                k = (nm.lower(), disc)
+                row = wins.setdefault(k, {
+                    "atleta": nm, "naz": naz, "disciplina": disc,
+                    "vittorie": 0, "argenti": 0, "bronzi": 0, "podi": 0, "wr": 0,
+                })
+                if not row["naz"] and naz:
+                    row["naz"] = naz
+                if med == "oro":
+                    row["vittorie"] += 1
+                elif med == "argento":
+                    row["argenti"] += 1
+                elif med == "bronzo":
+                    row["bronzi"] += 1
+                row["podi"] += 1
 
-    with open("sport_olimpici.json", "w", encoding="utf-8") as f:
-        json.dump(
-            {
-                "aggiornato": NOW.strftime("%d/%m/%Y alle %H:%M"),
-                "stagione": f"{s_yr}/{str(s_yr + 1)[-2:]}",
-                "totale_gare_stagione": len(tutte_gare),
-                "gare_recenti": gare_recenti,
-                "classifica_vittorie": classifica_vittorie,
-                "gare": tutte_gare,
-            },
-            f,
-            ensure_ascii=False,
-            indent=2,
-        )
-    print(f"✅ sport_olimpici.json salvato: {len(gare_recenti)} gare recenti (14gg), {len(tutte_gare)} totali in stagione, {len(classifica_vittorie)} atleti in classifica")
-    return tutte_gare
+    classifica = sorted(
+        wins.values(),
+        key=lambda x: (-x["vittorie"], -x["argenti"], -x["bronzi"], x["atleta"]),
+    )[:120]
+
+    out_olimpici = {
+        "aggiornato": NOW.strftime("%d/%m/%Y %H:%M"),
+        "anno": f"dal {datetime.strptime(OLIMPICI_START_DATE, '%Y-%m-%d').strftime('%d/%m/%Y')}",
+        "totale_gare_stagione": len(all_races),
+        "gare": all_races[:150],
+        "classifica_vittorie": classifica,
+    }
+    with open(OUTPUT_OLIMPICI, "w", encoding="utf-8") as f:
+        json.dump(out_olimpici, f, ensure_ascii=False, indent=2)
+    print(f"🏅 Salvate {len(all_races)} gare (dal {OLIMPICI_START_DATE}) e {len(classifica)} atleti in {OUTPUT_OLIMPICI}")
 
 
 def main():
-    genera_diritti_tv()
-    genera_sport_olimpici()
+    t0 = time.monotonic()
+    aggiorna_diritti_tv()
+    aggiorna_sport_olimpici()
+    print(f"✅ Sezioni extra completate in {time.monotonic() - t0:.1f}s")
 
 
 if __name__ == "__main__":
