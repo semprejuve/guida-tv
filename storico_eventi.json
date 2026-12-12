@@ -30218,5 +30218,55 @@
       "kolnerhaie"
     ],
     "comp": "Champions Hockey League"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "stlouisblues",
+      "tampabay"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "predators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "quevilly",
+      "thaon"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "lesulis",
+      "stouenlaumone"
+    ],
+    "comp": "Coppa di Francia"
   }
 ]
