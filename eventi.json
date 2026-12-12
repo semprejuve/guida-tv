@@ -2047,17 +2047,6 @@
   },
   {
     "data": "2026-12-12",
-    "ora": "06:00",
-    "sport": "Pattinaggio",
-    "competizione": "Grand Prix • Chongqing (Cina)",
-    "evento": "Pattinaggio Artistico • Gala - Chongqing (Cina)",
-    "paese": "YouTube",
-    "canale": "Skating ISU (YouTube)",
-    "link": "https://www.youtube.com/watch?v=jmKg6jiTEAg",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
     "ora": "06:15",
     "sport": "Pattinaggio",
     "competizione": "Mondiali",
@@ -2105,32 +2094,10 @@
     "ora": "10:35",
     "sport": "Pattinaggio",
     "competizione": "Grand Prix • Chongqing (Cina)",
-    "evento": "Pattinaggio Artistico • Coppie - Programma Libero - Chongqing (Cina)",
-    "paese": "Polonia",
-    "canale": "Polsat Sport 2",
-    "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "10:35",
-    "sport": "Pattinaggio",
-    "competizione": "Grand Prix • Chongqing (Cina)",
     "evento": "Pattinaggio - Chongqing (Cina)",
     "paese": "Polonia",
     "canale": "Polsat Sport 2",
     "link": "https://www.polsatsport.pl/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "10:35",
-    "sport": "Pattinaggio",
-    "competizione": "Grand Prix • Chongqing (Cina)",
-    "evento": "Pattinaggio Artistico • Coppie - Programma Libero - Chongqing (Cina)",
-    "paese": "Romania",
-    "canale": "Digi Sport 2",
-    "link": "https://www.digisport.ro/live/digisport-2",
     "tipo": "pay"
   },
   {
@@ -4711,6 +4678,17 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Borussia M'gladbach - Eintracht Francoforte",
+    "paese": "Germania",
+    "canale": "DAZN 1 DE",
+    "link": "https://www.dazn.com/de-DE/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "Premier League • Finale",
     "evento": "Manchester City - Chelsea",
     "paese": "Germania",
@@ -5211,6 +5189,17 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga • 16ª Giornata",
+    "evento": "Málaga - Barcellona",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -10565,17 +10554,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Napoli - Milan",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -10744,17 +10722,6 @@
     "paese": "Turchia",
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 16ª Giornata",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "Albania",
-    "canale": "Art Sport 1",
-    "link": "https://artmotion.net/",
     "tipo": "pay"
   },
   {
@@ -12087,17 +12054,6 @@
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 16ª Giornata",
-    "evento": "Espanyol - Celta Vigo",
-    "paese": "Albania",
-    "canale": "Art Sport 1",
-    "link": "https://artmotion.net/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
