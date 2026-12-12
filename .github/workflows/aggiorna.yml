@@ -10,10 +10,10 @@ on:
       - 'storico_eventi.json'
       - 'diritti_tv.json'
       - 'sport_olimpici.json'
-      - 'talenti_calcio.json'
-      - 'cache_giocatori.json'
+      - 'olimpici_storico.json'
+      - 'cache_traduzioni.json'
   schedule:
-    - cron: '10 6,9,13,18,21 * * *'  # 07:10, 10:10, 14:10, 19:10, 22:10 CET (prende entrambi i refresh di epgshare01 delle 05:38 e 17:38 UTC)
+    - cron: '10 6,9,13,18,21 * * *'  # 07:10, 10:10, 14:10, 19:10, 22:10 CET
   workflow_dispatch:
 
 permissions:
@@ -44,17 +44,18 @@ jobs:
       - name: Esegui il robottino Guida TV
         run: python aggiorna.py
 
-      - name: Esegui sezioni extra (Diritti TV, Olimpici, Talenti Calcio)
+      - name: Esegui sezioni extra (Diritti TV & Sport Olimpici)
         run: python sezioni_extra.py || echo "⚠️ Errore parziale sezioni extra (non bloccante)"
 
       - name: Salva file aggiornati
         run: |
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json talenti_calcio.json cache_giocatori.json; do
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json; do
             if [ -f "$f" ]; then cp "$f" "/tmp/new_$f"; fi
           done
           git fetch origin main
           git checkout -f -B main origin/main
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json talenti_calcio.json cache_giocatori.json; do
+          git rm -f --ignore-unmatch talenti_calcio.json cache_giocatori.json || true
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json; do
             if [ -f "/tmp/new_$f" ]; then mv "/tmp/new_$f" "$f"; git add "$f"; fi
           done
           git config user.name "Robottino Guida TV"
@@ -70,7 +71,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/
-          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json talenti_calcio.json; do
+          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
 
