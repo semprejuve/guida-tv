@@ -47,9 +47,9 @@ jobs:
         run: python -u aggiorna.py
 
       - name: Esegui sezioni extra (Diritti TV & Sport Olimpici)
-        run: 
+        run: |
 
-        - name: Salva file aggiornati
+      - name: Salva file aggiornati
         run: |
           for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json manual_events.json; do
             if [ -f "$f" ]; then cp "$f" "/tmp/new_$f"; fi
