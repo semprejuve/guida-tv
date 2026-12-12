@@ -29680,6 +29680,36 @@
     "comp": "Campionato Turco"
   },
   {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dallasmavericks",
+      "edmonton"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "colorado"
+    ],
+    "comp": "NHL"
+  },
+  {
     "data": "2026-12-11",
     "ora": "04:00",
     "sport": "Basket & NBA",
@@ -29700,43 +29730,353 @@
     "comp": "NBA"
   },
   {
+    "data": "2026-12-04",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "pisa",
+      "sampdoria"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "carrarese",
+      "cesena"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "ascoli",
+      "mantova"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "arezzo",
+      "modena"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "pair": [
+      "padova",
+      "vicenza"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-05",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "pair": [
+      "benevento",
+      "juvestabia"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "catanzaro",
+      "cremonese"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "avellino",
+      "sudtirol"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "pair": [
+      "palermo",
+      "verona"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "pair": [
+      "empoli",
+      "virtusentella"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
     "data": "2026-12-09",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
+    "ora": "19:00",
+    "sport": "Calcio",
     "pair": [
-      "",
-      "hurricanes"
+      "avellino",
+      "verona"
     ],
-    "comp": "NHL"
+    "comp": "Serie BKT"
   },
   {
-    "data": "2026-12-11",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-09",
+    "ora": "20:00",
+    "sport": "Calcio",
     "pair": [
-      "chicagobulls",
-      "winnipeg"
+      "arezzo",
+      "cesena"
     ],
-    "comp": "NHL"
+    "comp": "Serie BKT"
   },
   {
-    "data": "2026-12-19",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-09",
+    "ora": "20:00",
+    "sport": "Calcio",
     "pair": [
-      "anaheim",
-      "minnesotatimberwolves"
+      "catanzaro",
+      "virtusentella"
     ],
-    "comp": "NHL"
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "pair": [
+      "empoli",
+      "sudtirol"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "carrarese",
+      "cremonese"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "arezzo",
+      "virtusentella"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "pair": [
+      "avellino",
+      "empoli"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "pair": [
+      "catanzaro",
+      "modena"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "cremonese",
+      "verona"
+    ],
+    "comp": "Serie BKT"
   },
   {
     "data": "2026-12-12",
-    "ora": "10:35",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "anadoloyefes",
+      "tourktelekom"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "freedanceuomini"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "11:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "badirma",
+      "fenerbachtse"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "barcelona",
+      "geida"
+    ],
+    "comp": "Liga Endesa"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "aeklarnakas",
+      "apoel"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "programmaliberodonne"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "anadoloyefes",
+      "galatasarai"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "04:00",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "programmaliberouomini"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "aellemesoy",
+      "anorthosi"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "apollonlemesoy",
+      "arislemesoy"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "manresa",
+      "valenthia"
+    ],
+    "comp": "Liga Endesa"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "rhythmdance"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:45",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "freedance"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "22:05",
+    "sport": "Calcio",
+    "pair": [
+      "lasvegasreiders",
+      "losadzelestsartzers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "22:30",
     "sport": "Pattinaggio",
     "pair": [
       "chongqing",
       "programmalibero"
     ],
     "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "aek",
+      "salonvilpas"
+    ],
+    "comp": "Basket Champions League"
   }
 ]
