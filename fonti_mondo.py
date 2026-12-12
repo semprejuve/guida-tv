@@ -51,8 +51,9 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         if is_channel_blocked(ch_name, paese):
             return out
         try:
-            r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "en-US,en;q=0.9"}, timeout=16)
+            r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "en-US,en;q=0.9"}, timeout=14)
             if r.status_code != 200:
+                print(f"⚠️ LiveSportsOnTV {ch_name} HTTP {r.status_code}")
                 return out
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_date = now_et.date()
@@ -134,13 +135,15 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         return out
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
-    futs = [ex.submit(fetch_ch, c) for c in channels]
-    done, _ = concurrent.futures.wait(futs, timeout=35)
+    futs = {ex.submit(fetch_ch, c): c[1] for c in channels}
+    done, not_done = concurrent.futures.wait(futs, timeout=35)
     for fut in done:
         try:
             risultati.extend(fut.result())
         except Exception:
             pass
+    if not_done:
+        print(f"⚠️ Timeout LiveSportsOnTV ({len(not_done)}): {', '.join(futs[f] for f in not_done)}")
     ex.shutdown(wait=False, cancel_futures=True)
     print(f"✅ LiveSportsOnTV USA: {len(risultati)} eventi")
     return risultati
@@ -426,7 +429,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
             is_vix_free_page = url.endswith("/vix-gratis")
             specs_eff = [("ViX Gratis", "https://vix.com/", "free", r"vix")] if is_vix_free_page else tv_specs
             try:
-                r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=18)
+                r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=16)
                 if r.status_code != 200:
                     continue
                 nd = BeautifulSoup(r.text, "html.parser").find("script", id="__NEXT_DATA__")
@@ -470,7 +473,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                             if is_vix_free_page and not raw_chans:
                                 raw_chans = ["ViX Gratis"]
                             comp, ev_clean = arricchisci_epg(ev_title, comp_name, "", "", "Calcio", paese, dt=dt_it)
-                            seen_match_ch, added_match = set(), 0
+                            seen_match_ch, pay_added = set(), 0
                             for ch_raw in raw_chans:
                                 ch_low = ch_raw.strip().lower()
                                 for cname, clink, ctipo, pat in specs_eff:
@@ -479,10 +482,11 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                                             break
                                         if cname == "Prime Video UK" and re.search(r"\b(?:ligue\s*1|bundesliga|ppv)\b", f"{comp_name} {ev_title}".lower()):
                                             break
-                                        if cc in ("hr", "rs", "ba", "gr") and ctipo == "pay" and added_match >= 4:
+                                        if cc in ("hr", "rs", "ba", "gr") and ctipo == "pay" and pay_added >= 4:
                                             break
                                         seen_match_ch.add(cname)
-                                        added_match += 1
+                                        if ctipo == "pay":
+                                            pay_added += 1
                                         local.append({
                                             "data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"),
                                             "sport": "Calcio", "competizione": comp, "evento": ev_clean,
@@ -498,8 +502,8 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
 
     fm_stats = {}
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
-    futs = [ex.submit(fetch_fotmob_cc, cc) for cc in FOTMOB_COUNTRY_SPECS]
-    done, _ = concurrent.futures.wait(futs, timeout=55)
+    futs = {ex.submit(fetch_fotmob_cc, cc): cc for cc in FOTMOB_COUNTRY_SPECS}
+    done, not_done = concurrent.futures.wait(futs, timeout=55)
     for fut in done:
         try:
             cc, loc = fut.result()
@@ -508,6 +512,8 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                 risultati.extend(loc)
         except Exception:
             pass
+    if not_done:
+        print(f"⚠️ Timeout FotMob Multi ({len(not_done)}): {', '.join(sorted(futs[f] for f in not_done))}")
     ex.shutdown(wait=False, cancel_futures=True)
 
     by_pair_fx = {}
@@ -537,8 +543,8 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
     ]
     ls_count = 0
     ex_ls = concurrent.futures.ThreadPoolExecutor(max_workers=6)
-    ls_futs = [ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct) for u, cn, cp, cl, ct in ls_targets]
-    done_ls, _ = concurrent.futures.wait(ls_futs, timeout=28)
+    ls_futs = {ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct): cn for u, cn, cp, cl, ct in ls_targets}
+    done_ls, not_done_ls = concurrent.futures.wait(ls_futs, timeout=28)
     for fut in done_ls:
         try:
             res_ls = fut.result()
@@ -546,11 +552,12 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
             risultati.extend(res_ls)
         except Exception:
             pass
+    if not_done_ls:
+        print(f"⚠️ Timeout LiveSoccerTV ({len(not_done_ls)}): {', '.join(ls_futs[f] for f in not_done_ls)}")
     ex_ls.shutdown(wait=False, cancel_futures=True)
 
     print(f"✅ FotMob Multi {fm_stats} + LiveSoccerTV (+{ls_count}): {len(risultati)} eventi")
     return risultati
-
 
 def scarica_worldsoccertalk_usa(real_fixtures=None):
     risultati = []
@@ -596,6 +603,8 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
                             "paese": "USA", "canale": cname, "link": clink,
                             "tipo": ctipo, "_live": True, "_raw": tit,
                         })
+        elif r.status_code != 200:
+            print(f"⚠️ WorldSoccerTalk HTTP {r.status_code}")
     except Exception as e:
         print(f"⚠️ Errore WorldSoccerTalk: {e}")
     print(f"✅ WorldSoccerTalk USA: {len(risultati)} eventi")
@@ -639,10 +648,14 @@ def _scarica_yahoo_euroleague_articles(real_fixtures=None):
                 tit = html_lib.unescape(it.findtext("title") or "")
                 desc = html_lib.unescape(it.findtext("description") or "")
                 lnk = (it.findtext("link") or "").strip()
-                txt_n = norm_team_py(f"{tit} {desc}")
+                txt_full = f"{tit} {desc}"
+                txt_n = norm_team_py(txt_full)
+                txt_words = {norm_team_py(w) for w in re.findall(r"[A-Za-zÀ-ÿ0-9]{2,}", txt_full)}
                 for fx in el_fx:
                     k1, k2 = norm_team_py(fx["t1"]), norm_team_py(fx["t2"])
-                    if len(k1) >= 4 and len(k2) >= 4 and k1 in txt_n and k2 in txt_n:
+                    m1 = (k1 in txt_n) if len(k1) >= 4 else (len(k1) >= 2 and k1 in txt_words)
+                    m2 = (k2 in txt_n) if len(k2) >= 4 else (len(k2) >= 2 and k2 in txt_words)
+                    if m1 and m2:
                         ev_clean = f"{fx['t1']} - {fx['t2']}"
                         k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), ev_clean.lower())
                         if k not in seen:
@@ -750,8 +763,10 @@ def scarica_streamlister_fast(real_fixtures=None):
                 h = urljoin("https://streamlister.com/", a["href"])
                 if any(k in h.lower() for k in ("/basketball", "/soccer", "/tennis", "/motorsport", "/euroleague", "yahoo-sports")):
                     urls.add(h)
-    except Exception:
-        pass
+        else:
+            print(f"⚠️ StreamLister home HTTP {rh.status_code}")
+    except Exception as e:
+        print(f"⚠️ Errore StreamLister home: {e}")
 
     for url in sorted(urls):
         try:
@@ -887,7 +902,7 @@ def scarica_youtube_streams():
         if is_channel_blocked(ch_name, paese):
             return out
         try:
-            r = http_get(f"https://www.youtube.com/@{handle}/streams?hl=en&ucbcb=1", headers=YT_HEADERS, timeout=18, impersonate=True)
+            r = http_get(f"https://www.youtube.com/@{handle}/streams?hl=en&ucbcb=1", headers=YT_HEADERS, timeout=16, impersonate=True)
             if r.status_code != 200:
                 return out
             yt_data = None
@@ -1017,16 +1032,19 @@ def scarica_youtube_streams():
         return out
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
-    futs = [ex.submit(fetch_yt, item) for item in yt_channels]
-    done, _ = concurrent.futures.wait(futs, timeout=45)
+    futs = {ex.submit(fetch_yt, item): item[2] for item in yt_channels}
+    done, not_done = concurrent.futures.wait(futs, timeout=45)
     for fut in done:
         try:
             risultati.extend(fut.result())
         except Exception:
             pass
+    if not_done:
+        print(f"⚠️ Timeout YouTube ({len(not_done)}): {', '.join(futs[f] for f in not_done)}")
     ex.shutdown(wait=False, cancel_futures=True)
     print(f"✅ YouTube Streams: {len(risultati)} eventi")
     return risultati
+
 
 BR_TV_SPECS = [
     ("TV Globo", "Brasile", "https://globoplay.globo.com/", "free", r"\b(?:tv\s+)?globo\b(?!\s*play)"),
@@ -1208,7 +1226,6 @@ def estrai_br_html(html_txt, base_dt):
                 })
     return ris
 
-
 def scarica_xsports_br():
     risultati, seen = [], set()
     now_br = NOW.astimezone(BR_TZ)
@@ -1245,16 +1262,12 @@ def scarica_xsports_br():
                     blk_parts.append(nxt)
                 blk = " ".join(blk_parts).strip()
                 blk_low = blk.lower()
-                if "ao vivo" not in blk_low and "live" not in blk_low:
-                    continue
-                if re.search(REPLAY_REGEX, blk_low):
+                if ("ao vivo" not in blk_low and "live" not in blk_low) or re.search(REPLAY_REGEX, blk_low):
                     continue
                 blk_clean = re.sub(r"\b(?:ao\s+vivo|live|youtube)\b", " ", blk, flags=re.I)
                 blk_clean = re.sub(r"\s+", " ", blk_clean).strip(" -–—:|•")
                 sport = classifica_sport(blk_clean, blk_clean, True, paese="Brasile YouTube", canale="Xsports")
-                if not sport:
-                    continue
-                if sport == "Match Sconosciuto" and not extract_team_pair_py(blk_clean):
+                if not sport or (sport == "Match Sconosciuto" and not extract_team_pair_py(blk_clean)):
                     continue
                 try:
                     dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=BR_TZ).astimezone(ROME_TZ)
@@ -1278,6 +1291,8 @@ def scarica_xsports_br():
                                 "paese": "Brasile YouTube", "canale": "Xsports (YouTube)", "link": "https://www.youtube.com/@xsports.brasil",
                                 "tipo": "free", "_live": True, "_raw": blk_clean,
                             })
+        else:
+            print(f"⚠️ Xsports BR HTTP {r.status_code}")
     except Exception as e:
         print(f"⚠️ Errore Xsports BR: {e}")
     print(f"✅ Xsports Brasil: {len(risultati)} eventi")
@@ -1291,6 +1306,7 @@ def scarica_portal_midia_esporte_br():
         try:
             r = http_get(page_url, timeout=20, impersonate=True)
             if r.status_code != 200:
+                print(f"⚠️ PortalMidia {page_url} HTTP {r.status_code}")
                 continue
             for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
                 h = urljoin(page_url, a["href"])
@@ -1434,6 +1450,8 @@ def scarica_mantosdofutebol_br():
                     target_dt = risolvi_data_post_br(pdt, tit)
                     if target_dt.date() >= now_br.date() - timedelta(days=1):
                         ris.extend(estrai_br_html(p.get("content", {}).get("rendered", ""), target_dt))
+        elif r.status_code != 200:
+            print(f"⚠️ MantosDoFutebol HTTP {r.status_code}")
     except Exception as e:
         print(f"⚠️ Errore MantosDoFutebol: {e}")
     print(f"✅ Mantos do Futebol BR: {len(ris)} eventi")
@@ -1446,8 +1464,10 @@ def scarica_futnatv_br():
         r = http_get("https://futnatv.net/", timeout=15, impersonate=True)
         if r.status_code == 200 and "just a moment" not in r.text.lower():
             ris.extend(estrai_br_html(r.text, now_br))
-    except Exception:
-        pass
+        elif r.status_code != 200:
+            print(f"⚠️ FutnaTV BR HTTP {r.status_code}")
+    except Exception as e:
+        print(f"⚠️ Errore FutnaTV BR: {e}")
     print(f"✅ FutnaTV BR: {len(ris)} eventi")
     return ris
 
@@ -1460,6 +1480,7 @@ def scarica_futebolnatv_br():
         try:
             r = http_get(url, timeout=18, impersonate=True)
             if r.status_code != 200:
+                print(f"⚠️ Futebol na TV {url} HTTP {r.status_code}")
                 continue
             sp = BeautifulSoup(r.text, "html.parser")
             for img in sp.find_all("img"):
@@ -1474,11 +1495,13 @@ def scarica_futebolnatv_br():
                 if not mt or i + 3 >= len(lines):
                     continue
                 t1 = re.sub(r"^(.+?)\s+\1$", r"\1", lines[i + 1]).strip()
-                t2 = re.sub(r"^(.+?)\s+\1$", r"\1", lines[i + 2]).strip()
-                if re.match(r"^\d{2}:\d{2}$", t2):
-                    continue
-                ch_line = lines[i + 3] if i + 3 < len(lines) else ""
-                if len(t1) < 2 or len(t2) < 2 or len(ch_line) < 2:
+                if i + 4 < len(lines) and lines[i + 2].lower() in ("x", "vs", "vs.", "-"):
+                    t2 = re.sub(r"^(.+?)\s+\1$", r"\1", lines[i + 3]).strip()
+                    ch_line = lines[i + 4]
+                else:
+                    t2 = re.sub(r"^(.+?)\s+\1$", r"\1", lines[i + 2]).strip()
+                    ch_line = lines[i + 3]
+                if re.match(r"^\d{2}:\d{2}$", t2) or len(t1) < 2 or len(t2) < 2 or len(ch_line) < 2:
                     continue
                 ev_raw = f"{t1} - {t2}"
                 sport = classifica_sport(f"futebol {cur_comp} {ev_raw}", f"futebol {cur_comp} {ev_raw}", True, paese="Brasile YouTube")
@@ -1505,8 +1528,8 @@ def scarica_futebolnatv_br():
                     if k not in seen:
                         seen.add(k)
                         ris.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": comp_it, "evento": ev_it, "paese": cp, "canale": cn, "link": cl, "tipo": ct, "_live": True, "_raw": f"{cur_comp} {ev_raw}"})
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"⚠️ Errore Futebol na TV {url}: {e}")
     print(f"✅ Futebol na TV BR: {len(ris)} eventi")
     return ris
 
@@ -1522,8 +1545,10 @@ def scarica_olimpiadatododia_br():
                     target_dt = risolvi_data_post_br(datetime.fromisoformat(p["date"][:19]).replace(tzinfo=BR_TZ), tit)
                     if target_dt.date() >= now_br.date() - timedelta(days=1):
                         ris.extend(estrai_br_html(p.get("content", {}).get("rendered", ""), target_dt))
-    except Exception:
-        pass
+        elif r.status_code != 200:
+            print(f"⚠️ Olimpíada Todo Dia HTTP {r.status_code}")
+    except Exception as e:
+        print(f"⚠️ Errore Olimpíada Todo Dia: {e}")
     print(f"✅ Olimpíada Todo Dia BR: {len(ris)} eventi")
     return ris
 
@@ -1551,10 +1576,10 @@ def scarica_sporekrani_tr():
             cur_date = now_tr.date()
             for i, ln in enumerate(lines):
                 low = ln.lower()
-                if low == "bugün" or low == "bugun":
+                if low in ("bugün", "bugun"):
                     cur_date = now_tr.date()
                     continue
-                if low == "yarın" or low == "yarin":
+                if low in ("yarın", "yarin"):
                     cur_date = (now_tr + timedelta(days=1)).date()
                     continue
                 md = re.search(r"\b(\d{1,2})\s+(ocak|[şs]ubat|mart|nisan|may[ıi]s|haziran|temmuz|a[ğg]ustos|eyl[üu]l|ekim|kas[ıi]m|aral[ıi]k)\b", low)
@@ -1566,16 +1591,18 @@ def scarica_sporekrani_tr():
                     except Exception:
                         pass
                     continue
-                mt = re.match(r"^(\d{2}):(\d{2})$", ln)
+                mt = re.match(r"^(\d{1,2})[:.](\d{2})$", ln)
                 if not mt or i + 2 >= len(lines):
                     continue
                 hh, mm = int(mt.group(1)), int(mt.group(2))
+                if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                    continue
                 blk_parts = []
                 for off in range(1, 6):
                     if i + off >= len(lines):
                         break
                     nxt = lines[i + off]
-                    if re.match(r"^\d{2}:\d{2}$", nxt):
+                    if re.match(r"^\d{1,2}[:.]\d{2}$", nxt):
                         break
                     blk_parts.append(nxt)
                 blk = " ".join(blk_parts)
@@ -1609,6 +1636,8 @@ def scarica_sporekrani_tr():
                                 "paese": "Turchia", "canale": cn, "link": cl,
                                 "tipo": ct, "_live": True, "_raw": full_t,
                             })
+        else:
+            print(f"⚠️ SporEkranı HTTP {r.status_code}")
     except Exception as e:
         print(f"⚠️ Errore SporEkrani TR: {e}")
     print(f"✅ SporEkranı TR Free: {len(risultati)} eventi")
@@ -1632,6 +1661,7 @@ def scarica_sudafrica_free():
         try:
             r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "en-US,en;q=0.9"}, timeout=16, impersonate=True)
             if r.status_code != 200:
+                print(f"⚠️ Sudafrica {url} HTTP {r.status_code}")
                 continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_date = now_za.date()
@@ -1705,7 +1735,7 @@ def _scarica_epg_pw_channel(channel_id, nome_canale, paese, link, tipo="free", s
     if is_channel_blocked(nome_canale, paese):
         return ris
     try:
-        r = requests.get(f"https://epg.pw/api/epg.xml?channel_id={channel_id}&timezone=None", headers={"User-Agent": "Mozilla/5.0"}, timeout=35)
+        r = requests.get(f"https://epg.pw/api/epg.xml?channel_id={channel_id}&timezone=None", headers={"User-Agent": "Mozilla/5.0"}, timeout=25)
         if not r.ok or "<programme" not in r.text:
             return ris
         for elem in ET.fromstring(r.content).findall(".//programme"):
@@ -1743,7 +1773,7 @@ def scarica_azerbaijan():
     risultati.extend(_scarica_epg_pw_channel(571303, "İctimai TV", "Azerbaigian", "https://itv.az/live", "free", False) or _scarica_epg_pw_channel(6422, "İctimai TV", "Azerbaigian", "https://itv.az/live", "free", False))
     mesi_az = {"yanvar": 1, "fevral": 2, "mart": 3, "aprel": 4, "may": 5, "iyun": 6, "iyul": 7, "avqust": 8, "sentyabr": 9, "oktyabr": 10, "noyabr": 11, "dekabr": 12}
     try:
-        r = http_get("https://cbcsport.az/teleproqram/", timeout=25)
+        r = http_get("https://cbcsport.az/teleproqram/", timeout=20)
         if r.status_code == 200:
             cur_date, prev_hh, rollover = NOW.astimezone(BAKU_TZ).date(), None, 0
             for raw in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines():
@@ -1779,6 +1809,8 @@ def scarica_azerbaijan():
                             "paese": "Azerbaigian", "canale": "CBC Sport", "link": "https://cbcsport.az/canli/",
                             "tipo": "free", "_live": has_live, "_raw": tit,
                         })
+        else:
+            print(f"⚠️ CBC Sport AZ HTTP {r.status_code}")
     except Exception as e:
         print(f"⚠️ Errore CBC Sport AZ: {e}")
     print(f"✅ Azerbaigian: {len(risultati)} eventi")
@@ -1825,8 +1857,10 @@ def scarica_idman_az():
                             "paese": "Azerbaigian", "canale": "İdman TV", "link": "https://idmantv.az/",
                             "tipo": "free", "_live": has_live, "_raw": tit,
                         })
-    except Exception:
-        pass
+        else:
+            print(f"⚠️ İdman TV AZ HTTP {r.status_code}")
+    except Exception as e:
+        print(f"⚠️ Errore İdman TV AZ: {e}")
     print(f"✅ İdman TV AZ: {len(risultati)} eventi")
     return risultati
 
@@ -1841,6 +1875,7 @@ def scarica_qazsport_kz():
         try:
             r = http_get(url, timeout=16, impersonate=True)
             if r.status_code != 200:
+                print(f"⚠️ Qazsport {url} HTTP {r.status_code}")
                 continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             for i, ln in enumerate(lines):
@@ -1881,8 +1916,8 @@ def scarica_qazsport_kz():
                             "paese": "Kazakistan", "canale": "Qazsport", "link": "https://qazsporttv.kz/ru/live",
                             "tipo": "free", "_live": True, "_raw": blk_clean,
                         })
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"⚠️ Errore Qazsport KZ {url}: {e}")
     print(f"✅ Qazsport KZ: {len(risultati)} eventi")
     return risultati
 
@@ -1958,8 +1993,12 @@ def scarica_cbc_sports_ca():
 
 def scarica_abema_e_dazn_jp(real_fixtures=None):
     risultati, seen = [], set()
-    print("🇯🇵 Controllo ABEMA TV Free & DAZN Free Giappone (API ABEMA + DAZN News + RSS)...")
+    print("🇯🇵 Controllo ABEMA TV Free & DAZN Free Giappone (API + ABEMA Times + DAZN JP + RSS)...")
     all_fx = [fx for fx in (real_fixtures or []) if MIN_DT <= fx["dt"] <= MAX_DT and fx.get("comp") != "__EXCLUDED__"]
+    by_pair_fx = {}
+    for fx in all_fx:
+        for pk in fx.get("keys_list", []):
+            by_pair_fx.setdefault(pk, []).append(fx)
 
     jp_team_map = {
         "ラツィオ": "lazio", "ローマ": "roma", "インテル": "inter", "ミラン": "milan", "ユベントス": "juventus",
@@ -1972,69 +2011,128 @@ def scarica_abema_e_dazn_jp(real_fixtures=None):
         "マインツ": "mainz", "ブレーメン": "werderbremen", "ウニオン・ベルリン": "unionberlin", "アウクスブルク": "augsburg",
         "ハンブルガー": "hamburger", "シャルケ": "schalke04", "ヴォルフスブルク": "wolfsburg", "ホッフェンハイム": "hoffenheim", "ケルン": "koln",
         "psg": "psg", "パリ・サンジェルマン": "psg", "マルセイユ": "marseille", "モナコ": "monaco", "リヨン": "lyon",
-        "レンヌ": "rennes", "リール": "lille", "ニース": "nice", "ストラスブール": "strasbourg", "トゥールーズ": "toulouse", "ランス": "lens", "ブレスト": "brest",
+        "レンヌ": "rennes", "リール": "lille", "ニース": "nice", "ストラスブール": "strasbourg", "トゥールーズ": "toulouse", "ランス": "lens", "ブレスト": "brest", "オセール": "auxerre",
         "アーセナル": "arsenal", "リバプール": "liverpool", "マンチェスター・c": "mancity", "マンチェスター・シティ": "mancity",
         "マンチェスター・u": "manunited", "マンチェスター・ユナイテッド": "manunited", "チェルシー": "chelsea", "トッテナム": "tottenham",
         "ニューカッスル": "newcastle", "ブライトン": "brighton", "アストン・ビラ": "astonvilla", "ウェストハム": "westham", "ボーンマス": "bournemouth", "ウルブズ": "wolverhampton",
         "バルセロナ": "barcelona", "レアル・マドリード": "realmadrid", "アトレティコ": "atleticomadrid",
         "ソシエダ": "realsociedad", "ビルバオ": "athleticbilbao", "ビジャレアル": "villarreal", "ベティス": "realbetis", "セビージャ": "sevilla", "バレンシア": "valencia", "ジローナ": "girona",
+        "レイカーズ": "losangeleslakers", "ウォリアーズ": "goldenstatewarriors", "セルティックス": "bostonceltics", "ニックス": "newyorkknicks", "バックス": "milwaukeebucks", "ナゲッツ": "denvernuggets",
     }
 
-    def emit_jp(fx, paese_jp, ch_jp, link_jp):
-        ev_tit = f"{fx['t1']} - {fx['t2']}"
-        k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), paese_jp, ev_tit.lower())
+    def emit_jp_raw(dt_ev, sport, comp, ev_tit, paese_jp, ch_jp, link_jp, raw_t=""):
+        k = (dt_ev.strftime("%Y-%m-%d"), dt_ev.strftime("%H:%M"), paese_jp, ev_tit.lower())
         if k not in seen:
             seen.add(k)
             risultati.append({
-                "data": fx["dt"].strftime("%Y-%m-%d"), "ora": fx["dt"].strftime("%H:%M"),
-                "sport": fx["sport"], "competizione": fx.get("comp") or fx["sport"], "evento": ev_tit,
+                "data": dt_ev.strftime("%Y-%m-%d"), "ora": dt_ev.strftime("%H:%M"),
+                "sport": sport, "competizione": comp or sport, "evento": ev_tit,
                 "paese": paese_jp, "canale": ch_jp, "link": link_jp,
-                "tipo": "free", "_live": True, "_raw": f"{fx.get('comp', '')} {ev_tit}",
+                "tipo": "free", "_live": True, "_raw": raw_t or f"{comp} {ev_tit}",
             })
+
+    def emit_jp(fx, paese_jp, ch_jp, link_jp):
+        emit_jp_raw(fx["dt"], fx["sport"], fx.get("comp") or fx["sport"], f"{fx['t1']} - {fx['t2']}", paese_jp, ch_jp, link_jp)
 
     def scan_jp_text(txt, src_mode, force_free=False):
         clean = re.sub(r"\s+", " ", BeautifulSoup(txt or "", "html.parser").get_text(" ")).strip()
         low = clean.lower()
         has_abema = ("abema" in low or src_mode == "abema_api") and (force_free or bool(re.search(r"無料|free|生中継", low)))
-        has_dazn_free = "dazn" in low and (force_free or bool(re.search(r"freemium|無料|タダ", low)))
+        has_dazn_free = ("dazn" in low or src_mode == "dazn_api") and (force_free or bool(re.search(r"freemium|無料|タダ", low)))
         if not (has_abema or has_dazn_free):
             return
         found_keys = {v for jp_k, v in jp_team_map.items() if jp_k in low}
         txt_norm = norm_team_py(clean)
+        txt_words = {norm_team_py(w) for w in re.findall(r"[A-Za-zÀ-ÿ0-9]{2,}", clean)}
         for fx in all_fx:
-            if fx.get("sport") not in ("Calcio", "Basket & NBA"):
+            if fx.get("sport") not in ("Calcio", "Basket & NBA", "Baseball", "Football Americano", "Tennis", "Rugby", "Pallavolo"):
                 continue
             k1, k2 = norm_team_py(fx["t1"]), norm_team_py(fx["t2"])
-            m1 = (k1 in found_keys) or (len(k1) >= 4 and k1 in txt_norm)
-            m2 = (k2 in found_keys) or (len(k2) >= 4 and k2 in txt_norm)
+            m1 = (k1 in found_keys) or (k1 in txt_norm if len(k1) >= 4 else (len(k1) >= 2 and k1 in txt_words))
+            m2 = (k2 in found_keys) or (k2 in txt_norm if len(k2) >= 4 else (len(k2) >= 2 and k2 in txt_words))
             if not (m1 and m2):
                 continue
             if has_abema and src_mode in ("both", "abema", "abema_api"):
                 emit_jp(fx, "Giappone ABEMA Free", "ABEMA Free (JP)", "https://abema.tv/")
-            if has_dazn_free and src_mode in ("both", "dazn"):
+            if has_dazn_free and src_mode in ("both", "dazn", "dazn_api"):
                 emit_jp(fx, "DAZN Free Giappone", "DAZN Freemium (JP)", "https://www.dazn.com/ja-JP/home")
 
-    # 1) Endpoint API pubblica ABEMA + pagine sports ufficiali
-    for ab_api in ("https://api.abema.io/v1/broadcast/slots",):
-        try:
-            r_ab = http_get(ab_api, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept": "application/json"}, timeout=12, impersonate=True)
-            if r_ab.status_code == 200 and r_ab.text.strip().startswith("{"):
-                for sl in (r_ab.json().get("slots") or []):
-                    if not isinstance(sl, dict):
+    jp_diag = []
+    # 1) Test diretto API DAZN JP (discovery.indazn.com)
+    d0, d1 = MIN_DT.strftime("%Y-%m-%d"), (MIN_DT + timedelta(days=2)).strftime("%Y-%m-%d")
+    try:
+        r_dz_api = http_get(
+            f"https://epg.discovery.indazn.com/jp/v3/epgWithDatesRange?country=jp&languageCode=ja&openBrowse=true&timeZoneOffset=0&startDate={d0}&endDate={d1}",
+            headers={**HEADERS, "Accept": "application/json", "Origin": "https://www.dazn.com", "Referer": "https://www.dazn.com/"},
+            timeout=12, impersonate=True,
+        )
+        if r_dz_api.status_code == 200 and r_dz_api.text.strip().startswith(("{", "[")):
+            tiles = []
+            def walk_dz(obj):
+                if isinstance(obj, dict):
+                    if ("Title" in obj or "title" in obj) and ("Start" in obj or "StartDate" in obj or "startDate" in obj):
+                        tiles.append(obj)
+                    for v in obj.values():
+                        walk_dz(v)
+                elif isinstance(obj, list):
+                    for v in obj:
+                        walk_dz(v)
+            walk_dz(r_dz_api.json())
+            dz_free = 0
+            for it in tiles:
+                lbls = " ".join(str(x) for x in (it.get("Labels") or it.get("Badges") or it.get("Tags") or []))
+                acc = str(it.get("AccessLevel") or it.get("accessLevel") or it.get("Entitlement") or it.get("entitlement") or "").upper()
+                if not (it.get("IsFree") is True or it.get("isFree") is True or it.get("FreeToWatch") is True or acc in ("FREE", "FREEMIUM", "OPEN", "AVOD") or re.search(r"free|freemium|無料", lbls, re.I)):
+                    continue
+                tit = (it.get("Title") or it.get("title") or "").strip()
+                dt_s = str(it.get("Start") or it.get("StartDate") or it.get("startDate") or "").strip()
+                if not tit or not dt_s:
+                    continue
+                try:
+                    dt_ev = datetime.fromisoformat(dt_s.replace("Z", "+00:00")).astimezone(ROME_TZ)
+                except Exception:
+                    continue
+                if not (MIN_DT <= dt_ev <= MAX_DT):
+                    continue
+                pair = extract_team_pair_py(tit)
+                if pair and pair in by_pair_fx:
+                    matched = [fx for fx in by_pair_fx[pair] if abs((fx["dt"] - dt_ev).total_seconds()) <= 7200]
+                    if matched:
+                        emit_jp(matched[0], "DAZN Free Giappone", "DAZN Freemium (JP)", "https://www.dazn.com/ja-JP/home")
+                        dz_free += 1
                         continue
-                    flags = sl.get("flags") or {}
-                    is_free_sl = bool(flags.get("timeshiftFree") or flags.get("free") or not flags.get("premium"))
-                    if not is_free_sl:
-                        continue
-                    tit = (sl.get("title") or "").strip()
-                    desc = (sl.get("content") or "").strip()
-                    ch_id = (sl.get("channelId") or "").lower()
-                    if "sports" in ch_id or re.search(r"無料|サッカー|premier|bundesliga|serie|ligue|laliga|nba|mlb|f1|motogp|vs", f"{tit} {desc}", re.I):
-                        scan_jp_text(f"ABEMA 無料 {tit} {desc}", "abema_api", force_free=True)
-        except Exception:
-            pass
+                sport = classifica_sport(tit, tit, True, paese="DAZN Free Giappone", canale="DAZN Freemium (JP)")
+                if sport and sport != "Match Sconosciuto":
+                    comp, ev_clean = arricchisci_epg(tit, "", "", "", sport, "DAZN Free Giappone", dt=dt_ev)
+                    emit_jp_raw(dt_ev, sport, comp, ev_clean, "DAZN Free Giappone", "DAZN Freemium (JP)", "https://www.dazn.com/ja-JP/home", tit)
+                    dz_free += 1
+            jp_diag.append(f"DAZN_JP:200({len(tiles)}/{dz_free}free)")
+        else:
+            jp_diag.append(f"DAZN_JP:HTTP {r_dz_api.status_code}")
+    except Exception as e:
+        jp_diag.append(f"DAZN_JP:ERR({type(e).__name__})")
 
-    for ab_page in ("https://abema.tv/sports", "https://abema.tv/now-on-air"):
+    # 2) ABEMA API + pagine times.abema.tv
+    try:
+        r_ab = http_get("https://api.abema.io/v1/broadcast/slots", headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept": "application/json"}, timeout=12, impersonate=True)
+        if r_ab.status_code == 200 and r_ab.text.strip().startswith("{"):
+            slots = r_ab.json().get("slots") or []
+            jp_diag.append(f"ABEMA_API:200({len(slots)}slots)")
+            for sl in slots:
+                if not isinstance(sl, dict):
+                    continue
+                flags = sl.get("flags") or {}
+                if not (flags.get("timeshiftFree") or flags.get("free") or not flags.get("premium")):
+                    continue
+                tit, desc, ch_id = (sl.get("title") or "").strip(), (sl.get("content") or "").strip(), (sl.get("channelId") or "").lower()
+                if "sports" in ch_id or re.search(r"無料|サッカー|premier|bundesliga|serie|ligue|laliga|nba|mlb|f1|motogp|vs", f"{tit} {desc}", re.I):
+                    scan_jp_text(f"ABEMA 無料 {tit} {desc}", "abema_api", force_free=True)
+        else:
+            jp_diag.append(f"ABEMA_API:HTTP {r_ab.status_code}")
+    except Exception as e:
+        jp_diag.append(f"ABEMA_API:ERR({type(e).__name__})")
+
+    for ab_page in ("https://abema.tv/sports", "https://times.abema.tv/sports"):
         try:
             rp = http_get(ab_page, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "ja,en;q=0.8"}, timeout=14, impersonate=True)
             if rp.status_code == 200:
@@ -2058,7 +2156,7 @@ def scarica_abema_e_dazn_jp(real_fixtures=None):
         pass
 
     jp_feeds = [
-        ("abema", f"https://news.google.com/rss/search?q={quote_plus('ABEMA 無料 (セリエA OR ブンデスリーガ OR プレミア OR リーグ・アン) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
+        ("abema", f"https://news.google.com/rss/search?q={quote_plus('ABEMA 無料 (セリエA OR ブンデスリーガ OR プレミア OR リーグ・アン OR NBA OR MLB) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
         ("dazn", f"https://news.google.com/rss/search?q={quote_plus('DAZN (Freemium OR 無料) (セリエA OR ラ・リーガ OR リーグ・アン OR ブンデスリーガ) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
         ("both", f"https://www.bing.com/news/search?q={quote_plus('ABEMA 無料 セリエA ブンデスリーガ')}&format=rss"),
     ]
@@ -2072,6 +2170,8 @@ def scarica_abema_e_dazn_jp(real_fixtures=None):
                     scan_jp_text(f"{tit} {desc}", mode)
         except Exception:
             pass
+    if jp_diag:
+        print(f"ℹ️ JP API check: {', '.join(jp_diag)}")
     print(f"✅ Giappone Free (ABEMA + DAZN Freemium): {len(risultati)} eventi")
     return risultati
 
@@ -2145,6 +2245,7 @@ def scarica_icc_tv_cricket():
         try:
             r = http_get(url, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "en-US,en;q=0.9"}, timeout=18, impersonate=True)
             if r.status_code != 200:
+                print(f"⚠️ ICC.tv {url} HTTP {r.status_code}")
                 continue
             sp = BeautifulSoup(r.text, "html.parser")
             nd = sp.find("script", id="__NEXT_DATA__")
