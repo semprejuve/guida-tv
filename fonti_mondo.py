@@ -28,8 +28,10 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         ("https://www.livesportsontv.com/channel/the-cw", "The CW", "USA", "https://www.cwtv.com/", "free"),
         ("https://www.livesportsontv.com/channel/espn", "ESPN", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/espn2", "ESPN2", "USA", "https://www.espn.com/watch/", "pay"),
+        ("https://www.livesportsontv.com/channel/espn-deportes", "ESPN Deportes", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/fs1", "FS1", "USA", "https://www.foxsports.com/", "pay"),
         ("https://www.livesportsontv.com/channel/fs2", "FS2", "USA", "https://www.foxsports.com/", "pay"),
+        ("https://www.livesportsontv.com/channel/fox-deportes", "FOX Deportes", "USA", "https://www.foxdeportes.com/", "pay"),
         ("https://www.livesportsontv.com/channel/nba-tv", "NBA TV", "USA", "https://www.nba.com/watch/nbatv", "pay"),
         ("https://www.livesportsontv.com/channel/nfl-network", "NFL Network", "USA", "https://www.nfl.com/network/", "pay"),
         ("https://www.livesportsontv.com/channel/nhl-network", "NHL Network", "USA", "https://www.nhl.com/info/nhl-network", "pay"),
@@ -155,8 +157,10 @@ FOTMOB_COUNTRY_SPECS = {
         ("Fubo Sports Network", "https://www.fubosportsnetwork.com/", "free", r"fubo\s*sports?\s*network"),
         ("Roku Sports Channel", "https://therokuchannel.roku.com/", "free", r"roku\s*sports"),
         ("Tubi USA", "https://tubitv.com/live", "free", r"\btubi\b"),
+        ("FOX Deportes", "https://www.foxdeportes.com/", "pay", r"fox\s+deportes"),
         ("FS1", "https://www.foxsports.com/", "pay", r"\bfs1\b|fox\s+sports\s+1"),
         ("FS2", "https://www.foxsports.com/", "pay", r"\bfs2\b|fox\s+sports\s+2"),
+        ("ESPN Deportes", "https://www.espn.com/watch/", "pay", r"espn\s+deportes"),
         ("ESPN2", "https://www.espn.com/watch/", "pay", r"\bespn\s*2\b"),
         ("ESPN", "https://www.espn.com/watch/", "pay", r"^espn$"),
     ]),
@@ -297,7 +301,7 @@ FOTMOB_COUNTRY_SPECS = {
     "lv": ("Lettonia", [("LTV1", "https://ltv.lsm.lv/lv/tiesraide/ltv1", "free", r"ltv\s*1"), ("LTV7", "https://ltv.lsm.lv/lv/tiesraide/ltv7", "free", r"ltv\s*7"), ("TV3 LV", "https://play.tv3.lv/", "free", r"tv\s*3"), ("TV6 LV", "https://play.tv3.lv/", "free", r"tv\s*6")]),
     "ru": ("Russia", [("Match TV", "https://matchtv.ru/on-air", "free", r"^match\s*tv$|^match!$|^матч!\s*(?:тв)?$")]),
     "hu": ("Ungheria", [("M4 Sport", "https://mediaklikk.hu/m4-sport/", "free", r"m4\s*sport"), ("Sport 1 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*1\b"), ("Sport 2 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*2\b")]),
-    "gr": ("Grecia", [("ERT 1", "https://www.ertflix.gr/", "free", r"ert\s*1|ερτ\s*1"), ("ERT 2", "https://www.ertflix.gr/", "free", r"ert\s*2|ερτ\s*2"), ("ERT 3", "https://www.ertflix.gr/", "free", r"ert\s*3|ερτ\s*3"), ("ERT Sports 1", "https://www.ertflix.gr/", "free", r"ert\s*sports|ερτ\s*σπορ"), ("ANT1", "https://www.antenna.gr/live", "free", r"ant1|αντ1"), ("OPEN", "https://www.tvopen.gr/live", "free", r"\bopen\b"), ("MEGA", "https://www.megatv.com/live/", "free", r"\bmega\b")]),
+    "gr": ("Grecia", [*[(f"Magenta Sport {i}", "https://www.magentatv.gr/", "pay", rf"(?:magenta|cosmote)\s*sports?\s*{i}\b") for i in range(1, 10)], ("ERT 1", "https://www.ertflix.gr/", "free", r"ert\s*1|ερτ\s*1"), ("ERT 2", "https://www.ertflix.gr/", "free", r"ert\s*2|ερτ\s*2"), ("ERT 3", "https://www.ertflix.gr/", "free", r"ert\s*3|ερτ\s*3"), ("ERT Sports 1", "https://www.ertflix.gr/", "free", r"ert\s*sports|ερτ\s*σπορ"), ("ANT1", "https://www.antenna.gr/live", "free", r"ant1|αντ1"), ("OPEN", "https://www.tvopen.gr/live", "free", r"\bopen\b"), ("MEGA", "https://www.megatv.com/live/", "free", r"\bmega\b")]),
     "ro": ("Romania", [("TVR 1", "https://www.tvrplus.ro/", "free", r"tvr\s*1"), ("TVR 2", "https://www.tvrplus.ro/", "free", r"tvr\s*2"), ("TVR Sport", "https://www.tvrplus.ro/", "free", r"tvr\s*sport"), ("Pro TV", "https://voyo.ro/", "free", r"pro\s*tv|protv"), *[(f"Digi Sport {i}", f"https://www.digisport.ro/live/digisport-{i}", "pay", rf"digi\s*sport\s*{i}\b") for i in range(1, 5)], *[(f"Prima Sport {i}", "https://www.primaplay.ro/", "pay", rf"prima\s*sport\s*{i}\b") for i in range(1, 6)]]),
     "md": ("Moldavia", [("Moldova 1", "https://moldova1.md/", "free", r"moldova\s*1"), ("Moldova 2", "https://trm.md/", "free", r"moldova\s*2"), ("We Sport", "https://wesport.md/", "free", r"we\s*sport")]),
     "bg": ("Bulgaria", [("BNT 1", "https://tv.bnt.bg/bnt1", "free", r"bnt\s*1|бнт\s*1"), ("BNT 3", "https://tv.bnt.bg/bnt3", "free", r"bnt\s*3|бнт\s*3")]),
@@ -475,7 +479,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                                             break
                                         if cname == "Prime Video UK" and re.search(r"\b(?:ligue\s*1|bundesliga|ppv)\b", f"{comp_name} {ev_title}".lower()):
                                             break
-                                        if cc in ("hr", "rs", "ba") and ctipo == "pay" and added_match >= 4:
+                                        if cc in ("hr", "rs", "ba", "gr") and ctipo == "pay" and added_match >= 4:
                                             break
                                         seen_match_ch.add(cname)
                                         added_match += 1
@@ -528,6 +532,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
         ("https://www.livesoccertv.com/it/channels/alkass-one/", "Alkass One", "Qatar", "https://shoof.alkass.net/", "free"),
         ("https://www.livesoccertv.com/it/channels/alkass-two/", "Alkass Two", "Qatar", "https://shoof.alkass.net/", "free"),
         ("https://www.livesoccertv.com/it/channels/match-tv/", "Match TV", "Russia", "https://matchtv.ru/on-air", "free"),
+        *[(f"https://www.livesoccertv.com/it/channels/cosmote-sport-{i}/", f"Magenta Sport {i}", "Grecia", "https://www.magentatv.gr/", "pay") for i in range(1, 10)],
         *[(f"https://www.livesoccertv.com/it/channels/artsport{i}/", f"Art Sport {i}", "Albania", "https://artmotion.net/", "pay") for i in range(1, 7)],
     ]
     ls_count = 0
@@ -546,6 +551,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
     print(f"✅ FotMob Multi {fm_stats} + LiveSoccerTV (+{ls_count}): {len(risultati)} eventi")
     return risultati
 
+
 def scarica_worldsoccertalk_usa(real_fixtures=None):
     risultati = []
     print("🇺🇸 Controllo WorldSoccerTalk (USA TV)...")
@@ -562,8 +568,10 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         ("FIFA+", "https://www.plus.fifa.com/", "free", r"\bfifa\s*\+"),
         ("Telemundo Deportes Ahora", "https://www.youtube.com/@deportes", "free", r"\btelemundo\s+deportes\s+ahora\b"),
         ("Fubo Sports Network", "https://www.fubosportsnetwork.com/", "free", r"\bfubo\s*sports\s*network\b"),
-        ("ESPN", "https://www.espn.com/watch/", "pay", r"\bespn\b(?![+\s]*2)"),
+        ("ESPN Deportes", "https://www.espn.com/watch/", "pay", r"\bespn\s+deportes\b"),
+        ("ESPN", "https://www.espn.com/watch/", "pay", r"\bespn\b(?![+\s]*(?:2|deportes))"),
         ("ESPN2", "https://www.espn.com/watch/", "pay", r"\bespn\s*2\b"),
+        ("FOX Deportes", "https://www.foxdeportes.com/", "pay", r"\bfox\s+deportes\b"),
         ("FS1", "https://www.foxsports.com/", "pay", r"\bfs1\b|\bfox\s+sports\s+1\b"),
         ("FS2", "https://www.foxsports.com/", "pay", r"\bfs2\b|\bfox\s+sports\s+2\b"),
     ]
@@ -835,6 +843,7 @@ def scarica_youtube_streams():
         ("LVF - Serie A (YouTube)", "Italia YouTube", "legavolleyfemminile", "https://www.youtube.com/@legavolleyfemminile", True, "Pallavolo"),
         ("Skating ISU (YouTube)", "YouTube", "SkatingISU", "https://www.youtube.com/@SkatingISU", True, "Pattinaggio"),
         ("ISSF (YouTube)", "YouTube", "issfchannel", "https://www.youtube.com/@issfchannel", True, "Tiro a Segno"),
+        ("FIL Luge (YouTube)", "YouTube", "FILuge", "https://www.youtube.com/@FILuge", True, "Bob & Skeleton"),
         ("FIE Fencing (YouTube)", "YouTube", "FIEvideo", "https://www.youtube.com/@FIEvideo", True, "Scherma"),
         ("Power Volleyball (YouTube)", "YouTube", "PowerVolleyball", "https://www.youtube.com/@PowerVolleyball", True, "Pallavolo"),
         ("FIBA (YouTube)", "YouTube", "FIBA", "https://www.youtube.com/@FIBA", True, "Basket & NBA"),
@@ -1018,7 +1027,6 @@ def scarica_youtube_streams():
     ex.shutdown(wait=False, cancel_futures=True)
     print(f"✅ YouTube Streams: {len(risultati)} eventi")
     return risultati
-
 
 BR_TV_SPECS = [
     ("TV Globo", "Brasile", "https://globoplay.globo.com/", "free", r"\b(?:tv\s+)?globo\b(?!\s*play)"),
@@ -1950,33 +1958,45 @@ def scarica_cbc_sports_ca():
 
 def scarica_abema_e_dazn_jp(real_fixtures=None):
     risultati, seen = [], set()
-    print("🇯🇵 Controllo ABEMA TV Free & DAZN Free Giappone...")
+    print("🇯🇵 Controllo ABEMA TV Free & DAZN Free Giappone (API ABEMA + DAZN News + RSS)...")
     all_fx = [fx for fx in (real_fixtures or []) if MIN_DT <= fx["dt"] <= MAX_DT and fx.get("comp") != "__EXCLUDED__"]
-    if not all_fx:
-        return risultati
 
     jp_team_map = {
         "ラツィオ": "lazio", "ローマ": "roma", "インテル": "inter", "ミラン": "milan", "ユベントス": "juventus",
         "ナポリ": "napoli", "アタランタ": "atalanta", "フィオレンティーナ": "fiorentina", "ボローニャ": "bologna",
         "トリノ": "torino", "ウディネーゼ": "udinese", "パルマ": "parma", "レッチェ": "lecce", "ヴェローナ": "verona",
-        "カリアリ": "cagliari", "コモ": "como", "ヴェネツィア": "venezia", "フロジノーネ": "frosinone", "サッスオーロ": "sassuolo", "ジェノア": "genoa",
+        "カリアリ": "cagliari", "コモ": "como", "ヴェネツィア": "venezia", "フロジノーネ": "frosinone", "サッスオーロ": "sassuolo",
+        "ジェノア": "genoa", "エンポリ": "empoli", "モンツァ": "monza", "クレモネーゼ": "cremonese", "ピサ": "pisa",
         "バイエルン": "bayern", "ドルトムント": "dortmund", "レバークーゼン": "leverkusen", "ライプツィヒ": "leipzig",
         "シュトゥットガルト": "stuttgart", "フランクフルト": "eintrachtfrankfurt", "ボルシアmg": "gladbach", "フライブルク": "freiburg",
-        "マインツ": "mainz", "ブレーメン": "werderbremen", "ウニオン・ベルリン": "unionberlin", "アウクスブルク": "augsburg", "ハンブルガー": "hamburger", "シャルケ": "schalke04",
+        "マインツ": "mainz", "ブレーメン": "werderbremen", "ウニオン・ベルリン": "unionberlin", "アウクスブルク": "augsburg",
+        "ハンブルガー": "hamburger", "シャルケ": "schalke04", "ヴォルフスブルク": "wolfsburg", "ホッフェンハイム": "hoffenheim", "ケルン": "koln",
         "psg": "psg", "パリ・サンジェルマン": "psg", "マルセイユ": "marseille", "モナコ": "monaco", "リヨン": "lyon",
         "レンヌ": "rennes", "リール": "lille", "ニース": "nice", "ストラスブール": "strasbourg", "トゥールーズ": "toulouse", "ランス": "lens", "ブレスト": "brest",
         "アーセナル": "arsenal", "リバプール": "liverpool", "マンチェスター・c": "mancity", "マンチェスター・シティ": "mancity",
         "マンチェスター・u": "manunited", "マンチェスター・ユナイテッド": "manunited", "チェルシー": "chelsea", "トッテナム": "tottenham",
-        "ニューカッスル": "newcastle", "ブライトン": "brighton", "アストン・ビラ": "astonvilla",
+        "ニューカッスル": "newcastle", "ブライトン": "brighton", "アストン・ビラ": "astonvilla", "ウェストハム": "westham", "ボーンマス": "bournemouth", "ウルブズ": "wolverhampton",
         "バルセロナ": "barcelona", "レアル・マドリード": "realmadrid", "アトレティコ": "atleticomadrid",
-        "ソシエダ": "realsociedad", "ビルバオ": "athleticbilbao", "ビジャレアル": "villarreal", "ベティス": "realbetis", "セビージャ": "sevilla",
+        "ソシエダ": "realsociedad", "ビルバオ": "athleticbilbao", "ビジャレアル": "villarreal", "ベティス": "realbetis", "セビージャ": "sevilla", "バレンシア": "valencia", "ジローナ": "girona",
     }
 
-    def scan_jp_text(txt, src_mode):
+    def emit_jp(fx, paese_jp, ch_jp, link_jp):
+        ev_tit = f"{fx['t1']} - {fx['t2']}"
+        k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), paese_jp, ev_tit.lower())
+        if k not in seen:
+            seen.add(k)
+            risultati.append({
+                "data": fx["dt"].strftime("%Y-%m-%d"), "ora": fx["dt"].strftime("%H:%M"),
+                "sport": fx["sport"], "competizione": fx.get("comp") or fx["sport"], "evento": ev_tit,
+                "paese": paese_jp, "canale": ch_jp, "link": link_jp,
+                "tipo": "free", "_live": True, "_raw": f"{fx.get('comp', '')} {ev_tit}",
+            })
+
+    def scan_jp_text(txt, src_mode, force_free=False):
         clean = re.sub(r"\s+", " ", BeautifulSoup(txt or "", "html.parser").get_text(" ")).strip()
         low = clean.lower()
-        has_abema = "abema" in low and bool(re.search(r"無料|free|生中継", low))
-        has_dazn_free = "dazn" in low and bool(re.search(r"freemium|無料|タダ", low))
+        has_abema = ("abema" in low or src_mode == "abema_api") and (force_free or bool(re.search(r"無料|free|生中継", low)))
+        has_dazn_free = "dazn" in low and (force_free or bool(re.search(r"freemium|無料|タダ", low)))
         if not (has_abema or has_dazn_free):
             return
         found_keys = {v for jp_k, v in jp_team_map.items() if jp_k in low}
@@ -1989,31 +2009,57 @@ def scarica_abema_e_dazn_jp(real_fixtures=None):
             m2 = (k2 in found_keys) or (len(k2) >= 4 and k2 in txt_norm)
             if not (m1 and m2):
                 continue
-            ev_tit = f"{fx['t1']} - {fx['t2']}"
-            if has_abema and src_mode in ("both", "abema"):
-                k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), "Giappone ABEMA Free", ev_tit.lower())
-                if k not in seen:
-                    seen.add(k)
-                    risultati.append({
-                        "data": fx["dt"].strftime("%Y-%m-%d"), "ora": fx["dt"].strftime("%H:%M"),
-                        "sport": fx["sport"], "competizione": fx.get("comp") or fx["sport"], "evento": ev_tit,
-                        "paese": "Giappone ABEMA Free", "canale": "ABEMA Free (JP)", "link": "https://abema.tv/",
-                        "tipo": "free", "_live": True, "_raw": f"{fx.get('comp', '')} {ev_tit}",
-                    })
+            if has_abema and src_mode in ("both", "abema", "abema_api"):
+                emit_jp(fx, "Giappone ABEMA Free", "ABEMA Free (JP)", "https://abema.tv/")
             if has_dazn_free and src_mode in ("both", "dazn"):
-                k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), "DAZN Free Giappone", ev_tit.lower())
-                if k not in seen:
-                    seen.add(k)
-                    risultati.append({
-                        "data": fx["dt"].strftime("%Y-%m-%d"), "ora": fx["dt"].strftime("%H:%M"),
-                        "sport": fx["sport"], "competizione": fx.get("comp") or fx["sport"], "evento": ev_tit,
-                        "paese": "DAZN Free Giappone", "canale": "DAZN Freemium (JP)", "link": "https://www.dazn.com/ja-JP/home",
-                        "tipo": "free", "_live": True, "_raw": f"{fx.get('comp', '')} {ev_tit}",
-                    })
+                emit_jp(fx, "DAZN Free Giappone", "DAZN Freemium (JP)", "https://www.dazn.com/ja-JP/home")
+
+    # 1) Endpoint API pubblica ABEMA + pagine sports ufficiali
+    for ab_api in ("https://api.abema.io/v1/broadcast/slots",):
+        try:
+            r_ab = http_get(ab_api, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept": "application/json"}, timeout=12, impersonate=True)
+            if r_ab.status_code == 200 and r_ab.text.strip().startswith("{"):
+                for sl in (r_ab.json().get("slots") or []):
+                    if not isinstance(sl, dict):
+                        continue
+                    flags = sl.get("flags") or {}
+                    is_free_sl = bool(flags.get("timeshiftFree") or flags.get("free") or not flags.get("premium"))
+                    if not is_free_sl:
+                        continue
+                    tit = (sl.get("title") or "").strip()
+                    desc = (sl.get("content") or "").strip()
+                    ch_id = (sl.get("channelId") or "").lower()
+                    if "sports" in ch_id or re.search(r"無料|サッカー|premier|bundesliga|serie|ligue|laliga|nba|mlb|f1|motogp|vs", f"{tit} {desc}", re.I):
+                        scan_jp_text(f"ABEMA 無料 {tit} {desc}", "abema_api", force_free=True)
+        except Exception:
+            pass
+
+    for ab_page in ("https://abema.tv/sports", "https://abema.tv/now-on-air"):
+        try:
+            rp = http_get(ab_page, headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "ja,en;q=0.8"}, timeout=14, impersonate=True)
+            if rp.status_code == 200:
+                scan_jp_text(rp.text[:60000], "abema", force_free=False)
+        except Exception:
+            pass
+
+    try:
+        r_dz = http_get("https://www.dazn.com/ja-JP/news", headers={"User-Agent": YT_HEADERS["User-Agent"], "Accept-Language": "ja,en;q=0.8"}, timeout=14, impersonate=True)
+        if r_dz.status_code == 200:
+            for a in BeautifulSoup(r_dz.text, "html.parser").find_all("a", href=True):
+                txt_a = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+                if re.search(r"無料|freemium", txt_a, re.I):
+                    scan_jp_text(f"DAZN {txt_a}", "dazn", force_free=True)
+                    u_a = urljoin("https://www.dazn.com/", a["href"])
+                    if "/news/" in u_a:
+                        ra = http_get(u_a, timeout=12, impersonate=True)
+                        if ra.status_code == 200:
+                            scan_jp_text(ra.text[:35000], "dazn", force_free=True)
+    except Exception:
+        pass
 
     jp_feeds = [
-        ("abema", f"https://news.google.com/rss/search?q={quote_plus('ABEMA 無料 (セリエA OR ブンデスリーガ OR リーグ・アン) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
-        ("dazn", f"https://news.google.com/rss/search?q={quote_plus('DAZN (Freemium OR 無料) (セリエA OR ラ・リーガ OR リーグ・アン) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
+        ("abema", f"https://news.google.com/rss/search?q={quote_plus('ABEMA 無料 (セリエA OR ブンデスリーガ OR プレミア OR リーグ・アン) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
+        ("dazn", f"https://news.google.com/rss/search?q={quote_plus('DAZN (Freemium OR 無料) (セリエA OR ラ・リーガ OR リーグ・アン OR ブンデスリーガ) when:5d')}&hl=ja&gl=JP&ceid=JP:ja"),
         ("both", f"https://www.bing.com/news/search?q={quote_plus('ABEMA 無料 セリエA ブンデスリーガ')}&format=rss"),
     ]
     for mode, rss_u in jp_feeds:
