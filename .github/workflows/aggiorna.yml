@@ -42,10 +42,13 @@ jobs:
         run: pip install requests beautifulsoup4 curl_cffi
 
       - name: Esegui il robottino Guida TV
-        run: python aggiorna.py
+        run: python -u aggiorna.py
 
       - name: Esegui sezioni extra (Diritti TV & Sport Olimpici)
-        run: python sezioni_extra.py || echo "⚠️ Errore parziale sezioni extra (non bloccante)"
+        run: |
+          if ! python -u sezioni_extra.py; then
+            echo "⚠️ Errore parziale sezioni extra (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Salva file aggiornati
         run: |
