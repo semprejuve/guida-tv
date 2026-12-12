@@ -30320,6 +30320,16 @@
     "comp": "NHL"
   },
   {
+    "data": "2026-12-06",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
     "data": "2026-12-19",
     "ora": "14:00",
     "sport": "Calcio",
@@ -30328,5 +30338,55 @@
       "sevilla"
     ],
     "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "bb",
+      "erzurum"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "juventus",
+      "roma"
+    ],
+    "comp": "Diretta TV e streaming: Sportitalia"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "bologna",
+      "genoa"
+    ],
+    "comp": "Diretta TV e streaming: Sportitalia"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "04:45",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "programmaliberodonne"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "22:59",
+    "sport": "Calcio",
+    "pair": [
+      "benfica",
+      "estoril"
+    ],
+    "comp": "Calcio • Finale"
   }
 ]
