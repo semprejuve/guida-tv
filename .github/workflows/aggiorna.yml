@@ -48,6 +48,9 @@ jobs:
 
       - name: Esegui sezioni extra (Diritti TV & Sport Olimpici)
         run: |
+          if ! python -u sezioni_extra.py; then
+            echo "⚠️ Errore parziale sezioni extra (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Salva file aggiornati
         run: |
@@ -92,6 +95,3 @@ jobs:
       - name: Pubblica sito online
         id: deployment
         uses: actions/deploy-pages@v4
-          if ! python -u sezioni_extra.py; then
-            echo "⚠️ Errore parziale sezioni extra (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
-          fi
