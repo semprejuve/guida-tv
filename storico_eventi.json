@@ -30268,5 +30268,55 @@
       "stouenlaumone"
     ],
     "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "basaksehir",
+      "erzurumbb"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "racingsantander",
+      "sevilla"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "pair": [
+      "academicoviseu",
+      "famalicao"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "buffalo",
+      "montreal"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "colorado"
+    ],
+    "comp": "NHL"
   }
 ]
