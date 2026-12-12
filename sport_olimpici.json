@@ -1,5 +1,5 @@
 {
-  "aggiornato": "12/12/2026 alle 08:48",
+  "aggiornato": "12/12/2026 alle 10:30",
   "riassunti": [
     {
       "disciplina": "Nuoto & Tuffi",
@@ -99,7 +99,7 @@
     },
     {
       "disciplina": "Sci Alpino",
-      "totale": 18,
+      "totale": 16,
       "podi_ita": 3,
       "record": 0,
       "highlights": [
@@ -128,18 +128,18 @@
           "podio_ita": true
         },
         {
-          "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Goggia e Pirovano ci riprovano, Bassino per stupire. La startlist",
-          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE della seconda discesa libera femminile di Beaver Creek, in programma sabato 12 dicembre alle 19.00 italiane e valida per la Coppa…",
+          "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: Pinheiro Braathen fa il vuoto, Vinatzer si lecca le ferite",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 10.28 Alex Vinatzer a SkySport: “Si poteva fare un po’ meglio. Ho cercato di tenere l’intensità alta…",
           "data": "2026-12-12",
-          "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/",
+          "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
           "record": false,
           "podio_ita": false
         },
         {
-          "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: duello Odermatt-Pinheiro, Italia per provare a svoltare. I pettorali di partenza",
-          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 Buongiorno e benvenuti alla Diretta Live testuale del gigante maschile in programma a Val d’Isere…",
+          "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Goggia e Pirovano ci riprovano, Bassino per stupire. La startlist",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE della seconda discesa libera femminile di Beaver Creek, in programma sabato 12 dicembre alle 19.00 italiane e valida per la Coppa…",
           "data": "2026-12-12",
-          "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
+          "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/",
           "record": false,
           "podio_ita": false
         }
@@ -195,10 +195,18 @@
     },
     {
       "disciplina": "Freestyle, Snowboard & Bob",
-      "totale": 10,
-      "podi_ita": 2,
+      "totale": 11,
+      "podi_ita": 3,
       "record": 0,
       "highlights": [
+        {
+          "titolo": "Slittino, Mueller/Haugsjaa dominano il doppio di PyeongChang. Italiani fuori dal podio",
+          "riassunto": "Il duo composto da Marcus Mueller/Ansel Haugsjaa si è aggiudicato la gara di doppio maschile valevole per la tappa di PyeongChang (Corea del Sud) secondo appuntamento della Coppa del Mondo di slittino 2026-2027. Sul budello dove si sono…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/slittino-mueller-haugsjaa-dominano-il-doppio-di-pyeongchang-italiani-fuori-dal-podio/",
+          "record": false,
+          "podio_ita": true
+        },
         {
           "titolo": "Voetter/Oberhofer bagnano il primo podio stagionale a PyeongChang! Top3 anche per le giovani Falkensteiner/Huber!",
           "riassunto": "Splendido doppio podio azzurro a PyeongChang! Andrea Voetter/Marion Oberhofer e le giovani Nadia Falkensteiner/Annalena Huber infatti sono protagoniste nella gara di doppio femminile valevole come secondo appuntamento della Coppa del…",
@@ -216,26 +224,18 @@
           "podio_ita": true
         },
         {
+          "titolo": "LIVE Snowboardcross, Cervinia 2026 in DIRETTA: esordio stagionale per Michela Moioli",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 10.28 Questa è la prima gara di Coppa del Mondo, vedremo chi saranno i primi vincitori tra maschile e femminile. 10.25 Buongiorno amici di OA Sport e benvenuti alla DIRETTA LIVE testuale delle…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/live-snowboardcross-cervinia-2026-in-diretta-esordio-stagionale-per-michela-moioli/",
+          "record": false,
+          "podio_ita": false
+        },
+        {
           "titolo": "Vötter/Oberhofer seconde, Falkensteiner/Huber terze: doppio podio a PyengChang, dominio a stelle e strisce",
           "riassunto": "",
           "data": "2026-12-12",
           "link": "https://www.fisi.org/voetteri-oberhofer-seconde-falkensteiner-huber-terze-a-pyeongchang/",
-          "record": false,
-          "podio_ita": false
-        },
-        {
-          "titolo": "LIVE Skicross, Val Thorens 2026 in DIRETTA: Deromedis medita il riscatto",
-          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici e amiche di OA Sport, benvenuti alla Diretta Live testuale di gara-2 di Val Thorens, prima tappa della Coppa del Mondo di skicross 2026-2027. La gara si sarebbe dovuta svolgere…",
-          "data": "2026-12-12",
-          "link": "https://www.oasport.it/2026/12/live-skicross-val-thorens-2026-in-diretta-si-riprova-a-gareggiare-dopo-la-cancellazione/",
-          "record": false,
-          "podio_ita": false
-        },
-        {
-          "titolo": "FUMAGALLI/BAGNIS SI PRENDONO LA PROVA A SQUADRE! Secondo successo di giornata per Bagnis, Fumagalli sfiora il podio nel singolo",
-          "riassunto": "",
-          "data": "2026-12-11",
-          "link": "https://www.fisi.org/fumagalli-bagnis-si-prendono-la-prova-a-squadre-fumagalli-4a-nel-singolo/",
           "record": false,
           "podio_ita": false
         }
@@ -328,6 +328,18 @@
       "riassunto": "Ancora un quarto posto per l’Italia nell’ultima giornata dei Mondiali 2026 di nuoto in vasca corta. La staffetta 4×100 mista femminile puntava alla medaglia in un contesto di altissimo livello, ma la prova delle azzurre non è bastata per…",
       "link": "https://www.oasport.it/2026/12/4x100-mista-femminile-ai-piedi-del-podio-a-pechino-usa-oro-e-record-del-mondo/",
       "record": true,
+      "podio_ita": true,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "08:46",
+      "disciplina": "Freestyle, Snowboard & Bob",
+      "fonte": "OA",
+      "titolo": "Slittino, Mueller/Haugsjaa dominano il doppio di PyeongChang. Italiani fuori dal podio",
+      "riassunto": "Il duo composto da Marcus Mueller/Ansel Haugsjaa si è aggiudicato la gara di doppio maschile valevole per la tappa di PyeongChang (Corea del Sud) secondo appuntamento della Coppa del Mondo di slittino 2026-2027. Sul budello dove si sono…",
+      "link": "https://www.oasport.it/2026/12/slittino-mueller-haugsjaa-dominano-il-doppio-di-pyeongchang-italiani-fuori-dal-podio/",
+      "record": false,
       "podio_ita": true,
       "italiani": true
     },
@@ -573,6 +585,30 @@
     },
     {
       "data": "2026-12-12",
+      "ora": "10:26",
+      "disciplina": "Freestyle, Snowboard & Bob",
+      "fonte": "OA",
+      "titolo": "LIVE Snowboardcross, Cervinia 2026 in DIRETTA: esordio stagionale per Michela Moioli",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 10.28 Questa è la prima gara di Coppa del Mondo, vedremo chi saranno i primi vincitori tra maschile e femminile. 10.25 Buongiorno amici di OA Sport e benvenuti alla DIRETTA LIVE testuale delle…",
+      "link": "https://www.oasport.it/2026/12/live-snowboardcross-cervinia-2026-in-diretta-esordio-stagionale-per-michela-moioli/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": false
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "10:22",
+      "disciplina": "Sci Alpino",
+      "fonte": "OA",
+      "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: Pinheiro Braathen fa il vuoto, Vinatzer si lecca le ferite",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 10.28 Alex Vinatzer a SkySport: “Si poteva fare un po’ meglio. Ho cercato di tenere l’intensità alta…",
+      "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
       "ora": "08:24",
       "disciplina": "Volley & Basket Olimpico",
       "fonte": "OA",
@@ -609,18 +645,6 @@
     },
     {
       "data": "2026-12-12",
-      "ora": "07:09",
-      "disciplina": "Freestyle, Snowboard & Bob",
-      "fonte": "OA",
-      "titolo": "LIVE Skicross, Val Thorens 2026 in DIRETTA: Deromedis medita il riscatto",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici e amiche di OA Sport, benvenuti alla Diretta Live testuale di gara-2 di Val Thorens, prima tappa della Coppa del Mondo di skicross 2026-2027. La gara si sarebbe dovuta svolgere…",
-      "link": "https://www.oasport.it/2026/12/live-skicross-val-thorens-2026-in-diretta-si-riprova-a-gareggiare-dopo-la-cancellazione/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": false
-    },
-    {
-      "data": "2026-12-12",
       "ora": "07:03",
       "disciplina": "Biathlon & Sci Nordico",
       "fonte": "OA",
@@ -651,18 +675,6 @@
       "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Goggia e Pirovano ci riprovano, Bassino per stupire. La startlist",
       "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE della seconda discesa libera femminile di Beaver Creek, in programma sabato 12 dicembre alle 19.00 italiane e valida per la Coppa…",
       "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-12",
-      "ora": "06:45",
-      "disciplina": "Sci Alpino",
-      "fonte": "OA",
-      "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: duello Odermatt-Pinheiro, Italia per provare a svoltare. I pettorali di partenza",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 Buongiorno e benvenuti alla Diretta Live testuale del gigante maschile in programma a Val d’Isere…",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
       "record": false,
       "podio_ita": false,
       "italiani": true
@@ -957,18 +969,6 @@
     },
     {
       "data": "2026-12-10",
-      "ora": "13:56",
-      "disciplina": "Sci Alpino",
-      "fonte": "FISI",
-      "titolo": "Perathoner torna sul podio di CE! Max è secondo nella discesa di Santa Caterina, 4/o Molteni",
-      "riassunto": "",
-      "link": "https://www.fisi.org/perathoner-torna-sul-podio-di-ce-max-e-secondo-nella-discesa-di-santa-caterina-4-o-molteni/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": false
-    },
-    {
-      "data": "2026-12-10",
       "ora": "13:48",
       "disciplina": "Scherma",
       "fonte": "OA",
@@ -990,18 +990,6 @@
       "record": false,
       "podio_ita": false,
       "italiani": false
-    },
-    {
-      "data": "2026-12-10",
-      "ora": "13:10",
-      "disciplina": "Sci Alpino",
-      "fonte": "FISI",
-      "titolo": "A Cortina gli specialisti del gigante parallelo: 14 azzurri a caccia di nuova gloria",
-      "riassunto": "",
-      "link": "https://www.fisi.org/a-cortina-gli-specialisti-del-gigante-parallelo-azzurri-a-caccia-di-nuova-gloria/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
     },
     {
       "data": "2026-12-10",
