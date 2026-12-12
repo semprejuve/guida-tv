@@ -1,5 +1,5 @@
 {
-  "aggiornato": "11/12/2026 alle 23:22",
+  "aggiornato": "12/12/2026 alle 08:48",
   "riassunti": [
     {
       "disciplina": "Nuoto & Tuffi",
@@ -51,18 +51,10 @@
     },
     {
       "disciplina": "Biathlon & Sci Nordico",
-      "totale": 18,
-      "podi_ita": 6,
+      "totale": 16,
+      "podi_ita": 5,
       "record": 0,
       "highlights": [
-        {
-          "titolo": "Elia Barp: “Un bell’inizio, prima volta senza Pellegrino”. Davide Graz: “Primo podio in Coppa del Mondo”",
-          "riassunto": "Elia Barp e Davide Graz hanno conquistato uno splendido secondo posto nella team sprint in tecnica libera di Davos, evento valido per la Coppa del Mondo di sci di fondo. Gli azzurri si sono distinti sulle nevi svizzera e si sono meritati…",
-          "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/elia-barp-un-bellinizio-prima-volta-senza-pellegrino-davide-graz-primo-podio-in-coppa-del-mondo/",
-          "record": false,
-          "podio_ita": true
-        },
         {
           "titolo": "Biathlon, Tommaso Giacomel in top-10 con rammarico. Samuelsson vince la Sprint di Le Grand Bornand",
           "riassunto": "È Sebastian Samuelsson a prendersi la scena nella suggestiva cornice dello Stade Sylvie Becaert, imponendosi con autorità nella 10 km Sprint maschile di Annecy-Le Grand Bornand, terzo appuntamento della Coppa del Mondo di biathlon…",
@@ -94,12 +86,20 @@
           "link": "https://www.oasport.it/2026/12/lisa-vittozzi-ancora-sul-podio-nella-sprint-di-le-grand-bornand-elvira-oeberg-imprendibile/",
           "record": false,
           "podio_ita": true
+        },
+        {
+          "titolo": "LIVE Biathlon, Sprint femminile Le Grand Bornand 2026 in DIRETTA: Lisa Vittozzi ancora sul podio e prima nella classifica di specialità!",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 15.27: Si chiude qui la gara e anche la nostra diretta. Arriva un altro podio pesante per l’Italia con Lisa Vittozzi. Per oggi è tutto, grazie per averci seguito e buon…",
+          "data": "2026-12-10",
+          "link": "https://www.oasport.it/2026/12/live-biathlon-sprint-femminile-le-grand-bornand-2026-in-diretta-lisa-vittozzi-alle-prese-con-una-folta-concorrenza/",
+          "record": false,
+          "podio_ita": true
         }
       ]
     },
     {
       "disciplina": "Sci Alpino",
-      "totale": 20,
+      "totale": 18,
       "podi_ita": 3,
       "record": 0,
       "highlights": [
@@ -128,18 +128,18 @@
           "podio_ita": true
         },
         {
-          "titolo": "Con che pettorale partirà Marta Bassino in superG? C’è il ranking protetto!",
-          "riassunto": "Marta Bassino sta beneficiando del ranking protetto dopo aver saltato l’intera stagione 2025-2026 a causa di un infortunio. Il 22 ottobre 2025 rimediò la frattura laterale del piatto tibiale della gamba sinistra durante un allenamento in…",
-          "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/con-che-pettorale-partira-marta-bassino-in-superg-ce-il-ranking-protetto/",
+          "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Goggia e Pirovano ci riprovano, Bassino per stupire. La startlist",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE della seconda discesa libera femminile di Beaver Creek, in programma sabato 12 dicembre alle 19.00 italiane e valida per la Coppa…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/",
           "record": false,
           "podio_ita": false
         },
         {
-          "titolo": "Teresa Runggaldier si mette alle spalle il calvario: top20 al rientro e parte alta con le migliori",
-          "riassunto": "Teresa Runggaldier ha conquistato un ottimo 19mo posto nella discesa libera di Beaver Creek, prova valida per la Coppa del Mondo di sci alpino. Scesa con il pettorale numero 40, l’azzurra è riuscita a inserirsi con brillantezza nella…",
-          "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/teresa-runggaldier-si-mette-alle-spalle-il-calvario-top20-al-rientro-e-parte-alta-con-le-migliori/",
+          "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: duello Odermatt-Pinheiro, Italia per provare a svoltare. I pettorali di partenza",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 Buongiorno e benvenuti alla Diretta Live testuale del gigante maschile in programma a Val d’Isere…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
           "record": false,
           "podio_ita": false
         }
@@ -147,7 +147,7 @@
     },
     {
       "disciplina": "Scherma",
-      "totale": 13,
+      "totale": 14,
       "podi_ita": 3,
       "record": 0,
       "highlights": [
@@ -194,19 +194,59 @@
       ]
     },
     {
-      "disciplina": "Atletica",
-      "totale": 12,
-      "podi_ita": 1,
-      "record": 1,
+      "disciplina": "Freestyle, Snowboard & Bob",
+      "totale": 10,
+      "podi_ita": 2,
+      "record": 0,
       "highlights": [
         {
-          "titolo": "Fotyen Tesfay vs Agnes Ngetich: sfida milionaria per il record del mondo di maratona. Valencia imperdibile",
-          "riassunto": "La Maratona di Valencia 2026 potrebbe segnare un momento storico per l’atletica, perché Fotyen Tesfay proverà a siglare il nuovo record del mondo di maratona: già seconda donna di sempre con il crono di 2h10:51, la keniana darà l’assalto…",
-          "data": "2026-12-03",
-          "link": "https://www.oasport.it/2026/12/fotyen-tesfay-vs-agnes-ngetich-sfida-milionaria-per-il-record-del-mondo-di-maratona-valencia-imperdibile/",
-          "record": true,
+          "titolo": "Voetter/Oberhofer bagnano il primo podio stagionale a PyeongChang! Top3 anche per le giovani Falkensteiner/Huber!",
+          "riassunto": "Splendido doppio podio azzurro a PyeongChang! Andrea Voetter/Marion Oberhofer e le giovani Nadia Falkensteiner/Annalena Huber infatti sono protagoniste nella gara di doppio femminile valevole come secondo appuntamento della Coppa del…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/voetter-oberhofer-bagnano-il-primo-podio-stagionale-a-pyeongchang-prima-top3-per-le-giovani-falkensteiner-huber/",
+          "record": false,
+          "podio_ita": true
+        },
+        {
+          "titolo": "Sci freestyle: Melville Ives e Brown trionfano in Cina. Dominio alla prima di Coppa del Mondo",
+          "riassunto": "Termina con il trionfo di Indra Brown e Finley Melville Ives la prima tappa valida per la Coppa del Mondo 2026-2027 di sci freestyle, specialità halfpipe, andata in scena nella primissima mattinata italiana odierna sulle nevi cinesi di…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/sci-freestyle-melville-ives-e-brown-trionfano-in-cina-dominio-alla-prima-di-coppa-del-mondo/",
+          "record": false,
+          "podio_ita": true
+        },
+        {
+          "titolo": "Vötter/Oberhofer seconde, Falkensteiner/Huber terze: doppio podio a PyengChang, dominio a stelle e strisce",
+          "riassunto": "",
+          "data": "2026-12-12",
+          "link": "https://www.fisi.org/voetteri-oberhofer-seconde-falkensteiner-huber-terze-a-pyeongchang/",
+          "record": false,
           "podio_ita": false
         },
+        {
+          "titolo": "LIVE Skicross, Val Thorens 2026 in DIRETTA: Deromedis medita il riscatto",
+          "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici e amiche di OA Sport, benvenuti alla Diretta Live testuale di gara-2 di Val Thorens, prima tappa della Coppa del Mondo di skicross 2026-2027. La gara si sarebbe dovuta svolgere…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/live-skicross-val-thorens-2026-in-diretta-si-riprova-a-gareggiare-dopo-la-cancellazione/",
+          "record": false,
+          "podio_ita": false
+        },
+        {
+          "titolo": "FUMAGALLI/BAGNIS SI PRENDONO LA PROVA A SQUADRE! Secondo successo di giornata per Bagnis, Fumagalli sfiora il podio nel singolo",
+          "riassunto": "",
+          "data": "2026-12-11",
+          "link": "https://www.fisi.org/fumagalli-bagnis-si-prendono-la-prova-a-squadre-fumagalli-4a-nel-singolo/",
+          "record": false,
+          "podio_ita": false
+        }
+      ]
+    },
+    {
+      "disciplina": "Atletica",
+      "totale": 10,
+      "podi_ita": 1,
+      "record": 0,
+      "highlights": [
         {
           "titolo": "Europei cross atletica 2026: le speranze di medaglia dell’Italia. Nadia Battocletti la carta principale, tanti outsider azzurri",
           "riassunto": "Domenica 13 dicembre Belgrado ospiterà i Campionati Europei di cross 2026, ultimo impegno stagionale per la Nazionale italiana di atletica. Sui pratoni della capitale serba si disputeranno sei gare individuali ed una staffetta mista, ma…",
@@ -214,14 +254,6 @@
           "link": "https://www.oasport.it/2026/12/europei-cross-atletica-2026-le-speranze-di-medaglia-dellitalia-nadia-battocletti-la-carta-principale-tanti-outsider-azzurri/",
           "record": false,
           "podio_ita": true
-        },
-        {
-          "titolo": "RUN2U #53: Il Maestro Luciano Gigliotti e il futuro dell’Atletica Italiana a Cervia",
-          "riassunto": "Questa puntata numero 53 di Run2u è davvero speciale, potremmo definirla sui generis. Abbiamo sentito il bisogno di fermarci e lasciare il giusto spazio a un uomo che rappresenta l’essenza stessa della scuola della Maratona italiana: il…",
-          "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/run2u-53-il-maestro-luciano-gigliotti-e-il-futuro-dellatletica-italiana-a-cervia/",
-          "record": false,
-          "podio_ita": false
         },
         {
           "titolo": "Nadia Battocletti stella azzurra agli Europei di cross: spagnoli favoriti in campo maschile",
@@ -238,68 +270,36 @@
           "link": "https://www.oasport.it/2026/12/freddo-pungente-e-ostacoli-artificiali-come-sara-il-percorso-degli-europei-di-cross-battocletti-per-il-tris/",
           "record": false,
           "podio_ita": false
-        }
-      ]
-    },
-    {
-      "disciplina": "Freestyle, Snowboard & Bob",
-      "totale": 6,
-      "podi_ita": 0,
-      "record": 0,
-      "highlights": [
-        {
-          "titolo": "FUMAGALLI/BAGNIS SI PRENDONO LA PROVA A SQUADRE! Secondo successo di giornata per Bagnis, Fumagalli sfiora il podio nel singolo",
-          "riassunto": "",
-          "data": "2026-12-11",
-          "link": "https://www.fisi.org/fumagalli-bagnis-si-prendono-la-prova-a-squadre-fumagalli-4a-nel-singolo/",
-          "record": false,
-          "podio_ita": false
         },
         {
-          "titolo": "Matteoli approda in finale nello SlopeStyle di Breckenridge, appuntamento domenica alle 20",
-          "riassunto": "",
-          "data": "2026-12-11",
-          "link": "https://www.fisi.org/matteoli-approda-in-finale-nello-slopestyle-di-breckenridge-appuntamento-domenica-alle-20/",
-          "record": false,
-          "podio_ita": false
-        },
-        {
-          "titolo": "BAGNIS RADDOPPIA! AMEDEO TRIONFA ANCORA A INNSBRUCK! EX AEQUO CON JUNG, CRESCE DROVANTI: 7/o",
-          "riassunto": "",
-          "data": "2026-12-11",
-          "link": "https://www.fisi.org/bagnis-raddoppia-amedeo-trionfa-ancora-innsbruck-pari-merito-jung-cresce-drovanti-7/",
-          "record": false,
-          "podio_ita": false
-        },
-        {
-          "titolo": "Haselrieder è 3/o nella prima sfida della Coppa del Mondo Junior a Lillehammer; a Bludenz il secondo atto delle World Youth Series",
-          "riassunto": "",
-          "data": "2026-12-11",
-          "link": "https://www.fisi.org/haselrieder-e-3-o-nella-prima-sfida-della-coppa-del-mondo-junior-a-lillehammer/",
-          "record": false,
-          "podio_ita": false
-        },
-        {
-          "titolo": "Tabanelli convince anche nello SlopeStyle: miglior punteggio in qualificazione a Breckenridge, Gasslitter out per un solo punto",
-          "riassunto": "",
+          "titolo": "Chi saranno le avversarie di Nadia Battocletti agli Europei cross di atletica 2026? Keith e Groevdal le rivali principali",
+          "riassunto": "Prosegue il conto alla rovescia in vista dei Campionati Europei di cross 2026, che si terranno domenica 13 dicembre a Belgrado. Sui pratoni della capitale serba sarà presente anche Nadia Battocletti, punta di diamante dell’intera…",
           "data": "2026-12-10",
-          "link": "https://www.fisi.org/tabanelli-convince-anche-nello-ss-miro-vince-batteria-di-qualificazione/",
+          "link": "https://www.oasport.it/2026/12/chi-saranno-le-avversarie-di-nadia-battocletti-agli-europei-cross-di-atletica-2026-keith-e-groevdal-le-rivali-principali/",
+          "record": false,
+          "podio_ita": false
+        },
+        {
+          "titolo": "“Chi può fermare Nadia Battocletti?”: European Athletics esalta l’azzurra per il cross. Groevdal e Keith da temere",
+          "riassunto": "“Qualcuno può fermare Battocletti?“. Con questo titolo European Athletics presenta la gara femminile degli Europei di cross, che si disputeranno domenica 13 dicembre a Belgrado (la prova riservata alle donne scatterà alle ore 12.36). La…",
+          "data": "2026-12-09",
+          "link": "https://www.oasport.it/2026/12/chi-puo-fermare-nadia-battocletti-european-athletics-esalta-lazzurra-per-il-cross-groevdal-e-keith-da-temere/",
           "record": false,
           "podio_ita": false
         }
       ]
     },
     {
-      "disciplina": "Ciclismo",
+      "disciplina": "Volley & Basket Olimpico",
       "totale": 1,
       "podi_ita": 0,
       "record": 0,
       "highlights": [
         {
-          "titolo": "Ciclismo, annunciate le licenze UCI per il 2027: le squadre World Tour e Professional, c’è un’esclusione!",
-          "riassunto": "L’Unione Ciclistica Internazionale ha comunicato le licenze World Tour e Professional per il 2027. La grande notizia è l’assenza del Team PicNic PostNL: la formazione olandese non figura al massima livello del panorama mondiale e neanche…",
-          "data": "2026-12-11",
-          "link": "https://www.oasport.it/2026/12/ciclismo-annunciate-le-licenze-uci-per-il-2027-le-squadre-world-tour-e-professional-ce-unesclusione/",
+          "titolo": "Beach volley, Cottafava e Dal Corso fuori al tie break a Itapema. Tre coppie russe agli ottavi",
+          "riassunto": "Samuele Cottafava e Gianluca Dal Corso escono di scena dall’Elite16 di Itapema dopo una battaglia di 51 minuti con Rémi Bassereau Daubas e Calvin Ayé. Nella finale per il terzo posto della Pool D, che assegnava l’ultimo biglietto del…",
+          "data": "2026-12-12",
+          "link": "https://www.oasport.it/2026/12/beach-volley-cottafava-e-dal-corso-fuori-al-tie-break-a-itapema-tre-coppie-russe-agli-ottavi/",
           "record": false,
           "podio_ita": false
         }
@@ -332,25 +332,25 @@
       "italiani": true
     },
     {
-      "data": "2026-12-03",
-      "ora": "23:28",
-      "disciplina": "Atletica",
+      "data": "2026-12-12",
+      "ora": "08:13",
+      "disciplina": "Freestyle, Snowboard & Bob",
       "fonte": "OA",
-      "titolo": "Fotyen Tesfay vs Agnes Ngetich: sfida milionaria per il record del mondo di maratona. Valencia imperdibile",
-      "riassunto": "La Maratona di Valencia 2026 potrebbe segnare un momento storico per l’atletica, perché Fotyen Tesfay proverà a siglare il nuovo record del mondo di maratona: già seconda donna di sempre con il crono di 2h10:51, la keniana darà l’assalto…",
-      "link": "https://www.oasport.it/2026/12/fotyen-tesfay-vs-agnes-ngetich-sfida-milionaria-per-il-record-del-mondo-di-maratona-valencia-imperdibile/",
-      "record": true,
-      "podio_ita": false,
-      "italiani": false
+      "titolo": "Voetter/Oberhofer bagnano il primo podio stagionale a PyeongChang! Top3 anche per le giovani Falkensteiner/Huber!",
+      "riassunto": "Splendido doppio podio azzurro a PyeongChang! Andrea Voetter/Marion Oberhofer e le giovani Nadia Falkensteiner/Annalena Huber infatti sono protagoniste nella gara di doppio femminile valevole come secondo appuntamento della Coppa del…",
+      "link": "https://www.oasport.it/2026/12/voetter-oberhofer-bagnano-il-primo-podio-stagionale-a-pyeongchang-prima-top3-per-le-giovani-falkensteiner-huber/",
+      "record": false,
+      "podio_ita": true,
+      "italiani": true
     },
     {
-      "data": "2026-12-11",
-      "ora": "22:31",
-      "disciplina": "Biathlon & Sci Nordico",
+      "data": "2026-12-12",
+      "ora": "07:31",
+      "disciplina": "Freestyle, Snowboard & Bob",
       "fonte": "OA",
-      "titolo": "Elia Barp: “Un bell’inizio, prima volta senza Pellegrino”. Davide Graz: “Primo podio in Coppa del Mondo”",
-      "riassunto": "Elia Barp e Davide Graz hanno conquistato uno splendido secondo posto nella team sprint in tecnica libera di Davos, evento valido per la Coppa del Mondo di sci di fondo. Gli azzurri si sono distinti sulle nevi svizzera e si sono meritati…",
-      "link": "https://www.oasport.it/2026/12/elia-barp-un-bellinizio-prima-volta-senza-pellegrino-davide-graz-primo-podio-in-coppa-del-mondo/",
+      "titolo": "Sci freestyle: Melville Ives e Brown trionfano in Cina. Dominio alla prima di Coppa del Mondo",
+      "riassunto": "Termina con il trionfo di Indra Brown e Finley Melville Ives la prima tappa valida per la Coppa del Mondo 2026-2027 di sci freestyle, specialità halfpipe, andata in scena nella primissima mattinata italiana odierna sulle nevi cinesi di…",
+      "link": "https://www.oasport.it/2026/12/sci-freestyle-melville-ives-e-brown-trionfano-in-cina-dominio-alla-prima-di-coppa-del-mondo/",
       "record": false,
       "podio_ita": true,
       "italiani": true
@@ -572,37 +572,121 @@
       "italiani": true
     },
     {
-      "data": "2026-12-11",
-      "ora": "23:11",
-      "disciplina": "Ciclismo",
+      "data": "2026-12-12",
+      "ora": "08:24",
+      "disciplina": "Volley & Basket Olimpico",
       "fonte": "OA",
-      "titolo": "Ciclismo, annunciate le licenze UCI per il 2027: le squadre World Tour e Professional, c’è un’esclusione!",
-      "riassunto": "L’Unione Ciclistica Internazionale ha comunicato le licenze World Tour e Professional per il 2027. La grande notizia è l’assenza del Team PicNic PostNL: la formazione olandese non figura al massima livello del panorama mondiale e neanche…",
-      "link": "https://www.oasport.it/2026/12/ciclismo-annunciate-le-licenze-uci-per-il-2027-le-squadre-world-tour-e-professional-ce-unesclusione/",
+      "titolo": "Beach volley, Cottafava e Dal Corso fuori al tie break a Itapema. Tre coppie russe agli ottavi",
+      "riassunto": "Samuele Cottafava e Gianluca Dal Corso escono di scena dall’Elite16 di Itapema dopo una battaglia di 51 minuti con Rémi Bassereau Daubas e Calvin Ayé. Nella finale per il terzo posto della Pool D, che assegnava l’ultimo biglietto del…",
+      "link": "https://www.oasport.it/2026/12/beach-volley-cottafava-e-dal-corso-fuori-al-tie-break-a-itapema-tre-coppie-russe-agli-ottavi/",
       "record": false,
       "podio_ita": false,
       "italiani": false
     },
     {
-      "data": "2026-12-11",
-      "ora": "22:11",
-      "disciplina": "Sci Alpino",
+      "data": "2026-12-12",
+      "ora": "07:30",
+      "disciplina": "Freestyle, Snowboard & Bob",
+      "fonte": "FISI",
+      "titolo": "Vötter/Oberhofer seconde, Falkensteiner/Huber terze: doppio podio a PyengChang, dominio a stelle e strisce",
+      "riassunto": "",
+      "link": "https://www.fisi.org/voetteri-oberhofer-seconde-falkensteiner-huber-terze-a-pyeongchang/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": false
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "07:13",
+      "disciplina": "Biathlon & Sci Nordico",
       "fonte": "OA",
-      "titolo": "Con che pettorale partirà Marta Bassino in superG? C’è il ranking protetto!",
-      "riassunto": "Marta Bassino sta beneficiando del ranking protetto dopo aver saltato l’intera stagione 2025-2026 a causa di un infortunio. Il 22 ottobre 2025 rimediò la frattura laterale del piatto tibiale della gamba sinistra durante un allenamento in…",
-      "link": "https://www.oasport.it/2026/12/con-che-pettorale-partira-marta-bassino-in-superg-ce-il-ranking-protetto/",
+      "titolo": "LIVE Sci di fondo, Sprint Davos 2026 in DIRETTA: Iris De Martin Pinter può stupire, occhio a Graz",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici ed amiche di OA Sport e benvenuti alla DIRETTA LIVE testuale della sprint in tecnica libera di Davos, terzo appuntamento della Coppa del Mondo di sci di fondo 2026/2027. Dopo la…",
+      "link": "https://www.oasport.it/2026/12/live-sci-di-fondo-sprint-davos-2026-in-diretta-iris-de-martin-pinter-sogna-un-acuto/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": false
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "07:09",
+      "disciplina": "Freestyle, Snowboard & Bob",
+      "fonte": "OA",
+      "titolo": "LIVE Skicross, Val Thorens 2026 in DIRETTA: Deromedis medita il riscatto",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici e amiche di OA Sport, benvenuti alla Diretta Live testuale di gara-2 di Val Thorens, prima tappa della Coppa del Mondo di skicross 2026-2027. La gara si sarebbe dovuta svolgere…",
+      "link": "https://www.oasport.it/2026/12/live-skicross-val-thorens-2026-in-diretta-si-riprova-a-gareggiare-dopo-la-cancellazione/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": false
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "07:03",
+      "disciplina": "Biathlon & Sci Nordico",
+      "fonte": "OA",
+      "titolo": "LIVE Biathlon, Inseguimento maschile Le Grand Bornand in DIRETTA: Giacomel cerca la rimonta",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELL’INSEGUIMENTO FEMMINILE DI BIATHLON DALLE 12.15 Buongiorno e benvenuti nella DIRETTA LIVE testuale dell’inseguimento maschile di Le Grand Bornand, gara valida per la Coppa del…",
+      "link": "https://www.oasport.it/2026/12/live-biathlon-inseguimento-maschile-le-grand-bornand-in-diretta-giacomel-e-perrot-allattacco/",
       "record": false,
       "podio_ita": false,
       "italiani": true
     },
     {
-      "data": "2026-12-11",
-      "ora": "21:43",
+      "data": "2026-12-12",
+      "ora": "07:02",
+      "disciplina": "Biathlon & Sci Nordico",
+      "fonte": "OA",
+      "titolo": "LIVE Biathlon, Inseguimento femminile Le Grand Bornand in DIRETTA: Oeberg favorita, Vittozzi ci prova",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELL’INSEGUIMENTO MASCHILE DI BIATHLON DALLE 14.45 Buongiorno e benvenuti alla DIRETTA LIVE dell’inseguimento femminile di Annecy-Le Grand-Bornand, terza tappa della Coppa del…",
+      "link": "https://www.oasport.it/2026/12/live-biathlon-inseguimento-femminile-le-grand-bornand-in-diretta-oeberg-favorita-vittozzi-per-un-nuovo-podio/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "06:46",
       "disciplina": "Sci Alpino",
       "fonte": "OA",
-      "titolo": "Teresa Runggaldier si mette alle spalle il calvario: top20 al rientro e parte alta con le migliori",
+      "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Goggia e Pirovano ci riprovano, Bassino per stupire. La startlist",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE della seconda discesa libera femminile di Beaver Creek, in programma sabato 12 dicembre alle 19.00 italiane e valida per la Coppa…",
+      "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "06:45",
+      "disciplina": "Sci Alpino",
+      "fonte": "OA",
+      "titolo": "LIVE Sci alpino, Gigante Val d’Isere 2026 in DIRETTA: duello Odermatt-Pinheiro, Italia per provare a svoltare. I pettorali di partenza",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA LA DIRETTA LIVE DELLA DISCESA FEMMINILE DI BEAVER CREEK DALLE 19.00 Buongiorno e benvenuti alla Diretta Live testuale del gigante maschile in programma a Val d’Isere…",
+      "link": "https://www.oasport.it/2026/12/live-sci-alpino-gigante-val-disere-2026-in-diretta-duello-odermatt-pinheiro-italia-per-dare-un-segnale/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "06:28",
+      "disciplina": "Sci Alpino",
+      "fonte": "OA",
+      "titolo": "Teresa Runggaldier pone fine al calvario dopo 2 anni: un talento che l’Italia aspettava",
       "riassunto": "Teresa Runggaldier ha conquistato un ottimo 19mo posto nella discesa libera di Beaver Creek, prova valida per la Coppa del Mondo di sci alpino. Scesa con il pettorale numero 40, l’azzurra è riuscita a inserirsi con brillantezza nella…",
       "link": "https://www.oasport.it/2026/12/teresa-runggaldier-si-mette-alle-spalle-il-calvario-top20-al-rientro-e-parte-alta-con-le-migliori/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-12",
+      "ora": "06:27",
+      "disciplina": "Sci Alpino",
+      "fonte": "OA",
+      "titolo": "Con che pettorale partirà Marta Bassino in superG? Ranking protetto da sfruttare",
+      "riassunto": "Marta Bassino sta beneficiando del ranking protetto dopo aver saltato l’intera stagione 2025-2026 a causa di un infortunio. Il 22 ottobre 2025 rimediò la frattura laterale del piatto tibiale della gamba sinistra durante un allenamento in…",
+      "link": "https://www.oasport.it/2026/12/con-che-pettorale-partira-marta-bassino-in-superg-ce-il-ranking-protetto/",
       "record": false,
       "podio_ita": false,
       "italiani": true
@@ -630,18 +714,6 @@
       "record": false,
       "podio_ita": false,
       "italiani": false
-    },
-    {
-      "data": "2026-12-11",
-      "ora": "20:55",
-      "disciplina": "Atletica",
-      "fonte": "OA",
-      "titolo": "RUN2U #53: Il Maestro Luciano Gigliotti e il futuro dell’Atletica Italiana a Cervia",
-      "riassunto": "Questa puntata numero 53 di Run2u è davvero speciale, potremmo definirla sui generis. Abbiamo sentito il bisogno di fermarci e lasciare il giusto spazio a un uomo che rappresenta l’essenza stessa della scuola della Maratona italiana: il…",
-      "link": "https://www.oasport.it/2026/12/run2u-53-il-maestro-luciano-gigliotti-e-il-futuro-dellatletica-italiana-a-cervia/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
     },
     {
       "data": "2026-12-11",
@@ -765,18 +837,6 @@
     },
     {
       "data": "2026-12-11",
-      "ora": "09:00",
-      "disciplina": "Sci Alpino",
-      "fonte": "OA",
-      "titolo": "Sci alpino, in Val d’Isère duello Pinheiro Braathen-Odermatt. In slalom lotta aperta, l’Italia si aggrappa a Vinatzer",
-      "riassunto": "Svizzera e Norvegia si sono divise le ultime vittorie tra gigante e slalom in Val d’Isère. Un dominio assoluto con quattro successi elvetici tra le porte larghe, mentre sono tre quelli norvegese tra i rapid gates. Tra queste c’è anche…",
-      "link": "https://www.oasport.it/2026/12/sci-alpino-in-val-disere-duello-pinheiro-braathen-odermatt-in-slalom-lotta-aperta-litalia-si-aggrappa-a-vinatzer/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-11",
       "ora": "08:39",
       "disciplina": "Sci Alpino",
       "fonte": "FISI",
@@ -813,18 +873,6 @@
     },
     {
       "data": "2026-12-10",
-      "ora": "21:59",
-      "disciplina": "Sci Alpino",
-      "fonte": "OA",
-      "titolo": "Marta Bassino per stupire a Beaver Creek: “Super allenamenti in velocità, mi sono sentita anche meglio”",
-      "riassunto": "A quasi due anni di distanza dal quarto posto nel superG di Sun Valley, Marta Bassino sta per tornare a gareggiare anche nella velocità dopo aver già disputato un paio di giganti (fuori dalle 30 a Soelden, 16ma a Killington) in questo…",
-      "link": "https://www.oasport.it/2026/12/marta-bassino-per-stupire-a-beaver-creek-super-allenamenti-in-velocita-mi-sono-sentita-anche-meglio/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-10",
       "ora": "21:36",
       "disciplina": "Freestyle, Snowboard & Bob",
       "fonte": "FISI",
@@ -834,30 +882,6 @@
       "record": false,
       "podio_ita": false,
       "italiani": false
-    },
-    {
-      "data": "2026-12-10",
-      "ora": "20:54",
-      "disciplina": "Sci Alpino",
-      "fonte": "OA",
-      "titolo": "Laura Pirovano nascosta in prova: “Non sono preoccupata, in gara tiro fuori qualcosa in più”",
-      "riassunto": "Laura Pirovano si è piazzata in quindicesima posizione nel secondo e ultimo training ufficiale della discesa libera di Beaver Creek, in occasione della prima tappa stagionale riservata alla velocità nella Coppa del Mondo femminile di sci…",
-      "link": "https://www.oasport.it/2026/12/laura-pirovano-nascosta-in-prova-non-sono-preoccupata-in-gara-tiro-fuori-qualcosa-in-piu/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": false
-    },
-    {
-      "data": "2026-12-10",
-      "ora": "20:20",
-      "disciplina": "Sci Alpino",
-      "fonte": "OA",
-      "titolo": "Cornelia Huetter svetta nella seconda prova della discesa di Beaver Creek, le italiane non spingono",
-      "riassunto": "Cornelia Huetter ha messo a segno il miglior tempo al termine della seconda, ed ultima, prova della discesa di Beaver Creek (Colorado, Stati Uniti) valevole per la Coppa del Mondo di sci alpino femminile 2026-2027. Sulla splendida “Birds…",
-      "link": "https://www.oasport.it/2026/12/cornelia-huetter-svetta-nella-seconda-prova-della-discesa-di-beaver-creek-le-italiane-non-spingono/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
     },
     {
       "data": "2026-12-10",
@@ -1101,18 +1125,6 @@
     },
     {
       "data": "2026-12-08",
-      "ora": "15:00",
-      "disciplina": "Biathlon & Sci Nordico",
-      "fonte": "OA",
-      "titolo": "Biathlon, Coppa del Mondo maschile Le Grand Bornand 2026. Norvegia, che numeri!",
-      "riassunto": "La terza tappa dell’edizione 2026-2027 della Coppa del Mondo di biathlon si terrà ad Annecy-Le Grand Bornand. La località dell’Alta Savoia è diventata una sorta di “salotto buono” del circuito, essendone frequentata con sempre più…",
-      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-maschile-le-grand-bornand-2026-norvegia-che-numeri/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": false
-    },
-    {
-      "data": "2026-12-08",
       "ora": "14:30",
       "disciplina": "Atletica",
       "fonte": "OA",
@@ -1124,30 +1136,6 @@
       "italiani": false
     },
     {
-      "data": "2026-12-08",
-      "ora": "11:15",
-      "disciplina": "Biathlon & Sci Nordico",
-      "fonte": "OA",
-      "titolo": "Biathlon, Lisa Vittozzi può diventare la miglior ‘cecchina’ della storia. La rincorsa a Michela Ponza è l’obiettivo nascosto dell’inverno",
-      "riassunto": "Lo “zero” realizzato da Lisa Vittozzi nella sprint di Hochfilzen non ha rappresentato solo la chiave di volta per conquistare la vittoria, bensì anche un traguardo significativo nella peculiare classifica delle gare completate senza…",
-      "link": "https://www.oasport.it/2026/12/biathlon-lisa-vittozzi-puo-diventare-la-miglior-cecchina-della-storia-la-rincorsa-a-michela-ponza-e-lobiettivo-nascosto-dellinverno/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-08",
-      "ora": "11:00",
-      "disciplina": "Biathlon & Sci Nordico",
-      "fonte": "OA",
-      "titolo": "Biathlon, Coppa del Mondo femminile Le Grand Bornand 2026. Per l’Italia 5 podi, ma 0 vittorie",
-      "riassunto": "Il terzo atto della Coppa del Mondo di biathlon 2026-27 si disputerà sull’arco alpino. Cambierà totalmente il palcoscenico rispetto a settimana scorsa, poiché ci si trasferirà dalle Alpi orientali a quelle occidentali, ossia dal Tirolo…",
-      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-femminile-le-grand-bornand-2026-per-litalia-5-podi-ma-0-vittorie/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
       "data": "2026-12-07",
       "ora": "18:00",
       "disciplina": "Scherma",
@@ -1155,18 +1143,6 @@
       "titolo": "Scherma, la spada risponde presente con le squadre. Soliti problemi dalla sciabola",
       "riassunto": "È stato un fine settimana con risultati decisamente contrastanti per la scherma italiana. A prendersi la scena sono state esclusivamente due armi: la spada, impegnata nella tappa di Coppa del Mondo a Tashkent, e la sciabola, protagonista…",
       "link": "https://www.oasport.it/2026/12/scherma-la-spada-risponde-presente-con-le-squadre-soliti-problemi-dalla-sciabola/",
-      "record": false,
-      "podio_ita": false,
-      "italiani": true
-    },
-    {
-      "data": "2026-12-07",
-      "ora": "10:45",
-      "disciplina": "Biathlon & Sci Nordico",
-      "fonte": "OA",
-      "titolo": "Biathlon, per l’Italia Hochfilzen ‘ribalta’ Kontiolahti. Vittozzi è da Coppa del Mondo, critiche ingenerose verso Giacomel",
-      "riassunto": "Ribaltone nell’Italia del biathlon dopo la tappa di Hochfilzen, nel senso che quanto emerso da Kontiolahti è stato capottato dalle nevi austriache. Si tratta di un bene soprattutto per Lisa Vittozzi, la cui affermazione nella sprint…",
-      "link": "https://www.oasport.it/2026/12/biathlon-per-litalia-hochfilzen-ribalta-kontiolahti-vittozzi-e-da-coppa-del-mondo-critiche-ingenerose-verso-giacomel/",
       "record": false,
       "podio_ita": false,
       "italiani": true
@@ -1383,6 +1359,18 @@
       "titolo": "Scherma, nove sciabolatori staccano il pass per il tabellone principale al Grand Prix di Orlèans",
       "riassunto": "Saranno complessivamente nove i rappresentanti della Nazionale italiana che prenderanno parte al tabellone maschile in occasione del prestigiosissimo Grand Prix di Orlèans, celeberrima competizione di scherma, specialità sciabola. Un…",
       "link": "https://www.oasport.it/2026/12/scherma-nove-sciabolatori-staccano-il-pass-per-il-tabellone-principale-al-grand-prix-di-orleans/",
+      "record": false,
+      "podio_ita": false,
+      "italiani": true
+    },
+    {
+      "data": "2026-12-04",
+      "ora": "14:30",
+      "disciplina": "Scherma",
+      "fonte": "OA",
+      "titolo": "Scherma, otto spadisti azzurri presenti nel tabellone principale a Tashkent",
+      "riassunto": "Saranno otto gli azzurri presenti nel tabellone principale della tappa di Coppa del Mondo di spada maschile a Tashkent in Uzbekistan. Già certi della presenza erano Simone Mencarelli, Matteo Galassi e Davide Di Veroli grazie alla loro…",
+      "link": "https://www.oasport.it/2026/12/scherma-otto-spadisti-azzurri-presenti-nel-tabellone-principale-a-tashkent/",
       "record": false,
       "podio_ita": false,
       "italiani": true
