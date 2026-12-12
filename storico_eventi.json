@@ -30088,5 +30088,135 @@
       "salonvilpas"
     ],
     "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newyorkknicks",
+      "sanjosesharks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "redwings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dallasmavericks",
+      "edmonton"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "kraken",
+      "penguins"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "esthaon",
+      "quevilly"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "lesulis",
+      "stouenlau"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "brentford",
+      "newcastle"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "auckland",
+      "otago"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "canterbury",
+      "centraldistricts"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "northerndistricts",
+      "wellington"
+    ],
+    "comp": "New Zealand Cricket Women's One Day Competition"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "brentford",
+      "newcastleunited"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:20",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "sweden"
+    ],
+    "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "23:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "frolunda",
+      "kolnerhaie"
+    ],
+    "comp": "Champions Hockey League"
   }
 ]

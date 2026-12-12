@@ -1,2846 +1,1330 @@
 {
-  "skeleton_2026_11_27_altenberg_skeleton_felix_keisinger": {
-    "id": "skeleton_2026_11_27_altenberg_skeleton_felix_keisinger",
+  "sci_di_fondo_2026_11_27_ruka_10_km_c_martin_l_wstr_m_nyenget": {
+    "id": "sci_di_fondo_2026_11_27_ruka_10_km_c_martin_l_wstr_m_nyenget",
     "data": "2026-11-27",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Altenberg",
-    "gara": "Skeleton",
-    "luogo": "Altenberg",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "10 km C",
+    "atleta": "Martin Løwstrøm Nyenget",
+    "naz": "NOR",
+    "argento": "Andreas Fjorden Ree",
+    "naz2": "NOR",
+    "bronzo": "Johannes Høsflot Klæbo",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Felix Keisinger",
-        "naz": "GER",
-        "tempo": "1:52.96",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Samuel Maier",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Lukas Nydegger",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "skeleton_2026_12_04_innsbruck_1_skeleton_amedeo_bagnis": {
-    "id": "skeleton_2026_12_04_innsbruck_1_skeleton_amedeo_bagnis",
-    "data": "2026-12-04",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck 1",
-    "gara": "Skeleton",
-    "luogo": "Innsbruck 1",
-    "has_wr": false,
+  "sci_di_fondo_2026_11_28_ruka_sprint_c_oskar_opstad_vike": {
+    "id": "sci_di_fondo_2026_11_28_ruka_sprint_c_oskar_opstad_vike",
+    "data": "2026-11-28",
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "Sprint C",
+    "atleta": "Oskar Opstad Vike",
+    "naz": "NOR",
+    "argento": "Johannes Høsflot Klæbo",
+    "naz2": "NOR",
+    "bronzo": "Simone Mocellini",
+    "naz3": "ITA",
     "has_ita": true,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Amedeo Bagnis",
-        "naz": "ITA",
-        "tempo": "1:45.86",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Felix Keisinger",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Samuel Maier",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "skeleton_2026_11_28_altenberg_skeleton_susanne_kreher": {
-    "id": "skeleton_2026_11_28_altenberg_skeleton_susanne_kreher",
-    "data": "2026-11-28",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Altenberg",
-    "gara": "Skeleton",
-    "luogo": "Altenberg",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Susanne Kreher",
-        "naz": "GER",
-        "tempo": "1:55.57",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Viktoria Hansova",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Corinna Leipold",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "skeleton_2026_12_04_innsbruck_skeleton_corinna_leipold": {
-    "id": "skeleton_2026_12_04_innsbruck_skeleton_corinna_leipold",
-    "data": "2026-12-04",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "gara": "Skeleton",
-    "luogo": "Innsbruck",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Corinna Leipold",
-        "naz": "GER",
-        "tempo": "1:48.63",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Julia Erlacher",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Susanne Kreher",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "skeleton_2026_11_28_altenberg_skeleton_viktoria_hansova": {
-    "id": "skeleton_2026_11_28_altenberg_skeleton_viktoria_hansova",
-    "data": "2026-11-28",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Altenberg",
-    "gara": "Skeleton",
-    "luogo": "Altenberg",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Viktoria Hansova",
-        "naz": "GER",
-        "tempo": "2:00.70",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Corinna Leipold",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Julia Erlacher",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "skeleton_2026_12_04_innsbruck_skeleton_julia_erlacher": {
-    "id": "skeleton_2026_12_04_innsbruck_skeleton_julia_erlacher",
-    "data": "2026-12-04",
-    "disciplina": "Skeleton",
-    "competizione": "Coppa del Mondo • Innsbruck",
-    "gara": "Skeleton",
-    "luogo": "Innsbruck",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Julia Erlacher",
-        "naz": "AUT",
-        "tempo": "1:53.89",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Janine Flock",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Corinna Leipold",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "bob_2026_11_28_altenberg_bob_simon_wulff": {
-    "id": "bob_2026_11_28_altenberg_bob_simon_wulff",
-    "data": "2026-11-28",
-    "disciplina": "Bob",
-    "competizione": "Coppa del Mondo • Altenberg",
-    "gara": "Bob",
-    "luogo": "Altenberg",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Simon Wulff",
-        "naz": "",
-        "tempo": "1:49.91",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Adam Ammour",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Maximilian Illmann",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "bob_2026_11_29_altenberg_bob_adam_ammour": {
-    "id": "bob_2026_11_29_altenberg_bob_adam_ammour",
+  "sci_di_fondo_2026_11_29_ruka_20_km_f_mss_johannes_h_sflot_kl_bo": {
+    "id": "sci_di_fondo_2026_11_29_ruka_20_km_f_mss_johannes_h_sflot_kl_bo",
     "data": "2026-11-29",
-    "disciplina": "Bob",
-    "competizione": "Coppa del Mondo • Altenberg",
-    "gara": "Bob",
-    "luogo": "Altenberg",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "20 km F MSS",
+    "atleta": "Johannes Høsflot Klæbo",
+    "naz": "NOR",
+    "argento": "Emil Iversen",
+    "naz2": "NOR",
+    "bronzo": "Harald Østberg Amundsen",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Adam Ammour",
-        "naz": "",
-        "tempo": "1:47.86",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Simon Wulff",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Maximilian Illmann",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_11_21_lillehammer_lysgardsbakken_hs140_salto_con_gli_sci_": {
-    "id": "salto_con_gli_sci_2026_11_21_lillehammer_lysgardsbakken_hs140_salto_con_gli_sci_",
-    "data": "2026-11-21",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Lillehammer ( Lysgardsbakken HS140)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Lillehammer ( Lysgardsbakken HS140)",
-    "has_wr": false,
+  "sci_di_fondo_2026_12_04_trondheim_10_km_c_martin_l_wstr_m_nyenget": {
+    "id": "sci_di_fondo_2026_12_04_trondheim_10_km_c_martin_l_wstr_m_nyenget",
+    "data": "2026-12-04",
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "10 km C",
+    "atleta": "Martin Løwstrøm Nyenget",
+    "naz": "NOR",
+    "argento": "Andreas Fjorden Ree",
+    "naz2": "NOR",
+    "bronzo": "Johannes Høsflot Klæbo",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Eirin Maria Kvandal",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Ingvild Synnøve Midtskogen",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Gyda Westvold Hansen",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_11_22_lillehammer_lysgardsbakken_hs140_salto_con_gli_sci_": {
-    "id": "salto_con_gli_sci_2026_11_22_lillehammer_lysgardsbakken_hs140_salto_con_gli_sci_",
-    "data": "2026-11-22",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Lillehammer ( Lysgardsbakken HS140)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Lillehammer ( Lysgardsbakken HS140)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Anna Odine Strøm",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Eirin Maria Kvandal",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Gyda Westvold Hansen",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "salto_con_gli_sci_2026_11_28_ruka_rukatunturi_hs142_salto_con_gli_sci_stephan_em": {
-    "id": "salto_con_gli_sci_2026_11_28_ruka_rukatunturi_hs142_salto_con_gli_sci_stephan_em",
-    "data": "2026-11-28",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Ruka ( Rukatunturi HS142)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Ruka ( Rukatunturi HS142)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Stephan Embacher",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Sandro Hauswirth",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Marius Lindvik",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "salto_con_gli_sci_2026_11_29_ruka_rukatunturi_hs142_salto_con_gli_sci_stephan_em": {
-    "id": "salto_con_gli_sci_2026_11_29_ruka_rukatunturi_hs142_salto_con_gli_sci_stephan_em",
-    "data": "2026-11-29",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Ruka ( Rukatunturi HS142)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Ruka ( Rukatunturi HS142)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Stephan Embacher",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Isak Andreas Langmo",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Jan Hörl",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_salto_con_gli_sci_an_e_lani_ek": {
-    "id": "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_salto_con_gli_sci_an_e_lani_ek",
+  "sci_di_fondo_2026_12_05_trondheim_sprint_f_lars_heggen": {
+    "id": "sci_di_fondo_2026_12_05_trondheim_sprint_f_lars_heggen",
     "data": "2026-12-05",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Wisła ( Malinka HS134)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "Sprint F",
+    "atleta": "Lars Heggen",
+    "naz": "NOR",
+    "argento": "Johannes Høsflot Klæbo",
+    "naz2": "NOR",
+    "bronzo": "Harald Østberg Amundsen",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Anže Lanišek",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Maximilian Ortner",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Jan Hörl",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_12_06_wis_a_malinka_hs134_salto_con_gli_sci_stephan_embac": {
-    "id": "salto_con_gli_sci_2026_12_06_wis_a_malinka_hs134_salto_con_gli_sci_stephan_embac",
+  "sci_di_fondo_2026_12_06_trondheim_20_km_skiathlon_johannes_h_sflot_kl_bo": {
+    "id": "sci_di_fondo_2026_12_06_trondheim_20_km_skiathlon_johannes_h_sflot_kl_bo",
     "data": "2026-12-06",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Wisła ( Malinka HS134)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "20 km skiathlon",
+    "atleta": "Johannes Høsflot Klæbo",
+    "naz": "NOR",
+    "argento": "Andreas Fjorden Ree",
+    "naz2": "NOR",
+    "bronzo": "Martin Løwstrøm Nyenget",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Stephan Embacher",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Ren Nikaidō",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Anže Lanišek",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_11_28_hinzenbach_aigner_schanze_hs90_salto_con_gli_sci_li": {
-    "id": "salto_con_gli_sci_2026_11_28_hinzenbach_aigner_schanze_hs90_salto_con_gli_sci_li",
+  "sci_di_fondo_2026_11_27_ruka_10_km_c_ebba_andersson": {
+    "id": "sci_di_fondo_2026_11_27_ruka_10_km_c_ebba_andersson",
+    "data": "2026-11-27",
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "10 km C",
+    "atleta": "Ebba Andersson",
+    "naz": "SWE",
+    "argento": "Linn Svahn",
+    "naz2": "SWE",
+    "bronzo": "Frida Karlsson",
+    "naz3": "SWE",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_di_fondo_2026_11_28_ruka_sprint_c_linn_svahn": {
+    "id": "sci_di_fondo_2026_11_28_ruka_sprint_c_linn_svahn",
     "data": "2026-11-28",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Hinzenbach ( Aigner-Schanze HS90)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Hinzenbach ( Aigner-Schanze HS90)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "Sprint C",
+    "atleta": "Linn Svahn",
+    "naz": "SWE",
+    "argento": "Maja Dahlqvist",
+    "naz2": "SWE",
+    "bronzo": "Johanna Hagström",
+    "naz3": "SWE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lisa Fettner",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Nika Prevc",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Anna Odine Strøm",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_11_29_hinzenbach_aigner_schanze_hs90_salto_con_gli_sci_ni": {
-    "id": "salto_con_gli_sci_2026_11_29_hinzenbach_aigner_schanze_hs90_salto_con_gli_sci_ni",
+  "sci_di_fondo_2026_11_29_ruka_20_km_f_mss_linn_svahn": {
+    "id": "sci_di_fondo_2026_11_29_ruka_20_km_f_mss_linn_svahn",
     "data": "2026-11-29",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Hinzenbach ( Aigner-Schanze HS90)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Hinzenbach ( Aigner-Schanze HS90)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Ruka",
+    "luogo": "Ruka",
+    "gara": "20 km F MSS",
+    "atleta": "Linn Svahn",
+    "naz": "SWE",
+    "argento": "Moa Ilar",
+    "naz2": "SWE",
+    "bronzo": "Lisa Eriksson",
+    "naz3": "SWE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Nika Prevc",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lisa Fettner",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Agnes Reisch",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_12_04_wis_a_malinka_hs134_salto_con_gli_sci_frida_westman": {
-    "id": "salto_con_gli_sci_2026_12_04_wis_a_malinka_hs134_salto_con_gli_sci_frida_westman",
+  "sci_di_fondo_2026_12_04_trondheim_10_km_c_frida_karlsson": {
+    "id": "sci_di_fondo_2026_12_04_trondheim_10_km_c_frida_karlsson",
     "data": "2026-12-04",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Wisła ( Malinka HS134)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "10 km C",
+    "atleta": "Frida Karlsson",
+    "naz": "SWE",
+    "argento": "Linn Svahn",
+    "naz2": "SWE",
+    "bronzo": "Ebba Andersson",
+    "naz3": "SWE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Frida Westman",
-        "naz": "SWE",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Nika Prevc",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Gyda Westvold Hansen",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_salto_con_gli_sci_ingvild_synn_": {
-    "id": "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_salto_con_gli_sci_ingvild_synn_",
+  "sci_di_fondo_2026_12_05_trondheim_sprint_f_linn_svahn": {
+    "id": "sci_di_fondo_2026_12_05_trondheim_sprint_f_linn_svahn",
     "data": "2026-12-05",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Wisła ( Malinka HS134)",
-    "has_wr": false,
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "Sprint F",
+    "atleta": "Linn Svahn",
+    "naz": "SWE",
+    "argento": "Gina del Rio",
+    "naz2": "AND",
+    "bronzo": "Maja Dahlqvist",
+    "naz3": "SWE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ingvild Synnøve Midtskogen",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Nika Prevc",
-        "naz": "SLO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Eirin Maria Kvandal",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_11_20_lillehammer_lysg_rdsbakken_hs140_salto_con_gli_sci_": {
-    "id": "salto_con_gli_sci_2026_11_20_lillehammer_lysg_rdsbakken_hs140_salto_con_gli_sci_",
-    "data": "2026-11-20",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Lillehammer ( Lysgårdsbakken HS140)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Lillehammer ( Lysgårdsbakken HS140)",
-    "has_wr": false,
+  "sci_di_fondo_2026_12_06_trondheim_20_km_skiathlon_frida_karlsson": {
+    "id": "sci_di_fondo_2026_12_06_trondheim_20_km_skiathlon_frida_karlsson",
+    "data": "2026-12-06",
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Trondheim",
+    "luogo": "Trondheim",
+    "gara": "20 km skiathlon",
+    "atleta": "Frida Karlsson",
+    "naz": "SWE",
+    "argento": "Ebba Andersson",
+    "naz2": "SWE",
+    "bronzo": "Heidi Weng",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Gyda Westvold Hansen",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Yūki Itō",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Lisa Fettner",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "salto_con_gli_sci_2026_12_11_titisee_neustadt_hochfirstschanze_hs142_salto_con_g": {
-    "id": "salto_con_gli_sci_2026_12_11_titisee_neustadt_hochfirstschanze_hs142_salto_con_g",
+  "sci_di_fondo_2026_12_11_davos_sprint_f_misto_norway_i_lars_heggen_johannes_h_sflot_kl_bo": {
+    "id": "sci_di_fondo_2026_12_11_davos_sprint_f_misto_norway_i_lars_heggen_johannes_h_sflot_kl_bo",
     "data": "2026-12-11",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo • Titisee-Neustadt ( Hochfirstschanze HS142)",
-    "gara": "Salto con gli Sci",
-    "luogo": "Titisee-Neustadt ( Hochfirstschanze HS142)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Maximilian Ortner",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Ryōyū Kobayashi",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Isak Andreas Langmo",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Davos",
+    "luogo": "Davos",
+    "gara": "Sprint F (Misto)",
+    "atleta": "Norway I (Lars Heggen / Johannes Høsflot Klæbo)",
+    "naz": "NOR",
+    "argento": "Italy I (Davide Graz / Elia Barp)",
+    "naz2": "ITA",
+    "bronzo": "Switzerland I (Janik Riebli / Valerio Grond)",
+    "naz3": "SUI",
+    "has_ita": true,
+    "is_team": true
   },
-  "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_15_000": {
-    "id": "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_15_000",
-    "data": "2026-12-12",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo",
-    "gara": "Salto con gli Sci",
-    "luogo": "",
-    "has_wr": false,
+  "sci_di_fondo_2026_12_11_davos_sprint_f_misto_sweden_i_maja_dahlqvist_linn_svahn": {
+    "id": "sci_di_fondo_2026_12_11_davos_sprint_f_misto_sweden_i_maja_dahlqvist_linn_svahn",
+    "data": "2026-12-11",
+    "sport": "Sci di Fondo",
+    "competizione": "Coppa del Mondo • Davos",
+    "luogo": "Davos",
+    "gara": "Sprint F (Misto)",
+    "atleta": "Sweden I (Maja Dahlqvist / Linn Svahn)",
+    "naz": "SWE",
+    "argento": "Germany II (Helen Hoffmann / Theresa Fürstenberg)",
+    "naz2": "GER",
+    "bronzo": "Sweden II (Moa Ilar / Johanna Hagström)",
+    "naz3": "SWE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€15,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€11,500",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€9,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
   },
-  "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_16th": {
-    "id": "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_16th",
-    "data": "2026-12-12",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo",
-    "gara": "Salto con gli Sci",
-    "luogo": "",
-    "has_wr": false,
+  "bob_2026_11_28_altenberg_two_man_germany": {
+    "id": "bob_2026_11_28_altenberg_two_man_germany",
+    "data": "2026-11-28",
+    "sport": "Bob",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Two-man",
+    "atleta": "Germany",
+    "naz": "GER",
+    "argento": "Germany",
+    "naz2": "GER",
+    "bronzo": "Germany",
+    "naz3": "GER",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "16th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "17th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "18th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
   },
-  "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_2_100": {
-    "id": "salto_con_gli_sci_2026_12_12_salto_con_gli_sci_2_100",
-    "data": "2026-12-12",
-    "disciplina": "Salto con gli Sci",
-    "competizione": "Coppa del Mondo",
-    "gara": "Salto con gli Sci",
-    "luogo": "",
-    "has_wr": false,
+  "bob_2026_11_29_altenberg_four_man_germany": {
+    "id": "bob_2026_11_29_altenberg_four_man_germany",
+    "data": "2026-11-29",
+    "sport": "Bob",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Four-man",
+    "atleta": "Germany",
+    "naz": "GER",
+    "argento": "Germany",
+    "naz2": "GER",
+    "bronzo": "Germany",
+    "naz3": "GER",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€2,100",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€1,950",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€1,800",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
+  },
+  "bob_2026_11_27_altenberg_monobob_laura_nolte": {
+    "id": "bob_2026_11_27_altenberg_monobob_laura_nolte",
+    "data": "2026-11-27",
+    "sport": "Bob",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Monobob",
+    "atleta": "Laura Nolte",
+    "naz": "GER",
+    "argento": "Lisa Buckwitz",
+    "naz2": "GER",
+    "bronzo": "Breeana Walker",
+    "naz3": "AUS",
+    "has_ita": false,
+    "is_team": false
   },
   "slittino_2026_11_29_winterberg_1_singles_nico_gleirscher": {
     "id": "slittino_2026_11_29_winterberg_1_singles_nico_gleirscher",
     "data": "2026-11-29",
-    "disciplina": "Slittino",
+    "sport": "Slittino",
     "competizione": "Coppa del Mondo • Winterberg (1)",
-    "gara": "Singolo",
     "luogo": "Winterberg (1)",
-    "has_wr": false,
+    "gara": "Singles",
+    "atleta": "Nico Gleirscher",
+    "naz": "AUT",
+    "argento": "Felix Loch",
+    "naz2": "GER",
+    "bronzo": "Max Langenhan",
+    "naz3": "GER",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Nico Gleirscher",
-        "naz": "AUT",
-        "tempo": "1:42",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Felix Loch",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Max Langenhan",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "slittino_2026_11_29_winterberg_1_doubles_m_rti_bots": {
-    "id": "slittino_2026_11_29_winterberg_1_doubles_m_rti_bots",
+  "slittino_2026_11_29_winterberg_1_doubles_latvia": {
+    "id": "slittino_2026_11_29_winterberg_1_doubles_latvia",
     "data": "2026-11-29",
-    "disciplina": "Slittino",
+    "sport": "Slittino",
     "competizione": "Coppa del Mondo • Winterberg (1)",
-    "gara": "Doppio",
     "luogo": "Winterberg (1)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Mārtiņš Bots",
-        "naz": "",
-        "tempo": "1:25",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Marcus Mueller",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Ivan Nagler",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "gara": "Doubles",
+    "atleta": "Latvia",
+    "naz": "LAT",
+    "argento": "United States",
+    "naz2": "USA",
+    "bronzo": "Italy",
+    "naz3": "ITA",
+    "has_ita": true,
+    "is_team": true
   },
   "slittino_2026_11_29_winterberg_1_singles_dorothea_schwarz": {
     "id": "slittino_2026_11_29_winterberg_1_singles_dorothea_schwarz",
     "data": "2026-11-29",
-    "disciplina": "Slittino",
+    "sport": "Slittino",
     "competizione": "Coppa del Mondo • Winterberg (1)",
-    "gara": "Singolo",
     "luogo": "Winterberg (1)",
-    "has_wr": false,
+    "gara": "Singles",
+    "atleta": "Dorothea Schwarz",
+    "naz": "AUT",
+    "argento": "Julia Taubitz",
+    "naz2": "GER",
+    "bronzo": "Madeleine Egle",
+    "naz3": "AUT",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Dorothea Schwarz",
-        "naz": "AUT",
-        "tempo": "1:43",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Julia Taubitz",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Madeleine Egle",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "slittino_2026_11_29_winterberg_1_doubles_selina_egle": {
-    "id": "slittino_2026_11_29_winterberg_1_doubles_selina_egle",
+  "slittino_2026_11_29_winterberg_1_doubles_austria": {
+    "id": "slittino_2026_11_29_winterberg_1_doubles_austria",
     "data": "2026-11-29",
-    "disciplina": "Slittino",
+    "sport": "Slittino",
     "competizione": "Coppa del Mondo • Winterberg (1)",
-    "gara": "Doppio",
     "luogo": "Winterberg (1)",
-    "has_wr": false,
+    "gara": "Doubles",
+    "atleta": "Austria",
+    "naz": "AUT",
+    "argento": "Germany",
+    "naz2": "GER",
+    "bronzo": "United States",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Selina Egle",
-        "naz": "",
-        "tempo": "1:27",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Elisa-Marie Storch",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Chevonne Forgan",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
   },
-  "slittino_2026_11_29_winterberg_1_slittino_austria": {
-    "id": "slittino_2026_11_29_winterberg_1_slittino_austria",
+  "slittino_2026_11_29_winterberg_1_team_relay_misto_austria": {
+    "id": "slittino_2026_11_29_winterberg_1_team_relay_misto_austria",
     "data": "2026-11-29",
-    "disciplina": "Slittino",
+    "sport": "Slittino",
     "competizione": "Coppa del Mondo • Winterberg (1)",
-    "gara": "Slittino",
     "luogo": "Winterberg (1)",
-    "has_wr": false,
+    "gara": "Team Relay (Misto)",
+    "atleta": "Austria",
+    "naz": "AUT",
+    "argento": "United States",
+    "naz2": "USA",
+    "bronzo": "Germany",
+    "naz3": "GER",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Austria",
-        "naz": "",
-        "tempo": "3:11",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "United States",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Germany",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
   },
-  "pattinaggio_artistico_2026_12_12_men_ilia_malinin": {
-    "id": "pattinaggio_artistico_2026_12_12_men_ilia_malinin",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Men",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": true,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ilia Malinin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Daniel Grassl",
-        "naz": "ITA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Kévin Aymoz",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_pairs_minerva_fabienne_hase": {
-    "id": "pattinaggio_artistico_2026_12_12_pairs_minerva_fabienne_hase",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Coppie",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Minerva Fabienne Hase",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Anastasiia Metelkina",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Lia Pereira",
-        "naz": "CAN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_ice_dance_laurence_fournier_beaudry": {
-    "id": "pattinaggio_artistico_2026_12_12_ice_dance_laurence_fournier_beaudry",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Danza",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Laurence Fournier Beaudry",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Emilea Zingas",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Christina Carreira",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_men_lev_lazarev": {
-    "id": "pattinaggio_artistico_2026_12_12_men_lev_lazarev",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Men",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lev Lazarev",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Hiro Kaewtathip",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Yanhao Li",
-        "naz": "NZL",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_women_hana_bath": {
-    "id": "pattinaggio_artistico_2026_12_12_women_hana_bath",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Women",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Hana Bath",
-        "naz": "AUS",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Mei Okada",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Sumika Kanazawa",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_pairs_polina_shesheleva": {
-    "id": "pattinaggio_artistico_2026_12_12_pairs_polina_shesheleva",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Coppie",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Polina Shesheleva",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Taisiia Guseva",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Anita Mapelli",
-        "naz": "ESP",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_ice_dance_hana_maria_aboian": {
-    "id": "pattinaggio_artistico_2026_12_12_ice_dance_hana_maria_aboian",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Finale Grand Prix",
-    "gara": "Danza",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Hana Maria Aboian",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Mariia Fefelova",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Ambre Perrier Gianesini",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_10_25_s_lden_rettenbach_68_2_gs_476_lucas_pinheiro_braathen": {
-    "id": "sci_alpino_2026_10_25_s_lden_rettenbach_68_2_gs_476_lucas_pinheiro_braathen",
-    "data": "2026-10-25",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Sölden ( Rettenbach 68.2%)",
-    "gara": "GS 476",
-    "luogo": "Sölden ( Rettenbach 68.2%)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lucas Pinheiro Braathen",
-        "naz": "BRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Loïc Meillard",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Marco Odermatt",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_15_levi_levi_black_52_sl_562_lucas_pinheiro_braathen": {
-    "id": "sci_alpino_2026_11_15_levi_levi_black_52_sl_562_lucas_pinheiro_braathen",
-    "data": "2026-11-15",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Levi ( Levi Black 52%)",
-    "gara": "SL 562",
-    "luogo": "Levi ( Levi Black 52%)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lucas Pinheiro Braathen",
-        "naz": "BRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Clément Noël",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Loïc Meillard",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_22_gurgl_kirchenkar_60_sl_563_timon_haugan": {
-    "id": "sci_alpino_2026_11_22_gurgl_kirchenkar_60_sl_563_timon_haugan",
-    "data": "2026-11-22",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Gurgl ( Kirchenkar 60%)",
-    "gara": "SL 563",
-    "luogo": "Gurgl ( Kirchenkar 60%)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Timon Haugan",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Eirik Hystad Solberg",
-        "naz": "NOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Tanguy Nef",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_22_29_november_2026_gs_477_lucas_pinheiro_braathen": {
-    "id": "sci_alpino_2026_11_22_29_november_2026_gs_477_lucas_pinheiro_braathen",
-    "data": "2026-11-22",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • 29 November 2026",
-    "gara": "GS 477",
-    "luogo": "29 November 2026",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lucas Pinheiro Braathen",
-        "naz": "BRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Stefan Brennsteiner",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Anton Grammel",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_22_4_december_2026_dh_550_marco_odermatt": {
-    "id": "sci_alpino_2026_11_22_4_december_2026_dh_550_marco_odermatt",
-    "data": "2026-11-22",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • 4 December 2026",
-    "gara": "DH 550",
-    "luogo": "4 December 2026",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Marco Odermatt",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Marco Schwarz",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Stefan Rogentin",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_22_5_december_2026_sg_261_raphael_haaser": {
-    "id": "sci_alpino_2026_11_22_5_december_2026_sg_261_raphael_haaser",
-    "data": "2026-11-22",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • 5 December 2026",
-    "gara": "SG 261",
-    "luogo": "5 December 2026",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Raphael Haaser",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Marco Odermatt",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Vincent Kriechmayr",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_22_6_december_2026_gs_478_marco_odermatt": {
-    "id": "sci_alpino_2026_11_22_6_december_2026_gs_478_marco_odermatt",
-    "data": "2026-11-22",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • 6 December 2026",
-    "gara": "GS 478",
-    "luogo": "6 December 2026",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Marco Odermatt",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lucas Pinheiro Braathen",
-        "naz": "BRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Loïc Meillard",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_10_24_s_lden_rettenbach_68_2_gs_476_paula_moltzan": {
-    "id": "sci_alpino_2026_10_24_s_lden_rettenbach_68_2_gs_476_paula_moltzan",
-    "data": "2026-10-24",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Sölden ( Rettenbach 68.2%)",
-    "gara": "GS 476",
-    "luogo": "Sölden ( Rettenbach 68.2%)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Paula Moltzan",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lara Colturi",
-        "naz": "ALB",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Emma Aicher",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_14_levi_levi_black_52_sl_530_emma_aicher": {
-    "id": "sci_alpino_2026_11_14_levi_levi_black_52_sl_530_emma_aicher",
-    "data": "2026-11-14",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Levi ( Levi Black 52%)",
-    "gara": "SL 530",
-    "luogo": "Levi ( Levi Black 52%)",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Emma Aicher",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lara Colturi",
-        "naz": "ALB",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Katharina Truppe",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_11_21_gurgl_kirchenkar_60_sl_531_lara_colturi": {
-    "id": "sci_alpino_2026_11_21_gurgl_kirchenkar_60_sl_531_lara_colturi",
+  "salto_con_gli_sci_2026_11_21_lillehammer_lysgardsbakken_hs140_lillehammer_lysgardsbakken_hs140_": {
+    "id": "salto_con_gli_sci_2026_11_21_lillehammer_lysgardsbakken_hs140_lillehammer_lysgardsbakken_hs140_",
     "data": "2026-11-21",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Gurgl ( Kirchenkar 60%)",
-    "gara": "SL 531",
-    "luogo": "Gurgl ( Kirchenkar 60%)",
-    "has_wr": false,
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Lillehammer ( Lysgardsbakken HS140)",
+    "luogo": "Lillehammer ( Lysgardsbakken HS140)",
+    "gara": "Lillehammer ( Lysgardsbakken HS140)",
+    "atleta": "Eirin Maria Kvandal",
+    "naz": "NOR",
+    "argento": "Ingvild Synnøve Midtskogen",
+    "naz2": "NOR",
+    "bronzo": "Gyda Westvold Hansen",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lara Colturi",
-        "naz": "ALB",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Sara Hector",
-        "naz": "SWE",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Anna Swenn-Larsson",
-        "naz": "SWE",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "sci_alpino_2026_11_28_killington_superstar_67_gs_477_alice_robinson": {
-    "id": "sci_alpino_2026_11_28_killington_superstar_67_gs_477_alice_robinson",
+  "salto_con_gli_sci_2026_11_22_lillehammer_lysgardsbakken_hs140_lillehammer_lysgardsbakken_hs140_": {
+    "id": "salto_con_gli_sci_2026_11_22_lillehammer_lysgardsbakken_hs140_lillehammer_lysgardsbakken_hs140_",
+    "data": "2026-11-22",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Lillehammer ( Lysgardsbakken HS140)",
+    "luogo": "Lillehammer ( Lysgardsbakken HS140)",
+    "gara": "Lillehammer ( Lysgardsbakken HS140)",
+    "atleta": "Anna Odine Strøm",
+    "naz": "NOR",
+    "argento": "Eirin Maria Kvandal",
+    "naz2": "NOR",
+    "bronzo": "Gyda Westvold Hansen",
+    "naz3": "NOR",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_11_28_ruka_rukatunturi_hs142_ruka_rukatunturi_hs142_stephan_embacher": {
+    "id": "salto_con_gli_sci_2026_11_28_ruka_rukatunturi_hs142_ruka_rukatunturi_hs142_stephan_embacher",
     "data": "2026-11-28",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington ( Superstar 67%)",
-    "gara": "GS 477",
-    "luogo": "Killington ( Superstar 67%)",
-    "has_wr": false,
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Ruka ( Rukatunturi HS142)",
+    "luogo": "Ruka ( Rukatunturi HS142)",
+    "gara": "Ruka ( Rukatunturi HS142)",
+    "atleta": "Stephan Embacher",
+    "naz": "AUT",
+    "argento": "Sandro Hauswirth",
+    "naz2": "SUI",
+    "bronzo": "Marius Lindvik",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Alice Robinson",
-        "naz": "NZL",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Mikaela Shiffrin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Paula Moltzan",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "sci_alpino_2026_11_29_killington_superstar_67_sl_532_camille_rast": {
-    "id": "sci_alpino_2026_11_29_killington_superstar_67_sl_532_camille_rast",
+  "salto_con_gli_sci_2026_11_29_ruka_rukatunturi_hs142_ruka_rukatunturi_hs142_stephan_embacher": {
+    "id": "salto_con_gli_sci_2026_11_29_ruka_rukatunturi_hs142_ruka_rukatunturi_hs142_stephan_embacher",
     "data": "2026-11-29",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Killington ( Superstar 67%)",
-    "gara": "SL 532",
-    "luogo": "Killington ( Superstar 67%)",
-    "has_wr": false,
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Ruka ( Rukatunturi HS142)",
+    "luogo": "Ruka ( Rukatunturi HS142)",
+    "gara": "Ruka ( Rukatunturi HS142)",
+    "atleta": "Stephan Embacher",
+    "naz": "AUT",
+    "argento": "Isak Andreas Langmo",
+    "naz2": "NOR",
+    "bronzo": "Jan Hörl",
+    "naz3": "AUT",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Camille Rast",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lara Colturi",
-        "naz": "ALB",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Mikaela Shiffrin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "sci_alpino_2026_12_11_beaver_creek_birds_of_prey_68_dh_466_cornelia_h_tter": {
-    "id": "sci_alpino_2026_12_11_beaver_creek_birds_of_prey_68_dh_466_cornelia_h_tter",
+  "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_wis_a_malinka_hs134_an_e_lani_ek": {
+    "id": "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_wis_a_malinka_hs134_an_e_lani_ek",
+    "data": "2026-12-05",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
+    "luogo": "Wisła ( Malinka HS134)",
+    "gara": "Wisła ( Malinka HS134)",
+    "atleta": "Anže Lanišek",
+    "naz": "SLO",
+    "argento": "Maximilian Ortner",
+    "naz2": "AUT",
+    "bronzo": "Jan Hörl",
+    "naz3": "AUT",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_12_06_wis_a_malinka_hs134_wis_a_malinka_hs134_stephan_embacher": {
+    "id": "salto_con_gli_sci_2026_12_06_wis_a_malinka_hs134_wis_a_malinka_hs134_stephan_embacher",
+    "data": "2026-12-06",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
+    "luogo": "Wisła ( Malinka HS134)",
+    "gara": "Wisła ( Malinka HS134)",
+    "atleta": "Stephan Embacher",
+    "naz": "AUT",
+    "argento": "Ren Nikaidō",
+    "naz2": "JPN",
+    "bronzo": "Anže Lanišek",
+    "naz3": "SLO",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_11_28_hinzenbach_aigner_schanze_hs90_hinzenbach_aigner_schanze_hs90_lisa": {
+    "id": "salto_con_gli_sci_2026_11_28_hinzenbach_aigner_schanze_hs90_hinzenbach_aigner_schanze_hs90_lisa",
+    "data": "2026-11-28",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Hinzenbach ( Aigner-Schanze HS90)",
+    "luogo": "Hinzenbach ( Aigner-Schanze HS90)",
+    "gara": "Hinzenbach ( Aigner-Schanze HS90)",
+    "atleta": "Lisa Fettner",
+    "naz": "AUT",
+    "argento": "Nika Prevc",
+    "naz2": "SLO",
+    "bronzo": "Anna Odine Strøm",
+    "naz3": "NOR",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_11_29_hinzenbach_aigner_schanze_hs90_hinzenbach_aigner_schanze_hs90_nika": {
+    "id": "salto_con_gli_sci_2026_11_29_hinzenbach_aigner_schanze_hs90_hinzenbach_aigner_schanze_hs90_nika",
+    "data": "2026-11-29",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Hinzenbach ( Aigner-Schanze HS90)",
+    "luogo": "Hinzenbach ( Aigner-Schanze HS90)",
+    "gara": "Hinzenbach ( Aigner-Schanze HS90)",
+    "atleta": "Nika Prevc",
+    "naz": "SLO",
+    "argento": "Lisa Fettner",
+    "naz2": "AUT",
+    "bronzo": "Agnes Reisch",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_12_04_wis_a_malinka_hs134_wis_a_malinka_hs134_frida_westman": {
+    "id": "salto_con_gli_sci_2026_12_04_wis_a_malinka_hs134_wis_a_malinka_hs134_frida_westman",
+    "data": "2026-12-04",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
+    "luogo": "Wisła ( Malinka HS134)",
+    "gara": "Wisła ( Malinka HS134)",
+    "atleta": "Frida Westman",
+    "naz": "SWE",
+    "argento": "Nika Prevc",
+    "naz2": "SLO",
+    "bronzo": "Gyda Westvold Hansen",
+    "naz3": "NOR",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_wis_a_malinka_hs134_ingvild_synn_ve_midtskogen": {
+    "id": "salto_con_gli_sci_2026_12_05_wis_a_malinka_hs134_wis_a_malinka_hs134_ingvild_synn_ve_midtskogen",
+    "data": "2026-12-05",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Wisła ( Malinka HS134)",
+    "luogo": "Wisła ( Malinka HS134)",
+    "gara": "Wisła ( Malinka HS134)",
+    "atleta": "Ingvild Synnøve Midtskogen",
+    "naz": "NOR",
+    "argento": "Nika Prevc",
+    "naz2": "SLO",
+    "bronzo": "Eirin Maria Kvandal",
+    "naz3": "NOR",
+    "has_ita": false,
+    "is_team": false
+  },
+  "salto_con_gli_sci_2026_11_20_lillehammer_lysg_rdsbakken_hs140_lillehammer_lysg_rdsbakken_hs140_": {
+    "id": "salto_con_gli_sci_2026_11_20_lillehammer_lysg_rdsbakken_hs140_lillehammer_lysg_rdsbakken_hs140_",
+    "data": "2026-11-20",
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Lillehammer ( Lysgårdsbakken HS140)",
+    "luogo": "Lillehammer ( Lysgårdsbakken HS140)",
+    "gara": "Lillehammer ( Lysgårdsbakken HS140)",
+    "atleta": "Norway (Gyda Westvold Hansen / Kristoffer Eriksen Sundal)",
+    "naz": "NOR",
+    "argento": "Japan (Yūki Itō / Ryōyū Kobayashi)",
+    "naz2": "JPN",
+    "bronzo": "Austria (Lisa Fettner / Raffael Zimmermann)",
+    "naz3": "AUT",
+    "has_ita": false,
+    "is_team": true
+  },
+  "salto_con_gli_sci_2026_12_11_titisee_neustadt_hochfirstschanze_hs142_titisee_neustadt_hochfirst": {
+    "id": "salto_con_gli_sci_2026_12_11_titisee_neustadt_hochfirstschanze_hs142_titisee_neustadt_hochfirst",
     "data": "2026-12-11",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Beaver Creek ( Birds of Prey 68%)",
-    "gara": "DH 466",
-    "luogo": "Beaver Creek ( Birds of Prey 68%)",
-    "has_wr": false,
+    "sport": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo • Titisee-Neustadt ( Hochfirstschanze HS142)",
+    "luogo": "Titisee-Neustadt ( Hochfirstschanze HS142)",
+    "gara": "Titisee-Neustadt ( Hochfirstschanze HS142)",
+    "atleta": "Austria (Maximilian Ortner / Daniel Tschofenig)",
+    "naz": "AUT",
+    "argento": "Japan (Ryōyū Kobayashi / Yukiya Satō)",
+    "naz2": "JPN",
+    "bronzo": "Norway (Isak Andreas Langmo / Johann André Forfang)",
+    "naz3": "NOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Cornelia Hütter",
-        "naz": "AUT",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Allison Mollin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Ester Ledecká",
-        "naz": "CZE",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": true
   },
-  "sci_alpino_2026_12_12_sci_alpino_55_000": {
-    "id": "sci_alpino_2026_12_12_sci_alpino_55_000",
-    "data": "2026-12-12",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Sci Alpino",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€55,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€25,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€15,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_12_12_sci_alpino_16th": {
-    "id": "sci_alpino_2026_12_12_sci_alpino_16th",
-    "data": "2026-12-12",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Sci Alpino",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "16th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "17th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "18th",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_12_12_sci_alpino_1_750": {
-    "id": "sci_alpino_2026_12_12_sci_alpino_1_750",
-    "data": "2026-12-12",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Sci Alpino",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€1,750",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€1,600",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€1,500",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_12_12_sci_alpino_101_000": {
-    "id": "sci_alpino_2026_12_12_sci_alpino_101_000",
-    "data": "2026-12-12",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Sci Alpino",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€101,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€51,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€26,000",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_alpino_2026_12_12_sci_alpino_3_900": {
-    "id": "sci_alpino_2026_12_12_sci_alpino_3_900",
-    "data": "2026-12-12",
-    "disciplina": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Sci Alpino",
-    "luogo": "",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "€3,900",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "€3,800",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "€3,700",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_di_fondo_2026_12_11_davos_sprint_f_lars_heggen": {
-    "id": "sci_di_fondo_2026_12_11_davos_sprint_f_lars_heggen",
-    "data": "2026-12-11",
-    "disciplina": "Sci di Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "gara": "Sprint F",
-    "luogo": "Davos",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lars Heggen",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Davide Graz",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Janik Riebli",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "sci_di_fondo_2026_12_11_davos_sprint_f_maja_dahlqvist": {
-    "id": "sci_di_fondo_2026_12_11_davos_sprint_f_maja_dahlqvist",
-    "data": "2026-12-11",
-    "disciplina": "Sci di Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "gara": "Sprint F",
-    "luogo": "Davos",
-    "has_wr": false,
-    "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Maja Dahlqvist",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Helen Hoffmann",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Moa Ilar",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
-  },
-  "pattinaggio_artistico_2026_12_12_grand_prix_de_france_adam_siao_him_fa": {
-    "id": "pattinaggio_artistico_2026_12_12_grand_prix_de_france_adam_siao_him_fa",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Grand Prix ISU",
+  "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_adam_siao_him_fa": {
+    "id": "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_adam_siao_him_fa",
+    "data": "2026-10-25",
+    "sport": "Pattinaggio Artistico",
+    "competizione": "Grand Prix ISU • Grand Prix de France",
+    "luogo": "Grand Prix de France",
     "gara": "Grand Prix de France",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Adam Siao Him Fa",
+    "naz": "FRA",
+    "argento": "Kao Miura",
+    "naz2": "JPN",
+    "bronzo": "Seo Min-kyu",
+    "naz3": "KOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Adam Siao Him Fa",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Kao Miura",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Seo Min-kyu",
-        "naz": "KOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_grand_prix_de_france_ami_nakai": {
-    "id": "pattinaggio_artistico_2026_12_12_grand_prix_de_france_ami_nakai",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Grand Prix ISU",
+  "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_ami_nakai": {
+    "id": "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_ami_nakai",
+    "data": "2026-10-25",
+    "sport": "Pattinaggio Artistico",
+    "competizione": "Grand Prix ISU • Grand Prix de France",
+    "luogo": "Grand Prix de France",
     "gara": "Grand Prix de France",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Ami Nakai",
+    "naz": "JPN",
+    "argento": "Anastasiia Gubanova",
+    "naz2": "GEO",
+    "bronzo": "Lara Naki Gutmann",
+    "naz3": "ITA",
     "has_ita": true,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ami Nakai",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Anastasiia Gubanova",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Lara Naki Gutmann",
-        "naz": "ITA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_grand_prix_de_france_anastasiia_metelkina": {
-    "id": "pattinaggio_artistico_2026_12_12_grand_prix_de_france_anastasiia_metelkina",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Grand Prix ISU",
+  "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_anastasiia_metelkina": {
+    "id": "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_anastasiia_metelkina",
+    "data": "2026-10-25",
+    "sport": "Pattinaggio Artistico",
+    "competizione": "Grand Prix ISU • Grand Prix de France",
+    "luogo": "Grand Prix de France",
     "gara": "Grand Prix de France",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Anastasiia Metelkina",
+    "naz": "GEO",
+    "argento": "Aleksandra Boikova",
+    "naz2": "AIN",
+    "bronzo": "Annika Hocke",
+    "naz3": "GER",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Anastasiia Metelkina",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Aleksandra Boikova",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Annika Hocke",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_grand_prix_de_france_laurence_fournier_beaudry": {
-    "id": "pattinaggio_artistico_2026_12_12_grand_prix_de_france_laurence_fournier_beaudry",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
-    "competizione": "Grand Prix ISU",
+  "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_laurence_fournier_be": {
+    "id": "pattinaggio_artistico_2026_10_25_grand_prix_de_france_grand_prix_de_france_laurence_fournier_be",
+    "data": "2026-10-25",
+    "sport": "Pattinaggio Artistico",
+    "competizione": "Grand Prix ISU • Grand Prix de France",
+    "luogo": "Grand Prix de France",
     "gara": "Grand Prix de France",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Laurence Fournier Beaudry",
+    "naz": "FRA",
+    "argento": "Diana Davis",
+    "naz2": "GEO",
+    "bronzo": "Christina Carreira",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Laurence Fournier Beaudry",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Diana Davis",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Christina Carreira",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_canada_international_k_vin_aymoz": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_canada_international_k_vin_aymoz",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_01_skate_canada_international_k_vin_aymoz": {
+    "id": "pattinaggio_artistico_2026_11_01_skate_canada_international_k_vin_aymoz",
+    "data": "2026-11-01",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate Canada International",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Kévin Aymoz",
+    "naz": "FRA",
+    "argento": "Rio Nakata",
+    "naz2": "JPN",
+    "bronzo": "Mihhail Selevko",
+    "naz3": "EST",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Kévin Aymoz",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Rio Nakata",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Mihhail Selevko",
-        "naz": "EST",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_canada_international_mao_shimada": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_canada_international_mao_shimada",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_01_skate_canada_international_mao_shimada": {
+    "id": "pattinaggio_artistico_2026_11_01_skate_canada_international_mao_shimada",
+    "data": "2026-11-01",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate Canada International",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Mao Shimada",
+    "naz": "JPN",
+    "argento": "Niina Petrõkina",
+    "naz2": "EST",
+    "bronzo": "Isabeau Levito",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Mao Shimada",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Niina Petrõkina",
-        "naz": "EST",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Isabeau Levito",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_canada_international_lia_pereira": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_canada_international_lia_pereira",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_01_skate_canada_international_lia_pereira": {
+    "id": "pattinaggio_artistico_2026_11_01_skate_canada_international_lia_pereira",
+    "data": "2026-11-01",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate Canada International",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Lia Pereira",
+    "naz": "CAN",
+    "argento": "Alisa Efimova",
+    "naz2": "USA",
+    "bronzo": "Oxana Vouillamoz",
+    "naz3": "SUI",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lia Pereira",
-        "naz": "CAN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Alisa Efimova",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Oxana Vouillamoz",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_canada_international_lilah_fear": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_canada_international_lilah_fear",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_01_skate_canada_international_lilah_fear": {
+    "id": "pattinaggio_artistico_2026_11_01_skate_canada_international_lilah_fear",
+    "data": "2026-11-01",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate Canada International",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Lilah Fear",
+    "naz": "GBR",
+    "argento": "Evgeniia Lopareva",
+    "naz2": "FRA",
+    "bronzo": "Caroline Green",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lilah Fear",
-        "naz": "GBR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Evgeniia Lopareva",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Caroline Green",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_cup_of_china_kao_miura": {
-    "id": "pattinaggio_artistico_2026_12_12_cup_of_china_kao_miura",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_08_cup_of_china_kao_miura": {
+    "id": "pattinaggio_artistico_2026_11_08_cup_of_china_kao_miura",
+    "data": "2026-11-08",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Cup of China",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Kao Miura",
+    "naz": "JPN",
+    "argento": "Vladislav Dikidzhi",
+    "naz2": "AIN",
+    "bronzo": "Evgeni Semenenko",
+    "naz3": "AIN",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Kao Miura",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Vladislav Dikidzhi",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Evgeni Semenenko",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_cup_of_china_mone_chiba": {
-    "id": "pattinaggio_artistico_2026_12_12_cup_of_china_mone_chiba",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_08_cup_of_china_mone_chiba": {
+    "id": "pattinaggio_artistico_2026_11_08_cup_of_china_mone_chiba",
+    "data": "2026-11-08",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Cup of China",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Mone Chiba",
+    "naz": "JPN",
+    "argento": "Alexandra Ignatova",
+    "naz2": "AIN",
+    "bronzo": "Haein Lee",
+    "naz3": "KOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Mone Chiba",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Alexandra Ignatova",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Haein Lee",
-        "naz": "KOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_cup_of_china_anastasia_mishina": {
-    "id": "pattinaggio_artistico_2026_12_12_cup_of_china_anastasia_mishina",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_08_cup_of_china_anastasia_mishina": {
+    "id": "pattinaggio_artistico_2026_11_08_cup_of_china_anastasia_mishina",
+    "data": "2026-11-08",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Cup of China",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Anastasia Mishina",
+    "naz": "AIN",
+    "argento": "Anastasiia Metelkina",
+    "naz2": "GEO",
+    "bronzo": "Yuna Nagaoka",
+    "naz3": "JPN",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Anastasia Mishina",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Anastasiia Metelkina",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Yuna Nagaoka",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_cup_of_china_lilah_fear": {
-    "id": "pattinaggio_artistico_2026_12_12_cup_of_china_lilah_fear",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_08_cup_of_china_lilah_fear": {
+    "id": "pattinaggio_artistico_2026_11_08_cup_of_china_lilah_fear",
+    "data": "2026-11-08",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Cup of China",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Lilah Fear",
+    "naz": "GBR",
+    "argento": "Diana Davis",
+    "naz2": "GEO",
+    "bronzo": "Olivia Smart",
+    "naz3": "ESP",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Lilah Fear",
-        "naz": "GBR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Diana Davis",
-        "naz": "GEO",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Olivia Smart",
-        "naz": "ESP",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_america_ilia_malinin": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_america_ilia_malinin",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_15_skate_america_ilia_malinin": {
+    "id": "pattinaggio_artistico_2026_11_15_skate_america_ilia_malinin",
+    "data": "2026-11-15",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate America",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Ilia Malinin",
+    "naz": "USA",
+    "argento": "Daniel Grassl",
+    "naz2": "ITA",
+    "bronzo": "Tamir Kuperman",
+    "naz3": "",
     "has_ita": true,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ilia Malinin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Daniel Grassl",
-        "naz": "ITA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Tamir Kuperman",
-        "naz": "ISR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_america_ami_nakai": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_america_ami_nakai",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_15_skate_america_ami_nakai": {
+    "id": "pattinaggio_artistico_2026_11_15_skate_america_ami_nakai",
+    "data": "2026-11-15",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate America",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Ami Nakai",
+    "naz": "JPN",
+    "argento": "Alexandra Ignatova",
+    "naz2": "AIN",
+    "bronzo": "Rino Matsuike",
+    "naz3": "JPN",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ami Nakai",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Alexandra Ignatova",
-        "naz": "AIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Rino Matsuike",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_america_minerva_fabienne_hase": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_america_minerva_fabienne_hase",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_15_skate_america_minerva_fabienne_hase": {
+    "id": "pattinaggio_artistico_2026_11_15_skate_america_minerva_fabienne_hase",
+    "data": "2026-11-15",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate America",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Minerva Fabienne Hase",
+    "naz": "GER",
+    "argento": "Alisa Efimova",
+    "naz2": "USA",
+    "bronzo": "Katie McBeath",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Minerva Fabienne Hase",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Alisa Efimova",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Katie McBeath",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_skate_america_emilea_zingas": {
-    "id": "pattinaggio_artistico_2026_12_12_skate_america_emilea_zingas",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_15_skate_america_emilea_zingas": {
+    "id": "pattinaggio_artistico_2026_11_15_skate_america_emilea_zingas",
+    "data": "2026-11-15",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Skate America",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Emilea Zingas",
+    "naz": "USA",
+    "argento": "Evgeniia Lopareva",
+    "naz2": "FRA",
+    "bronzo": "Kateřina Mrázková",
+    "naz3": "CZE",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Emilea Zingas",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Evgeniia Lopareva",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Kateřina Mrázková",
-        "naz": "CZE",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_finlandia_trophy_mihhail_selevko": {
-    "id": "pattinaggio_artistico_2026_12_12_finlandia_trophy_mihhail_selevko",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_22_finlandia_trophy_mihhail_selevko": {
+    "id": "pattinaggio_artistico_2026_11_22_finlandia_trophy_mihhail_selevko",
+    "data": "2026-11-22",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Finlandia Trophy",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Mihhail Selevko",
+    "naz": "EST",
+    "argento": "Andreas Nordeback",
+    "naz2": "SWE",
+    "bronzo": "Kazuki Tomono",
+    "naz3": "JPN",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Mihhail Selevko",
-        "naz": "EST",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Andreas Nordeback",
-        "naz": "SWE",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Kazuki Tomono",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_finlandia_trophy_mao_shimada": {
-    "id": "pattinaggio_artistico_2026_12_12_finlandia_trophy_mao_shimada",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_22_finlandia_trophy_mao_shimada": {
+    "id": "pattinaggio_artistico_2026_11_22_finlandia_trophy_mao_shimada",
+    "data": "2026-11-22",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Finlandia Trophy",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Mao Shimada",
+    "naz": "JPN",
+    "argento": "Niina Petrõkina",
+    "naz2": "EST",
+    "bronzo": "Isabeau Levito",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Mao Shimada",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Niina Petrõkina",
-        "naz": "EST",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Isabeau Levito",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_finlandia_trophy_annika_hocke": {
-    "id": "pattinaggio_artistico_2026_12_12_finlandia_trophy_annika_hocke",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_22_finlandia_trophy_annika_hocke": {
+    "id": "pattinaggio_artistico_2026_11_22_finlandia_trophy_annika_hocke",
+    "data": "2026-11-22",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Finlandia Trophy",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Annika Hocke",
+    "naz": "GER",
+    "argento": "Lia Pereira",
+    "naz2": "CAN",
+    "bronzo": "Audrey Shin",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Annika Hocke",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Lia Pereira",
-        "naz": "CAN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Audrey Shin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_finlandia_trophy_laurence_fournier_beaudry": {
-    "id": "pattinaggio_artistico_2026_12_12_finlandia_trophy_laurence_fournier_beaudry",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_22_finlandia_trophy_laurence_fournier_beaudry": {
+    "id": "pattinaggio_artistico_2026_11_22_finlandia_trophy_laurence_fournier_beaudry",
+    "data": "2026-11-22",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
+    "luogo": "",
     "gara": "Finlandia Trophy",
-    "luogo": "",
-    "has_wr": false,
+    "atleta": "Laurence Fournier Beaudry",
+    "naz": "FRA",
+    "argento": "Juulia Turkkila",
+    "naz2": "FIN",
+    "bronzo": "Oona Brown",
+    "naz3": "USA",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Laurence Fournier Beaudry",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Juulia Turkkila",
-        "naz": "FIN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Oona Brown",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_nhk_trophy_ilia_malinin": {
-    "id": "pattinaggio_artistico_2026_12_12_nhk_trophy_ilia_malinin",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_29_nhk_trophy_ilia_malinin": {
+    "id": "pattinaggio_artistico_2026_11_29_nhk_trophy_ilia_malinin",
+    "data": "2026-11-29",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
-    "gara": "NHK Trophy",
     "luogo": "",
-    "has_wr": false,
+    "gara": "NHK Trophy",
+    "atleta": "Ilia Malinin",
+    "naz": "USA",
+    "argento": "Kévin Aymoz",
+    "naz2": "FRA",
+    "bronzo": "Lukas Britschgi",
+    "naz3": "SUI",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Ilia Malinin",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Kévin Aymoz",
-        "naz": "FRA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Lukas Britschgi",
-        "naz": "SUI",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_nhk_trophy_shin_ji_a": {
-    "id": "pattinaggio_artistico_2026_12_12_nhk_trophy_shin_ji_a",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_29_nhk_trophy_shin_ji_a": {
+    "id": "pattinaggio_artistico_2026_11_29_nhk_trophy_shin_ji_a",
+    "data": "2026-11-29",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
-    "gara": "NHK Trophy",
     "luogo": "",
-    "has_wr": false,
+    "gara": "NHK Trophy",
+    "atleta": "Shin Ji-a",
+    "naz": "KOR",
+    "argento": "Mone Chiba",
+    "naz2": "JPN",
+    "bronzo": "You Young",
+    "naz3": "KOR",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Shin Ji-a",
-        "naz": "KOR",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Mone Chiba",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "You Young",
-        "naz": "KOR",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_nhk_trophy_minerva_fabienne_hase": {
-    "id": "pattinaggio_artistico_2026_12_12_nhk_trophy_minerva_fabienne_hase",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_29_nhk_trophy_minerva_fabienne_hase": {
+    "id": "pattinaggio_artistico_2026_11_29_nhk_trophy_minerva_fabienne_hase",
+    "data": "2026-11-29",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
-    "gara": "NHK Trophy",
     "luogo": "",
-    "has_wr": false,
+    "gara": "NHK Trophy",
+    "atleta": "Minerva Fabienne Hase",
+    "naz": "GER",
+    "argento": "Yuna Nagaoka",
+    "naz2": "JPN",
+    "bronzo": "Karina Akopova",
+    "naz3": "",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Minerva Fabienne Hase",
-        "naz": "GER",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Yuna Nagaoka",
-        "naz": "JPN",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Karina Akopova",
-        "naz": "",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
   },
-  "pattinaggio_artistico_2026_12_12_nhk_trophy_emilea_zingas": {
-    "id": "pattinaggio_artistico_2026_12_12_nhk_trophy_emilea_zingas",
-    "data": "2026-12-12",
-    "disciplina": "Pattinaggio Artistico",
+  "pattinaggio_artistico_2026_11_29_nhk_trophy_emilea_zingas": {
+    "id": "pattinaggio_artistico_2026_11_29_nhk_trophy_emilea_zingas",
+    "data": "2026-11-29",
+    "sport": "Pattinaggio Artistico",
     "competizione": "Grand Prix ISU",
-    "gara": "NHK Trophy",
     "luogo": "",
-    "has_wr": false,
+    "gara": "NHK Trophy",
+    "atleta": "Emilea Zingas",
+    "naz": "USA",
+    "argento": "Christina Carreira",
+    "naz2": "USA",
+    "bronzo": "Olivia Smart",
+    "naz3": "ESP",
     "has_ita": false,
-    "podio": [
-      {
-        "pos": 1,
-        "medaglia": "oro",
-        "atleta": "Emilea Zingas",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 2,
-        "medaglia": "argento",
-        "atleta": "Christina Carreira",
-        "naz": "USA",
-        "tempo": "",
-        "wr": false
-      },
-      {
-        "pos": 3,
-        "medaglia": "bronzo",
-        "atleta": "Olivia Smart",
-        "naz": "ESP",
-        "tempo": "",
-        "wr": false
-      }
-    ]
+    "is_team": false
+  },
+  "sci_alpino_2026_10_25_s_lden_slalom_gigante_lucas_pinheiro_braathen": {
+    "id": "sci_alpino_2026_10_25_s_lden_slalom_gigante_lucas_pinheiro_braathen",
+    "data": "2026-10-25",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Sölden",
+    "luogo": "Sölden",
+    "gara": "Slalom Gigante",
+    "atleta": "Lucas Pinheiro Braathen",
+    "naz": "BRA",
+    "argento": "Loïc Meillard",
+    "naz2": "SUI",
+    "bronzo": "Marco Odermatt",
+    "naz3": "SUI",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_15_levi_slalom_lucas_pinheiro_braathen": {
+    "id": "sci_alpino_2026_11_15_levi_slalom_lucas_pinheiro_braathen",
+    "data": "2026-11-15",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Levi",
+    "luogo": "Levi",
+    "gara": "Slalom",
+    "atleta": "Lucas Pinheiro Braathen",
+    "naz": "BRA",
+    "argento": "Clément Noël",
+    "naz2": "FRA",
+    "bronzo": "Loïc Meillard",
+    "naz3": "SUI",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_22_gurgl_slalom_timon_haugan": {
+    "id": "sci_alpino_2026_11_22_gurgl_slalom_timon_haugan",
+    "data": "2026-11-22",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Gurgl",
+    "luogo": "Gurgl",
+    "gara": "Slalom",
+    "atleta": "Timon Haugan",
+    "naz": "NOR",
+    "argento": "Eirik Hystad Solberg",
+    "naz2": "NOR",
+    "bronzo": "Tanguy Nef",
+    "naz3": "SUI",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_28_copper_mountain_sg_cnx_cancelled_due_to_heavy_snowfall_and_strong_winds": {
+    "id": "sci_alpino_2026_11_28_copper_mountain_sg_cnx_cancelled_due_to_heavy_snowfall_and_strong_winds",
+    "data": "2026-11-28",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Copper Mountain",
+    "luogo": "Copper Mountain",
+    "gara": "SG cnx",
+    "atleta": "cancelled due to heavy snowfall and strong winds",
+    "naz": "",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "",
+    "naz3": "",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_29_copper_mountain_slalom_gigante_lucas_pinheiro_braathen": {
+    "id": "sci_alpino_2026_11_29_copper_mountain_slalom_gigante_lucas_pinheiro_braathen",
+    "data": "2026-11-29",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Copper Mountain",
+    "luogo": "Copper Mountain",
+    "gara": "Slalom Gigante",
+    "atleta": "Lucas Pinheiro Braathen",
+    "naz": "BRA",
+    "argento": "Stefan Brennsteiner",
+    "naz2": "AUT",
+    "bronzo": "Anton Grammel",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_03_beaver_creek_dh_cnx_val_gardena": {
+    "id": "sci_alpino_2026_12_03_beaver_creek_dh_cnx_val_gardena",
+    "data": "2026-12-03",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "luogo": "Beaver Creek",
+    "gara": "DH cnx",
+    "atleta": "Val Gardena",
+    "naz": "",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "",
+    "naz3": "",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_04_beaver_creek_discesa_libera_marco_odermatt": {
+    "id": "sci_alpino_2026_12_04_beaver_creek_discesa_libera_marco_odermatt",
+    "data": "2026-12-04",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "luogo": "Beaver Creek",
+    "gara": "Discesa Libera",
+    "atleta": "Marco Odermatt",
+    "naz": "SUI",
+    "argento": "Marco Schwarz",
+    "naz2": "AUT",
+    "bronzo": "Stefan Rogentin",
+    "naz3": "SUI",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_05_beaver_creek_super_g_raphael_haaser": {
+    "id": "sci_alpino_2026_12_05_beaver_creek_super_g_raphael_haaser",
+    "data": "2026-12-05",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "luogo": "Beaver Creek",
+    "gara": "Super-G",
+    "atleta": "Raphael Haaser",
+    "naz": "AUT",
+    "argento": "Marco Odermatt",
+    "naz2": "SUI",
+    "bronzo": "Vincent Kriechmayr",
+    "naz3": "AUT",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_06_beaver_creek_slalom_gigante_marco_odermatt": {
+    "id": "sci_alpino_2026_12_06_beaver_creek_slalom_gigante_marco_odermatt",
+    "data": "2026-12-06",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "luogo": "Beaver Creek",
+    "gara": "Slalom Gigante",
+    "atleta": "Marco Odermatt",
+    "naz": "SUI",
+    "argento": "Lucas Pinheiro Braathen",
+    "naz2": "BRA",
+    "bronzo": "Loïc Meillard",
+    "naz3": "SUI",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_10_24_s_lden_slalom_gigante_paula_moltzan": {
+    "id": "sci_alpino_2026_10_24_s_lden_slalom_gigante_paula_moltzan",
+    "data": "2026-10-24",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Sölden",
+    "luogo": "Sölden",
+    "gara": "Slalom Gigante",
+    "atleta": "Paula Moltzan",
+    "naz": "USA",
+    "argento": "Lara Colturi",
+    "naz2": "ALB",
+    "bronzo": "Emma Aicher",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_14_levi_slalom_emma_aicher": {
+    "id": "sci_alpino_2026_11_14_levi_slalom_emma_aicher",
+    "data": "2026-11-14",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Levi",
+    "luogo": "Levi",
+    "gara": "Slalom",
+    "atleta": "Emma Aicher",
+    "naz": "GER",
+    "argento": "Lara Colturi",
+    "naz2": "ALB",
+    "bronzo": "Katharina Truppe",
+    "naz3": "AUT",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_21_gurgl_slalom_lara_colturi": {
+    "id": "sci_alpino_2026_11_21_gurgl_slalom_lara_colturi",
+    "data": "2026-11-21",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Gurgl",
+    "luogo": "Gurgl",
+    "gara": "Slalom",
+    "atleta": "Lara Colturi",
+    "naz": "ALB",
+    "argento": "Sara Hector",
+    "naz2": "SWE",
+    "bronzo": "Anna Swenn-Larsson",
+    "naz3": "SWE",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_28_killington_slalom_gigante_alice_robinson": {
+    "id": "sci_alpino_2026_11_28_killington_slalom_gigante_alice_robinson",
+    "data": "2026-11-28",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Killington",
+    "luogo": "Killington",
+    "gara": "Slalom Gigante",
+    "atleta": "Alice Robinson",
+    "naz": "NZL",
+    "argento": "Mikaela Shiffrin",
+    "naz2": "USA",
+    "bronzo": "Paula Moltzan",
+    "naz3": "USA",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_11_29_killington_slalom_camille_rast": {
+    "id": "sci_alpino_2026_11_29_killington_slalom_camille_rast",
+    "data": "2026-11-29",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Killington",
+    "luogo": "Killington",
+    "gara": "Slalom",
+    "atleta": "Camille Rast",
+    "naz": "SUI",
+    "argento": "Lara Colturi",
+    "naz2": "ALB",
+    "bronzo": "Mikaela Shiffrin",
+    "naz3": "USA",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_05_mont_tremblant_gs_cnx_cancelled_due_to_lack_of_snow": {
+    "id": "sci_alpino_2026_12_05_mont_tremblant_gs_cnx_cancelled_due_to_lack_of_snow",
+    "data": "2026-12-05",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Mont Tremblant",
+    "luogo": "Mont Tremblant",
+    "gara": "GS cnx",
+    "atleta": "cancelled due to lack of snow",
+    "naz": "",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "",
+    "naz3": "",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_06_mont_tremblant_gs_cnx_cancelled_due_to_lack_of_snow": {
+    "id": "sci_alpino_2026_12_06_mont_tremblant_gs_cnx_cancelled_due_to_lack_of_snow",
+    "data": "2026-12-06",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Mont Tremblant",
+    "luogo": "Mont Tremblant",
+    "gara": "GS cnx",
+    "atleta": "cancelled due to lack of snow",
+    "naz": "",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "",
+    "naz3": "",
+    "has_ita": false,
+    "is_team": false
+  },
+  "sci_alpino_2026_12_11_beaver_creek_discesa_libera_cornelia_h_tter": {
+    "id": "sci_alpino_2026_12_11_beaver_creek_discesa_libera_cornelia_h_tter",
+    "data": "2026-12-11",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Beaver Creek",
+    "luogo": "Beaver Creek",
+    "gara": "Discesa Libera",
+    "atleta": "Cornelia Hütter",
+    "naz": "AUT",
+    "argento": "Allison Mollin",
+    "naz2": "USA",
+    "bronzo": "Ester Ledecká",
+    "naz3": "CZE",
+    "has_ita": false,
+    "is_team": false
+  },
+  "skeleton_2026_11_27_altenberg_men_felix_keisinger": {
+    "id": "skeleton_2026_11_27_altenberg_men_felix_keisinger",
+    "data": "2026-11-27",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Men",
+    "atleta": "Felix Keisinger",
+    "naz": "GER",
+    "argento": "Samuel Maier",
+    "naz2": "AUT",
+    "bronzo": "Lukas Nydegger",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "skeleton_2026_12_04_innsbruck_1_men_amedeo_bagnis": {
+    "id": "skeleton_2026_12_04_innsbruck_1_men_amedeo_bagnis",
+    "data": "2026-12-04",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Innsbruck 1",
+    "luogo": "Innsbruck 1",
+    "gara": "Men",
+    "atleta": "Amedeo Bagnis",
+    "naz": "ITA",
+    "argento": "Felix Keisinger",
+    "naz2": "GER",
+    "bronzo": "Samuel Maier",
+    "naz3": "AUT",
+    "has_ita": true,
+    "is_team": false
+  },
+  "skeleton_2026_12_11_innsbruck_1_men_jung_seung_gi": {
+    "id": "skeleton_2026_12_11_innsbruck_1_men_jung_seung_gi",
+    "data": "2026-12-11",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Innsbruck 1",
+    "luogo": "Innsbruck 1",
+    "gara": "Men",
+    "atleta": "Jung Seung-gi",
+    "naz": "KOR",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "Felix Keisinger",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "skeleton_2026_12_11_innsbruck_1_men_amedeo_bagnis": {
+    "id": "skeleton_2026_12_11_innsbruck_1_men_amedeo_bagnis",
+    "data": "2026-12-11",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Innsbruck 1",
+    "luogo": "Innsbruck 1",
+    "gara": "Men",
+    "atleta": "Amedeo Bagnis",
+    "naz": "ITA",
+    "argento": "",
+    "naz2": "",
+    "bronzo": "Felix Keisinger",
+    "naz3": "GER",
+    "has_ita": true,
+    "is_team": false
+  },
+  "skeleton_2026_11_28_altenberg_women_susanne_kreher": {
+    "id": "skeleton_2026_11_28_altenberg_women_susanne_kreher",
+    "data": "2026-11-28",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Women",
+    "atleta": "Susanne Kreher",
+    "naz": "GER",
+    "argento": "Viktoria Hansova",
+    "naz2": "GER",
+    "bronzo": "Corinna Leipold",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "skeleton_2026_12_04_innsbruck_women_corinna_leipold": {
+    "id": "skeleton_2026_12_04_innsbruck_women_corinna_leipold",
+    "data": "2026-12-04",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Innsbruck",
+    "luogo": "Innsbruck",
+    "gara": "Women",
+    "atleta": "Corinna Leipold",
+    "naz": "GER",
+    "argento": "Julia Erlacher",
+    "naz2": "AUT",
+    "bronzo": "Susanne Kreher",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": false
+  },
+  "skeleton_2026_11_28_altenberg_mixed_team_misto_viktoria_hansova": {
+    "id": "skeleton_2026_11_28_altenberg_mixed_team_misto_viktoria_hansova",
+    "data": "2026-11-28",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Altenberg",
+    "luogo": "Altenberg",
+    "gara": "Mixed Team (Misto)",
+    "atleta": "Viktoria Hansova",
+    "naz": "GER",
+    "argento": "Corinna Leipold",
+    "naz2": "GER",
+    "bronzo": "Julia Erlacher",
+    "naz3": "AUT",
+    "has_ita": false,
+    "is_team": true
+  },
+  "skeleton_2026_12_04_innsbruck_mixed_team_misto_julia_erlacher": {
+    "id": "skeleton_2026_12_04_innsbruck_mixed_team_misto_julia_erlacher",
+    "data": "2026-12-04",
+    "sport": "Skeleton",
+    "competizione": "Coppa del Mondo • Innsbruck",
+    "luogo": "Innsbruck",
+    "gara": "Mixed Team (Misto)",
+    "atleta": "Julia Erlacher",
+    "naz": "AUT",
+    "argento": "Janine Flock",
+    "naz2": "AUT",
+    "bronzo": "Corinna Leipold",
+    "naz3": "GER",
+    "has_ita": false,
+    "is_team": true
   }
 }
