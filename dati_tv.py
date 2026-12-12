@@ -1,4 +1,5 @@
 import re
+import threading
 from datetime import datetime, timedelta
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
@@ -49,17 +50,43 @@ YT_HEADERS = {
     "Cookie": "CONSENT=YES+cb.20210328-17-p0.en+FX+111; SOCS=CAI",
 }
 
+_THREAD_LOCAL = threading.local()
+
+
+def _get_req_session():
+    sess = getattr(_THREAD_LOCAL, "req_sess", None)
+    if sess is None:
+        sess = requests.Session()
+        _THREAD_LOCAL.req_sess = sess
+    return sess
+
+
+def _get_cffi_session():
+    if cffi_requests is None:
+        return None
+    sess = getattr(_THREAD_LOCAL, "cffi_sess", None)
+    if sess is None:
+        sess = cffi_requests.Session(impersonate="chrome")
+        _THREAD_LOCAL.cffi_sess = sess
+    return sess
+
 
 def http_get(url, headers=None, timeout=20, impersonate=True):
     hdrs = headers or HEADERS
-    if impersonate and cffi_requests is not None:
+    cffi_sess = _get_cffi_session() if impersonate else None
+    if cffi_sess is not None:
         try:
-            r = cffi_requests.get(url, headers=hdrs, timeout=timeout, impersonate="chrome")
-            if r.status_code == 200:
+            cffi_sess.cookies.clear()
+            r = cffi_sess.get(url, headers=hdrs, timeout=timeout)
+            # Se il server ha risposto davvero (200, 404, 410, ecc.), evita una seconda richiesta inutile
+            if r.status_code not in (403, 429, 500, 502, 503, 504):
                 return r
-        except Exception:
-            pass
-    return requests.get(url, headers=hdrs, timeout=timeout)
+        except Exception as e:
+            if "timed out" in str(e).lower() or "timeout" in str(e).lower():
+                raise
+    req_sess = _get_req_session()
+    req_sess.cookies.clear()
+    return req_sess.get(url, headers=hdrs, timeout=min(timeout, 12))
 
 
 def _ch(link, alias=None, ids=None, sport_only=False, tipo="free", override=None):
@@ -511,8 +538,8 @@ PAESI_TV = {
     },
     "Nuova Zelanda": {
         "allow_auto": False,
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz",
-        "epg_fallback_url": "https://i.mjh.nz/nz/epg.xml.gz",
+        "epg_url": "https://i.mjh.nz/nz/epg.xml.gz",
+        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz",
         "canali": {
             "TVNZ 1": _ch("https://www.tvnz.co.nz/livetv", ["tvnz 1", "tv1"]),
             "TVNZ 2": _ch("https://www.tvnz.co.nz/livetv", ["tvnz 2", "tv2"]),
@@ -534,8 +561,8 @@ PAESI_TV = {
     },
     "Giappone": {
         "allow_auto": False,
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz",
-        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz",
+        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz",
+        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz",
         "canali": {
             "NHK G": _ch("https://tver.jp/live", ["nhk g", "nhk総合"]),
             "NHK BS": _ch("https://www.nhk.jp/", ["nhk bs", "nhk bs1"]),
@@ -632,8 +659,8 @@ PAESI_TV = {
     },
     "Thailandia": {
         "allow_auto": False,
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz",
-        "epg_fallback_url": "https://www.open-epg.com/files/thailand.xml.gz",
+        "epg_url": "https://www.open-epg.com/files/thailand.xml.gz",
+        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz",
         "canali": {
             "PPTV HD 36": _ch("https://www.pptvhd36.com/live", ["pptv", "pptv hd", "pptv hd 36", "pptv 36"], ["pptv.hd.36.th", "pptv.36.th", "pptv.th"]),
             "Thairath TV": _ch("https://www.thairath.co.th/tv/live", ["thairath tv", "thairath", "thairath tv 32"], ["thairath.tv.th"]),
@@ -653,8 +680,8 @@ PAESI_TV = {
     },
     "Romania": {
         "allow_auto": False,
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
-        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz",
+        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz",
+        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
         "canali": {
             "TVR 1": _ch("https://www.tvrplus.ro/", ["tvr 1", "tvr1", "tvr 1 hd"], ["tvr.1.hd.ro", "tvr.1.ro"]),
             "TVR 2": _ch("https://www.tvrplus.ro/", ["tvr 2", "tvr2", "tvr 2 hd"], ["tvr.2.hd.ro", "tvr.2.ro"]),
@@ -1430,7 +1457,7 @@ ESCLUDI_SPORT_REGEX = [
     r"\b(?:equitazione|ippica|horse racing|h[íi]pica|equestrian|pferdesport|pferderennen|reitsport|springreiten|dressur|galopp|gallop|binicilik|show jumping|salto ostacoli|lovagl[áa]s|dostihy|hipodrom|at[çc][ıi]l[ıi]q|c[ıi]d[ıi]r|конный\s+спорт|скачки)\b",
     r"\bp[áa]del\b", r"\b(?:scacchi|chess|ajedrez|schach|xadrez|[ée]checs|șah|sakk|šachy|шахмат\w*|σκάκι)\b",
     r"\b(?:surf|surfing|shortboard|longboard|wsl|tsurigasaki|s\.one|s\.two)\b",
-    r"\bstu\s+pro\s+tour\b|\bskateboard\w*\b|\bstreet\s+league\s+skateboarding\b|\bsls\s+skate\b|\bskate\b|скейтборд",
+    r"\bstu\s+pro\s+tour\b|\bskateboard\w*\b|\bstreet\s+league\s+skateboarding\b|\bsls\s+skate\b|скейтборд",
     r"\bkings?\s*(?:league|cup|world)\b",
     r"\b(?:beach\s*soccer|futebol\s+de\s+areia|f[úu]tbol\s+(?:de\s+)?playa|beach\s+football|пляжный\s+футбол)\b",
     r"\b(?:tennistavolo|table\s+tennis|t[êe]nis\s+de\s+mesa|ping\s+pong|\bwtt\b)\b|настольный\s+теннис",
@@ -1747,6 +1774,7 @@ COMP_PATTERNS = [
     (r"\b(?:ehf\s+euro|handball-?em|h[åa]ndbold-?em|ep\s+(?:u\s+)?rukomet\w*|european\s+championships?|campionati\s+europei|europei|e[uv]ropsko\s+prvenstvo|campeonato\s+(?:de\s+)?europa|mistrzostwa\s+europy)\b", "Europei"),
     (r"\bчемпионат\s+азии\b", "Campionati Asiatici"), (r"\bcoppa\s+del\s+mondo\b|\bweltcup\b|\bcoupe\s+du\s+monde\b|кубок\s+мира|puchar\s+[śs]wiata|pucharu\s+[śs]wiata|sv[ěe]tov[ýy]\s+poh[áa]r", "Coppa del Mondo"),
 ]
+
 def _exp_map(groups):
     return {k: v for v, ks in groups.items() for k in ks}
 
@@ -1805,6 +1833,7 @@ SQUADRE_IT = _exp_map({
     "Marsiglia": ["olympique de marseille", "olympique marseille", "marseille", "marselha", "olympique marsylia"],
     "Lione": ["olympique lyonnais", "lyon"], "Strasburgo": ["rc strasbourg alsace", "strasbourg"],
     "Nizza": ["ogc nice", "nice"], "Lilla": ["losc lille", "lille", "losc"], "Tolosa": ["toulouse fc", "toulouse"],
+    "Auxerre": ["aj auxerre", "auxerre"],
     "ASVEL Lyon-Villeurbanne": ["asvel", "ldlc asvel", "asvel lyon-villeurbanne", "asvel lyon villeurbanne", "asvel lyon", "ldlc asvel villeurbanne"],
     "Inter": ["fc internazionale milano", "inter milan", "internazionale", "inter milano"], "Milan": ["ac milan"], "Roma": ["as roma"],
     "Napoli": ["ssc napoli", "naples"], "Lazio": ["ss lazio"], "Fiorentina": ["acf fiorentina"], "Verona": ["hellas verona", "rana verona"],
@@ -1814,6 +1843,8 @@ SQUADRE_IT = _exp_map({
     "Virtus Bologna": ["virtus olidata bologna", "virtus segafredo bologna"],
     "Olimpia Milano": ["ea7 emporio armani milan", "armani milano", "olimpia milano"],
     "Sporting Lisbona": ["sporting cp", "sporting club portugal", "sporting lisboa"], "Benfica": ["sl benfica"], "Porto": ["fc porto"], "Estoril": ["estoril praia"],
+    "Académico de Viseu": ["académico viseu", "academico viseu", "academico de viseu"],
+    "Vitória Guimarães": ["vitória guimarães", "vitoria guimaraes", "vitória de guimarães", "vitoria de guimaraes", "vitória sc", "vitoria sc"],
     "Union St.-Gilloise": ["union st.-gilloise", "union st. gilloise", "union saint-gilloise", "les saint-gillois", "les saint gillois", "royale union saint-gilloise"],
     "Sint-Truiden": ["saint-trond", "st. truiden", "sint-truidense"],
     "Ajax": ["afc ajax", "ajax amsterdam", "ajax amterdam"], "PSV": ["psv eindhoven"], "Feyenoord": ["feyenoord rotterdam"], "Copenaghen": ["f.c. københavn", "fc kobenhavn", "københavn"],
@@ -2031,10 +2062,13 @@ TEAM_PY_ALIASES = _exp_map({
     "liverpool": ["liverpool"], "arsenal": ["arsenal"], "chelsea": ["chelsea"], "tottenham": ["tottenham", "tottenhamhotspur"],
     "psg": ["psg", "parissaintgermain", "parissg"], "paris": ["paris", "parisbasketball", "pariz"],
     "lyon": ["lione", "olympiquelyonnais", "lyon"], "marseille": ["marsiglia", "marselha", "olympiquedemarseille", "olympiquemarsylia", "marseille"],
-    "nice": ["nizza", "nice"], "lille": ["lilla", "lille", "losc", "losclille"], "asvel": ["asvel", "ldlcasvel", "asvellyonvilleurbanne", "asvellyon", "ldlcasvelvilleurbanne"],
+    "nice": ["nizza", "nice"], "lille": ["lilla", "lille", "losc", "losclille"], "auxerre": ["auxerre", "ajauxerre"],
+    "asvel": ["asvel", "ldlcasvel", "asvellyonvilleurbanne", "asvellyon", "ldlcasvelvilleurbanne"],
     "ajax": ["ajax", "ajaxamsterdam", "ajaxamterdam"], "feyenoord": ["feyenoord", "feyenoordrotterdam"], "psv": ["psv", "psveindhoven"],
     "copenaghen": ["kobenhavn", "fckobenhavn", "copenaghen", "copenhagen"],
     "sporting": ["sporting", "sportingcp", "sportinglisbona", "sportingclubportugal"],
+    "academicoviseu": ["academicoviseu", "academicodeviseu"],
+    "vitoriaguimaraes": ["vitoriaguimaraes", "vitoriadeguimaraes", "vitoriasc"],
     "stellarossa": ["stellarossa", "crvenazvezda", "redstarbelgrade", "crvenazvezdameridianbet", "crvenazvezdameridianbetbelgrade"],
     "partizan": ["partizan", "partizanmozzartbetbelgrade", "partizanbelgrade"],
     "anadoluefes": ["anadoluefes", "anadoluefesistanbul", "efes"],
@@ -2118,12 +2152,12 @@ TEAM_PY_ALIASES = _exp_map({
     "montenegro": ["montenegro", "crnagora", "montenegru", "cernahora"],
     "hungary": ["hungary", "ungheria", "hungria", "ungarn", "wegry", "magyarorszag", "oungaria", "ungaria"],
     "denmark": ["denmark", "danimarca", "dinamarca", "danemark", "dania", "danemarca"],
-    "norway": ["norway", "norvegia", "norwegen", "norge", "noruega", "norvegia", "norvegia"],
+    "norway": ["norway", "norvegia", "norwegen", "norge", "noruega", "norvegia"],
     "greece": ["greece", "grecia", "griechenland", "grecja", "ellada"],
     "poland": ["poland", "polonia", "polen", "pologne", "polska", "lengyelorszag"],
     "austria": ["austria", "osterreich", "autriche", "rakousko"],
     "scotland": ["scotland", "scozia", "szkocja", "schottland", "escocia", "sco"],
-    "ireland": ["ireland", "irlanda", "irland", "irlandia", "ire"],
+    "ireland": ["ireland", "irlanda", "irlandia", "ire"],
     "romania": ["romania", "romenia", "rumunia", "rumunsko"],
     "jamaica": ["jamaica", "giamaica"], "australia": ["australia", "australian", "aus"],
     "newzealand": ["newzealand", "nuovazelanda", "nz", "nzl"], "southafrica": ["southafrica", "sudafrica", "sa", "rsa"], "bangladesh": ["bangladesh", "ban"],
@@ -2206,7 +2240,7 @@ def traduci_squadra_it(nome, is_cricket=False):
         return f"{base_it} {m_u.group(2).upper().replace('-', '')}"
     if low in SQUADRE_IT:
         return SQUADRE_IT[low]
-    low_clean = re.sub(r"\s+", " ", re.sub(r"\b(?:fc|cf|sc|ac|as|us|ss|sv|vfb|vfl|tsg|fsv|rcd|rc|ogc|losc|afc|sl|sk|gnk|bc)\b", "", low)).strip()
+    low_clean = re.sub(r"\s+", " ", re.sub(r"\b(?:fc|cf|sc|ac|as|us|ss|sv|vfb|vfl|tsg|fsv|rcd|rc|ogc|losc|afc|sl|sk|gnk|bc|aj)\b", "", low)).strip()
     return SQUADRE_IT.get(low_clean, n)
 
 
@@ -2233,7 +2267,7 @@ def norm_team_py(raw):
     for src, dst in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ß", "ss"), ("á", "a"), ("à", "a"), ("ã", "a"), ("é", "e"), ("è", "e"), ("ê", "e"), ("í", "i"), ("ó", "o"), ("ò", "o"), ("ô", "o"), ("ø", "o"), ("đ", "d"), ("æ", "ae"), ("œ", "oe"), ("ú", "u"), ("ù", "u"), ("ñ", "n"), ("ç", "c"), ("ş", "s"), ("ș", "s"), ("ț", "t"), ("ğ", "g"), ("ı", "i"), ("č", "c"), ("ř", "r"), ("ž", "z"), ("š", "s"), ("ł", "l"), ("ń", "n"), ("ë", "e"), ("ź", "z"), ("ż", "z"), ("ą", "a"), ("ę", "e"), ("ć", "c"), ("ś", "s"), ("ő", "o"), ("ű", "u"), ("ě", "e"), ("ů", "u")):
         s = s.replace(src, dst)
     s = re.sub(r"\b(?:turul\s*\d+|etapa\s*\d+|kolo|kozepdonto|merkozes|handbal|baschet|volei|voleybol|fotbal|calcio|basquet|baloncesto|ao\s+vivo|direto|flutlicht.*|reyer|bertram|umana|cucine|lube|itas|sir\s+susa|rana|valsa\s+group|gas\s+sales|bluenergy|allianz|numia|vero\s+volley|prosecco\s+doc|imoco|savino\s+del\s+bene|honda\s+olivero|igor\s+gorgonzola|eurotek|uyba|ilerna|morabanc|fiatc|hiopos|leyma|casademont|7bet|ugd|tarkin|beko|aktor|kosner|ibi|rapyd|olidata|segafredo|ea7|emporio|armani|meridianbet|mozzart|bet|ldlc|piraeus|istanbul|belgrade|beograd|vitoria|gasteiz|basketball|fuzul|sitav|femi\s*cz|rangers)\b", " ", s)
-    s = re.sub(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|bc|ok|1|rb)\b", " ", s)
+    s = re.sub(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|bc|ok|aj|1|rb)\b", " ", s)
     s = re.sub(r"\b(?:05|07|96|98|18\d{2}|19\d{2})\b", " ", s)
     s = re.sub(r"[^a-z0-9]", "", s)
     return TEAM_PY_ALIASES.get(s, s)
@@ -2265,12 +2299,15 @@ def match_pair_senza_trattino(titolo, by_pair):
 
 
 def ha_anno_passato(testo):
-    for m in re.finditer(r"\b(19[5-9]\d|20[01]\d|202[0-5])\b", testo or ""):
+    for m in re.finditer(r"\b(19[5-9]\d|20[0-2]\d)\b", testo or ""):
         yr = int(m.group(1))
         if yr < NOW.year - 1:
             return True
-        if yr == NOW.year - 1 and not re.match(r"^\s*[-/]\s*(?:26|2026)\b", (testo or "")[m.end():m.end() + 6]):
-            return True
+        if yr == NOW.year - 1:
+            next_yr2 = str(NOW.year)[-2:]
+            next_yr4 = str(NOW.year)
+            if not re.match(rf"^\s*[-/]\s*(?:{next_yr2}|{next_yr4})\b", (testo or "")[m.end():m.end() + 6]):
+                return True
     return False
 
 
@@ -2721,7 +2758,7 @@ def classifica_sport(title_text, full_text_for_checks, canale_solo_sport=False, 
             return None
         if re.search(RUSSIA_CALCIO_REGEX, t) or re.search(AUSTRIA_CALCIO_REGEX, t) or re.search(SERBIA_CALCIO_REGEX, t) or re.search(ALBANIA_CALCIO_REGEX, t) or re.search(MONTENEGRO_CALCIO_REGEX, t):
             return None
-        if re.search(UK_MINOR_CALCIO_REGEX, t) or re.search(SPAIN_MINOR_CALCIO_REGEX, t) or re.search(BOSNIA_CALCIO_REGEX, t) or re.search(SWISS_CLUBS_REGEX, t):
+        if re.search(UK_MINOR_CALCIO_REGEX, t) or re.search(SPAIN_MINOR_CALCIO_REGEX, t) or re.search(BOSNIA_CALCIO_REGEX, t):
             return None
         if re.search(COLOMBIA_CALCIO_REGEX, t) and not re.search(r"\b(?:libertadores|sudamericana|mondiali|world\s+cup|copa\s+am[ée]rica)\b", t):
             return None
