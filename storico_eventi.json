@@ -29190,26 +29190,6 @@
     "comp": "Eurolega"
   },
   {
-    "data": "2026-12-11",
-    "ora": "04:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "losangeles",
-      "utahjazz"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "chicagobulls",
-      "sanantoniospurs"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-02",
     "ora": "20:45",
     "sport": "Calcio",
@@ -29230,12 +29210,22 @@
     "comp": "Scottish Premiership"
   },
   {
+    "data": "2026-12-19",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "chicagobulls",
+      "sanantoniospurs"
+    ],
+    "comp": "NBA"
+  },
+  {
     "data": "2026-12-04",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "newyorkknicks",
-      "sanjosesharks"
+      "",
+      "sharks"
     ],
     "comp": "NHL"
   },
@@ -29250,6 +29240,16 @@
     "comp": "NHL"
   },
   {
+    "data": "2026-12-05",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "chicagobulls",
+      "stlouisblues"
+    ],
+    "comp": "NHL"
+  },
+  {
     "data": "2026-12-06",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -29260,12 +29260,12 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-06",
-    "ora": "04:00",
+    "data": "2026-12-08",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "losangeles",
-      "utahjazz"
+      "",
+      "devils"
     ],
     "comp": "NHL"
   },
@@ -29274,7 +29274,7 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "carolina",
+      "carolinahurricanes",
       "newyorkknicks"
     ],
     "comp": "NHL"
@@ -29290,52 +29290,42 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-14",
-    "ora": "00:00",
+    "data": "2026-12-13",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "columbusbluejackets",
-      "newyorkknicks"
+      "anaheim",
+      "buffalo"
     ],
     "comp": "NHL"
   },
   {
-    "data": "2026-12-17",
-    "ora": "01:30",
+    "data": "2026-12-15",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "florida",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
       "",
-      "flyers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "dallasmavericks",
-      "edmonton"
+      "devils"
     ],
     "comp": "NHL"
   },
   {
     "data": "2026-12-19",
-    "ora": "02:00",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "ducks",
-      "wild"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "carolina",
-      "colorado"
+      "nashvillepredators",
+      "newyorkknicks"
     ],
     "comp": "NHL"
   },
@@ -29360,6 +29350,236 @@
     "comp": ""
   },
   {
+    "data": "2026-12-12",
+    "ora": "13:45",
+    "sport": "Calcio",
+    "pair": [
+      "asterastripolisv",
+      "marko"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "pineto",
+      "torres"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "lumezzane",
+      "treviso"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "forl",
+      "perugia"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "casertana",
+      "picerno"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "pair": [
+      "emilia",
+      "padova"
+    ],
+    "comp": "Serie A Élite"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "juvestabia",
+      "padova"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "benevento",
+      "mantova"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:15",
+    "sport": "Basket & NBA",
+    "pair": [
+      "dmitrybivol",
+      "smith"
+    ],
+    "comp": "Riunione internazionale – Ekaterinburg"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "casarano",
+      "cosenza"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "foggia",
+      "teamaltamura"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "albinoleffe",
+      "lecco"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "gianaerminio",
+      "ospitaletto"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "provercelli",
+      "renate"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "campobasso",
+      "ostiamare"
+    ],
+    "comp": "Diretta TV: Sky Sport 252"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "cholet",
+      "jlbourg"
+    ],
+    "comp": "LNB francese"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "gravelinesdunkerque",
+      "strasburgo"
+    ],
+    "comp": "LNB francese"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "panathinaikosao",
+      "paokmateco"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "chalon",
+      "lemans"
+    ],
+    "comp": "LNB francese"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "nancy",
+      "saintquentin"
+    ],
+    "comp": "LNB francese"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "pair": [
+      "sampdoria",
+      "vicenza"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "limoges",
+      "nanterre"
+    ],
+    "comp": "LNB francese"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
     "data": "2026-12-16",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -29376,16 +29596,6 @@
     "pair": [
       "newyorkknicks",
       "philadelphiaflyers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "nashvillepredators",
-      "newyorkknicks"
     ],
     "comp": "NHL"
   }
