@@ -30588,5 +30588,335 @@
       "rouen"
     ],
     "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeunited",
+      "kilmarnock"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "hibernian",
+      "stjohnstone"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundee",
+      "motherwell"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "falkirk",
+      "stmirren"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "kvmechelen",
+      "waaslandbeveren"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "cerclebrugge",
+      "zultewaregem"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "coventry"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "fulham",
+      "leedsunited"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "hullcity",
+      "mancity"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "orleans",
+      "saintph"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "rouen",
+      "stadedereims"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "brest",
+      "chateaubrian"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "lannion",
+      "lemans"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "lehavre",
+      "racingclubdefrance"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "jarez",
+      "troyes"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "auxerre",
+      "unioncosnoise"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "bb",
+      "erzurum"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "alanyaspor",
+      "galatasaray"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "17:15",
+    "sport": "Calcio",
+    "pair": [
+      "empoli",
+      "sampdoria"
+    ],
+    "comp": "Serie BKT"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "frankfurt",
+      "leverkusen"
+    ],
+    "comp": "Bundesliga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "pair": [
+      "azalkmaar",
+      "excelsior"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "iowahawkeyes",
+      "tennesseevolunteers"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "pair": [
+      "espanyol",
+      "valencia"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:35",
+    "sport": "Rugby",
+    "pair": [
+      "bayonne",
+      "perpignan"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:35",
+    "sport": "Rugby",
+    "pair": [
+      "clermont",
+      "montpellierherault"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:35",
+    "sport": "Rugby",
+    "pair": [
+      "castres",
+      "larochelle"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:35",
+    "sport": "Rugby",
+    "pair": [
+      "racing92",
+      "vannes"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "bluejackets"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bruins",
+      "devils"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "como",
+      "milan"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "11:00",
+    "sport": "Cricket",
+    "pair": [
+      "singapore",
+      "uzbekistan"
+    ],
+    "comp": "Uzbekistan tour of Singapore 2026/27"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "02:00",
+    "sport": "Cricket",
+    "pair": [
+      "bauhiniastars",
+      "jadejets"
+    ],
+    "comp": "Hong Kong Women's All Stars T20 Series"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "charlton",
+      "swansea"
+    ],
+    "comp": "Championship inglese"
   }
 ]
