@@ -29680,36 +29680,6 @@
     "comp": "Campionato Turco"
   },
   {
-    "data": "2026-12-09",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "carolina",
-      "newyorkknicks"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "dallasmavericks",
-      "edmonton"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "carolina",
-      "colorado"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-11",
     "ora": "04:00",
     "sport": "Basket & NBA",
@@ -29728,6 +29698,46 @@
       "minnesotatimberwolves"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "hurricanes"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "chicagobulls",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "anaheim",
+      "minnesotatimberwolves"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:35",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "programmalibero"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
   },
   {
     "data": "2026-12-04",
@@ -29920,6 +29930,66 @@
     "comp": "Serie BKT"
   },
   {
+    "data": "2026-12-04",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newyorkknicks",
+      "sanjosesharks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-06",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "bluejackets"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "predators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "kraken",
+      "penguins"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "colorado"
+    ],
+    "comp": "NHL"
+  },
+  {
     "data": "2026-12-12",
     "ora": "01:00",
     "sport": "Basket & NBA",
@@ -29936,6 +30006,16 @@
     "pair": [
       "chongqing",
       "freedanceuomini"
+    ],
+    "comp": "Grand Prix • Chongqing (Cina)"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Pattinaggio",
+    "pair": [
+      "chongqing",
+      "gala"
     ],
     "comp": "Grand Prix • Chongqing (Cina)"
   },

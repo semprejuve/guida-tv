@@ -2047,6 +2047,17 @@
   },
   {
     "data": "2026-12-12",
+    "ora": "06:00",
+    "sport": "Pattinaggio",
+    "competizione": "Grand Prix • Chongqing (Cina)",
+    "evento": "Pattinaggio Artistico • Gala - Chongqing (Cina)",
+    "paese": "YouTube",
+    "canale": "Skating ISU (YouTube)",
+    "link": "https://www.youtube.com/watch?v=jmKg6jiTEAg",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-12",
     "ora": "06:15",
     "sport": "Pattinaggio",
     "competizione": "Mondiali",
@@ -2094,10 +2105,32 @@
     "ora": "10:35",
     "sport": "Pattinaggio",
     "competizione": "Grand Prix • Chongqing (Cina)",
+    "evento": "Pattinaggio Artistico • Coppie - Programma Libero - Chongqing (Cina)",
+    "paese": "Polonia",
+    "canale": "Polsat Sport 2",
+    "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:35",
+    "sport": "Pattinaggio",
+    "competizione": "Grand Prix • Chongqing (Cina)",
     "evento": "Pattinaggio - Chongqing (Cina)",
     "paese": "Polonia",
     "canale": "Polsat Sport 2",
     "link": "https://www.polsatsport.pl/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "10:35",
+    "sport": "Pattinaggio",
+    "competizione": "Grand Prix • Chongqing (Cina)",
+    "evento": "Pattinaggio Artistico • Coppie - Programma Libero - Chongqing (Cina)",
+    "paese": "Romania",
+    "canale": "Digi Sport 2",
+    "link": "https://www.digisport.ro/live/digisport-2",
     "tipo": "pay"
   },
   {
@@ -3228,17 +3261,6 @@
     "sport": "Calcio",
     "competizione": "Premier League • Finale",
     "evento": "Liverpool - Leeds United",
-    "paese": "Costa Rica",
-    "canale": "Teletica 7",
-    "link": "https://www.teletica.com/en-vivo",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • Finale",
-    "evento": "Liverpool - Leeds United",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -3265,17 +3287,6 @@
     "canale": "Arena Sport 6 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • Finale",
-    "evento": "Liverpool - Leeds United",
-    "paese": "El Salvador",
-    "canale": "Canal 4 SV",
-    "link": "https://www.tcsgo.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -3452,17 +3463,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • Finale",
-    "evento": "Liverpool - Leeds United",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-12",
@@ -4711,17 +4711,6 @@
     "data": "2026-12-12",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Borussia M'gladbach - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Premier League • Finale",
     "evento": "Manchester City - Chelsea",
     "paese": "Germania",
@@ -5222,17 +5211,6 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga • 16ª Giornata",
-    "evento": "Málaga - Barcellona",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -8783,17 +8761,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo La Coruña - Athletic Bilbao",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo La Coruña - Athletic Bilbao",
     "paese": "Polonia",
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
@@ -8864,17 +8831,6 @@
     "canale": "Movistar Plus+",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo La Coruña - Athletic Bilbao",
-    "paese": "Sudafrica",
-    "canale": "SportyTV",
-    "link": "https://www.openview.co.za/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -10602,6 +10558,17 @@
     "canale": "Arena Sport 4 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
+    "paese": "DAZN Free Italia",
+    "canale": "DAZN App Gratis (IT)",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -13290,9 +13257,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - New York Islanders",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "North Texas Mean Green - Buffalo Bulls",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -13301,9 +13268,9 @@
   {
     "data": "2026-12-16",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "North Texas Mean Green - Buffalo Bulls",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Utah Mammoth - New York Islanders",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -15215,9 +15182,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -15226,9 +15193,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
