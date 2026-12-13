@@ -32038,5 +32038,35 @@
       "bills"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "feyenoord",
+      "twente"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "cambuur",
+      "groningen"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "netherlands",
+      "poland"
+    ],
+    "comp": "Pallamano"
   }
 ]

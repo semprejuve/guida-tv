@@ -2510,6 +2510,17 @@
   {
     "data": "2026-12-13",
     "ora": "15:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano",
+    "evento": "Olanda - Polonia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Magonza - Friburgo",
@@ -2571,17 +2582,6 @@
     "paese": "Italia",
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "Calcio Sport",
-    "evento": "Deportivo La Coruña - Athletic Bilbao",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
     "tipo": "pay"
   },
   {
@@ -4423,17 +4423,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Olanda - Svezia",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -5051,17 +5040,6 @@
   {
     "data": "2026-12-13",
     "ora": "21:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Oklahoma City Thunder - Toronto Raptors",
-    "paese": "Lettonia",
-    "canale": "TV6 LV",
-    "link": "https://play.tv3.lv/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Porto - Estrela",
@@ -5160,17 +5138,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Chicago Bulls - Houston Rockets",
-    "paese": "Lettonia",
-    "canale": "TV6 LV",
-    "link": "https://play.tv3.lv/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -5215,17 +5182,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "06:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA 250, Hongkong, Semifinale",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "06:40",
     "sport": "Scherma",
     "competizione": "Scherma",
@@ -5237,28 +5193,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "08:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA 250, Hongkong, Semifinale",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "11:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA 250, Hongkong, finále",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -5266,17 +5200,6 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "14:50",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Montenegro - Romania",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
     "tipo": "free"
   },
   {
@@ -5512,17 +5435,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "19:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA 250, Chennai, finále",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 2 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "19:50",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -5619,17 +5531,6 @@
     "canale": "NHL Network",
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Ungheria - Danimarca",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -6381,17 +6282,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "04:15",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA 250, Ósaka, finále",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "09:00",
     "sport": "Cricket",
     "competizione": "Big Bash League",
@@ -6422,28 +6312,6 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "15:20",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Olanda - Polonia",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "17:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Champions Hockey League",
-    "evento": "CHL, Quarti di finale, odveta Dynamo Pardubice - Eisbären Berlino",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -6480,17 +6348,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "20:20",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Francia - Svezia",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "20:30",
     "sport": "Basket & NBA",
     "competizione": "Eurolega • 17ª Giornata",
@@ -6499,17 +6356,6 @@
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa del Re",
-    "evento": "Real Zaragoza - Barcellona",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -6702,17 +6548,6 @@
     "data": "2026-12-15",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Bologna - Palermo",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Manchester City - Bradford City",
     "paese": "Romania",
@@ -6817,17 +6652,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Bundesliga",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "23:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Champions Hockey League",
-    "evento": "Kölner Haie - Frölunda",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
     "tipo": "pay"
   },
   {
@@ -7195,17 +7019,6 @@
   },
   {
     "data": "2026-12-16",
-    "ora": "20:50",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "FC Bayern Monaco - Barcellona",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa Italia",
@@ -7411,17 +7224,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 4",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Napoli - Fiorentina",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
     "tipo": "pay"
   },
   {
