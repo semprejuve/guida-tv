@@ -526,5 +526,38 @@
         "wr": false
       }
     ]
+  },
+  "slittino_2026_12_13_pyeongchang_2_singles_mx_germany_max_langenhan_julia_taubitz": {
+    "id": "slittino_2026_12_13_pyeongchang_2_singles_mx_germany_max_langenhan_julia_taubitz",
+    "data": "2026-12-13",
+    "disciplina": "Slittino",
+    "competizione": "Coppa del Mondo",
+    "gara": "Singles MX",
+    "luogo": "PyeongChang (2)",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Germany Max Langenhan Julia Taubitz",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Austria Nico Gleirscher Madeleine Egle",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Germany Felix Loch Merle Fräbel",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ]
   }
 }

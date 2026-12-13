@@ -1,8 +1,41 @@
 {
-  "aggiornato": "13/12/2026 20:17",
+  "aggiornato": "13/12/2026 23:14",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 16,
+  "totale_gare_stagione": 17,
   "gare": [
+    {
+      "id": "slittino_2026_12_13_pyeongchang_2_singles_mx_germany_max_langenhan_julia_taubitz",
+      "data": "2026-12-13",
+      "disciplina": "Slittino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Singles MX",
+      "luogo": "PyeongChang (2)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Germany Max Langenhan Julia Taubitz",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Austria Nico Gleirscher Madeleine Egle",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Germany Felix Loch Merle Fräbel",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ]
+    },
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
       "data": "2026-12-13",
@@ -594,6 +627,16 @@
       "wr": 0
     },
     {
+      "atleta": "Germany Max Langenhan Julia Taubitz",
+      "naz": "",
+      "disciplina": "Slittino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "JEANMONNOT Lou",
       "naz": "FRA",
       "disciplina": "Biathlon",
@@ -697,6 +740,16 @@
       "atleta": "Antoine Azzolin",
       "naz": "",
       "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Austria Nico Gleirscher Madeleine Egle",
+      "naz": "",
+      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -847,6 +900,16 @@
       "atleta": "Davide Graz",
       "naz": "",
       "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Felix Loch Merle Fräbel",
+      "naz": "",
+      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
