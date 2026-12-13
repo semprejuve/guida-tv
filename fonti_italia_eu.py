@@ -2367,7 +2367,8 @@ def scarica_dazn_free_multi(real_fixtures=None):
             pass
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
-    ex.map(run_free_cfg, free_cfgs, timeout=22)
+    futs = [ex.submit(run_free_cfg, cfg) for cfg in free_cfgs]
+    concurrent.futures.wait(futs, timeout=22)
     ex.shutdown(wait=False, cancel_futures=True)
     print(f"✅ DAZN Free Multi-Paese & EPCR Rugby: {len(risultati)} eventi")
     return risultati
