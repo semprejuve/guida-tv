@@ -21,6 +21,8 @@ TZ_ROMA = ZoneInfo("Europe/Rome")
 NOW = datetime.now(TZ_ROMA)
 TODAY_STR = NOW.strftime("%Y-%m-%d")
 OLIMPICI_START_DATE = "2026-12-12"
+SEAS_START_YR = NOW.year if NOW.month >= 8 else NOW.year - 1
+SEAS_END_YR = SEAS_START_YR + 1
 
 OUTPUT_DIRITTI = "diritti_tv.json"
 OUTPUT_OLIMPICI = "sport_olimpici.json"
@@ -315,8 +317,9 @@ def _parse_biathlon_ibu():
     out = []
     if biathlonresults is None:
         return out
+    ibu_seas = f"{SEAS_START_YR % 100:02d}{SEAS_END_YR % 100:02d}"
     try:
-        for ev in (biathlonresults.events("2627", level=1) or []):
+        for ev in (biathlonresults.events(ibu_seas, level=1) or []):
             ev_id, ev_end, ev_start = ev.get("EventId"), str(ev.get("EndDate") or "")[:10], str(ev.get("StartDate") or "")[:10]
             luogo = (ev.get("ShortDescription") or ev.get("Description") or "").strip()
             if not ev_id or (ev_end and ev_end < OLIMPICI_START_DATE) or (ev_start and ev_start > TODAY_STR): continue
@@ -347,16 +350,24 @@ def _parse_fis_results():
     """Legge i risultati ufficiali FIS (Sci Alpino, Fondo, Salto, Combinata, Snowboard, Freestyle) con tempi e distacchi."""
     out = []
     sectors = [("AL", "Sci Alpino"), ("CC", "Sci di Fondo"), ("JP", "Salto con gli Sci"), ("NK", "Combinata Nordica"), ("SB", "Snowboard"), ("FS", "Sci Freestyle")]
-    race_urls = []
-    for sec, disc in sectors:
-        cal_html = _http_text(f"https://www.fis-ski.com/DB/general/calendar-results.html?sectorcode={sec}&seasoncode=2027&categorycode=WC&seasonmonth=12-2026", timeout=14, impersonate=True)
-        if not cal_html: continue
-        for a in BeautifulSoup(cal_html, "html.parser").find_all("a", href=True):
-            h = urljoin("https://www.fis-ski.com/", a["href"])
-            if "event-details.html" in h and h not in [x[0] for x in race_urls]:
-                race_urls.append((h, disc, sec))
+    months_fis = [f"{NOW.month:02d}-{NOW.year}"]
+    if NOW.day <= 7:
+        prev_d = NOW.replace(day=1) - timedelta(days=1)
+        if prev_d.strftime("%Y-%m") >= OLIMPICI_START_DATE[:7]:
+            months_fis.append(f"{prev_d.month:02d}-{prev_d.year}")
 
-    indiv_races = []
+    race_urls, seen_ev = [], set()
+    for sec, disc in sectors:
+        for m_fis in months_fis:
+            cal_html = _http_text(f"https://www.fis-ski.com/DB/general/calendar-results.html?sectorcode={sec}&seasoncode={SEAS_END_YR}&categorycode=WC&seasonmonth={m_fis}", timeout=14, impersonate=True)
+            if not cal_html: continue
+            for a in BeautifulSoup(cal_html, "html.parser").find_all("a", href=True):
+                h = urljoin("https://www.fis-ski.com/", a["href"])
+                if "event-details.html" in h and h not in seen_ev:
+                    seen_ev.add(h)
+                    race_urls.append((h, disc, sec))
+
+    indiv_races, seen_r = [], set()
     for ev_u, disc, sec in race_urls[:14]:
         ev_html = _http_text(ev_u, timeout=12, impersonate=True)
         if not ev_html: continue
@@ -365,9 +376,10 @@ def _parse_fis_results():
         luogo = re.sub(r"\s*\([^)]*\)\s*", "", h1.get_text(" ", strip=True) if h1 else "").strip()
         for a in sp.find_all("a", href=True):
             h = urljoin("https://www.fis-ski.com/", a["href"])
-            if "results.html" in h and "raceid=" in h:
+            if "results.html" in h and "raceid=" in h and h not in seen_r:
                 m_rid = re.search(r"raceid=(\d+)", h)
-                if m_rid and h not in [x[0] for x in indiv_races]:
+                if m_rid:
+                    seen_r.add(h)
                     indiv_races.append((h, m_rid.group(1), disc, luogo))
 
     def fetch_fis_race(item):
@@ -401,17 +413,24 @@ def _parse_fis_results():
         rec = {"id": f"fis_{rid}", "data": d_str, "disciplina": disc, "competizione": "Coppa del Mondo", "gara": _normalize_winter_event_name(gara_raw, disc), "luogo": luogo, "has_ita": any(p["naz"] == "ITA" for p in podio), "has_wr": False, "podio": podio[:3]}
         return rec if _is_valid_olympic_record(rec) else None
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
-    for res in ex.map(fetch_fis_race, indiv_races[:25], timeout=25):
-        if res: out.append(res)
-    ex.shutdown(wait=False, cancel_futures=True)
+    if indiv_races:
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
+        futs = [ex.submit(fetch_fis_race, item) for item in indiv_races[:25]]
+        done, _ = concurrent.futures.wait(futs, timeout=28)
+        for fut in done:
+            try:
+                res = fut.result()
+                if res: out.append(res)
+            except Exception:
+                pass
+        ex.shutdown(wait=False, cancel_futures=True)
     return out
 
 
 def _parse_isu_speed_api():
     """Legge Speed Skating ufficiale da api.isuresults.eu con tempi e World Record."""
     out = []
-    ev_txt = _http_text("https://api.isuresults.eu/events/?season=2027", headers={"Accept": "application/json"}, timeout=12, impersonate=False)
+    ev_txt = _http_text(f"https://api.isuresults.eu/events/?season={SEAS_END_YR}", headers={"Accept": "application/json"}, timeout=12, impersonate=False)
     if not ev_txt or not ev_txt.strip().startswith(("[", "{")):
         return out
     try:
@@ -449,18 +468,6 @@ def _parse_isu_speed_api():
     return out
 
 
-def _parse_fencing_fie():
-    """Legge podi Coppa del Mondo / Grand Prix Scherma (FIE) dal 12/12/2026."""
-    out, html = [], _http_text("https://fie.org/competitions", timeout=12, impersonate=True)
-    if not html:
-        return out
-    for sc in BeautifulSoup(html, "html.parser").find_all("script"):
-        st = sc.string or ""
-        if "competitions" in st.lower() and ("gold" in st.lower() or "winner" in st.lower()):
-            pass
-    return out
-
-
 def _clean_wiki_text(el):
     if el is None: return ""
     for sup in el.find_all(["sup", "span"], class_=re.compile(r"reference|sortkey|mw-editsection", re.I)): sup.decompose()
@@ -492,7 +499,7 @@ def _parse_wiki_date(txt):
     if not m: return None
     d_num = int(m.group(1) if m1 else m.group(2))
     m_num = MONTHS_EN_IT.get((m.group(2) if m1 else m.group(1)).lower())
-    yr = int(m.group(3)) if m.group(3) else (2026 if (m_num or 12) >= 10 else 2027)
+    yr = int(m.group(3)) if m.group(3) else (SEAS_START_YR if (m_num or 12) >= 10 else SEAS_END_YR)
     try: return datetime(yr, m_num, d_num).strftime("%Y-%m-%d")
     except Exception: return None
 
@@ -560,19 +567,20 @@ def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
 
 def aggiorna_sport_olimpici():
     print(f"🏅 Aggiorno sezione Sport Olimpici (dal {OLIMPICI_START_DATE})...")
+    w_tag = f"{SEAS_START_YR}%E2%80%93{SEAS_END_YR % 100:02d}"
     wiki_sources = [
-        ("Sci Alpino", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"),
-        ("Sci di Fondo", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Cross-Country_World_Cup"),
-        ("Salto con gli Sci", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"),
-        ("Combinata Nordica", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Nordic_Combined_World_Cup"),
-        ("Snowboard", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Snowboard_World_Cup"),
-        ("Sci Freestyle", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Freestyle_Ski_World_Cup"),
-        ("Biathlon", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"),
-        ("Speed Skating", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Speed_Skating_World_Cup"),
-        ("Short Track", "World Tour", "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Short_Track_World_Tour"),
-        ("Bob", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bobsleigh_World_Cup"),
-        ("Skeleton", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Skeleton_World_Cup"),
-        ("Slittino", "Coppa del Mondo", "https://en.wikipedia.org/wiki/2026%E2%80%9327_Luge_World_Cup"),
+        ("Sci Alpino", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Alpine_Ski_World_Cup"),
+        ("Sci di Fondo", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Cross-Country_World_Cup"),
+        ("Salto con gli Sci", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Ski_Jumping_World_Cup"),
+        ("Combinata Nordica", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Nordic_Combined_World_Cup"),
+        ("Snowboard", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Snowboard_World_Cup"),
+        ("Sci Freestyle", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_FIS_Freestyle_Ski_World_Cup"),
+        ("Biathlon", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Biathlon_World_Cup"),
+        ("Speed Skating", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_ISU_Speed_Skating_World_Cup"),
+        ("Short Track", "World Tour", f"https://en.wikipedia.org/wiki/{w_tag}_ISU_Short_Track_World_Tour"),
+        ("Bob", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Bobsleigh_World_Cup"),
+        ("Skeleton", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Skeleton_World_Cup"),
+        ("Slittino", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Luge_World_Cup"),
     ]
     storico = {}
     if os.path.exists(OLIMPICI_STORICO_FILE):
@@ -584,7 +592,7 @@ def aggiorna_sport_olimpici():
         except Exception:
             pass
 
-    nuove = _parse_biathlon_ibu() + _parse_fis_results() + _parse_isu_speed_api() + _parse_fencing_fie()
+    nuove = _parse_biathlon_ibu() + _parse_fis_results() + _parse_isu_speed_api()
     for disc, comp, w_url in wiki_sources:
         nuove.extend(_parse_wiki_season_races(w_url, disc, comp))
 
