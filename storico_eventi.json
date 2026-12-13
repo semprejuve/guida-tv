@@ -31918,5 +31918,95 @@
       "estoril"
     ],
     "comp": "Calcio • Finale"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "malaga",
+      "rayo"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "gaziantep",
+      "samsunspor"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "blackhawks",
+      "senators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "malaga",
+      "rayovallecano"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "00:00",
+    "sport": "Football Americano",
+    "pair": [
+      "viniciusmamute",
+      "weslleyalec"
+    ],
+    "comp": "Jungle Fight 158"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "bergamo",
+      "macerata"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "firenze",
+      "milano"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:45",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dynamopardubice",
+      "eisbarenberlino"
+    ],
+    "comp": "Champions Hockey League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "pair": [
+      "barcelona",
+      "bayern"
+    ],
+    "comp": "Calcio"
   }
 ]
