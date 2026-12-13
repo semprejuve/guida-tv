@@ -1,7 +1,20 @@
 {
-  "aggiornato": "2026-12-13 15:37",
+  "aggiornato": "2026-12-13 20:17",
   "totale": 60,
   "notizie": [
+    {
+      "titolo": "Ligue 1: l'assegnazione dei diritti tv a beIN Sports, “non la soluzione migliore ma la meno cattiva - RFI",
+      "titolo_orig": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise - RFI",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTmFIb2wzd3l2TktDWkdtVUhVd1g2dkV2WmQ2c0dad2JwdUNxY2h5c2tGdWtYMDd5dFpLWUhrOXJ1a1I2R1NjZnlNY05VbXVqNlBEalUwWTVnN09Zazh6TWZLUzYtX3VMU0pYLVYtdGVmNEQyYUN4bXk3MWZESnh6MkM5TWMyNXRINGhoTnMtaTNQd2ZfTUFUekV6MTF6WG9CamdSdWVzYjV4RS1aNHpZYmxvOGd3UzVmbXlKSFdmUzVsWmhTY1dpdldwQU82WVp0M2NVNTZGVjY?oc=5",
+      "fonte": "RFI",
+      "data_str": "13/12/2026",
+      "ts": 1797183170,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta in IT"
+    },
     {
       "titolo": "La Formula 1 lascerà RTL e Sky in Germania dal 2028 dopo che il gruppo mediatico si ritirerà dalla gara per i diritti di trasmissione - KarloBag.eu",
       "titolo_orig": "Formula 1 to leave RTL and Sky in Germany from 2028 after the media group withdraws from broadcast rights bidding - KarloBag.eu",
@@ -179,19 +192,6 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Fonti AP: Netflix vince i diritti di trasmissione della Coppa del Mondo degli Stati Uniti per il 2030, 2034 - ESPN",
-      "titolo_orig": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034 - ESPN",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3kyNlZ5QlFSZmU1Yi1qdWxfQ1NJZ2hGam5JZmxzRGstWEJ3R0pjSzE5MVRUZjFjSW1wSnVha1ZLTS1haUxXLVlqQ0MwWjBHYnoyUm9Wdlh5c3RqR2IxUFQ0MkpTOWhVUzluVmNmOE1aUnFjRnYtVktuMEY4V3dldlJJT3FLemxpN18yYThaRFV3d2tFYzFPMEpEQnRaeUJQMjVsQzc1SUFRaXFucnM2Sg?oc=5",
-      "fonte": "ESPN",
-      "data_str": "11/12/2026",
-      "ts": 1797009900,
-      "canali": [
-        "ESPN"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
       "titolo": "Diritti TV assegnati a BeIN sport per 300 milioni di euro a stagione: per Ligue 1 e Angers-SCO accordo migliore, ma... - Ouest-France",
       "titolo_orig": "Droits TV attribués à BeIN sport pour 300 millions d’euros par saison: pour la Ligue 1 et Angers-SCO, un meilleur accord, mais… - Ouest-France",
       "riassunto": "",
@@ -202,6 +202,33 @@
       "canali": [
         "beIN Sports",
         "France"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Diritti TV Ligue 1: il grande ritorno di beIN Sports non fa solo contenta - Foot Mercato",
+      "titolo_orig": "Droits TV Ligue 1: le grand retour de beIN Sports ne fait pas que des heureux - Foot Mercato",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzJXMndHMi1nUnk2azJId0hhUnBFSzJzWU05dk5TeGJadW9yNjhIdnY3VlRUS0dGY2tLT3pUam1IZ0pzMjg3OWFuQV9qTEcwMzgxNW1yZzBBbWtKaFQ1UGJzbW5NYzV0bUxZZGw5RE5CNDBvNzNuTzFWTkRuRjNKUS05ODR6TmRiWXluNEQ1VVlKeFh6eGN5d0wxeXB3bnBHSkdUVk1MekVGMlgxVkp4ejBQOGpEMlFWNFBISmFqazZTUWc?oc=5",
+      "fonte": "Foot Mercato",
+      "data_str": "10/12/2026",
+      "ts": 1796942972,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Ligue 1: Labrune convocato dal Senato per spiegare l'assegnazione dei diritti tv a beIN Sports - RMC Sport",
+      "titolo_orig": "Ligue 1: Labrune convoqué par le Sénat pour s'expliquer sur l'attribution des droits TV à beIN Sports - RMC Sport",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNW5QR0s2WDZMMW5QYzcyM0FOLUhhLWZDd0VzSFZQVkhpbE0wMXg0LWhiaTJsR3o2c2NmV2MtX3pGc283QnFERG1ubFY4S3IxTUhEei05WVBBeThlNkZMdklpOS1qendjUWlmZmtibElqd1RVNXRkcVhsNHV4MGVTcUQ2Mnl6VDFiNHMxT0d6djNsekE4R0VObW9RQ1JUUTFqSGtJWHJWUU8ycFFYMGNQWEtuaGl6a0s4d3A2MURidnZ3bExRTF9nbHg3QjNCUUZEQnVkU1g3WEQza1BVdXVXdDRscUEydllNSHNCblZZMlY?oc=5",
+      "fonte": "RMC Sport",
+      "data_str": "10/12/2026",
+      "ts": 1796930439,
+      "canali": [
+        "beIN Sports",
+        "RMC Sport"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -229,19 +256,6 @@
       "canali": [
         "beIN Sports",
         "L'Équipe"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "ASSE – Mercato: la LFP ufficializza l'assegnazione dei diritti tv a beIN Sports per cinque stagioni, ma un dato preoccupante pesa sui Verdi",
-      "titolo_orig": "ASSE – Mercato: la LFP a officialisé l’attribution des droits TV à beIN Sports pour cinq saisons, mais un chiffre inquiétant plombe les Verts",
-      "riassunto": "Diritti TV della Ligue 1 assegnati a beIN Sports, ma i ricavi audiovisivi di ASSE sono diminuiti dell'84% in otto anni.",
-      "url": "https://www.mediasportif.fr/2026/12/10/asse-mercato-la-lfp-a-officialise-lattribution-des-droits-tv-a-bein-sports-pour-cinq-saisons-mais-un-chiffre-inquietant-plombe-les-verts/",
-      "fonte": "MediaSportif FR",
-      "data_str": "10/12/2026",
-      "ts": 1796926200,
-      "canali": [
-        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -547,19 +561,6 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Diritti TV Ligue 1: il grande ritorno di beIN Sports non fa solo contenta - Foot Mercato",
-      "titolo_orig": "Droits TV Ligue 1: le grand retour de beIN Sports ne fait pas que des heureux - Foot Mercato",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzJXMndHMi1nUnk2azJId0hhUnBFSzJzWU05dk5TeGJadW9yNjhIdnY3VlRUS0dGY2tLT3pUam1IZ0pzMjg3OWFuQV9qTEcwMzgxNW1yZzBBbWtKaFQ1UGJzbW5NYzV0bUxZZGw5RE5CNDBvNzNuTzFWTkRuRjNKUS05ODR6TmRiWXluNEQ1VVlKeFh6eGN5d0wxeXB3bnBHSkdUVk1MekVGMlgxVkp4ejBQOGpEMlFWNFBISmFqazZTUWc?oc=5",
-      "fonte": "Foot Mercato",
-      "data_str": "09/12/2026",
-      "ts": 1796805271,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
       "titolo": "Diritti TV: beIN Sports rileva l'intera Ligue 1 fino al 2032, fine applauso per la Ligue 1+ - FranceTransactions.com",
       "titolo_orig": "Droits TV: beIN Sports rafle toute la Ligue 1 jusqu’en 2032, clap de fin pour Ligue 1+ - FranceTransactions.com",
       "riassunto": "",
@@ -583,19 +584,6 @@
       "canali": [
         "beIN Sports",
         "France"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti TV: beIN SPORTS vince tutta la Ligue 1 per 1,5 miliardi di euro fino al 2032 - Megazap",
-      "titolo_orig": "Droits TV: beIN SPORTS décroche l’intégralité de la Ligue 1 pour 1,5 milliard d’euros jusqu’en 2032 - Megazap",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVlk1MTZiQm55MmFRU1hQMllwQkd4OVp5ZlE4ZmRSYkVFYnJCMUxBemJ2X0I1MkpVWm5XNkNEQVFuc3lDZWlPV3lUYVZaUVlNR0xGOHdFcEhVbXQwc2w0bUIxY2xKTHBERlVxc1dENlhIbmJuRVZHQkFlQ2QzWHdNQ2tzS3ZFOW1PMjVWOHdnOUp2UWVRNnh5eGVTLU9BXzM1bTBWSnU4eUN2TENLVVp3VEp2ZTIzTzd6SV9VM19yUzE4X3FkOUZVOGpPR2k?oc=5",
-      "fonte": "Megazap",
-      "data_str": "09/12/2026",
-      "ts": 1796797140,
-      "canali": [
-        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -816,6 +804,19 @@
       "ts": 1796758104,
       "canali": [
         "Disney+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Football-BeIN Sports ottiene i diritti TV per la Ligue 1 per il periodo 2027-2032 - Boursorama",
+      "titolo_orig": "Football-BeIN Sports obtient les droits TV de la Ligue 1 pour 2027-2032 - Boursorama",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRFpMdl84eGNXN2t2WVdFRDdQcnN5TTV5Z09uSkg3d24zNk1vd1F6YUZyUE52c3MzMEc2WlMzYlRFbEpWcmtUOG9jQ285SjZWN0NqVHdMenNkeW1DeW5sdWlxRGJMRkx3a0ZqTFFPSDdnclB4NnNVdHdqSGRsTktwMnViVTlWbWJrNzR4NDcwR3ZTMVNEeXBWRlFNZ2w5OTE0Z3dBSk9xQUE3YzZTektWNEVFT1FTUG5QTjQyZzZHbUotaU45RnRQODgwX2h1MGcxVXRUMHAwRE1KT0NBdzBCOUEtaEtOMWRodW5PWVRtNXU2UGxsdkHSAfsBQVVfeXFMT01qVTU1NFFGeXpFYW5pNUt3R1RGdjVGVV9WczYzN3VRSUd2QnZEMjJhVTZhcHFsR2xKS2daMS1nVEhPV2YwVm5McURmUW84TDd3ZktGVkZZX2xIYVlQemNrZ0ROMFI5X2NvbTlRSENIb1FYZVpVQXo4T0VlOGM3SF95MFZXS2hBNlFua29iR01VaTE3MWxGVm1yczRjajV1aTFtTEUzQlRSUENpNHRDY3FLWGEwM1RYOXdHUGpzUHZETV90TDdVQW9HTWVSanJyS2FUV2t5V3J1UnNkelp4VlI2NHVVMkR4T2dEeEcwTDJwYklLWHZqRmNoWWM?oc=5",
+      "fonte": "Boursorama",
+      "data_str": "08/12/2026",
+      "ts": 1796757120,
+      "canali": [
         "beIN Sports"
       ],
       "lingua": "Tradotta in IT"

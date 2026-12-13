@@ -493,5 +493,38 @@
         "wr": false
       }
     ]
+  },
+  "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi": {
+    "id": "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi",
+    "data": "2026-12-13",
+    "disciplina": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo",
+    "gara": "Salto con gli Sci",
+    "luogo": "Titisee-Neustadt (Hochfirstschanze HS142)",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Ryōyū Kobayashi",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Maximilian Ortner",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Raffael Zimmermann",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ]
   }
 }

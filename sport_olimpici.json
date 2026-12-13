@@ -1,7 +1,7 @@
 {
-  "aggiornato": "13/12/2026 15:37",
+  "aggiornato": "13/12/2026 20:17",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 15,
+  "totale_gare_stagione": 16,
   "gare": [
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
@@ -129,6 +129,39 @@
         {
           "medaglia": "bronzo",
           "atleta": "Victor Muffat-Jeandet",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi",
+      "data": "2026-12-13",
+      "disciplina": "Salto con gli Sci",
+      "competizione": "Coppa del Mondo",
+      "gara": "Salto con gli Sci",
+      "luogo": "Titisee-Neustadt (Hochfirstschanze HS142)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Ryōyū Kobayashi",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Maximilian Ortner",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Raffael Zimmermann",
           "naz": "",
           "tempo": "",
           "wr": false
@@ -531,6 +564,16 @@
       "wr": 0
     },
     {
+      "atleta": "Ryōyū Kobayashi",
+      "naz": "",
+      "disciplina": "Salto con gli Sci",
+      "vittorie": 1,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
       "atleta": "Antoine Cyr",
       "naz": "",
       "disciplina": "Sci di Fondo",
@@ -741,9 +784,9 @@
       "wr": 0
     },
     {
-      "atleta": "OEBERG Elvira",
-      "naz": "SWE",
-      "disciplina": "Biathlon",
+      "atleta": "Maximilian Ortner",
+      "naz": "",
+      "disciplina": "Salto con gli Sci",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -751,9 +794,9 @@
       "wr": 0
     },
     {
-      "atleta": "Ryōyū Kobayashi",
-      "naz": "",
-      "disciplina": "Salto con gli Sci",
+      "atleta": "OEBERG Elvira",
+      "naz": "SWE",
+      "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -844,6 +887,16 @@
       "atleta": "Océane Michelon",
       "naz": "",
       "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Raffael Zimmermann",
+      "naz": "",
+      "disciplina": "Salto con gli Sci",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
