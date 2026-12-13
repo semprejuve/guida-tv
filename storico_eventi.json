@@ -31218,5 +31218,575 @@
       "southdakotastatejackrabbits"
     ],
     "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "pair": [
+      "bologna",
+      "fiorentina"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "11:30",
+    "sport": "Calcio",
+    "pair": [
+      "corum",
+      "genclerbirli"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "republicofirelandu17",
+      "spagnau17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-04",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "franciau17",
+      "serbiau17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "franciau17",
+      "japanu17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "prairieviewampanthers",
+      "southcarolinastatebulldogs"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "aberdeen",
+      "celtic"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "lightning",
+      "mapleleafs"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "pair": [
+      "adodenhaag",
+      "nec"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "alle1800trieste",
+      "trevisoe"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "pair": [
+      "riverplate",
+      "rosario"
+    ],
+    "comp": "Calcio • Finale"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "02:00",
+    "sport": "Calcio",
+    "pair": [
+      "clubbruges",
+      "napoli"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "02:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "igokea",
+      "krka"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "04:10",
+    "sport": "Calcio",
+    "pair": [
+      "borussiam",
+      "eintrachtfrankfurt"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "04:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "buducnost",
+      "cibona"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "07:00",
+    "sport": "Tennis",
+    "pair": [
+      "rafaelnadal",
+      "rogerfederer"
+    ],
+    "comp": "Tennis"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "07:00",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "spanija"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "09:45",
+    "sport": "Tennis",
+    "pair": [
+      "noskova",
+      "sabalenka"
+    ],
+    "comp": "US Open"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bosna",
+      "mega"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:10",
+    "sport": "Tennis",
+    "pair": [
+      "alcaraz",
+      "cobolli"
+    ],
+    "comp": "Coppa Davis"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:37",
+    "sport": "Rugby",
+    "pair": [
+      "beziers",
+      "soyauxangouleme"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:19",
+    "sport": "Rugby",
+    "pair": [
+      "grenoble",
+      "nevers"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:20",
+    "sport": "Calcio",
+    "pair": [
+      "novara",
+      "unionbrescia"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "poljska"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:02",
+    "sport": "Rugby",
+    "pair": [
+      "nice",
+      "oyonnax"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "vienna",
+      "zadar"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "burgos",
+      "mallorca"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:40",
+    "sport": "Calcio",
+    "pair": [
+      "pontevedra",
+      "realunion"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Rugby",
+    "pair": [
+      "detroitlions",
+      "tennesseetitans"
+    ],
+    "comp": "NFL • 14ª Giornata"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Cricket",
+    "pair": [
+      "bostonbruins",
+      "carolinahurricanes"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "barcelona",
+      "sanpabloburgos"
+    ],
+    "comp": "Liga Endesa"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Tennis",
+    "pair": [
+      "alcarazgranollers",
+      "musettivavassori"
+    ],
+    "comp": "Coppa Davis"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "23:15",
+    "sport": "Basket & NBA",
+    "pair": [
+      "olimpiamilano",
+      "reggioemilia"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:05",
+    "sport": "Calcio",
+    "pair": [
+      "empirestrykers",
+      "sandiegosockers"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "04:15",
+    "sport": "Baseball",
+    "pair": [
+      "mlb25takealook",
+      "thegreatestpostseasonhomeruns"
+    ],
+    "comp": "Baseball"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:40",
+    "sport": "Scherma",
+    "pair": [
+      "chevalierouprince",
+      "poete"
+    ],
+    "comp": "Scherma"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "10:02",
+    "sport": "Rugby",
+    "pair": [
+      "narbonne",
+      "valenceromans"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "10:08",
+    "sport": "Calcio",
+    "pair": [
+      "marseille",
+      "paris"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "11:47",
+    "sport": "Rugby",
+    "pair": [
+      "bordeauxbegles",
+      "toulon"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "12:00",
+    "sport": "Tennis",
+    "pair": [
+      "best",
+      "open"
+    ],
+    "comp": "US Open"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "rumunjska"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "pair": [
+      "dortmund",
+      "werderbremen"
+    ],
+    "comp": "Coppa di Germania"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:35",
+    "sport": "Calcio",
+    "pair": [
+      "latina",
+      "livorno"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "04:20",
+    "sport": "Calcio",
+    "pair": [
+      "espanyol",
+      "sevilla"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "05:30",
+    "sport": "Calcio",
+    "pair": [
+      "minesotavikings",
+      "niouingladpatriots"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "13:00",
+    "sport": "Tennis",
+    "pair": [
+      "carlomasters",
+      "monte"
+    ],
+    "comp": "Tennis"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "rumunjska",
+      "spain"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "nizozemska",
+      "poljska"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "njemacka"
+    ],
+    "comp": "Europei"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "22:21",
+    "sport": "Rugby",
+    "pair": [
+      "angoulemebeziers",
+      "soyaux"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "23:00",
+    "sport": "Calcio",
+    "pair": [
+      "derhagedorntalk",
+      "sammerbasile"
+    ],
+    "comp": "Fußballtalk"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "05:30",
+    "sport": "Calcio",
+    "pair": [
+      "bafalobils",
+      "grinbeipakers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "04:05",
+    "sport": "Calcio",
+    "pair": [
+      "empirestrykers",
+      "uticacity"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "fylde",
+      "southendunited"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:35",
+    "sport": "Calcio",
+    "pair": [
+      "milwaukeewave",
+      "stlouisambush"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "bostonunited",
+      "yeoviltown"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "harrogatetown",
+      "hornchurch"
+    ],
+    "comp": "Calcio"
   }
 ]
