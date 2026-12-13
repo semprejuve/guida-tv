@@ -80,46 +80,6 @@
     "comp": "Mondiali Under 17"
   },
   {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "nyislanders",
-      "winnipegjets"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "buffalosabres",
-      "pittsburghpenguins"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "edmontonoilers",
-      "seattlekraken"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "22:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "montrealcanadiens",
-      "vegasgoldenknights"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-11-29",
     "ora": "00:00",
     "sport": "Hockey su ghiaccio",
@@ -478,26 +438,6 @@
       "motherwell"
     ],
     "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "genclerbirligi",
-      "samsunspor"
-    ],
-    "comp": "Campionato Turco"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "amedsfk",
-      "gaziantep"
-    ],
-    "comp": "Campionato Turco"
   },
   {
     "data": "2026-11-29",
@@ -1900,46 +1840,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "rayovallecano",
-      "realbetis"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "pair": [
-      "athletic",
-      "malaga"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "atleticomadrid",
-      "elche"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "alaves",
-      "realmadrid"
-    ],
-    "comp": "LaLiga"
-  },
-  {
     "data": "2026-11-29",
     "ora": "14:00",
     "sport": "Calcio",
@@ -2790,16 +2690,6 @@
     "comp": "Coppa del Re"
   },
   {
-    "data": "2026-11-28",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "pair": [
-      "cruzeiro",
-      "fluminense"
-    ],
-    "comp": "Brasileirão"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:00",
     "sport": "Calcio",
@@ -2898,26 +2788,6 @@
       "sassuolo"
     ],
     "comp": "Coppa Italia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:10",
-    "sport": "Tennis",
-    "pair": [
-      "lepchenko",
-      "reales"
-    ],
-    "comp": "IEB+ Argentina Open"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "pair": [
-      "juliariera",
-      "veronikaerjavec"
-    ],
-    "comp": "IEB+ Argentina Open"
   },
   {
     "data": "2026-11-29",
@@ -3800,56 +3670,6 @@
     "comp": "FA Cup"
   },
   {
-    "data": "2026-11-28",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "cologne",
-      "elversberg"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "bayern",
-      "hamburger"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "mainz",
-      "unionberlin"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "paderborn",
-      "schalke"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "eintrachtfrankfurt",
-      "stuttgart"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
     "data": "2026-11-29",
     "ora": "15:30",
     "sport": "Calcio",
@@ -4650,56 +4470,6 @@
     "comp": "Conference League"
   },
   {
-    "data": "2026-11-28",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "pair": [
-      "angers",
-      "lens"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lehavre",
-      "strasbourg"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lemans",
-      "lille"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "nice",
-      "troyes"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lorient",
-      "psg"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
     "data": "2026-11-29",
     "ora": "15:00",
     "sport": "Calcio",
@@ -5020,336 +4790,6 @@
     "comp": "Challenge Cup"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "estudiantesdelaplata",
-      "palmeiras"
-    ],
-    "comp": "Coppa Libertadores"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "charleville",
-      "reims"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "rives",
-      "versailles"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "redstar93",
-      "tremblay"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "amiens",
-      "epinal"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "abymes",
-      "pontarlier"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "bayonne",
-      "clubfranciscain"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "chateaubriant",
-      "larochesuryon"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "loonplage",
-      "racingclubdefrance"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "reipertswiller",
-      "sundhoffen"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "sedan",
-      "unioncosnoise"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "annecy",
-      "feurs"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "bourgperonnas",
-      "thionville"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "avranches",
-      "chambly"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "lepoire",
-      "sable"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "grenoble",
-      "nimes"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "saintpierremilizac",
-      "stadepontivy"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "saintph",
-      "selongey"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "calais",
-      "stouenlaumone"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "quevilly",
-      "sotteville"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "thaon",
-      "vermelles"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "aflozere",
-      "montpellier"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "castanet",
-      "pau"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "bressuire",
-      "labaulelepouliguen"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "furianiagliani",
-      "nancylorraine"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "lannion",
-      "stadelaval"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "massay",
-      "orleans"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "clermontfoot",
-      "montlucon"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "puissaliconmagalas",
-      "riviera"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "rennesta",
-      "rouen"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "saintetienne",
-      "villefranche"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "pair": [
-      "etoilematoury",
-      "fleury91"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "pair": [
-      "concarneau",
-      "vannesoc"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
     "data": "2026-11-29",
     "ora": "13:30",
     "sport": "Calcio",
@@ -5458,46 +4898,6 @@
       "nueillaubiers"
     ],
     "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "arouca",
-      "rioave"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "moreirense",
-      "santaclara"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "academicodeviseu",
-      "alverca"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "pair": [
-      "estrela",
-      "vitoria"
-    ],
-    "comp": "Liga Portugal"
   },
   {
     "data": "2026-11-29",
@@ -5710,126 +5110,6 @@
     "comp": "Liga Portugal"
   },
   {
-    "data": "2026-11-28",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "heat",
-      "knicks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "bucks",
-      "pistons"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "76ers",
-      "pacers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "brooklynnets",
-      "torontoraptors"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "celtics",
-      "hawks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "memphisgrizzlies",
-      "minnesotatimberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "mavericks",
-      "suns"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "lakers",
-      "spurs"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "jazz",
-      "nuggets"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "clippers",
-      "pelicans"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "trailblazers",
-      "warriors"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "23:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "orlandomagic",
-      "washingtonwizards"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-11-29",
     "ora": "00:00",
     "sport": "Basket & NBA",
@@ -6038,36 +5318,6 @@
       "pelicans"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "excelsior",
-      "telstar"
-    ],
-    "comp": "Eredivisie"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "pair": [
-      "goaheadeagles",
-      "psv"
-    ],
-    "comp": "Eredivisie"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "cambuur",
-      "sparta"
-    ],
-    "comp": "Eredivisie"
   },
   {
     "data": "2026-11-29",
@@ -6780,36 +6030,6 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "coventry",
-      "leeds"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "brentford",
-      "manunited"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "astonvilla",
-      "ipswichtown"
-    ],
-    "comp": "Premier League"
-  },
-  {
     "data": "2026-11-29",
     "ora": "13:00",
     "sport": "Calcio",
@@ -6868,36 +6088,6 @@
       "mancity"
     ],
     "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "frosinone",
-      "parma"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "lazio",
-      "torino"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "genoa",
-      "inter"
-    ],
-    "comp": "Serie A"
   },
   {
     "data": "2026-11-29",
@@ -7850,46 +7040,6 @@
     "comp": "Amichevole"
   },
   {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "lalouviere",
-      "westerlo"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "pair": [
-      "cerclebrugge",
-      "kvmechelen"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lommel",
-      "zultewaregem"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "royalcharleroi",
-      "waaslandbeveren"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
     "data": "2026-11-29",
     "ora": "13:30",
     "sport": "Calcio",
@@ -8220,56 +7370,6 @@
     "comp": "Premier League"
   },
   {
-    "data": "2026-11-28",
-    "ora": "03:00",
-    "sport": "College Football",
-    "pair": [
-      "utah",
-      "westvirginia"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "texasamaggies",
-      "texaslonghorns"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "minnesota",
-      "wisconsin"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "georgia",
-      "georgiatech"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "notredame",
-      "syracuse"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:00",
     "sport": "College Football",
@@ -8286,46 +7386,6 @@
     "pair": [
       "alabama",
       "auburn"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "bostoncollege",
-      "miami"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "dukebluedevils",
-      "wakeforestdemondeacons"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "ucla",
-      "usc"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "byu",
-      "cincinnati"
     ],
     "comp": "NCAA Football"
   },
@@ -8360,342 +7420,12 @@
     "comp": "NCAA Football"
   },
   {
-    "data": "2026-11-28",
-    "ora": "22:15",
-    "sport": "College Football",
-    "pair": [
-      "missouritigers",
-      "oklahomasooners"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "03:30",
     "sport": "College Football",
     "pair": [
       "baylorbears",
       "houstoncougars"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "kentucky",
-      "louisville"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "michiganwolverines",
-      "ohiostatebuckeyes"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "ncstatewolfpack",
-      "northcarolinatarheels"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "uconn",
-      "wyoming"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "charlotte",
-      "navy"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "ballstatecardinals",
-      "centralmichiganchippewas"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "georgiasoutherneagles",
-      "louisianatechbulldogs"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "College Football",
-    "pair": [
-      "illinois",
-      "northwestern"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:45",
-    "sport": "College Football",
-    "pair": [
-      "arkansasrazorbacks",
-      "lsutigers"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "eastcarolina",
-      "fau"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "kennesawst",
-      "westernky"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "marshallthunderingherd",
-      "ulmonroewarhawks"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "olddominionmonarchs",
-      "southernmissgoldeneagles"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "colorado",
-      "ucf"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "iowastate",
-      "kansasst"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "armyblackknights",
-      "riceowls"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "coastalcarolinachanticleers",
-      "jamesmadisondukes"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "georgiast",
-      "louisiana"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "liberty",
-      "missourist"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "floridainternationalpanthers",
-      "samhoustonbearkats"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "middletennesseeblueraiders",
-      "newmexicostateaggies"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "virginiacavaliers",
-      "virginiatechhokies"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "arkansasst",
-      "troy"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:10",
-    "sport": "College Football",
-    "pair": [
-      "clemson",
-      "southcarolina"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "smu",
-      "stanford"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "marylandterrapins",
-      "pennstatenittanylions"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "southflorida",
-      "tulane"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "northernillinoishuskies",
-      "utepminers"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "bowlinggreen",
-      "umass"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "delaware",
-      "jaxstate"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "22:00",
-    "sport": "College Football",
-    "pair": [
-      "northtexas",
-      "uab"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "22:15",
-    "sport": "College Football",
-    "pair": [
-      "michiganst",
-      "rutgers"
     ],
     "comp": "NCAA Football"
   },
@@ -8868,56 +7598,6 @@
       "sinttruidense"
     ],
     "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "aberdeen",
-      "dundee"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "dundeeutd",
-      "stjohnstone"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "falkirk",
-      "nyrangers"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "kilmarnock",
-      "stmirren"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "pair": [
-      "hibernian",
-      "motherwell"
-    ],
-    "comp": "Scottish Premiership"
   },
   {
     "data": "2026-11-29",
@@ -13090,16 +11770,6 @@
     "comp": "Campionato Belga"
   },
   {
-    "data": "2026-11-28",
-    "ora": "22:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "canadiens",
-      "goldenknights"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-11-29",
     "ora": "00:00",
     "sport": "Hockey su ghiaccio",
@@ -13620,16 +12290,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "estudiantes",
-      "palmeiras"
-    ],
-    "comp": "Coppa Libertadores"
-  },
-  {
     "data": "2026-12-05",
     "ora": "18:30",
     "sport": "Calcio",
@@ -13680,106 +12340,6 @@
     "comp": "Mondiali Under 17"
   },
   {
-    "data": "2026-11-28",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "olympiquecharlevilleprixam",
-      "stadedereims"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "redstar",
-      "tremblay"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "pontarlier",
-      "sirocolesabymes"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "chateaubrian",
-      "laroche"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "cosnoise",
-      "sedan"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "saintpryvesainthilaire",
-      "selongey"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "calais",
-      "stouenlau"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "esthaon",
-      "vermelles"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "furiani",
-      "nancy"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "stetienne",
-      "villefranche"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
     "data": "2026-11-29",
     "ora": "13:30",
     "sport": "Calcio",
@@ -13808,16 +12368,6 @@
       "sochaux"
     ],
     "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "genclerbirli",
-      "samsunspor"
-    ],
-    "comp": "Campionato Turco"
   },
   {
     "data": "2026-11-29",
@@ -13888,16 +12438,6 @@
       "tottenham"
     ],
     "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "academico",
-      "alverca"
-    ],
-    "comp": "Liga Portugal"
   },
   {
     "data": "2026-12-01",
@@ -14198,26 +12738,6 @@
       "istanbulbasaksehir"
     ],
     "comp": "Campionato Turco"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "rayo",
-      "realbetis"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "pair": [
-      "athleticbilbao",
-      "malaga"
-    ],
-    "comp": "LaLiga"
   },
   {
     "data": "2026-11-29",
@@ -14748,66 +13268,6 @@
       "deportivo"
     ],
     "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "atlantahawks",
-      "bostonceltics"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "grizzlies",
-      "timberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "dallasmavericks",
-      "phoenixsuns"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "denvernuggets",
-      "utahjazz"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "goldenstatewarriors",
-      "portlandtrailblazers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "23:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "magic",
-      "wizards"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-11-29",
@@ -15510,26 +13970,6 @@
     "comp": "Campionato Argentino"
   },
   {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "texas",
-      "texasam"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "notredamefightingirish",
-      "syracuseorange"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:00",
     "sport": "College Football",
@@ -15540,182 +13980,12 @@
     "comp": "NCAA Football"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "uclabruins",
-      "usctrojans"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "byucougars",
-      "cincinnatibearcats"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "03:00",
     "sport": "College Football",
     "pair": [
       "arizona",
       "arizonast"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "ncstate",
-      "northcarolina"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "uconnhuskies",
-      "wyomingcowboys"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "charlotte49ers",
-      "navymidshipmen"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "ballstate",
-      "cmichigan"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "gasouthern",
-      "louisianatech"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "College Football",
-    "pair": [
-      "illinoisfightingillini",
-      "northwesternwildcats"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "eastcarolinapirates",
-      "floridaatlanticowls"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "iowastatecyclones",
-      "kansasstatewildcats"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "libertyflames",
-      "missouristatebears"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "mtsu",
-      "newmexicost"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:10",
-    "sport": "College Football",
-    "pair": [
-      "clemsontigers",
-      "southcarolinagamecocks"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "smumustangs",
-      "stanfordcardinal"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "maryland",
-      "pennstate"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "southfloridabulls",
-      "tulanegreenwave"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "nillinois",
-      "utep"
     ],
     "comp": "NCAA Football"
   },
@@ -15778,26 +14048,6 @@
       "usa"
     ],
     "comp": "Amichevole"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "coventrycity",
-      "leedsunited"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "astonvilla",
-      "ipswich"
-    ],
-    "comp": "Premier League"
   },
   {
     "data": "2026-11-29",
@@ -15960,26 +14210,6 @@
     "comp": "FA Cup"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "georgiabulldogs",
-      "georgiatechyellowjackets"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "bostoncollegeeagles",
-      "miamihurricanes"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:30",
     "sport": "College Football",
@@ -15996,106 +14226,6 @@
     "pair": [
       "indiana",
       "purdue"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "kentuckywildcats",
-      "louisvillecardinals"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:45",
-    "sport": "College Football",
-    "pair": [
-      "arkansas",
-      "lsu"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "olddominion",
-      "southernmiss"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "coloradobuffaloes",
-      "ucfknights"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "army",
-      "rice"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "coastal",
-      "jamesmadison"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "virginia",
-      "virginiatech"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "arkansasstateredwolves",
-      "troytrojans"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "bowlinggreenfalcons",
-      "massachusettsminutemen"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "delawarebluehens",
-      "jacksonvillestategamecocks"
     ],
     "comp": "NCAA Football"
   },
@@ -16138,16 +14268,6 @@
       "toledo"
     ],
     "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "pair": [
-      "cerclebruggeksv",
-      "kvmechelen"
-    ],
-    "comp": "Campionato Belga"
   },
   {
     "data": "2026-12-11",
@@ -16220,36 +14340,6 @@
     "comp": "Premier League"
   },
   {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "islanders",
-      "jets"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "penguins",
-      "sabres"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "kraken",
-      "oilers"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:30",
     "sport": "Hockey su ghiaccio",
@@ -16278,86 +14368,6 @@
       "oilers"
     ],
     "comp": "NHL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "loonplage",
-      "racing"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "reiperts",
-      "sundhoffen"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "stadepontivy",
-      "stpierre"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "quevilly",
-      "stadesotteville"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "avenirfootlozere",
-      "montpellier"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "bressuire",
-      "pouliguen"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "clermontfoot",
-      "montluconfootball"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "puissalicon",
-      "riviera"
-    ],
-    "comp": "Coppa di Francia"
   },
   {
     "data": "2026-11-29",
@@ -16720,16 +14730,6 @@
     "comp": "Next Gen ATP Finals"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "pair": [
-      "estrela",
-      "vitoriadeguimaraes"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
     "data": "2026-12-13",
     "ora": "16:30",
     "sport": "Calcio",
@@ -16738,56 +14738,6 @@
       "nacional"
     ],
     "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "miamiheat",
-      "newyorkknicks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "detroitpistons",
-      "milwaukeebucks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "indianapacers",
-      "philadelphia76ers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "losangeleslakers",
-      "sanantoniospurs"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "laclippers",
-      "neworleanspelicans"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-11-29",
@@ -16858,36 +14808,6 @@
       "sacramentokings"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "atletico",
-      "elche"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:10",
-    "sport": "Tennis",
-    "pair": [
-      "guiomarmaristanyzuletadereales",
-      "varvaralepchenko"
-    ],
-    "comp": "IEB+ Argentina Open"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "Tennis",
-    "pair": [
-      "erjavec",
-      "riera"
-    ],
-    "comp": "IEB+ Argentina Open"
   },
   {
     "data": "2026-11-30",
@@ -17390,16 +15310,6 @@
     "comp": "Eredivisie"
   },
   {
-    "data": "2026-11-28",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "frankfurt",
-      "stuttgart"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
     "data": "2026-12-13",
     "ora": "19:00",
     "sport": "Football Americano",
@@ -17568,16 +15478,6 @@
       "fcsfootballchampionship"
     ],
     "comp": "College Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "nets",
-      "raptors"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-11-29",
@@ -17810,26 +15710,6 @@
     "comp": "Campionato Argentino"
   },
   {
-    "data": "2026-11-28",
-    "ora": "03:00",
-    "sport": "College Football",
-    "pair": [
-      "utahutes",
-      "westvirginiamountaineers"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "minnesotagoldengophers",
-      "wisconsinbadgers"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:30",
     "sport": "College Football",
@@ -17840,62 +15720,12 @@
     "comp": "NCAA Football"
   },
   {
-    "data": "2026-11-28",
-    "ora": "22:15",
-    "sport": "College Football",
-    "pair": [
-      "missouri",
-      "oklahoma"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "03:30",
     "sport": "College Football",
     "pair": [
       "baylor",
       "houston"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "kennesawstateowls",
-      "westernkentuckyhilltoppers"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "19:00",
-    "sport": "College Football",
-    "pair": [
-      "marshall",
-      "ulmonroe"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "georgiastatepanthers",
-      "louisianaragincajuns"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "22:15",
-    "sport": "College Football",
-    "pair": [
-      "michiganstatespartans",
-      "rutgersscarletknights"
     ],
     "comp": "NCAA Football"
   },
@@ -17938,16 +15768,6 @@
       "hullcity"
     ],
     "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "kvcwesterlo",
-      "raallalouviere"
-    ],
-    "comp": "Campionato Belga"
   },
   {
     "data": "2026-11-29",
@@ -18068,16 +15888,6 @@
       "morocco"
     ],
     "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "rives82",
-      "versailles78"
-    ],
-    "comp": "Coppa di Francia"
   },
   {
     "data": "2026-12-09",
@@ -18250,16 +16060,6 @@
     "comp": "NFL"
   },
   {
-    "data": "2026-11-28",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "michigan",
-      "ohiostate"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-11-29",
     "ora": "01:30",
     "sport": "College Football",
@@ -18360,16 +16160,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "bayonne",
-      "clubfrancis"
-    ],
-    "comp": "Coppa di Francia"
-  },
-  {
     "data": "2026-12-07",
     "ora": "17:30",
     "sport": "Pallamano",
@@ -18378,16 +16168,6 @@
       "svizzera"
     ],
     "comp": "Pallamano"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "dundeeunited",
-      "stjohnstone"
-    ],
-    "comp": "Scottish Premiership"
   },
   {
     "data": "2026-11-29",
@@ -18490,16 +16270,6 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-11-28",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "cambuur",
-      "spartarotterdam"
-    ],
-    "comp": "Eredivisie"
-  },
-  {
     "data": "2026-11-29",
     "ora": "21:00",
     "sport": "Calcio",
@@ -18548,16 +16318,6 @@
       "houstontexans"
     ],
     "comp": "NFL"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "fiu",
-      "samhouston"
-    ],
-    "comp": "NCAA Football"
   },
   {
     "data": "2026-12-05",
@@ -18668,26 +16428,6 @@
       "trento"
     ],
     "comp": "Champions League"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "21:30",
-    "sport": "College Football",
-    "pair": [
-      "duke",
-      "wakeforest"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-11-28",
-    "ora": "22:00",
-    "sport": "College Football",
-    "pair": [
-      "northtexasmeangreen",
-      "uabblazers"
-    ],
-    "comp": "NCAA Football"
   },
   {
     "data": "2026-12-10",
@@ -32568,5 +30308,565 @@
       "seattleseahawks"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "adelaideutd",
+      "newcastlejets"
+    ],
+    "comp": "A-League Men"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "psg",
+      "saintpierremilizac"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "garland",
+      "tan"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "avdeeva",
+      "shuai"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "alexandrova",
+      "falkowska"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "iatcenko",
+      "ristic"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "tbd",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "buffalobills",
+      "chicagobears"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Tennis",
+    "pair": [
+      "blanch",
+      "landaluce"
+    ],
+    "comp": "Next Gen ATP Finals"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:30",
+    "sport": "College Football",
+    "pair": [
+      "boisestatebroncos",
+      "texaslonghorns"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:30",
+    "sport": "College Football",
+    "pair": [
+      "miamiheat",
+      "texastech"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "charlottehornets",
+      "portlandtrailblazers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "atlantahawks",
+      "orlandomagic"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bulls",
+      "dallasmavericks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "03:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "denvernuggets",
+      "losangeleslakers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "tampabaylightning",
+      "torontomapleleafs"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "blues",
+      "capitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "losangeles"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "canadiens",
+      "wild"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "jets",
+      "stars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "canucks",
+      "sharks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "08:58",
+    "sport": "Pallavolo",
+    "pair": [
+      "championsleague2027",
+      "laformula"
+    ],
+    "comp": "Champions League Maschile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "08:58",
+    "sport": "Pallavolo",
+    "pair": [
+      "bologna",
+      "volleymercato2026"
+    ],
+    "comp": "Champions League Maschile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "associacaopallavolobauru",
+      "osascopallavoloclube"
+    ],
+    "comp": "Mondiale per Club Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "eczacibasi",
+      "vakifbankistanbul"
+    ],
+    "comp": "Mondiale per Club Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:00",
+    "sport": "Cricket",
+    "pair": [
+      "gambia",
+      "mali"
+    ],
+    "comp": "Mali tour of Gambia 2026/27"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladesh",
+      "southafrica"
+    ],
+    "comp": "Bangladesh tour of South Africa 2026/27"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "08:00",
+    "sport": "Cricket",
+    "pair": [
+      "kwazulunatalinland",
+      "mpumalanga"
+    ],
+    "comp": "CSA Provincial One-Day Challenge Division Two"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "easterns",
+      "limpopo"
+    ],
+    "comp": "CSA Provincial One-Day Challenge Division Two"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "northerncape",
+      "southwesterndistricts"
+    ],
+    "comp": "CSA Provincial One-Day Challenge Division Two"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "easternprovince",
+      "westernprovince"
+    ],
+    "comp": "CSA Women Pro20 Series 2026/27"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "07:00",
+    "sport": "Calcio",
+    "pair": [
+      "adelaideunited",
+      "newcastlejets"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "milano",
+      "reggioemilia"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "maximaroma",
+      "varese"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "13:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "day5",
+      "itapematodaytoday"
+    ],
+    "comp": "Beach Volley • Beach Pro Tour Elite"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "cbfbalduccihrmacerata",
+      "choruslifevolleybergamo"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "padova",
+      "verona"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "laicacioccolato",
+      "novara"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Tennis",
+    "pair": [
+      "darwinblanch",
+      "martinlandaluce"
+    ],
+    "comp": "Next Gen ATP Finals • Finale"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "ilbisontefirenze",
+      "milano"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "brescia",
+      "talmassons"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "consolini",
+      "vallefoglia"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "milano",
+      "piacenza"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "treviso",
+      "trieste"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "monza",
+      "trento"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "pair": [
+      "flamengolegends",
+      "selecaodomundo"
+    ],
+    "comp": "Calcio – AMISTOSOS"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "brisbane",
+      "hobart"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "nyiregyhazaspartacus",
+      "vasasbudapest"
+    ],
+    "comp": "Campionato Ungherese"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "debrecen",
+      "paksise"
+    ],
+    "comp": "Campionato Ungherese"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "ferencvaros",
+      "ujpest"
+    ],
+    "comp": "Campionato Ungherese"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "pair": [
+      "azam",
+      "farrabat"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "genk",
+      "sportingcharleroi"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "losangeleskings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "stlouisblues",
+      "washingtoncapitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotawild",
+      "montrealcanadiens"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dallasstars",
+      "winnipegjets"
+    ],
+    "comp": "NHL"
   }
 ]
