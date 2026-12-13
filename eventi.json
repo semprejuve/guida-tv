@@ -111,17 +111,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Philadelphia 76ers - Orlando Magic",
-    "paese": "Filippine",
-    "canale": "One Sports",
-    "link": "https://pilipinaslive.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "01:45",
     "sport": "College Football",
     "competizione": "College Football",
@@ -232,17 +221,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "03:30",
-    "sport": "UFC & MMA",
-    "competizione": "UFC & MMA",
-    "evento": "SFT - MMA",
-    "paese": "Brasile",
-    "canale": "Band",
-    "link": "https://www.band.uol.com.br/ao-vivo",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "04:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -331,17 +309,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "09:00",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Western Sydney Wanderers FC - Wellington Phoenix",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "09:55",
     "sport": "Atletica",
     "competizione": "Europei",
@@ -349,6 +316,39 @@
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "10:35",
+    "sport": "Tennis",
+    "competizione": "Open BLS de Limoges",
+    "evento": "Min Liu - Aneta Kucmova",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "10:57",
+    "sport": "Atletica",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Atletica, Europei cross: staffetta mista senior",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "10:57",
+    "sport": "Atletica",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Atletica, Europei cross: staffetta mista senior",
+    "paese": "Italia",
+    "canale": "RaiPlay Sport 1",
+    "link": "https://www.raiplay.it/dirette/raiplaysport1",
     "tipo": "free"
   },
   {
@@ -382,6 +382,61 @@
     "paese": "Grecia",
     "canale": "ERT 3",
     "link": "https://www.ertflix.gr/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "competizione": "Serie A",
+    "evento": "Varese - Maxima Roma",
+    "paese": "Italia",
+    "canale": "LBA TV",
+    "link": "https://www.lbatv.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "competizione": "Serie A",
+    "evento": "Milano - Reggio Emilia",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "competizione": "Serie A",
+    "evento": "Milano - Reggio Emilia",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Basket & NBA",
+    "competizione": "Serie A",
+    "evento": "Milano - Reggio Emilia",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:00",
+    "sport": "Tennis",
+    "competizione": "Open BLS de Limoges",
+    "evento": "Liv Boulard - Mina Hodzic",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free"
   },
   {
@@ -448,7 +503,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -621,6 +676,28 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lazio - Roma",
+    "paese": "Italia",
+    "canale": "DAZN 1 IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Roma",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lazio - Roma",
     "paese": "Rep. Ceca",
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/",
@@ -635,17 +712,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 1",
     "link": "https://www.digisport.ro/live/digisport-1",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lazio - Roma",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live",
     "tipo": "pay"
   },
   {
@@ -694,35 +760,57 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "13:00",
-    "sport": "Pallavolo",
-    "competizione": "Beach Volley • Beach Pro Tour Elite",
-    "evento": "DAY 5 - Itapema Today Today",
-    "paese": "Canada",
-    "canale": "CBC Sports (Stream)",
-    "link": "https://www.cbc.ca/sports/streaming-schedule",
+    "ora": "12:36",
+    "sport": "Atletica",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Atletica, Europei cross: senior femminile",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "12:36",
+    "sport": "Atletica",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Atletica, Europei cross: senior femminile",
+    "paese": "Italia",
+    "canale": "RaiPlay Sport 1",
+    "link": "https://www.raiplay.it/dirette/raiplaysport1",
     "tipo": "free"
   },
   {
     "data": "2026-12-13",
     "ora": "13:15",
-    "sport": "Calcio",
-    "competizione": "Campionato Ungherese",
-    "evento": "Zalaegerszeg - Kispest Honvéd",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
+    "sport": "Atletica",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Atletica, Europei cross: senior maschile",
+    "paese": "Italia",
+    "canale": "RaiPlay Sport 1",
+    "link": "https://www.raiplay.it/dirette/raiplaysport1",
     "tipo": "free"
   },
   {
     "data": "2026-12-13",
     "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
+    "sport": "Basket & NBA",
+    "competizione": "Basket League GBL (Grecia)",
+    "evento": "Galatasaray - Anadolu Efes",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "13:30",
+    "sport": "Tennis",
+    "competizione": "Open BLS de Limoges",
+    "evento": "Ekaterina Kazionova - Aneta Laboutkova",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free"
   },
   {
@@ -735,17 +823,6 @@
     "canale": "ERT 2",
     "link": "https://www.ertflix.gr/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "13:55",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Delta - Lusitanos",
-    "paese": "Portogallo",
-    "canale": "Sport TV 4",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -845,6 +922,17 @@
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Atlético Madrid - Valencia",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -987,6 +1075,28 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "competizione": "Serie A Élite",
+    "evento": "Valorugby Emilia - Petrarca Padova",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "competizione": "Serie A Élite",
+    "evento": "Valorugby Emilia - Petrarca Padova",
+    "paese": "Italia",
+    "canale": "RaiPlay",
+    "link": "https://www.raiplay.it/dirette",
     "tipo": "free"
   },
   {
@@ -1103,17 +1213,6 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Hajduk Split - Rijeka",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Brighton - Everton",
     "paese": "Bosnia",
@@ -1149,17 +1248,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Bournemouth",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Lorient - Lilla",
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
@@ -1258,6 +1346,17 @@
     "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Premier League",
+    "evento": "Arsenal - Bournemouth",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
     "evento": "Sunderland - Nottingham Forest",
     "paese": "Francia",
     "canale": "Canal+ Live 2",
@@ -1317,6 +1416,17 @@
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Anorthosi - AE Larisa Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -1422,6 +1532,17 @@
     "data": "2026-12-13",
     "ora": "15:00",
     "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
+    "paese": "Italia",
+    "canale": "DAZN 1 IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
     "competizione": "Serie BKT",
     "evento": "Virtus Entella - Arezzo",
     "paese": "Italia",
@@ -1446,6 +1567,17 @@
     "sport": "Calcio",
     "competizione": "Serie BKT",
     "evento": "Sudtirol - Verona",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Inter - Torino",
     "paese": "Italia",
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
@@ -1893,28 +2025,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "15:45",
-    "sport": "Calcio",
-    "competizione": "Campionato Ungherese",
-    "evento": "MTK Budapest - Debrecen",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Pallavolo",
-    "evento": "PAOK F&U - Olympiacos S.F.P",
-    "paese": "Grecia",
-    "canale": "ERT Sports 1",
-    "link": "https://www.ertflix.gr/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -1923,17 +2033,6 @@
     "canale": "SuperSport 2",
     "link": "https://www.digitalb.al/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo - Athletic Bilbao",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -2026,17 +2125,6 @@
   {
     "data": "2026-12-13",
     "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "LVF A1",
-    "evento": "Novara - Busto Arsizio",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
     "evento": "Fenerbahçe - Trabzonspor",
@@ -2070,6 +2158,28 @@
   {
     "data": "2026-12-13",
     "ora": "17:00",
+    "sport": "Cricket",
+    "competizione": "Bangladesh tour of South Africa 2026/27 • 3° Match",
+    "evento": "Sudafrica - Bangladesh",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Cricket",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Tennis",
+    "competizione": "Next Gen ATP Finals • Finale",
+    "evento": "Darwin Blanch - Martin Landaluce",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Tennis",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Viking - Hamarkameratene",
@@ -2099,6 +2209,17 @@
     "canale": "Sport TV 6",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco",
+    "evento": "Fenerbahçe - Trabzonspor",
+    "paese": "Romania",
+    "canale": "Prima Sport 5",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -2250,28 +2371,6 @@
     "competizione": "Bundesliga",
     "evento": "TSG Hoffenheim - Bayern Monaco",
     "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "TSG Hoffenheim - Bayern Monaco",
-    "paese": "Brasile YouTube",
-    "canale": "SportyNet (YouTube)",
-    "link": "https://www.youtube.com/@SportyNetBrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "TSG Hoffenheim - Bayern Monaco",
-    "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
@@ -2296,6 +2395,28 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Coventry City - Aston Villa",
+    "paese": "Francia",
+    "canale": "Canal+ Foot",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Coventry City - Aston Villa",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
   {
@@ -2445,6 +2566,17 @@
     "data": "2026-12-13",
     "ora": "17:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "TSG Hoffenheim - Bayern Monaco",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:30",
+    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Coventry City - Aston Villa",
     "paese": "Serbia",
@@ -2521,17 +2653,6 @@
   {
     "data": "2026-12-13",
     "ora": "18:00",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminili",
-    "evento": "Germania - Francia",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
@@ -2539,39 +2660,6 @@
     "canale": "Arena Premium 2 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Osijek - NK Varaždin",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Checo",
-    "evento": "Slavia Praga - Slovan Liberec",
-    "paese": "Brasile YouTube",
-    "canale": "Canal GOL Brasil (YouTube)",
-    "link": "https://www.youtube.com/@canalgolbrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Parma - Fiorentina",
-    "paese": "Brasile YouTube",
-    "canale": "ESPN Brasil (YouTube)",
-    "link": "https://www.youtube.com/@espnbrasil",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -2610,11 +2698,44 @@
     "data": "2026-12-13",
     "ora": "18:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Apollon Lemesou - Aris Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "competizione": "Liga Endesa",
+    "evento": "Manresa - Valenthia",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Parma - Fiorentina",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -2729,6 +2850,17 @@
   },
   {
     "data": "2026-12-13",
+    "ora": "18:05",
+    "sport": "Basket & NBA",
+    "competizione": "Serie A",
+    "evento": "Virtus Bologna - Udine",
+    "paese": "Italia",
+    "canale": "Cielo",
+    "link": "https://www.cielotv.it/streaming.html",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
@@ -2829,6 +2961,28 @@
   {
     "data": "2026-12-13",
     "ora": "18:30",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL RedZone",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Football",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:30",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL RedZone",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Mix",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
@@ -2858,6 +3012,17 @@
     "canale": "Digi Sport 2",
     "link": "https://www.digisport.ro/live/digisport-2",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Sociedad - Getafe",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -2951,7 +3116,7 @@
     "data": "2026-12-13",
     "ora": "19:00",
     "sport": "Football Americano",
-    "competizione": "NFL",
+    "competizione": "NFL • 14ª Giornata",
     "evento": "Detroit Lions - Tennessee Titans",
     "paese": "Germania",
     "canale": "Sky Sport 1 DE",
@@ -2986,10 +3151,10 @@
     "sport": "Football Americano",
     "competizione": "NFL",
     "evento": "Cincinnati Bengals - Kansas City Chiefs",
-    "paese": "Grecia",
-    "canale": "ERT Sports 1",
-    "link": "https://www.ertflix.gr/",
-    "tipo": "free"
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Action",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -3001,6 +3166,17 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL • 14ª Giornata",
+    "evento": "Detroit Lions - Tennessee Titans",
+    "paese": "Nuova Zelanda",
+    "canale": "TVNZ Duke",
+    "link": "https://www.tvnz.co.nz/livetv",
+    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -3118,6 +3294,17 @@
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Werder Brema - Bayer Leverkusen",
+    "paese": "Romania",
+    "canale": "Prima Sport 5",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Werder Brema - Bayer Leverkusen",
     "paese": "Serbia",
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
@@ -3193,33 +3380,11 @@
     "data": "2026-12-13",
     "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Calcio – AMISTOSOS",
-    "evento": "Flamengo Legends - Seleção do Mundo",
-    "paese": "Brasile",
-    "canale": "Band",
-    "link": "https://www.band.uol.com.br/ao-vivo",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Calcio",
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Crystal Palace - Manchester Utd",
     "paese": "Brasile",
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Calcio – AMISTOSOS",
-    "evento": "Flamengo Legends - Seleção do Mundo",
-    "paese": "Brasile YouTube",
-    "canale": "Esporte na Band (YouTube)",
-    "link": "https://www.youtube.com/@esportenaband",
     "tipo": "free"
   },
   {
@@ -3247,13 +3412,13 @@
   {
     "data": "2026-12-13",
     "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Crystal Palace - Manchester Utd",
+    "paese": "Francia",
+    "canale": "Canal+ Foot",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -3262,7 +3427,7 @@
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Crystal Palace - Manchester Utd",
     "paese": "Francia",
-    "canale": "Canal+ Foot",
+    "canale": "Canal+ Live 1",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay"
   },
@@ -3306,6 +3471,17 @@
     "competizione": "Premier League • 15ª Giornata",
     "evento": "Crystal Palace - Manchester Utd",
     "paese": "Inghilterra",
+    "canale": "Sky Sports Premier League",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Crystal Palace - Manchester Utd",
+    "paese": "Inghilterra",
     "canale": "TNT Sports 1",
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay"
@@ -3330,7 +3506,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -3515,17 +3691,6 @@
     "competizione": "Ligue 1",
     "evento": "Lione - Marsiglia",
     "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "Lione - Marsiglia",
-    "paese": "Brasile YouTube",
     "canale": "Xsports (YouTube)",
     "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
@@ -3679,6 +3844,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Napoli - Milan",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Napoli - Milan",
     "paese": "Russia",
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
@@ -3770,17 +3946,6 @@
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
   },
   {
@@ -3921,17 +4086,6 @@
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Porto - Estrela",
-    "paese": "Brasile YouTube",
-    "canale": "ESPN Brasil (YouTube)",
-    "link": "https://www.youtube.com/@espnbrasil",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Porto - Estrela",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -3978,6 +4132,17 @@
     "evento": "Porto - Estrela",
     "paese": "Grecia",
     "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Regular Season",
+    "evento": "Oklahoma City Thunder - Toronto Raptors",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
     "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
@@ -4086,20 +4251,31 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 14",
     "evento": "Seattle Seahawks - New York Giants",
-    "paese": "Brasile YouTube",
-    "canale": "GE TV (YouTube)",
-    "link": "https://www.youtube.com/@getv",
+    "paese": "Germania",
+    "canale": "Sky Sport 1 DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "22:25",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "San Francisco 49ers - Los Angeles Rams",
+    "paese": "Inghilterra",
+    "canale": "Channel 5",
+    "link": "https://www.channel5.com/",
     "tipo": "free"
   },
   {
     "data": "2026-12-13",
     "ora": "22:25",
     "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Seattle Seahawks - New York Giants",
-    "paese": "Germania",
-    "canale": "Sky Sport 1 DE",
-    "link": "https://www.skysport.de/",
+    "competizione": "NFL",
+    "evento": "San Francisco 49ers - Los Angeles Rams",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Action",
+    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -4111,6 +4287,28 @@
     "paese": "Portogallo",
     "canale": "DAZN 4 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Rangers - Columbus Blue Jackets",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Rangers - Columbus Blue Jackets",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -4163,6 +4361,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Toronto Maple Leafs - Anaheim Ducks",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Toronto Maple Leafs - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -4185,9 +4394,42 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 14",
     "evento": "Green Bay Packers - Buffalo Bills",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Green Bay Packers - Buffalo Bills",
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Green Bay Packers - Buffalo Bills",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Action",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Green Bay Packers - Buffalo Bills",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -4200,17 +4442,6 @@
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "14:05",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Tutti Convocati",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -4244,6 +4475,28 @@
     "canale": "M4 Sport",
     "link": "https://mediaklikk.hu/m4-sport/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "16:15",
+    "sport": "Basket & NBA",
+    "competizione": "Basket Champions League",
+    "evento": "Peristeri - Mourthia",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "17:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminili",
+    "evento": "Norvegia - Spagna",
+    "paese": "Croazia",
+    "canale": "Arena Sport 2 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -4288,6 +4541,17 @@
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco • 15ª Giornata",
+    "evento": "Gaziantep FK - Besiktas",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -4501,24 +4765,13 @@
   {
     "data": "2026-12-14",
     "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminili",
-    "evento": "Ungheria - Danimarca",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Buffalo Sabres",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 6",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -4563,17 +4816,6 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminili",
-    "evento": "Ungheria - Danimarca",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -4661,6 +4903,28 @@
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Italia",
+    "canale": "Sky Sport Calcio",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Juventus - Monza",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
     "tipo": "pay"
   },
   {
@@ -4854,6 +5118,17 @@
     "data": "2026-12-14",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Premier League • 15ª Giornata",
+    "evento": "Hull City - Tottenham",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Espanyol - Celta Vigo",
     "paese": "Francia",
@@ -5003,6 +5278,17 @@
     "canale": "Digi Sport 3",
     "link": "https://www.digisport.ro/live/digisport-3",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Espanyol - Celta Vigo",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -5271,6 +5557,17 @@
   {
     "data": "2026-12-15",
     "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA • Regular Season",
+    "evento": "Orlando Magic - Philadelphia 76ers",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Philadelphia Flyers - Florida Panthers",
@@ -5288,6 +5585,17 @@
     "paese": "Ungheria",
     "canale": "Sport 1 HU",
     "link": "https://www.sport1tv.hu/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Montreal Canadiens - Edmonton Oilers",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -5318,6 +5626,17 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 14",
     "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/",
@@ -5332,6 +5651,28 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Action",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -5384,6 +5725,17 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Colorado Avalanche - Utah Mammoth",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 1",
+    "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Colorado Avalanche - Utah Mammoth",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -5413,10 +5765,10 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "09:00",
+    "ora": "09:10",
     "sport": "Cricket",
     "competizione": "Big Bash League",
-    "evento": "Brisbane - Sydney Sixers",
+    "evento": "BBL Brisbane.H - Sydney.S",
     "paese": "Australia",
     "canale": "7mate",
     "link": "https://7plus.com.au/live-tv",
@@ -5424,25 +5776,25 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "09:30",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Adelaide United FC - Brisbane Roar FC",
+    "ora": "09:10",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "BBL Brisbane.H - Sydney.S",
     "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
+    "canale": "Sky Sports Cricket",
+    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
     "data": "2026-12-15",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
+    "ora": "09:10",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "BBL Brisbane.H - Sydney.S",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -5468,14 +5820,14 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "15:30",
+    "ora": "17:30",
     "sport": "Pallamano",
     "competizione": "Europei Femminili",
-    "evento": "Olanda - Polonia",
-    "paese": "Rep. Ceca",
-    "canale": "ČT sport",
-    "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
+    "evento": "Montenegro - Danimarca",
+    "paese": "Croazia",
+    "canale": "Arena Sport 2 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -5498,6 +5850,50 @@
     "canale": "M4 Sport",
     "link": "https://mediaklikk.hu/m4-sport/",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminili",
+    "evento": "Francia - Svezia",
+    "paese": "Croazia",
+    "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "competizione": "Eurocup",
+    "evento": "Balkan Botevgrad - Roma Basket",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "competizione": "Eurocup",
+    "evento": "Balkan Botevgrad - Roma Basket",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "competizione": "Basket Champions League",
+    "evento": "Salon Vilpas - AEK",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -5516,53 +5912,9 @@
     "sport": "Pallamano",
     "competizione": "Europei Femminili",
     "evento": "Ungheria - Norvegia",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Europei Femminili",
-    "evento": "Ungheria - Norvegia",
     "paese": "Ungheria",
     "canale": "M4 Sport",
     "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:25",
-    "sport": "Basket & NBA",
-    "competizione": "Eurocup",
-    "evento": "Manresa - Bahcesehir Istanbul",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Valencia - Dubai Basket",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
     "tipo": "free"
   },
   {
@@ -5575,6 +5927,39 @@
     "canale": "ZDF",
     "link": "https://www.zdf.de/live-tv",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Virtus Bologna - ASVEL Lyon-Villeurbanne",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Virtus Bologna - ASVEL Lyon-Villeurbanne",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurocup",
+    "evento": "Kids&Us Manresa - Bahcesehir College Istanbul",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -5739,7 +6124,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -5783,17 +6168,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 2",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Bologna - Palermo",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
     "tipo": "pay"
   },
   {
@@ -5904,17 +6278,6 @@
     "paese": "Ungheria",
     "canale": "Sport 2 HU",
     "link": "https://www.sport1tv.hu/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "23:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Champions Hockey League",
-    "evento": "Kölner Haie - Frölunda",
-    "paese": "Rep. Ceca",
-    "canale": "Sport 1 CZ",
-    "link": "https://www.sport1tv.cz/",
     "tipo": "pay"
   },
   {
@@ -6063,6 +6426,17 @@
   {
     "data": "2026-12-16",
     "ora": "02:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Cleveland Cavaliers - San Antonio Spurs",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "02:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Minnesota Wild - Toronto Maple Leafs",
@@ -6139,28 +6513,6 @@
   },
   {
     "data": "2026-12-16",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "FIFA Intercontinental Cup",
-    "evento": "PSG - TBD",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
     "ora": "18:45",
     "sport": "Calcio",
     "competizione": "Coppa d'Olanda",
@@ -6206,13 +6558,13 @@
   {
     "data": "2026-12-16",
     "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
+    "sport": "Basket & NBA",
+    "competizione": "Basket Champions League",
+    "evento": "Vonni - badalona",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-16",
@@ -6256,7 +6608,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-16",
@@ -6410,7 +6762,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-16",
@@ -6652,28 +7004,6 @@
     "paese": "Australia",
     "canale": "7mate",
     "link": "https://7plus.com.au/live-tv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
   },
   {
@@ -7048,7 +7378,7 @@
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
-    "tipo": "free"
+    "tipo": "pay"
   },
   {
     "data": "2026-12-17",
@@ -7503,72 +7833,6 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Sydney - Perth Glory FC",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Sydney - Perth Glory FC",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Sydney - Perth Glory FC",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 9",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Sydney - Perth Glory FC",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Sydney - Perth Glory FC",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
     "ora": "17:00",
     "sport": "College Football",
     "competizione": "NCAA Football",
@@ -7768,17 +8032,6 @@
   {
     "data": "2026-12-18",
     "ora": "19:00",
-    "sport": "Programmi & Magazine",
-    "competizione": "Serie A Enilive",
-    "evento": "Fantacalcio Night",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Ottawa Senators - Chicago Blackhawks",
@@ -7801,34 +8054,12 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:00",
     "sport": "Basket & NBA",
     "competizione": "Eurolega",
     "evento": "Bayern Monaco - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Bayern Monaco - Werder Brema",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
     "tipo": "free"
   },
   {
@@ -8262,72 +8493,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "05:00",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Wellington Phoenix - Auckland",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "07:00",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Brisbane Roar FC - Western Sydney Wanderers FC",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Melbourne City FC - Melbourne Victory",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Melbourne City FC - Melbourne Victory",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Melbourne City FC - Melbourne Victory",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:40",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Melbourne City FC - Melbourne Victory",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
@@ -8347,17 +8512,6 @@
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -8413,17 +8567,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Campionato Ungherese",
-    "evento": "Nyíregyháza Spartacus FC - Vasas Budapest",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -8754,17 +8897,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Ungherese",
-    "evento": "Debrecen - Paksi SE",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -9109,28 +9241,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Campionato Ungherese",
-    "evento": "Újpest - Ferencváros",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "International Swimming League All - Star Match Sat Dec 19",
-    "paese": "Canada",
-    "canale": "CBC Sports (Stream)",
-    "link": "https://www.cbc.ca/sports/streaming-schedule",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-19",
     "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -9161,17 +9271,6 @@
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "PDC World Darts Championship",
-    "evento": "PDC World Darts Championship (Londra)",
-    "paese": "DAZN Free Italia",
-    "canale": "DAZN App Gratis (IT)",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -9307,6 +9406,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "22:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "South Dakota State Jackrabbits - South Dakota Coyotes",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "23:00",
     "sport": "Football Americano",
     "competizione": "NFL",
@@ -9373,6 +9483,17 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "02:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football",
+    "evento": "Montana State Bobcats - Stephen F. Austin Lumberjacks",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
     "ora": "03:00",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -9380,17 +9501,6 @@
     "paese": "USA",
     "canale": "NBA TV",
     "link": "https://www.nba.com/watch/nbatv",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "07:00",
-    "sport": "Calcio",
-    "competizione": "A-League Men",
-    "evento": "Adelaide United FC - Newcastle Jets",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
     "tipo": "pay"
   }
 ]
