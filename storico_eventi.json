@@ -32008,5 +32008,35 @@
       "bayern"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "chicagobulls",
+      "ottawa"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "23:00",
+    "sport": "Football Americano",
+    "pair": [
+      "philadelphia76ers",
+      "seattle"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "bears",
+      "bills"
+    ],
+    "comp": "NFL"
   }
 ]

@@ -2575,17 +2575,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "16:10",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Bordeaux Bègles - Stormers",
-    "paese": "Portogallo",
-    "canale": "Sport TV 4",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "16:15",
     "sport": "Calcio",
     "competizione": "Calcio Sport",
@@ -2869,17 +2858,6 @@
     "canale": "TV 2 Direkte",
     "link": "https://play.tv2.no/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals • Finale",
-    "evento": "Darwin Blanch - Martin Landaluce",
-    "paese": "Portogallo",
-    "canale": "Sport TV 5",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -5000,17 +4978,6 @@
     "competizione": "LaLiga",
     "evento": "Real Madrid - Osasuna",
     "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -5128,17 +5095,6 @@
   {
     "data": "2026-12-13",
     "ora": "21:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Oklahoma City Thunder - Toronto Raptors",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Porto - Estrela",
@@ -5193,28 +5149,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Seattle Seahawks - New York Giants",
-    "paese": "Portogallo",
-    "canale": "DAZN 4 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "23:14",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Benfica - Estoril",
-    "paese": "Portogallo",
-    "canale": "CMTV",
-    "link": "https://www.cmjornal.pt/cmtv",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "23:15",
     "sport": "Vela",
     "competizione": "Vela",
@@ -5245,17 +5179,6 @@
     "canale": "TV6 LV",
     "link": "https://play.tv3.lv/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Chicago Bulls - Houston Rockets",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -5299,17 +5222,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Green Bay Packers - Buffalo Bills",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -6414,17 +6326,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "01:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Boston Celtics - Washington Wizards",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL • Week 14",
@@ -6675,17 +6576,6 @@
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurocup • 10ª Giornata",
-    "evento": "Kids&Us Manresa - Bahcesehir College Istanbul",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -7698,6 +7588,28 @@
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Boston Celtics - Washington Wizards",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Boston Celtics - Washington Wizards",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-17",
@@ -9264,9 +9176,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Week 1",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -9275,9 +9187,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
