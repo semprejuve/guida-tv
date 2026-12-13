@@ -289,8 +289,8 @@
     "data": "2026-12-13",
     "ora": "03:00",
     "sport": "UFC & MMA",
-    "competizione": "UFC",
-    "evento": "Charles Oliveira - Diego Lopes",
+    "competizione": "UFC • T-Mobile Arena • Las Vegas, NV, USA",
+    "evento": "UFC 335: Oliveira vs. Lopes: Charles Oliveira - Diego Lopes (T-Mobile Arena • Las Vegas, NV, USA)",
     "paese": "Inghilterra",
     "canale": "TNT Sports 1",
     "link": "https://www.tntsports.co.uk/",
@@ -300,8 +300,8 @@
     "data": "2026-12-13",
     "ora": "03:00",
     "sport": "UFC & MMA",
-    "competizione": "UFC • T-Mobile Arena • Las Vegas, NV, USA",
-    "evento": "UFC 335: Oliveira vs. Lopes: Charles Oliveira - Diego Lopes (T-Mobile Arena • Las Vegas, NV, USA)",
+    "competizione": "UFC",
+    "evento": "Charles Oliveira - Diego Lopes",
     "paese": "Inghilterra",
     "canale": "TNT Sports 1",
     "link": "https://www.tntsports.co.uk/",
@@ -564,8 +564,8 @@
     "data": "2026-12-13",
     "ora": "09:55",
     "sport": "Atletica",
-    "competizione": "Europei",
-    "evento": "Atletica - Europei di Cross",
+    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
+    "evento": "Europei di Corsa Campestre - Belgrado (Serbia)",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -575,8 +575,8 @@
     "data": "2026-12-13",
     "ora": "09:55",
     "sport": "Atletica",
-    "competizione": "Europei di Cross 2026 • Belgrado (Serbia)",
-    "evento": "Europei di Corsa Campestre - Belgrado (Serbia)",
+    "competizione": "Europei",
+    "evento": "Atletica - Europei di Cross",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -1361,28 +1361,6 @@
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid - Valencia",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Atlético Madrid - Valencia",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
   {
@@ -2491,17 +2469,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Magonza - Friburgo",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Magonza - Friburgo",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -2520,17 +2487,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Granada CF - Girona FC",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "16:02",
     "sport": "Rugby",
     "competizione": "Rugby",
@@ -2538,17 +2494,6 @@
     "paese": "Francia",
     "canale": "Canal+ Sport",
     "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "16:05",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Bordeaux Bègles - Stormers",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
     "tipo": "pay"
   },
   {
@@ -2572,6 +2517,17 @@
     "canale": "SportyNet (YouTube)",
     "link": "https://www.youtube.com/@SportyNetBrasil",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo - Athletic Bilbao",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -2719,28 +2675,6 @@
   {
     "data": "2026-12-13",
     "ora": "17:00",
-    "sport": "Cricket",
-    "competizione": "Bangladesh tour of South Africa 2026/27 • 3° Match",
-    "evento": "Sudafrica - Bangladesh",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Tennis",
-    "competizione": "Next Gen ATP Finals",
-    "evento": "Darwin Blanch - Martin Landaluce",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Mondiali Under 17",
     "evento": "Spagna U17 - Italia U17",
@@ -2769,17 +2703,6 @@
     "paese": "Malta",
     "canale": "TVMsport+",
     "link": "https://tvmi.mt/live/2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Viking - Hamarkameratene",
-    "paese": "Norvegia",
-    "canale": "TV 2 Direkte",
-    "link": "https://play.tv2.no/",
     "tipo": "free"
   },
   {
@@ -2868,17 +2791,6 @@
     "paese": "USA",
     "canale": "FS1",
     "link": "https://www.foxsports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:05",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 2",
-    "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
   {
@@ -3236,28 +3148,6 @@
   {
     "data": "2026-12-13",
     "ora": "17:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "TSG Hoffenheim - Bayern Monaco",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 5",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "TSG Hoffenheim - Bayern Monaco",
@@ -3281,8 +3171,8 @@
     "data": "2026-12-13",
     "ora": "17:30",
     "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Ultimate Tennis Showdown",
+    "competizione": "Tennis • Finale",
+    "evento": "Ultimate Tennis Showdown: Final",
     "paese": "USA",
     "canale": "Tennis Channel 2",
     "link": "https://www.tennischannel.com/",
@@ -3490,17 +3380,6 @@
     "data": "2026-12-13",
     "ora": "18:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Mallorca - Burgos",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Parma - Fiorentina",
     "paese": "Turchia",
@@ -3540,17 +3419,6 @@
     "canale": "Cielo",
     "link": "https://www.cielotv.it/streaming.html",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:20",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Racing 92 - Gloucester",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-13",
@@ -3654,28 +3522,6 @@
   {
     "data": "2026-12-13",
     "ora": "18:30",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:30",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
@@ -3756,28 +3602,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Sociedad - Getafe",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Sociedad - Getafe",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Sociedad - Getafe",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -3793,17 +3617,6 @@
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:40",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Real Unión - Pontevedra",
-    "paese": "Spagna",
-    "canale": "TVG",
-    "link": "https://www.agalega.gal/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -3863,28 +3676,6 @@
   {
     "data": "2026-12-13",
     "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Cincinnati Bengals - Kansas City Chiefs",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Tennis",
-    "competizione": "ATP Finals",
-    "evento": "ATP Final: Torino",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Carolina Hurricanes - Boston Bruins",
@@ -3892,17 +3683,6 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:00",
-    "sport": "Rugby",
-    "competizione": "NFL • 14ª Giornata",
-    "evento": "NFL: Tennessee Titans - Detroit Lions",
-    "paese": "Nuova Zelanda",
-    "canale": "TVNZ Duke",
-    "link": "https://www.tvnz.co.nz/livetv",
-    "tipo": "free"
   },
   {
     "data": "2026-12-13",
@@ -3918,20 +3698,20 @@
   {
     "data": "2026-12-13",
     "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Cincinnati Bengals - Kansas City Chiefs",
-    "paese": "Spagna",
-    "canale": "DAZN 3 ES",
-    "link": "https://www.dazn.com/es-ES/home",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "Boston Bruins - Carolina Hurricanes",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
   },
   {
     "data": "2026-12-13",
     "ora": "19:00",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "Boston Bruins - Carolina Hurricanes",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Carolina Hurricanes - Boston Bruins",
     "paese": "USA",
     "canale": "NHL Network",
     "link": "https://www.nhl.com/info/nhl-network",
@@ -4034,17 +3814,6 @@
     "paese": "Serbia",
     "canale": "Arena Premium 4 RS",
     "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "19:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
     "tipo": "pay"
   },
   {
@@ -4199,28 +3968,6 @@
     "paese": "Grecia",
     "canale": "Magenta Sport 9",
     "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Crystal Palace - Manchester Utd",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Premier League",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "20:00",
-    "sport": "Tennis",
-    "competizione": "WTA Finals",
-    "evento": "WTA Final: Indian Wells",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -4845,28 +4592,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Real Madrid - Osasuna",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Real Madrid - Osasuna",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -5039,50 +4764,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "San Francisco 49ers - Los Angeles Rams",
-    "paese": "Inghilterra",
-    "canale": "Channel 5",
-    "link": "https://www.channel5.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "San Francisco 49ers - Los Angeles Rams",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "23:05",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "23:15",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Olimpia Milano - Reggio Emilia",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "23:15",
     "sport": "Vela",
     "competizione": "Vela",
@@ -5091,28 +4772,6 @@
     "canale": "TVMsport+",
     "link": "https://tvmi.mt/live/2",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "00:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Rangers - Columbus Blue Jackets",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "00:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New York Rangers - Columbus Blue Jackets",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -5135,28 +4794,6 @@
     "canale": "TV6 LV",
     "link": "https://play.tv3.lv/",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "00:35",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Toronto Maple Leafs - Anaheim Ducks",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -5215,72 +4852,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Green Bay Packers - Buffalo Bills",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Green Bay Packers - Buffalo Bills",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Green Bay Packers - Buffalo Bills",
-    "paese": "Spagna",
-    "canale": "Cuatro",
-    "link": "https://www.cuatro.com/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Green Bay Packers - Buffalo Bills",
-    "paese": "Spagna",
-    "canale": "DAZN 2 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "04:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Murray's Moments",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "04:15",
-    "sport": "Baseball",
-    "competizione": "Baseball",
-    "evento": "MLB 25 take a look - the greatest postseason Home Runs",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "05:00",
     "sport": "Basket & NBA",
     "competizione": "Basket Champions League",
@@ -5303,17 +4874,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "07:00",
-    "sport": "Tennis",
-    "competizione": "US Open",
-    "evento": "ATP/WTA Tour Classic Matches",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "08:20",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -5322,39 +4882,6 @@
     "canale": "TRT Spor Yıldız",
     "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "08:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "09:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Umag",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "10:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Bogota",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-14",
@@ -5391,39 +4918,6 @@
   },
   {
     "data": "2026-12-14",
-    "ora": "12:00",
-    "sport": "Tennis",
-    "competizione": "US Open",
-    "evento": "US Open - Best",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "13:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Indian Wells",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Miami",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
     "ora": "14:50",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -5442,39 +4936,6 @@
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "15:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Doha",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "15:30",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "16:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Dubai",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -5986,17 +5447,6 @@
   {
     "data": "2026-12-14",
     "ora": "20:45",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Juventus - Monza",
@@ -6195,17 +5645,6 @@
   {
     "data": "2026-12-14",
     "ora": "21:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Indian Wells",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Tottenham",
@@ -6363,17 +5802,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Espanyol - Celta Vigo",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Espanyol - Celta Vigo",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -6501,28 +5929,6 @@
     "tipo": "pay"
   },
   {
-    "data": "2026-12-14",
-    "ora": "22:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Miami",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "00:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Doha",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
     "data": "2026-12-15",
     "ora": "01:00",
     "sport": "Basket & NBA",
@@ -6542,17 +5948,6 @@
     "paese": "Germania",
     "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Orlando Magic - Philadelphia 76ers",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -6605,17 +6000,6 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Montreal Canadiens - Edmonton Oilers",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Montreal Canadiens - Edmonton Oilers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -6660,39 +6044,6 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 14",
     "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
-    "paese": "Spagna",
-    "canale": "DAZN 2 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 14",
-    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
@@ -6722,13 +6073,13 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "03:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Colorado Avalanche - Utah Mammoth",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 14",
+    "evento": "Jacksonville Jaguars - Pittsburgh Steelers",
+    "paese": "USA",
+    "canale": "NFL Network",
+    "link": "https://www.nfl.com/network/",
     "tipo": "pay"
   },
   {
@@ -6766,28 +6117,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "04:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Espanyol - Siviglia",
-    "paese": "Spagna",
-    "canale": "Esport3",
-    "link": "https://www.ccma.cat/3cat/directes/esport3/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "05:00",
-    "sport": "Tennis",
-    "competizione": "US Open",
-    "evento": "ATP/WTA Tour Classic Matches",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "05:30",
     "sport": "Calcio",
     "competizione": "NFL",
@@ -6795,17 +6124,6 @@
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
     "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "07:00",
-    "sport": "Tennis",
-    "competizione": "ATP Finals",
-    "evento": "ATP/WTA Tour Classic Matches",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -6821,39 +6139,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "09:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Hong Kong",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Brisbane.H - Sydney.S",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Brisbane.H - Sydney.S",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "09:10",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -6862,39 +6147,6 @@
     "canale": "RTS 1",
     "link": "https://www.rts.ch/play/tv",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "10:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Charleston",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "13:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Monte - Carlo Masters",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Madrid",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-15",
@@ -6916,28 +6168,6 @@
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "16:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Miami",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "17:00",
-    "sport": "Tennis",
-    "competizione": "ATP Finals",
-    "evento": "ATP/WTA Tour Classic Matches",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -7021,7 +6251,7 @@
     "data": "2026-12-15",
     "ora": "20:30",
     "sport": "Basket & NBA",
-    "competizione": "Serie A",
+    "competizione": "Eurolega • 17ª Giornata",
     "evento": "Virtus Bologna - ASVEL Lyon-Villeurbanne",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
@@ -7032,7 +6262,7 @@
     "data": "2026-12-15",
     "ora": "20:30",
     "sport": "Basket & NBA",
-    "competizione": "Serie A",
+    "competizione": "Eurolega • 17ª Giornata",
     "evento": "Virtus Bologna - ASVEL Lyon-Villeurbanne",
     "paese": "Italia",
     "canale": "Sky Sport Uno",
@@ -7327,39 +6557,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "21:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Paris - Olympiacos",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "21:45",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Finales Next Gen ATP",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "22:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "ATP Final: Madrid",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "22:21",
     "sport": "Rugby",
     "competizione": "Rugby",
@@ -7422,17 +6619,6 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "00:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "WTA Final: Miami",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
     "tipo": "pay"
   },
   {
@@ -9605,9 +8791,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Week 1",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -9616,9 +8802,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",

@@ -31788,5 +31788,65 @@
       "hornchurch"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "pair": [
+      "adodenhaag",
+      "necnijmegen"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "tampabay",
+      "torontoraptors"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bluejackets",
+      "sacramentokings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "montreal"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "belgiumu17",
+      "italiau17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "anderlecht",
+      "standardliege"
+    ],
+    "comp": "Campionato Belga"
   }
 ]
