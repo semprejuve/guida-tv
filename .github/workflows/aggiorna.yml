@@ -33,10 +33,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Scarica i file del sito
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Prepara Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -54,13 +54,13 @@ jobs:
 
       - name: Salva file aggiornati
         run: |
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json manual_events.json; do
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json; do
             if [ -f "$f" ]; then cp "$f" "/tmp/new_$f"; fi
           done
           git fetch origin main
           git checkout -f -B main origin/main
           git rm -f --ignore-unmatch talenti_calcio.json cache_giocatori.json || true
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json manual_events.json; do
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json; do
             if [ -f "/tmp/new_$f" ]; then mv "/tmp/new_$f" "$f"; git add "$f"; fi
           done
           git config user.name "Robottino Guida TV"
@@ -81,7 +81,7 @@ jobs:
           done
 
       - name: Carica artifact GitHub Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: '_site'
 
