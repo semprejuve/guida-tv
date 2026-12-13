@@ -427,5 +427,71 @@
         "wr": false
       }
     ]
+  },
+  "ibu_BT2627SWRLCP03SMMS": {
+    "id": "ibu_BT2627SWRLCP03SMMS",
+    "data": "2026-12-13",
+    "disciplina": "Biathlon",
+    "competizione": "Coppa del Mondo",
+    "gara": "Men's 15km Mass Start",
+    "luogo": "Le Grand Bornand",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "ULDAL Martin",
+        "naz": "NOR",
+        "tempo": "34:46.1",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "BOTN Johan-Olav Smoerdal",
+        "naz": "NOR",
+        "tempo": "+2.5",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "CLAUDE Emilien",
+        "naz": "FRA",
+        "tempo": "+12.5",
+        "wr": false
+      }
+    ]
+  },
+  "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal": {
+    "id": "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal",
+    "data": "2026-12-13",
+    "disciplina": "Biathlon",
+    "competizione": "Coppa del Mondo",
+    "gara": "15 km MSS",
+    "luogo": "Le Grand-Bornand (3)",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Martin Uldal",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Johan-Olav Smørdal Botn",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Émilien Claude",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ]
   }
 }

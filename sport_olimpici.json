@@ -1,7 +1,7 @@
 {
-  "aggiornato": "13/12/2026 14:40",
+  "aggiornato": "13/12/2026 15:37",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 13,
+  "totale_gare_stagione": 15,
   "gare": [
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
@@ -164,6 +164,72 @@
           "atleta": "BASERGA Amy",
           "naz": "SUI",
           "tempo": "+18.8",
+          "wr": false
+        }
+      ]
+    },
+    {
+      "id": "ibu_BT2627SWRLCP03SMMS",
+      "data": "2026-12-13",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "Men's 15km Mass Start",
+      "luogo": "Le Grand Bornand",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "ULDAL Martin",
+          "naz": "NOR",
+          "tempo": "34:46.1",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "BOTN Johan-Olav Smoerdal",
+          "naz": "NOR",
+          "tempo": "+2.5",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "CLAUDE Emilien",
+          "naz": "FRA",
+          "tempo": "+12.5",
+          "wr": false
+        }
+      ]
+    },
+    {
+      "id": "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal",
+      "data": "2026-12-13",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "15 km MSS",
+      "luogo": "Le Grand-Bornand (3)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Martin Uldal",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Johan-Olav Smørdal Botn",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Émilien Claude",
+          "naz": "",
+          "tempo": "",
           "wr": false
         }
       ]
@@ -535,8 +601,28 @@
       "wr": 0
     },
     {
+      "atleta": "Martin Uldal",
+      "naz": "",
+      "disciplina": "Biathlon",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Sturla Holm Lægreid",
       "naz": "",
+      "disciplina": "Biathlon",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "ULDAL Martin",
+      "naz": "NOR",
       "disciplina": "Biathlon",
       "vittorie": 1,
       "argenti": 0,
@@ -585,6 +671,16 @@
       "wr": 0
     },
     {
+      "atleta": "BOTN Johan-Olav Smoerdal",
+      "naz": "NOR",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Elvira Öberg",
       "naz": "",
       "disciplina": "Biathlon",
@@ -597,6 +693,16 @@
     {
       "atleta": "GIACOMEL Tommaso",
       "naz": "ITA",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Johan-Olav Smørdal Botn",
+      "naz": "",
       "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 1,
@@ -677,6 +783,16 @@
     {
       "atleta": "BASERGA Amy",
       "naz": "SUI",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "CLAUDE Emilien",
+      "naz": "FRA",
       "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 0,
@@ -788,6 +904,16 @@
       "atleta": "Victor Muffat-Jeandet",
       "naz": "",
       "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Émilien Claude",
+      "naz": "",
+      "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
