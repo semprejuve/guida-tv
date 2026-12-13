@@ -41,7 +41,7 @@ jobs:
           python-version: '3.11'
 
       - name: Installa librerie
-        run: pip install requests beautifulsoup4 curl_cffi
+        run: pip install requests beautifulsoup4 curl_cffi biathlonresults
 
       - name: Esegui il robottino Guida TV
         run: python -u aggiorna.py
