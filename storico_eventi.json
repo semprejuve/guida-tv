@@ -31848,5 +31848,75 @@
       "standardliege"
     ],
     "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "buffalo",
+      "chicagobulls"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:00",
+    "sport": "College Football",
+    "pair": [
+      "montanast",
+      "sfaustin"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "stlouisblues",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "dallasmavericks",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "sanjosesharks",
+      "vancouvercanucks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-03",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "brasileu17",
+      "moroccou17"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "23:14",
+    "sport": "Calcio",
+    "pair": [
+      "benfica",
+      "estoril"
+    ],
+    "comp": "Calcio • Finale"
   }
 ]

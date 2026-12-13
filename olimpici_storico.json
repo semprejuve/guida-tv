@@ -394,5 +394,38 @@
         "wr": false
       }
     ]
+  },
+  "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen": {
+    "id": "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen",
+    "data": "2026-12-13",
+    "disciplina": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "gara": "Sci Alpino",
+    "luogo": "Val d'Isere (La face de Bellevarde 71%)",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Lucas Pinheiro Braathen",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Antoine Azzolin",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Victor Muffat-Jeandet",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ]
   }
 }
