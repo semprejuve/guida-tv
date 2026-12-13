@@ -544,7 +544,8 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
         except Exception:
             pass
     try:
-        rg = http_get(f"https://news.google.com/rss/search?q={quote_plus('\"Telemundo Deportes Ahora\" when:5d')}&hl=en-US&gl=US&ceid=US:en", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
+        q_tm = quote_plus('"Telemundo Deportes Ahora" when:5d')
+        rg = http_get(f"https://news.google.com/rss/search?q={q_tm}&hl=en-US&gl=US&ceid=US:en", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
         if rg.status_code == 200 and "<item>" in rg.text:
             for it in ET.fromstring(rg.content).findall("./channel/item")[:10]:
                 texts.append(f"{html_lib.unescape(it.findtext('title') or '')} {html_lib.unescape(it.findtext('description') or '')}")
