@@ -1,4 +1,4 @@
-import concurrent.futures
+import concurrent.future
 import html as html_lib
 import json
 import re
