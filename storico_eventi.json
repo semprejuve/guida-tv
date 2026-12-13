@@ -30871,13 +30871,33 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "02:20",
-    "sport": "Football Americano",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
     "pair": [
-      "bears",
-      "bills"
+      "chicagobulls",
+      "dallasmavericks"
     ],
-    "comp": "NFL"
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "11:30",
+    "sport": "Calcio",
+    "pair": [
+      "corum",
+      "genclerbirligi"
+    ],
+    "comp": "Campionato Turco"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "sanjose",
+      "vancouver"
+    ],
+    "comp": "NHL"
   },
   {
     "data": "2026-12-14",
@@ -30914,8 +30934,38 @@
     "ora": "06:00",
     "sport": "Tennis",
     "pair": [
+      "teichmann",
+      "tubello"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
       "feistel",
       "minnen"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "pigato",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "gorgodze",
+      "stefano"
     ],
     "comp": "Open BLS de Limoges"
   },
@@ -30930,144 +30980,24 @@
     "comp": "Open BLS de Limoges"
   },
   {
-    "data": "2026-12-20",
-    "ora": "11:30",
-    "sport": "Calcio",
+    "data": "2026-12-14",
+    "ora": "06:00",
+    "sport": "Tennis",
     "pair": [
-      "corum",
-      "genclerbirligi"
+      "jacquemot",
+      "tormo"
     ],
-    "comp": "Campionato Turco"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "calgary",
-      "florida"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "mammoth",
-      "oilers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "lightning",
-      "mapleleafs"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "minnesotatimberwolves",
-      "montreal"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-12",
-    "ora": "18:00",
-    "sport": "College Football",
-    "pair": [
-      "prairieviewampanthers",
-      "southcarolinastatebulldogs"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "22:00",
-    "sport": "College Football",
-    "pair": [
-      "sdakotast",
-      "southdakota"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "miamihurricanes",
-      "texastechredraiders"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "02:00",
-    "sport": "College Football",
-    "pair": [
-      "montanast",
-      "sfaustin"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "racinggenk",
-      "royalcharleroi"
-    ],
-    "comp": "Campionato Belga"
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-13",
-    "ora": "11:30",
+    "ora": "11:38",
     "sport": "Calcio",
     "pair": [
       "alaves",
       "realmadrid"
     ],
     "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "burgos",
-      "mallorca"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "18:40",
-    "sport": "Calcio",
-    "pair": [
-      "pontevedra",
-      "realunion"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "pair": [
-      "bblbrisbaneh",
-      "sydneys"
-    ],
-    "comp": "Big Bash League"
   },
   {
     "data": "2026-12-15",
@@ -31078,15 +31008,5 @@
       "manresa"
     ],
     "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "22:00",
-    "sport": "College Football",
-    "pair": [
-      "southdakotacoyotes",
-      "southdakotastatejackrabbits"
-    ],
-    "comp": "NCAA Football"
   }
 ]
