@@ -10,6 +10,9 @@ from urllib.parse import quote_plus, urljoin
 from bs4 import BeautifulSoup
 from dati_tv import *
 
+def _norm_apos(text):
+    return (text or "").replace("’", "'").replace("‘", "'").replace("´", "'").replace("\u0307", "")
+
 WIKI_HEADERS = {
     "User-Agent": "GuidaTVSportivaBot/1.0 (https://github.com/semprejuve/guida-tv)",
     "Accept-Language": "en-US,en;q=0.9",
