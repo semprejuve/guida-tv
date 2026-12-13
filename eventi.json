@@ -3675,17 +3675,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Germania - Francia",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "18:05",
     "sport": "Basket & NBA",
     "competizione": "Serie A",
@@ -4445,17 +4434,6 @@
   },
   {
     "data": "2026-12-13",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Olanda - Svezia",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-13",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -4978,6 +4956,17 @@
     "competizione": "LaLiga",
     "evento": "Real Madrid - Osasuna",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Real Madrid - Osasuna",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -5288,28 +5277,6 @@
     "paese": "Rep. Ceca",
     "canale": "ČT sport",
     "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "15:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Montenegro - Romania",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Norvegia - Spagna",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
     "tipo": "free"
   },
   {
@@ -5652,17 +5619,6 @@
     "canale": "NHL Network",
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-14",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Ungheria - Danimarca",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-14",
@@ -6469,17 +6425,6 @@
   },
   {
     "data": "2026-12-15",
-    "ora": "14:50",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Romania - Spagna",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
     "ora": "15:20",
     "sport": "Pallamano",
     "competizione": "Pallamano",
@@ -6487,17 +6432,6 @@
     "paese": "Rep. Ceca",
     "canale": "ČT sport",
     "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Montenegro - Danimarca",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
     "tipo": "free"
   },
   {
@@ -6531,17 +6465,6 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Ungheria - Norvegia",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
     "tipo": "free"
   },
   {
@@ -6618,6 +6541,17 @@
     "evento": "Manchester City - Bradford City",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Lega Inglese",
+    "evento": "Manchester City - Bradford City",
+    "paese": "Croazia",
+    "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -8663,29 +8597,7 @@
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
     "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Lazio",
-    "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Lazio",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -8709,17 +8621,6 @@
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Frosinone - Lazio",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -8924,21 +8825,10 @@
     "data": "2026-12-18",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "AFC Fylde - Southend United",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:45",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Inter",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -9176,9 +9066,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -9187,9 +9077,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Week 1",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -9265,21 +9155,10 @@
     "data": "2026-12-19",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Boston United - Yeovil Town",
+    "competizione": "Premier League",
+    "evento": "Brentford - Newcastle",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Hornchurch - Harrogate Town",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
