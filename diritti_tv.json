@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14 21:45",
+  "aggiornato": "2026-12-14 21:54",
   "totale": 60,
   "notizie": [
     {
@@ -246,20 +246,6 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "RTL lascia il poker sui diritti di Formula 1: proroga via Sky & RTL fino al 2027 - tutto in maniera progressiva",
-      "titolo_orig": "RTL steigt aus dem Formel-1-Rechtepoker aus: Verlängerung über Sky & RTL bis 2027 - it boltwise",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGdpMzJZOGdzRmd1M3htckctQU82WkxGRjJlQ1VLaTdqbFcyUzhCcjBKUUs2Z2JYd2U4UzEtUGxKZkU1bXhvLUUwRUtCQ1h6Ym1TUkRKVTBwX0h0eXU1ZzRJT0VMSkRMT0ZjOE5ieHZDS19HTGNxOTZPSzVMbk04TU9uSjdDUzVKOWJheG5HTm42ZjZhRWw0Tmg0TXpiNXAzR1AwRmVUb19SUVJNSWpmYktn?oc=5",
-      "fonte": "it boltwise",
-      "data_str": "12/12/2026",
-      "ts": 1797103474,
-      "canali": [
-        "Sky Sport",
-        "RTL"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
       "titolo": "Diritti TV Formula 1: Sky e RTL perdono i diritti TV per la Formula 1 - DIE ZEIT",
       "titolo_orig": "Formel-1-TV-Rechte: Sky und RTL verlieren TV-Rechte für Formel 1 - DIE ZEIT",
       "riassunto": "",
@@ -350,6 +336,20 @@
       "ts": 1796942972,
       "canali": [
         "beIN Sports"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Ligue 1: Labrune convocato dal Senato per spiegare l'assegnazione dei diritti tv a beIN Sports - RMC Sport",
+      "titolo_orig": "Ligue 1: Labrune convoqué par le Sénat pour s'expliquer sur l'attribution des droits TV à beIN Sports - RMC Sport",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNW5QR0s2WDZMMW5QYzcyM0FOLUhhLWZDd0VzSFZQVkhpbE0wMXg0LWhiaTJsR3o2c2NmV2MtX3pGc283QnFERG1ubFY4S3IxTUhEei05WVBBeThlNkZMdklpOS1qendjUWlmZmtibElqd1RVNXRkcVhsNHV4MGVTcUQ2Mnl6VDFiNHMxT0d6djNsekE4R0VObW9RQ1JUUTFqSGtJWHJWUU8ycFFYMGNQWEtuaGl6a0s4d3A2MURidnZ3bExRTF9nbHg3QjNCUUZEQnVkU1g3WEQza1BVdXVXdDRscUEydllNSHNCblZZMlY?oc=5",
+      "fonte": "RMC Sport",
+      "data_str": "10/12/2026",
+      "ts": 1796930439,
+      "canali": [
+        "beIN Sports",
+        "RMC Sport"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -572,6 +572,20 @@
       "lingua": "Tradotta in IT"
     },
     {
+      "titolo": "\"Non possiamo essere contenti di avere 300 milioni...\": Genesio calma l'euforia dopo l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports - Ouest-France",
+      "titolo_orig": "« On ne peut pas se réjouir d’avoir 300 millions… »: Genesio calme l’euphorie après l’attribution des droits TV de la Ligue 1 à beIN Sports - Ouest-France",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNak5DclhhbFM3a3FXV3hNNjZJZ3RWaW41Y1hfNGI4NmNrcnk0ZEM1SDZfZFlMcWM0by1xS2xLM2kzR3Y1Um9UZ2YxQ0RfQUg3Zk1WWDQtel9hak9SWTg4Z2JuUURobzBPTVhvWTkwSGVtSlNFQ2VCSHZOZlZzUFhxanlCbXlSNXJFZFpHbkF4UXlSRF9oNkprNzF5YWIzSlBUcW01czR2bG1aUlJBaXVMaWVfMWgwaTRjcUcyTlJwWUp1S3pJbEVtVFYtbWh2N1YwaXJNMXZFTHU3S0cwRnpVMjdKQWZXdzc1R0NSLV9WTVk4SGpaZThkZjAzZnFDWG5DNzlNS2ZaMzdxSF9tMUllcUJ4TUZaUGpZN09NdXlhYUl2TVFPdDFpNFlJeWVsdWUzMXg4b1JpTVFrWFJYWGEw?oc=5",
+      "fonte": "Ouest-France",
+      "data_str": "09/12/2026",
+      "ts": 1796826971,
+      "canali": [
+        "beIN Sports",
+        "France"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
       "titolo": "Davvero i diritti TV della Ligue 1 equivalgono a quelli del Campionato turco? - La squadra",
       "titolo_orig": "Les droits TV de la Ligue 1 sont-ils vraiment équivalents à ceux du Championnat turc? - L'Équipe",
       "riassunto": "",
@@ -581,6 +595,20 @@
       "ts": 1796825411,
       "canali": [
         "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Calcio. Diritti TV Ligue 1: beIN Sports e Disney+ hanno rivisto al rialzo le offerte ma ancora nessuna decisione - L'Est Républicain",
+      "titolo_orig": "Football. Droits TV de Ligue 1: beIN Sports et Disney+ ont revu leurs offres à la hausse mais toujours pas de décision - L'Est Républicain",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlhFZUZEbVdUbzBGak81c1g5YUZxdkpFNWtPTzV2X1o5bEdxMGVGMlkyZ2JUUkZlbERaZXlwc1VyN25Rd2FUSXdEdWZfYUNseEZudExOdnZZTjVlRmROR3pyODZSU0JybmN1X2ZuMER2UExmY01FZmsyRlF5ZW54REdfYkx1SkJpdHFBVEpLRmZmUEw4eU4tVWFsOXJ2RV9HdGhTOHBoV0Z3anJONFE1dUVQc00tZ1I2eXZZVjRzVEhITTkyQTB0OWNRbTZtNG5JbVhodzRLUVhSLWJEUlE?oc=5",
+      "fonte": "L'Est Républicain",
+      "data_str": "09/12/2026",
+      "ts": 1796823960,
+      "canali": [
+        "Disney+",
+        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -609,19 +637,6 @@
         "Sky Sport",
         "TV8",
         "Prime Video"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti TV - Stéphane Richard commenta la scelta di beIN Sports e l'ammontare dei diritti futuri per la Ligue 1 - MadeInFoot",
-      "titolo_orig": "Droits TV - Stéphane Richard se prononce sur le choix de beIN Sports et le montant des futurs droits de la Ligue 1 - MadeInFoot",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSXdXR1M3d1IzMnZsS1dqNWxGRnQwbS00bEdLcDVPM0dUb3lTc3J3TU9KR3NxZU5DRXRxMjhkeFhsaFpOcERrSE13X09OMXlRN2R6ZDctNGhZUUhuNUJ5X2ZBNWtLUUVyUUFRYUZzUk1fWkRaWHdPd3kxdUQ4RGc0NWhQcGQ3RVFrQ25oUkVnaEVMQjdjYU1mTHlfSTgzVlFQVlZyYy1fMUlCZ1pkQjdXeklOeEVNMFg4NEt6bkk4d2F2aHpGa3pwRHpvaFhpREloUXVxZUZoVUhxZlVIVUFya3pDejloOU12MnBvb2lqdnpiN291Rk1sM3g4N2JLZXUydGI4?oc=5",
-      "fonte": "MadeInFoot",
-      "data_str": "09/12/2026",
-      "ts": 1796816160,
-      "canali": [
-        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -800,20 +815,6 @@
         "Canal+",
         "beIN Sports",
         "L'Équipe"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti TV Ligue 1: il forte ritorno di beIN Sports e Qatar? “Non stanno salvando il calcio francese, lo stanno controllando”, strilla Riolo – RMC Sport",
-      "titolo_orig": "Droits TV de la Ligue 1: le retour en force de beIN Sports et du Qatar? \"Ils ne sauvent pas le football français, ils le contrôlent\", grince Riolo - RMC Sport",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPelJvN1FmQWF5aUFSaHpTVno1OXdYRC1hczJDcl96NGZuZDFPNlhHUTRLZVYyZ1hTQmkxVjFjV1l3T09wXzJocFpYM29aUWxqVEdhdzFxLWdUOU0zZ2VDdmozcGdnWV9fWk9RN0hsWWZIaUZVa2hfZlJDeGhHcnRMWGlzMlNKMnR1bEpJTS1NLTBSQjNuN2FfNVFuR25iMWd2aXY0eHhlZTFyZWlZbDNVemcyVG0tT3pKaUYxVVVhTHJwUHJhWmgyTFVwbUROLTZDVHY4TXEyZ2xBUzJCTVBLcUt4YWppcEJyWlZ1czN3V0dxV2REX2dINTdKSWUxbDVlcXFERFVhYklHb0J0RTMxdjVtM1lLUDdId2ItQVE5Ukw1d2dJd1E?oc=5",
-      "fonte": "RMC Sport",
-      "data_str": "08/12/2026",
-      "ts": 1796762930,
-      "canali": [
-        "beIN Sports",
-        "RMC Sport"
       ],
       "lingua": "Tradotta in IT"
     }

@@ -32810,24 +32810,24 @@
     "comp": ""
   },
   {
-    "data": "2026-12-21",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
     "pair": [
-      "ducks",
-      "oilers"
+      "ravens",
+      "steelers"
     ],
-    "comp": "NHL"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
     "pair": [
-      "torontoraptors",
-      "washingtonwizards"
+      "livboulard",
+      "tbd"
     ],
-    "comp": "NHL"
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-16",
@@ -32844,50 +32844,10 @@
     "ora": "06:00",
     "sport": "Tennis",
     "pair": [
-      "anetakucmova",
-      "jennylim"
+      "avdeeva",
+      "shuai"
     ],
     "comp": "Open BLS de Limoges"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "06:00",
-    "sport": "Tennis",
-    "pair": [
-      "boulard",
-      "pigato"
-    ],
-    "comp": "Open BLS de Limoges"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "23:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "detroitpistons",
-      "tampabay"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "avalanche",
-      "kraken"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "commanders",
-      "falcons"
-    ],
-    "comp": "NFL"
   },
   {
     "data": "2026-12-14",
@@ -32970,26 +32930,6 @@
     "comp": "Basket & NBA"
   },
   {
-    "data": "2026-12-15",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "pair": [
-      "galatasaray",
-      "voluntari"
-    ],
-    "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "19:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "aris",
-      "derthona"
-    ],
-    "comp": "Basket EVROKUP"
-  },
-  {
     "data": "2026-12-16",
     "ora": "01:00",
     "sport": "Calcio",
@@ -33018,6 +32958,126 @@
       "trabzonspor"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "ducks",
+      "oilers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "avalanche",
+      "kraken"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "pair": [
+      "famalicao",
+      "porto"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "boulard",
+      "pigato"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "anetakucmova",
+      "jennylim"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "indiaunder19s",
+      "thailandunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "10:00",
+    "sport": "Cricket",
+    "pair": [
+      "indonesiaunder19s",
+      "pakistanunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "02:20",
+    "sport": "Calcio",
+    "pair": [
+      "bafalobils",
+      "grinbeipakers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "02:15",
+    "sport": "Calcio",
+    "pair": [
+      "pitsbourgstilers",
+      "tzaksonviltzagouars"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "galatasaray",
+      "voluntari"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "aek",
+      "salon"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "19:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "aris",
+      "derthona"
+    ],
+    "comp": "Basket EVROKUP"
   },
   {
     "data": "2026-12-19",
