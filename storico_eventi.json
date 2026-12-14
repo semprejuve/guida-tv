@@ -32188,5 +32188,65 @@
       "seattlekraken"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "pair": [
+      "racingbesan",
+      "saintomer"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "bengals",
+      "panthers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "22:05",
+    "sport": "Football Americano",
+    "pair": [
+      "arizona",
+      "newyorkknicks"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "amandinemonnot",
+      "jessikaponchet"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "pair": [
+      "deguimaraes",
+      "santaclara"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:50",
+    "sport": "Calcio",
+    "pair": [
+      "psv",
+      "vitessearnheim"
+    ],
+    "comp": "Calcio"
   }
 ]
