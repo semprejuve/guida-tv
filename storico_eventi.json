@@ -33030,22 +33030,12 @@
     "comp": "Tenis ATP"
   },
   {
-    "data": "2026-12-16",
-    "ora": "06:00",
-    "sport": "Tennis",
-    "pair": [
-      "avdeeva",
-      "shuai"
-    ],
-    "comp": "Open BLS de Limoges"
-  },
-  {
     "data": "2026-12-20",
     "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "ravens",
-      "steelers"
+      "greenbaypackers",
+      "miamidolphins"
     ],
     "comp": "NFL"
   },
@@ -33060,24 +33050,24 @@
     "comp": "Liga Portugal"
   },
   {
-    "data": "2026-12-15",
-    "ora": "05:30",
-    "sport": "Cricket",
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
     "pair": [
-      "indiaunder19s",
-      "thailandunder19s"
+      "avdeeva",
+      "shuai"
     ],
-    "comp": "Under-19 Women's T20 Asia Cup"
+    "comp": "Open BLS de Limoges"
   },
   {
-    "data": "2026-12-15",
-    "ora": "10:00",
-    "sport": "Cricket",
+    "data": "2026-12-21",
+    "ora": "20:30",
+    "sport": "College Football",
     "pair": [
-      "indonesiaunder19s",
-      "pakistanunder19s"
+      "texasst",
+      "wmichigan"
     ],
-    "comp": "Under-19 Women's T20 Asia Cup"
+    "comp": "NCAA Football"
   },
   {
     "data": "2026-12-14",
@@ -33088,6 +33078,136 @@
       "grinbeipakers"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "asvel",
+      "paris"
+    ],
+    "comp": "Ligue 1"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "cska",
+      "parma"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "07:45",
+    "sport": "Pallamano",
+    "pair": [
+      "holandija",
+      "sweden"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "08:15",
+    "sport": "Basket & NBA",
+    "pair": [
+      "fmp",
+      "igokea"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "09:00",
+    "sport": "Calcio",
+    "pair": [
+      "panathinaikos",
+      "paok"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "13:00",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "nemacka"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "montenegro",
+      "rumunija"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "15:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "montpellier",
+      "ziraat"
+    ],
+    "comp": "Champions League Maschile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "16:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "kkzeleznicarindijadrugideo",
+      "mizivimozakosarku"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "16:30",
+    "sport": "Tennis",
+    "pair": [
+      "italy",
+      "spanija"
+    ],
+    "comp": "Coppa Davis • Finale"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "18:30",
+    "sport": "Pallamano",
+    "pair": [
+      "norway",
+      "spanija"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "mega",
+      "spartak"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "00:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "manresa",
+      "valencia"
+    ],
+    "comp": "Liga Endesa"
   },
   {
     "data": "2026-12-15",
@@ -33101,6 +33221,86 @@
   },
   {
     "data": "2026-12-15",
+    "ora": "04:00",
+    "sport": "Calcio",
+    "pair": [
+      "dinamo",
+      "rennes"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "parma",
+      "unics"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "05:00",
+    "sport": "Baseball",
+    "pair": [
+      "bejzbol",
+      "mlb"
+    ],
+    "comp": "Bejzbol"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "08:00",
+    "sport": "Calcio",
+    "pair": [
+      "gilvincente",
+      "sporting"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "08:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "fmp",
+      "unics"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "rumunija",
+      "spanija"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "holandija",
+      "poljska"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "16:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "igokea",
+      "parma"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-15",
     "ora": "18:30",
     "sport": "Basket & NBA",
     "pair": [
@@ -33108,6 +33308,36 @@
       "salon"
     ],
     "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "galatasaray",
+      "strasburgo"
+    ],
+    "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "22:00",
+    "sport": "Calcio",
+    "pair": [
+      "barcelona",
+      "zaragoza"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:45",
+    "sport": "Basket & NBA",
+    "pair": [
+      "lokomotiv",
+      "mba"
+    ],
+    "comp": "Basket & NBA"
   },
   {
     "data": "2026-12-16",
@@ -33118,5 +33348,95 @@
       "bblsydneyt"
     ],
     "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "17:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "ankara",
+      "venezia"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "17:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "turktelekom",
+      "venezia"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "conegliano",
+      "rzeszow"
+    ],
+    "comp": "Champions League Femminile"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "18:20",
+    "sport": "Basket & NBA",
+    "pair": [
+      "cedevitaolimpijaljubljana",
+      "rgaszei"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "19:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "lietkabelis",
+      "paok"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "19:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bosna",
+      "ulm"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "dresdner",
+      "novara"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "23:05",
+    "sport": "Calcio",
+    "pair": [
+      "juventus",
+      "napolida"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:00",
+    "sport": "Tennis",
+    "pair": [
+      "brunelli",
+      "garrone"
+    ],
+    "comp": "Tennis • Finale"
   }
 ]
