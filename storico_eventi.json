@@ -32248,5 +32248,205 @@
       "vitessearnheim"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "smith",
+      "valdmannova"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "jacquemot",
+      "tormo"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "mariatimofeeva",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "lim",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "juliaavdeeva",
+      "zhangshuai"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "colts",
+      "titans"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "houstontexans",
+      "jacksonvillejaguars"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "22:25",
+    "sport": "Football Americano",
+    "pair": [
+      "denvernuggets",
+      "lasvegas"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "detroitlions",
+      "minnesotavikings"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "lens",
+      "reiperts"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "chicagoblackhawks",
+      "ottawasenators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "sabres",
+      "sacramentokings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "devils",
+      "predators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "",
+      "islanders"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "anaheim",
+      "edmonton"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "canterbury",
+      "wellington"
+    ],
+    "comp": "Plunket Shield"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "auckland",
+      "centraldistricts"
+    ],
+    "comp": "Plunket Shield"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "22:30",
+    "sport": "Cricket",
+    "pair": [
+      "northerndistricts",
+      "otago"
+    ],
+    "comp": "Plunket Shield"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "04:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladesh",
+      "newzealand"
+    ],
+    "comp": "Bangladesh Women tour of New Zealand 2026/27"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "00:00",
+    "sport": "Cricket",
+    "pair": [
+      "australiancapitalterritory",
+      "newsouthwales"
+    ],
+    "comp": "Women's National Cricket League"
   }
 ]
