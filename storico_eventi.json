@@ -33438,5 +33438,35 @@
       "garrone"
     ],
     "comp": "Tennis • Finale"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "ravens",
+      "steelers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "indiaunder19s",
+      "thailandunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "10:00",
+    "sport": "Cricket",
+    "pair": [
+      "indonesiaunder19s",
+      "pakistanunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
   }
 ]
