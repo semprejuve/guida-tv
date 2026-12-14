@@ -2291,6 +2291,17 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Napoli - Fiorentina",
+    "paese": "Rep. Ceca",
+    "canale": "Sport 1 CZ",
+    "link": "https://www.sport1tv.cz/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Liverpool - Bournemouth",
     "paese": "Romania",
@@ -2571,17 +2582,6 @@
     "paese": "DAZN Free Italia",
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "14:30",
-    "sport": "Vela",
-    "competizione": "Vela",
-    "evento": "Super Sailing",
-    "paese": "Malta",
-    "canale": "TVMsport+",
-    "link": "https://tvmi.mt/live/2",
     "tipo": "free"
   },
   {
@@ -3287,6 +3287,50 @@
     "canale": "M+ Vamos",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "Panathinaikos - Brighton",
+    "paese": "Svizzera",
+    "canale": "RSI La 2",
+    "link": "https://www.rsi.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "CSKA Sofia - FC Thun",
+    "paese": "Svizzera",
+    "canale": "RSI La 2",
+    "link": "https://www.rsi.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "CSKA Sofia - FC Thun",
+    "paese": "Svizzera",
+    "canale": "RTS 2",
+    "link": "https://www.rts.ch/play/tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Conference League",
+    "evento": "FC Lugano - Sint-Truiden",
+    "paese": "Svizzera",
+    "canale": "SRF zwei",
+    "link": "https://www.srf.ch/play/tv",
+    "tipo": "free"
   },
   {
     "data": "2026-12-17",
@@ -4701,17 +4745,6 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Stade de Reims - Rouen",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 6",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
     "evento": "Saint-Pryvé Saint Hilaire - Orléans",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 8",
@@ -5196,31 +5229,9 @@
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Lannion - Le Mans",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 5",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
     "evento": "St Paul en Jarez - Troyes",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
-    "evento": "St Paul en Jarez - Troyes",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 7",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
   },
@@ -6187,6 +6198,17 @@
     "sport": "Calcio",
     "competizione": "Scottish Premiership",
     "evento": "Aberdeen - Celtic",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Aberdeen - Celtic",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
@@ -6715,6 +6737,17 @@
     "sport": "Calcio",
     "competizione": "Scottish Premiership",
     "evento": "Rangers - Heart of Midlothian",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 6",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Rangers - Heart of Midlothian",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
@@ -6894,17 +6927,6 @@
     "paese": "Albania",
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "1. FC Union Berlino - TSG Hoffenheim",
-    "paese": "Albania",
-    "canale": "Tring Sport 4",
-    "link": "https://tring.al/",
     "tipo": "pay"
   },
   {
@@ -7254,17 +7276,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Schalke 04 - Borussia M'gladbach",
-    "paese": "Albania",
-    "canale": "Tring Sport 3",
-    "link": "https://tring.al/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia M'gladbach",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 5",
     "link": "https://www.beinsports.com/fr-fr",
@@ -7577,5 +7588,71 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "17:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Middle Tennessee Blue Raiders - App State Mountaineers",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "17:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Middle Tennessee Blue Raiders - App State Mountaineers",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "17:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Middle Tennessee Blue Raiders - App State Mountaineers",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "PDC World Darts Championship",
+    "evento": "PDC World Darts Championship (Londra)",
+    "paese": "DAZN Free Italia",
+    "canale": "DAZN App Gratis (IT)",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Toronto Maple Leafs - Washington Capitals",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Toronto Maple Leafs - Washington Capitals",
+    "paese": "USA",
+    "canale": "NHL Network",
+    "link": "https://www.nhl.com/info/nhl-network",
+    "tipo": "pay"
   }
 ]
