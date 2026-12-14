@@ -1,32 +1,32 @@
 {
-  "ultimo_aggiornamento": "14/12/2026 alle 21:27",
-  "totale_eventi": 750,
+  "ultimo_aggiornamento": "14/12/2026 alle 21:37",
+  "totale_eventi": 779,
   "salute_fonti": {
-    "calendari_base": 1149,
+    "calendari_base": 1114,
     "oa_sport": 12,
     "sport2u": 0,
     "fisi": 0,
     "volleynews": 0,
     "sportitalia": 1,
     "datasport": 34,
-    "digital_news_dazn": 32,
+    "digital_news_dazn": 28,
     "lba_cielo": 0,
     "eurovision": 0,
     "raiplay_html": 0,
     "questaseratv": 4,
-    "epg": 404,
-    "fotmob_livesoccer": 560,
+    "epg": 687,
+    "fotmob_livesoccer": 565,
     "youtube": 7,
     "icc_tv": 2,
     "sport_invernali_finali": 0,
     "scarti_top": {
-      "match_sport_no_pair": 81,
-      "replica_fuori_finestra_fixture": 72,
-      "seconda_divisione": 70,
-      "pay_paese": 45,
-      "comp_senza_match_ora": 39,
-      "replica_storico_14gg": 31
+      "replica_fuori_finestra_fixture": 137,
+      "seconda_divisione": 108,
+      "match_sport_no_pair": 104,
+      "comp_senza_match_ora": 84,
+      "full_calendar_no_match": 47,
+      "pay_paese": 45
     },
-    "durata_sec": 460.3
+    "durata_sec": 495.3
   }
 }
