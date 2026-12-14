@@ -32810,24 +32810,24 @@
     "comp": ""
   },
   {
-    "data": "2026-12-21",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-20",
+    "ora": "19:00",
+    "sport": "Football Americano",
     "pair": [
-      "ducks",
-      "oilers"
+      "ravens",
+      "steelers"
     ],
-    "comp": "NHL"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Hockey su ghiaccio",
+    "data": "2026-12-16",
+    "ora": "06:00",
+    "sport": "Tennis",
     "pair": [
-      "torontoraptors",
-      "washingtonwizards"
+      "livboulard",
+      "tbd"
     ],
-    "comp": "NHL"
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-16",
@@ -32844,9 +32844,119 @@
     "ora": "06:00",
     "sport": "Tennis",
     "pair": [
-      "anetakucmova",
-      "jennylim"
+      "avdeeva",
+      "shuai"
     ],
     "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "litva",
+      "serbia"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "stoke",
+      "wba"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "romania",
+      "spain"
+    ],
+    "comp": "Pallamano Femminile"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "italy",
+      "serbia"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "otelul",
+      "petrolul"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "bolton",
+      "wrexham"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bih",
+      "iceland"
+    ],
+    "comp": "Mondiali"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "croazia",
+      "poljska"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Calcio",
+    "pair": [
+      "bolonha",
+      "palermo"
+    ],
+    "comp": "Coppa Italia"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "fbank",
+      "uniopole"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "kizilyildiz",
+      "trabzonspor"
+    ],
+    "comp": "Calcio"
   }
 ]
