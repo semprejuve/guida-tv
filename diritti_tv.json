@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14 20:35",
+  "aggiornato": "2026-12-14 21:13",
   "totale": 60,
   "notizie": [
     {
@@ -226,20 +226,6 @@
       "fonte": "Digitalfernsehen.de",
       "data_str": "12/12/2026",
       "ts": 1797105300,
-      "canali": [
-        "Sky Sport",
-        "RTL"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "RTL lascia il poker sui diritti di Formula 1: proroga via Sky & RTL fino al 2027 - tutto in maniera progressiva",
-      "titolo_orig": "RTL steigt aus dem Formel-1-Rechtepoker aus: Verlängerung über Sky & RTL bis 2027 - it boltwise",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGdpMzJZOGdzRmd1M3htckctQU82WkxGRjJlQ1VLaTdqbFcyUzhCcjBKUUs2Z2JYd2U4UzEtUGxKZkU1bXhvLUUwRUtCQ1h6Ym1TUkRKVTBwX0h0eXU1ZzRJT0VMSkRMT0ZjOE5ieHZDS19HTGNxOTZPSzVMbk04TU9uSjdDUzVKOWJheG5HTm42ZjZhRWw0Tmg0TXpiNXAzR1AwRmVUb19SUVJNSWpmYktn?oc=5",
-      "fonte": "it boltwise",
-      "data_str": "12/12/2026",
-      "ts": 1797103474,
       "canali": [
         "Sky Sport",
         "RTL"
@@ -569,6 +555,20 @@
       "canali": [
         "beIN Sports",
         "RMC Sport"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "\"Non possiamo essere contenti di avere 300 milioni...\": Genesio calma l'euforia dopo l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports - Ouest-France",
+      "titolo_orig": "« On ne peut pas se réjouir d’avoir 300 millions… »: Genesio calme l’euphorie après l’attribution des droits TV de la Ligue 1 à beIN Sports - Ouest-France",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNak5DclhhbFM3a3FXV3hNNjZJZ3RWaW41Y1hfNGI4NmNrcnk0ZEM1SDZfZFlMcWM0by1xS2xLM2kzR3Y1Um9UZ2YxQ0RfQUg3Zk1WWDQtel9hak9SWTg4Z2JuUURobzBPTVhvWTkwSGVtSlNFQ2VCSHZOZlZzUFhxanlCbXlSNXJFZFpHbkF4UXlSRF9oNkprNzF5YWIzSlBUcW01czR2bG1aUlJBaXVMaWVfMWgwaTRjcUcyTlJwWUp1S3pJbEVtVFYtbWh2N1YwaXJNMXZFTHU3S0cwRnpVMjdKQWZXdzc1R0NSLV9WTVk4SGpaZThkZjAzZnFDWG5DNzlNS2ZaMzdxSF9tMUllcUJ4TUZaUGpZN09NdXlhYUl2TVFPdDFpNFlJeWVsdWUzMXg4b1JpTVFrWFJYWGEw?oc=5",
+      "fonte": "Ouest-France",
+      "data_str": "09/12/2026",
+      "ts": 1796826971,
+      "canali": [
+        "beIN Sports",
+        "France"
       ],
       "lingua": "Tradotta in IT"
     },
