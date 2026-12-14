@@ -6,44 +6,60 @@
   <title>Guida TV Sportiva • Palinsesti TV &amp; Streaming Free e Pay dal Mondo</title>
   <style>
     :root {
-      --bg:#060a13; --surface:#11192c; --surface-solid:#11192c; --surface-alt:#18233c; --surface-hover:#203054;
-      --border:#233252; --border-strong:#364d7a; --text:#f8fafc; --text-dim:#cbd5e1; --muted:#8b9bb4;
+      --bg:#0b1120; --surface:#131c31; --surface-solid:#131c31; --surface-alt:#1b2742; --surface-hover:#243356;
+      --border:#253454; --border-strong:#374c78; --text:#f8fafc; --text-dim:#cbd5e1; --muted:#94a3b8;
       --blue:#38bdf8; --blue-light:#7dd3fc; --blue-bg:rgba(56,189,248,.14); --blue-border:rgba(56,189,248,.4);
       --free:#34d399; --free-bg:rgba(16,185,129,.15); --free-border:rgba(52,211,153,.4);
-      --pay:#fbbf24; --pay-bg:rgba(245,158,11,.14); --pay-border:rgba(251,191,36,.38);
+      --pay:#a5b4fc; --pay-bg:rgba(99,102,241,.16); --pay-border:rgba(129,140,248,.42);
       --live:#f87171; --live-bg:rgba(239,68,68,.18); --live-border:rgba(248,113,113,.55);
-      --mag:#c4b5fd; --mag-bg:rgba(139,92,246,.16); --dazn-bg:rgba(250,204,21,.12); --dazn-border:rgba(250,204,21,.4); --dazn-text:#fde047;
-      --graphite-bg:#1a1c20; --graphite-alt:#24272d; --graphite-border:#353942; --graphite-text:#e5e7eb; --graphite-muted:#9ca3af;
+      --mag:#c4b5fd; --mag-bg:rgba(139,92,246,.16);
+      --dazn-bg:rgba(56,189,248,.14); --dazn-border:rgba(56,189,248,.45); --dazn-text:#7dd3fc;
+      --header-bg:linear-gradient(135deg,#070d1b 0%,#0f2042 52%,#0c324a 100%);
+      --body-grad:linear-gradient(180deg,#0f1c38 0%,var(--bg) 420px);
+    }
+    body.light-theme {
+      --bg:#f1f5f9; --surface:#ffffff; --surface-solid:#ffffff; --surface-alt:#f8fafc; --surface-hover:#e2e8f0;
+      --border:#cbd5e1; --border-strong:#94a3b8; --text:#0f172a; --text-dim:#334155; --muted:#64748b;
+      --blue:#0284c7; --blue-light:#0369a1; --blue-bg:rgba(2,132,199,.10); --blue-border:rgba(2,132,199,.38);
+      --free:#059669; --free-bg:rgba(5,150,105,.12); --free-border:rgba(5,150,105,.38);
+      --pay:#4f46e5; --pay-bg:rgba(79,70,229,.11); --pay-border:rgba(79,70,229,.35);
+      --live:#dc2626; --live-bg:rgba(220,38,38,.11); --live-border:rgba(220,38,38,.38);
+      --mag:#7c3aed; --mag-bg:rgba(124,58,237,.10);
+      --dazn-bg:rgba(2,132,199,.12); --dazn-border:rgba(2,132,199,.4); --dazn-text:#0369a1;
+      --header-bg:linear-gradient(135deg,#0f172a 0%,#1e3a5f 55%,#0369a1 100%);
+      --body-grad:linear-gradient(180deg,#e2e8f0 0%,var(--bg) 320px);
     }
     * { box-sizing:border-box; margin:0; padding:0; }
     body {
       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;
-      background:linear-gradient(180deg,#0c162e 0%,var(--bg) 420px);
-      color:var(--text); line-height:1.45; padding-bottom:74px; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+      background:var(--body-grad);
+      color:var(--text); line-height:1.48; padding-bottom:74px; -webkit-font-smoothing:antialiased; overflow-x:hidden;
     }
 
     header {
       padding:22px 16px 18px; text-align:center;
-      background:linear-gradient(135deg,#050811 0%,#0e1d3d 52%,#0a2c44 100%);
-      border-bottom:1px solid var(--border-strong); box-shadow:0 6px 22px rgba(0,0,0,.45);
+      background:var(--header-bg);
+      border-bottom:1px solid var(--border-strong); box-shadow:0 6px 22px rgba(0,0,0,.35);
     }
-    header h1 { display:inline-flex; align-items:center; justify-content:center; gap:10px; font-size:2rem; font-weight:900; letter-spacing:-.03em; margin-bottom:7px; }
+    header h1 { display:inline-flex; align-items:center; justify-content:center; gap:10px; font-size:2rem; font-weight:900; letter-spacing:-.03em; margin-bottom:7px; color:#fff; }
     .title-gradient {
-      background:linear-gradient(90deg,#ffffff 0%,#7dd3fc 40%,#34d399 80%,#fde047 100%);
+      background:linear-gradient(90deg,#ffffff 0%,#7dd3fc 48%,#34d399 100%);
       -webkit-background-clip:text; -webkit-text-fill-color:transparent;
     }
-    .hero-desc { color:var(--text-dim); font-size:.9rem; max-width:800px; margin:0 auto; line-height:1.52; }
+    .hero-desc { color:#cbd5e1; font-size:.9rem; max-width:800px; margin:0 auto; line-height:1.52; }
     .hero-badges { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px; margin-top:12px; }
     .hero-pill { font-size:.76rem; font-weight:700; padding:4px 12px; border-radius:999px; display:inline-flex; align-items:center; gap:5px; }
-    .creator-badge { color:var(--free); background:var(--free-bg); border:1px solid var(--free-border); }
-    .guide-badge { color:#e2e8f0; background:rgba(255,255,255,.07); border:1px solid var(--border-strong); }
-    .bot-status { color:var(--blue-light); background:var(--blue-bg); border:1px solid var(--blue-border); }
+    .creator-badge { color:#34d399; background:rgba(16,185,129,.16); border:1px solid rgba(52,211,153,.4); }
+    .guide-badge { color:#e2e8f0; background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.22); }
+    .bot-status { color:#7dd3fc; background:rgba(56,189,248,.16); border:1px solid rgba(56,189,248,.4); }
+    .theme-btn { cursor:pointer; color:#f8fafc; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.28); transition:all .15s; }
+    .theme-btn:hover { background:rgba(255,255,255,.22); }
 
     .container { max-width:1220px; margin:0 auto; padding:16px 14px; }
     .main-tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; background:var(--surface); padding:6px; border-radius:13px; border:1px solid var(--border-strong); }
     .main-tab-btn { flex:1 1 180px; background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:10px 12px; font-size:.9rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; }
-    .main-tab-btn:hover { background:var(--surface-alt); color:#fff; }
-    .main-tab-btn.active { background:linear-gradient(135deg,#0369a1,#059669); color:#fff; border-color:var(--blue-border); box-shadow:0 3px 10px rgba(0,0,0,.35); }
+    .main-tab-btn:hover { background:var(--surface-alt); color:var(--text); }
+    .main-tab-btn.active { background:linear-gradient(135deg,#0284c7,#059669); color:#fff; border-color:var(--blue-border); box-shadow:0 3px 10px rgba(0,0,0,.25); }
     .tab-section { display:none; }
     .tab-section.active { display:block; }
 
@@ -51,12 +67,12 @@
     .search-box {
       width:100%; padding:13px 44px 13px 16px; border-radius:12px; border:1px solid var(--border-strong);
       background:var(--surface); color:var(--text); font-size:.98rem; outline:none;
-      box-shadow:0 4px 14px rgba(0,0,0,.28); transition:border-color .15s;
+      box-shadow:0 4px 14px rgba(0,0,0,.14); transition:border-color .15s;
     }
     .search-box::placeholder { color:var(--muted); }
     .search-box:focus { border-color:var(--blue); box-shadow:0 0 0 3px rgba(56,189,248,.22); }
     .search-clear { position:absolute; right:10px; top:50%; transform:translateY(-50%); background:var(--surface-alt); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:7px; width:27px; height:27px; font-size:.82rem; font-weight:700; cursor:pointer; display:none; align-items:center; justify-content:center; }
-    .search-clear:hover { border-color:var(--live); color:#fff; }
+    .search-clear:hover { border-color:var(--live); color:var(--live); }
     .search-clear.visible { display:flex; }
 
     .filters-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-bottom:11px; }
@@ -68,13 +84,13 @@
       background-repeat:no-repeat; background-position:right 10px center;
     }
     .filter-select:focus,.filter-select:hover { border-color:var(--blue); }
-    .filter-select optgroup { background:#12213d; color:var(--blue); font-weight:700; }
+    .filter-select optgroup { background:var(--surface-alt); color:var(--blue); font-weight:700; }
     .filter-select option { background:var(--surface-solid); color:var(--text); }
 
     .type-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
-    .type-pill { flex:1 1 108px; background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 10px; font-size:.84rem; font-weight:700; cursor:pointer; text-align:center; }
-    .type-pill:hover { background:var(--surface-alt); color:#fff; }
-    .type-pill.active[data-type="tutti"], .type-pill.active-blue { background:#1e3a5f; color:#fff; border-color:var(--blue); }
+    .type-pill { flex:1 1 108px; background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 10px; font-size:.84rem; font-weight:700; cursor:pointer; text-align:center; transition:all .15s; }
+    .type-pill:hover { background:var(--surface-alt); color:var(--text); }
+    .type-pill.active, .type-pill.active[data-type="tutti"], .type-pill.active-blue { background:var(--blue-bg); color:var(--blue-light); border-color:var(--blue); }
     .type-pill.active[data-type="free"], .type-pill.active-free { background:var(--free-bg); color:var(--free); border-color:var(--free); }
     .type-pill.active[data-type="pay"], .type-pill.active-pay { background:var(--pay-bg); color:var(--pay); border-color:var(--pay); }
     .type-pill.active-live { background:var(--live-bg); color:var(--live); border-color:var(--live); }
@@ -84,7 +100,7 @@
     .days-row.dimmed { opacity:.42; }
     .days-row::-webkit-scrollbar { display:none; }
     .day-pill { flex:1 0 auto; min-width:84px; background:var(--surface); color:var(--text-dim); border:1px solid var(--border); border-radius:10px; padding:7px 10px; cursor:pointer; text-align:center; white-space:nowrap; display:flex; flex-direction:column; align-items:center; gap:2px; }
-    .day-pill:hover { background:var(--surface-alt); border-color:var(--blue); color:#fff; }
+    .day-pill:hover { background:var(--surface-alt); border-color:var(--blue); color:var(--text); }
     .day-pill .d-top { font-size:.67rem; font-weight:800; letter-spacing:.05em; color:var(--muted); }
     .day-pill .d-sub { font-size:.83rem; font-weight:700; }
     .day-pill .d-cnt { font-size:.67rem; font-weight:700; color:var(--muted); background:var(--surface-alt); padding:0 6px; border-radius:999px; }
@@ -96,21 +112,21 @@
     .toolbar-right { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .view-switch { display:inline-flex; background:var(--surface-alt); border:1px solid var(--border-strong); border-radius:8px; overflow:hidden; }
     .view-btn { background:transparent; border:none; color:var(--muted); padding:4px 9px; font-size:.77rem; font-weight:700; cursor:pointer; }
-    .view-btn.active { background:#0369a1; color:#fff; }
+    .view-btn.active { background:#0284c7; color:#fff; }
     .tz-badge { font-size:.75rem; font-weight:700; color:var(--muted); background:var(--surface-alt); border:1px solid var(--border); padding:3px 8px; border-radius:6px; }
     .reset-btn { background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); border-radius:7px; padding:4px 10px; font-size:.77rem; font-weight:700; cursor:pointer; display:none; }
-    .reset-btn:hover { background:rgba(239,68,68,.28); }
+    .reset-btn:hover { background:rgba(239,68,68,.25); }
     .reset-btn.visible { display:inline-block; }
 
-    .search-banner { margin:8px 0 14px; padding:9px 13px; border-radius:10px; background:var(--blue-bg); border:1px solid var(--blue-border); color:#bae6fd; font-size:.85rem; font-weight:600; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+    .search-banner { margin:8px 0 14px; padding:9px 13px; border-radius:10px; background:var(--blue-bg); border:1px solid var(--blue-border); color:var(--blue-light); font-size:.85rem; font-weight:600; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
     .concluded-box { margin:10px 0 16px; background:var(--surface); border:1px solid var(--border); border-radius:11px; overflow:hidden; }
     .concluded-toggle { width:100%; background:var(--surface-alt); border:none; color:var(--text-dim); padding:10px 14px; font-size:.85rem; font-weight:700; display:flex; justify-content:space-between; align-items:center; cursor:pointer; }
-    .concluded-toggle:hover { background:var(--surface-hover); color:#fff; }
+    .concluded-toggle:hover { background:var(--surface-hover); color:var(--text); }
     .concluded-panel { display:none; padding:0 12px 12px; border-top:1px solid var(--border); }
     .concluded-panel.open { display:block; padding-top:12px; }
 
     .day-group { margin-top:16px; }
-    .day-header { display:flex; align-items:center; justify-content:space-between; font-size:.95rem; font-weight:800; padding:9px 14px; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--blue); border-radius:9px; margin-bottom:11px; text-transform:capitalize; }
+    .day-header { display:flex; align-items:center; justify-content:space-between; font-size:.95rem; font-weight:800; padding:9px 14px; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--blue); border-radius:9px; margin-bottom:11px; text-transform:capitalize; color:var(--text); }
     .day-header.mag { border-left-color:var(--mag); color:var(--mag); background:var(--mag-bg); }
     .slot-count { font-size:.77rem; color:var(--muted); font-weight:700; }
 
@@ -119,23 +135,23 @@
 
     .card {
       background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--accent,var(--blue)); border-radius:12px; padding:14px 15px;
-      display:flex; flex-direction:column; justify-content:space-between; gap:10px; box-shadow:0 3px 10px rgba(0,0,0,.22);
+      display:flex; flex-direction:column; justify-content:space-between; gap:10px; box-shadow:0 3px 10px rgba(0,0,0,.15);
       content-visibility:auto; contain-intrinsic-size:210px; transition:border-color .15s,transform .15s;
     }
     .card:hover { border-color:var(--border-strong); transform:translateY(-2px); }
     .card.live-card { border-color:rgba(248,113,113,.55); border-left-color:var(--live); }
-    .card.concluded { opacity:.66; background:#0d1322; }
+    .card.concluded { opacity:.66; }
     .card-top { display:flex; justify-content:space-between; align-items:flex-start; gap:6px; }
     .time-group { display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
-    .time-badge { font-variant-numeric:tabular-nums; color:#fff; font-weight:800; font-size:1.12rem; }
+    .time-badge { font-variant-numeric:tabular-nums; color:var(--text); font-weight:800; font-size:1.12rem; }
     .card.concluded .time-badge { color:var(--muted); }
     .card-right-top { display:flex; align-items:center; gap:5px; flex-shrink:0; }
 
     .mini-icon-btn { background:var(--surface-alt); border:1px solid var(--border); color:var(--muted); border-radius:7px; width:26px; height:26px; font-size:.8rem; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; }
-    .mini-icon-btn:hover { border-color:var(--blue); color:#fff; }
-    .mini-icon-btn.fav-on { color:#facc15; border-color:rgba(250,204,21,.5); background:rgba(250,204,21,.12); }
-    .mini-icon-btn.admin-hide-btn { color:#f87171; border-color:rgba(248,113,113,.4); }
-    .mini-icon-btn.admin-hide-btn:hover { background:var(--live-bg); color:#fff; }
+    .mini-icon-btn:hover { border-color:var(--blue); color:var(--text); }
+    .mini-icon-btn.fav-on { color:#f59e0b; border-color:rgba(245,158,11,.5); background:rgba(245,158,11,.12); }
+    .mini-icon-btn.admin-hide-btn { color:var(--live); border-color:var(--live-border); }
+    .mini-icon-btn.admin-hide-btn:hover { background:var(--live-bg); }
 
     .live-badge { display:inline-flex; align-items:center; gap:5px; background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); font-size:.69rem; font-weight:800; padding:2px 8px; border-radius:999px; letter-spacing:.04em; }
     .live-dot { width:6px; height:6px; border-radius:50%; background:var(--live); flex-shrink:0; }
@@ -143,10 +159,10 @@
     .sport-tag { font-size:.81rem; color:var(--blue-light); font-weight:800; background:var(--blue-bg); border:1px solid var(--blue-border); padding:3px 9px; border-radius:999px; white-space:nowrap; }
     .card.magazine .sport-tag { color:var(--mag); background:var(--mag-bg); border-color:rgba(196,181,253,.35); }
 
-    .live-progress { height:4px; background:rgba(255,255,255,.08); border-radius:999px; overflow:hidden; margin-top:7px; }
+    .live-progress { height:4px; background:rgba(148,163,184,.18); border-radius:999px; overflow:hidden; margin-top:7px; }
     .live-progress-bar { height:100%; background:linear-gradient(90deg,#ef4444,#f97316); border-radius:999px; }
-    .comp-name { font-size:.74rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-top:8px; }
-    .event-title { font-size:1.05rem; font-weight:700; color:var(--text); line-height:1.33; margin-top:3px; }
+    .comp-name { font-size:.75rem; font-weight:700; color:var(--blue-light); text-transform:uppercase; letter-spacing:.04em; margin-top:8px; opacity:.92; }
+    .event-title { font-size:1.06rem; font-weight:750; color:var(--text); line-height:1.34; margin-top:3px; }
     .card-tabs { display:flex; gap:6px; padding-top:8px; border-top:1px solid var(--border); }
     .card-tab-btn { flex:1; padding:5px 8px; border-radius:7px; border:1px solid var(--border); background:var(--surface-alt); color:var(--muted); font-size:.76rem; font-weight:700; cursor:pointer; }
     .card-tab-btn.active-free { background:var(--free-bg); color:var(--free); border-color:var(--free-border); }
@@ -157,7 +173,7 @@
     .channel-pane { display:flex; flex-direction:column; gap:5px; }
     .channel-pane.hidden { display:none; }
     .channel-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:6px 10px; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); text-decoration:none; color:var(--text-dim); font-size:.82rem; font-weight:600; }
-    .channel-row:hover { border-color:var(--blue); background:var(--surface-hover); color:#fff; }
+    .channel-row:hover { border-color:var(--blue); background:var(--surface-hover); color:var(--text); }
     .channel-row.dazn { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
     .channel-row.it-free { border-color:var(--free-border); background:rgba(16,185,129,.08); }
     .channel-name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
@@ -167,8 +183,8 @@
     .ch-badge.pay { background:var(--pay-bg); color:var(--pay); border:1px solid var(--pay-border); }
     .extra-channels { display:none; flex-direction:column; gap:5px; }
     .extra-channels.open { display:flex; }
-    .toggle-channels-btn { width:100%; background:var(--surface-alt); color:var(--blue); border:1px dashed var(--blue-border); border-radius:7px; padding:5px 8px; font-size:.76rem; font-weight:700; cursor:pointer; }
-    .toggle-channels-btn:hover { background:var(--surface-hover); color:#fff; }
+    .toggle-channels-btn { width:100%; background:var(--surface-alt); color:var(--blue-light); border:1px dashed var(--blue-border); border-radius:7px; padding:5px 8px; font-size:.76rem; font-weight:700; cursor:pointer; }
+    .toggle-channels-btn:hover { background:var(--surface-hover); color:var(--text); }
 
     .tl-row { display:grid; grid-template-columns:82px 1fr auto auto; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--accent,var(--blue)); border-radius:10px; padding:10px 12px; content-visibility:auto; contain-intrinsic-size:66px; }
     .tl-row:hover { border-color:var(--border-strong); }
@@ -180,7 +196,7 @@
     .tl-title { font-size:.96rem; font-weight:700; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .tl-chans { display:flex; flex-wrap:wrap; gap:5px; max-width:390px; justify-content:flex-end; }
     .tl-pill { display:inline-flex; align-items:center; gap:4px; padding:3px 8px; border-radius:6px; font-size:.74rem; font-weight:700; text-decoration:none; border:1px solid var(--border-strong); background:var(--surface-alt); color:var(--text-dim); cursor:pointer; }
-    .tl-pill:hover { filter:brightness(1.18); }
+    .tl-pill:hover { filter:brightness(1.12); }
     .tl-pill.free { border-color:var(--free-border); color:var(--free); background:var(--free-bg); }
     .tl-pill.pay { border-color:var(--pay-border); color:var(--pay); background:var(--pay-bg); }
     .tl-actions { display:flex; gap:4px; }
@@ -192,53 +208,52 @@
       .tl-chans { grid-column:1/-1; max-width:none; justify-content:flex-start; }
     }
 
-    .graphite-box { background:var(--graphite-bg); border:1px solid var(--graphite-border); border-radius:12px; color:#d1d5db; }
-    .graphite-search { background:var(--graphite-bg); border:1px solid var(--graphite-border); color:#fde68a; }
-    .graphite-search::placeholder { color:var(--graphite-muted); }
-    .graphite-search:focus { border-color:#f59e0b; box-shadow:0 0 0 3px rgba(245,158,11,.18); }
-    .graphite-pill { flex:1 1 108px; background:var(--graphite-bg); color:#d1d5db; border:1px solid var(--graphite-border); border-radius:10px; padding:8px 10px; font-size:.84rem; font-weight:700; cursor:pointer; text-align:center; }
-    .graphite-pill:hover { background:var(--graphite-alt); color:#fde68a; }
-    .graphite-pill.active-g { background:#2d3139; color:#fbbf24; border-color:#d97706; }
-    .diritti-card { background:var(--graphite-bg); border:1px solid var(--graphite-border); border-left:4px solid #d97706; border-radius:12px; padding:15px 16px; display:flex; flex-direction:column; gap:9px; box-shadow:0 3px 10px rgba(0,0,0,.28); }
-    .diritti-card:hover { background:#202328; border-color:#4b5563; }
-    .diritti-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; font-size:.76rem; color:var(--graphite-muted); font-weight:700; }
-    .diritti-title { font-size:1.03rem; font-weight:800; color:#fbbf24; line-height:1.38; text-decoration:none; }
-    .diritti-title:hover { color:#fde68a; text-decoration:underline; }
-    .diritti-desc { font-size:.86rem; color:#a8b3c2; line-height:1.48; }
+    /* DIRITTI TV — PULITO & AD ALTA LEGGIBILITA' */
+    .diritti-card { background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--blue); border-radius:12px; padding:16px 17px; display:flex; flex-direction:column; gap:9px; box-shadow:0 3px 10px rgba(0,0,0,.14); transition:border-color .15s,transform .15s; }
+    .diritti-card:hover { background:var(--surface-alt); border-color:var(--border-strong); transform:translateY(-1px); }
+    .diritti-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; font-size:.77rem; color:var(--muted); font-weight:700; }
+    .diritti-source-pill { display:inline-flex; align-items:center; gap:5px; color:var(--blue-light); background:var(--blue-bg); border:1px solid var(--blue-border); padding:2px 9px; border-radius:999px; font-size:.73rem; font-weight:800; }
+    .diritti-title { font-size:1.06rem; font-weight:800; color:var(--text); line-height:1.38; text-decoration:none; }
+    .diritti-title:hover { color:var(--blue-light); text-decoration:underline; }
+    .diritti-desc { font-size:.87rem; color:var(--text-dim); line-height:1.52; }
     .diritti-ch-list { display:flex; flex-wrap:wrap; gap:5px; margin-top:2px; }
-    .diritti-ch-chip { font-size:.72rem; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--graphite-alt); border:1px solid var(--graphite-border); color:#fcd34d; }
+    .diritti-ch-chip { font-size:.72rem; font-weight:700; padding:2px 9px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border-strong); color:var(--text-dim); }
 
-    /* PODI STILE APP FIS */
-    .olim-card { background:var(--graphite-bg); border:1px solid var(--graphite-border); border-left:4px solid var(--blue); border-radius:12px; padding:14px 15px; display:flex; flex-direction:column; gap:9px; }
+    /* SPORT OLIMPICI — CHIAREZZA PER GIORNO, GARA & AZZURRI */
+    .olim-card { background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--blue); border-radius:12px; padding:14px 15px; display:flex; flex-direction:column; gap:9px; box-shadow:0 3px 10px rgba(0,0,0,.14); }
     .olim-card.has-ita { border-left-color:var(--free); }
-    .olim-hdr { display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; font-size:.74rem; color:var(--graphite-muted); font-weight:700; text-transform:uppercase; letter-spacing:.03em; }
-    .olim-title { font-size:1.02rem; font-weight:800; color:#fde68a; }
+    .olim-hdr { display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; font-size:.75rem; color:var(--muted); font-weight:700; }
+    .olim-disc-badge { display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px; font-size:.74rem; font-weight:800; background:var(--blue-bg); color:var(--blue-light); border:1px solid var(--blue-border); }
+    .olim-title { font-size:1.07rem; font-weight:800; color:var(--text); line-height:1.3; }
+    .olim-sub { font-size:.78rem; color:var(--muted); font-weight:600; margin-top:-4px; }
     .podium-list { display:flex; flex-direction:column; gap:6px; margin-top:2px; }
-    .podium-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:7px 10px; border-radius:8px; background:var(--graphite-alt); border:1px solid var(--graphite-border); font-size:.86rem; }
-    .podium-row.ita { border-color:var(--free-border); background:rgba(16,185,129,.11); }
-    .podium-left { display:flex; align-items:center; gap:9px; min-width:0; color:#e5e7eb; }
-    .rank-box { width:26px; height:24px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; font-weight:900; font-size:.82rem; flex-shrink:0; background:#374151; color:#f3f4f6; }
-    .rank-box.r1 { background:linear-gradient(135deg,#eab308,#ca8a04); color:#111827; }
-    .rank-box.r2 { background:linear-gradient(135deg,#cbd5e1,#94a3b8); color:#111827; }
-    .rank-box.r3 { background:linear-gradient(135deg,#d97706,#b45309); color:#fff; }
+    .podium-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:7px 10px; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); font-size:.86rem; }
+    .podium-row.ita { border-color:var(--free-border); background:var(--free-bg); }
+    .podium-left { display:flex; align-items:center; gap:9px; min-width:0; color:var(--text); }
+    .rank-box { width:26px; height:24px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; font-weight:900; font-size:.82rem; flex-shrink:0; background:var(--border-strong); color:#fff; }
+    .rank-box.r1 { background:linear-gradient(135deg,#f59e0b,#d97706); color:#fff; }
+    .rank-box.r2 { background:linear-gradient(135deg,#94a3b8,#64748b); color:#fff; }
+    .rank-box.r3 { background:linear-gradient(135deg,#b45309,#92400e); color:#fff; }
     .podium-name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:600; }
-    .podium-right { display:flex; align-items:center; gap:7px; flex-shrink:0; font-variant-numeric:tabular-nums; font-size:.81rem; color:#cbd5e1; font-weight:700; }
-    .flag-img { width:22px; height:15px; border-radius:2px; object-fit:cover; box-shadow:0 0 0 1px rgba(255,255,255,.18); flex-shrink:0; }
-    .wr-pill { background:rgba(239,68,68,.2); color:#fca5a5; border:1px solid rgba(248,113,113,.45); padding:1px 5px; border-radius:4px; font-size:.66rem; font-weight:800; }
+    .podium-right { display:flex; align-items:center; gap:7px; flex-shrink:0; font-variant-numeric:tabular-nums; font-size:.81rem; color:var(--text-dim); font-weight:700; }
+    .ita-note-box { margin-top:2px; padding:7px 10px; border-radius:8px; background:var(--free-bg); border:1px solid var(--free-border); color:var(--text-dim); font-size:.79rem; line-height:1.45; }
+    .ita-note-box strong { color:var(--free); }
+    .flag-img { width:22px; height:15px; border-radius:2px; object-fit:cover; box-shadow:0 0 0 1px rgba(148,163,184,.3); flex-shrink:0; }
+    .wr-pill { background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); padding:1px 5px; border-radius:4px; font-size:.66rem; font-weight:800; }
     .wins-grid { display:flex; flex-direction:column; gap:7px; }
-    .wins-row { display:grid; grid-template-columns:40px 1fr auto; align-items:center; gap:10px; background:var(--graphite-bg); border:1px solid var(--graphite-border); border-radius:10px; padding:10px 13px; }
+    .wins-row { display:grid; grid-template-columns:40px 1fr auto; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 13px; }
     .wins-row.ita { border-left:4px solid var(--free); }
-    .wins-rank { font-weight:900; font-size:1rem; color:var(--graphite-muted); text-align:center; }
-    .wins-name { display:flex; align-items:center; gap:7px; font-weight:800; font-size:.96rem; color:#fde68a; }
-    .wins-disc { font-size:.75rem; color:var(--graphite-muted); font-weight:700; margin-top:2px; }
+    .wins-rank { font-weight:900; font-size:1rem; color:var(--muted); text-align:center; }
+    .wins-name { display:flex; align-items:center; gap:7px; font-weight:800; font-size:.96rem; color:var(--text); }
+    .wins-disc { font-size:.75rem; color:var(--muted); font-weight:700; margin-top:2px; }
     .wins-counts { display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; align-items:center; }
-    .win-pill { font-size:.76rem; font-weight:800; padding:3px 9px; border-radius:999px; background:var(--graphite-alt); border:1px solid var(--graphite-border); color:#cbd5e1; }
-    .win-pill.gold { background:rgba(250,204,21,.14); color:#fde047; border-color:rgba(250,204,21,.45); }
+    .win-pill { font-size:.76rem; font-weight:800; padding:3px 9px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border); color:var(--text-dim); }
+    .win-pill.gold { background:var(--blue-bg); color:var(--blue-light); border-color:var(--blue-border); }
 
     .empty-msg { text-align:center; padding:28px 18px; background:var(--surface); border:1px solid var(--border); border-radius:12px; color:var(--muted); margin-top:12px; }
     .hint-jumps { margin-top:12px; display:flex; justify-content:center; flex-wrap:wrap; gap:8px; }
-    .hint-btn { background:var(--blue-bg); color:var(--blue); border:1px solid var(--blue-border); padding:5px 12px; border-radius:999px; font-size:.81rem; font-weight:700; cursor:pointer; }
-    .hint-btn:hover { background:rgba(56,189,248,.24); color:#fff; }
+    .hint-btn { background:var(--blue-bg); color:var(--blue-light); border:1px solid var(--blue-border); padding:5px 12px; border-radius:999px; font-size:.81rem; font-weight:700; cursor:pointer; }
+    .hint-btn:hover { background:rgba(56,189,248,.24); color:var(--text); }
 
     .channels-directory { margin-top:34px; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px; }
     .channels-directory h2 { font-size:1.02rem; margin-bottom:12px; }
@@ -249,7 +264,7 @@
 
     .admin-toggle-wrap { margin-top:18px; text-align:right; }
     .admin-toggle-btn { background:transparent; border:1px dashed var(--border-strong); color:var(--muted); font-size:.76rem; font-weight:700; padding:5px 11px; border-radius:8px; cursor:pointer; }
-    .admin-toggle-btn:hover { color:#fff; border-color:var(--blue); }
+    .admin-toggle-btn:hover { color:var(--text); border-color:var(--blue); }
     .admin-box { display:none; margin-top:12px; background:var(--surface); border:1px solid var(--blue-border); border-radius:12px; padding:16px; }
     .admin-box.open { display:block; }
     .admin-box h3 { font-size:.96rem; color:var(--blue-light); margin-bottom:10px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
@@ -264,9 +279,9 @@
     .admin-btn.danger { background:var(--live-bg); color:var(--live); border-color:var(--live-border); }
     .admin-note { font-size:.76rem; color:var(--muted); margin-bottom:10px; line-height:1.45; }
 
-    .scroll-top-btn { position:fixed; right:18px; bottom:18px; width:42px; height:42px; border-radius:50%; background:linear-gradient(135deg,#0284c7,#059669); color:#fff; border:1px solid var(--blue-border); font-size:1.15rem; font-weight:800; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,.5); display:none; align-items:center; justify-content:center; z-index:50; }
+    .scroll-top-btn { position:fixed; right:18px; bottom:18px; width:42px; height:42px; border-radius:50%; background:linear-gradient(135deg,#0284c7,#059669); color:#fff; border:1px solid var(--blue-border); font-size:1.15rem; font-weight:800; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,.4); display:none; align-items:center; justify-content:center; z-index:50; }
     .scroll-top-btn.visible { display:flex; }
-    .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px); background:#0f172a; color:#34d399; border:1px solid var(--free-border); padding:8px 16px; border-radius:999px; font-size:.83rem; font-weight:700; box-shadow:0 8px 24px rgba(0,0,0,.5); opacity:0; pointer-events:none; transition:all .22s; z-index:99; }
+    .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px); background:#0f172a; color:#34d399; border:1px solid var(--free-border); padding:8px 16px; border-radius:999px; font-size:.83rem; font-weight:700; box-shadow:0 8px 24px rgba(0,0,0,.45); opacity:0; pointer-events:none; transition:all .22s; z-index:99; }
     .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
   </style>
 </head>
@@ -280,6 +295,7 @@
       <span id="heroStatsPill" class="hero-pill guide-badge" style="display:none;"></span>
       <span class="hero-pill creator-badge">⚽ Creata da <strong>Semprejuve</strong></span>
       <span id="botStatus" class="hero-pill bot-status" style="display:none;"></span>
+      <button type="button" id="themeToggleBtn" class="hero-pill theme-btn" title="Cambia tema Chiaro / Scuro">☀️ Tema Chiaro</button>
     </div>
   </header>
 
@@ -376,14 +392,14 @@
             <a href="https://www.rtve.es/play/videos/directos/" target="_blank" rel="noopener">RTVE / Teledeporte / Movistar</a>
             <a href="https://www.rtp.pt/play/direto" target="_blank" rel="noopener">RTP Play / Sport TV PT</a>
             <a href="https://auvio.rtbf.be/" target="_blank" rel="noopener">RTBF / VRT / VTM 2 / Club RTL</a>
-            <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI / SRF / RTS CH</a>
+            <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI La 2 / RSI Play CH</a>
             <a href="https://on.orf.at/live" target="_blank" rel="noopener">ORF / ServusTV AT</a>
             <a href="https://sport.ceskatelevize.cz/" target="_blank" rel="noopener">ČT sport CZ</a>
             <a href="https://mediaklikk.hu/m4-sport/" target="_blank" rel="noopener">M4 Sport HU</a>
             <a href="https://www.tvrplus.ro/" target="_blank" rel="noopener">TVR / Digi / Prima RO</a>
             <a href="https://wesport.md/" target="_blank" rel="noopener">Moldova 1 / We Sport MD</a>
-            <a href="https://hrti.hrt.hr/" target="_blank" rel="noopener">HRT / RTS / BHT / Arena</a>
-            <a href="https://tvsh.rtsh.al/" target="_blank" rel="noopener">RTSH Sport / Tring / Art AL</a>
+            <a href="https://www.tvarenasport.com/" target="_blank" rel="noopener">HRT / RTS / BHT / Arena 1-10</a>
+            <a href="https://artmotion.net/" target="_blank" rel="noopener">RTSH / SuperSport / Tring / Art Sport 1-6</a>
             <a href="https://www.magentatv.gr/" target="_blank" rel="noopener">ERTFlix / Magenta Sport GR</a>
             <a href="https://play.tv3.lt/" target="_blank" rel="noopener">LRT / TV3 / TV6 LT-LV</a>
             <a href="https://suspilne.media/sport/" target="_blank" rel="noopener">SLO 2 / ETV / Suspilne UA</a>
@@ -493,47 +509,47 @@
 
     <section id="tabDiritti" class="tab-section">
       <div class="search-wrap">
-        <input type="text" id="dirittiSearch" class="search-box graphite-search" placeholder="🔍 Cerca piattaforma, canale della guida, lega o accordo TV (es. DAZN, Sky, RTL, Sportdigital, LBA TV)..." />
+        <input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca piattaforma, canale della guida, lega o accordo TV (es. DAZN, Sky, RTL, Sportdigital, LBA TV)..." />
       </div>
       <div class="type-row" id="dirittiFilters">
-        <button type="button" class="graphite-pill active-g" data-dcat="Tutti">🌍 Tutte le notizie</button>
-        <button type="button" class="graphite-pill" data-dcat="Calcio">⚽ Calcio</button>
-        <button type="button" class="graphite-pill" data-dcat="Motori">🏎️ Motori</button>
-        <button type="button" class="graphite-pill" data-dcat="Sport USA & Basket">🏀 USA &amp; Basket</button>
-        <button type="button" class="graphite-pill" data-dcat="Olimpici & Altri">🏅 Olimpici</button>
-        <button type="button" class="graphite-pill" data-dcat="Media & OTT">📡 Media &amp; OTT</button>
+        <button type="button" class="type-pill active" data-dcat="Tutti">🌍 Tutte le notizie</button>
+        <button type="button" class="type-pill" data-dcat="🇮🇹 Italia">🇮🇹 Italia</button>
+        <button type="button" class="type-pill" data-dcat="🇪🇺 Europa & Coppe">🇪🇺 Europa &amp; Coppe</button>
+        <button type="button" class="type-pill" data-dcat="🏅 Motori & Olimpici">🏅 Motori &amp; Olimpici</button>
+        <button type="button" class="type-pill" data-dcat="📡 Media & Streaming">📡 Media &amp; Streaming</button>
       </div>
-      <div class="toolbar-row graphite-box"><span id="dirittiStatus">Seleziona questa sezione per caricare le notizie sui diritti TV dei canali in guida...</span></div>
+      <div class="toolbar-row"><span id="dirittiStatus">Seleziona questa sezione per caricare le notizie sui diritti TV dei canali in guida...</span></div>
       <div id="dirittiContainer" class="events-grid"></div>
     </section>
 
     <section id="tabOlimpici" class="tab-section">
       <div class="type-row" id="olimpiciFilters">
-        <button type="button" class="graphite-pill active-g" data-olim="gare">🏅 Podi &amp; Risultati (Top 3)</button>
-        <button type="button" class="graphite-pill" data-olim="vittorie">🏆 Contatore Vittorie</button>
-        <button type="button" class="graphite-pill" id="olimItaBtn">🇮🇹 Solo Italiani</button>
+        <button type="button" class="type-pill active" data-olim="gare">🏅 Podi &amp; Risultati (Top 3)</button>
+        <button type="button" class="type-pill" data-olim="vittorie">🏆 Contatore Vittorie</button>
+        <button type="button" class="type-pill" id="olimItaBtn">🇮🇹 Solo Italiani</button>
       </div>
       <div class="filters-grid" style="margin-bottom:10px;">
         <div>
           <label class="filter-label" for="olimDiscSelect">Disciplina Olimpica</label>
-          <select id="olimDiscSelect" class="filter-select" style="background-color:var(--graphite-bg);border-color:var(--graphite-border);color:#fde68a;">
+          <select id="olimDiscSelect" class="filter-select">
             <option value="Tutte">🏅 Tutte le discipline olimpiche</option>
           </select>
         </div>
         <div>
           <label class="filter-label" for="olimSearch">Cerca atleta, nazione o gara</label>
-          <input type="text" id="olimSearch" class="search-box graphite-search" style="padding:10px 14px;" placeholder="🔍 Es. Goggia, Brignone, Odermatt, ITA, Discesa..." />
+          <input type="text" id="olimSearch" class="search-box" style="padding:10px 14px;" placeholder="🔍 Es. Macchi, Vötter, Goggia, Halfpipe, Monobob..." />
         </div>
       </div>
-      <div class="toolbar-row graphite-box"><span id="olimpiciStatus">Caricamento podi olimpici (dal 12/12/2026)...</span></div>
+      <div class="toolbar-row"><span id="olimpiciStatus">Caricamento podi olimpici (dal 12/12/2026)...</span></div>
       <div id="olimpiciContainer"></div>
     </section>
   </div>
 
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
   <div id="toast" class="toast"></div>
+
   <script>
-    const MAGAZINE_KEY = "Programmi & Magazine", STORAGE_KEY = "guidaTvSportiva_v2", FAVS_KEY = "guidaTvSportFavs_v1", GH_PAT_KEY = "guidaTvGhPat_v1", PREVIEW_CHANNELS_COUNT = 3;
+    const MAGAZINE_KEY = "Programmi & Magazine", STORAGE_KEY = "guidaTvSportiva_v2", FAVS_KEY = "guidaTvSportFavs_v1", GH_PAT_KEY = "guidaTvGhPat_v1", THEME_KEY = "guidaTvTheme_v1", PREVIEW_CHANNELS_COUNT = 3;
     const GH_REPO = "semprejuve/guida-tv", MANUAL_FILE = "manual_events.json";
 
     const SPORT_GROUPS = {
@@ -558,6 +574,7 @@
     }
 
     const REMOVED_CHANNELS = new Set([
+      "RSI La 1","SRF 1","SRF zwei","SRF info","RTS 1","RTS 2","RTS Un","RTS Deux","MASL+",
       "Disney+ BR","SporTV","SporTV 2","SporTV 3","Prime Video BR","ESPN BR","ESPN 2 BR","ESPN 3 BR","ESPN 4 BR","ESPN Brasil","BandSports","Premiere","Premiere 2","Premiere 3",
       "ESPN+","ESPN MX","ESPN 2 MX","ESPN 3 MX","ESPNU","Peacock","DAZN UK","TSN","Sportsnet","Sportsnet One","Sportsnet 360","RDS","RDS2","RDS Info",
       "Band","Esporte na Band (YouTube)","N Sports","N Sports (YouTube)","Red Bull TV","ČT sport Plus","CT sport Plus",
@@ -575,11 +592,12 @@
       "Outside","Outside TV","Outside+","Canal 5 MX","BWF TV (YouTube)","RIK 1","RIK 2","Omega CY","Sigma CY","ANT1 CY","Alpha CY"
     ]);
 
-    const BLOCKED_CH_RE = /^(?:abc(?:\s+(?:east|west|hd|network|news|\d+))?|tnt(?:\s+(?:east|west|hd|drama))?|unim[áa]s|trutv|usa\s*network|espnu|espn\s*u|cbs\s*sports?\s*(?:network|net|hq)|nfl\s*channel|f1\s*channel|pga\s*tour|uefa\s*champions\s+league|mlb(?:\s*channel)?|nba(?:\s*fast)?(?:\s*channel)?|nhl(?:\s*channel)?|fox\s*sports?(?:\s*now)?|si\s*tv|tennis\+|pfl(?:\s+mma)?|team\s+usa\s+tv|azteca\s+deportes\s+network|canela(?:\.tv)?\s*deportes?|estrella(?:\s*tv)?\s*deportes?|fuel\s*tv|ryz\b.*|hbcugo\b.*|acc\s*(?:digital|network)\b.*|big\s*12\b.*|speed\s*sport\b.*|racing\s*america\b.*|floracing\b.*|scripps\s*sports?\b.*|one\s+championship\s+tv|vix\s+premium|fast\s*sports?|outside(?:\s*(?:tv|\+))?|canal\s*5\s*mx|band(?:\s*tv|\s*sp)?|rptv|tv5\s*ph|ptv\s*4|vtv\s*(?:[12356]|c[aầ]n\s*th[oơ]))$|\b(?:a\s*bola\s*tv|univision|tudn|stvr\s*:?[šs]port|tv\s*2\s*dk|ehf\s*\.?\s*tv|ayozat\w*|claro\s*sports?|v[ôo]lei\s*brasil|cev\s*volleyball\s*\(youtube\)|bwf\s*tv|lfctv|gallop\s*tv|msg\w*|chsn|fox\s*(?:cricket|soccer)|willow\w*|altitude|nba\s*league\s*pass|joj\s*[sš]port|cosmote|novasports?|nova\s*sport|sportklub|sportsgrid|qello|espn\s*(?:mx|br|\+|u)|espn\s*brasil(?!\s*\(youtube\))|nbc\w*|cnbc|universo|telemundo(?!\s+deportes\s+ahora)|rds\d*|peacock|bbc\s*r5|inter\s*tv|btv\d*|sporting\s*tv|porto\s*canal|match!\s*(?:football|premier|arena|game|strana)|матч!\s*(?:футбол|премьер|арена|игра|страна)|spotv\w*|one\s*sports\+?|rik\s*[12]|cytavision|cablenet|primetel|n\s*sports|red\s*bull\s*tv|[čc]t\s*sport\s*plus)/i;
-    const PAY_FORCE_RE = /\b(?:sky\s*sp\w*(?!\s*open)|dazn\s*[1-9]|dazn\s+(?:it|de|fr|es|pt|laliga|f1)|espn\w*|eurosport|bein(?!\s*sports?\s*xtra)|tnt\s*sport|premier\s*sport|viaplay|arena\s*(?:sport|premium|fight)|supersport|tring\s*sport|art\s*sport|magentasport|magenta\s*sport|dyn\b|canal\+|movistar|m\+\s*|sport\s*tv|eleven\s*sports|polsat\s*sport|fox\s*(?:deportes|cricket|soccer)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|s\s*sport|sportdigital\w*|tudn|prime\s*video|disney\+|discovery\+|hbo\s*max|spotv\w*|one\s*sports\+|the\s*rugby\s*channel|como\s*tv|lba\s*tv)/i;
-    const BAD_EVENT_RE = /\b(?:riunione\s+internazionale|ekaterinburg|radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|london\s+city\s+lionesses|dukes\s+klosterneuburg|gunners\s+oberwart|binicilik|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey|bristol\s+flyers|leicester\s+riders|cheshire\s+phoenix|eisenach|ostrowia|wetzlar|im\s+west|hinnehmen|gelingt\s+zuhause|wiedergutmachung|remis\s*[-–—]|retransmisja|a-?league(?:\s+(?:men|women))?|australian\s+a-?league|auckland\s+fc|sydney\s+fc|delta\s*[-–—]\s*lusitanos|campeonato\s+nacional\s+(?:de\s+)?honra)\b/i;
+    const BLOCKED_CH_RE = /^(?:abc(?:\s+(?:east|west|hd|network|news|\d+))?|tnt(?:\s+(?:east|west|hd|drama))?|unim[áa]s|trutv|usa\s*network|espnu|espn\s*u|cbs\s*sports?\s*(?:network|net|hq)|nfl\s*channel|f1\s*channel|pga\s*tour|uefa\s*champions\s+league|mlb(?:\s*channel)?|nba(?:\s*fast)?(?:\s*channel)?|nhl(?:\s*channel)?|fox\s*sports?(?:\s*now)?|si\s*tv|tennis\+|pfl(?:\s+mma)?|team\s+usa\s+tv|azteca\s+deportes\s+network|canela(?:\.tv)?\s*deportes?|estrella(?:\s*tv)?\s*deportes?|fuel\s*tv|ryz\b.*|hbcugo\b.*|acc\s*(?:digital|network)\b.*|big\s*12\b.*|speed\s*sport\b.*|racing\s*america\b.*|floracing\b.*|scripps\s*sports?\b.*|one\s+championship\s+tv|vix\s+premium|fast\s*sports?|outside(?:\s*(?:tv|\+))?|canal\s*5\s*mx|masl\+?|rsi\s*la\s*1(?:\s*hd)?|srf\s*(?:1|2|zwei|info)(?:\s*hd)?|rts\s*(?:un|deux)(?:\s*hd)?|band(?:\s*tv|\s*sp)?|rptv|tv5\s*ph|ptv\s*4|vtv\s*(?:[12356]|c[aầ]n\s*th[oơ]))$|\b(?:a\s*bola\s*tv|univision|tudn|stvr\s*:?[šs]port|tv\s*2\s*dk|ehf\s*\.?\s*tv|ayozat\w*|claro\s*sports?|v[ôo]lei\s*brasil|cev\s*volleyball\s*\(youtube\)|bwf\s*tv|lfctv|gallop\s*tv|msg\w*|chsn|fox\s*(?:cricket|soccer)|willow\w*|altitude|nba\s*league\s*pass|joj\s*[sš]port|cosmote|novasports?|nova\s*sport|sportklub|sportsgrid|qello|espn\s*(?:mx|br|\+|u)|espn\s*brasil(?!\s*\(youtube\))|nbc\w*|cnbc|universo|telemundo(?!\s+deportes\s+ahora)|rds\d*|peacock|bbc\s*r5|inter\s*tv|btv\d*|sporting\s*tv|porto\s*canal|match!\s*(?:football|premier|arena|game|strana)|матч!\s*(?:футбол|премьер|арена|игра|страна)|spotv\w*|one\s*sports\+?|rik\s*[12]|cytavision|cablenet|primetel|n\s*sports|red\s*bull\s*tv|[čc]t\s*sport\s*plus)/i;
+    const PAY_FORCE_RE = /\b(?:sky\s*sp\w*(?!\s*open)|dazn\s*[1-9]|dazn\s+(?:it|de|fr|es|pt|laliga|f1)|espn\w*|eurosport|bein(?!\s*sports?\s*xtra)|tnt\s*sport|premier\s*sport|viaplay|arena\s*(?:sport|premium|fight|tenis|adrenalin)|supersport|tring\s*sport|art\s*sport|art\s*motion|artmotion|magentasport|magenta\s*sport|dyn\b|canal\+|movistar|m\+\s*|sport\s*tv|eleven\s*sports|polsat\s*sport|fox\s*(?:deportes|cricket|soccer)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|s\s*sport|sportdigital\w*|tudn|prime\s*video|disney\+|discovery\+|hbo\s*max|spotv\w*|one\s*sports\+|the\s*rugby\s*channel|como\s*tv|lba\s*tv)/i;
+    const BAD_EVENT_RE = /\b(?:riunione\s+internazionale|ekaterinburg|masl\+?|major\s+arena\s+soccer|arena\s+soccer|empire\s+strykers|san\s+diego\s+sockers|milwaukee\s+wave|chevalier|princesse|migali|radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|london\s+city\s+lionesses|dukes\s+klosterneuburg|gunners\s+oberwart|binicilik|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey|bristol\s+flyers|leicester\s+riders|cheshire\s+phoenix|eisenach|ostrowia|wetzlar|im\s+west|hinnehmen|gelingt\s+zuhause|wiedergutmachung|remis\s*[-–—]|retransmisja|a-?league(?:\s+(?:men|women))?|australian\s+a-?league|auckland\s+fc|sydney\s+fc|delta\s*[-–—]\s*lusitanos|campeonato\s+nacional\s+(?:de\s+)?honra)\b/i;
     const JUNIOR_EXCL_RE = /\b(?:junior|junioren|juniorky|juniorzy)\b/i;
     const ALBANIA_CALCIO_RE = /\b(?:feronikeli|drenica|ballkani|llapi|prishtina|pristina|drita|gjilani|malisheva|dukagjini|ferizaj|tirana|partizani|vllaznia|egnatia|teuta|sk[ëe]nderbeu|elbasani|dinamo\s+city)\b/i;
+    const CZECH_CALCIO_RE = /\b(?:chance\s+liga|fortuna\s+liga|mol\s+cup|1\.?\s*(?:[čc]esk[áa]|ceska)\s+liga|campionato\s+ceco|campeonato\s+(?:t)?checo|slavia\s+prag\w*|slavia\s+praha|sparta\s+prag\w*|sparta\s+praha|viktoria\s+plze[ňn]|ban[íi]k\s+ostrava|slovan\s+liberec|mlad[áa]\s+boleslav|sigma\s+olomouc|fk\s+jablonec|bohemians|hradec\s+kr[áa]lov[ée]|fk\s+teplice|karvin[áa]|pardubice|slov[áa]cko|dukla\s+praha|fc\s+zl[íi]n|[čc]esk[ée]\s+bud[ěe]jovice)\b/i;
     const CYPRUS_SLOVAKIA_RE = /\b(?:apoel|omonia|pafos|anorthosis|aek\s+larnaca|apollon\s+limassol|ael\s+limassol|aris\s+limassol|cyprus\s+first|campionato\s+cipriota|[žz]ilina|podbrezov[áa]|slovan\s+bratislava|spartak\s+trnava|dunajsk[áa]\s+streda|ru[žz]omberok|nik[eé]\s+liga)\b/i;
     const HUNGARY_CROATIA_RE = /\b(?:otp\s+bank\s+liga|magyar\s+kupa|campionato\s+ungherese|ferencv[áa]ros|gy[őo]ri\s+eto|zalaegerszeg|honv[ée]d|mtk|debrecen|[úu]jpest|paks|di[óo]sgy[őo]r|supersport\s+hnl|prva\s+hnl|campionato\s+croato|hajduk\s+split|rijeka|osijek|dinamo\s+zagreb|slaven\s+belupo|istra\s+1961)\b/i;
     const GOLF_MAJORS_RE = /\b(?:the\s+masters|masters\s+tournament|augusta\s+national|pga\s+championship|u\.?s\.?\s+open|the\s+open(?:\s+championship)?|british\s+open|ryder\s+cup|solheim\s+cup|presidents\s+cup)\b/i;
@@ -590,19 +608,26 @@
       "Calcio":"⚽","Pallavolo":"🏐","Basket & NBA":"🏀","Formula 1":"🏎️","MotoGP":"🏍️","Tennis":"🎾","Sci Alpino":"⛷️","Sci Freestyle":"🎿","Snowboard":"🏂",
       "Biathlon & Fondo":"🎿","Bob & Skeleton":"🛷","Pattinaggio":"⛸️","Hockey su ghiaccio":"🏒","Pallamano":"🤾","Pallanuoto":"🤽",
       "Rugby":"🏉","UFC & MMA":"🥊","Cricket":"🏏","Tiro a Segno":"🎯","Nuoto":"🏊","Atletica":"🏃","Ciclismo":"🚴",
-      "Baseball":"⚾","Golf":"⛳","Snooker & Darts":"🎱","Ginnastica":"🤸","Scherma":"🤺",
+      "Baseball":"⚾","Golf":"⛳","Snooker & Darts":"🎯","Ginnastica":"🤸","Scherma":"🤺",
       "Vela":"⛵","Canottaggio":"🚣","Football Americano":"🏈","College Football":"🎓","Programmi & Magazine":"📺"
+    };
+    const OLIM_ICONS = {
+      "Sci Alpino":"⛷️","Sci Freestyle":"🎿","Snowboard":"🏂","Biathlon":"🎯","Sci di Fondo":"🎿",
+      "Salto con gli Sci":"🦅","Combinata Nordica":"🎿","Slittino":"🛷","Bob":"🛷","Skeleton":"🛷",
+      "Speed Skating":"⛸️","Short Track":"⛸️","Pattinaggio Artistico":"⛸️","Scherma":"🤺",
+      "Tiro a Segno":"🎯","Nuoto":"🏊","Atletica":"🏃","Ciclismo":"🚴","Arti Marziali":"🥋"
     };
     const SPORT_ACCENTS = {
       "Calcio":"#10b981","Formula 1":"#ef4444","MotoGP":"#ef4444","Basket & NBA":"#f97316","Tennis":"#84cc16",
       "Sci Alpino":"#06b6d4","Sci Freestyle":"#06b6d4","Snowboard":"#06b6d4","Biathlon & Fondo":"#06b6d4","Bob & Skeleton":"#06b6d4","Pattinaggio":"#06b6d4",
-      "Football Americano":"#f59e0b","College Football":"#f59e0b","Rugby":"#f59e0b","Pallavolo":"#6366f1","Pallamano":"#6366f1",
-      "Pallanuoto":"#6366f1","Cricket":"#14b8a6","Snooker & Darts":"#14b8a6","Tiro a Segno":"#14b8a6","Scherma":"#0ea5e9","Programmi & Magazine":"#a855f7"
+      "Football Americano":"#6366f1","College Football":"#6366f1","Rugby":"#6366f1","Pallavolo":"#8b5cf6","Pallamano":"#8b5cf6",
+      "Pallanuoto":"#8b5cf6","Cricket":"#14b8a6","Snooker & Darts":"#14b8a6","Tiro a Segno":"#14b8a6","Scherma":"#0ea5e9","Programmi & Magazine":"#a855f7"
     };
     const SPORT_DURATION_MINS = {
       "Calcio":125,"Basket & NBA":155,"Football Americano":210,"College Football":215,"Hockey su ghiaccio":165,"Tennis":200,
       "Formula 1":150,"MotoGP":110,"UFC & MMA":210,"Cricket":240,"Tiro a Segno":100,"Bob & Skeleton":90,"Baseball":200,
-      "Rugby":120,"Pallavolo":135,"Pallamano":105,"Pallanuoto":95,"Sci Alpino":120,"Sci Freestyle":120,"Snowboard":120,"Biathlon & Fondo":110,"Ciclismo":210,"Golf":240,"Scherma":120
+      "Rugby":120,"Pallavolo":135,"Pallamano":105,"Pallanuoto":95,"Sci Alpino":120,"Sci Freestyle":120,"Snowboard":120,
+      "Biathlon & Fondo":110,"Pattinaggio":140,"Atletica":150,"Nuoto":150,"Snooker & Darts":210,"Ciclismo":210,"Golf":240,"Scherma":120
     };
     const sportLabels = { "Programmi & Magazine":"Programmi Sportivi (DAZN IT)" };
 
@@ -632,7 +657,7 @@
     const CYR_MAP = {"а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"e","ж":"zh","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"h","ц":"ts","ч":"ch","ш":"sh","щ":"shch","ъ":"","ы":"y","ь":"","э":"e","ю":"yu","я":"ya","і":"i","ј":"j","љ":"lj","њ":"nj","ћ":"c","џ":"dz","ђ":"dj"};
     const GRE_MAP = {"α":"a","ά":"a","β":"v","γ":"g","δ":"d","ε":"e","έ":"e","ζ":"z","η":"i","ή":"i","θ":"th","ι":"i","ί":"i","ϊ":"i","ΐ":"i","κ":"k","λ":"l","μ":"m","ν":"n","ξ":"x","ο":"o","ό":"o","π":"p","ρ":"r","σ":"s","ς":"s","τ":"t","υ":"y","ύ":"y","ϋ":"y","ΰ":"y","φ":"f","χ":"ch","ψ":"ps","ω":"o","ώ":"o"};
     const TEAM_ALIASES = {
-      "italia":"italia","italien":"italia","italie":"italia","italy":"italia","germania":"germania","deutschland":"germania","allemagne":"germania","germany":"germany","alemanha":"germania","alemania":"germania",
+      "italia":"italia","italien":"italia","italie":"italia","italy":"italia","germania":"germania","deutschland":"germania","allemagne":"germania","germany":"germania","alemanha":"germania","alemania":"germania",
       "francia":"francia","frankreich":"francia","france":"francia","franca":"francia","spagna":"spagna","spanien":"spagna","espagne":"spagna","spain":"spagna","espanha":"spagna","espana":"spagna",
       "portogallo":"portogallo","portugal":"portogallo","inghilterra":"inghilterra","england":"inghilterra","angleterre":"inghilterra","inglaterra":"inghilterra","eng":"inghilterra",
       "svizzera":"svizzera","schweiz":"svizzera","suisse":"svizzera","switzerland":"svizzera","elvetia":"svizzera",
@@ -676,6 +701,21 @@
 
     let rawBaseEvents = [], manualBoxData = { aggiunti: [], nascosti: [] }, allEvents = [];
     let selectedSport = "Tutti", selectedCountry = "Tutti", selectedTimeSlot = "tutti", selectedTipo = "tutti", onlyFavorites = false, viewMode = "cards", selectedDay = "", searchQuery = "", showConcluded = false, lastRenderedDay = "", favKeys = new Set();
+
+    function applyTheme(mode) {
+      const isLight = mode === "light";
+      document.body.classList.toggle("light-theme", isLight);
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isLight ? "🌙 Tema Scuro" : "☀️ Tema Chiaro";
+    }
+    try {
+      applyTheme(localStorage.getItem(THEME_KEY) || "dark");
+    } catch (_) {}
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.body.classList.contains("light-theme") ? "dark" : "light";
+      applyTheme(next);
+      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    });
 
     function hasAdminToken() { return Boolean((localStorage.getItem(GH_PAT_KEY) || "").trim()); }
 
@@ -754,10 +794,10 @@
     function timeToMinutes(ora) { const m = /^(\d{1,2}):(\d{2})$/.exec((ora||"").trim()); return m ? parseInt(m[1],10)*60+parseInt(m[2],10) : 0; }
 
     function channelPriority(ev) {
-      const isPay = (ev.tipo||"free")==="pay" ? 20 : 0, p = ev.paese||"", c = (ev.canale||"").toLowerCase();
+      const isPay = (ev.tipo||"free")==="pay" ? 20 : 0, p = ev.paese||"";
       let rank = 15;
       if (p==="Italia") rank=1; else if (p==="Italia YouTube") rank=2; else if (p==="DAZN Free Italia"||p==="San Marino") rank=3;
-      else if (p==="Svizzera") rank=c.startsWith("rsi")?4:5; else if (p==="Germania"||p==="Austria") rank=6;
+      else if (p==="Svizzera") rank=4; else if (p==="Germania"||p==="Austria") rank=6;
       else if (p==="Francia"||p==="Inghilterra"||p==="Spagna") rank=7; else if (EU_COUNTRIES.includes(p)) rank=8;
       else if (YT_COUNTRIES.includes(p)) rank=10; else if (WORLD_COUNTRIES.includes(p)) rank=11;
       else if (p==="Giappone ABEMA Free") rank=12; else if (p.startsWith("DAZN Free")) rank=13;
@@ -805,6 +845,12 @@
     }
 
     function getEventSignature(ev) {
+      if (ev.sport === "Snooker & Darts") {
+        const raw = normSearch(`${ev.competizione||""} ${ev.evento||""}`), mins = timeToMinutes(ev.ora);
+        if (/pdc|world\s+darts|mondiali\s+pdc|svetsko\s+prvenstvo|darts\s*wm|freccette|pikado/.test(raw)) {
+          return { isMatch:false, full:`darts_pdc_${mins < 1020 ? "pom" : "ser"}` };
+        }
+      }
       if (["Sci Alpino","Sci Freestyle","Snowboard","Bob & Skeleton","Biathlon & Fondo"].includes(ev.sport)) {
         const raw = normSearch(`${ev.competizione||""} ${ev.evento||""}`), mins = timeToMinutes(ev.ora);
         let disc="race";
@@ -880,7 +926,7 @@
       return !a.isMatch && !b.isMatch && !a.isMotor && !b.isMotor && a.full.length>=4 && a.full===b.full;
     }
 
-    function cleanChannelLabel(ch) { return String(ch||"").replace(/^\s*\[[^\]]+\]\s*/,"").replace(/^(?:IT|DE|FR|ES|UK|DK|FI|NL|NO|PL|SE):\s*/i,"").trim(); }
+    function cleanChannelLabel(ch) { return String(ch||"").replace(/^\s*\[[^\]]+\]\s*/,"").replace(/^(?:IT|DE|FR|ES|UK|DK|FI|NL|NO|PL|SE|CH):\s*/i,"").trim(); }
 
     function formatDisplayTitle(ev) {
       let s = String(ev.evento||"").replace(/\s*\(\s*[lL]\s*\)\s*/g," ").replace(/,\s*flutlicht.*$/i,"").replace(/^(?:H\d{2}|FOOTBALL)\s+/i,"").replace(/^(?:Europei|Mondiali)(?:\s+femminili|\s+maschili)?,\s*/i,"").replace(/^(?:Qualificazioni\s+Mondiali|ICC\s+Cricket)\s*[,:-]\s*/i,"").trim();
@@ -1265,6 +1311,7 @@
     function sanitizeEvent(ev) {
       const ch = cleanChannelLabel(ev.canale);
       if (!ch || ["armenia","cipro","filippine","vietnam"].includes((ev.paese||"").toLowerCase()) || REMOVED_CHANNELS.has(ch) || BLOCKED_CH_RE.test(ch)) return null;
+      if (ev.paese === "Svizzera" && /^(?:rsi\s*la\s*1|srf\b|rts\b)/i.test(ch)) return null;
       if (ev.paese === "Messico" && /\bcanal\s*5\b/i.test(ch)) return null;
       if (ch.toLowerCase()==="tv6" && !["Svezia","Lituania","Lettonia"].includes(ev.paese)) return null;
       if (/eurosport/i.test(ch) && !["Italia","Germania"].includes(ev.paese)) return null;
@@ -1274,16 +1321,20 @@
       if (ev.sport === "Tiro a Segno" && ev.paese !== "YouTube" && (ev.ora >= "20:00" || ev.ora < "08:00")) return null;
       if (ev.paese === "Turchia" && ev.sport === "Basket & NBA" && !/nba|eurolega|eurocup|avrupa|mondiali|europei/i.test(ev.competizione||"")) return null;
       const fullTxt = `${ev.competizione||""} ${ev.evento||""}`;
+      if ((ch === "Sportitalia" || ch === "SoloCalcio") && ev.sport === "Calcio" && /\b(?:serie\s*a|champions\s+league|europa\s+league|conference\s+league|premier\s+league|la\s*liga|laliga|bundesliga|ligue\s*1)\b/i.test(fullTxt) && !/\b(?:primavera|under\s*(?:19|20)|u-?(?:19|20))\b/i.test(fullTxt)) return null;
+      const curMon = parseInt(getRomeNow().dateStr.slice(5,7), 10);
+      if (ch === "SuperTennis" && ((/\bus\s+open\b/i.test(fullTxt) && curMon !== 8 && curMon !== 9) || (/\baustralian\s+open\b/i.test(fullTxt) && curMon > 2) || (/\broland\s+garros\b/i.test(fullTxt) && curMon !== 5 && curMon !== 6) || (/\bwimbledon\b/i.test(fullTxt) && curMon !== 6 && curMon !== 7))) return null;
       const isU17U20 = /\b(?:fifa\s+u-?(?:17|20)|(?:mondiali|world\s+cup)[^.\n]{0,30}(?:u-?(?:17|20)|under\s*(?:17|20))|(?:italia|italy|spagna|spain)[^.\n]{0,20}(?:u-?17|under\s*17))\b/i.test(fullTxt);
       if (!isU17U20 && JUNIOR_EXCL_RE.test(fullTxt)) return null;
       if (ev.sport === "Golf" && !GOLF_MAJORS_RE.test(fullTxt)) return null;
-      if (!EURO_CUPS_CLIENT_RE.test(fullTxt) && (UK_SP_MINOR_RE.test(fullTxt) || HUNGARY_CROATIA_RE.test(fullTxt) || (ev.sport==="Calcio" && (ALBANIA_CALCIO_RE.test(fullTxt) || CYPRUS_SLOVAKIA_RE.test(fullTxt))))) return null;
+      if (!EURO_CUPS_CLIENT_RE.test(fullTxt) && (UK_SP_MINOR_RE.test(fullTxt) || HUNGARY_CROATIA_RE.test(fullTxt) || (ev.sport==="Calcio" && (CZECH_CALCIO_RE.test(fullTxt) || ALBANIA_CALCIO_RE.test(fullTxt) || CYPRUS_SLOVAKIA_RE.test(fullTxt))))) return null;
       if (BAD_EVENT_RE.test(fullTxt)) return null;
       if ((ev.evento||"").includes(" - ") && /\b(?:meias|semifinal|finale|quarti|ottavi)\b/i.test((ev.evento||"").split(" - ").pop()||"")) return null;
       const tipo = (ev.tipo === "free" && ev._force_free) ? "free" : (PAY_FORCE_RE.test(ch) && !(ev.paese||"").startsWith("DAZN Free") ? "pay" : (ev.tipo || "free"));
+      const paeseEff = /art\s*sport|artmotion/i.test(ch) ? "Albania" : ev.paese;
       let compClean = ev.competizione || "";
       if (/^australiano$/i.test(compClean.trim())) compClean = "A-League Men";
-      return { ...ev, canale: ch, tipo, competizione: compClean };
+      return { ...ev, canale: ch, paese: paeseEff, tipo, competizione: compClean };
     }
 
     function isHiddenByManual(ev) {
@@ -1475,18 +1526,18 @@
     });
 
     function inferDirittiCategory(x) {
-      if (x.categoria) return x.categoria;
-      const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${(x.canali||[]).join(" ")}`);
-      if (/formula 1|formel 1|\bf1\b|motogp|superbike|motorsport|rtl/.test(t) && /formula|motogp|f1|gp|motorsport/.test(t)) return "Motori";
-      if (/nba|eurolega|euroleague|lba|basket|nfl|nhl|mlb|endesa|ncaa/.test(t)) return "Sport USA & Basket";
-      if (/olimpi|sci|biathlon|nuoto|atletica|tennis|volley|pallamano|scherma|wimbledon|roland garros/.test(t)) return "Olimpici & Altri";
-      if (/serie a|champions|europa league|premier|laliga|bundesliga|ligue 1|coupe de france|coppa|pokal|sportdigital|calcio|football|fussball/.test(t)) return "Calcio";
-      return "Media & OTT";
+      const cat = String(x.categoria || "").trim();
+      if (["🇮🇹 Italia","🇪🇺 Europa & Coppe","🏅 Motori & Olimpici","📡 Media & Streaming"].includes(cat)) return cat;
+      const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""} ${(x.canali||[]).join(" ")}`);
+      if (/serie a|serie b|coppa italia|rai|mediaset|tv8|dazn italia|sky italia|calcio e finanza/.test(t)) return "🇮🇹 Italia";
+      if (/formula 1|formel 1|\bf1\b|motogp|superbike|olimpi|sci|biathlon|nuoto|atletica|tennis|scherma|wimbledon|roland garros/.test(t)) return "🏅 Motori & Olimpici";
+      if (/champions|europa league|conference|premier|laliga|bundesliga|ligue 1|uefa|fifa|coupe de france|pokal/.test(t)) return "🇪🇺 Europa & Coppe";
+      return "📡 Media & Streaming";
     }
 
     function loadDiritti() {
       fetch(`diritti_tv.json?v=${Date.now()}`).then(r=>r.json()).then(d => { dirittiData = d; renderDiritti(); })
-        .catch(()=>{ document.getElementById("dirittiContainer").innerHTML=`<div class="empty-msg graphite-box">📰 Nessuna notizia ancora disponibile (attendi il prossimo aggiornamento del bot).</div>`; });
+        .catch(()=>{ document.getElementById("dirittiContainer").innerHTML=`<div class="empty-msg">📰 Nessuna notizia ancora disponibile (attendi il prossimo aggiornamento del bot).</div>`; });
     }
     function renderDiritti() {
       if (!dirittiData) return;
@@ -1501,17 +1552,17 @@
       c.innerHTML = items.length ? items.map(x => `
         <div class="diritti-card">
           <div class="diritti-meta">
-            <span>📡 ${escapeHtml(x.fonte)} • ${escapeHtml(x._cat)}</span>
+            <span class="diritti-source-pill">📡 ${escapeHtml(x.fonte)} • ${escapeHtml(x._cat)}</span>
             <span class="ch-badge ${x.lingua==="IT"?"free":"pay"}">${escapeHtml(x.lingua||"IT")} • ${escapeHtml(x.data_str||x.data||"")}</span>
           </div>
           <a class="diritti-title" href="${escapeHtml(x.url||x.link||"#")}" target="_blank" rel="noopener">${escapeHtml(x.titolo)} ↗</a>
           ${x.riassunto?`<div class="diritti-desc">${escapeHtml(x.riassunto)}</div>`:""}
           ${(x.canali && x.canali.length)?`<div class="diritti-ch-list">${x.canali.map(ch=>`<span class="diritti-ch-chip">📺 ${escapeHtml(ch)}</span>`).join("")}</div>`:""}
-        </div>`).join("") : `<div class="empty-msg graphite-box">Nessuna notizia trovata per questi filtri.</div>`;
+        </div>`).join("") : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
     }
     document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(btn => btn.addEventListener("click", () => {
       dirittiCat = btn.dataset.dcat;
-      document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b => b.classList.toggle("active-g", b===btn));
+      document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b => b.classList.toggle("active", b===btn));
       renderDiritti();
     }));
     document.getElementById("dirittiSearch").addEventListener("input", e => { dirittiQ = e.target.value; renderDiritti(); });
@@ -1521,9 +1572,9 @@
         olimpiciData = d;
         const sel = document.getElementById("olimDiscSelect");
         const discs = [...new Set((d.gare||[]).map(g => g.disciplina || g.sport).filter(Boolean))].sort();
-        sel.innerHTML = `<option value="Tutte">🏅 Tutte le discipline olimpiche (${discs.length})</option>` + discs.map(ds => `<option value="${escapeHtml(ds)}">${escapeHtml(ds)}</option>`).join("");
+        sel.innerHTML = `<option value="Tutte">🏅 Tutte le discipline olimpiche (${discs.length})</option>` + discs.map(ds => `<option value="${escapeHtml(ds)}">${OLIM_ICONS[ds]||"🏅"} ${escapeHtml(ds)}</option>`).join("");
         renderOlimpici();
-      }).catch(()=>{ document.getElementById("olimpiciContainer").innerHTML=`<div class="empty-msg graphite-box">🏅 Sezione in attesa del primo aggiornamento automatico.</div>`; });
+      }).catch(()=>{ document.getElementById("olimpiciContainer").innerHTML=`<div class="empty-msg">🏅 Sezione in attesa del primo aggiornamento automatico.</div>`; });
     }
 
     function renderOlimpici() {
@@ -1536,33 +1587,57 @@
           if (olimOnlyIta && !g.has_ita) return false;
           if (q) {
             const pTxt = (g.podio||[]).map(p => `${p.atleta} ${p.naz}`).join(" ");
-            if (!normSearch(`${disc} ${g.competizione} ${g.gara||g.evento} ${g.luogo} ${pTxt}`).includes(q)) return false;
+            if (!normSearch(`${disc} ${g.competizione} ${g.gara||g.evento} ${g.luogo} ${g.italiani_nota||""} ${pTxt}`).includes(q)) return false;
           }
           return true;
         });
         document.getElementById("olimpiciStatus").textContent = `🏅 ${gare.length} gare olimpiche (${olimpiciData.anno || "dal 12/12/2026"}) • Aggiornato ${olimpiciData.aggiornato||""}`;
-        c.innerHTML = gare.length ? `<div class="events-grid">${gare.map(g => `
-          <div class="olim-card ${g.has_ita?"has-ita":""}">
-            <div class="olim-hdr">
-              <span>${escapeHtml(g.disciplina || g.sport)} • ${escapeHtml(g.competizione || "Coppa del Mondo")}${g.luogo?` (${escapeHtml(g.luogo)})`:""}</span>
-              <span>${g.has_ita?"🇮🇹 ":""}${escapeHtml(g.data)}</span>
-            </div>
-            <div class="olim-title">${escapeHtml(g.gara || g.evento)}</div>
-            <div class="podium-list">
-              ${(g.podio||[]).map((p, idx) => `
-                <div class="podium-row ${p.naz==="ITA"?"ita":""}">
-                  <div class="podium-left">
-                    <span class="rank-box r${idx+1}">${idx+1}</span>
-                    <span class="podium-name">${escapeHtml(p.atleta)}</span>
-                  </div>
-                  <div class="podium-right">
-                    ${getNocFlagImg(p.naz)}
-                    ${p.wr?`<span class="wr-pill">WR</span>`:""}
-                    ${p.tempo?`<span>${escapeHtml(p.tempo)}</span>`:""}
-                  </div>
-                </div>`).join("")}
-            </div>
-          </div>`).join("")}</div>` : `<div class="empty-msg graphite-box">🏅 Nessun podio trovato per questi filtri (monitoraggio attivo dal 12/12/2026).</div>`;
+        if (!gare.length) {
+          c.innerHTML = `<div class="empty-msg">🏅 Nessun podio trovato per questi filtri (monitoraggio attivo dal 12/12/2026).</div>`;
+          return;
+        }
+        const days = [...new Set(gare.map(g => g.data))].sort().reverse();
+        c.innerHTML = days.map(dayStr => {
+          const dayGare = gare.filter(g => g.data === dayStr);
+          return `
+            <div class="day-group">
+              <div class="day-header">
+                <span>📅 ${escapeHtml(formatDayLabel(dayStr))}</span>
+                <span class="slot-count">${dayGare.length} ${dayGare.length===1?"gara":"gare"}</span>
+              </div>
+              <div class="events-grid">
+                ${dayGare.map(g => {
+                  const disc = g.disciplina || g.sport || "Sport Olimpici";
+                  const icon = OLIM_ICONS[disc] || "🏅";
+                  const sub = `${g.competizione || "Coppa del Mondo"}${g.luogo ? ` • ${g.luogo}` : ""}`;
+                  return `
+                    <div class="olim-card ${g.has_ita?"has-ita":""}">
+                      <div class="olim-hdr">
+                        <span class="olim-disc-badge">${icon} ${escapeHtml(disc)}</span>
+                        <span>${g.has_ita?"🇮🇹 Azzurri":""}${g.fonte ? `${g.has_ita?" • ":""}${escapeHtml(g.fonte)}` : ""}</span>
+                      </div>
+                      <div class="olim-title">${escapeHtml(g.gara || g.evento)}</div>
+                      <div class="olim-sub">${escapeHtml(sub)}</div>
+                      <div class="podium-list">
+                        ${(g.podio||[]).map((p, idx) => `
+                          <div class="podium-row ${p.naz==="ITA"?"ita":""}">
+                            <div class="podium-left">
+                              <span class="rank-box r${idx+1}">${idx+1}</span>
+                              <span class="podium-name">${escapeHtml(p.atleta)}</span>
+                            </div>
+                            <div class="podium-right">
+                              ${getNocFlagImg(p.naz)}
+                              ${p.wr?`<span class="wr-pill">WR</span>`:""}
+                              ${p.tempo?`<span>${escapeHtml(p.tempo)}</span>`:""}
+                            </div>
+                          </div>`).join("")}
+                      </div>
+                      ${g.italiani_nota ? `<div class="ita-note-box"><strong>🇮🇹 Azzurri:</strong> ${escapeHtml(g.italiani_nota)}</div>` : ""}
+                    </div>`;
+                }).join("")}
+              </div>
+            </div>`;
+        }).join("");
       } else {
         const list = (olimpiciData.classifica_vittorie||[]).filter(a => {
           const disc = a.disciplina || a.sport || "";
@@ -1580,7 +1655,7 @@
                 ${getNocFlagImg(a.naz)}
                 <span>${escapeHtml(a.atleta)}</span>
               </div>
-              <div class="wins-disc">${escapeHtml(a.disciplina || a.sport)}</div>
+              <div class="wins-disc">${OLIM_ICONS[a.disciplina || a.sport] || "🏅"} ${escapeHtml(a.disciplina || a.sport)}</div>
             </div>
             <div class="wins-counts">
               <span class="win-pill gold">🥇 ${a.vittorie ?? a.oro ?? 0} Vitt.</span>
@@ -1588,13 +1663,13 @@
               <span class="win-pill">🥉 ${a.bronzi ?? a.bronzo ?? 0}</span>
               <span class="win-pill">Tot: ${a.podi ?? 0}</span>
             </div>
-          </div>`).join("")}</div>` : `<div class="empty-msg graphite-box">Nessun atleta trovato nel contatore per questi filtri.</div>`;
+          </div>`).join("")}</div>` : `<div class="empty-msg">Nessun atleta trovato nel contatore per questi filtri.</div>`;
       }
     }
 
     document.querySelectorAll("#olimpiciFilters [data-olim]").forEach(btn => btn.addEventListener("click", () => {
       olimMode = btn.dataset.olim;
-      document.querySelectorAll("#olimpiciFilters [data-olim]").forEach(b => b.classList.toggle("active-g", b===btn));
+      document.querySelectorAll("#olimpiciFilters [data-olim]").forEach(b => b.classList.toggle("active", b===btn));
       renderOlimpici();
     }));
     document.getElementById("olimItaBtn").addEventListener("click", e => { olimOnlyIta = !olimOnlyIta; e.currentTarget.classList.toggle("active-free", olimOnlyIta); renderOlimpici(); });
