@@ -4,9 +4,9 @@
     "data": "2026-12-12",
     "disciplina": "Biathlon",
     "competizione": "Coppa del Mondo",
-    "gara": "Women's 10km Pursuit",
+    "gara": "Inseguimento 10 km (Donne)",
     "luogo": "Le Grand Bornand",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -30,14 +30,15 @@
         "tempo": "+24.5",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
   },
   "ibu_BT2627SWRLCP03SMPU": {
     "id": "ibu_BT2627SWRLCP03SMPU",
     "data": "2026-12-12",
     "disciplina": "Biathlon",
     "competizione": "Coppa del Mondo",
-    "gara": "Men's 12.5km Pursuit",
+    "gara": "Inseguimento 12.5 km (Uomini)",
     "luogo": "Le Grand Bornand",
     "has_ita": true,
     "has_wr": false,
@@ -63,16 +64,17 @@
         "tempo": "+7.7",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
   },
   "ibu_BT2627SWRLCP03SWMS": {
     "id": "ibu_BT2627SWRLCP03SWMS",
     "data": "2026-12-13",
     "disciplina": "Biathlon",
     "competizione": "Coppa del Mondo",
-    "gara": "Women's 12.5km Mass Start",
+    "gara": "Mass Start 12.5 km (Donne)",
     "luogo": "Le Grand Bornand",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -96,7 +98,8 @@
         "tempo": "+18.8",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
   },
   "sci_alpino_2026_12_12_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen": {
     "id": "sci_alpino_2026_12_12_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen",
@@ -105,7 +108,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "Sci Alpino",
     "luogo": "Val d'Isere (La face de Bellevarde 71%)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -129,7 +132,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Val d'Isère: Alex Vinatzer rimonta e chiude 10° nel gigante di Coppa del Mondo"
   },
   "sci_di_fondo_2026_12_12_davos_sprint_f_lars_heggen": {
     "id": "sci_di_fondo_2026_12_12_davos_sprint_f_lars_heggen",
@@ -138,7 +142,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "Sprint F",
     "luogo": "Davos",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -162,7 +166,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo"
   },
   "sci_di_fondo_2026_12_13_davos_5_km_f_heat_mss_antoine_cyr": {
     "id": "sci_di_fondo_2026_12_13_davos_5_km_f_heat_mss_antoine_cyr",
@@ -171,7 +176,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "5 km F Heat MSS",
     "luogo": "Davos",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -195,16 +200,17 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos"
   },
   "salto_con_gli_sci_2026_12_12_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_marius_lindvik": {
     "id": "salto_con_gli_sci_2026_12_12_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_marius_lindvik",
     "data": "2026-12-12",
     "disciplina": "Salto con gli Sci",
     "competizione": "Coppa del Mondo",
-    "gara": "Salto con gli Sci",
+    "gara": "Individuale",
     "luogo": "Titisee-Neustadt (Hochfirstschanze HS142)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -228,7 +234,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: i risultati azzurri nelle prime due gare sul large hill a Neustadt"
   },
   "biathlon_2026_12_12_le_grand_bornand_3_12_5_km_pur_sturla_holm_l_greid": {
     "id": "biathlon_2026_12_12_le_grand_bornand_3_12_5_km_pur_sturla_holm_l_greid",
@@ -237,7 +244,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "12.5 km PUR",
     "luogo": "Le Grand-Bornand (3)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -261,7 +268,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
   },
   "biathlon_2026_12_12_le_grand_bornand_3_10_km_pur_maren_kirkeeide": {
     "id": "biathlon_2026_12_12_le_grand_bornand_3_10_km_pur_maren_kirkeeide",
@@ -270,7 +278,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "10 km PUR",
     "luogo": "Le Grand-Bornand (3)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -294,7 +302,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
   },
   "biathlon_2026_12_13_le_grand_bornand_3_12_5_km_mss_lou_jeanmonnot": {
     "id": "biathlon_2026_12_13_le_grand_bornand_3_12_5_km_mss_lou_jeanmonnot",
@@ -303,7 +312,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "12.5 km MSS",
     "luogo": "Le Grand-Bornand (3)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -327,7 +336,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
   },
   "slittino_2026_12_13_doubles_pyeongchang_2_united_states_marcus_mueller_ansel_haugsjaa": {
     "id": "slittino_2026_12_13_doubles_pyeongchang_2_united_states_marcus_mueller_ansel_haugsjaa",
@@ -336,7 +346,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "PyeongChang (2)",
     "luogo": "Doubles",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -360,16 +370,17 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
   },
   "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson": {
     "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
     "data": "2026-12-13",
     "disciplina": "Slittino",
     "competizione": "Coppa del Mondo",
-    "gara": "Singles",
+    "gara": "Singolo",
     "luogo": "PyeongChang (2)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -393,7 +404,8 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
   },
   "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen": {
     "id": "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen",
@@ -402,7 +414,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "Sci Alpino",
     "luogo": "Val d'Isere (La face de Bellevarde 71%)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -426,16 +438,17 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère"
   },
   "ibu_BT2627SWRLCP03SMMS": {
     "id": "ibu_BT2627SWRLCP03SMMS",
     "data": "2026-12-13",
     "disciplina": "Biathlon",
     "competizione": "Coppa del Mondo",
-    "gara": "Men's 15km Mass Start",
+    "gara": "Mass Start 15 km (Uomini)",
     "luogo": "Le Grand Bornand",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -459,7 +472,8 @@
         "tempo": "+12.5",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
   },
   "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal": {
     "id": "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal",
@@ -468,7 +482,7 @@
     "competizione": "Coppa del Mondo",
     "gara": "15 km MSS",
     "luogo": "Le Grand-Bornand (3)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -492,16 +506,17 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
   },
   "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi": {
     "id": "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi",
     "data": "2026-12-13",
     "disciplina": "Salto con gli Sci",
     "competizione": "Coppa del Mondo",
-    "gara": "Salto con gli Sci",
+    "gara": "Individuale",
     "luogo": "Titisee-Neustadt (Hochfirstschanze HS142)",
-    "has_ita": false,
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
@@ -525,39 +540,211 @@
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "italiani_nota": "Neustadt: Jessica Malsiner termina 17ª la gara-2 sull'Hs142 di Coppa del Mondo"
   },
-  "slittino_2026_12_13_pyeongchang_2_singles_mx_germany_max_langenhan_julia_taubitz": {
-    "id": "slittino_2026_12_13_pyeongchang_2_singles_mx_germany_max_langenhan_julia_taubitz",
-    "data": "2026-12-13",
-    "disciplina": "Slittino",
-    "competizione": "Coppa del Mondo",
-    "gara": "Singles MX",
-    "luogo": "PyeongChang (2)",
+  "pattinaggio_artistico_2026_12_12_singolo_uomini_ilia_malinin": {
+    "id": "pattinaggio_artistico_2026_12_12_singolo_uomini_ilia_malinin",
+    "data": "2026-12-12",
+    "disciplina": "Pattinaggio Artistico",
+    "competizione": "Grand Prix (Finali)",
+    "gara": "Singolo (Uomini)",
+    "luogo": "",
     "has_ita": false,
     "has_wr": false,
     "podio": [
       {
         "medaglia": "oro",
-        "atleta": "Germany Max Langenhan Julia Taubitz",
+        "atleta": "Ilia Malinin",
         "naz": "",
         "tempo": "",
         "wr": false
       },
       {
         "medaglia": "argento",
-        "atleta": "Austria Nico Gleirscher Madeleine Egle",
+        "atleta": "Daniel Grassl",
         "naz": "",
         "tempo": "",
         "wr": false
       },
       {
         "medaglia": "bronzo",
-        "atleta": "Germany Felix Loch Merle Fräbel",
+        "atleta": "Kévin Aymoz",
         "naz": "",
         "tempo": "",
         "wr": false
       }
-    ]
+    ],
+    "fonte": "Wikipedia"
+  },
+  "pattinaggio_artistico_2026_12_12_singolo_donne_mao_shimada": {
+    "id": "pattinaggio_artistico_2026_12_12_singolo_donne_mao_shimada",
+    "data": "2026-12-12",
+    "disciplina": "Pattinaggio Artistico",
+    "competizione": "Grand Prix (Finali)",
+    "gara": "Singolo (Donne)",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Mao Shimada",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Ami Nakai",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Mone Chiba",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
+  },
+  "pattinaggio_artistico_2026_12_12_coppie_minerva_fabienne_hase_nikita_volodin": {
+    "id": "pattinaggio_artistico_2026_12_12_coppie_minerva_fabienne_hase_nikita_volodin",
+    "data": "2026-12-12",
+    "disciplina": "Pattinaggio Artistico",
+    "competizione": "Grand Prix (Finali)",
+    "gara": "Coppie",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Minerva Fabienne Hase Nikita Volodin",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Anastasiia Metelkina Luka Berulava",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Lia Pereira Trennt Michaud",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
+  },
+  "pattinaggio_artistico_2026_12_12_danza_sul_ghiaccio_laurence_fournier_beaudry_guillaume_cizeron": {
+    "id": "pattinaggio_artistico_2026_12_12_danza_sul_ghiaccio_laurence_fournier_beaudry_guillaume_cizeron",
+    "data": "2026-12-12",
+    "disciplina": "Pattinaggio Artistico",
+    "competizione": "Grand Prix (Finali)",
+    "gara": "Danza sul Ghiaccio",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Laurence Fournier Beaudry Guillaume Cizeron",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Emilea Zingas Vadym Kolesnik",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Christina Carreira Anthony Ponomarenko",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
+  },
+  "scherma_2026_12_13_scherma_individuale_united_states": {
+    "id": "scherma_2026_12_13_scherma_individuale_united_states",
+    "data": "2026-12-13",
+    "disciplina": "Scherma",
+    "competizione": "Coppa del Mondo",
+    "gara": "Scherma Individuale",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "United States",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Italy",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Japan",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
+  },
+  "scherma_2026_12_12_scherma_individuale_nikita_gorin": {
+    "id": "scherma_2026_12_12_scherma_individuale_nikita_gorin",
+    "data": "2026-12-12",
+    "disciplina": "Scherma",
+    "competizione": "Coppa del Mondo",
+    "gara": "Scherma Individuale",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Nikita Gorin",
+        "naz": "RUS",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Roman Selyutin",
+        "naz": "RUS",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Anthony Ho Shing Fung Aleksander Udovichenko",
+        "naz": "HKG",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
   }
 }
