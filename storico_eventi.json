@@ -1,95 +1,5 @@
 [
   {
-    "data": "2026-11-30",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "croatia",
-      "uruguay"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "italyu17",
-      "tajikistanu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "brazilu17",
-      "mozambiqueu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "14:30",
-    "sport": "Calcio",
-    "pair": [
-      "belgium",
-      "saudiarabia"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "ivorycoastu17",
-      "republicofirelandu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "argentinau17",
-      "mexicou17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "chileu17",
-      "moroccou17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "spainu17",
-      "uzbekistanu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "nashvillepredators",
-      "ottawasenators"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-01",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -298,26 +208,6 @@
       "motherwell"
     ],
     "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "goztepe",
-      "trabzonspor"
-    ],
-    "comp": "Campionato Turco"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "besiktas",
-      "galatasaray"
-    ],
-    "comp": "Campionato Turco"
   },
   {
     "data": "2026-12-04",
@@ -1670,16 +1560,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-11-30",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "espanyol",
-      "getafe"
-    ],
-    "comp": "LaLiga"
-  },
-  {
     "data": "2026-12-02",
     "ora": "19:00",
     "sport": "Calcio",
@@ -2510,76 +2390,6 @@
     "comp": "Coppa Italia"
   },
   {
-    "data": "2026-11-30",
-    "ora": "10:05",
-    "sport": "Tennis",
-    "pair": [
-      "elenapridankina",
-      "valentinaryser"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "11:15",
-    "sport": "Tennis",
-    "pair": [
-      "jennylim",
-      "sarahiliev"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "13:05",
-    "sport": "Tennis",
-    "pair": [
-      "astakhova",
-      "shuai"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "14:15",
-    "sport": "Tennis",
-    "pair": [
-      "friedsam",
-      "pigato"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:30",
-    "sport": "Tennis",
-    "pair": [
-      "khamutsianskaya",
-      "ponchet"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "19:00",
-    "sport": "Tennis",
-    "pair": [
-      "kartal",
-      "palicova"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "20:25",
-    "sport": "Tennis",
-    "pair": [
-      "kostovic",
-      "leonard"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
     "data": "2026-12-01",
     "ora": "10:00",
     "sport": "Tennis",
@@ -2818,96 +2628,6 @@
       "falei"
     ],
     "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "06:00",
-    "sport": "Tennis",
-    "pair": [
-      "tbd",
-      "tbd"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:05",
-    "sport": "Tennis",
-    "pair": [
-      "fernandalabrana",
-      "rafaellabernal"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:05",
-    "sport": "Tennis",
-    "pair": [
-      "marievogt",
-      "taniavarela"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:10",
-    "sport": "Tennis",
-    "pair": [
-      "alexandraosborne",
-      "anaisabelmartinmorales"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:05",
-    "sport": "Tennis",
-    "pair": [
-      "leama",
-      "polonahercog"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:10",
-    "sport": "Tennis",
-    "pair": [
-      "colmegna",
-      "kulambayeva"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:35",
-    "sport": "Tennis",
-    "pair": [
-      "rencheli",
-      "villarreal"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "21:10",
-    "sport": "Tennis",
-    "pair": [
-      "pigossi",
-      "vargas"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "22:50",
-    "sport": "Tennis",
-    "pair": [
-      "alves",
-      "garcia"
-    ],
-    "comp": "Quito Open"
   },
   {
     "data": "2026-12-01",
@@ -3930,16 +3650,6 @@
     "comp": "Coppa di Germania"
   },
   {
-    "data": "2026-11-30",
-    "ora": "00:30",
-    "sport": "Calcio",
-    "pair": [
-      "boca",
-      "gimnasialp"
-    ],
-    "comp": "Campionato Argentino"
-  },
-  {
     "data": "2026-12-10",
     "ora": "16:30",
     "sport": "Calcio",
@@ -4410,26 +4120,6 @@
     "comp": "Challenge Cup"
   },
   {
-    "data": "2026-11-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "pair": [
-      "benfica",
-      "famalicao"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "pair": [
-      "braga",
-      "casapia"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
     "data": "2026-12-04",
     "ora": "21:15",
     "sport": "Calcio",
@@ -4598,66 +4288,6 @@
       "porto"
     ],
     "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "magic",
-      "pistons"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "atlantahawks",
-      "newyorkknicks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "denvernuggets",
-      "torontoraptors"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "neworleanspelicans",
-      "portlandtrailblazers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "02:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "goldenstatewarriors",
-      "laclippers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "minnesotatimberwolves",
-      "sacramentokings"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-12-01",
@@ -5390,26 +5020,6 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-11-30",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "atalanta",
-      "lecce"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "cagliari",
-      "milan"
-    ],
-    "comp": "Serie A"
-  },
-  {
     "data": "2026-12-04",
     "ora": "20:00",
     "sport": "Calcio",
@@ -5578,16 +5188,6 @@
       "cambuur"
     ],
     "comp": "Eredivisie"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "pair": [
-      "browns",
-      "raiders"
-    ],
-    "comp": "NFL"
   },
   {
     "data": "2026-12-01",
@@ -11190,36 +10790,6 @@
     "comp": "Scottish Premiership"
   },
   {
-    "data": "2026-11-30",
-    "ora": "14:30",
-    "sport": "Calcio",
-    "pair": [
-      "belgiumu17",
-      "saudiarabiau17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "argentina",
-      "mexico"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "spain",
-      "uzbekistan"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
     "data": "2026-12-03",
     "ora": "21:00",
     "sport": "Calcio",
@@ -11580,36 +11150,6 @@
     "comp": "Campionato Turco"
   },
   {
-    "data": "2026-11-30",
-    "ora": "10:05",
-    "sport": "Tennis",
-    "pair": [
-      "pridankina",
-      "ryser"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "19:00",
-    "sport": "Tennis",
-    "pair": [
-      "barborapalicova",
-      "sonaykartal"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "20:25",
-    "sport": "Tennis",
-    "pair": [
-      "manonleonard",
-      "teodorakostovic"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
     "data": "2026-12-01",
     "ora": "10:00",
     "sport": "Tennis",
@@ -11768,46 +11308,6 @@
       "kostovic"
     ],
     "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:10",
-    "sport": "Tennis",
-    "pair": [
-      "martinacolmegna",
-      "zhibekkulambayeva"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:35",
-    "sport": "Tennis",
-    "pair": [
-      "abigailrencheli",
-      "dulcemariavillarreal"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "21:10",
-    "sport": "Tennis",
-    "pair": [
-      "laurapigossi",
-      "valentinavargas"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "22:50",
-    "sport": "Tennis",
-    "pair": [
-      "aranteixidogarcia",
-      "carolinaalves"
-    ],
-    "comp": "Quito Open"
   },
   {
     "data": "2026-12-01",
@@ -12098,46 +11598,6 @@
       "deportivo"
     ],
     "comp": "LaLiga"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "detroitpistons",
-      "orlandomagic"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "hawks",
-      "knicks"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "nuggets",
-      "raptors"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "02:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "clippers",
-      "warriors"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-12-01",
@@ -12700,16 +12160,6 @@
     "comp": "Europa League"
   },
   {
-    "data": "2026-11-30",
-    "ora": "00:30",
-    "sport": "Calcio",
-    "pair": [
-      "bocajuniors",
-      "gimnasialaplata"
-    ],
-    "comp": "Campionato Argentino"
-  },
-  {
     "data": "2026-12-02",
     "ora": "21:00",
     "sport": "Calcio",
@@ -12948,36 +12398,6 @@
       "tottenham"
     ],
     "comp": "Premier League"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "italy",
-      "tajikistan"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "brazil",
-      "mozambique"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "pair": [
-      "ivorycoast",
-      "repireland"
-    ],
-    "comp": "Mondiali Under 17"
   },
   {
     "data": "2026-12-02",
@@ -13300,26 +12720,6 @@
     "comp": "Liga Portugal"
   },
   {
-    "data": "2026-11-30",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "pelicans",
-      "trailblazers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "kings",
-      "timberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-01",
     "ora": "01:00",
     "sport": "Basket & NBA",
@@ -13338,36 +12738,6 @@
       "sacramentokings"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "11:15",
-    "sport": "Tennis",
-    "pair": [
-      "iliev",
-      "lim"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "13:05",
-    "sport": "Tennis",
-    "pair": [
-      "daryaastakhova",
-      "zhangshuai"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "17:30",
-    "sport": "Tennis",
-    "pair": [
-      "daryakhamutsianskaya",
-      "jessikaponchet"
-    ],
-    "comp": "Open Angers Loire Trélazé"
   },
   {
     "data": "2026-12-01",
@@ -13428,26 +12798,6 @@
       "claraburel"
     ],
     "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:05",
-    "sport": "Tennis",
-    "pair": [
-      "bernal",
-      "labrana"
-    ],
-    "comp": "Quito Open"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:05",
-    "sport": "Tennis",
-    "pair": [
-      "varela",
-      "vogt"
-    ],
-    "comp": "Quito Open"
   },
   {
     "data": "2026-12-01",
@@ -13980,26 +13330,6 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-11-30",
-    "ora": "14:15",
-    "sport": "Tennis",
-    "pair": [
-      "annalenafriedsam",
-      "lisapigato"
-    ],
-    "comp": "Open Angers Loire Trélazé"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:10",
-    "sport": "Tennis",
-    "pair": [
-      "morales",
-      "osborne"
-    ],
-    "comp": "Quito Open"
-  },
-  {
     "data": "2026-12-01",
     "ora": "16:05",
     "sport": "Tennis",
@@ -14238,16 +13568,6 @@
       "stmirren"
     ],
     "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "chile",
-      "morocco"
-    ],
-    "comp": "Mondiali Under 17"
   },
   {
     "data": "2026-12-09",
@@ -14510,16 +13830,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-11-30",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "croatiau17",
-      "uruguayu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
     "data": "2026-12-05",
     "ora": "18:15",
     "sport": "Calcio",
@@ -14638,16 +13948,6 @@
       "utahjazz"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-11-30",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "predators",
-      "senators"
-    ],
-    "comp": "NHL"
   },
   {
     "data": "2026-12-07",
@@ -33468,5 +32768,325 @@
       "pakistanunder19s"
     ],
     "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "florida",
+      "stlouisblues"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "philadelphia76ers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "canucks",
+      "mammoth"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "goldenknights",
+      "hurricanes"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "charlottehornets",
+      "philadelphia76ers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "clevelandcavaliers",
+      "newyorkknicks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "orlandomagic",
+      "sacramentokings"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "brooklynnets",
+      "portlandtrailblazers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bulls",
+      "miamiheat"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "minnesotatimberwolves",
+      "phoenixsuns"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "memphisgrizzlies",
+      "neworleanspelicans"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "milwaukeebucks",
+      "sanantoniospurs"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "04:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "indianapacers",
+      "losangeleslakers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "04:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "denvernuggets",
+      "losangelesclippers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "kansascity",
+      "newengland"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "rouen",
+      "stadedereims"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "14:00",
+    "sport": "Cricket",
+    "pair": [
+      "gambia",
+      "mali"
+    ],
+    "comp": "Mali tour of Gambia 2026/27"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "19:00",
+    "sport": "Cricket",
+    "pair": [
+      "pakistan",
+      "westindies"
+    ],
+    "comp": "Pakistan Women tour of West Indies 2026/27"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "aekathens",
+      "salonvilpas"
+    ],
+    "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "reggiana",
+      "unicaja"
+    ],
+    "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "cibona",
+      "legia"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:15",
+    "sport": "Basket & NBA",
+    "pair": [
+      "fenerbahce",
+      "hapoeltelaviv"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:15",
+    "sport": "Calcio",
+    "pair": [
+      "fiorentina",
+      "napoles"
+    ],
+    "comp": "Coppa Italia"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "07:34",
+    "sport": "Basket & NBA",
+    "pair": [
+      "panthers",
+      "uominisuperligagraz"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "13:40",
+    "sport": "Calcio",
+    "pair": [
+      "atleticoclubedeportugal",
+      "sportingclubedeportugal"
+    ],
+    "comp": "Coppa di Portogallo"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "eczacibasi",
+      "scandicci"
+    ],
+    "comp": "Mondiale per Club Femminile"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:30",
+    "sport": "Calcio",
+    "pair": [
+      "leiria",
+      "porto"
+    ],
+    "comp": "Coppa di Portogallo • Finale"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "philadelphiaflyers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "floridapanthers",
+      "stlouisblues"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "chiefs",
+      "newenglandpatriots"
+    ],
+    "comp": "NFL • Week 15"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "utahmammoth",
+      "vancouvercanucks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolinahurricanes",
+      "vegasgoldenknights"
+    ],
+    "comp": "NHL"
   }
 ]
