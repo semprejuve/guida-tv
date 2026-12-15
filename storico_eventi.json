@@ -33838,5 +33838,155 @@
       "riverplate"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "friedsam",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "tbd",
+      "tubello"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:30",
+    "sport": "College Football",
+    "pair": [
+      "delaware",
+      "miamioh"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:15",
+    "sport": "Calcio",
+    "pair": [
+      "gent",
+      "sinttruiden"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:15",
+    "sport": "Calcio",
+    "pair": [
+      "gent",
+      "kvcwesterlo"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-08",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "aek",
+      "galatasaray"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bluejackets",
+      "flyers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "vegas"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:45",
+    "sport": "Calcio",
+    "pair": [
+      "academico",
+      "braga"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "pair": [
+      "estoril",
+      "sporting"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "asvel",
+      "barcelona"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "inter",
+      "lazio"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "15:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "france"
+    ],
+    "comp": "Pallamano Femminile"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "croazia",
+      "poland"
+    ],
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "07:34",
+    "sport": "Basket & NBA",
+    "pair": [
+      "balluominisuperligagraz",
+      "panthers"
+    ],
+    "comp": "Basket & NBA"
   }
 ]

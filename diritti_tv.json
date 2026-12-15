@@ -1,7 +1,21 @@
 {
-  "aggiornato": "2026-12-15 21:01",
-  "totale": 36,
+  "aggiornato": "2026-12-15 22:00",
+  "totale": 38,
   "notizie": [
+    {
+      "titolo": "Diritti TV Ligue 1: Shéhérazade Semsar-de Boisséson alla fine non sarà ascoltato dal Senato",
+      "titolo_orig": "Droits TV de la Ligue 1: Shéhérazade Semsar-de Boisséson ne sera finalement pas auditionnée par le Sénat",
+      "riassunto": "La squadra",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFZJMXdCVVk3c1FnUG5CTnR6VWNDeWhtOHlodHlaTmx3WW80SWlIbzc5YVZtOXRxQUFTUl8tQzltdmFrTEpwbUJWSDFwWWtsZXpmdXZGTVBNQWczOWhaNmMwVTV4WVdmOTh3Q3FSdmZ2b0RDRWlqT2UwMHAxS213SDJmMjg0OXFyb3BQVEhPeWtIdGVFX2hMWXhpOTNWU0gwaEE3R0YxTE5xXzVRQzJKX3EzVWNLMFJoa3hDbWdtTXY2YjZWNGFOZW50YW81bVhwT292bTJxc0JrS3htbTh0a1dvU1o4TGM?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "15/12/2026",
+      "ts": 1797367215,
+      "canali": [
+        "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
     {
       "titolo": "beIN Sports ha finalmente raggiunto il prezzo di riserva per i diritti TV della Ligue 1... ma priverà la LFP di risorse aggiuntive",
       "titolo_orig": "beIN Sports a finalement atteint le prix de réserve des droits TV de la Ligue 1... mais privera la LFP de ressources annexes",
@@ -14,6 +28,20 @@
       "canali": [
         "beIN Sports",
         "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Diritti TV L1: i vertici della Lega Calcio Professionistica intervistati giovedì dai senatori che desiderano ottenere “luce” sulle condizioni di assegnazione a beIN Sports",
+      "titolo_orig": "Droits TV de la L1: Des dirigeants de la Ligue de football professionnel auditionnés jeudi par des sénateurs qui souhaitent obtenir des \"éclairages\" sur les conditions d'attribution à beIN Sports",
+      "riassunto": "Jean-Marc Morandini",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOQnRQYWN4NWd2NWoxMnhGdWRPOFZHVWdFVWlBXzRhUkhJc2ZHUU55OG9tQ0VwYXZaTEpucGFfSW1xY2RncW52TkRuc2NNVEpUMEZlTkIzRnJRMnRxRHk3d0NENmpnMDRfU0dNRUQ4ZXEtTnhGNDlLbWdSYXlYai15azB2c3hBQ09oSHdhakFIODFSS3VJX3diUWZnOUIyU01XRzgwMlFXUGFBQVBOYk9qRU9sVkNQTlJuUzNUeVNHSGtRUU16LWo4X2ZPU01fd0E3MXQ1cVhFZW0zRnR3bEVzTlYwMmEwbDdWeTFHa2VWMXBVMEJhaGFHSEtnLVgxeWFrSGFEdE52b3dpOEVzTXM3dnB1ejIzSHpueVdQZFkzSlliUDM3OG9ZOGtFMlIxdzQ1QldhVlV5MmYzQ2dkTWhiR29oTFhMRGdJUnVOVVk4cDNrcDlaeEVKcDY0U25Vb3pNd1hjMQ?oc=5",
+      "fonte": "Jean-Marc Morandini",
+      "categoria": "📡 Media & Streaming",
+      "data_str": "15/12/2026",
+      "ts": 1797343639,
+      "canali": [
+        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -57,20 +85,6 @@
       "canali": [
         "beIN Sports",
         "France"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti TV L1: i vertici della Lega Calcio Professionistica intervistati giovedì dai senatori che desiderano ottenere “luce” sulle condizioni di assegnazione a beIN Sports",
-      "titolo_orig": "Droits TV de la L1: Des dirigeants de la Ligue de football professionnel auditionnés jeudi par des sénateurs qui souhaitent obtenir des \"éclairages\" sur les conditions d'attribution à beIN Sports",
-      "riassunto": "Jean-Marc Morandini",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOQnRQYWN4NWd2NWoxMnhGdWRPOFZHVWdFVWlBXzRhUkhJc2ZHUU55OG9tQ0VwYXZaTEpucGFfSW1xY2RncW52TkRuc2NNVEpUMEZlTkIzRnJRMnRxRHk3d0NENmpnMDRfU0dNRUQ4ZXEtTnhGNDlLbWdSYXlYai15azB2c3hBQ09oSHdhakFIODFSS3VJX3diUWZnOUIyU01XRzgwMlFXUGFBQVBOYk9qRU9sVkNQTlJuUzNUeVNHSGtRUU16LWo4X2ZPU01fd0E3MXQ1cVhFZW0zRnR3bEVzTlYwMmEwbDdWeTFHa2VWMXBVMEJhaGFHSEtnLVgxeWFrSGFEdE52b3dpOEVzTXM3dnB1ejIzSHpueVdQZFkzSlliUDM3OG9ZOGtFMlIxdzQ1QldhVlV5MmYzQ2dkTWhiR29oTFhMRGdJUnVOVVk4cDNrcDlaeEVKcDY0U25Vb3pNd1hjMQ?oc=5",
-      "fonte": "Jean-Marc Morandini",
-      "categoria": "📡 Media & Streaming",
-      "data_str": "14/12/2026",
-      "ts": 1797256952,
-      "canali": [
-        "beIN Sports"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -532,6 +546,21 @@
       "canali": [
         "DAZN",
         "France"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Nella partita tra Disney+ e beIN per i diritti TV della Ligue 1, la LFP fa i supplementari",
+      "titolo_orig": "Dans le match entre Disney+ et beIN pour les droits TV de la Ligue 1, la LFP joue la prolongation",
+      "riassunto": "La squadra",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnBTRC1FVm8zQVFnUUFnTXFUcHgxSjk2dm5mdU1fZTZkalhhN3pDdGU1QzNCWmN5VzBsbGxvRVVfTGkwZkV5Ym5sMjZUbDdEdmhrQlptZFNTMG1VN2FfbjhDbUdBZHIyN0E2dWxNMzVGM2d1Z2JjbUcxUUNYMXBCa2ZYNEs4dDhyZWFHMGVCa2lfMDRUZ3E5OEZJVjZLbWNCcXdtZVNlQXBXdmtaRlJ0bC1TSkhCZ1A0emVZSEh0S2RpSVktY19KQml6RE5lODlYSzhKVDU4bFM?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "05/12/2026",
+      "ts": 1796457600,
+      "canali": [
+        "Disney+",
+        "L'Équipe"
       ],
       "lingua": "Tradotta in IT"
     }
