@@ -33258,5 +33258,95 @@
       "csdmunicipal"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "blues",
+      "panthers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "chiefs",
+      "patriots"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "anetakucmova",
+      "jennylim"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "tbd",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "garland",
+      "gorgodze"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "ristic",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "adelaidestrikers",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "01:00",
+    "sport": "Cricket",
+    "pair": [
+      "southaustralia",
+      "westernaustralia"
+    ],
+    "comp": "Women's National Cricket League"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "22:00",
+    "sport": "Calcio",
+    "pair": [
+      "clubxelaju",
+      "csdmunicipal"
+    ],
+    "comp": "Calcio"
   }
 ]
