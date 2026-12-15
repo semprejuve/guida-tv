@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-15 22:00",
-  "totale": 38,
+  "aggiornato": "2026-12-15 23:51",
+  "totale": 40,
   "notizie": [
     {
       "titolo": "Diritti TV Ligue 1: Shéhérazade Semsar-de Boisséson alla fine non sarà ascoltato dal Senato",
@@ -10,7 +10,7 @@
       "fonte": "L'Équipe",
       "categoria": "🇪🇺 Europa & Coppe",
       "data_str": "15/12/2026",
-      "ts": 1797367215,
+      "ts": 1797372123,
       "canali": [
         "L'Équipe"
       ],
@@ -474,6 +474,21 @@
       "lingua": "Tradotta in IT"
     },
     {
+      "titolo": "Diritti tv per la Ligue 1. beIN Sports diventa la nuova emittente del campionato francese, la serie sta per finire",
+      "titolo_orig": "Droits TV de la Ligue 1. beIN Sports devient le nouveau diffuseur du championnat français, le feuilleton touche à sa fin",
+      "riassunto": "Francia occidentale",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNelVyWF9rTllRd3poSDZzVTV6VGxjZ0JpNk1MdGZWdThOOWhNZFRjbTRIVnFHbkMtdGRWWVBXZF9tdGQ0WGYzdGprMDd5VmEtU2V5QnFKWi1rVmRLcDluSnQzYlNvVk5OaVE0cW84X1hiYVNiRV80TDFfeHlUeWExNGptRnVrRkFRTFotMldjbk0yNlg4TnllNmEya2UtckhQMWdQTFBKMGIySTR2Q1Z5QkN4SHpLUlpLckNwSU9xX19yNHI3SVZ4czdNSW95SE1JU3ZGMkQ2d0xwSjVsOGN0VWN3MDNwYW9hWmRSczNzaUJkeDQ2U01aU0NJMEUtelRrT0lpTnQxc0ZyREVxeDJrYS12YXdOR1RMNEEzR1QzR0hNWUlJMnRXRm91cW8zY2c?oc=5",
+      "fonte": "Ouest-France",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "08/12/2026",
+      "ts": 1796752533,
+      "canali": [
+        "beIN Sports",
+        "France"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
       "titolo": "Diritti tv Ligue 1: quanto costa l'abbonamento a beIN Sports, futura emittente televisiva del campionato",
       "titolo_orig": "Droits TV de la Ligue 1: combien coûte un abonnement à beIN Sports, futur diffuseur du championnat",
       "riassunto": "RMC Sport",
@@ -500,6 +515,22 @@
       "canali": [
         "beIN Sports",
         "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Diritti televisivi della Ligue 1. Nessuna decisione presa questo lunedì, nonostante le offerte riviste al rialzo da beIN Sports e Disney+",
+      "titolo_orig": "Droits TV de la Ligue 1. Pas de décision prise ce lundi, malgré les offres revues à la hausse de beIN Sports et Disney+",
+      "riassunto": "Francia occidentale",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQSEtTU0tPUlUxQjBVYlZabFZMc0pRS21nZ0cwTUlzMHdUMGFPNDB4NVhtdmZUYnlZUmtjMHU1QzBHSFVhN1NDN3FZOWpVb1hFNmJOOHNRVEZpaGk5ejhZVFNJbXBBTU5FVFFJUVpSd3d6QjJUc2pEenNOc01rVnlFOXBuZEJfQnR4bmVsTHJiYWxQS0pjRmgxNHhhQ1lLVDZKdXhMUlJlUDhRb0Y2bVU4dWhnNUhHemY4VDRPSnJkWWg2RHhIcXl5V0NadW1LSHhacFAyTlhxcmNHZXBNRU1NVTFyVjZtajcydk9tSUw5VENuLTRKNUxkcENlWGNjVkxLTWdfRE5jaWRYNFZreEo4SzYtZkRTbWZzRmtkRVZHazZjSFpHOWk2cVpKREE?oc=5",
+      "fonte": "Ouest-France",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "07/12/2026",
+      "ts": 1796669658,
+      "canali": [
+        "Disney+",
+        "beIN Sports",
+        "France"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -535,21 +566,6 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Diritti TV della Ligue 1. Mediapro, DAZN, Canal, beIN... Dal miliardo al declino, guardate indietro a quindici anni di trasmissione del campionato francese",
-      "titolo_orig": "Droits TV de la Ligue 1. Mediapro, DAZN, Canal, beIN… Du milliard au déclin, retour sur quinze ans de diffusion du championnat de France",
-      "riassunto": "Francia occidentale",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPLWRfenljVVVIaXBoXzl0NEVxemVMeDRXV0c3NGw0VmNycGIxUW9VemRTUDhSUVRYZnpNT2JPYUk1MW1UWFozTmJMXzRJSDNWUlp6MzhNQ1Y1MUFfd1BNMlNwSXB4X0JTQzY0ak1uaUJOY1NuZGRfVTRxQm43ZzcxbHpkZDVZbnNVMzlaaWN6ekc2UFlON1ZkVVA0eW5zb0NmeVFMY01sS3UxMm11UmtTcV94VnF1b2psYWFkbEhUWjBONHU0cDNiM3RzWWtTOExvY3BhMmFFSC0ydl9PekdkeVdQWWpUcElPNHJISXh5ZnE4VFgxd3k0TFJTNUxJZURkUjBrdEhIc3RfS0Z6cUVPeDYzSzcxRTJ3Q0pDT0dFRWhtcExKNHZXV0hrYVBHNVRTcmdMSlc2ZE4?oc=5",
-      "fonte": "Ouest-France",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "07/12/2026",
-      "ts": 1796644546,
-      "canali": [
-        "DAZN",
-        "France"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
       "titolo": "Nella partita tra Disney+ e beIN per i diritti TV della Ligue 1, la LFP fa i supplementari",
       "titolo_orig": "Dans le match entre Disney+ et beIN pour les droits TV de la Ligue 1, la LFP joue la prolongation",
       "riassunto": "La squadra",
@@ -558,6 +574,21 @@
       "categoria": "🇪🇺 Europa & Coppe",
       "data_str": "05/12/2026",
       "ts": 1796457600,
+      "canali": [
+        "Disney+",
+        "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Una finale beIN-Disney+ in tempo per i diritti televisivi della Ligue 1",
+      "titolo_orig": "Une finale beIN-Disney + dans le money-time pour les droits TV de la Ligue 1",
+      "riassunto": "La squadra",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcURpd3BtWXZROWNtemVOWUI3OXhTaUN3NTZrM01uUlBUYUNfZU44VU0wVktRRGtTLUJ2b1pIQUZBRkdGX0Q2dk4tejRTa2hMbTNOSW8ybUh3NmtLeWVXUWltSWxpNGtkOW9mczNwZlRIZGNGMTBzNy1QSTUxVjJQWTVlRWRVZmV1Qi1sdzVmY3NvUWJoYkl6MVZRcGxBbmRVOTJobzl0ZW5HMzVvTnBHNjlXcklpYTJHNjRvTg?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "03/12/2026",
+      "ts": 1796284800,
       "canali": [
         "Disney+",
         "L'Équipe"
