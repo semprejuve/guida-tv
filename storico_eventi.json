@@ -33348,5 +33348,495 @@
       "csdmunicipal"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:45",
+    "sport": "Calcio",
+    "pair": [
+      "academicoviseu",
+      "braga"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "reims",
+      "rouen"
+    ],
+    "comp": "Coppa di Francia"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "kucmova",
+      "lim"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "ekaterinegorgodze",
+      "joannagarland"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "alexandrova",
+      "ristic"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "alicetubello",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:30",
+    "sport": "College Football",
+    "pair": [
+      "delawarebluehens",
+      "miamiredhawks"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "realmadrid",
+      "virtusbologna"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bayern",
+      "olympiacos"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "asvelvilleurbanne",
+      "barcelona"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:45",
+    "sport": "Basket & NBA",
+    "pair": [
+      "hapoeltelaviv",
+      "partizan"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "besiktas",
+      "fenerbahcetarfin"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bagliettoderthonatortona",
+      "recoletassaludsanpabloburgos"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "coseajlbourgenbresse",
+      "dolomitienergiatrento"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "ninerschemnitz",
+      "slaskwroclaw"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "aristhessaloniki",
+      "rostockseawolves"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "balkanbotevgrad",
+      "lietkabelis"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "buducnostvolipodgorica",
+      "neptunasklaipeda"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bahcesehircollege",
+      "bosnabhtelecomsarajevo"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "13:00",
+    "sport": "Cricket",
+    "pair": [
+      "delhisuperheros",
+      "tiigersofkolkata"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "chennaisingams",
+      "falconrisershyderabad"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "assam",
+      "odisha"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "bengal",
+      "karnataka"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "puducherry",
+      "tripura"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "keralam",
+      "uttarpradesh"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "baroda",
+      "bihar"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "chhattisgarh",
+      "goa"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "gujarat",
+      "saurashtra"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "haryana",
+      "jharkhand"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "chandigarh",
+      "himachalpradesh"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "jammukashmir",
+      "mumbai"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "madhyapradesh",
+      "vidarbha"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "maharashtra",
+      "rajasthan"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "meghalaya",
+      "mizoram"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "arunachalpradesh",
+      "nagaland"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "delhi",
+      "punjab"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "andhra",
+      "railways"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "hyderabad",
+      "services"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "manipur",
+      "sikkim"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "tamilnadu",
+      "uttarakhand"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "09:30",
+    "sport": "Cricket",
+    "pair": [
+      "india",
+      "srilanka"
+    ],
+    "comp": "Sri Lanka tour of India 2026/27"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "bahrain",
+      "maldives"
+    ],
+    "comp": "Bhutan Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "08:30",
+    "sport": "Cricket",
+    "pair": [
+      "bahrain",
+      "bhutan"
+    ],
+    "comp": "Bhutan Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "pair": [
+      "croazia",
+      "nemacka"
+    ],
+    "comp": "Europei Femminile"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "22:56",
+    "sport": "Calcio",
+    "pair": [
+      "luisdiaz",
+      "on"
+    ],
+    "comp": "Coppa di Germania"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "uniopole",
+      "vakifbank"
+    ],
+    "comp": "Mondiale per Club Femminile"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "pair": [
+      "finalerfolg",
+      "janschmidt"
+    ],
+    "comp": "Darts"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "23:45",
+    "sport": "Calcio",
+    "pair": [
+      "karsilasmasikizilyildiz",
+      "trabzonspor"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "pair": [
+      "belgrano",
+      "riverplate"
+    ],
+    "comp": "Calcio"
   }
 ]
