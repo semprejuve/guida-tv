@@ -1762,11 +1762,33 @@
   {
     "data": "2026-12-16",
     "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega • 17ª Giornata",
+    "evento": "Baskonia - Barcellona",
+    "paese": "Serbia",
+    "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Crystal Palace - Sunderland",
     "paese": "Serbia",
     "canale": "Arena Premium 5 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurocup • 10ª Giornata",
+    "evento": "Maxima Roma - La Laguna Tenerife",
+    "paese": "Serbia",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
@@ -1956,17 +1978,6 @@
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa di Lega Inglese",
-    "evento": "Liverpool - Bournemouth",
-    "paese": "Grecia",
-    "canale": "Action 24",
-    "link": "https://www.action24.gr/live-tv/",
-    "tipo": "free"
   },
   {
     "data": "2026-12-16",
@@ -2238,31 +2249,9 @@
     "sport": "Calcio",
     "competizione": "Coppa Italia",
     "evento": "Napoli - Fiorentina",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Napoli - Fiorentina",
     "paese": "USA",
     "canale": "Telemundo Deportes Ahora",
     "link": "https://www.telemundo.com/deportes",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:40",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Dünyası",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
     "tipo": "free"
   },
   {
@@ -2305,30 +2294,8 @@
     "competizione": "Coppa di Portogallo",
     "evento": "Sporting Lisbona - Atlético CP",
     "paese": "Portogallo",
-    "canale": "RTP Internacional",
-    "link": "https://www.rtp.pt/play/direto/rtpinternacional",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo",
-    "evento": "Sporting Lisbona - Atlético CP",
-    "paese": "Portogallo",
     "canale": "RTP Play",
     "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo",
-    "evento": "Sporting Lisbona - Atlético CP",
-    "paese": "Portogallo",
-    "canale": "RTP África",
-    "link": "https://www.rtp.pt/play/direto/rtpafrica",
     "tipo": "free"
   },
   {
@@ -2352,39 +2319,6 @@
     "canale": "beIN SPORTS XTRA",
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
     "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Boston Celtics - Washington Wizards",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Detroit Pistons - Phoenix Suns",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Boston Celtics - Washington Wizards",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
   },
   {
     "data": "2026-12-17",
@@ -2450,39 +2384,6 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "03:15",
-    "sport": "Calcio",
-    "competizione": "Coppa Italia",
-    "evento": "Nápoles - Fiorentina",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Minnesota Timberwolves - Los Angeles Lakers",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "03:30",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Minnesota Timberwolves - Los Angeles Lakers",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -2586,17 +2487,6 @@
   },
   {
     "data": "2026-12-17",
-    "ora": "13:40",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo",
-    "evento": "Sporting Clube de Portugal - Atlético Clube de Portugal",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
     "ora": "15:00",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -2608,17 +2498,6 @@
   },
   {
     "data": "2026-12-17",
-    "ora": "16:00",
-    "sport": "Pallavolo",
-    "competizione": "Mondiale per Club Maschile",
-    "evento": "Ziraat Bankkart (TUR) - Foolad Sirjan Iranian (IRI)",
-    "paese": "Turchia",
-    "canale": "HT Spor",
-    "link": "https://www.htspor.com/yayin-akisi",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
     "ora": "17:00",
     "sport": "Pallavolo",
     "competizione": "Pallavolo",
@@ -2626,39 +2505,6 @@
     "paese": "Rep. Ceca",
     "canale": "ČT sport",
     "link": "https://sport.ceskatelevize.cz/",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Mondiale per Club Femminile",
-    "evento": "VakıfBank - Uni Opole",
-    "paese": "Turchia",
-    "canale": "TRT Spor",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "competizione": "Mondiale per Club Femminile",
-    "evento": "VakıfBank - Uni Opole",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "17:20",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Tenis Dünyası",
-    "paese": "Turchia",
-    "canale": "TRT Spor Yıldız",
-    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
     "tipo": "free"
   },
   {
@@ -2703,39 +2549,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
-    "evento": "Fenerbahce Tarfin Istanbul - Maccabi Tel Aviv",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
-    "evento": "Real Madrid - Valencia",
-    "paese": "Portogallo",
-    "canale": "Sport TV 4",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
-    "evento": "Real Madrid - Valencia",
-    "paese": "Turchia",
-    "canale": "S Sport 2",
-    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -3391,17 +3204,6 @@
     "data": "2026-12-17",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Kızılyıldız - Trabzonspor",
-    "paese": "Turchia",
-    "canale": "TRT 1",
-    "link": "https://www.trtizle.com/canli/tv/trt-1",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Fleetwood Town - Everton",
     "paese": "USA",
@@ -3449,52 +3251,8 @@
     "competizione": "Coppa di Portogallo",
     "evento": "Benfica - Tondela",
     "paese": "Portogallo",
-    "canale": "RTP Internacional",
-    "link": "https://www.rtp.pt/play/direto/rtpinternacional",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo",
-    "evento": "Benfica - Tondela",
-    "paese": "Portogallo",
-    "canale": "RTP África",
-    "link": "https://www.rtp.pt/play/direto/rtpafrica",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo",
-    "evento": "Benfica - Tondela",
-    "paese": "Portogallo",
     "canale": "Sport TV 2",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "00:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Portogallo • Finale",
-    "evento": "Ud Leiria - Porto",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "01:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Philadelphia 76ers - Dallas Mavericks",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -3587,17 +3345,6 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Los Angeles Chargers - San Francisco 49ers",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
     "ora": "03:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -3605,28 +3352,6 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Atlanta Hawks",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "03:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Denver Nuggets - Atlanta Hawks",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -3846,17 +3571,6 @@
     "evento": "Frosinone - Lazio",
     "paese": "Turchia",
     "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "18:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
-    "evento": "Anadolu Efes - Armani Olimpia Milan",
-    "paese": "Turchia",
-    "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
@@ -4369,9 +4083,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Week 1",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -4380,9 +4094,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -5634,17 +5348,6 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Anorthosi - Apollon Lemesou",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 2",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Week 1",
     "evento": "Tennessee Volunteers - Iowa Hawkeyes",
@@ -6374,17 +6077,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 3",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
     "paese": "Polonia",
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
@@ -6399,17 +6091,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -6498,17 +6179,6 @@
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:00",
-    "sport": "Basket & NBA",
-    "competizione": "NBA",
-    "evento": "Charlotte Hornets - Portland Trail Blazers",
-    "paese": "Turchia",
-    "canale": "S Sport",
-    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -8665,6 +8335,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Miami (OH) RedHawks - Delaware Blue Hens",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
