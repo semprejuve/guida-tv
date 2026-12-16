@@ -34578,5 +34578,25 @@
       "winterleiten"
     ],
     "comp": "Coppa del Mondo"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "lisapigato",
+      "tbd"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "olimpiamilan",
+      "parisbasket"
+    ],
+    "comp": "Eurolega"
   }
 ]
