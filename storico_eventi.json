@@ -34628,5 +34628,35 @@
       "tofasbursa"
     ],
     "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "minnen",
+      "pigato"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "dubaicapitals",
+      "miemirates"
+    ],
+    "comp": "International League T20"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "15:00",
+    "sport": "Pallamano",
+    "pair": [
+      "denmark",
+      "netherlands"
+    ],
+    "comp": "Pallamano Femminile"
   }
 ]

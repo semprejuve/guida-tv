@@ -1,7 +1,7 @@
 {
-  "aggiornato": "16/12/2026 21:28",
+  "aggiornato": "16/12/2026 23:07",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 24,
+  "totale_gare_stagione": 48,
   "gare": [
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
@@ -35,7 +35,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
+      "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang",
+      "commento": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
     },
     {
       "id": "slittino_2026_12_13_doubles_pyeongchang_2_united_states_marcus_mueller_ansel_haugsjaa",
@@ -69,7 +70,80 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
+      "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang",
+      "commento": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
+    },
+    {
+      "id": "slittino_2026_12_13_doubles_calendar_pyeongchang_2_united_states_marcus_mueller_ansel_haugsjaa",
+      "data": "2026-12-13",
+      "disciplina": "Slittino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar PyeongChang (2)",
+      "luogo": "Doubles",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "United States Marcus Mueller Ansel Haugsjaa",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Austria Thomas Steu Wolfgang Kindl",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "United States Zachary Di Gregorio Sean Hollander",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang",
+      "commento": "Coppa del Mondo: l'Italia conquista il secondo posto nella staffetta mista dei doppi di Pyeongchang"
+    },
+    {
+      "id": "sci_di_fondo_2026_12_13_davos_calendar_5_km_f_heat_mss_antoine_cyr",
+      "data": "2026-12-13",
+      "disciplina": "Sci di Fondo",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar 5 km F Heat MSS",
+      "luogo": "Davos",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Antoine Cyr",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Andreas Fjorden Ree",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Davide Graz",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos",
+      "commento": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos"
     },
     {
       "id": "sci_di_fondo_2026_12_13_davos_5_km_f_heat_mss_antoine_cyr",
@@ -103,7 +177,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos"
+      "italiani_nota": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos",
+      "commento": "Coppa del Mondo: Davide Graz sul podio nella mass start a batterie 5 km di Davos"
     },
     {
       "id": "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen",
@@ -137,16 +212,89 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère"
+      "italiani_nota": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère",
+      "commento": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère"
     },
     {
-      "id": "scherma_2026_12_13_scherma_individuale_united_states",
+      "id": "sci_alpino_2026_12_13_val_d_isere_la_face_de_bellevarde_71_calendar_lucas_pinheiro_braathen",
+      "data": "2026-12-13",
+      "disciplina": "Sci Alpino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar",
+      "luogo": "Val d'Isere (La face de Bellevarde 71%)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lucas Pinheiro Braathen",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Antoine Azzolin",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Victor Muffat-Jeandet",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère",
+      "commento": "Coppa del Mondo: arriva 15º Tobias Kastlunger nello slalom in Val d’Isère"
+    },
+    {
+      "id": "scherma_2026_12_13_spada_a_squadre_uomini_russia",
       "data": "2026-12-13",
       "disciplina": "Scherma",
       "competizione": "Coppa del Mondo",
-      "gara": "Scherma Individuale",
+      "gara": "Spada a Squadre (Uomini)",
       "luogo": "",
-      "has_ita": false,
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Russia",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Hong Kong",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "China",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c",
+      "commento": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c"
+    },
+    {
+      "id": "scherma_2026_12_13_fioretto_a_squadre_uomini_united_states",
+      "data": "2026-12-13",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Fioretto a Squadre (Uomini)",
+      "luogo": "",
+      "has_ita": true,
       "has_wr": false,
       "podio": [
         {
@@ -171,7 +319,45 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "italiani_nota": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c",
+      "commento": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c"
+    },
+    {
+      "id": "scherma_2026_12_13_fioretto_a_squadre_donne_italy",
+      "data": "2026-12-13",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Fioretto a Squadre (Donne)",
+      "luogo": "",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Italy",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Japan",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c",
+      "commento": "Scherma: il riscatto delle fiorettiste! L’Italia trionfa nella gara a squadre a Shanghai. Parola d&#8217;ordine: riscatto. Dopo la prova incolore del tabellone individuale, la squadra di fioretto femminile italiana ha alzato la posta in gioco ed ha trionfato per dispersione in occasione nella gara c"
     },
     {
       "id": "salto_con_gli_sci_2026_12_13_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_ry_y_kobayashi",
@@ -205,7 +391,79 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Neustadt: Jessica Malsiner termina 17ª la gara-2 sull'Hs142 di Coppa del Mondo"
+      "italiani_nota": "Neustadt: Jessica Malsiner termina 17ª la gara-2 sull'Hs142 di Coppa del Mondo",
+      "commento": "Neustadt: Jessica Malsiner termina 17ª la gara-2 sull'Hs142 di Coppa del Mondo"
+    },
+    {
+      "id": "ciclismo_2026_12_13_czech_republic_great_britain_belgiu_race_results_glasgow_sara_casasola",
+      "data": "2026-12-13",
+      "disciplina": "Ciclismo",
+      "competizione": "Coppa del Mondo Ciclocross",
+      "gara": "Race results Glasgow",
+      "luogo": "Czech Republic Great Britain Belgiu",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Sara Casasola",
+          "naz": "ITA",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Lucinda Brand",
+          "naz": "NED",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Manon Bakker",
+          "naz": "NED",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Sara Casasola (ITA) a Czech Republic Great Britain Belgiu. Completano il podio Lucinda Brand (NED) e Manon Bakker (NED). Trionfo azzurro in questa prova!"
+    },
+    {
+      "id": "bob_2026_12_13_innsbruck_bob_a_4_germany_francesco_friedrich_simon_wulff_matthias_sommer_georg_fleischhauer",
+      "data": "2026-12-13",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Bob a 4",
+      "luogo": "Innsbruck",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck",
+      "commento": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck"
     },
     {
       "id": "bob_2026_12_13_innsbruck_bob_germany_francesco_friedrich_simon_wulff_matthias_sommer_georg_fleischhauer",
@@ -240,7 +498,8 @@
         }
       ],
       "fonte": "Wikipedia",
-      "italiani_nota": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck"
+      "italiani_nota": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck",
+      "commento": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck"
     },
     {
       "id": "ibu_BT2627SWRLCP03SMMS",
@@ -254,27 +513,28 @@
       "podio": [
         {
           "medaglia": "oro",
-          "atleta": "ULDAL Martin",
+          "atleta": "Martin Uldal",
           "naz": "NOR",
           "tempo": "34:46.1",
           "wr": false
         },
         {
           "medaglia": "argento",
-          "atleta": "BOTN Johan-Olav Smoerdal",
+          "atleta": "Johan-Olav Smoerdal Botn",
           "naz": "NOR",
           "tempo": "+2.5",
           "wr": false
         },
         {
           "medaglia": "bronzo",
-          "atleta": "CLAUDE Emilien",
+          "atleta": "Emilien Claude",
           "naz": "FRA",
           "tempo": "+12.5",
           "wr": false
         }
       ],
-      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
     },
     {
       "id": "ibu_BT2627SWRLCP03SWMS",
@@ -288,27 +548,100 @@
       "podio": [
         {
           "medaglia": "oro",
-          "atleta": "JEANMONNOT Lou",
+          "atleta": "Lou Jeanmonnot",
           "naz": "FRA",
           "tempo": "32:15.3",
           "wr": false
         },
         {
           "medaglia": "argento",
-          "atleta": "KIRKEEIDE Maren",
+          "atleta": "Maren Kirkeeide",
           "naz": "NOR",
           "tempo": "+10.7",
           "wr": false
         },
         {
           "medaglia": "bronzo",
-          "atleta": "BASERGA Amy",
+          "atleta": "Amy Baserga",
           "naz": "SUI",
           "tempo": "+18.8",
           "wr": false
         }
       ],
-      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+    },
+    {
+      "id": "biathlon_2026_12_13_le_grand_bornand_3_calendar_15_km_mss_martin_uldal",
+      "data": "2026-12-13",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar 15 km MSS",
+      "luogo": "Le Grand-Bornand (3)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Martin Uldal",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Johan-Olav Smørdal Botn",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Émilien Claude",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+    },
+    {
+      "id": "biathlon_2026_12_13_le_grand_bornand_3_calendar_12_5_km_mss_lou_jeanmonnot",
+      "data": "2026-12-13",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar 12.5 km MSS",
+      "luogo": "Le Grand-Bornand (3)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lou Jeanmonnot",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Maren Kirkeeide",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Amy Baserga",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
     },
     {
       "id": "biathlon_2026_12_13_le_grand_bornand_3_15_km_mss_martin_uldal",
@@ -342,7 +675,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
     },
     {
       "id": "biathlon_2026_12_13_le_grand_bornand_3_12_5_km_mss_lou_jeanmonnot",
@@ -376,7 +710,332 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+      "italiani_nota": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand",
+      "commento": "Lisa Vittozzi quinta nella mass start di Coppa del Mondo ospitata da Le Grand Bornand"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_u23_women_donne_ad_le_gay_france",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary U23 women (Donne)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Adèle Gay France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Innes Fitzgerald Great Britain",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Anna Marie Sirevåg Norway",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_u23_men_uomini_andreas_fjeld_halvorsen_norway",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary U23 men (Uomini)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Andreas Fjeld Halvorsen Norway",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Loïc Berger Switzerland",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Anatole Berthou France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_u20_women_donne_carmen_cernjul_sweden",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary U20 women (Donne)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Carmen Cernjul Sweden",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Elodie Smetz Belgium",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Fanny Szalkai Sweden",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_u20_men_uomini_willem_renders_belgium",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary U20 men (Uomini)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Willem Renders Belgium",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Alois Abraham France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Sebastian Lörstad Sweden",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_team_team",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary Team",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Team",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Team",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Team",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_senior_women_donne_nadia_battocletti_italy",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary Senior women (Donne)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Nadia Battocletti Italy",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Megan Keith Great Britain",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Agathe Guillemot France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_senior_men_uomini_yann_schrub_france",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary Senior men (Uomini)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Yann Schrub France",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Rodrigue Kwizera Spain",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Ruben Querinjean Luxembourg",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_mixed_relay_misto_mixed_relay",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary Mixed Relay (Misto)",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Mixed Relay",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Mixed Relay",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Mixed Relay",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
+    },
+    {
+      "id": "atletica_2026_12_13_belgrade_medal_summary_individual_individual",
+      "data": "2026-12-13",
+      "disciplina": "Atletica",
+      "competizione": "Europei di Cross",
+      "gara": "Medal summary Individual",
+      "luogo": "Belgrade",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Individual",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Individual",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Individual",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia",
+      "commento": "Europei di cross di Belgrado: Nadia Battocletti sigla il terzo successo di fila in Serbia"
     },
     {
       "id": "sci_di_fondo_2026_12_12_davos_sprint_f_lars_heggen",
@@ -410,7 +1069,44 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo"
+      "italiani_nota": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo",
+      "commento": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo"
+    },
+    {
+      "id": "sci_di_fondo_2026_12_12_davos_calendar_sprint_f_lars_heggen",
+      "data": "2026-12-12",
+      "disciplina": "Sci di Fondo",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar Sprint F",
+      "luogo": "Davos",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lars Heggen",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Johannes Høsflot Klæbo",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Gus Schumacher",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo",
+      "commento": "Davos: Davide Graz ad un passo dal podio nella sfida sprint a skating di Coppa del Mondo"
     },
     {
       "id": "sci_alpino_2026_12_12_val_d_isere_la_face_de_bellevarde_71_sci_alpino_lucas_pinheiro_braathen",
@@ -444,16 +1140,52 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Val d'Isère: Alex Vinatzer rimonta e chiude 10° nel gigante di Coppa del Mondo"
+      "italiani_nota": "Val d'Isère: Alex Vinatzer rimonta e chiude 10° nel gigante di Coppa del Mondo",
+      "commento": "Val d'Isère: Alex Vinatzer rimonta e chiude 10° nel gigante di Coppa del Mondo"
     },
     {
-      "id": "scherma_2026_12_12_scherma_individuale_nikita_gorin",
+      "id": "sci_alpino_2026_12_12_val_d_isere_la_face_de_bellevarde_71_calendar_lucas_pinheiro_braathen",
+      "data": "2026-12-12",
+      "disciplina": "Sci Alpino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar",
+      "luogo": "Val d'Isere (La face de Bellevarde 71%)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lucas Pinheiro Braathen",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Loïc Meillard",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "River Radamus",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Lucas Pinheiro Braathen a Val d'Isere (La face de Bellevarde 71%). Completano il podio Loïc Meillard e River Radamus."
+    },
+    {
+      "id": "scherma_2026_12_12_spada_individuale_uomini_nikita_gorin",
       "data": "2026-12-12",
       "disciplina": "Scherma",
       "competizione": "Coppa del Mondo",
-      "gara": "Scherma Individuale",
+      "gara": "Spada Individuale (Uomini)",
       "luogo": "",
-      "has_ita": false,
+      "has_ita": true,
       "has_wr": false,
       "podio": [
         {
@@ -478,7 +1210,9 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "italiani_nota": "Scherma, Macchi secondo a Shanghai in Coppa del Mondo. Marini sfiora il podio. Il fioretto maschile azzurro resta ancora senza vittorie a livello individuale in questa stagione della Coppa del Mondo. Dopo il secondo posto ottenuto da Tommaso Marini a Plovdiv, arriva anche quello di Filippo Macchi a ",
+      "commento": "Scherma, Macchi secondo a Shanghai in Coppa del Mondo. Marini sfiora il podio. Il fioretto maschile azzurro resta ancora senza vittorie a livello individuale in questa stagione della Coppa del Mondo. Dopo il secondo posto ottenuto da Tommaso Marini a Plovdiv, arriva anche quello di Filippo Macchi a "
     },
     {
       "id": "salto_con_gli_sci_2026_12_12_titisee_neustadt_hochfirstschanze_hs142_salto_con_gli_sci_marius_lindvik",
@@ -512,7 +1246,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: i risultati azzurri nelle prime due gare sul large hill a Neustadt"
+      "italiani_nota": "Coppa del Mondo: i risultati azzurri nelle prime due gare sul large hill a Neustadt",
+      "commento": "Coppa del Mondo: i risultati azzurri nelle prime due gare sul large hill a Neustadt"
     },
     {
       "id": "pattinaggio_artistico_2026_12_12_singolo_uomini_ilia_malinin",
@@ -546,7 +1281,8 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "commento": "Successo di Ilia Malinin. Completano il podio Daniel Grassl e Kévin Aymoz."
     },
     {
       "id": "pattinaggio_artistico_2026_12_12_singolo_donne_mao_shimada",
@@ -580,7 +1316,8 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "commento": "Successo di Mao Shimada. Completano il podio Ami Nakai e Mone Chiba."
     },
     {
       "id": "pattinaggio_artistico_2026_12_12_danza_sul_ghiaccio_laurence_fournier_beaudry_guillaume_cizeron",
@@ -614,7 +1351,8 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "commento": "Successo di Laurence Fournier Beaudry Guillaume Cizeron. Completano il podio Emilea Zingas Vadym Kolesnik e Christina Carreira Anthony Ponomarenko."
     },
     {
       "id": "pattinaggio_artistico_2026_12_12_coppie_minerva_fabienne_hase_nikita_volodin",
@@ -648,7 +1386,78 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "commento": "Successo di Minerva Fabienne Hase Nikita Volodin. Completano il podio Anastasiia Metelkina Luka Berulava e Lia Pereira Trennt Michaud."
+    },
+    {
+      "id": "bob_2026_12_12_innsbruck_monobob_donne_kaysha_love_powell",
+      "data": "2026-12-12",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Monobob (Donne)",
+      "luogo": "Innsbruck",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Kaysha Love-Powell",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Kristen Bujnowski",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Lisa Buckwitz",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Kaysha Love-Powell a Innsbruck. Completano il podio Kristen Bujnowski e Lisa Buckwitz."
+    },
+    {
+      "id": "bob_2026_12_12_innsbruck_bob_a_4_germany_francesco_friedrich_simon_wulff_georg_fleischhauer_rupert_schenk",
+      "data": "2026-12-12",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Bob a 4",
+      "luogo": "Innsbruck",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk a Innsbruck. Completano il podio Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel e Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker."
     },
     {
       "id": "bob_2026_12_12_innsbruck_bob_germany_francesco_friedrich_simon_wulff_georg_fleischhauer_rupert_schenk",
@@ -682,7 +1491,8 @@
           "wr": false
         }
       ],
-      "fonte": "Wikipedia"
+      "fonte": "Wikipedia",
+      "commento": "Successo di Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk a Innsbruck. Completano il podio Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel e Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker."
     },
     {
       "id": "ibu_BT2627SWRLCP03SMPU",
@@ -696,27 +1506,28 @@
       "podio": [
         {
           "medaglia": "oro",
-          "atleta": "LAEGREID Sturla Holm",
+          "atleta": "Sturla Holm Laegreid",
           "naz": "NOR",
           "tempo": "29:53.9",
           "wr": false
         },
         {
           "medaglia": "argento",
-          "atleta": "GIACOMEL Tommaso",
+          "atleta": "Tommaso Giacomel",
           "naz": "ITA",
           "tempo": "+6.8",
           "wr": false
         },
         {
           "medaglia": "bronzo",
-          "atleta": "SAMUELSSON Sebastian",
+          "atleta": "Sebastian Samuelsson",
           "naz": "SWE",
           "tempo": "+7.7",
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
+      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand",
+      "commento": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
     },
     {
       "id": "ibu_BT2627SWRLCP03SWPU",
@@ -730,27 +1541,98 @@
       "podio": [
         {
           "medaglia": "oro",
-          "atleta": "KIRKEEIDE Maren",
+          "atleta": "Maren Kirkeeide",
           "naz": "NOR",
           "tempo": "27:14.3",
           "wr": false
         },
         {
           "medaglia": "argento",
-          "atleta": "OEBERG Elvira",
+          "atleta": "Elvira Oeberg",
           "naz": "SWE",
           "tempo": "+18.0",
           "wr": false
         },
         {
           "medaglia": "bronzo",
-          "atleta": "MICHELON Oceane",
+          "atleta": "Oceane Michelon",
           "naz": "FRA",
           "tempo": "+24.5",
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
+      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand",
+      "commento": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
+    },
+    {
+      "id": "biathlon_2026_12_12_le_grand_bornand_3_calendar_12_5_km_pur_sturla_holm_l_greid",
+      "data": "2026-12-12",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar 12.5 km PUR",
+      "luogo": "Le Grand-Bornand (3)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Sturla Holm Lægreid",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Tommaso Giacomel",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Sebastian Samuelsson",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Sturla Holm Lægreid a Le Grand-Bornand (3). Completano il podio Tommaso Giacomel e Sebastian Samuelsson."
+    },
+    {
+      "id": "biathlon_2026_12_12_le_grand_bornand_3_calendar_10_km_pur_maren_kirkeeide",
+      "data": "2026-12-12",
+      "disciplina": "Biathlon",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar 10 km PUR",
+      "luogo": "Le Grand-Bornand (3)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Maren Kirkeeide",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Elvira Öberg",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Océane Michelon",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Maren Kirkeeide a Le Grand-Bornand (3). Completano il podio Elvira Öberg e Océane Michelon."
     },
     {
       "id": "biathlon_2026_12_12_le_grand_bornand_3_12_5_km_pur_sturla_holm_l_greid",
@@ -784,7 +1666,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
+      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand",
+      "commento": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
     },
     {
       "id": "biathlon_2026_12_12_le_grand_bornand_3_10_km_pur_maren_kirkeeide",
@@ -818,7 +1701,8 @@
           "wr": false
         }
       ],
-      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
+      "italiani_nota": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand",
+      "commento": "Coppa del Mondo: quarta piazza di Lisa Vittozzi nell'inseguimento a Le Grand Bornand"
     }
   ],
   "classifica_vittorie": [
@@ -826,6 +1710,46 @@
       "atleta": "Lucas Pinheiro Braathen",
       "naz": "",
       "disciplina": "Sci Alpino",
+      "vittorie": 4,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 4,
+      "wr": 0
+    },
+    {
+      "atleta": "Maren Kirkeeide",
+      "naz": "NOR",
+      "disciplina": "Biathlon",
+      "vittorie": 3,
+      "argenti": 3,
+      "bronzi": 0,
+      "podi": 6,
+      "wr": 0
+    },
+    {
+      "atleta": "Lou Jeanmonnot",
+      "naz": "FRA",
+      "disciplina": "Biathlon",
+      "vittorie": 3,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Martin Uldal",
+      "naz": "NOR",
+      "disciplina": "Biathlon",
+      "vittorie": 3,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Antoine Cyr",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
       "vittorie": 2,
       "argenti": 0,
       "bronzi": 0,
@@ -833,19 +1757,89 @@
       "wr": 0
     },
     {
-      "atleta": "KIRKEEIDE Maren",
-      "naz": "NOR",
-      "disciplina": "Biathlon",
-      "vittorie": 1,
-      "argenti": 1,
+      "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 2,
+      "argenti": 0,
       "bronzi": 0,
       "podi": 2,
       "wr": 0
     },
     {
-      "atleta": "Maren Kirkeeide",
+      "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 2,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Lars Heggen",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
+      "vittorie": 2,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Sturla Holm Lægreid",
       "naz": "",
       "disciplina": "Biathlon",
+      "vittorie": 2,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "United States Marcus Mueller Ansel Haugsjaa",
+      "naz": "",
+      "disciplina": "Slittino",
+      "vittorie": 2,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Individual",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 1,
+      "argenti": 1,
+      "bronzi": 1,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Mixed Relay",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 1,
+      "argenti": 1,
+      "bronzi": 1,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Team",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 1,
+      "argenti": 1,
+      "bronzi": 1,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Italy",
+      "naz": "",
+      "disciplina": "Scherma",
       "vittorie": 1,
       "argenti": 1,
       "bronzi": 0,
@@ -863,9 +1857,19 @@
       "wr": 0
     },
     {
-      "atleta": "Antoine Cyr",
+      "atleta": "Adèle Gay France",
       "naz": "",
-      "disciplina": "Sci di Fondo",
+      "disciplina": "Atletica",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Andreas Fjeld Halvorsen Norway",
+      "naz": "",
+      "disciplina": "Atletica",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -883,19 +1887,9 @@
       "wr": 0
     },
     {
-      "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+      "atleta": "Carmen Cernjul Sweden",
       "naz": "",
-      "disciplina": "Bob",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
-      "naz": "",
-      "disciplina": "Bob",
+      "disciplina": "Atletica",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -913,29 +1907,9 @@
       "wr": 0
     },
     {
-      "atleta": "JEANMONNOT Lou",
-      "naz": "FRA",
-      "disciplina": "Biathlon",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "LAEGREID Sturla Holm",
-      "naz": "NOR",
-      "disciplina": "Biathlon",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Lars Heggen",
+      "atleta": "Kaysha Love-Powell",
       "naz": "",
-      "disciplina": "Sci di Fondo",
+      "disciplina": "Bob",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -946,16 +1920,6 @@
       "atleta": "Laurence Fournier Beaudry Guillaume Cizeron",
       "naz": "",
       "disciplina": "Pattinaggio Artistico",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Lou Jeanmonnot",
-      "naz": "",
-      "disciplina": "Biathlon",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -983,9 +1947,9 @@
       "wr": 0
     },
     {
-      "atleta": "Martin Uldal",
+      "atleta": "Minerva Fabienne Hase Nikita Volodin",
       "naz": "",
-      "disciplina": "Biathlon",
+      "disciplina": "Pattinaggio Artistico",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -993,9 +1957,9 @@
       "wr": 0
     },
     {
-      "atleta": "Minerva Fabienne Hase Nikita Volodin",
+      "atleta": "Nadia Battocletti Italy",
       "naz": "",
-      "disciplina": "Pattinaggio Artistico",
+      "disciplina": "Atletica",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1013,9 +1977,9 @@
       "wr": 0
     },
     {
-      "atleta": "Sturla Holm Lægreid",
+      "atleta": "Russia",
       "naz": "",
-      "disciplina": "Biathlon",
+      "disciplina": "Scherma",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1023,7 +1987,17 @@
       "wr": 0
     },
     {
-      "atleta": "ULDAL Martin",
+      "atleta": "Sara Casasola",
+      "naz": "ITA",
+      "disciplina": "Ciclismo",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Sturla Holm Laegreid",
       "naz": "NOR",
       "disciplina": "Biathlon",
       "vittorie": 1,
@@ -1043,11 +2017,131 @@
       "wr": 0
     },
     {
-      "atleta": "United States Marcus Mueller Ansel Haugsjaa",
+      "atleta": "Willem Renders Belgium",
       "naz": "",
-      "disciplina": "Slittino",
+      "disciplina": "Atletica",
       "vittorie": 1,
       "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Yann Schrub France",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Tommaso Giacomel",
+      "naz": "ITA",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 3,
+      "bronzi": 0,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Andreas Fjorden Ree",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Antoine Azzolin",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Austria Thomas Steu Wolfgang Kindl",
+      "naz": "",
+      "disciplina": "Slittino",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Elvira Öberg",
+      "naz": "",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Johan-Olav Smørdal Botn",
+      "naz": "",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Johannes Høsflot Klæbo",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Loïc Meillard",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Alois Abraham France",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
       "bronzi": 0,
       "podi": 1,
       "wr": 0
@@ -1073,46 +2167,6 @@
       "wr": 0
     },
     {
-      "atleta": "Andreas Fjorden Ree",
-      "naz": "",
-      "disciplina": "Sci di Fondo",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Antoine Azzolin",
-      "naz": "",
-      "disciplina": "Sci Alpino",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Austria Thomas Steu Wolfgang Kindl",
-      "naz": "",
-      "disciplina": "Slittino",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "BOTN Johan-Olav Smoerdal",
-      "naz": "NOR",
-      "disciplina": "Biathlon",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
       "atleta": "Daniel Grassl",
       "naz": "",
       "disciplina": "Pattinaggio Artistico",
@@ -1123,8 +2177,18 @@
       "wr": 0
     },
     {
-      "atleta": "Elvira Öberg",
+      "atleta": "Elodie Smetz Belgium",
       "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Elvira Oeberg",
+      "naz": "SWE",
       "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 1,
@@ -1143,37 +2207,7 @@
       "wr": 0
     },
     {
-      "atleta": "GIACOMEL Tommaso",
-      "naz": "ITA",
-      "disciplina": "Biathlon",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
-      "naz": "",
-      "disciplina": "Bob",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
-      "naz": "",
-      "disciplina": "Bob",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Italy",
+      "atleta": "France",
       "naz": "",
       "disciplina": "Scherma",
       "vittorie": 0,
@@ -1183,8 +2217,28 @@
       "wr": 0
     },
     {
-      "atleta": "Johan-Olav Smørdal Botn",
+      "atleta": "Hong Kong",
       "naz": "",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Innes Fitzgerald Great Britain",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Johan-Olav Smoerdal Botn",
+      "naz": "NOR",
       "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 1,
@@ -1193,9 +2247,9 @@
       "wr": 0
     },
     {
-      "atleta": "Johannes Høsflot Klæbo",
+      "atleta": "Kristen Bujnowski",
       "naz": "",
-      "disciplina": "Sci di Fondo",
+      "disciplina": "Bob",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1203,9 +2257,19 @@
       "wr": 0
     },
     {
-      "atleta": "Loïc Meillard",
+      "atleta": "Loïc Berger Switzerland",
       "naz": "",
-      "disciplina": "Sci Alpino",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Lucinda Brand",
+      "naz": "NED",
+      "disciplina": "Ciclismo",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1233,9 +2297,19 @@
       "wr": 0
     },
     {
-      "atleta": "OEBERG Elvira",
-      "naz": "SWE",
-      "disciplina": "Biathlon",
+      "atleta": "Megan Keith Great Britain",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Rodrigue Kwizera Spain",
+      "naz": "",
+      "disciplina": "Atletica",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1253,19 +2327,149 @@
       "wr": 0
     },
     {
-      "atleta": "Tommaso Giacomel",
+      "atleta": "Amy Baserga",
+      "naz": "SUI",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 3,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Sebastian Samuelsson",
+      "naz": "SWE",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 3,
+      "podi": 3,
+      "wr": 0
+    },
+    {
+      "atleta": "Davide Graz",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Gus Schumacher",
+      "naz": "",
+      "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Japan",
+      "naz": "",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Océane Michelon",
       "naz": "",
       "disciplina": "Biathlon",
       "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "River Radamus",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "United States Zachary Di Gregorio Sean Hollander",
+      "naz": "",
+      "disciplina": "Slittino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Victor Muffat-Jeandet",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Émilien Claude",
+      "naz": "",
+      "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 2,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Agathe Guillemot France",
+      "naz": "",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
       "podi": 1,
       "wr": 0
     },
     {
-      "atleta": "Amy Baserga",
+      "atleta": "Anatole Berthou France",
       "naz": "",
-      "disciplina": "Biathlon",
+      "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Anna Marie Sirevåg Norway",
+      "naz": "",
+      "disciplina": "Atletica",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1283,19 +2487,9 @@
       "wr": 0
     },
     {
-      "atleta": "BASERGA Amy",
-      "naz": "SUI",
-      "disciplina": "Biathlon",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "CLAUDE Emilien",
-      "naz": "FRA",
-      "disciplina": "Biathlon",
+      "atleta": "China",
+      "naz": "",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1313,9 +2507,9 @@
       "wr": 0
     },
     {
-      "atleta": "Davide Graz",
-      "naz": "",
-      "disciplina": "Sci di Fondo",
+      "atleta": "Emilien Claude",
+      "naz": "FRA",
+      "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1323,29 +2517,9 @@
       "wr": 0
     },
     {
-      "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+      "atleta": "Fanny Szalkai Sweden",
       "naz": "",
-      "disciplina": "Bob",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Gus Schumacher",
-      "naz": "",
-      "disciplina": "Sci di Fondo",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Japan",
-      "naz": "",
-      "disciplina": "Scherma",
+      "disciplina": "Atletica",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1383,9 +2557,19 @@
       "wr": 0
     },
     {
-      "atleta": "MICHELON Oceane",
-      "naz": "FRA",
-      "disciplina": "Biathlon",
+      "atleta": "Lisa Buckwitz",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Manon Bakker",
+      "naz": "NED",
+      "disciplina": "Ciclismo",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1403,8 +2587,8 @@
       "wr": 0
     },
     {
-      "atleta": "Océane Michelon",
-      "naz": "",
+      "atleta": "Oceane Michelon",
+      "naz": "FRA",
       "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 0,
@@ -1423,9 +2607,9 @@
       "wr": 0
     },
     {
-      "atleta": "River Radamus",
+      "atleta": "Ruben Querinjean Luxembourg",
       "naz": "",
-      "disciplina": "Sci Alpino",
+      "disciplina": "Atletica",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1433,19 +2617,9 @@
       "wr": 0
     },
     {
-      "atleta": "SAMUELSSON Sebastian",
-      "naz": "SWE",
-      "disciplina": "Biathlon",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Sebastian Samuelsson",
+      "atleta": "Sebastian Lörstad Sweden",
       "naz": "",
-      "disciplina": "Biathlon",
+      "disciplina": "Atletica",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1456,46 +2630,6 @@
       "atleta": "Stephan Embacher",
       "naz": "",
       "disciplina": "Salto con gli Sci",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
-      "naz": "",
-      "disciplina": "Bob",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "United States Zachary Di Gregorio Sean Hollander",
-      "naz": "",
-      "disciplina": "Slittino",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Victor Muffat-Jeandet",
-      "naz": "",
-      "disciplina": "Sci Alpino",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Émilien Claude",
-      "naz": "",
-      "disciplina": "Biathlon",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
