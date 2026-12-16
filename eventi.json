@@ -1816,17 +1816,6 @@
   },
   {
     "data": "2026-12-16",
-    "ora": "20:53",
-    "sport": "Pallavolo",
-    "competizione": "Champions League Femminile",
-    "evento": "Novara - DRESDNER SC",
-    "paese": "Europa",
-    "canale": "European Volleyball (YouTube)",
-    "link": "https://www.youtube.com/watch?v=DZTj37d82s4",
-    "tipo": "free"
-  },
-  {
-    "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa del Re",
@@ -1965,6 +1954,17 @@
     "evento": "Liverpool - Bournemouth",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Lega Inglese • Quarti di finale",
+    "evento": "Liverpool - Bournemouth",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
     "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
@@ -2300,6 +2300,17 @@
   },
   {
     "data": "2026-12-16",
+    "ora": "21:21",
+    "sport": "Pallavolo",
+    "competizione": "Champions League Femminile",
+    "evento": "Novara - DRESDNER SC",
+    "paese": "Europa",
+    "canale": "European Volleyball (YouTube)",
+    "link": "https://www.youtube.com/watch?v=DZTj37d82s4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
     "ora": "21:45",
     "sport": "Calcio",
     "competizione": "Coppa di Portogallo",
@@ -2329,6 +2340,28 @@
     "paese": "Portogallo",
     "canale": "RTP 1",
     "link": "https://www.rtp.pt/play/direto/rtp1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Sporting Lisbona - Atlético CP",
+    "paese": "Portogallo",
+    "canale": "RTP Internacional",
+    "link": "https://www.rtp.pt/play/direto/rtpinternacional",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Sporting Lisbona - Atlético CP",
+    "paese": "Portogallo",
+    "canale": "RTP África",
+    "link": "https://www.rtp.pt/play/direto/rtpafrica",
     "tipo": "free"
   },
   {
@@ -2376,6 +2409,50 @@
     "tipo": "free"
   },
   {
+    "data": "2026-12-16",
+    "ora": "22:56",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania",
+    "evento": "Luis Díaz - On",
+    "paese": "Germania",
+    "canale": "DFB Play",
+    "link": "https://www.dfbplay.tv/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Boston Celtics - Washington Wizards",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Detroit Pistons - Phoenix Suns",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Boston Celtics - Washington Wizards",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
     "data": "2026-12-17",
     "ora": "01:00",
     "sport": "Basket & NBA",
@@ -2414,6 +2491,28 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Philadelphia Flyers - New York Rangers",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Philadelphia Flyers - New York Rangers",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Philadelphia Flyers - New York Rangers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -2443,6 +2542,39 @@
   },
   {
     "data": "2026-12-17",
+    "ora": "03:15",
+    "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Nápoles - Fiorentina",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Minnesota Timberwolves - Los Angeles Lakers",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Minnesota Timberwolves - Los Angeles Lakers",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
     "ora": "03:30",
     "sport": "Basket & NBA",
     "competizione": "NBA",
@@ -2461,6 +2593,17 @@
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "03:50",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "PSV - Vitesse Arnheim",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/",
     "tipo": "pay"
   },
   {
@@ -2498,6 +2641,17 @@
   },
   {
     "data": "2026-12-17",
+    "ora": "04:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "Stoccarda - Dynamo Dresden, Ottavi di finale",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
     "ora": "05:00",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
@@ -2520,6 +2674,17 @@
   },
   {
     "data": "2026-12-17",
+    "ora": "09:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "Holstein Kiel - 1. FC Colonia, Ottavi di finale",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
     "ora": "13:30",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
@@ -2539,6 +2704,61 @@
     "canale": "Arena Adrenalin RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "13:40",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Sporting Clube de Portugal - Atlético Clube de Portugal",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Germania • Ottavi di finale",
+    "evento": "FC Bayern Monaco - Hertha BSC, Ottavi di finale",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "competizione": "Mondiale per Club Maschile",
+    "evento": "Ziraat Bankkart (TUR) - Foolad Sirjan Iranian (IRI)",
+    "paese": "Turchia",
+    "canale": "HT Spor",
+    "link": "https://www.htspor.com/yayin-akisi",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "competizione": "Mondiale per Club Femminile",
+    "evento": "VakıfBank - Uni Opole",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "competizione": "Mondiale per Club Femminile",
+    "evento": "VakıfBank - Uni Opole",
+    "paese": "Turchia",
+    "canale": "TRT Spor Yıldız",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
+    "tipo": "free"
   },
   {
     "data": "2026-12-17",
@@ -2565,6 +2785,17 @@
   {
     "data": "2026-12-17",
     "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Darts",
+    "evento": "Finalerfolg - Jan Schmidt",
+    "paese": "Germania",
+    "canale": "Sport1",
+    "link": "https://www.sport1.de/tv-programm",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:00",
     "sport": "Calcio",
     "competizione": "Coppa di Portogallo",
     "evento": "Uniao Leiria - Porto",
@@ -2582,6 +2813,39 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega • 18ª Giornata",
+    "evento": "Fenerbahce Tarfin Istanbul - Maccabi Tel Aviv",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:45",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega • 18ª Giornata",
+    "evento": "Real Madrid - Valencia",
+    "paese": "Portogallo",
+    "canale": "Sport TV 4",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:45",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega • 18ª Giornata",
+    "evento": "Real Madrid - Valencia",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -3435,6 +3699,17 @@
     "data": "2026-12-17",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Kızılyıldız - Trabzonspor",
+    "paese": "Turchia",
+    "canale": "TRT 1",
+    "link": "https://www.trtizle.com/canli/tv/trt-1",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Fleetwood Town - Everton",
     "paese": "USA",
@@ -3482,8 +3757,52 @@
     "competizione": "Coppa di Portogallo",
     "evento": "Benfica - Tondela",
     "paese": "Portogallo",
+    "canale": "RTP Internacional",
+    "link": "https://www.rtp.pt/play/direto/rtpinternacional",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Benfica - Tondela",
+    "paese": "Portogallo",
+    "canale": "RTP África",
+    "link": "https://www.rtp.pt/play/direto/rtpafrica",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Benfica - Tondela",
+    "paese": "Portogallo",
     "canale": "Sport TV 2",
     "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo • Finale",
+    "evento": "Ud Leiria - Porto",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Philadelphia 76ers - Dallas Mavericks",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -3569,9 +3888,53 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Edmonton Oilers - Dallas Stars",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Edmonton Oilers - Dallas Stars",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 15",
+    "evento": "Los Angeles Chargers - San Francisco 49ers",
+    "paese": "Germania",
+    "canale": "RTL",
+    "link": "https://www.rtl.de/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 15",
+    "evento": "Los Angeles Chargers - San Francisco 49ers",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 15",
+    "evento": "Los Angeles Chargers - San Francisco 49ers",
+    "paese": "Portogallo",
+    "canale": "DAZN 1 PT",
+    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay"
   },
   {
@@ -3583,6 +3946,28 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "03:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Denver Nuggets - Atlanta Hawks",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "03:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Denver Nuggets - Atlanta Hawks",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -3863,6 +4248,17 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega • 18ª Giornata",
+    "evento": "Anadolu Efes - Armani Olimpia Milan",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -3990,6 +4386,28 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 9",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Bayern Monaco - Werder Brema",
+    "paese": "Germania",
+    "canale": "Sat.1",
+    "link": "https://www.ran.de/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Bayern Monaco - Werder Brema",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
   {
@@ -4248,6 +4666,17 @@
   {
     "data": "2026-12-18",
     "ora": "20:45",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Munster - Scarlets",
+    "paese": "Irlanda",
+    "canale": "TG4",
+    "link": "https://www.tg4.ie/en/player/watch-live/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Inter",
@@ -4416,6 +4845,28 @@
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Philadelphia Flyers - Detroit Red Wings",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Philadelphia Flyers - Detroit Red Wings",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Philadelphia Flyers - Detroit Red Wings",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -4479,9 +4930,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Week 1",
-    "evento": "BYU Cougars - Indiana Hoosiers",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Minnesota Wild - Anaheim Ducks",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -4490,9 +4941,9 @@
   {
     "data": "2026-12-19",
     "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Minnesota Wild - Anaheim Ducks",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -4852,6 +5303,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "14:55",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Stormers - 10bet Lions",
+    "paese": "Irlanda",
+    "canale": "TG4",
+    "link": "https://www.tg4.ie/en/player/watch-live/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -5050,6 +5512,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "15:15",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Rheinland - Pfalz",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga 4",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
@@ -5134,6 +5607,28 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 9",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Bayer Leverkusen - Eintracht Francoforte",
+    "paese": "Germania",
+    "canale": "Sky Sport Bundesliga",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Bayer Leverkusen - Eintracht Francoforte",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
     "tipo": "pay"
   },
   {
@@ -5886,6 +6381,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "17:25",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Hollywoodbets Sharks - Vodacom Bulls",
+    "paese": "Irlanda",
+    "canale": "TG4",
+    "link": "https://www.tg4.ie/en/player/watch-live/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -5964,6 +6470,17 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New Jersey Devils - Boston Bruins",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
     "evento": "Lannion - Le Mans",
@@ -5981,6 +6498,17 @@
     "paese": "Germania",
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Anorthosi - Apollon Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -6245,6 +6773,17 @@
     "paese": "Francia",
     "canale": "beIN SPORTS 2 FR",
     "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Lipsia - Borussia Dortmund",
+    "paese": "Germania",
+    "canale": "DAZN 1 DE",
+    "link": "https://www.dazn.com/de-DE/home",
     "tipo": "pay"
   },
   {
@@ -6678,6 +7217,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "20:15",
+    "sport": "Rugby",
+    "competizione": "United Rugby Championship",
+    "evento": "Connacht - Edinburgh",
+    "paese": "Irlanda",
+    "canale": "TG4",
+    "link": "https://www.tg4.ie/en/player/watch-live/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -6858,6 +7408,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Real Sociedad",
     "paese": "Polonia",
     "canale": "Canal+ Sport PL",
     "link": "https://www.canalplus.com/pl/",
@@ -6902,6 +7463,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Real Sociedad",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
@@ -6917,6 +7489,17 @@
     "canale": "DAZN Free (CA)",
     "link": "https://www.dazn.com/en-CA/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:30",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Edmonton Oilers - Utah Mammoth",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-19",
@@ -6976,12 +7559,67 @@
   {
     "data": "2026-12-20",
     "ora": "00:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Charlotte Hornets - Portland Trail Blazers",
+    "paese": "Germania",
+    "canale": "Sky Sport 1 DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Charlotte Hornets - Portland Trail Blazers",
+    "paese": "Germania",
+    "canale": "Sky Sport Mix DE",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Charlotte Hornets - Portland Trail Blazers",
+    "paese": "Germania",
+    "canale": "Sky Sport Top Event",
+    "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "River Plate - Belgrano",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "River Plate - Belgrano",
     "paese": "Inghilterra",
     "canale": "Premier Sports 2",
     "link": "https://www.premiersports.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Charlotte Hornets - Portland Trail Blazers",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -8644,6 +9282,17 @@
     "canale": "beIN SPORTS MAX 5",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Schalke 04 - Borussia M'gladbach",
+    "paese": "Messico",
+    "canale": "Tubi MX",
+    "link": "https://tubitv.com/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-20",

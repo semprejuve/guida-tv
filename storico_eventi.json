@@ -34580,11 +34580,21 @@
     "comp": "Coppa del Mondo"
   },
   {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Tennis",
+    "pair": [
+      "tormo",
+      "tubello"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
     "data": "2026-12-18",
     "ora": "06:00",
     "sport": "Tennis",
     "pair": [
-      "lisapigato",
+      "pigato",
       "tbd"
     ],
     "comp": "Open BLS de Limoges"
@@ -34606,6 +34616,16 @@
     "pair": [
       "lalagunatenerife",
       "skylinersfrankfurt"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "napoli",
+      "tofasbursa"
     ],
     "comp": "Eurocup"
   }
