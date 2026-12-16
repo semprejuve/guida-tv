@@ -746,5 +746,74 @@
       }
     ],
     "fonte": "Wikipedia"
+  },
+  "bob_2026_12_12_innsbruck_bob_germany_francesco_friedrich_simon_wulff_georg_fleischhauer_rupert_schenk": {
+    "id": "bob_2026_12_12_innsbruck_bob_germany_francesco_friedrich_simon_wulff_georg_fleischhauer_rupert_schenk",
+    "data": "2026-12-12",
+    "disciplina": "Bob",
+    "competizione": "Coppa del Mondo",
+    "gara": "Bob",
+    "luogo": "Innsbruck",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia"
+  },
+  "bob_2026_12_13_innsbruck_bob_germany_francesco_friedrich_simon_wulff_matthias_sommer_georg_fleischhauer": {
+    "id": "bob_2026_12_13_innsbruck_bob_germany_francesco_friedrich_simon_wulff_matthias_sommer_georg_fleischhauer",
+    "data": "2026-12-13",
+    "disciplina": "Bob",
+    "competizione": "Coppa del Mondo",
+    "gara": "Bob",
+    "luogo": "Innsbruck",
+    "has_ita": true,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
+        "naz": "",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "italiani_nota": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck"
   }
 }

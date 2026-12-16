@@ -1,7 +1,7 @@
 {
-  "aggiornato": "16/12/2026 11:20",
+  "aggiornato": "16/12/2026 15:22",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 22,
+  "totale_gare_stagione": 24,
   "gare": [
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
@@ -206,6 +206,41 @@
         }
       ],
       "italiani_nota": "Neustadt: Jessica Malsiner termina 17ª la gara-2 sull'Hs142 di Coppa del Mondo"
+    },
+    {
+      "id": "bob_2026_12_13_innsbruck_bob_germany_francesco_friedrich_simon_wulff_matthias_sommer_georg_fleischhauer",
+      "data": "2026-12-13",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Bob",
+      "luogo": "Innsbruck",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Coppa del Mondo: Patrick Baumgartner si attesta in nona posizione nel quattro di Innsbruck"
     },
     {
       "id": "ibu_BT2627SWRLCP03SMMS",
@@ -616,6 +651,40 @@
       "fonte": "Wikipedia"
     },
     {
+      "id": "bob_2026_12_12_innsbruck_bob_germany_francesco_friedrich_simon_wulff_georg_fleischhauer_rupert_schenk",
+      "data": "2026-12-12",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Bob",
+      "luogo": "Innsbruck",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia"
+    },
+    {
       "id": "ibu_BT2627SWRLCP03SMPU",
       "data": "2026-12-12",
       "disciplina": "Biathlon",
@@ -807,6 +876,26 @@
       "atleta": "Ashley Farquharson",
       "naz": "",
       "disciplina": "Slittino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Francesco Friedrich Simon Wulff Georg Fleischhauer Rupert Schenk",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
+      "naz": "",
+      "disciplina": "Bob",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1064,6 +1153,26 @@
       "wr": 0
     },
     {
+      "atleta": "Germany Adam Ammour Henrik Bosse Joshua Tasche Tim Becker",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Germany Maximilian Illmann Lukas Koller Erec Bruckert Bruno Götzel",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Italy",
       "naz": "",
       "disciplina": "Scherma",
@@ -1214,6 +1323,16 @@
       "wr": 0
     },
     {
+      "atleta": "Germany Adam Ammour Issam Ammour Joshua Tasche Tim Becker",
+      "naz": "",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Gus Schumacher",
       "naz": "",
       "disciplina": "Sci di Fondo",
@@ -1337,6 +1456,16 @@
       "atleta": "Stephan Embacher",
       "naz": "",
       "disciplina": "Salto con gli Sci",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Switzerland Michael Vogt Dominik Hufschmid Luca Rolli Mario Aeberhard",
+      "naz": "",
+      "disciplina": "Bob",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
