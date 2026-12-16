@@ -1816,6 +1816,17 @@
   },
   {
     "data": "2026-12-16",
+    "ora": "20:53",
+    "sport": "Pallavolo",
+    "competizione": "Champions League Femminile",
+    "evento": "Novara - DRESDNER SC",
+    "paese": "Europa",
+    "canale": "European Volleyball (YouTube)",
+    "link": "https://www.youtube.com/watch?v=DZTj37d82s4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa del Re",
@@ -2258,6 +2269,17 @@
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
+    "competizione": "Coppa Italia",
+    "evento": "Napoli - Fiorentina",
+    "paese": "Turchia",
+    "canale": "TRT Spor Yıldız",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
     "competizione": "Coppa di Lega Inglese",
     "evento": "Liverpool - Bournemouth",
     "paese": "USA",
@@ -2278,13 +2300,13 @@
   },
   {
     "data": "2026-12-16",
-    "ora": "21:01",
-    "sport": "Pallavolo",
-    "competizione": "Champions League Femminile",
-    "evento": "Novara - DRESDNER SC",
-    "paese": "Europa",
-    "canale": "European Volleyball (YouTube)",
-    "link": "https://www.youtube.com/watch?v=DZTj37d82s4",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo",
+    "evento": "Sporting Lisbona - Atlético CP",
+    "paese": "Brasile YouTube",
+    "canale": "UOL Esporte (YouTube)",
+    "link": "https://www.youtube.com/@UOLEsporte",
     "tipo": "free"
   },
   {
@@ -2319,6 +2341,17 @@
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Coppa di Portogallo • Finale",
+    "evento": "Sporting Lisbona - Atlético CP",
+    "paese": "Portogallo YouTube",
+    "canale": "RTP Desporto (YouTube)",
+    "link": "https://www.youtube.com/watch?v=h5uuuooa8-Q",
+    "tipo": "free"
   },
   {
     "data": "2026-12-16",
@@ -8611,17 +8644,6 @@
     "canale": "beIN SPORTS MAX 5",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Schalke 04 - Borussia M'gladbach",
-    "paese": "Messico",
-    "canale": "Tubi MX",
-    "link": "https://tubitv.com/live",
-    "tipo": "free"
   },
   {
     "data": "2026-12-20",
