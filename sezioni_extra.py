@@ -90,7 +90,8 @@ def _translate_rights_text(text, cache):
         return txt
     if txt in cache:
         return cache[txt]
-    raw = _http_text(f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t&q={quote_plus(txt[:700])}", timeout=8, impersonate=False)
+    q_tr = quote_plus(txt[:700])
+    raw = _http_text(f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t&q={q_tr}", timeout=8, impersonate=False)
     if raw:
         try:
             arr = json.loads(raw)
@@ -187,9 +188,6 @@ def _extract_rss_items(xml_text):
     return items
 
 
-# ==============================================================================
-# 1. DIRITTI TV
-# ==============================================================================
 def _build_guide_channel_patterns():
     patterns = [
         ("DAZN", r"\bdazn\b"), ("Sky Sport", r"\bsky\s*(?:sport|sports|calcio|f1|motogp|tennis|arena|deutschland|italia|uk)?\b"),
@@ -206,13 +204,16 @@ def _build_guide_channel_patterns():
         ("ProSieben", r"\bprosieben(?:\s*maxx)?\b"), ("SAT.1", r"\bsat\.?\s*1\b"), ("ARD / ZDF", r"\bard\b|\bzdf\b|\bdas\s+erste\b"),
         ("ORF", r"\borf(?:\s*1|\s*sport)?\b"), ("ServusTV", r"\bservus\s*tv\b"), ("RSI", r"\brsi(?:\s*la\s*2|\s*play)?\b"),
         ("ESPN", r"\bespn(?:\+| plus| deportes)?\b"), ("FOX Sports", r"\bfox\s+sports?\b"), ("TNT Sports", r"\btnt\s+sports?\b"),
+        ("Yahoo Sports Network", r"\byahoo\s+sports(?:\s+network)?\b"),
         ("BBC", r"\bbbc(?:\s+sport|\s+one|\s+two|\s+iplayer)?\b"), ("ITV", r"\bitv(?:\s*1|\s*4|\s*x|\s+sport)?\b"),
         ("Canal+", r"\bcanal\s*\+|\bcanal\s+plus\b"), ("beIN Sports", r"\bbein\s*sports?\b"), ("L'Équipe", r"\bl['’]?[eé]quipe\b"),
         ("Movistar+", r"\bmovistar(?:\s*\+|\s+plus)?\b"), ("RTVE / Teledeporte", r"\brtve\b|\btve\b|\bteledeporte\b"),
         ("Digi Sport", r"\bdigi\s*sport\b"), ("Prima Sport", r"\bprima\s*sport\b"), ("Arena Sport", r"\barena\s*sport\b"),
-        ("TVP Sport", r"\btvp(?:\s*sport)?\b"), ("ČT sport", r"\b(?:čt|ct)\s*sport\b"), ("ERT", r"\bert(?:\s*flix|\s*[123])?\b"),
-        ("TRT Spor", r"\btrt(?:\s*spor|\s*[13])?\b"), ("Globo / GE TV", r"\b(?:tv\s+)?globo\b|\bge\s*tv\b"),
+        ("TVP Sport", r"\btvp(?:\s*sport)?\b"), ("ČT sport", r"\b(?:čt|ct)\s*sport\b"),
+        ("ERT / Action 24", r"\bert(?:\s*flix|\s*[123])?\b|\baction\s*24\b"),
+        ("TRT / HT Spor", r"\btrt(?:\s*spor|\s*[13])?\b|\bht\s*spor\b"), ("Globo / GE TV", r"\b(?:tv\s+)?globo\b|\bge\s*tv\b"),
         ("CazéTV", r"\bcaz[eé]\s*tv\b"), ("Xsports", r"\bxsports\b"), ("FIFA+", r"\bfifa\s*\+|\bfifa\s+plus\b"),
+        ("ON Sport", r"\bon\s*(?:time\s*)?sports?\b"), ("SportyTV / SABC", r"\bsportytv\b|\bsabc\b"), ("TCS GO", r"\btcs\s*go\b"),
     ]
     seen = {p[0].lower() for p in patterns}
     blocked = {"live", "sport", "sports", "tv", "free", "extra", "plus", "play", "uno", "due", "news", "max", "one", "two", "hd", "band"}
@@ -232,8 +233,8 @@ RIGHTS_KW_RE = re.compile(
     r"\b(?:diritti\s+tv|diritti\s+audiovisivi|diritti\s+sportivi|diritti\s+di\s+trasmissione|diritti\s+media|diritti\s+streaming|"
     r"esclusiva|sublicenza|acquisisce|acquistat[oiae]|si\s+aggiudica|rinnov[ao]|rinuncia|in\s+chiaro|gratis\s+su|bando\s+diritti|asta\s+diritti|"
     r"broadcast\s+rights|media\s+rights|tv\s+rights|streaming\s+rights|exclusive\s+rights|acquires?\s+rights|secures?\s+rights|"
-    r"extends?\s+deal|renews?\s+(?:deal|rights)|broadcast\s+deal|pulls?\s+out|walks?\s+away|withdraws?|"
-    r"droits\s+tv|derechos\s+tv|derechos\s+audiovisuales|direitos\s+tv|"
+    r"extends?\s+deal|renews?\s+(?:deal|rights)|broadcast\s+deal|media\s+deal|pulls?\s+out|walks?\s+away|withdraws?|"
+    r"droits\s+tv|droits\s+de\s+diffusion|derechos\s+tv|derechos\s+audiovisuales|direitos\s+tv|"
     r"übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|senderechte|ausstieg|bieter\w*|zurückzieh\w*|verlänger\w*|sichert\s+sich)\b|rechte\b",
     re.I,
 )
@@ -255,13 +256,14 @@ SPAM_RIGHTS_RE = re.compile(
     re.I,
 )
 TRUSTED_GN_DOMAINS = {
-    "calcioefinanza.it", "digital-news.it", "dday.it", "oasport.it", "sporteconomy.it", "italiaoggi.it",
+    "calcioefinanza.it", "digital-news.it", "dday.it", "oasport.it", "sporteconomy.it", "italiaoggi.it", "tvblog.it", "davidemaggio.it",
     "milanofinanza.it", "ilsole24ore.com", "gazzetta.it", "corrieredellosport.it", "tuttosport.com",
     "repubblica.it", "corriere.it", "ansa.it", "agi.it", "adnkronos.com", "rainews.it", "sky.it",
     "advanced-television.com", "broadbandtvnews.com", "sportspromedia.com", "sportbusiness.com", "rxtvinfo.com",
+    "sportsmediawatch.com", "frontofficesports.com", "awfulannouncing.com", "sportico.com",
     "bbc.com", "bbc.co.uk", "theguardian.com", "skysports.com", "reuters.com", "worldsoccertalk.com",
-    "variety.com", "hollywoodreporter.com", "espn.com", "lequipe.fr", "mediasportif.fr", "rmcsport.bfmtv.com",
-    "2playbook.com", "palco23.com", "marca.com", "as.com", "satkurier.pl", "mktesportivo.com",
+    "variety.com", "hollywoodreporter.com", "espn.com", "lequipe.fr", "mediasportif.fr", "rmcsport.bfmtv.com", "ozap.com",
+    "2playbook.com", "palco23.com", "marca.com", "as.com", "mundodeportivo.com", "satkurier.pl", "mktesportivo.com",
     "digitalfernsehen.de", "quotenmeter.de", "dwdl.de", "kicker.de", "sportschau.de", "sport1.de", "ran.de", "motorsport-total.com",
 }
 
@@ -269,8 +271,7 @@ TRUSTED_GN_DOMAINS = {
 def _host_matches_trusted(url_or_domain):
     if not url_or_domain:
         return False
-    host = urlparse(url_or_domain if "://" in url_or_domain else f"https://{url_or_domain}").netloc.lower()
-    host = host.removeprefix("www.")
+    host = urlparse(url_or_domain if "://" in url_or_domain else f"https://{url_or_domain}").netloc.lower().removeprefix("www.")
     return any(host == d or host.endswith(f".{d}") for d in TRUSTED_GN_DOMAINS)
 
 
@@ -279,15 +280,15 @@ def _scarica_html_news_cards():
     for src_name, page_url, base_u in (
         ("Calcio e Finanza", "https://www.calcioefinanza.it/?refresh_ce", "https://www.calcioefinanza.it/"),
         ("Advanced Television", "https://www.advanced-television.com/category/articles/", "https://www.advanced-television.com/"),
+        ("2Playbook", "https://www.2playbook.com/", "https://www.2playbook.com/"),
+        ("Palco23", "https://www.palco23.com/", "https://www.palco23.com/"),
     ):
         html = _http_text(page_url, timeout=14, impersonate=True)
         if not html:
             continue
-        sp = BeautifulSoup(html, "html.parser")
-        seen_u = set()
-        for art in sp.find_all(["article", "div"], class_=re.compile(r"post|article|entry|td_module|news", re.I)):
-            a = art.find("a", href=True)
-            h_el = art.find(["h2", "h3", "h4"])
+        sp, seen_u = BeautifulSoup(html, "html.parser"), set()
+        for art in sp.find_all(["article", "div"], class_=re.compile(r"post|article|entry|td_module|news|card", re.I)):
+            a, h_el = art.find("a", href=True), art.find(["h2", "h3", "h4"])
             tit_el = h_el.find("a") if (h_el and h_el.find("a")) else (h_el or a)
             if not tit_el:
                 continue
@@ -296,9 +297,8 @@ def _scarica_html_news_cards():
             if not href or href in seen_u or len(tit) < 18:
                 continue
             seen_u.add(href)
-            p_el = art.find("p")
+            p_el, t_el = art.find("p"), art.find("time")
             desc = re.sub(r"\s+", " ", p_el.get_text(" ", strip=True)).strip() if p_el else ""
-            t_el = art.find("time")
             pub_s = (t_el.get("datetime") or t_el.get_text(" ", strip=True)) if t_el else ""
             out.append({"title": tit, "desc": desc, "url": href, "pub": pub_s, "source": src_name, "source_url": base_u})
     return out
@@ -323,7 +323,7 @@ def _scarica_sportdigital_presse():
 
 def _categorizza_diritti_news(full_txt, fonte):
     low = full_txt.lower()
-    if re.search(r"\b(?:serie\s*a|serie\s*b|coppa\s+italia|rai|mediaset|tv8|dazn\s+italia|sky\s+italia|lba|superlega|italia)\b", low) or "calcio e finanza" in fonte.lower():
+    if re.search(r"\b(?:serie\s*a|serie\s*b|coppa\s+italia|rai|mediaset|tv8|dazn\s+italia|sky\s+italia|lba|superlega|italia)\b", low) or any(s in fonte.lower() for s in ("calcio e finanza", "sporteconomy", "dday")):
         return "🇮🇹 Italia"
     if re.search(r"\b(?:formula\s*1|f1\b|motogp|superbike|olimpiad|olympic|milano[\s-]*cortina|sci|biathlon|tennis|atp|wta)\b", low):
         return "🏅 Motori & Olimpici"
@@ -337,13 +337,20 @@ def aggiorna_diritti_tv():
     guide_patterns, transl_cache = _build_guide_channel_patterns(), _load_transl_cache()
     rss_sources = [
         ("Calcio e Finanza", "https://www.calcioefinanza.it/feed/"),
-        ("Advanced Television", "https://www.advanced-television.com/feed/"),
-        ("Advanced Television", "https://www.advanced-television.com/category/articles/feed/"),
+        ("Sporteconomy", "https://www.sporteconomy.it/feed/"),
+        ("DDay.it", "https://www.dday.it/rss"),
         ("Digital-News", "https://www.digital-news.it/rss/"),
         ("OA Sport", "https://www.oasport.it/feed/"),
+        ("Advanced Television", "https://www.advanced-television.com/feed/"),
         ("Broadband TV News", "https://www.broadbandtvnews.com/feed/"),
+        ("RXTVinfo", "https://rxtvinfo.com/feed/"),
+        ("Sports Media Watch", "https://www.sportsmediawatch.com/feed/"),
+        ("Front Office Sports", "https://frontofficesports.com/feed/"),
+        ("Awful Announcing", "https://awfulannouncing.com/feed"),
+        ("Sportico", "https://www.sportico.com/feed/"),
         ("World Soccer Talk", "https://worldsoccertalk.com/feed/"),
         ("SportsPro", "https://www.sportspromedia.com/feed/"),
+        ("DWDL.de", "https://www.dwdl.de/rss/allethemen.xml"),
         ("Digitalfernsehen.de", "https://www.digitalfernsehen.de/feed/"),
         ("Quotenmeter.de", "https://www.quotenmeter.de/rss/news.xml"),
         ("Motorsport-Total.com", "https://www.motorsport-total.com/rss_f1.xml"),
@@ -351,20 +358,35 @@ def aggiorna_diritti_tv():
         ("L'Équipe Médias", "https://www.lequipe.fr/rss/actu_rss_Medias.xml"),
         ("MKT Esportivo BR", "https://www.mktesportivo.com/feed/"),
     ]
+    q_it = quote_plus('("diritti tv" OR "diritti sportivi" OR "in chiaro") (DAZN OR Sky OR Rai OR Mediaset OR Prime Video OR Eurosport OR Sportitalia OR "LBA TV" OR "Como TV")')
+    q_en = quote_plus('("broadcast rights" OR "media rights" OR "TV rights" OR "pulls out") (DAZN OR Sky OR RTL OR ESPN OR Yahoo OR BBC OR TNT OR Formula 1)')
+    q_de = quote_plus('(RTL OR Sky OR DAZN OR Sportdigital OR MagentaSport OR Dyn) (Übertragungsrechte OR TV-Rechte OR "Formel 1" OR Ausstieg)')
+    q_es = quote_plus('("derechos tv" OR "derechos audiovisuales") (DAZN OR Movistar OR RTVE OR LaLiga)')
+    q_fr = quote_plus('("droits tv" OR "droits de diffusion") (Canal+ OR beIN OR DAZN OR L\'Équipe OR TF1 OR Ligue 1)')
     gn_guide = [
-        ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('("diritti tv" OR "in chiaro") (DAZN OR Sky OR Rai OR Mediaset OR Prime Video OR Eurosport OR Sportitalia OR "LBA TV" OR "Como TV")') + "&hl=it&gl=IT&ceid=IT:it"),
-        ("Google News EN", "https://news.google.com/rss/search?q=" + quote_plus('("broadcast rights" OR "TV rights" OR "pulls out") (DAZN OR Sky OR RTL OR ESPN OR BBC OR TNT OR Formula 1)') + "&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("Google News DE", "https://news.google.com/rss/search?q=" + quote_plus('(RTL OR Sky OR DAZN OR Sportdigital) (Übertragungsrechte OR TV-Rechte OR "Formel 1" OR Ausstieg)') + "&hl=de&gl=DE&ceid=DE:de"),
-        ("Google News ES", "https://news.google.com/rss/search?q=" + quote_plus('("derechos tv" OR "derechos audiovisuales") (DAZN OR Movistar OR RTVE OR LaLiga)') + "&hl=es&gl=ES&ceid=ES:es"),
-        ("Google News FR", "https://news.google.com/rss/search?q=" + quote_plus('("droits tv" OR "droits de diffusion") (Canal+ OR beIN OR DAZN OR L\'Équipe OR TF1)') + "&hl=fr&gl=FR&ceid=FR:fr"),
+        ("Google News IT", f"https://news.google.com/rss/search?q={q_it}&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News EN", f"https://news.google.com/rss/search?q={q_en}&hl=en-GB&gl=GB&ceid=GB:en"),
+        ("Google News DE", f"https://news.google.com/rss/search?q={q_de}&hl=de&gl=DE&ceid=DE:de"),
+        ("Google News ES", f"https://news.google.com/rss/search?q={q_es}&hl=es&gl=ES&ceid=ES:es"),
+        ("Google News FR", f"https://news.google.com/rss/search?q={q_fr}&hl=fr&gl=FR&ceid=FR:fr"),
     ]
+
     raw_items = []
-    for src_name, url in rss_sources + gn_guide:
-        txt = _http_text(url, timeout=12, impersonate=False)
-        for it in _extract_rss_items(txt):
-            it["source"] = it["source"] or src_name
-            it["_is_gn"] = src_name.startswith("Google News")
-            raw_items.append(it)
+    ex_r = concurrent.futures.ThreadPoolExecutor(max_workers=10)
+    futs_r = {ex_r.submit(_http_text, url, None, 12, False): (src_name, url) for src_name, url in rss_sources + gn_guide}
+    done_r, _ = concurrent.futures.wait(futs_r, timeout=35)
+    for fut in done_r:
+        src_name, _ = futs_r[fut]
+        try:
+            txt = fut.result()
+            for it in _extract_rss_items(txt):
+                it["source"] = it["source"] or src_name
+                it["_is_gn"] = src_name.startswith("Google News")
+                raw_items.append(it)
+        except Exception:
+            pass
+    ex_r.shutdown(wait=False, cancel_futures=True)
+
     for it in _scarica_html_news_cards() + _scarica_sportdigital_presse():
         it["_is_gn"] = False
         raw_items.append(it)
@@ -385,8 +407,7 @@ def aggiorna_diritti_tv():
         title, desc, url = it["title"], it["desc"], it["url"]
         if not title or not url:
             continue
-        src_lbl = it.get("source", "")
-        src_u = it.get("source_url", "")
+        src_lbl, src_u = it.get("source", ""), it.get("source_url", "")
         if SPAM_RIGHTS_RE.search(f"{title} {url} {src_lbl} {src_u}"):
             continue
         if it.get("_is_gn") and not (_host_matches_trusted(src_u) or any(d.split(".")[0] in src_lbl.lower() for d in TRUSTED_GN_DOMAINS)):
@@ -430,21 +451,49 @@ def aggiorna_diritti_tv():
         })
 
     results.sort(key=lambda x: x.get("ts", 0), reverse=True)
-    results = results[:60]
+    results = results[:70]
     _save_transl_cache(transl_cache)
     with open(OUTPUT_DIRITTI, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": NOW.strftime("%Y-%m-%d %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
     print(f"📰 Salvate {len(results)} notizie Diritti TV in {OUTPUT_DIRITTI}")
 
-# ==============================================================================
-# 2. SPORT OLIMPICI (3 FONTI: API UFFICIALI / WIKI + CONI + OA SPORT)
-# ==============================================================================
+
 BAD_OLY_TEXT_RE = re.compile(
     r"\b(?:cancelled|canceled|postponed|rescheduled|abandoned|not\s+held|no\s+race|due\s+to|snowfall|lack\s+of\s+snow|"
     r"strong\s+winds?|tbd|tba|n/a|none|event|date|winner|second|third|notes|venue|location|discipline|"
     r"val\s+gardena|beaver\s+creek|alta\s+badia|st\.?\s*moritz|cortina|chongqing|titisee)\b",
     re.I,
 )
+
+
+def _format_athlete_name(name_raw):
+    """Normalizza sempre in 'Nome Cognome' pulito (es. 'LANGENHAN Max' o 'Langenhan, Max' -> 'Max Langenhan')."""
+    s = re.sub(r"\s+", " ", (name_raw or "")).strip(" ,;-–—")
+    if not s:
+        return s
+    if " / " in s or " & " in s:
+        sep = " / " if " / " in s else " & "
+        return sep.join(_format_athlete_name(p) for p in s.split(sep))
+    if "," in s:
+        parts = [p.strip() for p in s.split(",", 1)]
+        if len(parts) == 2 and parts[0] and parts[1]:
+            s = f"{parts[1]} {parts[0]}"
+    toks = s.split()
+    if len(toks) >= 2 and toks[0].isupper() and len(toks[0]) >= 3 and not toks[-1].isupper():
+        # Formato IBU/FIS: "COGNOME Nome" (o "DE VITO Nome")
+        up_cnt = 0
+        for tk in toks[:-1]:
+            if tk.isupper():
+                up_cnt += 1
+            else:
+                break
+        if 1 <= up_cnt < len(toks):
+            surn = " ".join(toks[:up_cnt]).title()
+            fname = " ".join(toks[up_cnt:])
+            s = f"{fname} {surn}"
+    elif s.isupper() and len(toks) >= 2:
+        s = s.title()
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def _is_valid_olympic_record(rec):
@@ -456,6 +505,8 @@ def _is_valid_olympic_record(rec):
     gara, podio = (rec.get("gara") or "").strip(), rec.get("podio") or []
     if not gara or not podio or re.search(r"\b(?:cnx|cancelled|canceled|postponed)\b", gara, re.I):
         return False
+    if rec.get("disciplina") == "Scherma" and not re.search(r"\b(?:fioretto|spada|sciabola)\b", gara, re.I):
+        return False
     oro = (podio[0].get("atleta") or "").strip()
     return len(oro) >= 3 and not BAD_OLY_TEXT_RE.search(oro) and oro.lower() != (rec.get("luogo") or "").strip().lower()
 
@@ -464,8 +515,6 @@ def _normalize_winter_event_name(ev_raw, disc):
     s = re.sub(r"\s+", " ", (ev_raw or "")).strip(" -–—:")
     if not s:
         return disc
-
-    # Estrai genere prima di tradurre la specialità
     gen = ""
     if re.search(r"\b(?:mixed|misto|mista|team\s+mixed|mixed\s+relay|mixed\s+team)\b|\(\s*misto\s*\)", s, re.I):
         gen = "(Misto)"
@@ -476,22 +525,19 @@ def _normalize_winter_event_name(ev_raw, disc):
 
     low = s.lower()
     if disc == "Scherma":
-        wp = "Fioretto" if "foil" in low or "fioretto" in low else ("Spada" if "épée" in low or "epee" in low or "spada" in low else ("Sciabola" if "sabre" in low or "saber" in low or "sciabola" in low else "Scherma"))
-        fmt = "a Squadre" if "team" in low or "squadr" in low else "Individuale"
-        s = f"{wp} {fmt}"
+        wp = "Fioretto" if ("foil" in low or "fioretto" in low) else ("Spada" if ("épée" in low or "epee" in low or "spada" in low) else ("Sciabola" if ("sabre" in low or "saber" in low or "sciabola" in low) else ""))
+        fmt = "a Squadre" if ("team" in low or "squadr" in low) else "Individuale"
+        s = f"{wp} {fmt}".strip() if wp else s
     elif disc == "Pattinaggio Artistico":
         if re.search(r"\b(?:pairs|coppie)\b", low):
-            s = "Coppie"
-            gen = ""
+            s, gen = "Coppie", ""
         elif re.search(r"\b(?:ice\s+dance|danza)\b", low):
-            s = "Danza sul Ghiaccio"
-            gen = ""
+            s, gen = "Danza sul Ghiaccio", ""
         else:
             s = "Singolo"
     elif disc in ("Bob", "Skeleton", "Slittino"):
         if "monobob" in low:
-            s = "Monobob"
-            gen = gen or "(Donne)"
+            s, gen = "Monobob", gen or "(Donne)"
         elif re.search(r"\b(?:four-?man|4-?man|bob\s*a\s*4)\b", low):
             s = "Bob a 4"
         elif re.search(r"\b(?:two-?man|2-?man|two-?woman|2-?woman|bob\s*a\s*2)\b", low):
@@ -507,24 +553,10 @@ def _normalize_winter_event_name(ev_raw, disc):
     elif disc == "Salto con gli Sci":
         m_hs = re.search(r"(HS\d+)", s, re.I)
         hs_lbl = f"{m_hs.group(1).upper()} " if m_hs else ""
-        if "super team" in low:
-            s = f"{hs_lbl}Super Team".strip()
-        elif "team" in low or "squadr" in low:
-            s = f"{hs_lbl}Gara a Squadre".strip()
-        else:
-            s = f"{hs_lbl}Individuale".strip()
+        s = f"{hs_lbl}Super Team".strip() if "super team" in low else (f"{hs_lbl}Gara a Squadre".strip() if ("team" in low or "squadr" in low) else f"{hs_lbl}Individuale".strip())
     elif disc == "Combinata Nordica":
-        m_hs = re.search(r"(HS\d+)", s, re.I)
-        m_km = re.search(r"(\d+(?:[.,]\d+)?)\s*km", low)
-        parts = []
-        if "mass start" in low:
-            parts.append("Mass Start")
-        elif "compact" in low:
-            parts.append("Individual Compact")
-        elif "team" in low or "sprint" in low:
-            parts.append("Team Sprint" if "sprint" in low else "Gara a Squadre")
-        else:
-            parts.append("Gundersen")
+        m_hs, m_km = re.search(r"(HS\d+)", s, re.I), re.search(r"(\d+(?:[.,]\d+)?)\s*km", low)
+        parts = ["Mass Start" if "mass start" in low else ("Individual Compact" if "compact" in low else ("Team Sprint" if "sprint" in low else ("Gara a Squadre" if "team" in low else "Gundersen")))]
         if m_hs:
             parts.append(m_hs.group(1).upper())
         if m_km:
@@ -534,15 +566,12 @@ def _normalize_winter_event_name(ev_raw, disc):
         m_km = re.search(r"(\d+(?:[.,]\d+)?)\s*km", low)
         km_lbl = f" {m_km.group(1)} km" if m_km else ""
         if "mixed" in low and "single" in low:
-            s = "Staffetta Mista Individuale"
-            gen = "(Misto)"
+            s, gen = "Staffetta Mista Individuale", "(Misto)"
         elif "mixed" in low:
-            s = "Staffetta Mista"
-            gen = "(Misto)"
+            s, gen = "Staffetta Mista", "(Misto)"
         elif "relay" in low or "staffetta" in low:
             m_rel = re.search(r"(4\s*x\s*\d+(?:[.,]\d+)?\s*km)", low)
-            rel_d = f" {m_rel.group(1).replace(' ', '')}" if m_rel else ""
-            s = f"Staffetta{rel_d}"
+            s = f"Staffetta {m_rel.group(1).replace(' ', '')}" if m_rel else "Staffetta"
         elif "pursuit" in low or "inseguimento" in low:
             s = f"Inseguimento{km_lbl}"
         elif "mass start" in low:
@@ -557,21 +586,18 @@ def _normalize_winter_event_name(ev_raw, disc):
             (r"\bparallel\s+slalom\b|\bpsl\b", "Slalom Parallelo"),
             (r"\bsnowboard\s*cross\b|\bsbx\b", "Snowboard Cross"),
             (r"\bski\s*cross\b|\bskicross\b|\bsx\b", "Ski Cross"),
-            (r"\bdual\s+moguls\b", "Dual Moguls"),
-            (r"\bmoguls\b", "Moguls"),
-            (r"\baerials\b", "Aerials"),
-            (r"\bhalf[-\s]*pipe\b", "Halfpipe"),
-            (r"\bslopestyle\b", "Slopestyle"),
-            (r"\bbig\s*air\b", "Big Air"),
+            (r"\bdual\s+moguls\b|\bdm\b", "Dual Moguls"),
+            (r"\bmoguls\b|\bmo\b", "Moguls"),
+            (r"\baerials\b|\bae\b", "Aerials"),
+            (r"\bhalf[-\s]*pipe\b|\bhp\b", "Halfpipe"),
+            (r"\bslopestyle\b|\bss\b", "Slopestyle"),
+            (r"\bbig\s*air\b|\bba\b", "Big Air"),
             (r"\bgiant\s+slalom\b|\bgs\b", "Slalom Gigante"),
             (r"\bdownhill\b|\bdh\b", "Discesa Libera"),
             (r"\bsuper-?g\b|\bsg\b", "Super-G"),
             (r"\bslalom\b|\bsl\b", "Slalom"),
-            (r"\bteam\s+sprint\b", "Team Sprint"),
-            (r"\bskiathlon\b", "Skiathlon"),
-            (r"\bmass\s*start\b", "Mass Start"),
-            (r"\bpursuit\b", "Inseguimento"),
-            (r"\brelay\b", "Staffetta"),
+            (r"\bteam\s+sprint\b", "Team Sprint"), (r"\bskiathlon\b", "Skiathlon"),
+            (r"\bmass\s*start\b", "Mass Start"), (r"\bpursuit\b", "Inseguimento"), (r"\brelay\b", "Staffetta"),
         )
         cleaned = re.sub(r"\b(?:men'?s|men|women'?s|women|ladies|mixed)\b|\(\s*[udmfwo]\s*\)", "", s, flags=re.I).strip(" -–—:")
         for pat, rep in repl_map:
@@ -587,13 +613,19 @@ def _normalize_winter_event_name(ev_raw, disc):
         s = re.sub(r"\bteam\s+sprint\b", "Team Sprint", s, flags=re.I)
         s = re.sub(r"\bmass\s+start\b", "Mass Start", s, flags=re.I)
         s = re.sub(r"(\d{3,5})\s*m\b", r"\1m", s)
+    elif disc == "Nuoto":
+        for pat, rep in ((r"\bfreestyle\b", "Stile Libero"), (r"\bbackstroke\b", "Dorso"), (r"\bbreaststroke\b", "Rana"), (r"\bbutterfly\b", "Farfalla"), (r"\bindividual\s+medley\b|\bim\b", "Misti"), (r"\bmedley\s+relay\b", "Staffetta Mista"), (r"\bfreestyle\s+relay\b", "Staffetta Stile Libero")):
+            s = re.sub(pat, rep, s, flags=re.I)
+        s = re.sub(r"(\d{2,4})\s*(?:m|metres|meters)\b", r"\1m", s, flags=re.I)
+    elif disc == "Tiro a Segno":
+        for pat, rep in ((r"\b10\s*m\s+air\s+rifle\b", "Carabina 10m"), (r"\b10\s*m\s+air\s+pistol\b", "Pistola 10m"), (r"\b25\s*m\s+rapid\s+fire\b", "Pistola 25m"), (r"\b50\s*m\s+rifle\b", "Carabina 50m"), (r"\btrap\b", "Fossa Olimpica (Trap)"), (r"\bskeet\b", "Skeet")):
+            s = re.sub(pat, rep, s, flags=re.I)
 
     s = re.sub(r"\(\s*[UDM]\s*\)|\b(?:men'?s|women'?s|ladies)\b", "", s, flags=re.I).strip()
     s = re.sub(r"\s+", " ", s).strip(" -–—:")
     if gen and gen.lower() not in s.lower():
         return f"{s} {gen}".strip()
     return s
-
 
 def _parse_biathlon_ibu():
     out = []
@@ -616,7 +648,8 @@ def _parse_biathlon_ibu():
                     rk_s = str(r_item.get("Rank") or r_item.get("ResultOrder") or "").strip().rstrip(".")
                     if rk_s.isdigit() and 1 <= int(rk_s) <= 3:
                         rk = int(rk_s)
-                        nm, nat = (r_item.get("Name") or r_item.get("ShortName") or "").strip(), (r_item.get("Nat") or "").strip().upper()
+                        nm = _format_athlete_name((r_item.get("Name") or r_item.get("ShortName") or "").strip())
+                        nat = (r_item.get("Nat") or "").strip().upper()
                         tm = (r_item.get("TotalTime") or "").strip() if rk == 1 else (r_item.get("Behind") or r_item.get("TotalTime") or "").strip()
                         if nm:
                             podio_raw.append((rk, nm, nat, tm))
@@ -638,30 +671,42 @@ def _parse_biathlon_ibu():
 
 
 def _parse_fis_results():
-    """Legge i risultati ufficiali FIS (Sci Alpino, Fondo, Salto, Combinata, Snowboard, Freestyle) con tempi e distacchi."""
+    """Risultati ufficiali FIS per tutti e 6 i settori (AL, CC, JP, NK, SB, FS — inclusi Halfpipe, Moguls, Ski Cross, Snowboard Cross)."""
     out = []
     sectors = [("AL", "Sci Alpino"), ("CC", "Sci di Fondo"), ("JP", "Salto con gli Sci"), ("NK", "Combinata Nordica"), ("SB", "Snowboard"), ("FS", "Sci Freestyle")]
     months_fis = [f"{NOW.month:02d}-{NOW.year}"]
-    if NOW.day <= 7:
+    if NOW.day <= 12:
         prev_d = NOW.replace(day=1) - timedelta(days=1)
         if prev_d.strftime("%Y-%m") >= OLIMPICI_START_DATE[:7]:
             months_fis.append(f"{prev_d.month:02d}-{prev_d.year}")
 
-    race_urls, seen_ev = [], set()
-    for sec, disc in sectors:
+    def fetch_sector_events(sec_disc):
+        sec, disc = sec_disc
+        ev_urls, seen_ev = [], set()
         for m_fis in months_fis:
-            cal_html = _http_text(f"https://www.fis-ski.com/DB/general/calendar-results.html?sectorcode={sec}&seasoncode={SEAS_END_YR}&categorycode=WC&seasonmonth={m_fis}", timeout=14, impersonate=True)
+            cal_html = _http_text(f"https://www.fis-ski.com/DB/general/calendar-results.html?sectorcode={sec}&seasoncode={SEAS_END_YR}&categorycode=WC&seasonmonth={m_fis}", timeout=12, impersonate=True)
             if not cal_html:
                 continue
             for a in BeautifulSoup(cal_html, "html.parser").find_all("a", href=True):
                 h = urljoin("https://www.fis-ski.com/", a["href"])
                 if "event-details.html" in h and h not in seen_ev:
                     seen_ev.add(h)
-                    race_urls.append((h, disc, sec))
+                    ev_urls.append((h, disc, sec))
+        return ev_urls[:4]
+
+    race_urls = []
+    ex_s = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+    done_s, _ = concurrent.futures.wait([ex_s.submit(fetch_sector_events, sd) for sd in sectors], timeout=24)
+    for fut in done_s:
+        try:
+            race_urls.extend(fut.result())
+        except Exception:
+            pass
+    ex_s.shutdown(wait=False, cancel_futures=True)
 
     indiv_races, seen_r = [], set()
-    for ev_u, disc, sec in race_urls[:14]:
-        ev_html = _http_text(ev_u, timeout=12, impersonate=True)
+    for ev_u, disc, _ in race_urls:
+        ev_html = _http_text(ev_u, timeout=10, impersonate=True)
         if not ev_html:
             continue
         sp = BeautifulSoup(ev_html, "html.parser")
@@ -677,12 +722,11 @@ def _parse_fis_results():
 
     def fetch_fis_race(item):
         r_u, rid, disc, luogo = item
-        r_html = _http_text(r_u, timeout=12, impersonate=True)
+        r_html = _http_text(r_u, timeout=11, impersonate=True)
         if not r_html:
             return None
         sp = BeautifulSoup(r_html, "html.parser")
-        txt_top = sp.get_text(" ", strip=True)[:800]
-        d_str = _parse_wiki_date(txt_top)
+        d_str = _parse_wiki_date(sp.get_text(" ", strip=True)[:800])
         if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
             return None
         ev_hdr = sp.find(class_=re.compile(r"event-header__kind|heading", re.I))
@@ -697,14 +741,13 @@ def _parse_fis_results():
             rk = int(cols[0].rstrip("."))
             if not (1 <= rk <= 3):
                 continue
-            full_r = " ".join(cols)
-            m_noc = re.search(r"\b([A-Z]{3})\b", full_r)
+            m_noc = re.search(r"\b([A-Z]{3})\b", " ".join(cols))
             nat = m_noc.group(1) if m_noc else ""
             tm = next((c for c in reversed(cols) if re.match(r"^(?:[+-]?\d{1,2}:)?\d{1,3}[.,]\d{1,2}$", c)), "")
             atleta = next((c for c in cols[1:] if len(c) >= 4 and not c.isdigit() and c != nat and c != tm and not re.match(r"^\d{4}$", c)), "")
             if atleta:
                 meds = {1: "oro", 2: "argento", 3: "bronzo"}
-                podio.append({"medaglia": meds[rk], "atleta": atleta, "naz": nat, "tempo": tm, "wr": False})
+                podio.append({"medaglia": meds[rk], "atleta": _format_athlete_name(atleta), "naz": nat, "tempo": tm, "wr": False})
             if len(podio) >= 3:
                 break
         if len(podio) < 2:
@@ -717,9 +760,8 @@ def _parse_fis_results():
         return rec if _is_valid_olympic_record(rec) else None
 
     if indiv_races:
-        ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
-        futs = [ex.submit(fetch_fis_race, item) for item in indiv_races[:25]]
-        done, _ = concurrent.futures.wait(futs, timeout=28)
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+        done, _ = concurrent.futures.wait([ex.submit(fetch_fis_race, item) for item in indiv_races[:40]], timeout=32)
         for fut in done:
             try:
                 res = fut.result()
@@ -732,7 +774,6 @@ def _parse_fis_results():
 
 
 def _parse_isu_speed_api():
-    """Legge Speed Skating ufficiale da api.isuresults.eu (solo Division A / finali élite) con tempi e WR."""
     out = []
     ev_txt = _http_text(f"https://api.isuresults.eu/events/?season={SEAS_END_YR}", headers={"Accept": "application/json"}, timeout=12, impersonate=False)
     if not ev_txt or not ev_txt.strip().startswith(("[", "{")):
@@ -766,10 +807,9 @@ def _parse_isu_speed_api():
                     rk = rw.get("rank")
                     if rk in (1, 2, 3):
                         sk = rw.get("skater") or {}
-                        nm = f"{sk.get('lastName', '').upper()} {sk.get('firstName', '')}".strip() or (rw.get("name") or "")
+                        nm = _format_athlete_name(f"{sk.get('firstName', '')} {sk.get('lastName', '')}".strip() or (rw.get("name") or ""))
                         nat = (sk.get("country") or rw.get("country") or "").upper()
-                        tm = str(rw.get("time") or "").strip()
-                        wr = "WR" in str(rw.get("records") or "")
+                        tm, wr = str(rw.get("time") or "").strip(), "WR" in str(rw.get("records") or "")
                         meds = {1: "oro", 2: "argento", 3: "bronzo"}
                         if nm:
                             podio.append({"medaglia": meds[rk], "atleta": nm, "naz": nat, "tempo": tm, "wr": wr})
@@ -783,6 +823,115 @@ def _parse_isu_speed_api():
                         out.append(rec)
     except Exception:
         pass
+    return out
+
+
+def _parse_fil_luge():
+    """Slittino ufficiale da fil-luge.org (con tempi reali e località)."""
+    out, seen_u = [], set()
+    html = _http_text("https://www.fil-luge.org/en/overall-results", timeout=12, impersonate=True)
+    if not html:
+        return out
+    sp = BeautifulSoup(html, "html.parser")
+    cand_links = []
+    for a in sp.find_all("a", href=True):
+        h = urljoin("https://www.fil-luge.org/", a["href"])
+        txt = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        if ("world-cup" in h.lower() or "eberspaecher" in h.lower()) and str(SEAS_END_YR) in f"{h} {txt}" and h not in seen_u:
+            seen_u.add(h)
+            cand_links.append((h, txt))
+    for ev_u, ev_txt in cand_links[:5]:
+        eh = _http_text(ev_u, timeout=11, impersonate=True)
+        if not eh:
+            continue
+        sep = BeautifulSoup(eh, "html.parser")
+        d_str = _parse_wiki_date(sep.get_text(" ", strip=True)[:1000])
+        if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+            continue
+        luogo = re.sub(r"\s*\([^)]*\).*", "", ev_txt.split("-", 1)[-1]).strip()
+        cur_disc = "Singolo"
+        for tr in sep.find_all("tr"):
+            txt_r = re.sub(r"\s+", " ", tr.get_text(" | ", strip=True)).strip()
+            if re.search(r"\b(?:men|women|doubles|relay|singles)\b", txt_r.lower()) and len(txt_r) < 60 and "|" not in txt_r:
+                cur_disc = txt_r
+                continue
+            cols = [c.strip() for c in txt_r.split("|") if c.strip()]
+            if len(cols) >= 3 and cols[0].rstrip(".") in ("1", "2", "3"):
+                rk = int(cols[0].rstrip("."))
+                m_noc = re.search(r"\b([A-Z]{3})\b", txt_r)
+                nat = m_noc.group(1) if m_noc else ""
+                tm = next((c for c in reversed(cols) if re.match(r"^(?:[+-]?\d{1,2}:)?\d{1,2}\.\d{2,3}$", c)), "")
+                nm = _format_athlete_name(next((c for c in cols[1:] if len(c) >= 4 and c != nat and c != tm and not c.isdigit()), ""))
+                if nm:
+                    gid = re.sub(r"[^a-z0-9]+", "_", f"fil_{d_str}_{cur_disc}".lower()).strip("_")
+                    rec = next((x for x in out if x["id"] == gid), None)
+                    if not rec:
+                        rec = {"id": gid, "data": d_str, "disciplina": "Slittino", "competizione": "Coppa del Mondo", "gara": _normalize_winter_event_name(cur_disc, "Slittino"), "luogo": luogo, "has_ita": False, "has_wr": False, "podio": [], "fonte": "FIL"}
+                        out.append(rec)
+                    meds = {1: "oro", 2: "argento", 3: "bronzo"}
+                    if not any(p["medaglia"] == meds[rk] for p in rec["podio"]):
+                        rec["podio"].append({"medaglia": meds[rk], "atleta": nm, "naz": nat, "tempo": tm, "wr": False})
+                        if nat == "ITA":
+                            rec["has_ita"] = True
+    return [r for r in out if _is_valid_olympic_record(r)]
+
+
+def _parse_ibsf_bobsleigh_skeleton():
+    """Bob & Skeleton ufficiale da ibsf.org."""
+    out = []
+    html = _http_text("https://www.ibsf.org/en/races-and-results", timeout=12, impersonate=True)
+    if not html:
+        return out
+    sp = BeautifulSoup(html, "html.parser")
+    for card in sp.find_all(["div", "article", "tr"]):
+        txt = re.sub(r"\s+", " ", card.get_text(" | ", strip=True)).strip()
+        if not (35 <= len(txt) <= 400) or not re.search(r"\b(?:monobob|bobsleigh|skeleton|2-man|4-man|2-woman)\b", txt.lower()):
+            continue
+        d_str = _parse_wiki_date(txt)
+        if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+            continue
+        disc = "Skeleton" if "skeleton" in txt.lower() else "Bob"
+        m_loc = re.search(r"\b(Innsbruck|Altenberg|Winterberg|Cortina|St\.?\s*Moritz|Sigulda|Lake\s+Placid|Lillehammer|La\s+Plagne|Igls|Whistler|Yanqing)\b", txt, re.I)
+        luogo = m_loc.group(1) if m_loc else ""
+        podio = []
+        for idx, m_p in enumerate(re.finditer(r"(?:1\.|2\.|3\.|1st|2nd|3rd)\s+([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ.'\s/-]{3,35}?)\s*\(([A-Z]{3})\)(?:\s*([+-]?\d{1,2}:\d{2}\.\d{2}|[+-]\d\.\d{2}))?", txt)):
+            if idx >= 3:
+                break
+            meds = ["oro", "argento", "bronzo"]
+            podio.append({"medaglia": meds[idx], "atleta": _format_athlete_name(m_p.group(1)), "naz": m_p.group(2).upper(), "tempo": (m_p.group(3) or "").strip(), "wr": False})
+        if podio:
+            rec = {"id": re.sub(r"[^a-z0-9]+", "_", f"ibsf_{disc}_{d_str}_{luogo}".lower()).strip("_"), "data": d_str, "disciplina": disc, "competizione": "Coppa del Mondo", "gara": _normalize_winter_event_name(txt[:80], disc), "luogo": luogo, "has_ita": any(p["naz"] == "ITA" for p in podio), "has_wr": False, "podio": podio, "fonte": "IBSF"}
+            if _is_valid_olympic_record(rec):
+                out.append(rec)
+    return out
+
+
+def _parse_fie_scherma():
+    """Scherma ufficiale da fie.org (arma, formula, genere e città esatti)."""
+    out = []
+    html = _http_text("https://fie.org/competitions", timeout=12, impersonate=True)
+    if not html:
+        return out
+    sp = BeautifulSoup(html, "html.parser")
+    for blk in sp.find_all(["div", "tr", "article"]):
+        txt = re.sub(r"\s+", " ", blk.get_text(" | ", strip=True)).strip()
+        if not (25 <= len(txt) <= 350) or not re.search(r"\b(?:foil|epee|épée|sabre|saber)\b", txt.lower()):
+            continue
+        d_str = _parse_wiki_date(txt)
+        if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
+            continue
+        m_loc = re.search(r"\b(Takamatsu|Tashkent|Orl[ée]ans|Shanghai|Burgos|Vancouver|Fukuoka|Doha|Cairo|Paris|Turin|Torino|Bonn|Budapest|Berne|Berna|Heidenheim|Nanjing|Seoul|Plovdiv)\b", txt, re.I)
+        luogo = m_loc.group(1) if m_loc else ""
+        podio = []
+        for idx, m_p in enumerate(re.finditer(r"(?:1\.|2\.|3\.|1st|2nd|3rd|Gold|Silver|Bronze)\s*[:\-]?\s*([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ.'\s-]{3,32}?)\s*\(([A-Z]{3})\)", txt)):
+            if idx >= 3:
+                break
+            meds = ["oro", "argento", "bronzo"]
+            podio.append({"medaglia": meds[idx], "atleta": _format_athlete_name(m_p.group(1)), "naz": m_p.group(2).upper(), "tempo": "", "wr": False})
+        if podio:
+            rec = {"id": re.sub(r"[^a-z0-9]+", "_", f"fie_{d_str}_{luogo}_{txt[:20]}".lower()).strip("_"), "data": d_str, "disciplina": "Scherma", "competizione": "Grand Prix" if "grand prix" in txt.lower() else "Coppa del Mondo", "gara": _normalize_winter_event_name(txt[:90], "Scherma"), "luogo": luogo, "has_ita": any(p["naz"] == "ITA" for p in podio), "has_wr": False, "podio": podio, "fonte": "FIE"}
+            if _is_valid_olympic_record(rec):
+                out.append(rec)
     return out
 
 
@@ -810,8 +959,12 @@ def _extract_athlete_and_noc(cell_el, cell_txt):
         if m:
             naz = m.group(1)
             txt = re.sub(rf"\b{naz}\b", "", txt).strip(" ()-,")
-    txt = re.sub(r"\s+\d{1,2}[:.]\d{2}(?:[:.]\d+)?$", "", re.sub(r"^(?:1\.|2\.|3\.|1st|2nd|3rd)\s+", "", txt)).strip()
-    return ("", "") if len(txt) < 2 or BAD_OLY_TEXT_RE.search(txt) else (txt, naz)
+    is_wr = bool(re.search(r"\bWR\b", cell_txt or ""))
+    m_tm = re.search(r"(\d{1,2}[:.]\d{2}(?:[:.]\d{1,3})?|\d{2}\.\d{2})\s*(?:WR|OR|CR)?$", txt)
+    tm_val = m_tm.group(1) if m_tm else ""
+    txt = re.sub(r"\s+\d{1,2}[:.]\d{2}(?:[:.]\d+)?(?:\s*(?:WR|OR|CR))?$", "", re.sub(r"^(?:1\.|2\.|3\.|1st|2nd|3rd)\s+", "", txt)).strip()
+    txt = _format_athlete_name(txt)
+    return ("", "", "", False) if len(txt) < 2 or BAD_OLY_TEXT_RE.search(txt) else (txt, naz, tm_val, is_wr)
 
 
 def _parse_wiki_date(txt):
@@ -869,8 +1022,14 @@ def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
     m_loc_ib = re.search(r"(?:Host city|Venue|Location)\s+([A-Za-zÀ-ÿ\s,'-]{3,35})", ib_txt, re.I)
     fallback_loc = m_loc_ib.group(1).split(",")[0].strip() if m_loc_ib else ""
 
-    for tbl in sp.find_all("table", class_=re.compile(r"wikitable")):
-        grid = _expand_wiki_table(tbl)
+    cur_heading = ""
+    for el in sp.find_all(["h2", "h3", "h4", "table"]):
+        if el.name in ("h2", "h3", "h4"):
+            cur_heading = _clean_wiki_text(el)
+            continue
+        if "wikitable" not in " ".join(el.get("class") or []):
+            continue
+        grid = _expand_wiki_table(el)
         if len(grid) < 2:
             continue
         hdr = [c[0].lower() for c in grid[0]]
@@ -880,9 +1039,7 @@ def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
         idx_1 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("winner", "1st", "gold"))), -1)
         idx_2 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("second", "2nd", "silver"))), -1)
         idx_3 = next((i for i, h in enumerate(hdr) if any(k in h for k in ("third", "3rd", "bronze"))), -1)
-        if idx_1 == -1:
-            continue
-        if idx_date == -1 and not (fallback_date and OLIMPICI_START_DATE <= fallback_date <= TODAY_STR):
+        if idx_1 == -1 or (idx_date == -1 and not (fallback_date and OLIMPICI_START_DATE <= fallback_date <= TODAY_STR)):
             continue
         for row in grid[1:]:
             if idx_1 >= len(row):
@@ -891,24 +1048,24 @@ def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
             if not d_str or d_str < OLIMPICI_START_DATE or d_str > TODAY_STR or re.search(r"\b(?:cancelled|canceled|postponed|cnx)\b", " ".join(c[0].lower() for c in row)):
                 continue
             luogo = re.sub(r"\(\s+", "(", row[idx_venue][0] if 0 <= idx_venue < len(row) else fallback_loc).strip()
-            raw_ev = row[idx_ev][0] if 0 <= idx_ev < len(row) else disc
+            raw_ev = f"{cur_heading} {row[idx_ev][0]}".strip() if (0 <= idx_ev < len(row) and cur_heading and not any(k in row[idx_ev][0].lower() for k in ("foil", "epee", "épée", "sabre", "halfpipe", "moguls", "cross"))) else (row[idx_ev][0] if 0 <= idx_ev < len(row) else (cur_heading or disc))
             if gen_hint and not re.search(r"\b(?:men|women|ladies|mixed)\b", raw_ev, re.I):
                 raw_ev = f"{raw_ev} {gen_hint}".strip()
             ev_name = _normalize_winter_event_name(raw_ev, disc)
-            p1, n1 = _extract_athlete_and_noc(row[idx_1][1], row[idx_1][0])
+            p1, n1, tm1, wr1 = _extract_athlete_and_noc(row[idx_1][1], row[idx_1][0])
             if not p1:
                 continue
-            p2, n2 = _extract_athlete_and_noc(row[idx_2][1], row[idx_2][0]) if 0 <= idx_2 < len(row) else ("", "")
-            p3, n3 = _extract_athlete_and_noc(row[idx_3][1], row[idx_3][0]) if 0 <= idx_3 < len(row) else ("", "")
+            p2, n2, tm2, wr2 = _extract_athlete_and_noc(row[idx_2][1], row[idx_2][0]) if 0 <= idx_2 < len(row) else ("", "", "", False)
+            p3, n3, tm3, wr3 = _extract_athlete_and_noc(row[idx_3][1], row[idx_3][0]) if 0 <= idx_3 < len(row) else ("", "", "", False)
             podio = (
-                [{"medaglia": "oro", "atleta": p1, "naz": n1, "tempo": "", "wr": False}]
-                + ([{"medaglia": "argento", "atleta": p2, "naz": n2, "tempo": "", "wr": False}] if p2 else [])
-                + ([{"medaglia": "bronzo", "atleta": p3, "naz": n3, "tempo": "", "wr": False}] if p3 else [])
+                [{"medaglia": "oro", "atleta": p1, "naz": n1, "tempo": tm1, "wr": wr1}]
+                + ([{"medaglia": "argento", "atleta": p2, "naz": n2, "tempo": tm2, "wr": wr2}] if p2 else [])
+                + ([{"medaglia": "bronzo", "atleta": p3, "naz": n3, "tempo": tm3, "wr": wr3}] if p3 else [])
             )
             rec = {
                 "id": re.sub(r"[^a-z0-9]+", "_", f"{disc}_{d_str}_{luogo}_{ev_name}_{p1}".lower()).strip("_"),
                 "data": d_str, "disciplina": disc, "competizione": comp, "gara": ev_name, "luogo": luogo,
-                "has_ita": any(p["naz"] == "ITA" for p in podio), "has_wr": False, "podio": podio, "fonte": "Wikipedia",
+                "has_ita": any(p["naz"] == "ITA" for p in podio), "has_wr": any(p["wr"] for p in podio), "podio": podio, "fonte": "Wikipedia",
             }
             if _is_valid_olympic_record(rec):
                 out.append(rec)
@@ -918,25 +1075,15 @@ def _parse_wiki_season_races(url, disc, comp="Coppa del Mondo"):
 def _map_coni_discipline(raw_tag, txt):
     low = f"{raw_tag} {txt[:120]}".lower()
     mapping = (
-        (r"freestyle|skicross|ski cross|halfpipe|moguls", "Sci Freestyle"),
-        (r"snowboard", "Snowboard"),
-        (r"sci\s*alpino|slalom|discesa|super-?g|gigante", "Sci Alpino"),
-        (r"sci\s*di\s*fondo|fondo", "Sci di Fondo"),
-        (r"salto(?:\s+con\s+gli\s+sci)?", "Salto con gli Sci"),
-        (r"combinata\s+nordica", "Combinata Nordica"),
-        (r"biathlon", "Biathlon"),
-        (r"slittino", "Slittino"),
-        (r"skeleton", "Skeleton"),
-        (r"\bbob\b|monobob", "Bob"),
-        (r"short\s*track", "Short Track"),
-        (r"speed\s*skating|pista\s+lunga|pattinaggio\s+di\s+velocit", "Speed Skating"),
+        (r"freestyle|skicross|ski cross|halfpipe|moguls", "Sci Freestyle"), (r"snowboard", "Snowboard"),
+        (r"sci\s*alpino|slalom|discesa|super-?g|gigante", "Sci Alpino"), (r"sci\s*di\s*fondo|fondo", "Sci di Fondo"),
+        (r"salto(?:\s+con\s+gli\s+sci)?", "Salto con gli Sci"), (r"combinata\s+nordica", "Combinata Nordica"),
+        (r"biathlon", "Biathlon"), (r"slittino", "Slittino"), (r"skeleton", "Skeleton"), (r"\bbob\b|monobob", "Bob"),
+        (r"short\s*track", "Short Track"), (r"speed\s*skating|pista\s+lunga|pattinaggio\s+di\s+velocit", "Speed Skating"),
         (r"pattinaggio(?:\s+di\s+figura|\s+artistico)?", "Pattinaggio Artistico"),
-        (r"scherma|fioretto|spada|sciabola", "Scherma"),
-        (r"tiro\s+a\s+segno|tiro\s+a\s+volo|carabina|pistola", "Tiro a Segno"),
-        (r"nuoto|tuffi", "Nuoto"),
-        (r"atletica|corsa\s+campestre|cross", "Atletica"),
-        (r"judo|lotta|karate|taekwondo", "Arti Marziali"),
-        (r"ciclocross|ciclismo", "Ciclismo"),
+        (r"scherma|fioretto|spada|sciabola", "Scherma"), (r"tiro\s+a\s+segno|tiro\s+a\s+volo|carabina|pistola", "Tiro a Segno"),
+        (r"nuoto|tuffi", "Nuoto"), (r"atletica|corsa\s+campestre|cross", "Atletica"),
+        (r"curling", "Curling"), (r"judo|lotta|karate|taekwondo", "Arti Marziali"), (r"ciclocross|ciclismo", "Ciclismo"),
     )
     for pat, label in mapping:
         if re.search(pat, low):
@@ -945,13 +1092,11 @@ def _map_coni_discipline(raw_tag, txt):
 
 
 def _parse_coni_archivio():
-    """Fonte 2: CONI 'Dal mondo sportivo' — fornisce piazzamenti azzurri e gare olimpiche (Scherma, Slittino, ecc.)."""
     notes, extra_recs = [], []
     html = _http_text("https://www.coni.it/it/archivio-dal-mondo-sportivo.html", timeout=14, impersonate=True)
     if not html:
         return notes, extra_recs
-    sp = BeautifulSoup(html, "html.parser")
-    seen_coni = set()
+    sp, seen_coni = BeautifulSoup(html, "html.parser"), set()
     for card in sp.find_all(["article", "li", "div"]):
         txt = re.sub(r"\s+", " ", card.get_text(" | ", strip=True)).strip()
         if not (40 <= len(txt) <= 950) or txt.count("|") > 14:
@@ -972,89 +1117,80 @@ def _parse_coni_archivio():
         seen_coni.add(body[:60])
         disc = _map_coni_discipline(raw_tag, body)
         notes.append({"data": d_str, "disciplina": disc, "nota": body[:320]})
-
-        # Se contiene un podio azzurro esplicito (oro/argento/bronzo/1°/2°/3°), crea eventuale record fallback (es. Fioretto Shanghai)
         if re.search(r"\b(?:oro|argento|bronzo|1[°º]|2[°º]|3[°º]|vince|second[oa]|terz[oa])\b", body.lower()):
             m_loc = re.search(r"\b(?:a|in|di)\s+([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ'-]{2,22})\b", body)
             luogo = m_loc.group(1) if (m_loc and not re.search(r"Coppa|Mondo|Europa|Italia|Finale", m_loc.group(1), re.I)) else ""
             gara_lbl = _normalize_winter_event_name(body[:120], disc)
-            if disc == "Scherma" and "fioretto" in body.lower():
+            if disc == "Scherma" and re.search(r"fioretto|spada|sciabola", body.lower()):
+                wp = "Fioretto" if "fioretto" in body.lower() else ("Spada" if "spada" in body.lower() else "Sciabola")
                 gen_s = "(Donne)" if re.search(r"femminil|donne|errigo|volpi|palumbo|favaretto", body.lower()) else ("(Uomini)" if re.search(r"maschil|uomini|macchi|marini|foconi|bianchi", body.lower()) else "")
-                fmt_s = "a Squadre" if "squadr" in body.lower() else "Individuale"
-                gara_lbl = f"Fioretto {fmt_s} {gen_s}".strip()
+                gara_lbl = f"{wp} {'a Squadre' if 'squadr' in body.lower() else 'Individuale'} {gen_s}".strip()
             podio = []
             for m_med in re.finditer(r"([A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+){1,2}|[A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+/[A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+)\s*\(?(?:è\s+)?(oro|argento|bronzo|1[°ºa]|2[°ºa]|3[°ºa])", body, re.I):
-                nm, pos_s = m_med.group(1).strip(), m_med.group(2).lower()
+                nm, pos_s = _format_athlete_name(m_med.group(1).strip()), m_med.group(2).lower()
                 med = "oro" if ("oro" in pos_s or pos_s.startswith("1")) else ("argento" if ("argento" in pos_s or pos_s.startswith("2")) else "bronzo")
                 if not BAD_OLY_TEXT_RE.search(nm) and not any(p["medaglia"] == med for p in podio):
                     podio.append({"medaglia": med, "atleta": nm, "naz": "ITA", "tempo": "", "wr": False})
             if podio:
                 order = {"oro": 0, "argento": 1, "bronzo": 2}
                 podio.sort(key=lambda x: order[x["medaglia"]])
-                rec = {
-                    "id": re.sub(r"[^a-z0-9]+", "_", f"coni_{disc}_{d_str}_{gara_lbl}".lower()).strip("_"),
-                    "data": d_str, "disciplina": disc, "competizione": "Coppa del Mondo" if "coppa del mondo" in body.lower() else "Risultati Olimpici",
-                    "gara": gara_lbl, "luogo": luogo, "has_ita": True, "has_wr": False, "podio": podio,
-                    "italiani_nota": body[:280], "fonte": "CONI",
-                }
+                rec = {"id": re.sub(r"[^a-z0-9]+", "_", f"coni_{disc}_{d_str}_{gara_lbl}".lower()).strip("_"), "data": d_str, "disciplina": disc, "competizione": "Coppa del Mondo" if "coppa del mondo" in body.lower() else "Risultati Olimpici", "gara": gara_lbl, "luogo": luogo, "has_ita": True, "has_wr": False, "podio": podio, "italiani_nota": body[:280], "fonte": "CONI"}
                 if _is_valid_olympic_record(rec):
                     extra_recs.append(rec)
     return notes, extra_recs
 
 
-def _parse_oasport_olimpici_fallback():
-    """Fonte 3: OA Sport RSS — integra gare recenti con podi internazionali (es. Halfpipe Cina, Monobob) se mancanti dalle API."""
-    out = []
-    feed_urls = (
-        "https://www.oasport.it/category/sport-invernali/feed/",
-        "https://www.oasport.it/category/scherma/feed/",
-        "https://www.oasport.it/feed/",
-    )
-    seen_u = set()
-    for f_url in feed_urls:
+def _parse_oasport_olimpici_notes():
+    """Raccoglie brevi commenti/note italiane dalle gare recenti di OA Sport."""
+    notes = []
+    for f_url in ("https://www.oasport.it/category/sport-invernali/feed/", "https://www.oasport.it/category/scherma/feed/"):
         xml_txt = _http_text(f_url, timeout=12, impersonate=True)
-        for it in _extract_rss_items(xml_txt)[:20]:
-            url = it["url"]
-            if url in seen_u:
-                continue
-            seen_u.add(url)
-            tit, desc = it["title"], it["desc"]
+        for it in _extract_rss_items(xml_txt)[:15]:
             dt = _parse_pubdate(it["pub"])
             if not dt:
                 continue
             d_str = dt.strftime("%Y-%m-%d")
             if d_str < OLIMPICI_START_DATE or d_str > TODAY_STR:
                 continue
+            tit, desc = it["title"], it["desc"]
             low = f"{tit} {desc}".lower()
-            if not re.search(r"\b(?:coppa\s+del\s+mondo|grand\s+prix|mondiali|vince|trionfa|oro|argento|bronzo|podio)\b", low):
-                continue
             if re.search(r"\b(?:orari|dove\s+vedere|sport\s+in\s+tv|programma|convocati|start\s+list)\b", low):
                 continue
-            disc = _map_coni_discipline("", f"{tit} {desc}")
-            if disc == "Sport Olimpici":
-                continue
-            m_loc = re.search(r"\b(?:a|in|di)\s+([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿ\s'-]{2,22})\b", tit)
-            luogo = m_loc.group(1).strip() if m_loc else ""
-            # Estrai eventuale vincitore dal titolo: "Nome Cognome vince/trionfa..."
-            m_win = re.match(r"^[^:]+:\s*([A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-ÿ'-]+){1,2})\s+(?:vince|trionfa|domina|conquista|centra)", tit)
-            if not m_win:
-                continue
-            winner = m_win.group(1).strip()
-            if BAD_OLY_TEXT_RE.search(winner):
-                continue
-            gara_lbl = _normalize_winter_event_name(tit.split(":", 1)[0], disc)
-            rec = {
-                "id": re.sub(r"[^a-z0-9]+", "_", f"oa_{disc}_{d_str}_{gara_lbl}_{winner}".lower()).strip("_"),
-                "data": d_str, "disciplina": disc, "competizione": "Grand Prix" if "grand prix" in low else "Coppa del Mondo",
-                "gara": gara_lbl, "luogo": luogo,
-                "has_ita": bool(re.search(r"\bitali|azzurr", low)), "has_wr": False,
-                "podio": [{"medaglia": "oro", "atleta": winner, "naz": "", "tempo": "", "wr": False}],
-                "italiani_nota": desc[:240] if re.search(r"\bitali|azzurr", low) else "",
-                "fonte": "OA Sport",
-            }
-            if _is_valid_olympic_record(rec):
-                out.append(rec)
-    return out
+            if re.search(r"\b(?:vince|trionfa|oro|argento|bronzo|podio|classifica)\b", low):
+                disc = _map_coni_discipline("", low)
+                if disc != "Sport Olimpici":
+                    notes.append({"data": d_str, "disciplina": disc, "nota": f"{tit}. {desc}"[:300]})
+    return notes
+
+
+def _build_race_comment(rec):
+    if rec.get("italiani_nota"):
+        return rec["italiani_nota"]
+    podio = rec.get("podio") or []
+    if not podio:
+        return ""
+    p1 = podio[0]
+    oro_s = f"{p1['atleta']} ({p1['naz']})" if p1.get("naz") else p1["atleta"]
+    tm_s = f" in {p1['tempo']}" if p1.get("tempo") else ""
+    loc_s = f" a {rec['luogo']}" if rec.get("luogo") else ""
+    parts = [f"Successo di {oro_s}{tm_s}{loc_s}."]
+    if len(podio) >= 2:
+        p2 = podio[1]
+        p2_s = f"{p2['atleta']} ({p2['naz']})" if p2.get("naz") else p2["atleta"]
+        g2 = f" ({p2['tempo']})" if p2.get("tempo") else ""
+        if len(podio) >= 3:
+            p3 = podio[2]
+            p3_s = f"{p3['atleta']} ({p3['naz']})" if p3.get("naz") else p3["atleta"]
+            parts.append(f"Completano il podio {p2_s}{g2} e {p3_s}.")
+        else:
+            parts.append(f"Secondo posto per {p2_s}{g2}.")
+    if rec.get("has_wr") or any(p.get("wr") for p in podio):
+        parts.append("Registrato un nuovo Record del Mondo (WR)!")
+    elif p1.get("naz") == "ITA":
+        parts.append("Trionfo azzurro in questa prova!")
+    elif rec.get("has_ita"):
+        parts.append("Italia presente sul podio!")
+    return " ".join(parts)
 
 
 def aggiorna_sport_olimpici():
@@ -1075,6 +1211,11 @@ def aggiorna_sport_olimpici():
         ("Skeleton", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Skeleton_World_Cup"),
         ("Slittino", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Luge_World_Cup"),
         ("Scherma", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{w_tag}_Fencing_World_Cup"),
+        ("Curling", "Europei", f"https://en.wikipedia.org/wiki/{NOW.year}_European_Curling_Championships"),
+        ("Nuoto", "Mondiali Vasca Corta", f"https://en.wikipedia.org/wiki/{NOW.year}_World_Swimming_Championships_(25_m)"),
+        ("Atletica", "Europei di Cross", f"https://en.wikipedia.org/wiki/{NOW.year}_European_Cross_Country_Championships"),
+        ("Ciclismo", "Coppa del Mondo Ciclocross", f"https://en.wikipedia.org/wiki/{w_tag}_UCI_Cyclo-cross_World_Cup"),
+        ("Tiro a Segno", "Coppa del Mondo", f"https://en.wikipedia.org/wiki/{NOW.year}_ISSF_World_Cup"),
     ]
     storico = {}
     if os.path.exists(OLIMPICI_STORICO_FILE):
@@ -1086,19 +1227,21 @@ def aggiorna_sport_olimpici():
         except Exception:
             pass
 
-    nuove = _parse_biathlon_ibu() + _parse_fis_results() + _parse_isu_speed_api()
+    nuove = _parse_biathlon_ibu() + _parse_fis_results() + _parse_isu_speed_api() + _parse_fil_luge() + _parse_ibsf_bobsleigh_skeleton() + _parse_fie_scherma()
     for disc, comp, w_url in wiki_sources:
         nuove.extend(_parse_wiki_season_races(w_url, disc, comp))
 
     coni_notes, coni_recs = _parse_coni_archivio()
-    oa_recs = _parse_oasport_olimpici_fallback()
+    oa_notes = _parse_oasport_olimpici_notes()
+    all_notes = coni_notes + oa_notes
 
-    # Rinomina sempre le gare esistenti nello storico per massima chiarezza in italiano
     for rec in list(storico.values()) + nuove:
         rec["gara"] = _normalize_winter_event_name(rec.get("gara", ""), rec.get("disciplina", ""))
+        for p in (rec.get("podio") or []):
+            p["atleta"] = _format_athlete_name(p.get("atleta", ""))
 
     by_sig = {}
-    for rec in list(storico.values()) + nuove + coni_recs + oa_recs:
+    for rec in list(storico.values()) + nuove + coni_recs:
         if not _is_valid_olympic_record(rec):
             continue
         sig = (rec["data"], rec["disciplina"], re.sub(r"[^a-z0-9]", "", rec["gara"].lower()))
@@ -1117,14 +1260,15 @@ def aggiorna_sport_olimpici():
                 if rec.get("has_ita"):
                     ex["has_ita"] = True
 
-    # Aggancia le note azzurre CONI alle gare corrispondenti per data & disciplina
     for r in by_sig.values():
         if not r.get("italiani_nota"):
-            for cn in coni_notes:
+            for cn in all_notes:
                 if cn["data"] == r["data"] and cn["disciplina"] == r["disciplina"]:
                     r["italiani_nota"] = cn["nota"]
-                    r["has_ita"] = True
+                    if "itali" in cn["nota"].lower() or "azzurr" in cn["nota"].lower():
+                        r["has_ita"] = True
                     break
+        r["commento"] = _build_race_comment(r)
 
     clean_storico = {r["id"]: r for r in by_sig.values()}
     with open(OLIMPICI_STORICO_FILE, "w", encoding="utf-8") as f:
@@ -1157,7 +1301,7 @@ def aggiorna_sport_olimpici():
         "aggiornato": NOW.strftime("%d/%m/%Y %H:%M"),
         "anno": f"dal {datetime.strptime(OLIMPICI_START_DATE, '%Y-%m-%d').strftime('%d/%m/%Y')}",
         "totale_gare_stagione": len(all_races),
-        "gare": all_races[:150],
+        "gare": all_races[:180],
         "classifica_vittorie": classifica,
     }
     with open(OUTPUT_OLIMPICI, "w", encoding="utf-8") as f:
