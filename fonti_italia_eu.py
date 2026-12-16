@@ -1,4 +1,3 @@
-# === fonti_italia_eu.py — PARTE 1 DI 3 ===
 import concurrent.futures
 import html as html_lib
 import json
@@ -874,11 +873,6 @@ def _scarica_supertennis_palinsesto(real_fixtures=None):
     print(f"✅ SuperTennis Palinsesto: {len(out)} eventi")
     return out
 
-Ecco la **Parte 2 di 3** di **`fonti_italia_eu.py`** (da incollare subito sotto `_scarica_supertennis_palinsesto` della Parte 1):
-
-```python
-# === fonti_italia_eu.py — PARTE 2 DI 3 ===
-
 def scarica_lba_tv_free(real_fixtures=None):
     out, extra_fx, seen = [], [], set()
     print("🏀 Controllo LBA TV (Free selettivo + Pay) & Cielo (legabasket.it)...")
@@ -1663,8 +1657,6 @@ def scarica_destination_calcio(real_fixtures=None):
         pass
     print(f"✅ Destination Calcio TV (Serie BKT): {len(risultati)} eventi")
     return risultati
-
-# === fonti_italia_eu.py — PARTE 3 DI 3 ===
 
 def scarica_rtve_play(real_fixtures=None):
     risultati, seen = [], set()
