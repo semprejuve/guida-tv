@@ -208,7 +208,7 @@
     .podium-list { display:flex; flex-direction:column; gap:6px; margin-top:2px; }
     .podium-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:7px 10px; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); font-size:.86rem; }
     .podium-row.ita { border-color:var(--free-border); background:var(--free-bg); }
-    .podium-left { display:flex; align-items:center; gap:8px; min-width:0; color:var(--text); }
+    .podium-left { display:flex; align-items:center; gap:7px; min-width:0; color:var(--text); }
     .medal-icon { font-size:1.15rem; line-height:1; flex-shrink:0; }
     .podium-name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:650; }
     .podium-right { display:flex; align-items:center; gap:6px; flex-shrink:0; font-variant-numeric:tabular-nums; font-size:.81rem; color:var(--text-dim); font-weight:700; }
@@ -217,13 +217,16 @@
     .comment-box.ita { background:var(--free-bg); border-color:var(--free-border); }
     .comment-box strong { color:var(--blue-light); }
     .comment-box.ita strong { color:var(--free); }
-    .flag-img { width:22px; height:15px; border-radius:2px; object-fit:cover; box-shadow:0 0 0 1px rgba(148,163,184,.3); flex-shrink:0; }
+    .noc-wrap { display:inline-flex; align-items:center; gap:4px; flex-shrink:0; }
+    .noc-code { font-size:.67rem; font-weight:800; letter-spacing:.04em; color:var(--muted); background:var(--surface); border:1px solid var(--border); padding:0 5px; border-radius:4px; line-height:1.45; }
+    .flag-img { width:20px; height:14px; border-radius:2px; object-fit:cover; box-shadow:0 0 0 1px rgba(148,163,184,.3); flex-shrink:0; }
     .wr-pill { background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); padding:1px 6px; border-radius:4px; font-size:.66rem; font-weight:800; }
+    .team-pill { font-size:.65rem; font-weight:800; padding:1px 6px; border-radius:999px; background:var(--blue-bg); color:var(--blue-light); border:1px solid var(--blue-border); flex-shrink:0; }
     .wins-grid { display:flex; flex-direction:column; gap:7px; }
     .wins-row { display:grid; grid-template-columns:40px 1fr auto; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 13px; }
     .wins-row.ita { border-left:4px solid var(--free); }
     .wins-rank { font-weight:900; font-size:1rem; color:var(--muted); text-align:center; }
-    .wins-name { display:flex; align-items:center; gap:7px; font-weight:800; font-size:.96rem; color:var(--text); }
+    .wins-name { display:flex; align-items:center; gap:7px; flex-wrap:wrap; font-weight:800; font-size:.96rem; color:var(--text); }
     .wins-disc { font-size:.75rem; color:var(--muted); font-weight:700; margin-top:2px; }
     .wins-counts { display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; align-items:center; }
     .win-pill { font-size:.76rem; font-weight:800; padding:3px 9px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border); color:var(--text-dim); }
@@ -438,7 +441,7 @@
         </div>
       </div>
 
-      <div class="admin-toggle-wrap">
+  <div class="admin-toggle-wrap">
         <button type="button" id="adminToggleBtn" class="admin-toggle-btn">⚙️ Gestione Rapida (Admin)</button>
       </div>
       <div id="adminBox" class="admin-box">
@@ -480,6 +483,7 @@
     <section id="tabDiritti" class="tab-section">
       <div class="search-wrap">
         <input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca piattaforma, canale della guida, lega o accordo TV (es. DAZN, Sky, RTL, Sportdigital, LBA TV)..." />
+        <button type="button" id="dirittiSearchClear" class="search-clear" title="Cancella ricerca">✕</button>
       </div>
       <div class="type-row" id="dirittiFilters">
         <button type="button" class="type-pill active" data-dcat="Tutti">🌍 Tutte le notizie</button>
@@ -537,15 +541,28 @@
       "CHI":"cl","RSA":"za","EGY":"eg","IND":"in","UAE":"ae","DEN":"dk","EST":"ee",
       "LAT":"lv","LTU":"lt","MDA":"md","MNE":"me","MKD":"mk","ISL":"is","GEO":"ge",
       "AND":"ad","MEX":"mx","TPE":"tw","HKG":"hk","BIH":"ba","ALB":"al","ISR":"il",
-      "MAR":"ma","TUN":"tn","ALG":"dz","NGR":"ng","KEN":"ke"
+      "MAR":"ma","TUN":"tn","ALG":"dz","NGR":"ng","KEN":"ke","RUS":"ru","BLR":"by",
+      "MON":"mc","LIE":"li","SMR":"sm","CYP":"cy","IRL":"ie","LUX":"lu","MLT":"mt",
+      "ARM":"am","AZE":"az","UZB":"uz","KGZ":"kg","TJK":"tj","MGL":"mn","THA":"th",
+      "MAS":"my","SGP":"sg","SIN":"sg","PHI":"ph","INA":"id","VIE":"vn","IRI":"ir",
+      "QAT":"qa","KUW":"kw","KSA":"sa","BRN":"bh","LBN":"lb","OMA":"om","PRK":"kp",
+      "SRI":"lk","NEP":"np","PAK":"pk","JAM":"jm","PUR":"pr","CUB":"cu","COL":"co",
+      "PER":"pe","ECU":"ec","VEN":"ve","URU":"uy","PAR":"py","BOL":"bo","CRC":"cr",
+      "PAN":"pa","DOM":"do","GUA":"gt","ESA":"sv","TTO":"tt","BAH":"bs","BAR":"bb",
+      "BER":"bm","ETH":"et","UGA":"ug","TAN":"tz","ZIM":"zw","BOT":"bw","NAM":"na",
+      "ANG":"ao","CIV":"ci","CMR":"cm","SEN":"sn","KOS":"xk"
     };
 
     function getNocFlagImg(noc) {
       if (!noc) return "";
       const clean = noc.trim().toUpperCase();
-      if (clean === "AIN" || clean === "IOC") return "";
-      const code = (NOC_TO_ISO2[clean] || clean.slice(0, 2)).toLowerCase();
-      return `<img class="flag-img" src="https://flagcdn.com/w40/${code}.png" alt="${escapeHtml(clean)}" onerror="this.style.display='none'">`;
+      if (!clean) return "";
+      if (clean === "AIN" || clean === "IOC") {
+        return `<span class="noc-wrap" title="Atleti Neutrali"><span class="noc-code">${escapeHtml(clean)}</span></span>`;
+      }
+      const code = NOC_TO_ISO2[clean] || (clean.length >= 2 ? clean.slice(0, 2).toLowerCase() : "");
+      const imgHtml = code ? `<img class="flag-img" src="https://flagcdn.com/w40/${code}.png" alt="${escapeHtml(clean)}" loading="lazy" onerror="this.style.display='none'">` : "";
+      return `<span class="noc-wrap" title="${escapeHtml(clean)}">${imgHtml}<span class="noc-code">${escapeHtml(clean)}</span></span>`;
     }
 
     const REMOVED_CHANNELS = new Set([
@@ -596,8 +613,9 @@
       "Sci Alpino":"⛷️","Sci Freestyle":"🎿","Snowboard":"🏂","Biathlon":"🎯","Sci di Fondo":"🎿",
       "Salto con gli Sci":"🦅","Combinata Nordica":"🎿","Slittino":"🛷","Bob":"🛷","Skeleton":"🛷",
       "Speed Skating":"⛸️","Short Track":"⛸️","Pattinaggio Artistico":"⛸️","Scherma":"🤺","Curling":"🥌",
-      "Tiro a Segno":"🎯","Nuoto":"🏊","Atletica":"🏃","Ciclismo":"🚴","Arti Marziali":"🥋",
-      "Tennistavolo":"🏓","Badminton":"🏸","Vela":"⛵","Triathlon":"🏊","Boxe":"🥊","Judo & Lotta":"🥋","Futsal":"⚽"
+      "Tiro a Segno":"🎯","Nuoto":"🏊","Tuffi":"🏊","Pallanuoto":"🤽","Atletica":"🏃","Ciclismo":"🚴",
+      "Arti Marziali":"🥋","Tennistavolo":"🏓","Badminton":"🏸","Vela":"⛵","Triathlon":"🏊","Boxe":"🥊",
+      "Judo & Lotta":"🥋","Futsal":"⚽","Hockey su ghiaccio":"🏒","Rugby":"🏉","Golf":"⛳","Ginnastica":"🤸","Canottaggio":"🚣"
     };
     const SPORT_ACCENTS = {
       "Calcio":"#10b981","Futsal":"#10b981","Formula 1":"#ef4444","MotoGP":"#ef4444","Motorsport":"#ef4444",
@@ -770,14 +788,14 @@
 
     function formatDayLabel(dateStr) {
       const today = getRomeNow().dateStr, [y,m,d] = dateStr.split("-").map(Number);
-      const lbl = new Date(y,m-1,d).toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"});
+      const lbl = new Date(Date.UTC(y,m-1,d)).toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});
       return dateStr === today ? `OGGI • ${lbl}` : lbl;
     }
 
     function formatShortDay(dateStr, todayStr) {
       if (dateStr === todayStr) return "Oggi";
       const [y,m,d] = dateStr.split("-").map(Number);
-      return new Date(y,m-1,d).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"});
+      return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
     }
 
     function timeToMinutes(ora) { const m = /^(\d{1,2}):(\d{2})$/.exec((ora||"").trim()); return m ? parseInt(m[1],10)*60+parseInt(m[2],10) : 0; }
@@ -1001,7 +1019,7 @@
       return allGroups.sort((a,b) => (a.data+a.ora).localeCompare(b.data+b.ora));
     }
 
-    function matchesSport(ev, sel) {
+function matchesSport(ev, sel) {
       if (sel==="Tutti") return true;
       if (SPORT_GROUPS[sel]) return SPORT_GROUPS[sel].sports.includes(ev.sport);
       return ev.sport === sel;
@@ -1546,7 +1564,7 @@
       const cat = String(x.categoria || "").trim();
       if (["🇮🇹 Italia","🇪🇺 Europa & Coppe","🏅 Motori & Olimpici","📡 Media & Streaming"].includes(cat)) return cat;
       const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""} ${(x.canali||[]).join(" ")}`);
-      if (/serie a|serie b|coppa italia|rai|mediaset|tv8|dazn italia|sky italia|calcio e finanza|sporteconomy|dday/.test(t)) return "🇮🇹 Italia";
+      if (/serie a|serie b|coppa italia|rai|mediaset|tv8|dazn italia|sky italia|calcio e finanza|sporteconomy|dday|digital-news/.test(t)) return "🇮🇹 Italia";
       if (/formula 1|formel 1|\bf1\b|motogp|superbike|olimpi|sci|biathlon|nuoto|atletica|tennis|scherma|wimbledon|roland garros/.test(t)) return "🏅 Motori & Olimpici";
       if (/champions|europa league|conference|premier|laliga|bundesliga|ligue 1|uefa|fifa|coupe de france|pokal/.test(t)) return "🇪🇺 Europa & Coppe";
       return "📡 Media & Streaming";
@@ -1560,11 +1578,25 @@
       if (!dirittiData) return;
       const q = normSearch(dirittiQ.trim());
       const rawList = dirittiData.notizie || dirittiData.items || [];
-      const items = rawList.map(x => ({ ...x, _cat: inferDirittiCategory(x) })).filter(x => {
-        const chTxt = (x.canali||[]).join(" ");
-        return (dirittiCat==="Tutti"||x._cat===dirittiCat) && (!q || normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x._cat} ${chTxt}`).includes(q));
+      const allMapped = rawList.map(x => ({ ...x, _cat: inferDirittiCategory(x) }));
+      const catCounts = {};
+      allMapped.forEach(x => { catCounts[x._cat] = (catCounts[x._cat] || 0) + 1; });
+      const dLabels = {
+        "Tutti": `🌍 Tutte (${allMapped.length})`,
+        "🇮🇹 Italia": `🇮🇹 Italia (${catCounts["🇮🇹 Italia"] || 0})`,
+        "🇪🇺 Europa & Coppe": `🇪🇺 Europa & Coppe (${catCounts["🇪🇺 Europa & Coppe"] || 0})`,
+        "🏅 Motori & Olimpici": `🏅 Motori & Olimpici (${catCounts["🏅 Motori & Olimpici"] || 0})`,
+        "📡 Media & Streaming": `📡 Media & Streaming (${catCounts["📡 Media & Streaming"] || 0})`
+      };
+      document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(btn => {
+        if (dLabels[btn.dataset.dcat]) btn.textContent = dLabels[btn.dataset.dcat];
       });
-      document.getElementById("dirittiStatus").textContent = `📰 ${items.length} notizie sui canali in guida • Aggiornato ${dirittiData.aggiornato||""}`;
+
+      const items = allMapped.filter(x => {
+        const chTxt = (x.canali||[]).join(" ");
+        return (dirittiCat==="Tutti"||x._cat===dirittiCat) && (!q || normSearch(`${x.titolo} ${x.titolo_orig||""} ${x.riassunto} ${x.fonte} ${x._cat} ${chTxt}`).includes(q));
+      });
+      document.getElementById("dirittiStatus").textContent = `📰 ${items.length} notizie su diritti TV, media & ascolti • Aggiornato ${dirittiData.aggiornato||""}`;
       const c = document.getElementById("dirittiContainer");
       c.innerHTML = items.length ? items.map(x => `
         <div class="diritti-card">
@@ -1572,7 +1604,7 @@
             <span class="diritti-source-pill">📡 ${escapeHtml(x.fonte)} • ${escapeHtml(x._cat)}</span>
             <span class="ch-badge ${x.lingua==="IT"?"free":"pay"}">${escapeHtml(x.lingua||"IT")} • ${escapeHtml(x.data_str||x.data||"")}</span>
           </div>
-          <a class="diritti-title" href="${escapeHtml(x.url||x.link||"#")}" target="_blank" rel="noopener">${escapeHtml(x.titolo)} ↗</a>
+          <a class="diritti-title" href="${escapeHtml(x.url||x.link||"#")}" target="_blank" rel="noopener"${x.titolo_orig?` title="${escapeHtml(x.titolo_orig)}"`:""}>${escapeHtml(x.titolo)} ↗</a>
           ${x.riassunto?`<div class="diritti-desc">${escapeHtml(x.riassunto)}</div>`:""}
           ${(x.canali && x.canali.length)?`<div class="diritti-ch-list">${x.canali.map(ch=>`<span class="diritti-ch-chip">📺 ${escapeHtml(ch)}</span>`).join("")}</div>`:""}
         </div>`).join("") : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
@@ -1582,7 +1614,17 @@
       document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b => b.classList.toggle("active", b===btn));
       renderDiritti();
     }));
-    document.getElementById("dirittiSearch").addEventListener("input", e => { dirittiQ = e.target.value; renderDiritti(); });
+    document.getElementById("dirittiSearch").addEventListener("input", e => {
+      dirittiQ = e.target.value;
+      document.getElementById("dirittiSearchClear").classList.toggle("visible", dirittiQ.length > 0);
+      renderDiritti();
+    });
+    document.getElementById("dirittiSearchClear").addEventListener("click", () => {
+      document.getElementById("dirittiSearch").value = "";
+      dirittiQ = "";
+      document.getElementById("dirittiSearchClear").classList.remove("visible");
+      renderDiritti();
+    });
 
     function loadOlimpici() {
       fetch(`sport_olimpici.json?v=${Date.now()}`).then(r=>r.json()).then(d => {
@@ -1601,8 +1643,9 @@
       if (olimMode === "gare") {
         const gare = (olimpiciData.gare||[]).filter(g => {
           const disc = g.disciplina || g.sport || "";
+          const hasIta = Boolean(g.has_ita || (g.podio || []).some(p => (p.naz || "").toUpperCase() === "ITA"));
           if (olimDisc !== "Tutte" && disc !== olimDisc) return false;
-          if (olimOnlyIta && !g.has_ita) return false;
+          if (olimOnlyIta && !hasIta) return false;
           if (q) {
             const pTxt = (g.podio||[]).map(p => `${p.atleta} ${p.naz}`).join(" ");
             if (!normSearch(`${disc} ${g.competizione} ${g.gara||g.evento} ${g.luogo} ${g.commento||""} ${g.italiani_nota||""} ${pTxt}`).includes(q)) return false;
@@ -1627,19 +1670,20 @@
                 ${dayGare.map(g => {
                   const disc = g.disciplina || g.sport || "Sport Olimpici";
                   const icon = OLIM_ICONS[disc] || "🏅";
+                  const hasIta = Boolean(g.has_ita || (g.podio || []).some(p => (p.naz || "").toUpperCase() === "ITA"));
                   const sub = `${g.competizione || "Coppa del Mondo"}${g.luogo ? ` • ${g.luogo}` : ""}`;
                   const commentTxt = g.commento || g.italiani_nota || "";
                   return `
-                    <div class="olim-card ${g.has_ita?"has-ita":""}">
+                    <div class="olim-card ${hasIta?"has-ita":""}">
                       <div class="olim-hdr">
                         <span class="olim-disc-badge">${icon} ${escapeHtml(disc)}</span>
-                        <span>${g.has_ita?"🇮🇹 Azzurri":""}${g.fonte ? `${g.has_ita?" • ":""}${escapeHtml(g.fonte)}` : ""}</span>
+                        <span>${hasIta?"🇮🇹 Azzurri":""}${g.fonte ? `${hasIta?" • ":""}${escapeHtml(g.fonte)}` : ""}</span>
                       </div>
                       <div class="olim-title">${escapeHtml(g.gara || g.evento)}</div>
                       <div class="olim-sub">${escapeHtml(sub)}</div>
                       <div class="podium-list">
                         ${(g.podio||[]).map((p, idx) => `
-                          <div class="podium-row ${p.naz==="ITA"?"ita":""}">
+                          <div class="podium-row ${(p.naz||"").toUpperCase()==="ITA"?"ita":""}">
                             <div class="podium-left">
                               <span class="medal-icon">${medals[idx] || (idx+1)}</span>
                               <span class="podium-name">${escapeHtml(p.atleta)}</span>
@@ -1651,7 +1695,7 @@
                             </div>
                           </div>`).join("")}
                       </div>
-                      ${commentTxt ? `<div class="comment-box ${g.has_ita?"ita":""}"><strong>💬 Commento:</strong> ${escapeHtml(commentTxt)}</div>` : ""}
+                      ${commentTxt ? `<div class="comment-box ${hasIta?"ita":""}"><strong>💬 Commento:</strong> ${escapeHtml(commentTxt)}</div>` : ""}
                     </div>`;
                 }).join("")}
               </div>
@@ -1661,17 +1705,20 @@
         const list = (olimpiciData.classifica_vittorie||[]).filter(a => {
           const disc = a.disciplina || a.sport || "";
           if (olimDisc !== "Tutte" && disc !== olimDisc) return false;
-          if (olimOnlyIta && a.naz !== "ITA") return false;
+          if (olimOnlyIta && (a.naz||"").toUpperCase() !== "ITA") return false;
           if (q && !normSearch(`${a.atleta} ${a.naz} ${disc}`).includes(q)) return false;
           return true;
         });
-        document.getElementById("olimpiciStatus").textContent = `🏆 Contatore Vittorie ${olimpiciData.anno||"dal 12/12/2026"} (${list.length} atleti) • Aggiornato ${olimpiciData.aggiornato||""}`;
-        c.innerHTML = list.length ? `<div class="wins-grid">${list.map((a, idx) => `
-          <div class="wins-row ${a.naz==="ITA"?"ita":""}">
+        document.getElementById("olimpiciStatus").textContent = `🏆 Contatore Vittorie ${olimpiciData.anno||"dal 12/12/2026"} (${list.length} atleti/team) • Aggiornato ${olimpiciData.aggiornato||""}`;
+        c.innerHTML = list.length ? `<div class="wins-grid">${list.map((a, idx) => {
+          const isTeam = String(a.atleta || "").startsWith("Team ");
+          return `
+          <div class="wins-row ${(a.naz||"").toUpperCase()==="ITA"?"ita":""}">
             <div class="wins-rank">#${idx+1}</div>
             <div>
               <div class="wins-name">
                 <span>${escapeHtml(a.atleta)}</span>
+                ${isTeam ? '<span class="team-pill">👥 Team</span>' : ""}
                 ${getNocFlagImg(a.naz)}
               </div>
               <div class="wins-disc">${OLIM_ICONS[a.disciplina || a.sport] || "🏅"} ${escapeHtml(a.disciplina || a.sport)}</div>
@@ -1682,7 +1729,8 @@
               <span class="win-pill">🥉 ${a.bronzi ?? a.bronzo ?? 0}</span>
               <span class="win-pill">Tot: ${a.podi ?? 0}</span>
             </div>
-          </div>`).join("")}</div>` : `<div class="empty-msg">Nessun atleta trovato nel contatore per questi filtri.</div>`;
+          </div>`;
+        }).join("")}</div>` : `<div class="empty-msg">Nessun atleta trovato nel contatore per questi filtri.</div>`;
       }
     }
 
