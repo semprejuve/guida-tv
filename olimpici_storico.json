@@ -710,34 +710,34 @@
     "disciplina": "Slittino",
     "competizione": "Coppa del Mondo",
     "gara": "PyeongChang (2)",
-    "luogo": "Doubles MX",
-    "has_ita": false,
+    "luogo": "",
+    "has_ita": true,
     "has_wr": false,
     "podio": [
       {
         "medaglia": "oro",
-        "atleta": "Marcus Mueller",
+        "atleta": "Chevonne Forgan",
         "naz": "USA",
         "tempo": "",
         "wr": false
       },
       {
         "medaglia": "argento",
-        "atleta": "Thomas Steu",
-        "naz": "AUT",
+        "atleta": "Andrea Vötter",
+        "naz": "ITA",
         "tempo": "",
         "wr": false
       },
       {
         "medaglia": "bronzo",
-        "atleta": "Zachary Di Gregorio",
-        "naz": "USA",
+        "atleta": "Nadia Falkensteiner",
+        "naz": "ITA",
         "tempo": "",
         "wr": false
       }
     ],
     "fonte": "Wikipedia",
-    "commento": "Successo di Marcus Mueller (USA) a Doubles MX. Completano il podio Thomas Steu (AUT) e Zachary Di Gregorio (USA)."
+    "commento": "Successo di Chevonne Forgan (USA); 2° posto azzurro per Andrea Vötter (ITA). Completano il podio Andrea Vötter (ITA) e Nadia Falkensteiner (ITA). Italia presente sul podio!"
   },
   "atletica_2026-12-13_senior_M_belgrado": {
     "id": "atletica_2026-12-13_senior_M_belgrado",

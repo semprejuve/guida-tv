@@ -1,5 +1,5 @@
 {
-  "aggiornato": "17/12/2026 22:00",
+  "aggiornato": "17/12/2026 22:13",
   "anno": "dal 12/12/2026",
   "totale_gare_stagione": 30,
   "gare": [
@@ -80,34 +80,34 @@
       "disciplina": "Slittino",
       "competizione": "Coppa del Mondo",
       "gara": "PyeongChang (2)",
-      "luogo": "Doubles MX",
-      "has_ita": false,
+      "luogo": "",
+      "has_ita": true,
       "has_wr": false,
       "podio": [
         {
           "medaglia": "oro",
-          "atleta": "Marcus Mueller",
+          "atleta": "Chevonne Forgan",
           "naz": "USA",
           "tempo": "",
           "wr": false
         },
         {
           "medaglia": "argento",
-          "atleta": "Thomas Steu",
-          "naz": "AUT",
+          "atleta": "Andrea Vötter",
+          "naz": "ITA",
           "tempo": "",
           "wr": false
         },
         {
           "medaglia": "bronzo",
-          "atleta": "Zachary Di Gregorio",
-          "naz": "USA",
+          "atleta": "Nadia Falkensteiner",
+          "naz": "ITA",
           "tempo": "",
           "wr": false
         }
       ],
       "fonte": "Wikipedia",
-      "commento": "Successo di Marcus Mueller (USA) a Doubles MX. Completano il podio Thomas Steu (AUT) e Zachary Di Gregorio (USA)."
+      "commento": "Successo di Chevonne Forgan (USA); 2° posto azzurro per Andrea Vötter (ITA). Completano il podio Andrea Vötter (ITA) e Nadia Falkensteiner (ITA). Italia presente sul podio!"
     },
     {
       "id": "sci_di_fondo_2026_12_13_davos_calendar_5_km_f_heat_mss_antoine_cyr",
@@ -1142,6 +1142,16 @@
       "wr": 0
     },
     {
+      "atleta": "Chevonne Forgan",
+      "naz": "USA",
+      "disciplina": "Slittino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Cornelia Hütter",
       "naz": "AUT",
       "disciplina": "Sci Alpino",
@@ -1225,16 +1235,6 @@
       "atleta": "Mao Shimada",
       "naz": "JPN",
       "disciplina": "Pattinaggio Artistico",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Marcus Mueller",
-      "naz": "USA",
-      "disciplina": "Slittino",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1385,6 +1385,16 @@
       "atleta": "Ami Nakai",
       "naz": "JPN",
       "disciplina": "Pattinaggio Artistico",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Andrea Vötter",
+      "naz": "ITA",
+      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1612,16 +1622,6 @@
       "wr": 0
     },
     {
-      "atleta": "Thomas Steu",
-      "naz": "AUT",
-      "disciplina": "Slittino",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
       "atleta": "Sebastian Samuelsson",
       "naz": "SWE",
       "disciplina": "Biathlon",
@@ -1822,6 +1822,16 @@
       "wr": 0
     },
     {
+      "atleta": "Nadia Falkensteiner",
+      "naz": "ITA",
+      "disciplina": "Slittino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Oceane Michelon",
       "naz": "FRA",
       "disciplina": "Biathlon",
@@ -1885,16 +1895,6 @@
       "atleta": "Victor Muffat-Jeandet",
       "naz": "FRA",
       "disciplina": "Sci Alpino",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Zachary Di Gregorio",
-      "naz": "USA",
-      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
