@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-17 20:32",
-  "totale": 44,
+  "aggiornato": "2026-12-17 20:53",
+  "totale": 43,
   "notizie": [
     {
       "titolo": "Non solo il derby di Roma: su DAZN un’altra partita di Serie A in chiaro nel weekend",
@@ -10,7 +10,7 @@
       "fonte": "Calcio e Finanza",
       "categoria": "🇮🇹 Italia",
       "data_str": "17/12/2026",
-      "ts": 1797535962,
+      "ts": 1797537224,
       "canali": [
         "DAZN"
       ],
@@ -86,21 +86,6 @@
       "ts": 1797518236,
       "canali": [
         "France"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
-      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
-      "riassunto": "La squadra",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzdVR0pDN3NiMDlDeWthNmZNSEpXT1hJel83TU15NzRIZFE5U3lwNVEwTEllLWRXOG1CVE1KX09kdlp5N1JCVS1uNUE2bmYxZk5LTENsMVVWeF83LU9pZXc3NVFnRjN1T2xRTzMzMms5dUQ1cXNaZENGMEwtQWFtbEZjckFQOW5kR1FMenNBVm5LOGVKVTA0M2l1YVc2ZGNJWUotZVg0ZERjak5wSS05UzN2eEVSM18wekZZNkd2blYtSXg5T2YwczhwOXc4TGs0VGFWUlY3Y0pHTE1j?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "17/12/2026",
-      "ts": 1797517514,
-      "canali": [
-        "L'Équipe",
-        "Record"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -229,7 +214,8 @@
       "data_str": "14/12/2026",
       "ts": 1797286440,
       "canali": [
-        "Mediaset"
+        "Mediaset",
+        "Netflix"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -316,7 +302,8 @@
       "data_str": "11/12/2026",
       "ts": 1797009900,
       "canali": [
-        "ESPN"
+        "ESPN",
+        "Netflix"
       ],
       "lingua": "Tradotta in IT"
     },

@@ -34298,5 +34298,915 @@
       "fivb"
     ],
     "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "betissiviglia",
+      "zamora"
+    ],
+    "comp": "Coppa del Re"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "cartagena",
+      "siviglia"
+    ],
+    "comp": "Coppa del Re"
+  },
+  {
+    "data": "2026-12-10",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "dinamozagabria",
+      "staderennais"
+    ],
+    "comp": "Europa League"
+  },
+  {
+    "data": "2026-12-09",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "betissiviglia",
+      "como"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "College Football",
+    "pair": [
+      "tulane",
+      "wyoming"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "14:00",
+    "sport": "Tennis",
+    "pair": [
+      "jennylim",
+      "zhangshuai"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "alverca",
+      "guimaraes"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "pair": [
+      "guimaraes",
+      "santaclara"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:45",
+    "sport": "Calcio",
+    "pair": [
+      "academicodeviseu",
+      "braga"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "france",
+      "giappone"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "brasile",
+      "italy"
+    ],
+    "comp": "Mondiali Under 17"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:30",
+    "sport": "Rugby",
+    "pair": [
+      "lyon",
+      "tolone"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-07",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "malaga",
+      "siviglia"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-11",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "elche",
+      "siviglia"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-12",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "betissiviglia",
+      "racingsantander"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "racingsantander",
+      "siviglia"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "athleticbilbao",
+      "betissiviglia"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:00",
+    "sport": "Cricket",
+    "pair": [
+      "falconrisershyderabad",
+      "tiigersofkolkata"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "chennaisingams",
+      "delhisuperheros"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "ajkjaguars",
+      "sialkotbisons"
+    ],
+    "comp": "National T20 Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "deramuradjamaliibexes",
+      "rawalpindirams"
+    ],
+    "comp": "National T20 Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "fatacheetas",
+      "hyderabadhawks"
+    ],
+    "comp": "National T20 Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "lahoreeagles",
+      "larkanabulls"
+    ],
+    "comp": "National T20 Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "australia",
+      "srilanka"
+    ],
+    "comp": "Australia Women tour of Sri Lanka 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "napoli",
+      "varese"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "copenhagen",
+      "universitateacraiova"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "01:00",
+    "sport": "Curling",
+    "pair": [
+      "day2",
+      "draw8"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "denmark",
+      "kanada"
+    ],
+    "comp": "Mondiali"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "05:00",
+    "sport": "Boxe",
+    "pair": [
+      "edwards",
+      "powar"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:00",
+    "sport": "Boxe",
+    "pair": [
+      "galle",
+      "metcalf"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "06:30",
+    "sport": "Boxe",
+    "pair": [
+      "robinson",
+      "thibeault"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "07:15",
+    "sport": "Boxe",
+    "pair": [
+      "johnson",
+      "thorslund"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "08:00",
+    "sport": "Boxe",
+    "pair": [
+      "baraou",
+      "zayas"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "10:00",
+    "sport": "Boxe",
+    "pair": [
+      "quintana",
+      "vargas"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "11:30",
+    "sport": "Boxe",
+    "pair": [
+      "karia",
+      "polland"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "12:15",
+    "sport": "Boxe",
+    "pair": [
+      "carranza",
+      "jones"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "13:15",
+    "sport": "Boxe",
+    "pair": [
+      "aokuso",
+      "tejeda"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "14:00",
+    "sport": "Boxe",
+    "pair": [
+      "alexanderpovetkin",
+      "dillianwhyte"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "14:45",
+    "sport": "Boxe",
+    "pair": [
+      "angelaviles",
+      "ukashirfarooq"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "15:45",
+    "sport": "Boxe",
+    "pair": [
+      "jackcullen",
+      "johndocherty"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "16:45",
+    "sport": "Boxe",
+    "pair": [
+      "katietaylor",
+      "miriamgutierrez"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:30",
+    "sport": "Curling",
+    "pair": [
+      "grandslamofcurling",
+      "ontario"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "18:00",
+    "sport": "Boxe",
+    "pair": [
+      "andresteran",
+      "floyddiaz"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "18:30",
+    "sport": "Boxe",
+    "pair": [
+      "jerwinancajas",
+      "omartrinidad"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "18:30",
+    "sport": "Curling",
+    "pair": [
+      "day3",
+      "draw10"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "19:15",
+    "sport": "Boxe",
+    "pair": [
+      "edwindelossantos",
+      "josevalenzuela"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "19:45",
+    "sport": "Boxe",
+    "pair": [
+      "samhickey",
+      "toddtompkins"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "fenerbahce",
+      "olimpiamilano"
+    ],
+    "comp": "Champions League Femminile"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "22:30",
+    "sport": "Curling",
+    "pair": [
+      "day3",
+      "draw11"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:30",
+    "sport": "Curling",
+    "pair": [
+      "day3",
+      "draw12"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "04:45",
+    "sport": "Boxe",
+    "pair": [
+      "leecutler",
+      "louisgreene"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "05:30",
+    "sport": "Boxe",
+    "pair": [
+      "albinamoldazhanova",
+      "kirstiebavington"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "05:45",
+    "sport": "Boxe",
+    "pair": [
+      "irmagarcia",
+      "natalydelgado"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "06:30",
+    "sport": "Boxe",
+    "pair": [
+      "miyoyoshida",
+      "skyenelson"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:15",
+    "sport": "Boxe",
+    "pair": [
+      "mikiahkreps",
+      "ramlaali"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "08:00",
+    "sport": "Boxe",
+    "pair": [
+      "mironchikov",
+      "sobirov"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "09:15",
+    "sport": "Boxe",
+    "pair": [
+      "mendoza",
+      "tellez"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "10:15",
+    "sport": "Boxe",
+    "pair": [
+      "pineiro",
+      "price"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "11:15",
+    "sport": "Boxe",
+    "pair": [
+      "azizyan",
+      "burenkov"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "11:45",
+    "sport": "Boxe",
+    "pair": [
+      "kalchugin",
+      "khudayberganov"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "12:15",
+    "sport": "Boxe",
+    "pair": [
+      "brandunlee",
+      "cainsandoval"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:15",
+    "sport": "Boxe",
+    "pair": [
+      "actis",
+      "peters"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "14:00",
+    "sport": "Boxe",
+    "pair": [
+      "ahmedelbiali",
+      "umardzambekov"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "14:15",
+    "sport": "Boxe",
+    "pair": [
+      "emanuelrivera",
+      "kevingonzalez"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:15",
+    "sport": "Boxe",
+    "pair": [
+      "custioclayton",
+      "jaronennis"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:45",
+    "sport": "Boxe",
+    "pair": [
+      "briancastano2",
+      "jermellcharlo"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "16:45",
+    "sport": "Boxe",
+    "pair": [
+      "caban",
+      "hernandeztorres"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:00",
+    "sport": "Boxe",
+    "pair": [
+      "caparello",
+      "uldedaj"
+    ],
+    "comp": "Boks Sport"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:00",
+    "sport": "Boxe",
+    "pair": [
+      "chrisbillamsmith",
+      "ryanrozicki"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:00",
+    "sport": "Curling",
+    "pair": [
+      "day4",
+      "draw14"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:45",
+    "sport": "Boxe",
+    "pair": [
+      "cheavonclarke",
+      "jackmassey"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Boxe",
+    "pair": [
+      "aaronsutton",
+      "leecutler"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:45",
+    "sport": "Boxe",
+    "pair": [
+      "caseyjamesstreeter",
+      "steviemckenna"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "19:30",
+    "sport": "Boxe",
+    "pair": [
+      "bradaxe",
+      "samhickey"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:15",
+    "sport": "Boxe",
+    "pair": [
+      "callumwalsh",
+      "tylerdenny"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "21:00",
+    "sport": "Boxe",
+    "pair": [
+      "aaronmckenna",
+      "etinosaoliha"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "21:00",
+    "sport": "Curling",
+    "pair": [
+      "day4",
+      "draw15"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "22:30",
+    "sport": "Boxe",
+    "pair": [
+      "goade",
+      "lopez"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Curling",
+    "pair": [
+      "day4",
+      "draw16"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:15",
+    "sport": "Boxe",
+    "pair": [
+      "jaiopetaia",
+      "noelmikaelyan"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "05:00",
+    "sport": "Boxe",
+    "pair": [
+      "abelmejia",
+      "jaybriopebenito"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "05:30",
+    "sport": "Boxe",
+    "pair": [
+      "alyciabaumgardner",
+      "elifnurturhan"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "06:30",
+    "sport": "Boxe",
+    "pair": [
+      "connalmcdonald",
+      "lucasroehrig"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:00",
+    "sport": "Boxe",
+    "pair": [
+      "juliaigel",
+      "kaylaallen"
+    ],
+    "comp": "Boxe"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Curling",
+    "pair": [
+      "on",
+      "womensquarter"
+    ],
+    "comp": "Grand Slam of Curling • Quarti di finale"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "22:00",
+    "sport": "Curling",
+    "pair": [
+      "mensquarter",
+      "on"
+    ],
+    "comp": "Grand Slam of Curling • Quarti di finale"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Curling",
+    "pair": [
+      "grandslamofcurling",
+      "kingstonsatdec19"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "03:00",
+    "sport": "Curling",
+    "pair": [
+      "kingstonon",
+      "menswomenssemifinals"
+    ],
+    "comp": "Grand Slam of Curling"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "macerata",
+      "olimpiamilano"
+    ],
+    "comp": "LVF A1"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Curling",
+    "pair": [
+      "day6",
+      "on"
+    ],
+    "comp": "Grand Slam of Curling • Finale"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "College Football",
+    "pair": [
+      "tulanegreenwave",
+      "wyomingcowboys"
+    ],
+    "comp": "NCAA Football • Week 1"
   }
 ]
