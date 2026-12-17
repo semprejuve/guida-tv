@@ -1,7 +1,7 @@
 {
-  "aggiornato": "17/12/2026 22:13",
+  "aggiornato": "17/12/2026 23:07",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 30,
+  "totale_gare_stagione": 31,
   "gare": [
     {
       "id": "sci_alpino_2026-12-17_dh_U_valgardena",
@@ -108,6 +108,41 @@
       ],
       "fonte": "Wikipedia",
       "commento": "Successo di Chevonne Forgan (USA); 2° posto azzurro per Andrea Vötter (ITA). Completano il podio Andrea Vötter (ITA) e Nadia Falkensteiner (ITA). Italia presente sul podio!"
+    },
+    {
+      "id": "slittino_2026-12-13_pyeongchang2_U_doublesmx",
+      "data": "2026-12-13",
+      "disciplina": "Slittino",
+      "competizione": "Coppa del Mondo",
+      "gara": "PyeongChang (2)",
+      "luogo": "Doubles MX",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Marcus Mueller",
+          "naz": "USA",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Emanuel Rieder",
+          "naz": "ITA",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Tobias Wendl",
+          "naz": "GER",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Marcus Mueller (USA) a Doubles MX; 2° posto azzurro per Emanuel Rieder (ITA). Completano il podio Emanuel Rieder (ITA) e Tobias Wendl (GER). Italia presente sul podio!"
     },
     {
       "id": "sci_di_fondo_2026_12_13_davos_calendar_5_km_f_heat_mss_antoine_cyr",
@@ -1242,6 +1277,16 @@
       "wr": 0
     },
     {
+      "atleta": "Marcus Mueller",
+      "naz": "USA",
+      "disciplina": "Slittino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Marius Lindvik",
       "naz": "NOR",
       "disciplina": "Salto con gli Sci",
@@ -1455,6 +1500,16 @@
       "atleta": "Elvira Oeberg",
       "naz": "SWE",
       "disciplina": "Biathlon",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Emanuel Rieder",
+      "naz": "ITA",
+      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1885,6 +1940,16 @@
       "atleta": "Stephan Embacher",
       "naz": "AUT",
       "disciplina": "Salto con gli Sci",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Tobias Wendl",
+      "naz": "GER",
+      "disciplina": "Slittino",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,

@@ -1054,5 +1054,40 @@
     ],
     "fonte": "Wikipedia",
     "commento": "Vittoria per Sofia Goggia (ITA) a Beaver Creek. Completano il podio Marta Bassino (ITA) e Ariane Rädler (AUT). Doppietta/festa azzurra sul podio!"
+  },
+  "slittino_2026-12-13_pyeongchang2_U_doublesmx": {
+    "id": "slittino_2026-12-13_pyeongchang2_U_doublesmx",
+    "data": "2026-12-13",
+    "disciplina": "Slittino",
+    "competizione": "Coppa del Mondo",
+    "gara": "PyeongChang (2)",
+    "luogo": "Doubles MX",
+    "has_ita": true,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Marcus Mueller",
+        "naz": "USA",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Emanuel Rieder",
+        "naz": "ITA",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Tobias Wendl",
+        "naz": "GER",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "commento": "Successo di Marcus Mueller (USA) a Doubles MX; 2° posto azzurro per Emanuel Rieder (ITA). Completano il podio Emanuel Rieder (ITA) e Tobias Wendl (GER). Italia presente sul podio!"
   }
 }
