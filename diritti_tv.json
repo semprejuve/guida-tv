@@ -1,7 +1,21 @@
 {
-  "aggiornato": "2026-12-17 08:36",
-  "totale": 42,
+  "aggiornato": "2026-12-17 11:14",
+  "totale": 43,
   "notizie": [
+    {
+      "titolo": "Non solo il derby di Roma: su DAZN un’altra partita di Serie A in chiaro nel weekend",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://www.calcioefinanza.it/2026/12/17/milan-como-in-chiaro-serie-a-dazn/",
+      "fonte": "Calcio e Finanza",
+      "categoria": "🇮🇹 Italia",
+      "data_str": "17/12/2026",
+      "ts": 1797500717,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
     {
       "titolo": "Diritti TV: perché diversi club di Ligue 1 sono contro Vincent Labrune?",
       "titolo_orig": "Droits TV: pourquoi plusieurs clubs de Ligue 1 sont vent debout contre Vincent Labrune?",
@@ -17,10 +31,10 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Formula 1: nel 2027 il team RTL non ci sarà più",
-      "titolo_orig": "Formel 1: RTL-Team schon 2027 nicht mehr dabei",
-      "riassunto": "Era già chiaro che RTL e Sky avrebbero perso i diritti sulla Formula 1 a partire dal 2028. Il noto team RTL formato da Heiko Waßer, Christian Danner e Kai Ebel non sarà più presente nel 2027.",
-      "url": "https://www.dwdl.de/nachrichten/108997/formel_1_rtlteam_schon_2027_nicht_mehr_dabei/",
+      "titolo": "Formula 1: Waßer, Danner ed Ebel non ci saranno più nel 2027",
+      "titolo_orig": "Formel 1: Waßer, Danner und Ebel schon 2027 nicht mehr dabei",
+      "riassunto": "Era già chiaro che RTL e Sky avrebbero perso i diritti sulla Formula 1 a partire dal 2028. Il noto team RTL formato da Heiko Waßer, Christian Danner e Kai Ebel non sarà più presente nel 2027. Poiché...",
+      "url": "https://www.dwdl.de/nachrichten/108997/formel_1_wasser_danner_und_ebel_schon_2027_nicht_mehr_dabei/",
       "fonte": "DWDL.de",
       "categoria": "🏅 Motori & Olimpici",
       "data_str": "16/12/2026",
@@ -120,9 +134,9 @@
     {
       "titolo": "Diritti tv Coppa Italia e Supercoppa 2027-2030: Netflix e Disney sfidano Mediaset. Offerte sotto i minimi",
       "titolo_orig": "",
-      "riassunto": "La Lega Serie A avvia le trattative private per il triennio 2027-2030 dopo aver giudicato",
-      "url": "https://www.digital-news.it/news/sport/55286/diritti-tv-coppa-italia-e-supercoppa-2027-2030-netflix-e-disney-sfidano-mediaset-offerte-sotto-i-minimi",
-      "fonte": "Digital-News",
+      "riassunto": "Digital-News.it",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVFrdmxMamJnR1BxeGxuWE1WUTZPU3B2Z0dYYV96UEp1X0dBWnRIQmJ3Y0dlLVE0MVdfSDZrYV9MZW5McW13bXlGU1Rfbm9qdktKNjZ6VkFOaDRZTzNaazBFd3QtMEpENGZsN0dacHlNYUJSODJVR2w1RVJ0R2xjVjBYU3l3dHM3NkNkeS15cWV5LWhKX1h0YWlNTXBiUU1JcHoxMHNSU1pkaDBvd0lfNEwzZFZtZW1EOHNodHdWZVVZRG42ZUtQeE1IVTMyazY1d3VoRjBPOXl4Q0gwSjZaekF3?oc=5",
+      "fonte": "Digital-News.it",
       "categoria": "🇮🇹 Italia",
       "data_str": "14/12/2026",
       "ts": 1797286440,
@@ -334,6 +348,20 @@
       "lingua": "Tradotta in IT"
     },
     {
+      "titolo": "DAZN raddoppia le partite di Serie A gratis: Lazio-Roma e Milan-Como in chiaro a dicembre",
+      "titolo_orig": "",
+      "riassunto": "Digital-News.it",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRE1IWFh6R3V4WHRFVWQ3Y1JWb1Q0R2w4eDBLN0hmX2lCU3BQS1UyUHFMOWRjTkxxbzFlOXcxV0hob3BtUWxMSjB2NF93T2lxcE5mRENUMGduOE5DUWQtWUdranNOYjUzQnd4Mld3TmZNVWRwX0lpbHNld1d3Vk5hOWRmWmItOG9UcTI2SjdjWTVCbFdvaVhRWnBZcG8yYjRLbExDR3JhLWtEZXVwMFk2amplcE8tYmVfbEdVTFVoaWt1T2Yxb3ZQd09aM2g?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "🇮🇹 Italia",
+      "data_str": "09/12/2026",
+      "ts": 1796826660,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
       "titolo": "Davvero i diritti TV della Ligue 1 equivalgono a quelli del Campionato turco?",
       "titolo_orig": "Les droits TV de la Ligue 1 sont-ils vraiment équivalents à ceux du Championnat turc?",
       "riassunto": "La squadra",
@@ -417,21 +445,6 @@
       "canali": [
         "beIN Sports",
         "RMC Sport"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Ligue 1: beIN Sports si aggiudica i diritti TV per il periodo 2027-2032",
-      "titolo_orig": "Ligue 1: beIN Sports remporte les droits TV pour 2027-2032",
-      "riassunto": "Sports Illustrated | FRANCE",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2FRbEs2d2xVU2RaOGlyZEVLOGZhdm5zV3dWOE5STHpySUx2UWxVOXNZODBqbUJIeU5lcGtPWDNIcmhKa01hRE1xcjVwSVJRTW9ZaVBmRTdDYklyNEhMXzBPaGJJemZwN3ZXZHNSRmd2MEZPX1A1Ml9yOFU4NG5GLUhRVWNENlFFckRjT0RUVFhuMklBMUpfNU1Gc25jOXpJSmc?oc=5",
-      "fonte": "Sports Illustrated | FRANCE",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "08/12/2026",
-      "ts": 1796754732,
-      "canali": [
-        "beIN Sports",
-        "France"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -572,21 +585,6 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Diritti tv: quanto guadagneranno in più i club della Ligue 1 in caso di accordo con Disney+?",
-      "titolo_orig": "Droits TV: combien les clubs de Ligue 1 vont-ils gagner en plus en cas d'accord avec Disney+?",
-      "riassunto": "RMC Sport",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS01BVGE3bTBSWE13Y3hUY05XbTFfTnFFcnl4WlJhblhCa3BXLXROMFQ2NHNydnEyVEtwZWlqUWVIb3QyMDZieF9qbS1KNnhuQmR6dUhOM3VBYnl1OXBxeUp6Mm5JWGFJbjJkSFlOQmc0UUllTFdicl9YUElTQ3lINVhqNTVNdnlrTlljV205NWUzV2VHUExGRl82amV6SlZzVzdfLW94bVVVeGZUdlNONHBmTGM0X1RuczAyVWFpT0Y0ZENlbkl0U05YTUM5SHRURTU0bnBkQkw4U3JFNXV0empn?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "07/12/2026",
-      "ts": 1796645340,
-      "canali": [
-        "Disney+",
-        "RMC Sport"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
       "titolo": "Dal miliardo alla stasi: caduta dei diritti televisivi della Ligue 1, un fallimento costante firmato Vincent Labrune che avvantaggia solo il PSG",
       "titolo_orig": "Du milliard au marasme: la chute des droits TV de la Ligue 1, un échec constant signé Vincent Labrune qui ne profite qu'au PSG",
       "riassunto": "La squadra",
@@ -612,6 +610,20 @@
       "canali": [
         "beIN Sports",
         "L'Équipe"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Champions League in chiaro, stasera big match Lille vs Bayern Monaco in diretta TV8",
+      "titolo_orig": "",
+      "riassunto": "Digital-News.it",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0dTWVVXVlpQMnpndW5TTU1QNTZtMWJBQ1ZHclE5OTZUZ1JPMlNwOGhjcDFuS0k0ZGdQb0RROXR6Q2RkMDI3ODY5UDNNb0NIaVFacndMTVFTSF9ra0p3MjhXUnE5V1E1TkdwWW04a0F4Z25qdE91UUtmSk5XRDNCcUtoTE0xMXdVRHNIRGQzcDlIRzB5ZDd0RFFRd0JQczFQYnBoNmVDR3cxY3BWV2Z4OXh5UXNsRFFnbDAtdWFZcFZYOWpsNWhMVF9ONjA?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "🇮🇹 Italia",
+      "data_str": "25/11/2026",
+      "ts": 1795593600,
+      "canali": [
+        "TV8"
       ],
       "lingua": "Tradotta in IT"
     }
