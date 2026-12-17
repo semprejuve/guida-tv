@@ -1,8 +1,44 @@
 {
-  "aggiornato": "17/12/2026 11:14",
+  "aggiornato": "17/12/2026 15:22",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 48,
+  "totale_gare_stagione": 49,
   "gare": [
+    {
+      "id": "sci_alpino_2026_12_17_val_gardena_gr_den_saslong_56_9_calendar_dominik_paris",
+      "data": "2026-12-17",
+      "disciplina": "Sci Alpino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Calendar",
+      "luogo": "Val Gardena/Gröden (Saslong 56.9%)",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Dominik Paris",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Marco Odermatt",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Mattia Casse",
+          "naz": "",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Classifica Coppa del Mondo sci alpino maschile 2026-2027: Odermatt accorcia su Pinheiro Braathen, Vinatzer settimo. Lucas Pinheiro Braathen ha vinto il gigante della Val d&#8217;Isere e ha allungato in testa alla classifica generale della Coppa del Mondo 2026-2027 di sci alpino. Il fuoriclasse brasi",
+      "commento": "Classifica Coppa del Mondo sci alpino maschile 2026-2027: Odermatt accorcia su Pinheiro Braathen, Vinatzer settimo. Lucas Pinheiro Braathen ha vinto il gigante della Val d&#8217;Isere e ha allungato in testa alla classifica generale della Coppa del Mondo 2026-2027 di sci alpino. Il fuoriclasse brasi"
+    },
     {
       "id": "slittino_2026_12_13_pyeongchang_2_singles_ashley_farquharson",
       "data": "2026-12-13",
@@ -1897,6 +1933,16 @@
       "wr": 0
     },
     {
+      "atleta": "Dominik Paris",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Ilia Malinin",
       "naz": "",
       "disciplina": "Pattinaggio Artistico",
@@ -2287,6 +2333,16 @@
       "wr": 0
     },
     {
+      "atleta": "Marco Odermatt",
+      "naz": "",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Maximilian Ortner",
       "naz": "",
       "disciplina": "Salto con gli Sci",
@@ -2570,6 +2626,16 @@
       "atleta": "Manon Bakker",
       "naz": "NED",
       "disciplina": "Ciclismo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Mattia Casse",
+      "naz": "",
+      "disciplina": "Sci Alpino",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
