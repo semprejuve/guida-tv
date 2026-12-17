@@ -131,7 +131,7 @@ jobs:
           mkdir -p _site
           touch _site/.nojekyll
           cp index.html _site/
-          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json manual_events.json; do
+          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json olimpici_storico.json manual_events.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
 
