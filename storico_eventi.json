@@ -34270,16 +34270,6 @@
     "comp": "Open BLS de Limoges"
   },
   {
-    "data": "2026-12-18",
-    "ora": "14:00",
-    "sport": "Tennis",
-    "pair": [
-      "jennylim",
-      "zhangshuai"
-    ],
-    "comp": "Open BLS de Limoges"
-  },
-  {
     "data": "2026-12-17",
     "ora": "20:30",
     "sport": "Pallavolo",
@@ -34288,5 +34278,25 @@
       "perugia"
     ],
     "comp": "Mondiale per Club Maschile"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:30",
+    "sport": "Tennis",
+    "pair": [
+      "alexandrova",
+      "tubello"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "3culukmaci",
+      "fivb"
+    ],
+    "comp": "Pallavolo"
   }
 ]
