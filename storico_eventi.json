@@ -35778,5 +35778,65 @@
       "starmatch"
     ],
     "comp": "Nuoto"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "asvel",
+      "dubaibasketball"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "06:00",
+    "sport": "Cricket",
+    "pair": [
+      "pakistanunder19s",
+      "srilankaunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "10:00",
+    "sport": "Cricket",
+    "pair": [
+      "bangladeshunder19s",
+      "indiaunder19s"
+    ],
+    "comp": "Under-19 Women's T20 Asia Cup"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "dubaicapitals",
+      "gulfgiants"
+    ],
+    "comp": "International League T20"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:55",
+    "sport": "Pallamano",
+    "pair": [
+      "finale",
+      "mezen"
+    ],
+    "comp": "Pallamano • Finale"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "brisbane",
+      "melbournestars"
+    ],
+    "comp": "Big Bash League"
   }
 ]

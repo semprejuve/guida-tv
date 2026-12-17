@@ -420,6 +420,17 @@
   {
     "data": "2026-12-17",
     "ora": "09:00",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "Hobart - Brisbane",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "09:00",
     "sport": "Calcio",
     "competizione": "Coppa di Germania • Ottavi di finale",
     "evento": "Holstein Kiel - 1. FC Colonia, Ottavi di finale",
@@ -790,6 +801,17 @@
     "canale": "Arena Fight HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "competizione": "Pallavolo",
+    "evento": "fBank Istanbul - UNI Opole",
+    "paese": "Rep. Ceca",
+    "canale": "ČT sport",
+    "link": "https://sport.ceskatelevize.cz/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-17",
@@ -2762,6 +2784,17 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Filadelfeia 76ers - dalas Maveriks",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "02:00",
     "sport": "Boxe",
     "competizione": "BKFC",
@@ -2770,6 +2803,17 @@
     "canale": "Arena Fight HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 15",
+    "evento": "Los Angeles Chargers - San Francisco 49ers",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
   },
   {
     "data": "2026-12-18",
@@ -2872,6 +2916,17 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "06:00",
+    "sport": "Basket & NBA",
+    "competizione": "Liga Endesa",
+    "evento": "Manresa - Valencia",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "06:30",
     "sport": "Boxe",
     "competizione": "Boxe",
@@ -2945,6 +3000,17 @@
     "paese": "Croazia",
     "canale": "Arena Fight HR",
     "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "08:00",
+    "sport": "Basket & NBA",
+    "competizione": "Liga Endesa",
+    "evento": "breogan - Real Madrid",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -3059,6 +3125,17 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "13:55",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "14:00",
     "sport": "Boxe",
     "competizione": "Boxe",
@@ -3110,6 +3187,17 @@
     "paese": "Croazia",
     "canale": "Arena Fight HR",
     "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "16:00",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -3187,6 +3275,17 @@
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -3496,6 +3595,17 @@
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Frosinone - Lazio",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-18",
@@ -4141,6 +4251,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Inter",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Inter",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -4269,6 +4390,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket Champions League",
+    "evento": "Salon Vilpas - AEK",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "02:00",
     "sport": "Boxe",
     "competizione": "BKFC",
@@ -4390,6 +4522,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "08:50",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "10:30",
     "sport": "Judo & Lotta",
     "competizione": "Judo",
@@ -4474,6 +4617,17 @@
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -4867,6 +5021,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Sassuolo - Parma",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Sassuolo - Parma",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -5050,6 +5215,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "15:35",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -5102,6 +5278,17 @@
     "canale": "Arena Sport 6 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Leeds United - Fulham",
+    "paese": "Bulgaria",
+    "canale": "NOVA BG",
+    "link": "https://nova.bg/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -5626,6 +5813,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Valencia - Espanyol",
+    "paese": "Thailandia",
+    "canale": "PPTV HD 36",
+    "link": "https://www.pptvhd36.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Valencia - Espanyol",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -5898,6 +6096,28 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Anorthosi - Apollon Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Week 1",
     "evento": "Tennessee Volunteers - Iowa Hawkeyes",
@@ -6004,6 +6224,17 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Milan - Como (joins match in progress)",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -6482,6 +6713,17 @@
     "data": "2026-12-19",
     "ora": "18:30",
     "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Osasuna - Villarreal",
+    "paese": "Thailandia",
+    "canale": "PPTV HD 36",
+    "link": "https://www.pptvhd36.com/live",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Lipsia - Borussia Dortmund",
     "paese": "Turchia",
@@ -6708,6 +6950,17 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Roma - Juventus",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-19",
@@ -6987,6 +7240,17 @@
   {
     "data": "2026-12-19",
     "ora": "23:00",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "23:00",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
     "evento": "Philadelphia Eagles - Seattle Seahawks",
@@ -7020,6 +7284,17 @@
   {
     "data": "2026-12-20",
     "ora": "00:00",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Sarlot Chornets - Portlad Treil bleizers",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "River Plate - Belgrano",
@@ -7048,6 +7323,17 @@
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Boxe",
+    "competizione": "Boxing",
+    "evento": "ESPN KnockOut",
+    "paese": "USA",
+    "canale": "ESPN Deportes",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -7140,6 +7426,28 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "05:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket Champions League",
+    "evento": "Vonni - badalona",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "Perth - Hobart Hurricanes",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
     "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -7180,6 +7488,17 @@
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Basket & NBA",
+    "competizione": "Liga Endesa",
+    "evento": "Valencia - Tenerifi",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -7265,6 +7584,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Fiorentina - Bologna",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Fiorentina - Bologna",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -7320,6 +7650,17 @@
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Aberdeen - Celtic",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Aberdin - Seltik",
     "paese": "Grecia",
     "canale": "Magenta Sport 3",
     "link": "https://www.magentatv.gr/",
@@ -7400,6 +7741,17 @@
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:30",
+    "sport": "Basket & NBA",
+    "competizione": "Basket League GBL (Grecia)",
+    "evento": "Fenerbachtse - Türk Telekom",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -8276,6 +8628,28 @@
     "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Serie A",
+    "evento": "Torino - Cagliari",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Venezia - Monza",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
     "evento": "Venezia - Monza",
     "paese": "Turchia",
     "canale": "S Sport",
@@ -8314,6 +8688,17 @@
     "canale": "Abema TV",
     "link": "https://www.google.com/search?q=Abema%20TV%20live",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-20",
@@ -8391,6 +8776,28 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Omonoia - Aris Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Basket & NBA",
+    "competizione": "Basket League GBL (Grecia)",
+    "evento": "Anadolu Efes - bachtsesechir",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-20",
@@ -8622,6 +9029,17 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "competizione": "Liga Endesa",
+    "evento": "bilbao - Barcellona",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-20",
@@ -8900,6 +9318,17 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "17:55",
+    "sport": "Pallamano",
+    "competizione": "Pallamano • Finale",
+    "evento": "ME žen - finále",
+    "paese": "Rep. Ceca",
+    "canale": "ČT sport",
+    "link": "https://sport.ceskatelevize.cz/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -8985,6 +9414,17 @@
     "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Genoa - Udinese",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-20",
@@ -9286,6 +9726,17 @@
   {
     "data": "2026-12-20",
     "ora": "19:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Boston Bruins - Philadelphia Flyers",
+    "paese": "Finlandia",
+    "canale": "MTV Sub",
+    "link": "https://www.mtv.fi/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Estrela da Amadora - Marítimo",
@@ -9303,6 +9754,17 @@
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Schalke 04 - Borussia M'gladbach",
+    "paese": "Albania",
+    "canale": "Tring Sport 3",
+    "link": "https://tring.al/",
     "tipo": "pay"
   },
   {
@@ -9355,9 +9817,31 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Schalke 04 - Borussia M'gladbach",
+    "paese": "Romania",
+    "canale": "Digi Sport 4",
+    "link": "https://www.digisport.ro/live/digisport-4",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Schalke 04 - Borussia M'gladbach",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Schalke 04 - Borussia M'gladbach",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -9370,6 +9854,17 @@
     "canale": "Fandango (USA)",
     "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - PEC Zwolle",
+    "paese": "Albania",
+    "canale": "SuperSport 3",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-20",
@@ -9424,6 +9919,39 @@
     "paese": "Portogallo",
     "canale": "DAZN 4 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - PEC Zwolle",
+    "paese": "Serbia",
+    "canale": "Arena Sport 4 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "PSV - PEC Zwolle",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -9520,6 +10048,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Napoli",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Napoli",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -9578,6 +10117,17 @@
     "paese": "Germania",
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo La Coruña - Real Madrid",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay"
   },
   {
@@ -9671,6 +10221,28 @@
   {
     "data": "2026-12-20",
     "ora": "21:30",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sada Klara - Vitoria gimaraes",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
+    "sport": "Basket & NBA",
+    "competizione": "NBA",
+    "evento": "Torodo Raptors - Chiouston Rokets",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts",
     "evento": "WK Darts 2027: Dag 10: Tweede Ronde",
@@ -9691,6 +10263,17 @@
     "tipo": "pay"
   },
   {
+    "data": "2026-12-20",
+    "ora": "22:55",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay"
+  },
+  {
     "data": "2026-12-21",
     "ora": "01:30",
     "sport": "College Basket (NCAA)",
@@ -9700,6 +10283,17 @@
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "Melbourne Stars - Brisbane",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free"
   },
   {
     "data": "2026-12-21",
@@ -9821,6 +10415,17 @@
     "canale": "Sport TV 2",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "19:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Rio Ave - Benfica",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-21",
@@ -10186,6 +10791,17 @@
     "tipo": "pay"
   },
   {
+    "data": "2026-12-21",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Famalicão - Porto",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
+  },
+  {
     "data": "2026-12-22",
     "ora": "02:15",
     "sport": "Football Americano",
@@ -10514,6 +11130,17 @@
     "canale": "Arena Sport 6 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sporting Lisbona - Estoril",
+    "paese": "Svezia",
+    "canale": "TV4 SE",
+    "link": "https://www.tv4play.se/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-22",
