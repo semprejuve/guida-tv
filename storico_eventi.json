@@ -35738,5 +35738,25 @@
       "kansas"
     ],
     "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "austriavienna",
+      "mancity"
+    ],
+    "comp": "Champions League Femminile"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "hacken",
+      "lyonnes"
+    ],
+    "comp": "Champions League Femminile"
   }
 ]
