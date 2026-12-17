@@ -35740,23 +35740,113 @@
     "comp": "NCAA Basket"
   },
   {
-    "data": "2026-12-16",
-    "ora": "21:00",
+    "data": "2026-12-17",
+    "ora": "12:00",
     "sport": "Calcio",
     "pair": [
-      "austriavienna",
-      "mancity"
+      "benficalissabon",
+      "sportingbraga"
     ],
-    "comp": "Champions League Femminile"
+    "comp": "Liga Portugal • 14ª Giornata"
   },
   {
-    "data": "2026-12-16",
-    "ora": "21:00",
+    "data": "2026-12-18",
+    "ora": "20:30",
     "sport": "Calcio",
     "pair": [
-      "hacken",
-      "lyonnes"
+      "queenspark",
+      "raithrovers"
     ],
-    "comp": "Champions League Femminile"
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "22:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "gegner",
+      "nhlsuperstars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "12:00",
+    "sport": "Futsal",
+    "pair": [
+      "croazia",
+      "germany"
+    ],
+    "comp": "Qualificazioni Mondiali"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Nuoto",
+    "pair": [
+      "internationalswimmingleagueall",
+      "starmatch"
+    ],
+    "comp": "Nuoto"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:55",
+    "sport": "Calcio",
+    "pair": [
+      "fleury91",
+      "lyon"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "gegner",
+      "nhlsuperstars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:20",
+    "sport": "Calcio",
+    "pair": [
+      "feyenoord",
+      "twenteenschede"
+    ],
+    "comp": "Eredivisie • 17ª Giornata"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:55",
+    "sport": "Pallamano",
+    "pair": [
+      "finale",
+      "mezen"
+    ],
+    "comp": "Pallamano • Finale"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "brisbane",
+      "melbournestars"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "hamarkameratene",
+      "kongsvinger"
+    ],
+    "comp": "Calcio"
   }
 ]

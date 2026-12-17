@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17 21:18",
+  "aggiornato": "2026-12-17 21:28",
   "totale": 43,
   "notizie": [
     {
@@ -10,7 +10,7 @@
       "fonte": "Calcio e Finanza",
       "categoria": "🇮🇹 Italia",
       "data_str": "17/12/2026",
-      "ts": 1797538708,
+      "ts": 1797539336,
       "canali": [
         "DAZN"
       ],
@@ -86,21 +86,6 @@
       "ts": 1797518236,
       "canali": [
         "France"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
-      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
-      "riassunto": "La squadra",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzdVR0pDN3NiMDlDeWthNmZNSEpXT1hJel83TU15NzRIZFE5U3lwNVEwTEllLWRXOG1CVE1KX09kdlp5N1JCVS1uNUE2bmYxZk5LTENsMVVWeF83LU9pZXc3NVFnRjN1T2xRTzMzMms5dUQ1cXNaZENGMEwtQWFtbEZjckFQOW5kR1FMenNBVm5LOGVKVTA0M2l1YVc2ZGNJWUotZVg0ZERjak5wSS05UzN2eEVSM18wekZZNkd2blYtSXg5T2YwczhwOXc4TGs0VGFWUlY3Y0pHTE1j?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "17/12/2026",
-      "ts": 1797517514,
-      "canali": [
-        "L'Équipe",
-        "Record"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -449,6 +434,20 @@
       "ts": 1796803200,
       "canali": [
         "France"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Davvero i diritti TV della Ligue 1 equivalgono a quelli del Campionato turco?",
+      "titolo_orig": "Les droits TV de la Ligue 1 sont-ils vraiment équivalents à ceux du Championnat turc?",
+      "riassunto": "La squadra",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVpEUHhmRUlrQjFwc0QzVkppZTlUWFNZODJqYnZKN281SS03SHZUWlJ4OEJ5dTBHS3J1YTBmc3p6TUN6SWdQQ0ZCV1Uwd0NHQmdVQUR5MXFxMklvdW96SERPdmpaRFNQTnFaVGZkb1B4TlBsR2Z3SWNucjVQUTY2VmVZNzE4YkN2Q2ZMdFliYmxFcG1DdjRRWTZZN0JoY3p0TzFvNGJqTVhNQnVUUjJ3dEJrLVpxdkRPVm9zRFlGcHZsZ1U0RWt1YndVTkNXQQ?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "09/12/2026",
+      "ts": 1796803200,
+      "canali": [
+        "L'Équipe"
       ],
       "lingua": "Tradotta in IT"
     },
