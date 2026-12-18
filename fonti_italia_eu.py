@@ -242,7 +242,7 @@ def _extract_it_channels_and_delays(canali_txt, default_ora, sport_hint=""):
         ("Sky Sport Golf", "https://sport.sky.it/", r"\bsky\s*sport\s*golf\b", "pay"),
         *[(f"Sky Sport {i}", "https://sport.sky.it/", rf"\bsky\s*sport\s*{i}\b|\bcanale\s*{i}\b", "pay") for i in range(251, 260)],
         *[(f"Eurosport {i} IT", "https://www.discoveryplus.com/it/sport", rf"\beurosport\s*{i}\b", "pay") for i in range(1, 7)],
-        ("Discovery+", "https://www.discoveryplus.com/it/sport", r"\bdiscovery\s*\+|\bdiscovery\s+plus\b", "pay"),
+        ("Discovery+", "https://www.discoveryplus.com/it/sport", r"\bdiscovery\s*\+|\bdiscovery\s*plus(?:\.com)?\b", "pay"),
         ("Prime Video IT", "https://www.primevideo.com/", r"\bamazon\s+prime\b|\bprime\s+video\b|\blab\s*channel\b", "pay"),
         ("Disney+ IT", "https://www.disneyplus.com/", r"\bdisney\s*\+|\bdisney\s+plus\b", "pay"),
         ("HBO Max IT", "https://www.max.com/", r"\bhbo\s*max\b", "pay"),
@@ -399,7 +399,7 @@ def _scarica_fisi_calendario():
     out, extra_fx, seen = [], [], set()
     fisi_sector_map = {
         "sci alpino": "Sci Alpino", "sci di fondo": "Biathlon & Fondo", "biathlon": "Biathlon & Fondo",
-        "salto con gli sci": "Biathlon & Fondo", "combinata nordica": "Biathlon & Fondo",
+        "salto con gli sci": "Biathlon & Fondo", "salto": "Biathlon & Fondo", "combinata nordica": "Biathlon & Fondo",
         "snowboard": "Snowboard", "freestyle": "Sci Freestyle",
         "slittino": "Bob & Skeleton", "bob": "Bob & Skeleton", "skeleton": "Bob & Skeleton",
     }
@@ -465,33 +465,53 @@ def _scarica_fisi_calendario():
     except Exception:
         pass
 
-    bodies = []
-    try:
-        rw = http_get("https://www.fisi.org/wp-json/wp/v2/posts?search=programma+delle+gare&per_page=3&orderby=date&order=desc", timeout=14, impersonate=True)
-        if rw.status_code == 200 and rw.text.strip().startswith("["):
-            for p in rw.json():
-                bodies.append((BeautifulSoup(p.get("title", {}).get("rendered", ""), "html.parser").get_text(" ", strip=True), p.get("content", {}).get("rendered", "")))
-    except Exception:
-        pass
+    bodies, seen_fisi = [], set()
+    for wp_q in (
+        "https://www.fisi.org/wp-json/wp/v2/posts?search=programma+settimanale+gare&per_page=5&orderby=date&order=desc",
+        "https://www.fisi.org/wp-json/wp/v2/posts?search=programma+delle+gare&per_page=5&orderby=date&order=desc",
+    ):
+        try:
+            rw = http_get(wp_q, timeout=14, impersonate=True)
+            if rw.status_code == 200 and rw.text.strip().startswith("["):
+                for p in rw.json():
+                    pid = p.get("id") or (p.get("link") or "")
+                    t_p = BeautifulSoup(p.get("title", {}).get("rendered", ""), "html.parser").get_text(" ", strip=True)
+                    if pid in seen_fisi or not re.search(r"programma", t_p.lower()) or not re.search(r"gare|tv|settimanale", t_p.lower()):
+                        continue
+                    seen_fisi.add(pid)
+                    bodies.append((t_p, p.get("content", {}).get("rendered", "")))
+        except Exception:
+            pass
     if not bodies:
         try:
             rr = http_get("https://www.fisi.org/feed/", timeout=14, impersonate=True)
             if rr.status_code == 200 and "<item>" in rr.text:
                 ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
-                for it in ET.fromstring(rr.content).findall("./channel/item")[:15]:
+                for it in ET.fromstring(rr.content).findall("./channel/item")[:40]:
                     t_f = html_lib.unescape(it.findtext("title") or "")
-                    if "programma" in t_f.lower() and "gare" in t_f.lower():
+                    if "programma" in t_f.lower() and ("gare" in t_f.lower() or "settimanale" in t_f.lower()):
                         bodies.append((t_f, it.findtext("c:encoded", namespaces=ns) or it.findtext("description") or ""))
         except Exception:
             pass
 
-    for _, html_body in bodies[:2]:
+    for _, html_body in bodies[:3]:
         cur_date, cur_disc = NOW.date(), ""
         for ln in _extract_html_lines(html_body):
             low = ln.lower()
-            if len(ln) <= 35 and ln.isupper():
+            m_hd = re.match(
+                r"^(PARA\s+[A-Z ]+|SCI\s+ALPINO|SCI\s+DI\s+FONDO|SCI\s+ALPINISMO|BIATHLON|SALTO(?:\s+CON\s+GLI\s+SCI)?|COMBINATA\s+NORDICA|SNOWBOARD|FREESTYLE|SLITTINO|BOB|SKELETON)\s+(?=(?:lun|mar|mer|gio|ven|sab|dom)[a-z.]*\s+\d{1,2}/\d{1,2})",
+                ln, re.I,
+            )
+            if m_hd:
+                cur_disc = m_hd.group(1).strip().title()
+                ln = ln[m_hd.end():].strip()
+                low = ln.lower()
+            elif len(ln) <= 35 and ln.isupper():
                 cur_disc = ln.title()
                 continue
+            if cur_disc.lower().startswith("para "):
+                continue
+            disc_lbl = "Salto con gli sci" if cur_disc.lower() == "salto" else cur_disc
             m_dm = re.search(r"\b(?:lun|mar|mer|gio|ven|sab|dom)[a-z.]*\s+(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b", low)
             if m_dm:
                 d_n, m_n, yr_raw = int(m_dm.group(1)), int(m_dm.group(2)), m_dm.group(3)
@@ -505,7 +525,7 @@ def _scarica_fisi_calendario():
             times_found = re.findall(r"\b(\d{1,2})[.:](\d{2})\b", re.sub(r"\b\d{1,2}/\d{1,2}(?:/\d{2,4})?\b", "", low))
             if not times_found:
                 continue
-            full_ln = f"{cur_disc} {ln}".strip() if cur_disc and cur_disc.lower() not in low else ln
+            full_ln = f"{disc_lbl} {ln}".strip() if disc_lbl and disc_lbl.lower() not in low else ln
             sport = classifica_sport(full_ln, full_ln, True, paese="Italia")
             if not sport or sport == "Match Sconosciuto":
                 continue
@@ -999,7 +1019,6 @@ def scarica_lba_tv_free(real_fixtures=None):
     print(f"✅ LBA TV / Cielo IT: {len(out)} eventi")
     return out
 
-
 def scarica_pallamanotv(real_fixtures=None):
     out, seen = [], set()
     print("🤾 Controllo PallamanoTV (federhandball.it)...")
@@ -1271,6 +1290,7 @@ def scarica_federugby_serie_a_elite():
             pass
     print(f"✅ Federugby Serie A Élite Maschile: {len(risultati)} eventi")
     return risultati, rugby_fx
+
 
 def scarica_guide_italiane(real_fixtures=None):
     eventi, tv8_differite, tv8_dirette, it_dates = [], [], [], set()
@@ -1858,7 +1878,6 @@ def scarica_rtve_play(real_fixtures=None):
     ex_es.shutdown(wait=False, cancel_futures=True)
     print(f"✅ Spagna TV (RTVE / TV3 / GOL / DAZN ES): {len(risultati)} eventi")
     return risultati
-
 
 def _map_francia_ch(raw_ch):
     low = (raw_ch or "").lower().strip()
