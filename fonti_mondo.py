@@ -13,6 +13,75 @@ def _norm_apos(text):
     return (text or "").replace("’", "'").replace("‘", "'").replace("´", "'").replace("\u0307", "")
 
 
+def _log_wm(src, url="", msg="", status=None):
+    parts = [f"⚠️ [{src}]"]
+    if status is not None:
+        parts.append(f"HTTP {status}")
+    if msg:
+        parts.append(str(msg))
+    if url:
+        parts.append(f"({url})")
+    print(" ".join(parts))
+
+
+def _is_cf_wm(text):
+    low = (text or "")[:4000].lower()
+    return (
+        "just a moment" in low
+        or "attention required" in low
+        or "cf-browser-verification" in low
+        or "enable javascript and cookies to continue" in low
+    )
+
+
+def _safe_get_wm(url, src="WM", timeout=12, headers=None, impersonate=True, retry_on_403=False):
+    try:
+        try:
+            r = http_get(url, headers=headers, timeout=timeout, impersonate=impersonate, retry_on_403=retry_on_403)
+        except TypeError:
+            r = http_get(url, headers=headers, timeout=timeout, impersonate=impersonate)
+        if r.status_code != 200:
+            cf = " [CF]" if _is_cf_wm(r.text) else ""
+            _log_wm(src, url, cf.strip(), status=r.status_code)
+            return None
+        if _is_cf_wm(r.text):
+            _log_wm(src, url, "blocco Cloudflare / JS challenge", status=r.status_code)
+            return None
+        return r
+    except Exception as e:
+        _log_wm(src, url, f"{type(e).__name__}: {e}")
+        return None
+
+
+_HARD_REPLAY_WM_RE = re.compile(
+    r"\b(?:replic[ah]e?|differita|replay|re-?run|reruns?|re-?live|zeitversetzt|zv\.?|hl\.?\s+|"
+    r"highlights?|sintesi|features?|helden|world\s+record|look\s+ahead|wraparound|"
+    r"recap|encores?|on\s*demand|big\s+bang\s+theory)\b",
+    re.I,
+)
+_WINTER_SPORTS_WM = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio"}
+_NA_OR_ASIA_WM_RE = re.compile(
+    r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|"
+    r"park\s+city|whistler|salt\s+lake|sun\s+valley|nakiska|craigleith|breckenridge|"
+    r"snowmass|yanqing|pechino|beijing|snow\s+ruyi|zhangjiakou|chongli|secret\s+garden|"
+    r"harbin|shanghai|sapporo|pyeongchang|chongqing)\b",
+    re.I,
+)
+
+
+def _clean_wm_title(s):
+    s = re.sub(r"\s*\(joins\s+match\s+in\s+progress\)\s*", "", (s or "").strip(), flags=re.I)
+    s = re.sub(r"^\s*[•·\-–—]+\s*", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _winter_wm_live_ok(dt_ev, txt):
+    low = (txt or "").lower()
+    if _NA_OR_ASIA_WM_RE.search(low):
+        return dt_ev.hour >= 15 or dt_ev.hour <= 11
+    return 8 <= dt_ev.hour <= 18
+
+
 MESI_MONDO = {
     "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
     "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
@@ -43,10 +112,10 @@ def scarica_nfl_tv_schedule(real_fixtures=None):
     )
     matched_nets = {}
     for url in ("https://506sports.com/nfl.php", "https://www.sportsmediawatch.com/tv-schedules/nfl-tv-schedule/"):
+        r = _safe_get_wm(url, src="NFL-TV", headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=12)
+        if r is None:
+            continue
         try:
-            r = http_get(url, headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=12, impersonate=True)
-            if r.status_code != 200:
-                continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             for i, ln in enumerate(lines):
                 blk = " ".join(lines[i:min(len(lines), i + 3)])
@@ -58,18 +127,18 @@ def scarica_nfl_tv_schedule(real_fixtures=None):
                     for fx in by_pair[pair]:
                         fx.setdefault("nets", set()).update(found)
                     matched_nets.setdefault(pair, set()).update(found)
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm("NFL-TV", url, f"parse {type(e).__name__}: {e}")
     return matched_nets
 
 
 def scarica_tennis_fixtures(start_ref):
     out, seen = [], set()
     for url in ("https://www.tennislive.it/", "https://www.livetennis.it/"):
+        r = _safe_get_wm(url, src="Tennis-Cal", timeout=12)
+        if r is None:
+            continue
         try:
-            r = http_get(url, timeout=12, impersonate=True)
-            if r.status_code != 200:
-                continue
             sp = BeautifulSoup(r.text, "html.parser")
             cur_tourn, cur_cat = "", "Tennis"
             for blk in sp.find_all(["h2", "h3", "h4", "tr", "div", "li"]):
@@ -102,8 +171,8 @@ def scarica_tennis_fixtures(start_ref):
                 if uk not in seen and start_ref <= dt_t <= MAX_DT:
                     seen.add(uk)
                     out.append({"dt": dt_t, "sport": "Tennis", "comp": cur_tourn or cur_cat, "t1": p1, "t2": p2, "keys_list": keys_t, "team_keys": {ln1, ln2}, "nets": set(), "round": ""})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm("Tennis-Cal", url, f"parse {type(e).__name__}: {e}")
     print(f"✅ Tennis Calendari (tennislive + livetennis): {len(out)} match")
     return out
 
@@ -228,10 +297,10 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         out = []
         if is_channel_blocked(ch_name, paese):
             return out
+        r = _safe_get_wm(url, src=f"LSOTV/{ch_name}", headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=10)
+        if r is None:
+            return out
         try:
-            r = http_get(url, headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=10)
-            if r.status_code != 200:
-                return out
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_date = now_et.date()
             for i, ln in enumerate(lines):
@@ -275,15 +344,20 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
                 else:
                     ev_title = next((c for c in chunk if re.search(r"(\bvs\.?\b|\s-\s|\bx\b|\s@\s)", c.lower()) or len(c) >= 5), "")
                     comp_hint = next((c for c in chunk if c != ev_title and len(c) < 45 and ch_name.split()[0].lower() not in c.lower()), "")
+                ev_title = _clean_wm_title(ev_title)
                 if not ev_title or re.search(r"\b(?:center|arena|stadium|pavilion|fieldhouse|coliseum|pre-?game|post-?game|halftime)\b|\bin\s*$", ev_title, re.I):
                     continue
                 full_ls = f"{ev_title} {comp_hint}".strip()
+                if _HARD_REPLAY_WM_RE.search(full_ls):
+                    continue
                 sport = classifica_sport(full_ls, full_ls, True, paese=paese, canale=ch_name)
                 if not sport:
                     continue
                 if sport == "Boxe" and (BOXE_EXCL_RE.search(full_ls) or re.search(REPLAY_REGEX, full_ls, re.I)):
                     continue
                 dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=ET_TZ).astimezone(ROME_TZ)
+                if sport in _WINTER_SPORTS_WM and not _winter_wm_live_ok(dt_it, full_ls):
+                    continue
                 pair, fx_match = extract_team_pair_py(ev_title), None
                 if pair and pair in by_pair_fx:
                     cands = [fx for fx in by_pair_fx[pair] if abs((fx["dt"] - dt_it).total_seconds()) <= 36000]
@@ -296,14 +370,16 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
                         continue
                 if MIN_DT <= dt_it <= MAX_DT:
                     comp, ev_clean = arricchisci_epg(ev_title, comp_hint, "", "", sport, paese, dt=dt_it)
-                    out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": ch_link, "tipo": tipo, "_live": True, "_raw": full_ls})
-        except Exception:
-            pass
+                    ev_clean = _clean_wm_title(ev_clean)
+                    if ev_clean:
+                        out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": ch_link, "tipo": tipo, "_live": True, "_raw": full_ls})
+        except Exception as e:
+            _log_wm(f"LSOTV/{ch_name}", url, f"parse {type(e).__name__}: {e}")
         return out
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
     futs = {ex.submit(fetch_ch, c): c[1] for c in channels}
-    done, not_done = concurrent.futures.wait(futs, timeout=30)
+    done, not_done = concurrent.futures.wait(futs, timeout=32)
     for fut in done:
         try:
             risultati.extend(fut.result())
@@ -497,6 +573,7 @@ FOTMOB_COUNTRY_SPECS = {
         ("Sky Sports Premier League", "https://www.skysports.com/", "pay", r"sky\s*sports\s*premier\s*league"),
         ("Sky Sports Football", "https://www.skysports.com/", "pay", r"sky\s*sports\s*football"),
         ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*cricket"),
+        ("Sky Sports Darts", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*darts"),
         ("Sky Sports Action", "https://www.skysports.com/", "pay", r"sky\s*sports?\s*action"),
         ("Sky Sports Arena", "https://www.skysports.com/", "pay", r"sky\s*sports?\s*arena"),
         ("Sky Sports Mix", "https://www.skysports.com/", "pay", r"sky\s*sports?\s*mix"),
@@ -558,7 +635,7 @@ FOTMOB_COUNTRY_SPECS = {
     "cr": ("Costa Rica", [("Teletica 7", "https://www.teletica.com/en-vivo", "free", r"teletica|canal\s*7"), ("Repretel 6", "https://www.repretel.com/en-vivo/", "free", r"repretel\s*6")]),
     "do": ("Rep. Dominicana", [("Color Visión", "https://colorvision.com.do/en-vivo/", "free", r"color\s*visi[óo]n"), ("Telesistema 11", "https://telesistema11.com.do/", "free", r"telesistema")]),
     "sv": ("El Salvador", [("TCS GO", "https://www.tcsgo.com/", "free", r"tcs\s*go|tcs\s*ahora"), ("Canal 4 SV", "https://www.tcsgo.com/", "free", r"canal\s*4"), ("Canal 2 SV", "https://www.tcsgo.com/", "free", r"canal\s*2"), ("Canal 6 SV", "https://www.tcsgo.com/", "free", r"canal\s*6")]),
-    "za": ("Sudafrica", [("SABC Sport", "https://www.sabcsport.com/", "free", r"sabc\s*sport"), ("SABC 1", "https://www.sabcplus.com/", "free", r"sabc\s*1"), ("SABC 2", "https://www.sabcplus.com/", "free", r"sabc\s*2"), ("SABC 3", "https://www.sabcplus.com/", "free", r"sabc\s*3"), ("e.tv", "https://www.etv.co.za/", "free", r"\be\.?tv\b"), ("SportyTV", "https://tvguide.etv.co.za/guide/SportyTV%20SA", "free", r"sporty\s*tv")]),
+    "za": ("Sudafrica", [("SABC Sport", "https://www.sabcsport.com/", "free", r"sabc\s*sport"), ("SABC 1", "https://www.sabcplus.com/", "free", r"sabc\s*1"), ("SABC 2", "https://www.sabcplus.com/", "free", r"sabc\s*2"), ("SABC 3", "https://www.sabcplus.com/", "free", r"sabc\s*3"), ("SportyTV", "https://tvguide.etv.co.za/guide/SportyTV%20SA", "free", r"sporty\s*tv")]),
     "ng": ("Nigeria", [("AfroSport TV", "https://afrosport.tv/", "free", r"afrosport"), ("SportyTV", "https://www.sportytv.com/", "free", r"sporty\s*tv"), ("NTA Sports 24", "https://nta.ng/", "free", r"nta\s*sports")]),
     "gh": ("Ghana", [("GTV Sports+", "https://www.gbcghanaonline.com/", "free", r"gtv\s*sports"), ("GTV GH", "https://www.gbcghanaonline.com/", "free", r"^gtv\b"), ("TV3 Ghana", "https://3news.com/", "free", r"tv3")]),
     "ke": ("Kenya", [("KBC Channel 1", "https://www.kbc.co.ke/", "free", r"\bkbc\b")]),
@@ -572,10 +649,10 @@ def _scrape_livesoccertv_channel(url, ch_name, paese, ch_link, by_pair_fx, tipo=
     out = []
     if is_channel_blocked(ch_name, paese):
         return out
+    r_ls = _safe_get_wm(url, src=f"LSTV/{ch_name}", headers={"Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=12)
+    if r_ls is None:
+        return out
     try:
-        r_ls = http_get(url, headers={"Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=12, impersonate=True)
-        if r_ls.status_code != 200 or "attention required" in r_ls.text.lower() or "just a moment" in r_ls.text.lower():
-            return out
         mesi_it_en = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8, "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12, **MESI_MONDO}
         cur_date = NOW.astimezone(ET_TZ).date()
         for tr in BeautifulSoup(r_ls.text, "html.parser").find_all("tr"):
@@ -607,6 +684,9 @@ def _scrape_livesoccertv_channel(url, ch_name, paese, ch_link, by_pair_fx, tipo=
                         hh = 0
                 dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=ET_TZ).astimezone(ROME_TZ)
             ev_cand = next((re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip() for a in tr.find_all("a") if re.search(r"\s+(?:vs\.?|[-–—])\s+", re.sub(r"\s+", " ", a.get_text(" ", strip=True)), re.I)), row_txt)
+            ev_cand = _clean_wm_title(ev_cand)
+            if _HARD_REPLAY_WM_RE.search(ev_cand):
+                continue
             pair = extract_team_pair_py(ev_cand)
             if not pair or classifica_sport(f"calcio {ev_cand}", f"calcio {ev_cand}", True, paese=paese, canale=ch_name) != "Calcio":
                 continue
@@ -616,23 +696,50 @@ def _scrape_livesoccertv_channel(url, ch_name, paese, ch_link, by_pair_fx, tipo=
                     dt_it = min(cand_real, key=lambda d: abs((d - dt_it).total_seconds()))
             if MIN_DT <= dt_it <= MAX_DT:
                 comp, ev_clean = arricchisci_epg(ev_cand, "", "", "", "Calcio", paese, dt=dt_it)
-                out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": ch_link, "tipo": tipo, "_live": True, "_raw": ev_cand})
-    except Exception:
-        pass
+                ev_clean = _clean_wm_title(ev_clean)
+                if ev_clean:
+                    out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": ch_link, "tipo": tipo, "_live": True, "_raw": ev_cand})
+    except Exception as e:
+        _log_wm(f"LSTV/{ch_name}", url, f"parse {type(e).__name__}: {e}")
     return out
 
 
 def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
+    import threading
     risultati = []
-    print("🌍 Controllo FotMob Multi-Paese (55 paesi) & LiveSoccerTV...")
+    print("🌍 Controllo FotMob Multi-Paese (ordinati per priorità) & LiveSoccerTV...")
+    stop_429 = threading.Event()
+    fm_errors = {}
+
+    PRIORITY_CC = [
+        "it", "de", "fr", "gb", "es", "pt", "pl", "tr", "gr", "ro",
+        "rs", "hr", "ba", "al", "us", "ca", "br", "mx", "ar",
+        "nl", "be", "ch", "at", "cz", "hu", "se", "no", "dk", "fi", "ie",
+        "sk", "si", "ua", "bg", "za", "ae", "qa", "eg", "au", "nz",
+    ]
+    ordered_ccs = [cc for cc in PRIORITY_CC if cc in FOTMOB_COUNTRY_SPECS] + [cc for cc in FOTMOB_COUNTRY_SPECS if cc not in PRIORITY_CC]
 
     def fetch_fotmob_url(cc, url):
+        if stop_429.is_set():
+            return []
         paese, tv_specs = FOTMOB_COUNTRY_SPECS[cc]
         local = []
         try:
-            r = http_get(url, headers={"Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=10)
-            nd = BeautifulSoup(r.text, "html.parser").find("script", id="__NEXT_DATA__") if r.status_code == 200 else None
+            try:
+                r = http_get(url, headers={"Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=10, impersonate=True, retry_on_403=False)
+            except TypeError:
+                r = http_get(url, headers={"Accept-Language": "it-IT,it;q=0.9,en;q=0.8"}, timeout=10, impersonate=True)
+            if r.status_code == 429:
+                fm_errors[cc] = "HTTP 429"
+                stop_429.set()
+                _log_wm("FotMob", url, "rate-limit 429: stop richieste extra")
+                return local
+            if r.status_code != 200 or _is_cf_wm(r.text):
+                fm_errors[cc] = f"HTTP {r.status_code}"
+                return local
+            nd = BeautifulSoup(r.text, "html.parser").find("script", id="__NEXT_DATA__")
             if not nd or not nd.string:
+                fm_errors[cc] = "no __NEXT_DATA__"
                 return local
             fallback = (json.loads(nd.string).get("props", {}).get("pageProps", {}) or {}).get("fallback", {})
             tv_groups = fallback.get(f"tvguide-groups:{cc}") or next((fv for fk, fv in fallback.items() if fk.startswith("tvguide-groups:") and isinstance(fv, dict)), None)
@@ -646,7 +753,9 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                     if re.search(CALCIO_FEMMINILE_REGEX, comp_name, re.I) and not re.search(CALCIO_FEMMINILE_TOP_RE, comp_name, re.I):
                         continue
                     for mt in (lg.get("matches") or []):
-                        h_name, a_name, utc_s = ((mt.get("home") or {}).get("name") or "").strip(), ((mt.get("away") or {}).get("name") or "").strip(), (mt.get("utcTime") or "").strip()
+                        h_name = _clean_wm_title((mt.get("home") or {}).get("name") or "")
+                        a_name = _clean_wm_title((mt.get("away") or {}).get("name") or "")
+                        utc_s = (mt.get("utcTime") or "").strip()
                         if not h_name or not a_name or not utc_s:
                             continue
                         try:
@@ -655,11 +764,14 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                             continue
                         if not (MIN_DT <= dt_it <= MAX_DT):
                             continue
-                        ev_title = f"{h_name} - {a_name}"
+                        ev_title = _clean_wm_title(f"{h_name} - {a_name}")
+                        if _HARD_REPLAY_WM_RE.search(f"{comp_name} {ev_title}"):
+                            continue
                         if classifica_sport(f"calcio {comp_name} {ev_title}", f"calcio {comp_name} {ev_title}", True, paese=paese) != "Calcio":
                             continue
                         raw_chans = [it if isinstance(it, str) else (it.get("name") or it.get("channelName") or it.get("title") or "") for ck in ("channels", "tv", "tvs", "tvChannels", "tvListings", "broadcasters") if isinstance(mt.get(ck), list) for it in mt.get(ck)]
                         comp, ev_clean = arricchisci_epg(ev_title, comp_name, "", "", "Calcio", paese, dt=dt_it)
+                        ev_clean = _clean_wm_title(ev_clean)
                         seen_ch, pay_added = set(), 0
                         for ch_raw in raw_chans:
                             ch_low = ch_raw.strip().lower()
@@ -676,15 +788,16 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                                         pay_added += 1
                                     local.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": comp, "evento": ev_clean, "paese": paese_eff, "canale": cname, "link": clink, "tipo": ctipo, "_live": True, "_raw": f"{comp_name} {ev_title}"})
                                     break
-        except Exception:
-            pass
+        except Exception as e:
+            fm_errors[cc] = type(e).__name__
         return local
 
-    tasks = [(cc, f"https://www.fotmob.com/it/tv-guide/{cc}") for cc in FOTMOB_COUNTRY_SPECS] + [("us", "https://www.fotmob.com/it/tv-guide/us/cbs-sports-golazo")]
+    tasks = [(cc, f"https://www.fotmob.com/it/tv-guide/{cc}") for cc in ordered_ccs] + [("us", "https://www.fotmob.com/it/tv-guide/us/cbs-sports-golazo")]
     fm_stats = {}
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=14)
+    # Concorrenza ridotta a 5 per evitare tarpit/429 su IP GitHub Actions
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
     futs = {ex.submit(fetch_fotmob_url, cc, u): cc for cc, u in tasks}
-    done, not_done = concurrent.futures.wait(futs, timeout=75)
+    done, not_done = concurrent.futures.wait(futs, timeout=105)
     for fut in done:
         try:
             cc, loc = futs[fut], fut.result()
@@ -693,6 +806,8 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
                 risultati.extend(loc)
         except Exception:
             pass
+    if fm_errors:
+        print(f"⚠️ Errori FotMob ({len(fm_errors)}): {', '.join(f'{k}:{v}' for k, v in list(sorted(fm_errors.items()))[:15])}")
     if not_done:
         print(f"⚠️ Timeout FotMob Multi ({len(not_done)}): {', '.join(sorted({futs[f] for f in not_done}))}")
     ex.shutdown(wait=False, cancel_futures=True)
@@ -726,8 +841,8 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
         *[(f"https://www.livesoccertv.com/it/channels/kosovo/art-sport-{i}/", f"Art Sport {i}", "Albania", "https://artmotion.net/", "pay") for i in range(1, 7)],
     ]
     ls_count = 0
-    ex_ls = concurrent.futures.ThreadPoolExecutor(max_workers=10)
-    done_ls, _ = concurrent.futures.wait([ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct) for u, cn, cp, cl, ct in ls_targets], timeout=28)
+    ex_ls = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+    done_ls, _ = concurrent.futures.wait([ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct) for u, cn, cp, cl, ct in ls_targets], timeout=30)
     for fut in done_ls:
         try:
             res_ls = fut.result()
@@ -755,10 +870,10 @@ def scarica_footyassist_backup(real_fixtures=None):
         ("https://www.footyassist.com/de/fussball-im-tv/", "Germania", "de"),
         ("https://www.footyassist.com/en/football-on-tv/", "Inghilterra", "gb"),
     ):
+        r = _safe_get_wm(url, src=f"FootyAssist/{cc_key}", timeout=10)
+        if r is None:
+            continue
         try:
-            r = http_get(url, timeout=10, impersonate=True)
-            if r.status_code != 200 or "just a moment" in r.text.lower() or "attention required" in r.text.lower():
-                continue
             specs = FOTMOB_COUNTRY_SPECS.get(cc_key, (paese_def, []))[1]
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             for i, ln in enumerate(lines):
@@ -781,8 +896,8 @@ def scarica_footyassist_backup(real_fixtures=None):
                         if k not in seen:
                             seen.add(k)
                             risultati.append({"data": fx0["dt"].strftime("%Y-%m-%d"), "ora": fx0["dt"].strftime("%H:%M"), "sport": "Calcio", "competizione": fx0["comp"] or "Calcio", "evento": ev_tit, "paese": p_eff, "canale": cname, "link": clink, "tipo": ctipo, "_live": True, "_raw": blk})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm(f"FootyAssist/{cc_key}", url, f"parse {type(e).__name__}: {e}")
     return risultati
 
 
@@ -791,25 +906,25 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
     all_fx = [fx for fx in (real_fixtures or []) if MIN_DT <= fx["dt"] <= MAX_DT and fx.get("sport") == "Calcio" and fx.get("t1") and fx.get("t2")]
     texts = []
     for u in ("https://www.telemundo.com/deportes", "https://nbcuniversalnewsgroup.com/telemundo/", "https://nbcuniversalnewsgroup.com/telemundo/feed/"):
+        r = _safe_get_wm(u, src="Telemundo", headers={"Accept-Language": "es-US,es;q=0.9,en;q=0.8"}, timeout=14)
+        if r is None:
+            continue
         try:
-            r = http_get(u, headers={"Accept-Language": "es-US,es;q=0.9,en;q=0.8"}, timeout=14, impersonate=True)
-            if r.status_code != 200:
-                continue
             if "<item>" in r.text:
                 for it in ET.fromstring(r.content).findall("./channel/item")[:10]:
                     texts.append(f"{html_lib.unescape(it.findtext('title') or '')} {html_lib.unescape(it.findtext('description') or '')}")
             else:
                 texts.append(BeautifulSoup(r.text, "html.parser").get_text("\n")[:15000])
-        except Exception:
-            pass
-    try:
-        q_tm = quote_plus('"Telemundo Deportes Ahora" when:5d')
-        rg = http_get(f"https://news.google.com/rss/search?q={q_tm}&hl=en-US&gl=US&ceid=US:en", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
-        if rg.status_code == 200 and "<item>" in rg.text:
+        except Exception as e:
+            _log_wm("Telemundo", u, f"parse {type(e).__name__}: {e}")
+    q_tm = quote_plus('"Telemundo Deportes Ahora" when:5d')
+    rg = _safe_get_wm(f"https://news.google.com/rss/search?q={q_tm}&hl=en-US&gl=US&ceid=US:en", src="Telemundo-RSS", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
+    if rg is not None and "<item>" in rg.text:
+        try:
             for it in ET.fromstring(rg.content).findall("./channel/item")[:10]:
                 texts.append(f"{html_lib.unescape(it.findtext('title') or '')} {html_lib.unescape(it.findtext('description') or '')}")
-    except Exception:
-        pass
+        except Exception as e:
+            _log_wm("Telemundo-RSS", "", f"parse {type(e).__name__}: {e}")
     for txt in texts:
         for chunk in re.split(r"[\n.!]+", txt):
             if "telemundo deportes ahora" not in chunk.lower():
@@ -855,9 +970,9 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         ("FS1", "https://www.foxsports.com/", "pay", r"\bfs1\b|\bfox\s+sports\s+1\b"),
         ("FS2", "https://www.foxsports.com/", "pay", r"\bfs2\b|\bfox\s+sports\s+2\b"),
     ]
-    try:
-        r = http_get("https://worldsoccertalk.com/wp-json/wp/v2/posts?per_page=10&orderby=date&order=desc", timeout=16)
-        if r.status_code == 200 and r.text.strip().startswith("["):
+    r = _safe_get_wm("https://worldsoccertalk.com/wp-json/wp/v2/posts?per_page=10&orderby=date&order=desc", src="WST", timeout=16)
+    if r is not None and r.text.strip().startswith("["):
+        try:
             for p in r.json():
                 tit = BeautifulSoup(p.get("title", {}).get("rendered", ""), "html.parser").get_text(" ", strip=True)
                 content = BeautifulSoup(p.get("content", {}).get("rendered", ""), "html.parser").get_text("\n")
@@ -872,8 +987,8 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
                         if k not in seen:
                             seen.add(k)
                             risultati.append({"data": fx0["dt"].strftime("%Y-%m-%d"), "ora": fx0["dt"].strftime("%H:%M"), "sport": "Calcio", "competizione": fx0["comp"] or "Calcio", "evento": f"{fx0['t1']} - {fx0['t2']}", "paese": "USA", "canale": cname, "link": clink, "tipo": ctipo, "_live": True, "_raw": tit})
-    except Exception:
-        pass
+        except Exception as e:
+            _log_wm("WST", "", f"parse {type(e).__name__}: {e}")
     for t_ev in _scarica_telemundo_deportes_direct(real_fixtures):
         k = (t_ev["data"], t_ev["ora"], t_ev["canale"], t_ev["evento"].lower())
         if k not in seen:
@@ -894,10 +1009,10 @@ def scarica_sudafrica_free(real_fixtures=None):
         ("https://tvguide.etv.co.za/guide/SABC%203%20HD", "SABC 3", False),
         ("https://www.sabcsport.com/tv-schedule", "SABC Sport", True),
     ):
+        r = _safe_get_wm(url, src=f"ZA/{ch_name}", timeout=12)
+        if r is None:
+            continue
         try:
-            r = http_get(url, timeout=12, impersonate=True)
-            if r.status_code != 200:
-                continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_d, prev_hh, rollover = now_za.date(), None, 0
             for i, ln in enumerate(lines):
@@ -919,9 +1034,9 @@ def scarica_sudafrica_free(real_fixtures=None):
                 if prev_hh is not None and hh < prev_hh and hh < 6 and prev_hh >= 18:
                     rollover += 1
                 prev_hh = hh
-                body = mt.group(3).strip() or (lines[i + 1] if i + 1 < len(lines) else "")
+                body = _clean_wm_title(mt.group(3) or (lines[i + 1] if i + 1 < len(lines) else ""))
                 blk = f"{body} {lines[i + 1] if i + 1 < len(lines) else ''}".strip()
-                if len(body) < 4 or re.search(REPLAY_REGEX, blk.lower()) or re.search(MAGAZINE_ALWAYS_REGEX, blk.lower()):
+                if len(body) < 4 or _HARD_REPLAY_WM_RE.search(blk) or re.search(REPLAY_REGEX, blk.lower()) or re.search(MAGAZINE_ALWAYS_REGEX, blk.lower()):
                     continue
                 has_lv = bool(re.search(LIVE_WORDS_REGEX, blk.lower()))
                 if not has_lv and extract_team_pair_py(blk) is None:
@@ -932,12 +1047,13 @@ def scarica_sudafrica_free(real_fixtures=None):
                     dt_it = datetime(d_ev.year, d_ev.month, d_ev.day, hh, mm, tzinfo=ZA_TZ).astimezone(ROME_TZ)
                     if MIN_DT <= dt_it <= MAX_DT:
                         comp, ev_clean = arricchisci_epg(body, "", blk, "", sport, "Sudafrica", dt=dt_it)
+                        ev_clean = _clean_wm_title(ev_clean)
                         k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ch_name, ev_clean.lower())
-                        if k not in seen:
+                        if ev_clean and k not in seen:
                             seen.add(k)
                             risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Sudafrica", "canale": ch_name, "link": url, "tipo": "free", "_live": True, "_raw": blk})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm(f"ZA/{ch_name}", url, f"parse {type(e).__name__}: {e}")
     print(f"✅ Sudafrica Free (SportyTV + SABC): {len(risultati)} eventi")
     return risultati
 
@@ -958,10 +1074,10 @@ def scarica_centroamerica_free(real_fixtures=None):
         ("https://tcsahora.com/programacion-tv", "TCS GO", "El Salvador", "https://www.tcsgo.com/"),
         ("https://tvaztecaguate.com/", "TV Azteca Guate", "Guatemala", "https://tvaztecaguate.com/"),
     ):
+        r = _safe_get_wm(url, src=f"CA/{ch_name}", timeout=12)
+        if r is None:
+            continue
         try:
-            r = http_get(url, timeout=12, impersonate=True)
-            if r.status_code != 200:
-                continue
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             for i, ln in enumerate(lines):
                 mt = re.match(r"^(\d{1,2}):(\d{2})\s*(am|pm)?\b(.*)$", ln.lower())
@@ -976,7 +1092,7 @@ def scarica_centroamerica_free(real_fixtures=None):
                     continue
                 blk = " ".join([mt.group(4).strip()] + lines[i + 1:min(len(lines), i + 4)]).strip()
                 low_b = blk.lower()
-                if len(blk) < 6 or re.search(REPLAY_REGEX, low_b) or re.search(CENTROAMERICA_CALCIO_REGEX, low_b):
+                if len(blk) < 6 or _HARD_REPLAY_WM_RE.search(low_b) or re.search(REPLAY_REGEX, low_b) or re.search(CENTROAMERICA_CALCIO_REGEX, low_b):
                     continue
                 if not re.search(r"\b(?:copa\s+del\s+rey|champions|europa\s+league|world\s+cup|mundial|laliga|serie\s+a|premier|nba|nfl|libertadores|f1|motogp|indycar|boxe|ufc|futsal|olimp)\b", low_b):
                     continue
@@ -991,13 +1107,14 @@ def scarica_centroamerica_free(real_fixtures=None):
                         dt_it = cands[0]["dt"]
                 if MIN_DT <= dt_it <= MAX_DT:
                     comp, ev_clean = arricchisci_epg(blk, "", blk, "", sport, paese, dt=dt_it)
+                    ev_clean = _clean_wm_title(ev_clean)
                     ch_eff = "a más Guate" if ("guate" in url and re.search(r"a\s*m[áa]s", low_b)) else ch_name
                     k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ch_eff, ev_clean.lower())
-                    if k not in seen:
+                    if ev_clean and k not in seen:
                         seen.add(k)
                         risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_eff, "link": lk, "tipo": "free", "_live": True, "_raw": blk})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm(f"CA/{ch_name}", url, f"parse {type(e).__name__}: {e}")
     print(f"✅ Centroamerica Free (SV/GT): {len(risultati)} eventi")
     return risultati
 
@@ -1083,16 +1200,17 @@ def scarica_youtube_streams():
             seen_handles.add(g_item[2].lower())
 
     print(f"▶️ Controllo dirette/programmate su {len(yt_channels)} canali YouTube (inclusi GLOBAL_FREE_YOUTUBE_CHANNELS)...")
+    now_utc_ts = datetime.now(timezone.utc).timestamp()
 
     def fetch_yt(item):
         ch_name, paese, handle, ch_url, sport_only, default_sport = item
         out = []
         if is_channel_blocked(ch_name, paese):
             return out
+        r = _safe_get_wm(f"https://www.youtube.com/@{handle}/streams?hl=en&ucbcb=1", src=f"YT/{handle}", headers=YT_HEADERS, timeout=14)
+        if r is None:
+            return out
         try:
-            r = http_get(f"https://www.youtube.com/@{handle}/streams?hl=en&ucbcb=1", headers=YT_HEADERS, timeout=14, impersonate=True)
-            if r.status_code != 200:
-                return out
             yt_data = None
             for sc in BeautifulSoup(r.text, "html.parser").find_all("script"):
                 st = sc.string or sc.get_text() or ""
@@ -1120,14 +1238,17 @@ def scarica_youtube_streams():
                         find_videos(v)
 
             find_videos(yt_data)
-            for kind, node in items_yt[:60]:
+            for kind, node in items_yt[:50]:
                 vid, title, acc_lbl, is_live, is_up, start_ts, is_members = "", "", "", False, False, None, False
                 if kind == "vr":
                     vid = node.get("videoId") or ""
                     title = "".join(x.get("text", "") for x in ((node.get("title") or {}).get("runs") or [])).strip() or ((node.get("title") or {}).get("simpleText") or "").strip()
                     acc_lbl = (((node.get("title") or {}).get("accessibility") or {}).get("accessibilityData") or {}).get("label", "")
+                    pub_txt = ((node.get("publishedTimeText") or {}).get("simpleText") or "").lower()
+                    if "streamed" in pub_txt or "ago" in pub_txt or "watched" in pub_txt:
+                        continue
                     badges_txt = " ".join((((b.get("metadataBadgeRenderer") or {}).get("label") or "").lower()) for b in node.get("badges", []))
-                    is_live = "live" in badges_txt
+                    is_live = bool(re.search(r"\blive\b|\blive now\b", badges_txt))
                     is_members = bool(re.search(r"members[\s-]*only|sponsors|abbonati|solo\s+miembros|apenas\s+membros", f"{badges_txt} {acc_lbl.lower()}"))
                     is_up = bool(node.get("upcomingEventData"))
                     start_ts = (node.get("upcomingEventData") or {}).get("startTime")
@@ -1137,24 +1258,39 @@ def scarica_youtube_streams():
                             is_live = True
                         elif st_s == "UPCOMING":
                             is_up = True
+                        elif st_s == "DEFAULT":
+                            # I video conclusi hanno una durata "DEFAULT" (es. "2:14:33")
+                            is_live = False
                 else:
                     vid = node.get("contentId") or ""
                     title = (((node.get("metadata") or {}).get("lockupMetadataViewModel") or {}).get("title") or {}).get("content", "").strip()
                     dump_s = json.dumps(node, ensure_ascii=False)
                     dump_low = dump_s.lower()
                     acc_lbl = dump_s
-                    is_live = '"LIVE"' in dump_s or '"live"' in dump_low
+                    # Scarta sempre VOD/dirette già finite (evita falsi "LIVE"!)
+                    is_vod_past = bool(re.search(r'streamed\s+\d+|streamed\s+(?:a|an)\s+|watched|\b\d+\s+(?:hours?|days?|weeks?|months?|years?)\s+ago\b', dump_low))
+                    if is_vod_past:
+                        continue
+                    is_live = bool(re.search(
+                        r'"badgeStyleType"\s*:\s*"LIVE"|"style"\s*:\s*"(?:BADGE_STYLE_TYPE_LIVE_NOW|LIVE)"|"text"\s*:\s*"(?:LIVE|LIVE NOW)"|"isLive"\s*:\s*true',
+                        dump_s,
+                        re.I,
+                    ))
                     is_members = bool(re.search(r"members[\s-]*only|members_only|sponsors[\s_]*only|abbonati", dump_low))
                     m_ts = re.search(r'"startTime"\s*:\s*"(\d{10})"', dump_s)
                     if m_ts:
                         start_ts, is_up = m_ts.group(1), True
-                    elif "upcoming" in dump_low or "scheduled for" in dump_low or "premiere" in dump_low:
-                        is_up = True
+                    else:
+                        is_up = bool(re.search(r'"style"\s*:\s*"UPCOMING"|"upcomingEventData"|"scheduled\s+for"', dump_s, re.I))
 
                 if not title or not (is_live or is_up) or is_members:
                     continue
+                if start_ts and not is_up and (now_utc_ts - int(start_ts)) > 14400:
+                    continue
+                if start_ts and is_up and (int(start_ts) < now_utc_ts - 14400):
+                    continue
                 low_t = title.lower()
-                if re.search(r"\b(?:24/7|en\s+vivo\s+todo|ao\s+vivo\s+24|r[áa]dio|podcast|cortes|react|coletiva|highlights|melhores\s+momentos|telefe\s+noticias|gran\s+hermano|masterchef|telediario|noticiero)\b", low_t):
+                if _HARD_REPLAY_WM_RE.search(low_t) or re.search(r"\b(?:24/7|en\s+vivo\s+todo|ao\s+vivo\s+24|r[áa]dio|podcast|cortes|react|coletiva|highlights|melhores\s+momentos|telefe\s+noticias|gran\s+hermano|masterchef|telediario|noticiero)\b", low_t):
                     continue
                 dt_it = datetime.fromtimestamp(int(start_ts), tz=timezone.utc).astimezone(ROME_TZ) if start_ts else (_parse_yt_start_time(acc_lbl) or (NOW if is_live else None))
                 if not dt_it or not (MIN_DT <= dt_it <= MAX_DT):
@@ -1185,22 +1321,28 @@ def scarica_youtube_streams():
                     sport = "Football Americano"
                 if not sport or (sport == "Match Sconosciuto" and not extract_team_pair_py(clean_yt)):
                     continue
+                if sport in _WINTER_SPORTS_WM and not _winter_wm_live_ok(dt_it, clean_yt):
+                    continue
                 if sport == "Boxe" and (BOXE_EXCL_RE.search(clean_yt) or re.search(REPLAY_REGEX, clean_yt, re.I)):
                     continue
                 comp, ev_clean = arricchisci_epg(clean_yt, "", "", "", sport, paese, dt=dt_it)
-                out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": f"https://www.youtube.com/watch?v={vid}" if vid else ch_url, "tipo": "free", "_live": True, "_raw": title})
-        except Exception:
-            pass
+                ev_clean = _clean_wm_title(ev_clean)
+                if ev_clean:
+                    out.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": paese, "canale": ch_name, "link": f"https://www.youtube.com/watch?v={vid}" if vid else ch_url, "tipo": "free", "_live": True, "_raw": title})
+        except Exception as e:
+            _log_wm(f"YT/{handle}", "", f"parse {type(e).__name__}: {e}")
         return out
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=12)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
     futs = {ex.submit(fetch_yt, item): item[2] for item in yt_channels}
-    done, _ = concurrent.futures.wait(futs, timeout=55)
+    done, not_done = concurrent.futures.wait(futs, timeout=55)
     for fut in done:
         try:
             risultati.extend(fut.result())
         except Exception:
             pass
+    if not_done:
+        print(f"⚠️ Timeout YouTube ({len(not_done)}): {', '.join(sorted(futs[f] for f in not_done)[:15])}")
     ex.shutdown(wait=False, cancel_futures=True)
     print(f"✅ YouTube Streams: {len(risultati)} eventi")
     return risultati
@@ -1283,6 +1425,8 @@ def estrai_br_html(html_txt, base_dt):
             if len(parts_inline) != 2:
                 continue
             hh_s, mm_s, corpo, ch_part = m2.group(1), m2.group(2), parts_inline[0].strip(" .,-–—"), parts_inline[1].strip()
+        if _HARD_REPLAY_WM_RE.search(corpo):
+            continue
         comp, ev = ([x.strip() for x in corpo.split(":", 1)] if ":" in corpo else (sez or "Sport Brasile", corpo))
         sport_src = f"{sez} {comp} {ev}".strip()
         sport = classifica_sport(sport_src, sport_src, True, paese="Brasile YouTube")
@@ -1296,6 +1440,9 @@ def estrai_br_html(html_txt, base_dt):
         if not (MIN_DT <= dt_it <= MAX_DT):
             continue
         comp_it, ev_it = arricchisci_epg(traduci_evento_it(ev), traduci_testo_it(comp), sport_src, comp, sport, "Brasile YouTube", dt=dt_it)
+        ev_it = _clean_wm_title(ev_it)
+        if not ev_it:
+            continue
         for nc, lyt in yt_chans:
             k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), nc, ev_it.lower())
             if k not in seen_br:
@@ -1311,9 +1458,9 @@ def estrai_br_html(html_txt, base_dt):
 
 def scarica_xsports_br():
     risultati, seen, now_br = [], set(), NOW.astimezone(BR_TZ)
-    try:
-        r = http_get("https://www.xsports.com.br/", timeout=16, impersonate=True)
-        if r.status_code == 200:
+    r = _safe_get_wm("https://www.xsports.com.br/", src="XsportsBR", timeout=16)
+    if r is not None:
+        try:
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_date = now_br.date()
             for i, ln in enumerate(lines):
@@ -1326,7 +1473,7 @@ def scarica_xsports_br():
                 if not mt or i + 1 >= len(lines):
                     continue
                 blk = " ".join(lines[i + 1:min(len(lines), i + 4)]).strip()
-                if ("ao vivo" not in blk.lower() and "live" not in blk.lower()) or re.search(REPLAY_REGEX, blk.lower()):
+                if ("ao vivo" not in blk.lower() and "live" not in blk.lower()) or _HARD_REPLAY_WM_RE.search(blk) or re.search(REPLAY_REGEX, blk.lower()):
                     continue
                 blk_clean = re.sub(r"\b(?:ao\s+vivo|live|youtube)\b", " ", blk, flags=re.I).strip(" -–—:|•")
                 sport = classifica_sport(blk_clean, blk_clean, True, paese="Brasile YouTube", canale="Xsports")
@@ -1334,29 +1481,30 @@ def scarica_xsports_br():
                     dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, int(mt.group(1)), int(mt.group(2)), tzinfo=BR_TZ).astimezone(ROME_TZ)
                     if MIN_DT <= dt_it <= MAX_DT:
                         comp, ev_clean = arricchisci_epg(blk_clean, "", "", "", sport, "Brasile", dt=dt_it)
+                        ev_clean = _clean_wm_title(ev_clean)
                         k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ev_clean.lower())
-                        if k not in seen:
+                        if ev_clean and k not in seen:
                             seen.add(k)
                             risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Brasile", "canale": "Xsports", "link": "https://www.xsports.com.br/", "tipo": "free", "_live": True, "_raw": blk_clean})
-    except Exception:
-        pass
+        except Exception as e:
+            _log_wm("XsportsBR", "", f"parse {type(e).__name__}: {e}")
     print(f"✅ Xsports Brasil: {len(risultati)} eventi")
     return risultati
 
 
 def scarica_auvaromaia_br():
     ris, now_br = [], NOW.astimezone(BR_TZ)
-    try:
-        r = http_get("https://auvaromaia.com/wp-json/wp/v2/posts?search=Agenda+esportiva&orderby=date&order=desc&per_page=7", timeout=18)
-        if r.status_code == 200 and r.text.strip().startswith("["):
+    r = _safe_get_wm("https://auvaromaia.com/wp-json/wp/v2/posts?search=Agenda+esportiva&orderby=date&order=desc&per_page=7", src="AuvaroMaia", timeout=18)
+    if r is not None and r.text.strip().startswith("["):
+        try:
             for p in r.json():
                 tit = BeautifulSoup(p.get("title", {}).get("rendered", ""), "html.parser").get_text()
                 if "agenda esportiva" in tit.lower():
                     target_dt = risolvi_data_post_br(datetime.fromisoformat(p["date"][:19]).replace(tzinfo=BR_TZ), tit)
                     if target_dt.date() >= now_br.date() - timedelta(days=1):
                         ris.extend(estrai_br_html(p.get("content", {}).get("rendered", ""), target_dt))
-    except Exception:
-        pass
+        except Exception as e:
+            _log_wm("AuvaroMaia", "", f"parse {type(e).__name__}: {e}")
     print(f"✅ AuvaroMaia: {len(ris)} eventi")
     return ris
 
@@ -1364,10 +1512,10 @@ def scarica_auvaromaia_br():
 def scarica_futebolnatv_br():
     ris, seen, now_br = [], set(), NOW.astimezone(BR_TZ)
     for url, d_br in (("https://www.futebolnatv.com.br/jogos-hoje/", now_br.date()), ("https://www.futebolnatv.com.br/jogos-amanha/", (now_br + timedelta(days=1)).date())):
+        r = _safe_get_wm(url, src="FutebolNaTV", timeout=16)
+        if r is None:
+            continue
         try:
-            r = http_get(url, timeout=16, impersonate=True)
-            if r.status_code != 200:
-                continue
             sp = BeautifulSoup(r.text, "html.parser")
             for img in sp.find_all("img"):
                 img.decompose()
@@ -1394,6 +1542,7 @@ def scarica_futebolnatv_br():
                 if not (MIN_DT <= dt_it <= MAX_DT):
                     continue
                 comp_it, ev_it = arricchisci_epg(ev_raw, cur_comp, f"{cur_comp} {ev_raw}", cur_comp, "Calcio", "Brasile YouTube", dt=dt_it)
+                ev_it = _clean_wm_title(ev_it)
                 for nc, lyt in yt_chans:
                     k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), nc, ev_it.lower())
                     if k not in seen:
@@ -1404,8 +1553,8 @@ def scarica_futebolnatv_br():
                     if k not in seen:
                         seen.add(k)
                         ris.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": "Calcio", "competizione": comp_it, "evento": ev_it, "paese": cp, "canale": cn, "link": cl, "tipo": ct, "_live": True, "_raw": f"{cur_comp} {ev_raw}"})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm("FutebolNaTV", url, f"parse {type(e).__name__}: {e}")
     print(f"✅ Futebol na TV BR: {len(ris)} eventi")
     return ris
 
@@ -1413,9 +1562,9 @@ def scarica_futebolnatv_br():
 def scarica_cbc_sports_ca():
     risultati, seen, now_et = [], set(), NOW.astimezone(ET_TZ)
     print("🇨🇦 Controllo CBC Gem / CBC Sports Streaming Schedule (Canada free)...")
-    try:
-        r = http_get("https://www.cbc.ca/sports/streaming-schedule", headers={"Accept-Language": "en-CA,en;q=0.9"}, timeout=16, impersonate=True)
-        if r.status_code == 200:
+    r = _safe_get_wm("https://www.cbc.ca/sports/streaming-schedule", src="CBC-Gem", headers={"Accept-Language": "en-CA,en;q=0.9"}, timeout=16)
+    if r is not None:
+        try:
             lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
             cur_date = now_et.date()
             for i, ln in enumerate(lines):
@@ -1435,20 +1584,23 @@ def scarica_cbc_sports_ca():
                         hh += 12
                     elif ampm == "am" and hh == 12:
                         hh = 0
-                tit = re.sub(r"\s+", " ", re.sub(r"\b(?:today|tomorrow|live\s+now|streaming\s+now)\b", " ", " ".join(lines[i + 1:min(len(lines), i + 3)]).strip(), flags=re.I)).strip(" -–—•")
-                if len(tit) < 5 or re.search(REPLAY_REGEX, tit.lower()):
+                tit = _clean_wm_title(re.sub(r"\b(?:today|tomorrow|live\s+now|streaming\s+now)\b", " ", " ".join(lines[i + 1:min(len(lines), i + 3)]).strip(), flags=re.I).strip(" -–—•"))
+                if len(tit) < 5 or _HARD_REPLAY_WM_RE.search(tit) or re.search(REPLAY_REGEX, tit.lower()):
                     continue
                 sport = classifica_sport(tit, tit, True, paese="Canada", canale="CBC Gem")
                 if sport and sport != "Match Sconosciuto" and not (sport == "Boxe" and BOXE_EXCL_RE.search(tit)):
                     dt_it = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=ET_TZ).astimezone(ROME_TZ)
+                    if sport in _WINTER_SPORTS_WM and not _winter_wm_live_ok(dt_it, tit):
+                        continue
                     if MIN_DT <= dt_it <= MAX_DT:
                         comp, ev_clean = arricchisci_epg(tit, "", tit, "", sport, "Canada", dt=dt_it)
+                        ev_clean = _clean_wm_title(ev_clean)
                         k = (dt_it.strftime("%Y-%m-%d"), dt_it.strftime("%H:%M"), ev_clean.lower())
-                        if k not in seen:
+                        if ev_clean and k not in seen:
                             seen.add(k)
                             risultati.append({"data": dt_it.strftime("%Y-%m-%d"), "ora": dt_it.strftime("%H:%M"), "sport": sport, "competizione": comp, "evento": ev_clean, "paese": "Canada", "canale": "CBC Gem", "link": "https://gem.cbc.ca/live", "tipo": "free", "_live": True, "_raw": tit})
-    except Exception:
-        pass
+        except Exception as e:
+            _log_wm("CBC-Gem", "", f"parse {type(e).__name__}: {e}")
     print(f"✅ CBC Gem CA (Stream): {len(risultati)} eventi")
     return risultati
 
@@ -1485,10 +1637,10 @@ def scarica_cricket_fixtures(start_ref):
                 out.append({"dt": dt_c, "sport": "Cricket", "comp": comp_c, "t1": t1_it, "t2": t2_it, "keys_list": [pair], "team_keys": {k1, k2}, "nets": set()})
 
     for url in ("https://site.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket", "https://site.api.espn.com/apis/site/v2/sports/cricket/8044/scoreboard"):
+        r = _safe_get_wm(url, src="Cricket-ESPN", timeout=12, impersonate=False)
+        if r is None or not r.text.strip().startswith("{"):
+            continue
         try:
-            r = http_get(url, timeout=12, impersonate=False)
-            if r.status_code != 200 or not r.text.strip().startswith("{"):
-                continue
             js = r.json()
             for sp in (js.get("sports") or []):
                 for lg in (sp.get("leagues") or []):
@@ -1502,8 +1654,8 @@ def scarica_cricket_fixtures(start_ref):
                 dt_s, comps = ev.get("date") or "", ((ev.get("competitions") or [{}])[0].get("competitors") or [])
                 if dt_s and len(comps) >= 2:
                     add_crk(datetime.fromisoformat(dt_s.replace("Z", "+00:00")).astimezone(ROME_TZ), "Big Bash League", ((comps[0].get("team") or {}).get("displayName") or "").strip(), ((comps[1].get("team") or {}).get("displayName") or "").strip())
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm("Cricket-ESPN", url, f"parse {type(e).__name__}: {e}")
     print(f"✅ Cricket Real Fixtures: {len(out)} partite")
     return out
 
@@ -1516,10 +1668,10 @@ def scarica_icc_tv_cricket(real_fixtures=None):
         for pk in fx.get("keys_list", []):
             by_crk.setdefault(pk, []).append(fx)
     for url in ("https://www.icc-cricket.com/icc-tv", "https://www.icc-cricket.com/fixtures-results"):
+        r = _safe_get_wm(url, src="ICC.tv", headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=14)
+        if r is None:
+            continue
         try:
-            r = http_get(url, headers={"Accept-Language": "en-US,en;q=0.9"}, timeout=14, impersonate=True)
-            if r.status_code != 200:
-                continue
             sp = BeautifulSoup(r.text, "html.parser")
             nd = sp.find("script", id="__NEXT_DATA__")
             if nd and nd.string:
@@ -1559,8 +1711,8 @@ def scarica_icc_tv_cricket(real_fixtures=None):
                             if k not in seen:
                                 seen.add(k)
                                 risultati.append({"data": fx0["dt"].strftime("%Y-%m-%d"), "ora": fx0["dt"].strftime("%H:%M"), "sport": "Cricket", "competizione": fx0.get("comp") or "ICC Cricket", "evento": f"{fx0['t1']} - {fx0['t2']}", "paese": "Europa", "canale": "ICC.tv", "link": "https://www.icc-cricket.com/icc-tv", "tipo": "free", "_live": True, "_raw": f"ICC.tv {ln}"})
-        except Exception:
-            pass
+        except Exception as e:
+            _log_wm("ICC.tv", url, f"parse {type(e).__name__}: {e}")
     for fx in crk_fx:
         if any(k in (fx.get("comp") or "").lower() for k in ("icc", "qualifier", "play-off", "playoff", "league 2", "challenge")):
             k = (fx["dt"].strftime("%Y-%m-%d"), fx["dt"].strftime("%H:%M"), fx["t1"], fx["t2"])
