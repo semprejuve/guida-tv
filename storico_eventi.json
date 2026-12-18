@@ -36751,33 +36751,53 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "22:45",
-    "sport": "Calcio",
+    "ora": "01:00",
+    "sport": "Football Americano",
     "pair": [
-      "adalcorcon",
-      "rayomajadahonda"
+      "chargers",
+      "nfl49ers"
     ],
-    "comp": "Calcio"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
+    "data": "2026-12-18",
+    "ora": "05:30",
+    "sport": "Football Americano",
     "pair": [
-      "mohammedan",
-      "nagalandunited"
+      "diemarchenhaftekarrierevonrams",
+      "receiverpukanacua"
     ],
-    "comp": "Calcio"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
+    "data": "2026-12-18",
+    "ora": "11:40",
+    "sport": "Basket",
     "pair": [
-      "gokulam",
-      "shillonglajong"
+      "dubaeuroleague",
+      "r18"
     ],
-    "comp": "Calcio"
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "euroleague",
+      "r18"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "anadoluefes",
+      "olimpiamilano"
+    ],
+    "comp": "Eurolega"
   },
   {
     "data": "2026-12-19",
@@ -36801,33 +36821,53 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "16:00",
+    "ora": "16:25",
     "sport": "Rugby",
     "pair": [
-      "leicester",
-      "sale"
+      "asmclermont",
+      "montpellier"
     ],
-    "comp": "LaLiga"
+    "comp": "Top 14"
   },
   {
     "data": "2026-12-19",
-    "ora": "18:15",
-    "sport": "Calcio",
+    "ora": "16:27",
+    "sport": "Rugby",
     "pair": [
-      "burgos",
-      "girona"
+      "castresetbayonne",
+      "perpignan"
     ],
-    "comp": "Calcio"
+    "comp": "Top 14"
   },
   {
     "data": "2026-12-19",
-    "ora": "23:00",
-    "sport": "Calcio",
+    "ora": "22:30",
+    "sport": "Football Americano",
     "pair": [
-      "albacetebp",
-      "maiorca"
+      "eagles",
+      "nflseahawks"
     ],
-    "comp": "Calcio"
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "01:00",
+    "sport": "Basket",
+    "pair": [
+      "panathinaikoseuroleague",
+      "r18"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "06:00",
+    "sport": "Football Americano",
+    "pair": [
+      "nfltexans",
+      "steelershlighlights"
+    ],
+    "comp": "NFL"
   },
   {
     "data": "2026-12-20",
@@ -36841,72 +36881,62 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "11:30",
-    "sport": "Calcio",
-    "pair": [
-      "rajasthanunited",
-      "realkashmir"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "dempo",
-      "sreenidideccan"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
+    "ora": "18:30",
     "sport": "Football Americano",
     "pair": [
-      "iowahawkeyes",
-      "tennesseevolunteers"
+      "giants",
+      "nflbrowns"
     ],
-    "comp": "Football Americano"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Calcio",
+    "data": "2026-12-20",
+    "ora": "22:15",
+    "sport": "Football Americano",
     "pair": [
-      "ndl",
-      "vzn"
+      "nflbroncos",
+      "raiders"
     ],
-    "comp": "Calcio"
+    "comp": "NFL"
   },
   {
-    "data": "2026-12-21",
-    "ora": "21:05",
-    "sport": "Calcio",
+    "data": "2026-12-18",
+    "ora": "00:00",
+    "sport": "Basket",
     "pair": [
-      "golddevils",
-      "p17"
+      "vienna",
+      "zadar"
     ],
-    "comp": "Calcio"
+    "comp": "Basket & NBA"
   },
   {
-    "data": "2026-12-21",
-    "ora": "22:00",
-    "sport": "Calcio",
+    "data": "2026-12-18",
+    "ora": "05:00",
+    "sport": "Basket",
     "pair": [
-      "prime",
-      "rtg"
+      "hungary",
+      "slovenia"
     ],
-    "comp": "Calcio"
+    "comp": "Basket & NBA"
   },
   {
-    "data": "2026-12-21",
-    "ora": "22:50",
-    "sport": "Calcio",
+    "data": "2026-12-18",
+    "ora": "14:00",
+    "sport": "Basket",
     "pair": [
-      "deportrio",
-      "sds"
+      "buducnost",
+      "cibona"
     ],
-    "comp": "Calcio"
+    "comp": "Basket & NBA"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "22:15",
+    "sport": "UFC & MMA",
+    "pair": [
+      "elizeucapoeirazaleski",
+      "juanelleonvarela"
+    ],
+    "comp": "LMC 4"
   }
 ]
