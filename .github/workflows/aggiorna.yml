@@ -48,6 +48,14 @@ jobs:
       - name: Installa librerie
         run: pip install --no-cache-dir requests beautifulsoup4 curl_cffi biathlonresults lxml
 
+      - name: Cache feed EPG XMLTV (riusa fino a 4 ore)
+        uses: actions/cache@v4
+        with:
+          path: /tmp/epg_cache
+          key: epg-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            epg-${{ runner.os }}-
+
       - name: Esegui il robottino Guida TV
         run: python -u aggiorna.py
 
