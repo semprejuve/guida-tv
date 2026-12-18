@@ -92,7 +92,7 @@ PRESHOW_RE = re.compile(
 )
 
 _EPG_LOCAL = threading.local()
-_EPGSHARE_SEM = threading.Semaphore(10)
+_EPGSHARE_SEM = threading.Semaphore(5)
 
 
 def _get_epg_session():
@@ -114,6 +114,11 @@ def _is_foreign_domestic(ch_name, paese):
     return any(home != paese and not (paese or "").startswith(home) and re.search(pat, low) for home, pat in CROSS_BORDER_DOMESTIC_RE.items())
 
 
+def _fix_legacy_basket_sport(comp="", evento=""):
+    txt = re.sub(r"basket\s*&\s*nba", " ", f"{comp or ''} {evento or ''}".lower())
+    return "NBA" if re.search(r"\bnba\b", txt) else "Basket"
+
+
 def carica_storico_match():
     past_items = []
     if not os.path.exists(STORICO_FILE):
@@ -127,7 +132,7 @@ def carica_storico_match():
                     if cutoff <= dt <= MAX_DT and item.get("pair"):
                         sp = item.get("sport", "")
                         if sp == "Basket & NBA":
-                            sp = "NBA" if "nba" in (item.get("comp") or "").lower() else "Basket"
+                            sp = _fix_legacy_basket_sport(item.get("comp", ""), " ".join(item.get("pair") or []))
                         past_items.append({"dt": dt, "sport": sp, "pair": tuple(item["pair"]), "comp": item.get("comp", "")})
                 except Exception:
                     pass
@@ -672,31 +677,42 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         "FightKlub PL", "Polsat Sport Fight", "Sky Sports Action", "Sky Sports Arena",
     }
 
-    def _fetch_epg_bytes(epg_url):
+    def _fetch_epg_bytes(epg_url, stop_event):
         is_epgshare = "epgshare01.online" in epg_url
-        if is_epgshare and not _EPGSHARE_SEM.acquire(timeout=180):
-            return None
+        acquired = False
+        if is_epgshare:
+            wait_deadline = time.monotonic() + 90.0
+            while not stop_event.is_set() and time.monotonic() < wait_deadline:
+                if _EPGSHARE_SEM.acquire(timeout=0.5):
+                    acquired = True
+                    break
+            if not acquired:
+                return None
         try:
+            if stop_event.is_set():
+                return None
             sess = _get_epg_session()
-            deadline = time.monotonic() + 30.0
-            with sess.get(epg_url, timeout=(6, 12), stream=True) as resp:
+            deadline = time.monotonic() + 22.0
+            with sess.get(epg_url, timeout=(5, 10), stream=True) as resp:
                 if resp.status_code == 404:
                     return None
                 resp.raise_for_status()
                 buf = io.BytesIO()
                 for chunk in resp.iter_content(chunk_size=65536):
+                    if stop_event.is_set() or time.monotonic() > deadline or buf.tell() > 55 * 1024 * 1024:
+                        return None
                     if chunk:
                         buf.write(chunk)
-                    if time.monotonic() > deadline or buf.tell() > 55 * 1024 * 1024:
-                        return None
                 return buf.getvalue()
         except Exception:
             return None
         finally:
-            if is_epgshare:
+            if acquired:
                 _EPGSHARE_SEM.release()
 
-    def parse_single_feed(paese_key, cfg, epg_url):
+    def parse_single_feed(paese_key, cfg, epg_url, stop_event):
+        if stop_event.is_set():
+            return [], 0
         paese_base, allow_auto, is_fast = cfg.get("paese_label", paese_key), cfg.get("allow_auto", True), cfg.get("is_fast", False)
         ids_map, alias_map = {}, {}
         for nome_can, info in cfg["canali"].items():
@@ -708,14 +724,16 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                 ids_map[cid_raw.strip().lower()] = val
             for al in info.get("alias", []):
                 alias_map[re.sub(r"\s+", " ", al.strip().lower())] = val
-        local_res, raw_bytes = [], _fetch_epg_bytes(epg_url)
-        if not raw_bytes:
+        local_res, raw_bytes = [], _fetch_epg_bytes(epg_url, stop_event)
+        if not raw_bytes or stop_event.is_set():
             return local_res, 0
 
         matched_ids, count, root, auto_chans = {}, 0, None, set()
         try:
             with gzip.GzipFile(fileobj=io.BytesIO(raw_bytes)) as gz:
                 for event_xml, elem in ET.iterparse(gz, events=("start", "end")):
+                    if stop_event.is_set():
+                        return local_res, 0
                     if event_xml == "start":
                         if root is None:
                             root = elem
@@ -803,51 +821,56 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                             root.clear()
         except Exception:
             pass
-        if auto_chans:
+        if auto_chans and not stop_event.is_set():
             print(f"🆕 Auto-scoperti canali FREE ({paese_key}): {sorted(auto_chans)}")
         return local_res, count
 
-    PRIORITY_COUNTRIES = [
-        "Italia", "Germania", "Francia", "Inghilterra", "Spagna", "Svizzera", "Austria",
-        "Olanda", "Portogallo", "Polonia", "Romania", "Grecia", "Turchia", "Serbia",
-        "Croazia", "Bosnia", "Albania", "USA", "India", "Giappone", "Canada", "Messico",
-        "Brasile (Extra)", "Argentina", "Australia", "Nuova Zelanda", "Corea del Sud",
-        "Sudafrica", "Svezia", "Norvegia", "Danimarca", "Finlandia", "Irlanda",
-        "Rep. Ceca", "Ungheria", "Slovacchia", "Belgio",
+    TIER1_COUNTRIES = [
+        "Italia", "Germania", "Austria", "Svizzera", "Polonia", "Rep. Ceca",
+        "Francia", "Inghilterra", "Spagna", "Portogallo", "Olanda", "Romania",
+        "Grecia", "Turchia", "Serbia", "Croazia", "Bosnia", "Albania",
+        "USA", "Canada", "Svezia", "Norvegia", "Danimarca", "Finlandia",
+        "Slovenia", "Ungheria", "Irlanda", "Slovacchia", "Belgio",
     ]
-    feeds = {}
-    for pk in PRIORITY_COUNTRIES:
-        if pk in PAESI_TV:
-            feeds[pk] = PAESI_TV[pk]
-    for pk, cfg in PAESI_TV.items():
-        if pk not in feeds:
-            feeds[pk] = cfg
+    all_feeds = dict(PAESI_TV)
+    all_feeds["FanDuel Free USA"] = {"paese_label": "USA", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz", "canali": {"FanDuel TV Extra": FAST_GLOBAL_CHANNELS["FanDuel TV Extra"]}}
+    all_feeds["USA (Plex Free)"] = {"paese_label": "USA", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz", "canali": FAST_GLOBAL_CHANNELS}
+    all_feeds["Rakuten TV Free"] = {"paese_label": "Europa", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz", "canali": FAST_GLOBAL_CHANNELS}
 
-    feeds["FanDuel Free USA"] = {"paese_label": "USA", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz", "canali": {"FanDuel TV Extra": FAST_GLOBAL_CHANNELS["FanDuel TV Extra"]}}
-    feeds["USA (Plex Free)"] = {"paese_label": "USA", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz", "canali": FAST_GLOBAL_CHANNELS}
-    feeds["Rakuten TV Free"] = {"paese_label": "Europa", "is_fast": True, "allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz", "canali": FAST_GLOBAL_CHANNELS}
+    tier1_feeds = {pk: all_feeds[pk] for pk in TIER1_COUNTRIES if pk in all_feeds}
+    tier2_feeds = {pk: cfg for pk, cfg in all_feeds.items() if pk not in tier1_feeds}
 
-    def process_feed(paese_key, cfg):
-        t0 = time.monotonic()
-        res, cnt = parse_single_feed(paese_key, cfg, cfg["epg_url"])
-        if cnt == 0 and cfg.get("epg_fallback_url"):
-            res, cnt = parse_single_feed(paese_key, cfg, cfg["epg_fallback_url"])
-        if cnt > 0:
-            print(f"✅ {paese_key}: trovati {cnt} eventi")
-        return paese_key, time.monotonic() - t0, res
+    def run_tier(label, tier_feeds, timeout_sec):
+        if not tier_feeds:
+            return
+        stop_ev = threading.Event()
 
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=20)
-    futs = {ex.submit(process_feed, k, v): k for k, v in feeds.items()}
-    done, not_done = concurrent.futures.wait(futs, timeout=220)
-    for fut in done:
-        try:
-            _, _, res = fut.result()
-            risultati.extend(res)
-        except Exception:
-            pass
-    if not_done:
-        print(f"⚠️ Timeout globale EPG ({len(not_done)}): {', '.join(sorted(futs[f] for f in not_done))}")
-    ex.shutdown(wait=False, cancel_futures=True)
+        def process_feed(paese_key, cfg):
+            if stop_ev.is_set():
+                return paese_key, []
+            res, cnt = parse_single_feed(paese_key, cfg, cfg["epg_url"], stop_ev)
+            if cnt == 0 and cfg.get("epg_fallback_url") and not stop_ev.is_set():
+                res, cnt = parse_single_feed(paese_key, cfg, cfg["epg_fallback_url"], stop_ev)
+            if cnt > 0 and not stop_ev.is_set():
+                print(f"✅ {paese_key}: trovati {cnt} eventi")
+            return paese_key, res
+
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
+        futs = {ex.submit(process_feed, k, v): k for k, v in tier_feeds.items()}
+        done, not_done = concurrent.futures.wait(futs, timeout=timeout_sec)
+        stop_ev.set()
+        for fut in done:
+            try:
+                _, res = fut.result()
+                risultati.extend(res)
+            except Exception:
+                pass
+        if not_done:
+            print(f"⚠️ Timeout EPG {label} ({len(not_done)}): {', '.join(sorted(futs[f] for f in not_done))}")
+        ex.shutdown(wait=False, cancel_futures=True)
+
+    run_tier("Tier 1", tier1_feeds, 150)
+    run_tier("Tier 2", tier2_feeds, 90)
     return risultati
 
 def carica_manuali():
@@ -858,7 +881,7 @@ def carica_manuali():
         if ev.get("data", "") < today_s:
             return
         if ev.get("sport") == "Basket & NBA":
-            ev["sport"] = "NBA" if "nba" in f"{ev.get('competizione', '')} {ev.get('evento', '')}".lower() else "Basket"
+            ev["sport"] = _fix_legacy_basket_sport(ev.get("competizione", ""), ev.get("evento", ""))
         if ev.get("sport") == "Programmi & Magazine" and ev.get("paese") != "DAZN Free Italia":
             return
         if BANNED_EVENT_RE.search(f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"):
@@ -1620,7 +1643,8 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
     LAST_DROP_TOP.clear()
     LAST_DROP_TOP.update(dict(drop_reasons.most_common(6)))
     sp_counts = Counter(ev.get("sport", "") for ev in puliti)
-    print(f"🛡️ Anti-repliche: tenuti {len(puliti)} eventi su {len(tutti)} ({', '.join(f'{k}:{v}' for k, v in sp_counts.most_common(12))})")
+    drop_str = ", ".join(f"{k}:{v}" for k, v in LAST_DROP_TOP.items())
+    print(f"🛡️ Anti-repliche: tenuti {len(puliti)} eventi su {len(tutti)} ({', '.join(f'{k}:{v}' for k, v in sp_counts.most_common(12))}) | scarti: {drop_str}")
     return puliti
 
 
@@ -1666,7 +1690,7 @@ def _sanitize_saved_event(ev, hidden_rules=None):
     if ev.get("tipo") == "pay" and paese not in ALLOWED_PAY_COUNTRIES:
         return None
     if ev.get("sport") == "Basket & NBA":
-        ev["sport"] = "NBA" if "nba" in f"{ev.get('competizione', '')} {ev.get('evento', '')}".lower() else "Basket"
+        ev["sport"] = _fix_legacy_basket_sport(ev.get("competizione", ""), ev.get("evento", ""))
     if ev.get("sport") == "Programmi & Magazine" and paese != "DAZN Free Italia":
         return None
     full_t = f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"
