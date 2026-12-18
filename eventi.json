@@ -2,6 +2,28 @@
   {
     "data": "2026-12-18",
     "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Botafogo - Corinthians",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Botafogo - Corinthians",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:00",
     "sport": "Basket & NBA",
     "competizione": "Basket & NBA",
     "evento": "Zadar - Vienna",
@@ -166,6 +188,17 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "03:00",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "UEFA Eurolega",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "04:15",
     "sport": "Cricket",
     "competizione": "ICC Cricket World Cup Qualifier Play-off • Playoff",
@@ -254,6 +287,28 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:52",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Real Madrid - Valencia",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "08:00",
     "sport": "Basket & NBA",
     "competizione": "Liga Endesa",
@@ -273,6 +328,17 @@
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "10:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
   },
   {
     "data": "2026-12-18",
@@ -364,8 +430,30 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "15:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:30",
+    "sport": "Pallanuoto",
+    "competizione": "Division 1 World Cup Femminile",
+    "evento": "Grecia - Ungheria",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
     "ora": "16:00",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "competizione": "NBB Brasile",
     "evento": "BRASÍLIA - PINHEIROS",
     "paese": "Brasile YouTube",
@@ -673,7 +761,7 @@
   {
     "data": "2026-12-18",
     "ora": "18:00",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "competizione": "Basket ABA LIGA",
     "evento": "Borac - Cibona",
     "paese": "Serbia",
@@ -794,6 +882,28 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "Anadolu Efes - Olimpia Milano",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -827,6 +937,28 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "Anadolu Efes - Olimpia Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -841,6 +973,28 @@
     "sport": "Basket & NBA",
     "competizione": "Eurolega • 18ª Giornata",
     "evento": "Anadolu Efes - Armani Olimpia Milan",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "Anadolu Efes - Olimpia Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
     "paese": "Italia",
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
@@ -926,6 +1080,17 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Anadolu Efes - Milano",
+    "paese": "Serbia",
+    "canale": "Arena Premium 5 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -1003,6 +1168,17 @@
   {
     "data": "2026-12-18",
     "ora": "19:00",
+    "sport": "Pallanuoto",
+    "competizione": "Division 1 World Cup Femminile",
+    "evento": "Spagna - Olanda",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "19:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Ottawa Senators - Chicago Blackhawks",
@@ -1025,8 +1201,8 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Bosna - Spartak",
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
@@ -1058,9 +1234,9 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
-    "evento": "Bayern Monaco - Panathinaikos",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Bayern - Panathinaikos",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
@@ -1322,6 +1498,17 @@
   {
     "data": "2026-12-18",
     "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile • Semifinale",
+    "evento": "Norvegia - Francuska, Semifinale 2",
+    "paese": "Serbia",
+    "canale": "Arena Premium 4 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Bayern Monaco - Werder Brema",
@@ -1339,6 +1526,17 @@
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Alabama Crimson Tide - Cincinnati Bearcats",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -1380,10 +1578,32 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Inter",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Lecce - Inter",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:45",
+    "sport": "Pallanuoto",
+    "competizione": "Division 1 World Cup Femminile",
+    "evento": "Stati Uniti - Russia",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-18",
@@ -1531,8 +1751,8 @@
   {
     "data": "2026-12-18",
     "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
+    "sport": "Basket",
+    "competizione": "Eurolega",
     "evento": "Barcellona - Virtus Bologna",
     "paese": "Italia",
     "canale": "NOW",
@@ -1542,8 +1762,8 @@
   {
     "data": "2026-12-18",
     "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
+    "sport": "Basket",
+    "competizione": "Eurolega",
     "evento": "Barcellona - Virtus Bologna",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
@@ -1553,8 +1773,8 @@
   {
     "data": "2026-12-18",
     "ora": "20:45",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 18ª Giornata",
+    "sport": "NBA",
+    "competizione": "NBA",
     "evento": "Barcellona - Virtus Bologna",
     "paese": "Italia",
     "canale": "Sky Sport Uno",
@@ -1762,11 +1982,11 @@
   {
     "data": "2026-12-18",
     "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Wba - Sheffield Utd",
+    "sport": "Basket",
+    "competizione": "Basket • Finale",
+    "evento": "Sp (ž): Finale",
     "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
+    "canale": "Arena Sport 6 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay"
   },
@@ -1790,17 +2010,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Calcio CHAMPIONSHIP",
-    "evento": "WBA - Sheffield United",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1x2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay"
   },
   {
@@ -1829,11 +2038,44 @@
     "data": "2026-12-18",
     "ora": "22:30",
     "sport": "Boxe",
-    "competizione": "Boxe",
+    "competizione": "Mondiale WBC • Pesi Mosca",
     "evento": "Mancosu - Bohórquez",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "NBB Brasile",
+    "evento": "NOVO Basket BRASIL Brasília - Pinheiros",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "00:15",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Brasília - Pinheiros",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "00:15",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Brasília - Pinheiros",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free"
   },
   {
@@ -1876,6 +2118,17 @@
     "competizione": "NCAA Football • Week 1",
     "evento": "BYU Cougars - Indiana Hoosiers",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "02:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "BYU Cougars - Indiana Hoosiers",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -1893,13 +2146,46 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "03:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "05:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Montenegro - Spagna",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "06:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "09:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
     "tipo": "pay"
   },
   {
@@ -1955,6 +2241,17 @@
     "paese": "Albania",
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Brentford - Newcastle",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 1 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -2087,6 +2384,17 @@
     "paese": "Albania",
     "canale": "SuperSport 2",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Siviglia - Racing Santander",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -2285,6 +2593,17 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Sassuolo - Parma",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -2648,6 +2967,39 @@
     "paese": "Albania",
     "canale": "SuperSport 5",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester City - Hull City",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 1 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Leeds United - Fulham",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 1 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Bournemouth - Coventry City",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 6 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -3074,6 +3426,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Valencia - Espanyol",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Valencia - Espanyol",
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
@@ -3261,6 +3624,17 @@
     "sport": "Calcio",
     "competizione": "Eredivisie",
     "evento": "Excelsior - AZ Alkmaar",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 4 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Excelsior - AZ Alkmaar",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -3302,8 +3676,19 @@
   {
     "data": "2026-12-19",
     "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco",
+    "evento": "Galatasaray - Alanyaspor",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 5 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "17:00",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Slovan Bratislava - Budućnost",
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
@@ -3393,6 +3778,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Milan - Como (joins match in progress)",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Milan - Como (joins match in progress)",
     "paese": "Brasile YouTube",
     "canale": "CazéTV (YouTube)",
     "link": "https://www.youtube.com/@CazeTV",
@@ -3445,8 +3841,8 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Široki - Igokea",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
@@ -3643,7 +4039,7 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "competizione": "Basket ABA LIGA",
     "evento": "Široki - Igokea",
     "paese": "Serbia",
@@ -3682,6 +4078,17 @@
     "paese": "Turchia",
     "canale": "S Sport 2",
     "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Tennessee Volunteers - Iowa Hawkeyes",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -3737,6 +4144,28 @@
     "paese": "Albania",
     "canale": "Tring Sport 3",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Liverpool - Tottenham",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 1 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Osasuna - Villarreal",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -4193,8 +4622,8 @@
   {
     "data": "2026-12-19",
     "ora": "19:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Krka - Cedevita",
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
@@ -4265,6 +4694,17 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Roma - Juventus",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -4452,6 +4892,17 @@
     "paese": "Albania",
     "canale": "SuperSport 2",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Barcellona - Real Sociedad",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -4698,6 +5149,17 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "22:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Auburn - Wisconsin",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "23:00",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
@@ -4710,7 +5172,7 @@
   {
     "data": "2026-12-19",
     "ora": "23:58",
-    "sport": "Basket & NBA",
+    "sport": "NBA",
     "competizione": "NBA",
     "evento": "Charlotte Hornets - Portland Trail Blazers",
     "paese": "Portogallo",
@@ -4739,6 +5201,17 @@
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "River Plate - Belgrano",
+    "paese": "Grecia",
+    "canale": "Action 24",
+    "link": "https://www.action24.gr/live-tv/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-20",
@@ -4793,6 +5266,17 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:30",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Arizona - Arkansas",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -4853,7 +5337,7 @@
   {
     "data": "2026-12-20",
     "ora": "02:58",
-    "sport": "Basket & NBA",
+    "sport": "NBA",
     "competizione": "NBA",
     "evento": "Denver Nuggets - LA Lakers",
     "paese": "Portogallo",
@@ -4874,10 +5358,43 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "05:00",
+    "sport": "Basket",
+    "competizione": "Mondiali",
+    "evento": "Kvalifikacije Za Sp: Bih Litva",
+    "paese": "Croazia",
+    "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "06:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "09:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
     "ora": "10:30",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
-    "evento": "WRC Rally",
+    "evento": "WRC Rally - Tappa 2",
     "paese": "Portogallo",
     "canale": "DAZN 5 PT",
     "link": "https://www.dazn.com/pt-PT/home",
@@ -4903,6 +5420,17 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Fiorentina - Bologna",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -5197,6 +5725,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Rayo Vallecano - Málaga",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Rayo Vallecano - Málaga",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -5376,6 +5915,28 @@
     "paese": "Albania",
     "canale": "SuperSport 6",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Feyenoord - FC Twente",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Feyenoord - FC Twente",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 4 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -5574,6 +6135,28 @@
     "paese": "Albania",
     "canale": "Tring Sport 1",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Torino - Cagliari",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Nottingham Forest - Everton",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 2 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -6187,6 +6770,17 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Celta Vigo - Atlético Madrid",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:15",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Celta Vigo - Atlético Madrid",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -6363,6 +6957,17 @@
     "sport": "Calcio",
     "competizione": "Eredivisie",
     "evento": "Go Ahead Eagles - Ajax",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 4 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:45",
+    "sport": "Calcio",
+    "competizione": "Eredivisie",
+    "evento": "Go Ahead Eagles - Ajax",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -6415,8 +7020,8 @@
   {
     "data": "2026-12-20",
     "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Zadar - Cluj Napoca",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
@@ -6476,6 +7081,17 @@
     "paese": "Albania",
     "canale": "Tring Sport 4",
     "link": "https://tring.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Arsenal - Manchester Utd",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 1 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -6748,6 +7364,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Genoa - Udinese",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Genoa - Udinese",
     "paese": "Croazia",
     "canale": "Arena Sport 4 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -6756,8 +7383,8 @@
   {
     "data": "2026-12-20",
     "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Basket & NBA",
+    "sport": "Basket",
+    "competizione": "Basket",
     "evento": "Vienna - Dubai",
     "paese": "Croazia",
     "canale": "Arena Sport 6 HR",
@@ -6883,6 +7510,39 @@
     "paese": "Albania",
     "canale": "SuperSport 2",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Alavés - Elche",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Getafe - Levante",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 3 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Getafe - Levante",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 4 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -7408,6 +8068,17 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Napoli",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 2 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Serie A",
+    "evento": "Atalanta - Napoli",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -7543,6 +8214,17 @@
     "paese": "Albania",
     "canale": "SuperSport 2",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Deportivo La Coruña - Real Madrid",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -7713,6 +8395,17 @@
   {
     "data": "2026-12-20",
     "ora": "21:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Virginia - UConn",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo La Coruña - Real Madrid",
@@ -7757,7 +8450,7 @@
   {
     "data": "2026-12-20",
     "ora": "22:00",
-    "sport": "Basket & NBA",
+    "sport": "NBA",
     "competizione": "NBA",
     "evento": "Memphis Grizzlies - Phoenix Suns",
     "paese": "Portogallo",
@@ -7797,6 +8490,17 @@
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "06:00",
+    "sport": "Equitazione",
+    "competizione": "FEI Salto Ostacoli",
+    "evento": "Salto Ostacoli",
+    "paese": "Austria",
+    "canale": "ORF SPORT +",
+    "link": "https://on.orf.at/live",
+    "tipo": "free"
   },
   {
     "data": "2026-12-21",
@@ -7851,6 +8555,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "17:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Middle Tennessee Blue Raiders - App State Mountaineers",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -7992,6 +8707,17 @@
     "competizione": "NCAA Football • Week 1",
     "evento": "Texas State Bobcats - Western Michigan Broncos",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "20:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Texas State Bobcats - Western Michigan Broncos",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -8016,6 +8742,17 @@
     "paese": "Albania",
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Athletic Bilbao - Betis Siviglia",
+    "paese": "Bosnia",
+    "canale": "Arena Premium 3 BA",
+    "link": "https://www.tvarenasport.ba/",
     "tipo": "pay"
   },
   {
@@ -8350,6 +9087,28 @@
   },
   {
     "data": "2026-12-22",
+    "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "NBB Brasile",
+    "evento": "NOVO Basket BRASIL Brasília - SESI Bauru",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 15",
+    "evento": "Kansas City Chiefs - New England Patriots",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-22",
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
@@ -8465,6 +9224,17 @@
     "competizione": "NCAA Football • Week 1",
     "evento": "Miami (OH) RedHawks - Delaware Blue Hens",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Miami (OH) RedHawks - Delaware Blue Hens",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -8526,10 +9296,10 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Virtus Bologna - Real Madrid",
+    "ora": "20:20",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "EUROLIGA DE Basket Virtus Bologna - Real Madrid",
     "paese": "Brasile",
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
@@ -8740,6 +9510,17 @@
     "competizione": "NCAA Football • Week 1",
     "evento": "Georgia Southern Eagles - Toledo Rockets",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "23:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Georgia Southern Eagles - Toledo Rockets",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -8775,6 +9556,17 @@
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "02:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Washington Huskies - Arizona State Sun Devils",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
     "tipo": "pay"
   },
   {
@@ -8949,6 +9741,17 @@
     "competizione": "NCAA Football • Week 1",
     "evento": "Jacksonville State Gamecocks - Louisiana Ragin' Cajuns",
     "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Week 1",
+    "evento": "Jacksonville State Gamecocks - Louisiana Ragin' Cajuns",
+    "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
@@ -8996,6 +9799,17 @@
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "23:45",
+    "sport": "Basket",
+    "competizione": "NBB Brasile",
+    "evento": "NOVO Basket BRASIL Flamengo - Pinheiros",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free"
   },
   {
     "data": "2026-12-24",
@@ -9209,7 +10023,7 @@
   {
     "data": "2026-12-25",
     "ora": "18:00",
-    "sport": "Basket & NBA",
+    "sport": "NBA",
     "competizione": "NBA",
     "evento": "San Antonio Spurs - New York Knicks",
     "paese": "USA",

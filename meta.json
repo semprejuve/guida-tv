@@ -1,9 +1,9 @@
 {
-  "ultimo_aggiornamento": "18/12/2026 alle 19:12",
-  "totale_eventi": 839,
+  "ultimo_aggiornamento": "18/12/2026 alle 19:47",
+  "totale_eventi": 913,
   "salute_fonti": {
-    "calendari_base": 584,
-    "oa_sport": 15,
+    "calendari_base": 583,
+    "oa_sport": 22,
     "fisi": 0,
     "sportitalia": 0,
     "datasport": 50,
@@ -12,19 +12,19 @@
     "eurovision": 0,
     "raiplay_html": 1,
     "questaseratv": 12,
-    "epg": 456,
-    "fotmob_livesoccer": 673,
-    "youtube": 26,
+    "epg": 457,
+    "fotmob_livesoccer": 702,
+    "youtube": 32,
     "icc_tv": 6,
     "sport_invernali_finali": 0,
     "scarti_top": {
-      "seconda_divisione": 139,
-      "match_sport_no_pair": 119,
-      "match_sconosciuto_non_risolto": 68,
-      "replica_storico_14gg": 57,
-      "replica_fuori_finestra_fixture": 50,
-      "comp_senza_match_ora": 25
+      "seconda_divisione": 149,
+      "match_sport_no_pair": 111,
+      "match_sconosciuto_non_risolto": 66,
+      "replica_fuori_finestra_fixture": 49,
+      "replica_storico_14gg": 45,
+      "comp_senza_match_ora": 24
     },
-    "durata_sec": 528.6
+    "durata_sec": 558.3
   }
 }
