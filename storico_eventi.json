@@ -35791,53 +35791,43 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "04:30",
-    "sport": "Cricket",
+    "ora": "16:30",
+    "sport": "Tennis",
     "pair": [
-      "bhutan",
-      "maldives"
+      "alexandrova",
+      "shuai"
     ],
-    "comp": "Bhutan Tri-Nation T20I Series"
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-19",
-    "ora": "08:30",
-    "sport": "Cricket",
+    "ora": "18:30",
+    "sport": "Tennis",
     "pair": [
-      "bahrain",
-      "tba"
+      "greetminnen",
+      "joannagarland"
     ],
-    "comp": "Bhutan Tri-Nation T20I Series"
+    "comp": "Open BLS de Limoges"
   },
   {
     "data": "2026-12-18",
-    "ora": "13:55",
-    "sport": "Motorsport",
-    "pair": [
-      "ps14",
-      "wrcrally"
-    ],
-    "comp": "WRC Rally"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "14:35",
+    "ora": "00:00",
     "sport": "Basket",
     "pair": [
-      "bostonseltiks",
-      "ouasingtonouizards"
+      "botafogo",
+      "corinthians"
     ],
-    "comp": "NBA"
+    "comp": "Basket"
   },
   {
     "data": "2026-12-18",
-    "ora": "15:00",
-    "sport": "Motorsport",
+    "ora": "07:52",
+    "sport": "Basket",
     "pair": [
-      "ps15",
-      "wrcrally"
+      "realmadrid",
+      "valencia"
     ],
-    "comp": "WRC Rally"
+    "comp": "Eurolega"
   },
   {
     "data": "2026-12-18",
@@ -35848,16 +35838,6 @@
       "hungary"
     ],
     "comp": "Division 1 World Cup Femminile"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "16:00",
-    "sport": "Motorsport",
-    "pair": [
-      "powerstageps16",
-      "wrcrally"
-    ],
-    "comp": "WRC Rally"
   },
   {
     "data": "2026-12-18",
@@ -35878,6 +35858,16 @@
       "olimpiamilano"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "anadoluefes",
+      "olimpiamilano"
+    ],
+    "comp": "Eurolega"
   },
   {
     "data": "2026-12-18",
@@ -35921,6 +35911,16 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "00:15",
+    "sport": "Basket",
+    "pair": [
+      "brasilia",
+      "pinheiros"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-19",
     "ora": "05:00",
     "sport": "Basket",
     "pair": [
@@ -35928,6 +35928,396 @@
       "spain"
     ],
     "comp": "Basket"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "17:00",
+    "sport": "Basket",
+    "pair": [
+      "buducnost",
+      "slovanbratislava"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "cedevita",
+      "krka"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "10:30",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa2",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:00",
+    "sport": "Basket",
+    "pair": [
+      "clujnapoca",
+      "zadar"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "dubaibasketball",
+      "vienna"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:00",
+    "sport": "Cricket",
+    "pair": [
+      "ahmedabadlions",
+      "srinagarkeveer"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "falconrisershyderabad",
+      "majhimumbai"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "05:00",
+    "sport": "Cricket",
+    "pair": [
+      "englanda",
+      "indiaa"
+    ],
+    "comp": "England A Women tour of India 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "ajkjaguars",
+      "islamabadleopards"
+    ],
+    "comp": "National T20 Cup Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "deramuradjamaliibexes",
+      "fatacheetas"
+    ],
+    "comp": "National T20 Cup Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "larkanabulls",
+      "peshawarpanthers"
+    ],
+    "comp": "National T20 Cup Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "peshawarmarkhors",
+      "quettabears"
+    ],
+    "comp": "National T20 Cup Silver League 2026/27"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "bengal",
+      "odisha"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "assam",
+      "karnataka"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "puducherry",
+      "uttarpradesh"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "keralam",
+      "tripura"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "andhra",
+      "bihar"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "chandigarh",
+      "goa"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "delhi",
+      "rajasthan"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "gujarat",
+      "hyderabad"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "chhattisgarh",
+      "himachalpradesh"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "haryana",
+      "jammukashmir"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "arunachalpradesh",
+      "meghalaya"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "manipur",
+      "mizoram"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "jharkhand",
+      "mumbai"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "nagaland",
+      "sikkim"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "maharashtra",
+      "punjab"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "baroda",
+      "railways"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "saurashtra",
+      "services"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "madhyapradesh",
+      "tamilnadu"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "uttarakhand",
+      "vidarbha"
+    ],
+    "comp": "Vijay Hazare Trophy"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "04:30",
+    "sport": "Cricket",
+    "pair": [
+      "bhutan",
+      "maldives"
+    ],
+    "comp": "Bhutan Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "08:30",
+    "sport": "Cricket",
+    "pair": [
+      "bahrain",
+      "tba"
+    ],
+    "comp": "Bhutan Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "09:30",
+    "sport": "Cricket",
+    "pair": [
+      "india",
+      "srilanka"
+    ],
+    "comp": "Sri Lanka tour of India 2026/27"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:55",
+    "sport": "Motorsport",
+    "pair": [
+      "ps14",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "14:35",
+    "sport": "Basket",
+    "pair": [
+      "bostonseltiks",
+      "ouasingtonouizards"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "15:00",
+    "sport": "Motorsport",
+    "pair": [
+      "ps15",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "16:00",
+    "sport": "Motorsport",
+    "pair": [
+      "powerstageps16",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "bayern",
+      "panathinaikos"
+    ],
+    "comp": "Eurolega"
   },
   {
     "data": "2026-12-19",
@@ -35990,26 +36380,6 @@
     "comp": "WRC Rally"
   },
   {
-    "data": "2026-12-19",
-    "ora": "17:00",
-    "sport": "Basket",
-    "pair": [
-      "buducnost",
-      "slovanbratislava"
-    ],
-    "comp": "Basket"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:00",
-    "sport": "Basket",
-    "pair": [
-      "cedevita",
-      "krka"
-    ],
-    "comp": "Basket"
-  },
-  {
     "data": "2026-12-20",
     "ora": "00:00",
     "sport": "Basket",
@@ -36018,46 +36388,6 @@
       "sarlotchornets"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
-    "sport": "Basket",
-    "pair": [
-      "charlottehornets",
-      "portlandtrailblazers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "10:30",
-    "sport": "Motorsport",
-    "pair": [
-      "tappa2",
-      "wrcrally"
-    ],
-    "comp": "WRC Rally"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Basket",
-    "pair": [
-      "clujnapoca",
-      "zadar"
-    ],
-    "comp": "Basket"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
-    "sport": "Basket",
-    "pair": [
-      "dubaibasketball",
-      "vienna"
-    ],
-    "comp": "Basket"
   },
   {
     "data": "2026-12-20",
@@ -36091,26 +36421,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "07:00",
-    "sport": "Basket",
-    "pair": [
-      "brooklynnets",
-      "washingtonwizards"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "10:15",
-    "sport": "Calcio",
-    "pair": [
-      "giappone",
-      "netherlands"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-21",
     "ora": "15:30",
     "sport": "Basket",
     "pair": [
@@ -36132,7 +36442,7 @@
   {
     "data": "2026-12-22",
     "ora": "18:00",
-    "sport": "Basket",
+    "sport": "Basket & NBA",
     "pair": [
       "besiktas",
       "fenerbahce"
@@ -36140,23 +36450,33 @@
     "comp": "Eurolega"
   },
   {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket & NBA",
+    "pair": [
+      "realmadrid",
+      "virtusbologna"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "17:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "dubaibasketball",
+      "panathinaikos"
+    ],
+    "comp": "Eurolega"
+  },
+  {
     "data": "2026-12-23",
     "ora": "20:30",
-    "sport": "Basket",
+    "sport": "Basket & NBA",
     "pair": [
       "olimpiamilano",
       "paris"
     ],
     "comp": "Eurolega"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Tennis",
-    "pair": [
-      "greetminnen",
-      "joannagarland"
-    ],
-    "comp": "Open BLS de Limoges"
   }
 ]

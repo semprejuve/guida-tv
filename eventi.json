@@ -2,6 +2,30 @@
   {
     "data": "2026-12-18",
     "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Botafogo - Corinthians",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free",
+    "descrizione": "Incontro di pallacanestro (Basket)."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Botafogo - Corinthians",
+    "paese": "Brasile YouTube",
+    "canale": "Xsports (YouTube)",
+    "link": "https://www.youtube.com/@xsports.brasil",
+    "tipo": "free",
+    "descrizione": "Incontro di pallacanestro (Basket)."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "00:00",
     "sport": "NBA",
     "competizione": "Basket & NBA",
     "evento": "Zadar - Vienna",
@@ -181,27 +205,39 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "04:15",
-    "sport": "Cricket",
-    "competizione": "ICC Cricket World Cup Qualifier Play-off • Playoff",
-    "evento": "Uganda - Emirati Arabi Uniti",
-    "paese": "Europa",
-    "canale": "ICC.tv",
-    "link": "https://www.icc-cricket.com/icc-tv",
+    "ora": "03:00",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "UEFA Eurolega",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (ICC Cricket World Cup Qualifier Play-off • Playoff)."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-18",
     "ora": "04:15",
     "sport": "Cricket",
-    "competizione": "ICC Cricket World Cup Qualifier Play-off • Playoff",
+    "competizione": "Qualificazioni Mondiali • Playoff",
+    "evento": "Uganda - Emirati Arabi Uniti",
+    "paese": "Europa",
+    "canale": "ICC.tv",
+    "link": "https://www.icc-cricket.com/icc-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (Qualificazioni Mondiali • Playoff)."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "competizione": "Qualificazioni Mondiali • Playoff",
     "evento": "Nepal - Namibia",
     "paese": "Europa",
     "canale": "ICC.tv",
     "link": "https://www.icc-cricket.com/icc-tv",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (ICC Cricket World Cup Qualifier Play-off • Playoff)."
+    "descrizione": "Evento ufficiale di Cricket (Qualificazioni Mondiali • Playoff)."
   },
   {
     "data": "2026-12-18",
@@ -277,6 +313,30 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "07:30",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "07:52",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Real Madrid - Valencia",
+    "paese": "Portogallo",
+    "canale": "Sport TV 2",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-18",
     "ora": "08:00",
     "sport": "Basket",
     "competizione": "Liga Endesa",
@@ -298,6 +358,18 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Atletica (Europei di Cross 2026 • Belgrado (Serbia))."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "10:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport 2",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
   },
   {
     "data": "2026-12-18",
@@ -445,6 +517,18 @@
   },
   {
     "data": "2026-12-18",
+    "ora": "15:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "NBA",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-18",
     "ora": "15:30",
     "sport": "Pallanuoto",
     "competizione": "Division 1 World Cup Femminile",
@@ -484,7 +568,7 @@
     "ora": "16:00",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
-    "evento": "WRC Rally - Power Stage • PS 16",
+    "evento": "WRC Rally - Tappa",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
     "link": "https://www.magentatv.gr/",
@@ -496,7 +580,7 @@
     "ora": "16:00",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
-    "evento": "WRC Rally - Tappa",
+    "evento": "WRC Rally - Power Stage • PS 16",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
     "link": "https://www.magentatv.gr/",
@@ -646,18 +730,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Match del Campionato Europeo EHF di Pallamano tra nazionali. Fase: Semifinale."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "17:45",
-    "sport": "Pallamano",
-    "competizione": "Pallamano Femminile • Semifinale",
-    "evento": "Ungheria - Germania",
-    "paese": "Ungheria",
-    "canale": "M4 Sport",
-    "link": "https://mediaklikk.hu/m4-sport/",
-    "tipo": "free",
-    "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano Femminile • Semifinale)."
   },
   {
     "data": "2026-12-18",
@@ -974,6 +1046,18 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -1022,6 +1106,18 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -1054,6 +1150,18 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Efes Istanbul - Milano",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-18",
@@ -1142,6 +1250,18 @@
   {
     "data": "2026-12-18",
     "ora": "18:30",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Anadolu Efes - Milano",
+    "paese": "Serbia",
+    "canale": "Arena Premium 5 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Frosinone - Lazio",
@@ -1198,18 +1318,6 @@
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
     "tipo": "free",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "18:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Chicago Blackhawks - Ottawa Senators",
-    "paese": "Germania",
-    "canale": "Nitro",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-18",
@@ -1298,6 +1406,18 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
+    "sport": "Snooker & Darts",
+    "competizione": "Mondiali PDC Darts",
+    "evento": "Mondiali PDC • Sessione Serale",
+    "paese": "Serbia",
+    "canale": "Arena Adrenalin RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:00",
     "sport": "Basket",
     "competizione": "Eurolega • 18ª Giornata",
     "evento": "Bayern Monaco - Panathinaikos",
@@ -1322,14 +1442,14 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
-    "sport": "Basket",
-    "competizione": "Eurolega • 18ª Giornata",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
     "evento": "Bayern Monaco - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 18ª Giornata."
+    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
   },
   {
     "data": "2026-12-18",
@@ -1424,18 +1544,6 @@
     "paese": "DAZN Free Canada",
     "canale": "DAZN Free (CA)",
     "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato tedesco di calcio."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga",
-    "evento": "Bayern Monaco - Werder Brema",
-    "paese": "DAZN Free Portogallo",
-    "canale": "DAZN Free (PT)",
-    "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "free",
     "descrizione": "Massima serie del campionato tedesco di calcio."
   },
@@ -1582,6 +1690,18 @@
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Pallamano Femminile",
+    "evento": "Norvegia - Francia",
+    "paese": "Portogallo",
+    "canale": "RTP Play",
+    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
+    "tipo": "free",
+    "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano Femminile)."
   },
   {
     "data": "2026-12-18",
@@ -2033,30 +2153,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Lecce - Inter",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lecce - Inter",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Lecce - Inter",
     "paese": "Spagna",
     "canale": "M+ Vamos",
     "link": "https://www.movistarplus.es/",
@@ -2221,6 +2317,18 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "01:00",
+    "sport": "Basket",
+    "competizione": "Basket Champions League",
+    "evento": "Salon Vilpas - AEK",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
+  },
+  {
+    "data": "2026-12-19",
     "ora": "02:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Week 1",
@@ -2290,6 +2398,66 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Incontro di pallacanestro (Basket)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "competizione": "National T20 Cup Silver League 2026/27",
+    "evento": "Dera Murad Jamali Ibexes - FATA Cheetas",
+    "paese": "Europa",
+    "canale": "ICC.tv",
+    "link": "https://www.icc-cricket.com/icc-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (National T20 Cup Silver League 2026/27)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "competizione": "National T20 Cup Silver League 2026/27",
+    "evento": "Larkana Bulls - Peshawar Panthers",
+    "paese": "Europa",
+    "canale": "ICC.tv",
+    "link": "https://www.icc-cricket.com/icc-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (National T20 Cup Silver League 2026/27)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "competizione": "National T20 Cup Silver League 2026/27",
+    "evento": "AJK Jaguars - Islamabad Leopards",
+    "paese": "Europa",
+    "canale": "ICC.tv",
+    "link": "https://www.icc-cricket.com/icc-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (National T20 Cup Silver League 2026/27)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "competizione": "National T20 Cup Silver League 2026/27",
+    "evento": "Peshawar Markhors - Quetta Bears",
+    "paese": "Europa",
+    "canale": "ICC.tv",
+    "link": "https://www.icc-cricket.com/icc-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (National T20 Cup Silver League 2026/27)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "08:50",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa 2",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-19",
@@ -2402,6 +2570,18 @@
   {
     "data": "2026-12-19",
     "ora": "13:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - PS 14",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "13:30",
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Brentford - Newcastle",
@@ -2470,18 +2650,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brentford - Newcastle",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
   },
   {
     "data": "2026-12-19",
@@ -2621,66 +2789,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Racing Santander",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Racing Santander",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Racing Santander",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Racing Santander",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Racing Santander",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Siviglia - Racing Santander",
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
@@ -2710,6 +2818,18 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:35",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - PS 15",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-19",
@@ -2786,6 +2906,18 @@
   {
     "data": "2026-12-19",
     "ora": "15:00",
+    "sport": "Basket",
+    "competizione": "NBA",
+    "evento": "Filadelfeia 76ers - dalas Maveriks",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (NBA)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Sassuolo - Parma",
@@ -2829,54 +2961,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Parma",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Parma",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Parma",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Parma",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
@@ -3073,39 +3157,15 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayer Leverkusen - Eintracht Francoforte",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
+    "ora": "15:35",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - PS 16",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "SV 07 Elversberg - Amburgo",
-    "paese": "Serbia",
-    "canale": "Arena Sport 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Magonza - 1. FC Colonia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-19",
@@ -3495,54 +3555,6 @@
     "data": "2026-12-19",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Manchester City - Hull City",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Leeds United - Fulham",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Bournemouth - Coventry City",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Blackburn Rovers",
-    "paese": "Serbia",
-    "canale": "Arena Sport 8 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
     "competizione": "Calcio CHAMPIONSHIP",
     "evento": "Southampton - Blackburn",
     "paese": "Serbia",
@@ -3749,66 +3761,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Valencia - Espanyol",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
     "paese": "Spagna",
     "canale": "M+ LaLiga",
     "link": "https://www.movistarplus.es/",
@@ -3901,6 +3853,18 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "16:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Power Stage • PS 17",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
+  },
+  {
+    "data": "2026-12-19",
     "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
@@ -3981,18 +3945,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Incontro di Campionato Turco in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Galatasaray - Alanyaspor",
-    "paese": "Serbia",
-    "canale": "Arena Sport 7 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Incontro di Campionato Turco in diretta."
   },
   {
@@ -4118,6 +4070,18 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Milan - Como (joins match in progress)",
+    "paese": "DAZN Free Italia",
+    "canale": "DAZN App Gratis (IT)",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
     "sport": "Curling",
     "competizione": "Grand Slam of Curling • Quarti di finale",
     "evento": "ON - Women's Quarter",
@@ -4174,6 +4138,18 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Coupe de France, coppa nazionale francese."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Anorthosi - Apollon Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-19",
@@ -4245,54 +4221,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Como (joins match in progress)",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Como (joins match in progress)",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Como (joins match in progress)",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Milan - Como (joins match in progress)",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
@@ -4757,78 +4685,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Liverpool - Tottenham",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Lipsia - Borussia Dortmund",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Liverpool - Tottenham",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -5129,42 +4985,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Roma - Juventus",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Roma - Juventus",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Roma - Juventus",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Roma - Juventus",
     "paese": "Svezia",
     "canale": "TV4 SE",
     "link": "https://www.tv4play.se/",
@@ -5369,18 +5189,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
     "paese": "Spagna",
     "canale": "M+ LaLiga",
     "link": "https://www.movistarplus.es/",
@@ -5570,6 +5378,18 @@
   {
     "data": "2026-12-20",
     "ora": "00:00",
+    "sport": "Basket",
+    "competizione": "NBA",
+    "evento": "Sarlot Chornets - Portlad Treil bleizers",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (NBA)."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "River Plate - Belgrano",
@@ -5590,18 +5410,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Judo & Lotta (Judo). Fase: 2ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "River Plate - Belgrano",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -5725,6 +5533,18 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "05:00",
+    "sport": "Basket",
+    "competizione": "Basket Champions League",
+    "evento": "Vonni - badalona",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
+  },
+  {
+    "data": "2026-12-20",
     "ora": "10:30",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
@@ -5810,6 +5630,18 @@
   {
     "data": "2026-12-20",
     "ora": "12:30",
+    "sport": "Basket",
+    "competizione": "Liga Endesa",
+    "evento": "Valencia - Tenerifi",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Liga Endesa (ACB), massima serie spagnola di pallacanestro."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Fiorentina - Bologna",
@@ -5853,42 +5685,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiorentina - Bologna",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiorentina - Bologna",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiorentina - Bologna",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
@@ -5980,6 +5776,18 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Scottish Premiership",
+    "evento": "Aberdin - Seltik",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Massima divisione del campionato scozzese."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
     "evento": "Aberdeen - Celtic",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
@@ -6025,18 +5833,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Aberdeen - Celtic",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "13:30",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
@@ -6058,6 +5854,18 @@
     "link": "https://www.dazn.com/fr-FR/home",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:30",
+    "sport": "Basket",
+    "competizione": "Basket League GBL (Grecia)",
+    "evento": "Fenerbachtse - Türk Telekom",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (Basket League GBL (Grecia))."
   },
   {
     "data": "2026-12-20",
@@ -6197,54 +6005,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Rayo Vallecano - Málaga",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Málaga",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Málaga",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Málaga",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Rayo Vallecano - Málaga",
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
@@ -6356,18 +6116,6 @@
     "paese": "Portogallo",
     "canale": "DAZN 4 PT",
     "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato olandese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:30",
-    "sport": "Calcio",
-    "competizione": "Eredivisie",
-    "evento": "Feyenoord - FC Twente",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1x2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato olandese di calcio."
   },
@@ -6941,66 +6689,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Brighton - Ipswich Town",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Nottingham Forest - Everton",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Sunderland - Crystal Palace",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Venezia - Monza",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Torino - Cagliari",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Brighton - Ipswich Town",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -7106,6 +6794,18 @@
   {
     "data": "2026-12-20",
     "ora": "15:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Tappa Finale / Power Stage",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC). Fase: Finale."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Friburgo - Stoccarda",
@@ -7157,18 +6857,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Friburgo - Stoccarda",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Friburgo - Stoccarda",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -7198,6 +6886,30 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Pallavolo (LVF A1)."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Omonoia - Aris Lemesou",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Basket",
+    "competizione": "Basket League GBL (Grecia)",
+    "evento": "Anadolu Efes - bachtsesechir",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (Basket League GBL (Grecia))."
   },
   {
     "data": "2026-12-20",
@@ -7317,18 +7029,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Celta Vigo - Atlético Madrid",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
   {
@@ -7465,18 +7165,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "16:45",
-    "sport": "Calcio",
-    "competizione": "Eredivisie",
-    "evento": "Go Ahead Eagles - Ajax",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1x2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato olandese di calcio."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
@@ -7526,14 +7214,14 @@
   {
     "data": "2026-12-20",
     "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Beşiktaş - Rizespor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 5 RS",
-    "link": "https://www.tvarenasport.com/",
+    "sport": "Basket",
+    "competizione": "Liga Endesa",
+    "evento": "bilbao - Barcellona",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
     "tipo": "pay",
-    "descrizione": "Incontro di Campionato Turco in diretta."
+    "descrizione": "Liga Endesa (ACB), massima serie spagnola di pallacanestro."
   },
   {
     "data": "2026-12-20",
@@ -7793,30 +7481,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Manchester Utd",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "1. FC Union Berlino - TSG Hoffenheim",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Arsenal - Manchester Utd",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -7953,18 +7617,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Genoa - Udinese",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
@@ -8193,66 +7845,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Alavés - Elche",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Alavés - Elche",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Getafe - Levante",
-    "paese": "Serbia",
-    "canale": "Arena Premium 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Alavés - Elche",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Alavés - Elche",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
   {
@@ -8489,18 +8081,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Schalke 04 - Borussia M'gladbach",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Schalke 04 - Borussia M'gladbach",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -8597,23 +8177,23 @@
     "sport": "Calcio",
     "competizione": "Eredivisie",
     "evento": "PSV - PEC Zwolle",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato olandese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Eredivisie",
-    "evento": "PSV - PEC Zwolle",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato olandese di calcio."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "20:30",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - PS 16",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-20",
@@ -8733,18 +8313,6 @@
     "canale": "Match TV",
     "link": "https://matchtv.ru/on-air",
     "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Atalanta - Napoli",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
@@ -8957,18 +8525,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo La Coruña - Real Madrid",
-    "paese": "Serbia",
-    "canale": "Arena Premium 3 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Deportivo La Coruña - Real Madrid",
     "paese": "Spagna",
     "canale": "DAZN LaLiga",
     "link": "https://www.dazn.com/es-ES/home",
@@ -9013,6 +8569,18 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "21:25",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Power Stage • PS 17",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
+  },
+  {
+    "data": "2026-12-20",
     "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
@@ -9022,6 +8590,30 @@
     "link": "https://www.magentatv.gr/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sada Klara - Vitoria gimaraes",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 2",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:30",
+    "sport": "Basket",
+    "competizione": "NBA",
+    "evento": "Torodo Raptors - Chiouston Rokets",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (NBA)."
   },
   {
     "data": "2026-12-20",
@@ -9073,6 +8665,18 @@
   },
   {
     "data": "2026-12-21",
+    "ora": "00:45",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Reidzers - Charts",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Massima divisione del campionato scozzese."
+  },
+  {
+    "data": "2026-12-21",
     "ora": "01:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
@@ -9106,6 +8710,30 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "15:30",
+    "sport": "Basket",
+    "competizione": "NBA",
+    "evento": "Sarlot Chornets - Portlad Treil bleizers",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 4",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (NBA)."
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "16:05",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Prove Speciali",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-21",
@@ -9166,6 +8794,18 @@
     "link": "https://play.tv2.no/",
     "tipo": "free",
     "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "18:35",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally",
+    "evento": "WRC Rally - Power Stage • PS 17",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 5",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-21",
@@ -9401,6 +9041,18 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Athletic Bilbao - Betis Siviglia",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato spagnolo di calcio."
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Athletic Bilbao - Betis Siviglia",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
@@ -9531,54 +9183,6 @@
     "data": "2026-12-21",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Chelsea - Aston Villa",
     "paese": "Spagna",
@@ -9652,6 +9256,18 @@
     "ora": "21:45",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
+    "evento": "Famalikao - Porto",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 3",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
     "evento": "Famalicão - Porto",
     "paese": "Polonia",
     "canale": "Eleven Sports 1 PL",
@@ -9668,18 +9284,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Famalicão - Porto",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
   },
@@ -9757,18 +9361,6 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Adana 01 FK - Amed Sportif",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-22",
     "ora": "18:00",
     "sport": "Basket",
     "competizione": "Eurolega • 19ª Giornata",
@@ -9782,14 +9374,14 @@
   {
     "data": "2026-12-22",
     "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Besiktas - Fenerbahçe",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
   },
   {
     "data": "2026-12-22",
@@ -9926,14 +9518,14 @@
   {
     "data": "2026-12-22",
     "ora": "20:30",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
     "evento": "Virtus Bologna - Real Madrid",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
   },
   {
     "data": "2026-12-22",
@@ -10040,54 +9632,6 @@
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Sporting Lisbona - Estoril",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Sporting Lisbona - Estoril",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Sporting Lisbona - Estoril",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Sporting Lisbona - Estoril",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
   },
@@ -10226,14 +9770,14 @@
   {
     "data": "2026-12-23",
     "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Dubai Basket - Panathinaikos",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Dubai - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
   },
   {
     "data": "2026-12-23",
@@ -10292,54 +9836,6 @@
     "paese": "Germania",
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Galatasaray - Muş Spor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Galatasaray - Muş Spor",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Galatasaray - Muş Spor",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Galatasaray - Muş Spor",
-    "paese": "Serbia",
-    "canale": "Arena Sport 6 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
   },
@@ -10406,14 +9902,14 @@
   {
     "data": "2026-12-23",
     "ora": "20:30",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Armani Olimpia Milan - Paris Basket",
+    "sport": "Basket & NBA",
+    "competizione": "Eurolega",
+    "evento": "Olimpia Milano - Paris",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
   },
   {
     "data": "2026-12-23",
@@ -10549,18 +10045,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Trabzonspor - Sebat Gençlik Spor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -10592,18 +10076,6 @@
     "paese": "Germania",
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
   },
