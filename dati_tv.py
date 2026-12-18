@@ -162,7 +162,7 @@ NON_SPORT_CATS_REGEX = (
     r"feuilleton|t[ée]l[ée]film|dessin\s*anim[ée]?|com[ée]die|aventure|drame|jeunesse|enfants|animation|carton[ei]|bambini|ragazzi|kinder\w*|jeugd\w*|avontuur|factual|entertainment|"
     r"[a-zäöüß-]*schraubersoap|[a-zäöüß-]*soap|[a-zäöüß-]*dokureihe|doc\.?\s*sport|sport\s+doc|"
     r"s[ée]ries?|serial|(?<!s[eé]rie\s)\bserie(?!\s*[abc123])|"
-    r"comedy|commedia|show|reality|intrattenimento|divertissement|unterhaltung|divertisment|fiction|teatro|musica|premios|programa|"
+    r"comedy|commedia|show(?!\s+jumping)|reality|intrattenimento|divertissement|unterhaltung|divertisment|fiction|teatro|musica|premios|programa|"
     r"document[aá]ri\w*|documentar\w*|doku[a-zäöüß-]*|talk\s*show|rubrica|reportage[a-zäöüß]*|notiziario|[a-zäöüß]*magazin[es]?|magazyn\w*|"
     r"music\s*&\s*radio|σειρ[άα]|ντοκιμαντ[έε]ρ|φιλμ|х/ф|т/с|м/ф|д/ф|д/с)\b"
 )
@@ -234,7 +234,7 @@ SECONDA_DIVISIONE_REGEX = (
     r"ligue\s*2|ligue\s*3|ligue\s*b|(?:efl|sky\s*bet)\s*championship|league\s*one|league\s*two|challenge\s*league|challenger\s*pro\s*league|1b\s*pro\s*league|"
     r"eerste\s*divisie|keuken\s*kampioen|liga\s*portugal\s*2|segunda\s*liga|liga\s+2|liga\s+a\s+2-a|tff\s*[123]\.?\s*lig|trendyol\s*1\.?\s*lig|nesine\s*[23]\.?\s*lig|turska\s*2\.?\s*liga|nb\s*ii|фнл|первая\s+лига|"
     r"betclic\s*1\s*liga|1\.?\s*liga\s+polska|fortuna\s*1\s*liga|superliga\s*b|superliga\s*2|liga\s+u|proa|prob|lnb\s*pro\s*b|2\.\s*basketball|"
-    r"leb\s*oro|primera\s*feb|segunda\s*feb|g[\s-]*league|\bdel2?\b|swiss\s*league|sv\.?\s*league|daido\s*life|s[ée]rie\s*[cd]|serie\s*[cd]|(?:brasileir[ãa]o|campeonato\s+brasileiro|ecuatoriano|liga\s+pro)\s*s[ée]rie\s*b|série\s*b|"
+    r"leb\s*oro|primera\s*feb|segunda\s*feb|g[\s-]*league|\bdel2\b|swiss\s*league|sv\.?\s*league|daido\s*life|s[ée]rie\s*[cd]|serie\s*[cd]|(?:brasileir[ãa]o|campeonato\s+brasileiro|ecuatoriano|liga\s+pro)\s*s[ée]rie\s*b|série\s*b|"
     r"seconda\s*divisione|second\s*division|2a\s*divisione|2nd\s*division|divisi[óo]n\s*de\s*plata|brasileir[ãa]o\s*(?:s[ée]rie\s*)?b|paulist[ãa]o\s*a2|paulista\s*a2|futebol\s+de\s+base)\b"
 )
 
@@ -927,7 +927,7 @@ def traduci_evento_it(ev_str, is_cricket=False):
     s = re.sub(r"^(?:Europei(?:\s+(?:femminili|maschili|Uomini|Donne))?|Mondiali(?:\s+(?:femminili|maschili|per\s+Club))?|Qualificazioni\s+Mondiali|ICC\s+(?:Cricket|T20\s+World\s+Cup)|Champions\s+League(?:\s+(?:Maschile|Femminile))?|Europa\s+League|Conference\s+League|Liga\s+Endesa|Serie\s+A)\s*[,:-]\s*(?=.+\s+[-–—]\s+.+)", "", s, flags=re.I).strip()
     s = re.sub(r"^(?:\d{0,2}[hH]\d{2}|H\d{2})\s+|,\s*flutlicht.*$|\s*\(\s*Gruppo\s+[A-Z0-9]+\s*\)\s*$", "", s, flags=re.I).strip()
     m = re.match(r"^(NFL:\s*)?(.+?)\s+[-–—]\s+(.+)$", s)
-    if m and not re.search(r"\b(?:test|gara|qualifiche|prove|sprint|slalom|discesa|super-?g|gigante|sessione|biathlon|slittino|bob|skeleton|combinata|salto|freestyle|snowboard|pattinaggio|short\s*track|speed\s+skating|fioretto|spada|sciabola|ciclocross|cross[\s-]*country|open\s+bls|beach\s+pro\s+tour|dressage|equitazione|wrc|rally)\b", s, re.I):
+    if m and not re.search(r"\b(?:test|gara|qualifiche|prove|sprint|slalom|discesa|super-?g|gigante|sessione|biathlon|slittino|bob|monobob|skeleton|combinata|salto|freestyle|snowboard|pattinaggio|short\s*track|speed\s+skating|scherma|fioretto|spada|sciabola|ciclocross|cross[\s-]*country|open\s+bls|beach\s+pro\s+tour|dressage|equitazione|wrc|rally)\b", s, re.I):
         return f"{m.group(1) or ''}{traduci_squadra_it(m.group(2), is_cricket)} - {traduci_squadra_it(m.group(3), is_cricket)}"
     return s
 
@@ -1182,7 +1182,7 @@ def estrai_winter_dettagli(sport, full_text, title_text="", dt=None):
             is_biat = bool(re.search(r"\b(?:biathlon|biatlon|inseguimento|pursuit|verfolgung|poursuite|annecy|grand[-\s]*bornand|hochfilzen|oberhof|ruhpolding|antholz|anterselva|pokljuka|ostersund|östersund|nove\s+mesto|nové\s+město|kontiolahti|lenzerheide)\b", low))
             if re.search(r"\bski\s+classics\b", low):
                 return "Ski Classics"
-            if re.search(r"\bcombinata\s+nordica|\bnordic\s+combined\b|\bnordische\s+kombination\b|\bcombin[ée]\s+nordique\b|\bseversk[áa]\s+kombinace\b|\bgundersen\b", low):
+            if re.search(r"\bcombinata\s+nordica|\bnordic\s+combined|\bnordische\s+kombination\b|\bcombin[ée]\s+nordique\b|\bseversk[áa]\s+kombinace\b|\bgundersen\b", low):
                 hill = "NH" if re.search(r"\b(?:nh|normal\s*hill)\b", low) else ("LH" if re.search(r"\b(?:lh|large\s*hill)\b", low) else "")
                 if re.search(r"\b(?:nh|lh|hs\d+|normal\s*hill|large\s*hill|salto|trampolino|sprung|saut)\b", low) and not re.search(r"\b(?:10\s*km|7[.,]5\s*km|5\s*km|mass\s*start|fondo|gundersen)\b", low):
                     return f"Combinata Nordica • Salto{' (' + hill + ')' if hill else ''}"
@@ -1213,7 +1213,7 @@ def estrai_winter_dettagli(sport, full_text, title_text="", dt=None):
                 tech = " TL" if re.search(r"\b(?:tecnica\s+libera|free\s+technique|freistil|\btl\b)\b", low) else (" TC" if re.search(r"\b(?:tecnica\s+classica|classic|\btc\b)\b", low) else "")
                 return f"Sci di Fondo • {m_km.group(1)} km{tech}"
             return "Biathlon • Individuale" if re.search(r"\bindividuale|\bindividual\b|\beinzel\b|\bindividuel\b|\bindywidualny\b", low) else ("Sci di Fondo" if is_xc else ("Biathlon" if is_biat else ""))
-        return next((lbl for kw, lbl in ((r"\b(?:riesenslalom|slalom\s+g[ée]ant|giant\s+slalom|slalom\s+gigante|gigante)\b", "Slalom Gigante"), (r"\bsuper[-\s]*g\b", "Super-G"), (r"\b(?:discesa|abfahrt|descente|downhill)\b", "Discesa Libera"), (r"\bslalom\b", "Slalom"), (r"\bkombinat|combin\b", "Combinata")) if re.search(kw, low)), "Sci Alpino")
+        return next((lbl for kw, lbl in ((r"\b(?:riesenslalom|slalom\s+g[ée]ant|giant\s+slalom|slalom\s+gigante|gigante|gs)\b", "Slalom Gigante"), (r"\b(?:super[-\s]*g|sg)\b", "Super-G"), (r"\b(?:discesa|abfahrt|descente|downhill|dh(?:[-\s]*[12])?)\b", "Discesa Libera"), (r"\b(?:slalom|sl)\b", "Slalom"), (r"\bkombinat|combin\b", "Combinata")) if re.search(kw, low)), "Sci Alpino")
 
     spec = detect_spec(low_title) or detect_spec(low_all) or sport
     is_dp = bool(re.search(r"\b(?:danza|dance|coppie|pairs)\b", spec, re.I))
@@ -1545,7 +1545,7 @@ def classifica_sport(title_text, full_text_for_checks, canale_solo_sport=False, 
     is_u17_u20_wc = bool(re.search(r"\b(?:fifa\s+u-?(?:17|20)|(?:mondiali|coppa\s+del\s+mondo|world\s+cup|copa\s+(?:del\s+)?mundo|copa\s+mundial|campionato\s+del\s+mondo|cto\.?\s*mundo|europei|euro\s*202\d)[^.\n]{0,35}(?:under\s*(?:17|19|20|21)|u-?(?:17|19|20|21)|sub[-\s]?(?:17|19|20|21))|(?:under\s*(?:17|20)|u-?(?:17|20)|sub[-\s]?(?:17|20))[^.\n]{0,35}(?:mondiali|world\s+cup|coppa\s+del\s+mondo|copa\s+mundial)|(?:italia|italy|spagna|spain)[^.\n]{0,20}(?:u-?17|under\s*17))\b", t))
     if not is_u17_u20_wc and re.search(SECONDA_DIVISIONE_REGEX, t):
         return None
-    if re.search(CALCIO_FEMMINILE_REGEX, t) and not re.search(CALCIO_FEMMINILE_TOP_RE, t) and not re.search(r"\b(?:pallavolo|volley|v[ôo]lei|v[óo]leibol|voleybol|pallamano|handball|andebol|h[áa]zen[áa]|pallanuoto|water\s*polo|waterpolo|sci\s+freestyle|freestyle|skicross|ski\s+cross|sci|snowboard|bob|skeleton|slittino|short\s*track|speed\s+skating|biathlon|nuoto|atletica|scherma|fioretto|spada|sciabola|curling|triathlon|vela|badminton|tennistavolo|judo|boxe|tennis|golf|ciclismo|ginnastica|equitazione|dressage)\b", t):
+    if re.search(CALCIO_FEMMINILE_REGEX, t) and not re.search(CALCIO_FEMMINILE_TOP_RE, t) and not re.search(r"\b(?:pallavolo|volley|v[ôo]lei|v[óo]leibol|voleybol|pallamano|handball|andebol|h[áa]zen[áa]|pallanuoto|water\s*polo|waterpolo|sci(?:\s+freestyle|\s+alpino|\s+di\s+fondo)?|ski\w*|langlauf|skispring\w*|skoki\w*|skoky\w*|combinata\s+nordica|nordic\s+combined|nordische\s+kombination|combin[ée]\s+nordique|freestyle|skicross|ski\s+cross|moguls|aerials|slopestyle|half[-\s]*pipe|big\s*air|snowboard\w*|super-?g|slalom|discesa|downhill|abfahrt|descente|riesenslalom|gigante|bob|bobsleigh|monobob|skeleton|slittino|luge|rodeln|rennrodeln|sanki|san[ěe]|pattinaggio|short[\s-]*track|speed\s+skating|figure\s+skating|eiskunstlauf|eisschnelllauf|krasobruslen\w*|rychlobruslen\w*|patinage|[łl]y[żz]wiarstwo|biathlon|biatlon|nuoto|atletica|scherma|fioretto|spada|sciabola|curling|triathlon|vela|badminton|tennistavolo|judo|boxe|tennis|golf|ciclismo|ciclocross|cyclo[\s-]*cross|ginnastica|equitazione|dressage|salto\s+ostacoli|show\s+jumping|springreiten|eventing|fei|tiro\s+a\s+segno|shooting|issf|carabina|pistola|skeet|trap|canottaggio|rowing)\b", t):
         return None
     if re.search(TR_MINOR_CALCIO_REGEX, t) and not re.search(EURO_CUPS_REGEX, t):
         return None
