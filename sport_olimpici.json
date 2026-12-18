@@ -1,8 +1,44 @@
 {
-  "aggiornato": "18/12/2026 11:17",
+  "aggiornato": "18/12/2026 15:19",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 31,
+  "totale_gare_stagione": 32,
   "gare": [
+    {
+      "id": "sci_alpino_2026-12-18_sg_U_stmoritz",
+      "data": "2026-12-18",
+      "disciplina": "Sci Alpino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Super-G",
+      "luogo": "St. Moritz",
+      "has_ita": true,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lauren Macuga",
+          "naz": "USA",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Cornelia Hütter",
+          "naz": "AUT",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Sofia Goggia",
+          "naz": "ITA",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven",
+      "commento": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven"
+    },
     {
       "id": "sci_alpino_2026-12-17_dh_U_valgardena",
       "data": "2026-12-17",
@@ -1107,6 +1143,16 @@
       "wr": 0
     },
     {
+      "atleta": "Cornelia Hütter",
+      "naz": "AUT",
+      "disciplina": "Sci Alpino",
+      "vittorie": 1,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
       "atleta": "Maren Kirkeeide",
       "naz": "NOR",
       "disciplina": "Biathlon",
@@ -1132,8 +1178,8 @@
       "disciplina": "Sci Alpino",
       "vittorie": 1,
       "argenti": 0,
-      "bronzi": 1,
-      "podi": 2,
+      "bronzi": 2,
+      "podi": 3,
       "wr": 0
     },
     {
@@ -1180,16 +1226,6 @@
       "atleta": "Chevonne Forgan",
       "naz": "USA",
       "disciplina": "Slittino",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Cornelia Hütter",
-      "naz": "AUT",
-      "disciplina": "Sci Alpino",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1250,6 +1286,16 @@
       "atleta": "Lars Heggen",
       "naz": "NOR",
       "disciplina": "Sci di Fondo",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Lauren Macuga",
+      "naz": "USA",
+      "disciplina": "Sci Alpino",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,

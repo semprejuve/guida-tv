@@ -35628,5 +35628,115 @@
       "sydneysixers"
     ],
     "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "01:00",
+    "sport": "College Football",
+    "pair": [
+      "sandiegost",
+      "unlv"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "06:00",
+    "sport": "Tennis",
+    "pair": [
+      "garland",
+      "minnen"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "00:30",
+    "sport": "Cricket",
+    "pair": [
+      "tasmania",
+      "victoria"
+    ],
+    "comp": "Women's National Cricket League"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "sydneysixers",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "22:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "gegner",
+      "nhlsuperstars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "12:00",
+    "sport": "Futsal",
+    "pair": [
+      "croazia",
+      "germany"
+    ],
+    "comp": "Qualificazioni Mondiali"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "gegner",
+      "nhlsuperstars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:20",
+    "sport": "Calcio",
+    "pair": [
+      "feyenoord",
+      "twenteenschede"
+    ],
+    "comp": "Eredivisie • 17ª Giornata"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "01:55",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "nhl",
+      "stalosa"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "19:35",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "studio",
+      "washingtoncapitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "02:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "setonhall",
+      "stjohns"
+    ],
+    "comp": "NCAA Basket"
   }
 ]
