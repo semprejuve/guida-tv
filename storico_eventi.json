@@ -35738,5 +35738,55 @@
       "stjohns"
     ],
     "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:30",
+    "sport": "Tennis",
+    "pair": [
+      "ekaterinaalexandrova",
+      "zhangshuai"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "03:30",
+    "sport": "Cricket",
+    "pair": [
+      "philippines",
+      "singapore"
+    ],
+    "comp": "Thailand Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "singapore",
+      "thailand"
+    ],
+    "comp": "Thailand Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "arabiasaudita",
+      "italy"
+    ],
+    "comp": "Mondiali"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "18:00",
+    "sport": "Basket & NBA",
+    "pair": [
+      "newyorkknicks",
+      "sanantoniospurs"
+    ],
+    "comp": "NBA"
   }
 ]

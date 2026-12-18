@@ -1,7 +1,7 @@
 {
-  "aggiornato": "18/12/2026 15:19",
+  "aggiornato": "18/12/2026 19:21",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 32,
+  "totale_gare_stagione": 33,
   "gare": [
     {
       "id": "sci_alpino_2026-12-18_sg_U_stmoritz",
@@ -38,6 +38,41 @@
       "fonte": "Wikipedia",
       "italiani_nota": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven",
       "commento": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven"
+    },
+    {
+      "id": "bob_2026-12-18_monobob_F_cortina",
+      "data": "2026-12-18",
+      "disciplina": "Bob",
+      "competizione": "Coppa del Mondo",
+      "gara": "Monobob (Donne)",
+      "luogo": "Cortina d'Ampezzo",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Katrin Beierl",
+          "naz": "AUT",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Lisa Buckwitz",
+          "naz": "GER",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Kaysha Love-Powell",
+          "naz": "USA",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Katrin Beierl (AUT) a Cortina d'Ampezzo. Completano il podio Lisa Buckwitz (GER) e Kaysha Love-Powell (USA)."
     },
     {
       "id": "sci_alpino_2026-12-17_dh_U_valgardena",
@@ -1183,6 +1218,16 @@
       "wr": 0
     },
     {
+      "atleta": "Kaysha Love-Powell",
+      "naz": "USA",
+      "disciplina": "Bob",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 2,
+      "wr": 0
+    },
+    {
       "atleta": "Adèle Gay",
       "naz": "FRA",
       "disciplina": "Atletica",
@@ -1273,8 +1318,8 @@
       "wr": 0
     },
     {
-      "atleta": "Kaysha Love-Powell",
-      "naz": "USA",
+      "atleta": "Katrin Beierl",
+      "naz": "AUT",
       "disciplina": "Bob",
       "vittorie": 1,
       "argenti": 0,
@@ -1449,6 +1494,16 @@
       "vittorie": 0,
       "argenti": 2,
       "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
+      "atleta": "Lisa Buckwitz",
+      "naz": "GER",
+      "disciplina": "Bob",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 1,
       "podi": 2,
       "wr": 0
     },
@@ -1866,16 +1921,6 @@
       "atleta": "Kévin Aymoz",
       "naz": "FRA",
       "disciplina": "Pattinaggio Artistico",
-      "vittorie": 0,
-      "argenti": 0,
-      "bronzi": 1,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Lisa Buckwitz",
-      "naz": "GER",
-      "disciplina": "Bob",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,

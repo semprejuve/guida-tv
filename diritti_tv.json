@@ -1,7 +1,36 @@
 {
-  "aggiornato": "18/12/2026 15:19",
-  "totale": 52,
+  "aggiornato": "18/12/2026 19:21",
+  "totale": 53,
   "notizie": [
+    {
+      "titolo": "In che modo il colpo di stato di Netflix ai Mondiali rimodellerà il mercato dei diritti sportivi negli Stati Uniti?",
+      "titolo_orig": "How will Netflix’s World Cup coup reshape the US sports rights market?",
+      "riassunto": "Un accordo esclusivo per i diritti statunitensi sulla Coppa del Mondo FIFA maschile del 2030 e del 2034 – che secondo quanto riferito vale fino a 4 miliardi di dollari – è la più grande mossa sportiva dal vivo mai realizzata da Netflix. È questo un segnale che lo streaming globale...",
+      "url": "https://www.sportspro.com/analysis/broadcast-ott/netflix-world-cup-media-rights-2030-2034-usa-fifa-fox-streaming/",
+      "fonte": "SportsPro",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "18/12/2026",
+      "ts": 1797614961,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Nord Sud Ovest Est, la serie sugli 883 è la Sky Original italiana più vista di sempre",
+      "titolo_orig": "",
+      "riassunto": "La seconda stagione supera i 2 milioni di spettatori medi e raggiunge 4 milioni di contatti unici, con oltre due abbonati Sky su tre che hanno seguito la serie. Record anche sui social, con 165 milioni di video...",
+      "url": "https://www.digital-news.it/news/sky-italia/55302/nord-sud-ovest-est-la-serie-sugli-883-e-la-sky-original-italiana-piu-vista-di-sempre",
+      "fonte": "Digital-News",
+      "categoria": "🇮🇹 Italia",
+      "data_str": "18/12/2026",
+      "ts": 1797605040,
+      "canali": [
+        "Sky Sport",
+        "Record"
+      ],
+      "lingua": "IT"
+    },
     {
       "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
       "titolo_orig": "Coupe de France: France Télévisions prolonge ses droits TV jusqu’en 2031",
@@ -28,18 +57,6 @@
       "canali": [
         "Sportitalia"
       ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Non sei autorizzato a visualizzare questa pagina. Nome utente o email Password * Ricordami Password dimenticata",
-      "url": "https://www.calcioefinanza.it/2026/12/18/confronto-incassi-diritti-tv-serie-a-premier-liga/",
-      "fonte": "Calcio e Finanza",
-      "categoria": "🇮🇹 Italia",
-      "data_str": "18/12/2026",
-      "ts": 1797591676,
-      "canali": [],
       "lingua": "IT"
     },
     {
@@ -354,16 +371,15 @@
     {
       "titolo": "Diritti tv Coppa Italia e Supercoppa 2027-2030: Netflix e Disney sfidano Mediaset. Offerte sotto i minimi",
       "titolo_orig": "",
-      "riassunto": "La Lega Serie A avvia le trattative private per il triennio 2027-2030 dopo aver giudicato insufficienti tutte le proposte ricevute. Mediaset e Netflix puntano a entrambe le competizioni, mentre Disney+ si è candidata...",
-      "url": "https://www.digital-news.it/news/sport/55286/diritti-tv-coppa-italia-e-supercoppa-2027-2030-netflix-e-disney-sfidano-mediaset-offerte-sotto-i-minimi",
-      "fonte": "Digital-News",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVFrdmxMamJnR1BxeGxuWE1WUTZPU3B2Z0dYYV96UEp1X0dBWnRIQmJ3Y0dlLVE0MVdfSDZrYV9MZW5McW13bXlGU1Rfbm9qdktKNjZ6VkFOaDRZTzNaazBFd3QtMEpENGZsN0dacHlNYUJSODJVR2w1RVJ0R2xjVjBYU3l3dHM3NkNkeS15cWV5LWhKX1h0YWlNTXBiUU1JcHoxMHNSU1pkaDBvd0lfNEwzZFZtZW1EOHNodHdWZVVZRG42ZUtQeE1IVTMyazY1d3VoRjBPOXl4Q0gwSjZaekF3?oc=5",
+      "fonte": "Digital-News.it",
       "categoria": "🇮🇹 Italia",
       "data_str": "14/12/2026",
       "ts": 1797286440,
       "canali": [
         "Mediaset",
-        "Netflix",
-        "Disney+"
+        "Netflix"
       ],
       "lingua": "IT"
     },
@@ -653,6 +669,21 @@
       "lingua": "Tradotta in IT"
     },
     {
+      "titolo": "WCC rinnova gli accordi sui diritti mediatici con ESPN e CBS Sports",
+      "titolo_orig": "WCC renews media rights agreements with ESPN, CBS Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0poMk1kSFlUa2hMUE1Ucy13aW82LUZLajBtaEFGQ1RWVmNTQmdVY1d5a3JNd19MZ3B0Y2NmMzQwNWNaYUZWai16SzRYa3EwbTB4ZUNoVGxjTEt6ZExOcklrRW9kRVBmOEtEOUEyd0dnY0lxTEJGZmhJSzd5SVc5ZzZWek9WNFdQOUdHLS0wLWRkVGUwWTFpVnNSdw?oc=5",
+      "fonte": "Awful Announcing",
+      "categoria": "📡 Media & Streaming",
+      "data_str": "03/12/2026",
+      "ts": 1796284800,
+      "canali": [
+        "ESPN",
+        "CBS / Paramount+"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
       "titolo": "Calcio Serie A, per i diritti tv gara in primavera",
       "titolo_orig": "",
       "riassunto": "",
@@ -691,18 +722,6 @@
         "Mediaset"
       ],
       "lingua": "IT"
-    },
-    {
-      "titolo": "Ciò che l’asta per i diritti della FIFA da 2 miliardi di dollari per la Coppa del Mondo 2030 rivelerà sul calcio negli Stati Uniti",
-      "titolo_orig": "What Fifa’s US$2bn 2030 World Cup rights auction will reveal about soccer in the US",
-      "riassunto": "Dopo anni passati inosservati, la Coppa del Mondo FIFA è ora una merce di tendenza negli Stati Uniti.",
-      "url": "https://www.sportspro.com/analysis/broadcast-ott/fifa-world-cup-2030-tv-rights-usa-netflix-fox-auction/",
-      "fonte": "SportsPro",
-      "categoria": "🇪🇺 Europa & Coppe",
-      "data_str": "26/11/2026",
-      "ts": 1795697394,
-      "canali": [],
-      "lingua": "Tradotta in IT"
     }
   ]
 }
