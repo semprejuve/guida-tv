@@ -35528,5 +35528,105 @@
       "eskisehirspor"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "01:00",
+    "sport": "College Football",
+    "pair": [
+      "sandiegostateaztecs",
+      "unlvrebels"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:20",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "norway"
+    ],
+    "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "23:58",
+    "sport": "Basket & NBA",
+    "pair": [
+      "charlottehornets",
+      "portlandtrailblazers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:23",
+    "sport": "Calcio",
+    "pair": [
+      "belgrano",
+      "trofeudoscampees"
+    ],
+    "comp": "Campionato Argentino"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "21:00",
+    "sport": "Rugby",
+    "pair": [
+      "bordeauxbegles",
+      "pau"
+    ],
+    "comp": "Top 14"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "00:45",
+    "sport": "Calcio",
+    "pair": [
+      "charts",
+      "reidzers"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "hamarkameratene",
+      "kongsvinger"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "18:35",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "pair": [
+      "famalikao",
+      "porto"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "09:00",
+    "sport": "Cricket",
+    "pair": [
+      "melbournerenegades",
+      "sydneysixers"
+    ],
+    "comp": "Big Bash League"
   }
 ]
