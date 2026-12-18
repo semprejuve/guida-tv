@@ -183,25 +183,25 @@
     "data": "2026-12-18",
     "ora": "04:15",
     "sport": "Cricket",
-    "competizione": "Qualificazioni Mondiali • Playoff",
+    "competizione": "ICC Cricket World Cup Qualifier Play-off • Playoff",
     "evento": "Uganda - Emirati Arabi Uniti",
     "paese": "Europa",
     "canale": "ICC.tv",
     "link": "https://www.icc-cricket.com/icc-tv",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Qualificazioni Mondiali • Playoff)."
+    "descrizione": "Evento ufficiale di Cricket (ICC Cricket World Cup Qualifier Play-off • Playoff)."
   },
   {
     "data": "2026-12-18",
     "ora": "04:15",
     "sport": "Cricket",
-    "competizione": "Qualificazioni Mondiali • Playoff",
+    "competizione": "ICC Cricket World Cup Qualifier Play-off • Playoff",
     "evento": "Nepal - Namibia",
     "paese": "Europa",
     "canale": "ICC.tv",
     "link": "https://www.icc-cricket.com/icc-tv",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Qualificazioni Mondiali • Playoff)."
+    "descrizione": "Evento ufficiale di Cricket (ICC Cricket World Cup Qualifier Play-off • Playoff)."
   },
   {
     "data": "2026-12-18",
@@ -334,6 +334,18 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Judo & Lotta (Judo). Fase: 1ª Giornata."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "13:25",
+    "sport": "Equitazione",
+    "competizione": "FEI World Cup Dressage • Londra",
+    "evento": "Dressage: Grand Prix Freestyle - Londra",
+    "paese": "Italia",
+    "canale": "FEI TV",
+    "link": "https://www.clipmyhorse.tv/",
+    "tipo": "pay",
+    "descrizione": "Tappa di Coppa del Mondo FEI Dressage: Grand Prix Freestyle con esibizione musicale."
   },
   {
     "data": "2026-12-18",
@@ -472,7 +484,7 @@
     "ora": "16:00",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
-    "evento": "WRC Rally - Tappa",
+    "evento": "WRC Rally - Power Stage • PS 16",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
     "link": "https://www.magentatv.gr/",
@@ -484,7 +496,7 @@
     "ora": "16:00",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
-    "evento": "WRC Rally - Power Stage • PS 16",
+    "evento": "WRC Rally - Tappa",
     "paese": "Grecia",
     "canale": "Magenta Sport 5",
     "link": "https://www.magentatv.gr/",
@@ -598,6 +610,18 @@
     "link": "https://sport.ceskatelevize.cz/",
     "tipo": "free",
     "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano)."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "17:45",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile • Semifinale",
+    "evento": "Ungheria - Germania",
+    "paese": "Europa",
+    "canale": "EHF TV",
+    "link": "https://ehftv.com/",
+    "tipo": "free",
+    "descrizione": "Match del Campionato Europeo EHF di Pallamano tra nazionali. Fase: Semifinale."
   },
   {
     "data": "2026-12-18",
@@ -1298,14 +1322,14 @@
   {
     "data": "2026-12-18",
     "ora": "20:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
+    "sport": "Basket",
+    "competizione": "Eurolega • 18ª Giornata",
     "evento": "Bayern Monaco - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 18ª Giornata."
   },
   {
     "data": "2026-12-18",
@@ -1407,6 +1431,18 @@
     "data": "2026-12-18",
     "ora": "20:30",
     "sport": "Calcio",
+    "competizione": "Bundesliga",
+    "evento": "Bayern Monaco - Werder Brema",
+    "paese": "DAZN Free Portogallo",
+    "canale": "DAZN Free (PT)",
+    "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "free",
+    "descrizione": "Massima serie del campionato tedesco di calcio."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Calcio",
     "competizione": "Serie BKT",
     "evento": "Verona - Cremonese",
     "paese": "Europa",
@@ -1414,6 +1450,18 @@
     "link": "https://tv.destinationcalcio.com/",
     "tipo": "free",
     "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Pallamano",
+    "competizione": "Europei Femminile • Semifinale",
+    "evento": "Norvegia - Francia",
+    "paese": "Europa",
+    "canale": "EHF TV",
+    "link": "https://ehftv.com/",
+    "tipo": "free",
+    "descrizione": "Match del Campionato Europeo EHF di Pallamano tra nazionali. Fase: Semifinale."
   },
   {
     "data": "2026-12-18",
@@ -1426,18 +1474,6 @@
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio."
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayern Monaco - Werder Brema",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
   {
     "data": "2026-12-18",
@@ -1898,14 +1934,14 @@
   {
     "data": "2026-12-18",
     "ora": "20:45",
-    "sport": "NBA",
-    "competizione": "NBA",
+    "sport": "Basket",
+    "competizione": "Eurolega • 18ª Giornata",
     "evento": "Barcellona - Virtus Bologna",
     "paese": "Italia",
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 18ª Giornata."
   },
   {
     "data": "2026-12-18",
@@ -2173,15 +2209,15 @@
   },
   {
     "data": "2026-12-18",
-    "ora": "23:15",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Gegner - NHL-Superstars",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
+    "ora": "22:30",
+    "sport": "Boxe",
+    "competizione": "Europeo EBU • Pesi Supergallo",
+    "evento": "Europeo EBU pesi supergallo: De Rosa -Cherragi",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Main event in diretta valida per Europeo EBU • Pesi Supergallo."
   },
   {
     "data": "2026-12-19",
@@ -2194,30 +2230,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Curling (Grand Slam of Curling)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Detroit Red Wings - Philadelphia Flyers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Detroit Red Wings - Philadelphia Flyers",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-19",
@@ -2977,18 +2989,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "15:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Rheinland - Pfalz",
-    "paese": "Germania",
-    "canale": "Sky Sport Bundesliga 4",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
@@ -3080,30 +3080,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 9",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayer Leverkusen - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "Sky Sport Bundesliga",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayer Leverkusen - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
@@ -3941,18 +3917,6 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Valencia - Espanyol",
-    "paese": "Thailandia",
-    "canale": "PPTV HD 36",
-    "link": "https://www.pptvhd36.com/live",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Valencia - Espanyol",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -4082,14 +4046,14 @@
   {
     "data": "2026-12-19",
     "ora": "17:00",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "competizione": "Serie A",
     "evento": "Napoli - Varese",
     "paese": "Italia",
     "canale": "LBA TV",
     "link": "https://www.lbatv.com/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Serie A)."
+    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
   },
   {
     "data": "2026-12-19",
@@ -4294,18 +4258,6 @@
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
     "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Boston Bruins - New Jersey Devils",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-19",
@@ -4695,18 +4647,6 @@
     "data": "2026-12-19",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Lipsia - Borussia Dortmund",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Liverpool - Tottenham",
     "paese": "Germania",
@@ -5074,18 +5014,6 @@
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Thailandia",
-    "canale": "PPTV HD 36",
-    "link": "https://www.pptvhd36.com/live",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
   {
     "data": "2026-12-19",
@@ -5642,18 +5570,6 @@
   {
     "data": "2026-12-19",
     "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - Edmonton Oilers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Arouca - Casa Pia",
@@ -5762,6 +5678,18 @@
   {
     "data": "2026-12-20",
     "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "River Plate - Belgrano",
+    "paese": "Grecia",
+    "canale": "Action 24",
+    "link": "https://www.action24.gr/live-tv/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
     "sport": "Basket",
     "competizione": "NBA",
     "evento": "Sarlot Chornets - Portlad Treil bleizers",
@@ -5842,30 +5770,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Incontro di Campionato Argentino in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Portland Trail Blazers - Charlotte Hornets",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Portland Trail Blazers - Charlotte Hornets",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
   },
   {
     "data": "2026-12-20",
@@ -5974,18 +5878,6 @@
     "link": "https://www.magentatv.gr/",
     "tipo": "pay",
     "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "Perth - Hobart Hurricanes",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-20",
@@ -6574,18 +6466,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:20",
-    "sport": "Calcio",
-    "competizione": "Eredivisie • 17ª Giornata",
-    "evento": "Feyenoord - FC Twente Enschede",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato olandese di calcio. Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-20",
@@ -7983,18 +7863,6 @@
     "data": "2026-12-20",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "1. FC Union Berlino - TSG Hoffenheim",
-    "paese": "Germania",
-    "canale": "DAZN 2 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Manchester Utd",
     "paese": "Germania",
@@ -8002,18 +7870,6 @@
     "link": "https://www.skysport.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 16ª Giornata",
-    "evento": "Arsenal - Manchester Utd",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio. Fase: 16ª Giornata."
   },
   {
     "data": "2026-12-20",
@@ -8717,18 +8573,6 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
     "evento": "New York Giants - Cleveland Browns",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "New York Giants - Cleveland Browns",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -8758,30 +8602,6 @@
     "link": "https://www.dazn.com/es-ES/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Football Americano (NFL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Boston Bruins - Philadelphia Flyers",
-    "paese": "Finlandia",
-    "canale": "MTV Sub",
-    "link": "https://www.mtv.fi/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Carolina Panthers - Cincinnati Bengals",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
     "data": "2026-12-20",
@@ -8842,18 +8662,6 @@
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "NFL RedZone",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
     "data": "2026-12-20",
@@ -9532,30 +9340,6 @@
     "ora": "22:25",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
-    "evento": "Las Vegas Raiders - Denver Broncos",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Los Angeles Rams - Dallas Cowboys",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
     "evento": "Los Angeles Rams - Dallas Cowboys",
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
@@ -9590,18 +9374,6 @@
   {
     "data": "2026-12-21",
     "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Anaheim Ducks - Edmonton Oilers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "01:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
     "evento": "Missouri - Illinois",
@@ -9610,66 +9382,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Campionato universitario americano NCAA Division I."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "01:55",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Stalo sa - NHL",
-    "paese": "Slovacchia",
-    "canale": "Dajto",
-    "link": "https://voyo.markiza.sk/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "07:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Washington Wizards - Brooklyn Nets",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "Melbourne Stars - Brisbane",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-21",
@@ -9706,18 +9418,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "15:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Sarlot Chornets - Portlad Treil bleizers",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
   },
   {
     "data": "2026-12-21",
@@ -9805,18 +9505,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "19:35",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington Capitals - štúdio",
-    "paese": "Slovacchia",
-    "canale": "Dajto",
-    "link": "https://voyo.markiza.sk/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
     "ora": "19:45",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
@@ -9826,42 +9514,6 @@
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Toronto Maple Leafs - Washington Capitals",
-    "paese": "Germania",
-    "canale": "Nitro",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington Capitals - Toronto Maple Leafs",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington Capitals - Toronto Maple Leafs",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-21",
@@ -10078,18 +9730,6 @@
     "link": "https://www.skysport.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • 16ª Giornata",
-    "evento": "Chelsea - Aston Villa",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima competizione UEFA per club europei. Fase: 16ª Giornata."
   },
   {
     "data": "2026-12-21",
@@ -10421,18 +10061,6 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
     "evento": "Kansas City Chiefs - New England Patriots",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Kansas City Chiefs - New England Patriots",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
@@ -10450,18 +10078,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "09:00",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "Sydney Sixers - Melbourne Renegades",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-22",
@@ -10526,14 +10142,14 @@
   {
     "data": "2026-12-22",
     "ora": "18:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Besiktas - Fenerbahçe",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
+    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -10670,14 +10286,14 @@
   {
     "data": "2026-12-22",
     "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
     "evento": "Virtus Bologna - Real Madrid",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -10970,14 +10586,14 @@
   {
     "data": "2026-12-23",
     "ora": "17:00",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Dubai - Panathinaikos",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
+    "evento": "Dubai Basket - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-23",
@@ -11150,14 +10766,14 @@
   {
     "data": "2026-12-23",
     "ora": "20:30",
-    "sport": "Basket & NBA",
-    "competizione": "Eurolega",
-    "evento": "Olimpia Milano - Paris",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
+    "evento": "Armani Olimpia Milan - Paris Basket",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Basket & NBA (Eurolega)."
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-23",

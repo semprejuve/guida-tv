@@ -35810,16 +35810,6 @@
     "comp": "Bhutan Tri-Nation T20I Series"
   },
   {
-    "data": "2026-12-19",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "napoli",
-      "varese"
-    ],
-    "comp": "Serie A"
-  },
-  {
     "data": "2026-12-18",
     "ora": "13:55",
     "sport": "Motorsport",
@@ -35908,16 +35898,6 @@
       "spartak"
     ],
     "comp": "Basket"
-  },
-  {
-    "data": "2026-12-18",
-    "ora": "20:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "bayern",
-      "panathinaikos"
-    ],
-    "comp": "Eurolega"
   },
   {
     "data": "2026-12-18",
@@ -36152,7 +36132,7 @@
   {
     "data": "2026-12-22",
     "ora": "18:00",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "pair": [
       "besiktas",
       "fenerbahce"
@@ -36160,33 +36140,23 @@
     "comp": "Eurolega"
   },
   {
-    "data": "2026-12-22",
-    "ora": "20:30",
-    "sport": "Basket & NBA",
-    "pair": [
-      "realmadrid",
-      "virtusbologna"
-    ],
-    "comp": "Eurolega"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "17:00",
-    "sport": "Basket & NBA",
-    "pair": [
-      "dubaibasketball",
-      "panathinaikos"
-    ],
-    "comp": "Eurolega"
-  },
-  {
     "data": "2026-12-23",
     "ora": "20:30",
-    "sport": "Basket & NBA",
+    "sport": "Basket",
     "pair": [
       "olimpiamilano",
       "paris"
     ],
     "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Tennis",
+    "pair": [
+      "greetminnen",
+      "joannagarland"
+    ],
+    "comp": "Open BLS de Limoges"
   }
 ]
