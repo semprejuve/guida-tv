@@ -19,6 +19,7 @@ PAESI_TV = {
     "Italia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/italy1.xml.gz",
         "canali": {
             "Rai 1": _ch("https://www.raiplay.it/dirette/rai1", ["rai 1", "rai1", "rai 1 hd"], ["rai1.it", "rai.1.hd..101.it", "rai.1.it"]),
             "Rai 2": _ch("https://www.raiplay.it/dirette/rai2", ["rai 2", "rai2", "rai 2 hd"], ["rai2.it", "rai.2.hd..102.it", "rai.2.it"]),
@@ -30,7 +31,6 @@ PAESI_TV = {
             "RaiPlay Sport 3": _ch("https://www.raiplay.it/dirette/raiplaysport3", ["raiplay sport 3", "rai play sport 3", "raiplay sport3"], ["raiplaysport3.it", "raiplay.sport.3.it"], True),
             "Canale 5": _ch("https://mediasetinfinity.mediaset.it/diretta/canale5_cC5", ["canale 5", "canale5", "canale 5 hd"], ["canale.5.it", "canale5.it", "canale.5.hd.it"]),
             "Italia 1": _ch("https://mediasetinfinity.mediaset.it/diretta/italia1_cI1", ["italia 1", "italia1", "italia 1 hd"], ["italia.1.it", "italia1.it", "italia.1.hd.it"]),
-            "20 Mediaset": _ch("https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB", ["20 mediaset", "20mediaset", "20", "venti", "20 hd"], ["20.it", "20mediaset.it", "20.mediaset.it"]),
             "Mediaset Infinity": _ch("https://mediasetinfinity.mediaset.it/diretta", ["mediaset infinity", "mediaset infinity+", "mediaset play"], ["mediaset.infinity.it"]),
             "La7": _ch("https://www.la7.it/dirette-tv", ["la7", "la 7", "la7 hd"], ["la7.it", "la.7.it", "la7.hd.it"]),
             "TV8": _ch("https://tv8.it/streaming", ["tv8", "tv 8", "tv8 hd"], ["tv8.it", "tv8.hd.it", "tv.8.it"]),
@@ -79,6 +79,7 @@ PAESI_TV = {
     "Germania": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/germany1.xml.gz",
         "canali": {
             "Das Erste": _ch("https://www.ardmediathek.de/live", ["das erste", "das erste hd", "ard"]),
             "ZDF": _ch("https://www.zdf.de/live-tv", ["zdf", "zdf hd"]),
@@ -115,6 +116,7 @@ PAESI_TV = {
     "Francia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/france1.xml.gz",
         "canali": {
             "TF1": _ch("https://www.tf1.fr/tf1/direct", ["tf1", "tf1 hd"], ["tf1.fr"]),
             "TF1+": _ch("https://www.tf1.fr/sport", ["tf1+", "tf1 plus", "mytf1"], sport_only=True),
@@ -143,6 +145,7 @@ PAESI_TV = {
     "Inghilterra": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/unitedkingdom1.xml.gz",
         "canali": {
             "BBC One": _ch("https://www.bbc.co.uk/iplayer/live/bbcone", ["bbc one", "bbc one hd", "bbc 1"]),
             "BBC Two": _ch("https://www.bbc.co.uk/iplayer/live/bbctwo", ["bbc two", "bbc two hd", "bbc 2"]),
@@ -163,7 +166,8 @@ PAESI_TV = {
             "Sky Sports Main Event": _ch("https://www.skysports.com/", ["sky sports main event", "sky sports main event hd", "sky sports me", "skysp main ev", "sky sp main ev"], ["sky.sports.main.event.uk", "sky.sports.main.event.hd.uk", "skyspmainevhd.uk", "skyspmainev.uk"], True, "pay"),
             "Sky Sports Premier League": _ch("https://www.skysports.com/", ["sky sports premier league", "sky sports premier league hd", "sky sports pl", "skysp pl", "sky sp pl"], ["sky.sports.premier.league.uk", "skysp.pl.hd.uk", "skysp.pl.uk"], True, "pay"),
             "Sky Sports Football": _ch("https://www.skysports.com/", ["sky sports football", "sky sports football hd", "skysp fball", "skysp football", "sky sp football"], ["sky.sports.football.uk", "sky.sports.football.hd.uk", "skysp.fball.hd.uk", "skysp.fball.uk"], True, "pay"),
-            "Sky Sports F1": _ch("https://www.skysports.com/", ["sky sports f1", "sky sports f1 hd", "skysp f1", "sky sp f1", "skysports f1", "sky sports darts", "skysp darts"], ["sky.sports.f1.uk", "sky.sports.f1.hd.uk", "skysp.f1.hd.uk", "skysp.f1.uk"], True, "pay"),
+            "Sky Sports F1": _ch("https://www.skysports.com/", ["sky sports f1", "sky sports f1 hd", "skysp f1", "sky sp f1", "skysports f1"], ["sky.sports.f1.uk", "sky.sports.f1.hd.uk", "skysp.f1.hd.uk", "skysp.f1.uk"], True, "pay"),
+            "Sky Sports Darts": _ch("https://www.skysports.com/", ["sky sports darts", "skysp darts", "sky sports arena darts"], ["sky.sports.darts.uk", "skysp.darts.uk"], True, "pay"),
             "Sky Sports Cricket": _ch("https://www.skysports.com/", ["sky sports cricket", "sky sports cricket hd", "skysp cricket", "skysp cricket hd", "sky spcricket", "sky spcricket hd", "skyspcricket", "sky sp cricket", "skysports cricket"], ["sky.sports.cricket.uk", "sky.sports.cricket.hd.uk", "skysp.cricket.hd.uk", "skysp.cricket.uk"], True, "pay"),
             "Sky Sports Tennis": _ch("https://www.skysports.com/", ["sky sports tennis", "sky sports tennis hd", "skysp tennis", "sky sptennis"], ["sky.sports.tennis.uk", "skysp.tennis.hd.uk", "skysp.tennis.uk"], True, "pay"),
             "Sky Sports Golf": _ch("https://www.skysports.com/", ["sky sports golf", "sky sports golf hd", "skysp golf"], ["sky.sports.golf.uk", "skysp.golf.hd.uk"], True, "pay"),
@@ -180,6 +184,7 @@ PAESI_TV = {
     "Spagna": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/spain1.xml.gz",
         "canali": {
             "La 1": _ch("https://www.rtve.es/play/videos/directo/la-1/", ["la 1", "la 1 hd", "la 1 tve", "tve 1", "tve la 1"], ["la.1.es"]),
             "La 2": _ch("https://www.rtve.es/play/videos/directo/la-2/", ["la 2", "la 2 hd", "la 2 cat", "tve 2"], ["la.2.es"]),
@@ -223,7 +228,7 @@ PAESI_TV = {
     "USA": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
-        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/unitedstates1.xml.gz",
         "canali": {
             "Yahoo Sports Network": _ch("https://www.yahoosports.tv/", ["yahoo! sports network", "yahoo sports network", "yahoo sports"], ["yahoo!.sports.network.us2", "yahoo.sports.network.us2", "yahoo!.sports.network.plex"], True),
             "FanDuel TV Extra": _ch("https://www.fanduel.com/watch", ["fanduel tv extra", "fanduel tv", "fanduel extra"], ["fanduel.tv.extra.us2", "fanduel.tv.extra.plex", "fanduel-tv-extra"], True),
@@ -372,9 +377,11 @@ PAESI_TV = {
             "Canal 7 GT": _ch("https://www.chapintv.com/", ["canal 7 de guatemala"], ["canal.7.de.guatemala.sv"], override="Guatemala"),
         },
     },
-    "Svizzera": {
+
+"Svizzera": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/switzerland1.xml.gz",
         "canali": {
             "RSI La 2": _ch("https://www.rsi.ch/play/tv", ["rsi la 2", "rsi la2", "rsi la 2 hd"], ["rsi.la.2.ch", "rsi.la2.ch"]),
             "RSI Play": _ch("https://www.rsi.ch/play/tv", ["rsi play", "rsi sport", "play rsi", "rsi web"], sport_only=True),
@@ -383,6 +390,7 @@ PAESI_TV = {
     "Austria": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/austria1.xml.gz",
         "canali": {
             "ServusTV": _ch("https://www.servustv.com/sport/", ["servustv", "servus tv", "servustv österreich", "servustv hd"], ["servus.tv.at", "servustv.at"]),
             "ORF 1": _ch("https://on.orf.at/live", ["orf 1", "orf1", "orf 1 hd", "orf eins", "orf eins hd"], ["orf.1.at", "orf1.at", "orf.1.hd.at"]),
@@ -409,6 +417,7 @@ PAESI_TV = {
     "Olanda": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/netherlands1.xml.gz",
         "canali": {
             "NPO 1": _ch("https://npo.nl/start/live/npo-1", ["npo 1", "npo 1 hd"]),
             "NPO 2": _ch("https://npo.nl/start/live/npo-2", ["npo 2", "npo 2 hd"]),
@@ -421,6 +430,7 @@ PAESI_TV = {
     "Svezia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/sweden1.xml.gz",
         "canali": {
             "SVT 1": _ch("https://www.svtplay.se/kanaler/svt1", ["svt1", "svt 1", "svt1 hd"]),
             "SVT 2": _ch("https://www.svtplay.se/kanaler/svt2", ["svt2", "svt 2", "svt2 hd"]),
@@ -437,6 +447,7 @@ PAESI_TV = {
     "Norvegia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/norway1.xml.gz",
         "canali": {
             "NRK 1": _ch("https://tv.nrk.no/direkte/nrk1", ["nrk1", "nrk 1", "nrk1 hd"]),
             "NRK 2": _ch("https://tv.nrk.no/direkte/nrk2", ["nrk2", "nrk 2", "nrk2 hd"]),
@@ -460,6 +471,7 @@ PAESI_TV = {
     "Finlandia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/finland1.xml.gz",
         "canali": {
             "Yle TV1": _ch("https://areena.yle.fi/tv/ohjelmat/yle-tv1", ["yle tv1", "tv1", "yle tv1 hd"]),
             "Yle TV2": _ch("https://areena.yle.fi/tv/ohjelmat/yle-tv2", ["yle tv2", "tv2", "yle tv2 hd"]),
@@ -525,6 +537,7 @@ PAESI_TV = {
     "Canada": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/canada1.xml.gz",
         "canali": {
             "CBC": _ch("https://gem.cbc.ca/live", ["cbc", "cbc tv", "cbc toronto", "cbct"]),
             "CBC Gem": _ch("https://gem.cbc.ca/live", ["cbc gem", "cbc sports", "cbc sports (stream)"], sport_only=True),
@@ -657,6 +670,7 @@ PAESI_TV = {
     "Portogallo": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/portugal1.xml.gz",
         "canali": {
             "RTP 1": _ch("https://www.rtp.pt/play/direto/rtp1", ["rtp 1", "rtp1", "rtp 1 hd"], ["rtp.1.pt", "rtp.1.hd.pt"]),
             "RTP 2": _ch("https://www.rtp.pt/play/direto/rtp2", ["rtp 2", "rtp2", "rtp 2 hd"], ["rtp.2.pt", "rtp.2.hd.pt"]),
@@ -677,6 +691,7 @@ PAESI_TV = {
     "Polonia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/poland1.xml.gz",
         "canali": {
             "TVP 1": _ch("https://sport.tvp.pl/", ["tvp 1", "tvp 1 hd", "tvp1"], ["tvp.1.pl", "tvp.1.hd.pl"]),
             "TVP 2": _ch("https://sport.tvp.pl/", ["tvp 2", "tvp 2 hd", "tvp2"], ["tvp.2.pl", "tvp.2.hd.pl"]),
@@ -713,6 +728,7 @@ PAESI_TV = {
     "Grecia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/greece1.xml.gz",
         "canali": {
             "ERT 1": _ch("https://www.ertflix.gr/", ["ert 1", "ert1", "ερτ 1", "ερτ1", "ετ1"], ["ert.1.gr", "ert1.gr", "ert.1.hd.gr"]),
             "ERT 2": _ch("https://www.ertflix.gr/", ["ert 2", "ert2", "ερτ 2", "ερτ2", "ερτ 2 σπορ", "ερτ2 σπορ", "ert 2 spor", "επτ 2", "ετ2"], ["ert.2.gr", "ert2.gr", "ert.2.hd.gr", "ert.2.spor.gr"]),
@@ -780,8 +796,8 @@ PAESI_TV = {
     },
     "Turchia": {
         "allow_auto": False,
-        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
-        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+        "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+        "epg_fallback_url": "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
         "canali": {
             "TRT 1": _ch("https://www.trtizle.com/canli/tv/trt-1", ["trt 1", "trt1", "trt 1 hd"], ["trt.1.tr", "trt1.tr", "trt.1.hd.tr"]),
             "TRT Spor": _ch("https://www.trtspor.com.tr/canli-yayin-izle/trt-spor", ["trt spor", "trt spor hd"], ["trt.spor.hd.tr", "trt.spor.tr", "trtspor.tr"], True),
@@ -798,6 +814,7 @@ PAESI_TV = {
     "Rep. Ceca": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/czechia1.xml.gz",
         "canali": {
             "ČT sport": _ch("https://sport.ceskatelevize.cz/", ["čt sport", "ct sport", "čt sport hd", "ct sport hd", "ct4 sport"], ["ct.sport.cz", "ctsport.cz", "ct.sport.hd.cz"], True),
             "ČT2": _ch("https://www.ceskatelevize.cz/ivysilani/", ["čt2", "ct2", "čt 2", "ct 2", "čt2 hd"], ["ct2.cz", "ct.2.cz"]),
@@ -922,6 +939,7 @@ PAESI_TV = {
     "Ungheria": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/hungary1.xml.gz",
         "canali": {
             "M4 Sport": _ch("https://mediaklikk.hu/m4-sport/", ["m4 sport", "m4 sport hd", "m4", "m4 sport+"], ["m4.sport.hu", "m4sport.hu", "m4.hu"], True),
             "Duna": _ch("https://mediaklikk.hu/duna/", ["duna", "duna tv", "duna hd"], ["duna.hu"]),
@@ -961,8 +979,7 @@ PAESI_TV = {
             "Arena Sport 1x2 RS": _ch("https://www.tvarenasport.com/", ["arena sport 1x2", "arena 1x2"], ["arena.sport.1x2.rs", "arena.1x2.rs"], True, "pay"),
         },
     },
-
-"Croazia": {
+    "Croazia": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "epg_fallback_url": "https://www.open-epg.com/files/croatia.xml.gz",
@@ -988,6 +1005,7 @@ PAESI_TV = {
     "Albania": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz",
+        "epg_fallback_url": "https://www.open-epg.com/files/albania1.xml.gz",
         "canali": {
             **{f"SuperSport {i}": _ch("https://www.digitalb.al/", [f"supersport {i}", f"supersport {i} hd", f"super sport {i}"], [f"supersport.{i}.al", f"supersport.{i}.hd.al"], True, "pay") for i in range(1, 8)},
             **{f"Tring Sport {i}": _ch("https://tring.al/", [f"tring sport {i}", f"tring sport {i} hd"], [f"tring.sport.{i}.hd.al", f"tring.sport.{i}.al"], True, "pay") for i in range(1, 8)},
@@ -1013,7 +1031,6 @@ PAESI_TV = {
             "SABC 1": _ch("https://www.sabcplus.com/", ["sabc 1", "sabc1", "sabc 1 hd"]),
             "SABC 2": _ch("https://www.sabcplus.com/", ["sabc 2", "sabc2", "sabc 2 hd"]),
             "SABC 3": _ch("https://www.sabcplus.com/", ["sabc 3", "sabc3", "sabc 3 hd", "s3"]),
-            "e.tv": _ch("https://www.etv.co.za/", ["e.tv", "etv", "e.tv hd"]),
             "SportyTV": _ch("https://tvguide.etv.co.za/guide/SportyTV%20SA", ["sportytv", "sporty tv", "sportytv sa", "sporty tv sa", "sportytv hd"], sport_only=True),
         },
     },
@@ -1315,6 +1332,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         (r"^now(?:\s*tv)?$|\bnow\s*tv\b", "https://www.nowtv.it/"),
         (r"\bprime\s*video\b", "https://www.primevideo.com/"),
         (r"\bdisney\s*\+", "https://www.disneyplus.com/"),
+        (r"\bsky\s*sports\b", "https://www.skysports.com/"),
         (r"\bred\s*bull\s*tv\b", "https://www.redbull.com/int-en/channels"),
         (r"\btriller\s*tv\b|\btrillertv\b", "https://www.trillertv.com/"),
         (r"\buefa\.tv\b|\buefa\s*tv\b", "https://www.uefa.tv/"),
@@ -1364,7 +1382,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         (r"\bmagenta\s*sport\b", "https://www.magentatv.gr/"),
         (r"\barena\s*(?:sport|premium|tenis|adrenalin)\b", "https://www.tvarenasport.com/"),
         (r"\bart\s*sport|\bart\s*motion|\bartmotion", "https://artmotion.net/"),
-        (r"\babema\b", "https://abema.tv/"),
+        (r"\babema(?:\s*tv)?\b", "https://abema.tv/"),
         (r"\btver\b", "https://tver.jp/live"),
         (r"\bcbc\s*(?:sports|gem)\b", "https://gem.cbc.ca/live"),
         (r"\bfin\s*tv\b", "https://www.federnuoto.it/"),
