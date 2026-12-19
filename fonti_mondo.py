@@ -59,7 +59,7 @@ _HARD_REPLAY_WM_RE = re.compile(
     r"recap|encores?|on\s*demand|big\s+bang\s+theory)\b",
     re.I,
 )
-_WINTER_SPORTS_WM = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio"}
+_WINTER_SPORTS_WM = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Slittino", "Pattinaggio"}
 _NA_OR_ASIA_WM_RE = re.compile(
     r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|"
     r"park\s+city|whistler|salt\s+lake|sun\s+valley|nakiska|craigleith|breckenridge|"
@@ -670,8 +670,12 @@ def _scrape_livesoccertv_channel(url, ch_name, paese, ch_link, by_pair_fx, tipo=
             ts_el = tr.find(attrs={"dv": True}) or tr.find(class_=re.compile(r"\bts\b"))
             if ts_el:
                 raw_ts = (ts_el.get("dv") or ts_el.get("data-timestamp") or ts_el.get("data-ts") or "").strip()
-                if raw_ts.isdigit() and int(raw_ts) > 1_700_000_000:
-                    dt_it = datetime.fromtimestamp(int(raw_ts), tz=timezone.utc).astimezone(ROME_TZ)
+                if raw_ts.isdigit():
+                    ts_val = int(raw_ts)
+                    if ts_val > 10_000_000_000:
+                        ts_val //= 1000
+                    if 1_700_000_000 < ts_val < 2_500_000_000:
+                        dt_it = datetime.fromtimestamp(ts_val, tz=timezone.utc).astimezone(ROME_TZ)
             if not dt_it:
                 mt = re.search(r"\b(\d{1,2}):(\d{2})\s*(am|pm)?\b", row_txt.lower())
                 if not mt:
@@ -1153,7 +1157,7 @@ def scarica_youtube_streams():
         ("IBU Biathlon (YouTube)", "YouTube", "biathlonworld", "https://www.youtube.com/@biathlonworld", True, "Biathlon & Fondo"),
         ("Skating ISU (YouTube)", "YouTube", "SkatingISU", "https://www.youtube.com/@SkatingISU", True, "Pattinaggio"),
         ("ISSF (YouTube)", "YouTube", "issfchannel", "https://www.youtube.com/@issfchannel", True, "Tiro a Segno"),
-        ("FIL Luge (YouTube)", "YouTube", "FILuge", "https://www.youtube.com/@FILuge", True, "Bob & Skeleton"),
+        ("FIL Luge (YouTube)", "YouTube", "FILuge", "https://www.youtube.com/@FILuge", True, "Slittino"),
         ("FIE Fencing (YouTube)", "YouTube", "FIEvideo", "https://www.youtube.com/@FIEvideo", True, "Scherma"),
         ("Power Volleyball (YouTube)", "YouTube", "PowerVolleyball", "https://www.youtube.com/@PowerVolleyball", True, "Pallavolo"),
         ("European Volleyball (YouTube)", "Europa", "CEVolleyball", "https://www.youtube.com/@CEVolleyball", True, "Pallavolo"),
@@ -1172,7 +1176,6 @@ def scarica_youtube_streams():
         ("CAF TV (YouTube)", "Africa YouTube", "CAFTV", "https://www.youtube.com/@CAFTV", True, "Calcio"),
         ("OFC Football (YouTube)", "Oceania YouTube", "OFCfootball", "https://www.youtube.com/@OFCfootball", True, "Calcio"),
         ("Telefe (YouTube)", "Argentina YouTube", "telefe", "https://www.youtube.com/@telefe", False, ""),
-        ("TV Pública (YouTube)", "Argentina YouTube", "TVPublicaArgentina", "https://www.youtube.com/@TVPublicaArgentina", False, ""),
         ("Gol Caracol (YouTube)", "Colombia YouTube", "golcaracol", "https://www.youtube.com/@golcaracol", True, "Calcio"),
         ("Deportes RCN (YouTube)", "Colombia YouTube", "DeportesRCN", "https://www.youtube.com/@DeportesRCN", True, "Calcio"),
         ("Azteca Deportes (YouTube)", "Messico YouTube", "aztecadeportes", "https://www.youtube.com/@aztecadeportes", True, ""),
