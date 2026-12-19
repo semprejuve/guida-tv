@@ -1,7 +1,7 @@
 {
-  "aggiornato": "18/12/2026 23:34",
+  "aggiornato": "19/12/2026 08:26",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 33,
+  "totale_gare_stagione": 35,
   "gare": [
     {
       "id": "sci_alpino_2026-12-18_sg_U_stmoritz",
@@ -38,6 +38,76 @@
       "fonte": "Wikipedia",
       "italiani_nota": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven",
       "commento": "Sofia Goggia: “Oggi era uno di quei giorni…Ritiro Brignone? Mi ha preso male: le ho mandato un messaggio…”. Non è stata la solita discesa all’attacco, tutta istinto e velocità pura, ma una prova di maturità e calcolo. Sulle nevi complicate della Corviglia, sferzate da nebbia, ven"
+    },
+    {
+      "id": "scherma_2026-12-18_sciabolaindividuale_M_x",
+      "data": "2026-12-18",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Sciabola Individuale (Uomini)",
+      "luogo": "",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Iaroslav Borisov",
+          "naz": "RUS",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Ivan Novikov",
+          "naz": "RUS",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Kaisei Sato / Semeon Ermakov",
+          "naz": "JPN",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Iaroslav Borisov (RUS). Completano il podio Ivan Novikov (RUS) e Kaisei Sato / Semeon Ermakov (JPN)."
+    },
+    {
+      "id": "scherma_2026-12-18_fiorettoindividuale_M_x",
+      "data": "2026-12-18",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Fioretto Individuale (Uomini)",
+      "luogo": "",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Abdelrahman Tolba",
+          "naz": "EGY",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Borys Budovskyi",
+          "naz": "CAN",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Mahel Boumaza / Zou Tianyi",
+          "naz": "FRA",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Abdelrahman Tolba (EGY). Completano il podio Borys Budovskyi (CAN) e Mahel Boumaza / Zou Tianyi (FRA)."
     },
     {
       "id": "bob_2026-12-18_monobob_F_cortina",
@@ -1228,6 +1298,16 @@
       "wr": 0
     },
     {
+      "atleta": "Abdelrahman Tolba",
+      "naz": "EGY",
+      "disciplina": "Scherma",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Adèle Gay",
       "naz": "FRA",
       "disciplina": "Atletica",
@@ -1301,6 +1381,16 @@
       "atleta": "Francesco Friedrich Simon Wulff Matthias Sommer Georg Fleischhauer",
       "naz": "GER",
       "disciplina": "Bob",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Iaroslav Borisov",
+      "naz": "RUS",
+      "disciplina": "Scherma",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1568,6 +1658,16 @@
       "wr": 0
     },
     {
+      "atleta": "Borys Budovskyi",
+      "naz": "CAN",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Daniel Grassl",
       "naz": "ITA",
       "disciplina": "Pattinaggio Artistico",
@@ -1641,6 +1741,16 @@
       "atleta": "Innes Fitzgerald",
       "naz": "GBR",
       "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Ivan Novikov",
+      "naz": "RUS",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1918,9 +2028,29 @@
       "wr": 0
     },
     {
+      "atleta": "Kaisei Sato",
+      "naz": "JPN",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Kévin Aymoz",
       "naz": "FRA",
       "disciplina": "Pattinaggio Artistico",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Mahel Boumaza",
+      "naz": "FRA",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -2028,6 +2158,16 @@
       "wr": 0
     },
     {
+      "atleta": "Semeon Ermakov",
+      "naz": "JPN",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Stephan Embacher",
       "naz": "AUT",
       "disciplina": "Salto con gli Sci",
@@ -2051,6 +2191,16 @@
       "atleta": "Victor Muffat-Jeandet",
       "naz": "FRA",
       "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Zou Tianyi",
+      "naz": "FRA",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
