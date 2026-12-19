@@ -1,6 +1,6 @@
 {
-  "ultimo_aggiornamento": "19/12/2026 alle 14:51",
-  "totale_eventi": 1135,
+  "ultimo_aggiornamento": "19/12/2026 alle 15:01",
+  "totale_eventi": 1120,
   "salute_fonti": {
     "calendari_base": 634,
     "oa_sport": 237,
@@ -13,19 +13,19 @@
     "raiplay_html": 17,
     "questaseratv": 14,
     "winter_venues_week": 41,
-    "epg": 642,
-    "fotmob_livesoccer": 722,
+    "epg": 632,
+    "fotmob_livesoccer": 696,
     "youtube": 3,
     "icc_tv": 4,
-    "sport_invernali_finali": 167,
+    "sport_invernali_finali": 174,
     "scarti_top": {
-      "match_sport_no_pair": 119,
+      "match_sport_no_pair": 114,
       "match_sconosciuto_non_risolto": 81,
-      "replica_notturna_calcio_rugby": 58,
       "pay_paese": 56,
-      "anchor_replica_non_team": 49,
-      "replica_storico_14gg": 38
+      "replica_notturna_calcio_rugby": 52,
+      "replica_storico_14gg": 38,
+      "fast_non_live": 37
     },
-    "durata_sec": 506.2
+    "durata_sec": 526.9
   }
 }
