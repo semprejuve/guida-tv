@@ -1404,7 +1404,7 @@ def genera_descrizione_evento(ev):
          base = "Staffetta a squadre (singolo uomini, singolo donne e doppio) valida per la Coppa del Mondo FIL."
      else:
          base = "Gara individuale cronometrata in due manche su pista artificiale ghiacciata (Coppa del Mondo FIL di Slittino)."
- elif sport == "Bob & Skeleton":
+     elif sport == "Bob & Skeleton":
      if "monobob" in low:
          base = "Gara individuale femminile su bob monoposto in due manche (Coppa del Mondo IBSF); vale la somma dei tempi."
      elif "skeleton" in low:
