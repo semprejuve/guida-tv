@@ -1398,21 +1398,21 @@ def genera_descrizione_evento(ev):
         else:
             base = "Gara di Sci di Fondo valida per il circuito internazionale FIS."
      elif sport == "Slittino":
-     if "doppio" in low:
-         base = "Gara a coppie su slitta ghiacciata in due manche cronometrate (Coppa del Mondo FIL di Slittino)."
-     elif "staffetta" in low:
-         base = "Staffetta a squadre (singolo uomini, singolo donne e doppio) valida per la Coppa del Mondo FIL."
-     else:
-         base = "Gara individuale cronometrata in due manche su pista artificiale ghiacciata (Coppa del Mondo FIL di Slittino)."
-     elif sport == "Bob & Skeleton":
-     if "monobob" in low:
-         base = "Gara individuale femminile su bob monoposto in due manche (Coppa del Mondo IBSF); vale la somma dei tempi."
-     elif "skeleton" in low:
-         base = "Discesa individuale prona (a testa in avanti) in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
-     elif "bob a 4" in low:
-         base = "Gara a equipaggi di 4 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF); vale la somma dei tempi."
-     else:
-         base = "Gara a equipaggi di 2 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
+        if "doppio" in low:
+            base = "Gara a coppie su slitta ghiacciata in due manche cronometrate (Coppa del Mondo FIL di Slittino)."
+        elif "staffetta" in low:
+            base = "Staffetta a squadre (singolo uomini, singolo donne e doppio) valida per la Coppa del Mondo FIL."
+        else:
+            base = "Gara individuale cronometrata in due manche su pista artificiale ghiacciata (Coppa del Mondo FIL di Slittino)."
+    elif sport == "Bob & Skeleton":
+        if "monobob" in low:
+            base = "Gara individuale femminile su bob monoposto in due manche (Coppa del Mondo IBSF); vale la somma dei tempi."
+        elif "skeleton" in low:
+            base = "Discesa individuale prona (a testa in avanti) in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
+        elif "bob a 4" in low:
+            base = "Gara a equipaggi di 4 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF); vale la somma dei tempi."
+        else:
+            base = "Gara a equipaggi di 2 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
     elif sport == "Pattinaggio":
         base = "Gare ad alta velocità su pista corta ad eliminazione diretta (circuito ISU)." if "short track" in low else ("Gara cronometrata su anello da 400m valida per la Coppa del Mondo ISU." if ("velocit" in low or "speed skating" in low) else "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio.")
     elif sport == "Equitazione":
