@@ -1,5 +1,5 @@
 {
-  "aggiornato": "19/12/2026 20:10",
+  "aggiornato": "19/12/2026 23:01",
   "totale": 70,
   "notizie": [
     {
@@ -45,20 +45,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Mondiali su Netflix, dagli USA pressioni sulla FIFA per le partite in chiaro",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://www.calcioefinanza.it/2026/12/19/mondiali-netflix-usa-pressioni-fifa-partite-in-chiaro/",
-      "fonte": "Calcio e Finanza",
-      "categoria": "🇮🇹 Italia",
-      "data_str": "19/12/2026",
-      "ts": 1797673639,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Serie A oggi gratis: guarda gratuitamente Roma-Juventus",
       "titolo_orig": "Serie A heute for free: Roma vs. Juventus kostenlos sehen",
       "riassunto": "",
@@ -74,7 +60,7 @@
       "titolo": "Oggi la sfida tra Milan e Como: il match in diretta in chiaro su DAZN",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://www.calcioefinanza.it/2026/12/19/come-vedere-milan-como-in-chiaro/",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jb2V0aGVOb1VxOFRnMGt6eENMUjlNZGtHbmpKQmliTXNVaHRGODNwdGM3Qzk5QlVfZE1XYXB4OFlqcXBUay10eWIzZHJjZEdaQVNfc0tIaFJMSDlrTmRENENxOFQ5Um12eXR1WDFFNTZZZG5zZ0tjWVhlS2V0UDA?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "🇮🇹 Italia",
       "data_str": "19/12/2026",
@@ -236,6 +222,20 @@
       "ts": 1797595161,
       "canali": [
         "France Télévisions"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
+      "titolo": "Netflix conferma l'accordo per la Coppa del Mondo FIFA con gli Stati Uniti",
+      "titolo_orig": "Netflix confirms US FIFA World Cup deal",
+      "riassunto": "Dopo molte speculazioni, Netflix ha ora confermato di aver acquisito i diritti esclusivi negli Stati Uniti per la Coppa del Mondo FIFA 2030 e 2034 sulla piattaforma di streaming. L'accordo comprende anche Porto Rico. Tutto...",
+      "url": "https://www.advanced-television.com/2026/12/18/netflix-confirms-us-fifa-world-cup-deal/",
+      "fonte": "Advanced Television",
+      "categoria": "🇪🇺 Europa & Coppe",
+      "data_str": "18/12/2026",
+      "ts": 1797591600,
+      "canali": [
+        "Netflix"
       ],
       "lingua": "Tradotta in IT"
     },
@@ -768,10 +768,10 @@
       "lingua": "IT"
     },
     {
-      "titolo": "NFL gratis: la partita da vedere su DAZN questa settimana",
-      "titolo_orig": "NFL gratuito: o jogo a ver no DAZN esta semana",
+      "titolo": "NFL gratis: come vedere la partita della settimana su DAZN",
+      "titolo_orig": "NFL gratis: cómo ver el partido de la semana en DAZN",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUExWUJLVEIzSkRhYVJ6MXhoMjdWRHh3RVNSWTJIS3JZZVVFUFlxWUdzekxjSVFGTGlXYXdKRjUzaC1UcVh0ZEl5TmZIZkdNNzI2QkRNZklMTGlwdGdOa20tRzg4azd3RGh5aTRNWUtJV2lBWG9OZ0Vqb3pMYVBYazNmdVl2WDNjaThYZE5yOG5jcTg3OUdXbg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemtTVHdwRzV6OGxtbzBRb3h2SzRteTJ6bEYtcEVfd0RSS2hnMENhaUZVc0c3Nm9VOEpNc1JibDV5RnRxcExYWHM5QjlXYndXdUJ3VzdpRkhDZmJ1d1pJTVJxajR2MkxPdVdXSUhGR282Qkw5dlg5Mi1UdmlKRWF4ZXB1VjVMdk8zclV2Ni1RTVE0RTRMd0E?oc=5",
       "fonte": "DAZN",
       "categoria": "📡 Media & Streaming",
       "data_str": "15/12/2026",
@@ -782,10 +782,10 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "NFL gratis: come vedere la partita della settimana su DAZN",
-      "titolo_orig": "NFL gratis: cómo ver el partido de la semana en DAZN",
+      "titolo": "NFL gratis: la partita da vedere su DAZN questa settimana",
+      "titolo_orig": "NFL gratuit: le match à regarder sur DAZN cette semaine",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemtTVHdwRzV6OGxtbzBRb3h2SzRteTJ6bEYtcEVfd0RSS2hnMENhaUZVc0c3Nm9VOEpNc1JibDV5RnRxcExYWHM5QjlXYndXdUJ3VzdpRkhDZmJ1d1pJTVJxajR2MkxPdVdXSUhGR282Qkw5dlg5Mi1UdmlKRWF4ZXB1VjVMdk8zclV2Ni1RTVE0RTRMd0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnhXM1FmaWE1VzB0MVo1ZTk5anQ4QjVPTkxYWU1qYzIybGc1RFlwOXAwOUZwbkZudTVrWnp0UjNKR2hWbm1fMkgybGZzdm5DZVFiVkhqcEh2OG5YUGttWjZwZ2RZajZQNFRVUk5IbzE5THBjS2RORU5hdVJxLUwzSnE1Y05DSGlQZkpv?oc=5",
       "fonte": "DAZN",
       "categoria": "📡 Media & Streaming",
       "data_str": "15/12/2026",
@@ -894,6 +894,20 @@
       "lingua": "Tradotta in IT"
     },
     {
+      "titolo": "Diritti TV, CDF: il FFF vicino all'accordo con France Télévisions",
+      "titolo_orig": "Droits TV, CDF: la FFF proche d’un accord avec France Télévisions",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWxSTmRVVGNSdVpnZWVjNU5fX3pBX1k4SlozdnpVSUt1blFYMkxxSWhiSjdJZmZNcVI3QXdITkVPbWp5dlFnREF6SkxkN3M2eVZJTHdBNFh5bFI2WXYzWXJBS1JIUlJvc0EtYmxYcHBnYmtmRDRtX2FfRkJkaFJjY0d5eW52V3h5OWFwc0FRODZFVTBIRW9KYU5CNDZ4aVBEcE9LZHB2dDlFYTlWUmdGcQ?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "📡 Media & Streaming",
+      "data_str": "14/12/2026",
+      "ts": 1797261307,
+      "canali": [
+        "France Télévisions"
+      ],
+      "lingua": "Tradotta in IT"
+    },
+    {
       "titolo": "International Swimming League 2026: ecco come vedere in diretta e gratis le stelle del nuoto europeo su DAZN",
       "titolo_orig": "International Swimming League 2026: So seht Ihr Europas Schwimmstars live und kostenlos auf DAZN",
       "riassunto": "",
@@ -936,30 +950,16 @@
       "lingua": "Tradotta in IT"
     },
     {
-      "titolo": "Béryl Gastaldello all'ISL All-Star Match 2026: come guardare la competizione in diretta e gratuitamente su DAZN?",
-      "titolo_orig": "Béryl Gastaldello à l'ISL All-Star Match 2026: Comment regarder la compétition en direct et gratuitement sur DAZN?",
+      "titolo": "Béryl Gastaldello all'ISL All-Star Match 2026: come vedere la competizione in diretta e gratis su DAZN",
+      "titolo_orig": "Béryl Gastaldello à l'ISL All-Star Match 2026: Comment regarder la compétition en direct et gratuitement sur DAZN",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWItS2Rjalh6OU1xdThGS1NpTW0xT1phYlMzVUJxNXVuNWIxUGJHTTdaTFZLNWcxQV83bS02TF9GU0FHT0xPYUhjcGUwTzhmNkRqOUNzc19waTZzRDM5cGJPSHFNOG1QbmVtQnpVODZtTFZjOXhpQ1BMWDByQ201Mk10d21jdFhkXy1QUENObjJMVkMtYVUweDFuYlRZSjlwd3VBbERuZnpkQ2l0Z2xIdnJmbzVmZlJKdFJmemoyQTA3TjdwQ3NuenZ6NElld3oxb0c4OUdQVTE0TE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVkYwaWc2U1poV0RCNkEwLWF1Q0tEN2pEc2pZVzBweU9fZEg5dDQyc0UyelBxWHZqOVVXTDRQSWpfUHQ1dUtmbDNwY2JUY29KTHRmRDdWSk5RVkI1dFFvSGx1dlRxTWpiSHNGbkVVS3o4LTZpNDlvb0NlNWF0S2JoYV84RlhqdHBpQmxGSHFmMF9hc3hlaGZqeklzd0ZWMDhpS016Z0s4VHB6b0xmWm5SRWYyRXM5OEFmNDhIUGlvR1BhemtYcnhrdTFHazc3WmxGZGJxM0FUd3F5bGs?oc=5",
       "fonte": "DAZN",
       "categoria": "📡 Media & Streaming",
       "data_str": "14/12/2026",
       "ts": 1797255176,
       "canali": [
         "DAZN"
-      ],
-      "lingua": "Tradotta in IT"
-    },
-    {
-      "titolo": "Sky: Dopo la perdita della Formula 1, questi diritti sportivi sono stati estesi",
-      "titolo_orig": "Sky: Nach Formel 1-Verlust wurden diese Sportrechte verlängert",
-      "riassunto": "Non devono essere considerati sostitutivi. Quali contratti sono stati ora prorogati a lungo termine. Il post Sky: Questi diritti sportivi sono stati estesi dopo la sconfitta della Formula 1 apparso per la prima volta sulla TELEVISIONE DIGITALE.",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/streaming/sky-nach-formel-1-verlust-wurden-diese-sportrechte-verlaengert-1193068/",
-      "fonte": "Digitalfernsehen.de",
-      "categoria": "🏅 Motori & Olimpici",
-      "data_str": "14/12/2026",
-      "ts": 1797245453,
-      "canali": [
-        "Sky Sport"
       ],
       "lingua": "Tradotta in IT"
     }
