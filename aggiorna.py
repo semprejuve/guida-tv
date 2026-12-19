@@ -14,6 +14,10 @@ from difflib import SequenceMatcher
 from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import requests
+try:
+    from lxml import etree as LET
+except ImportError:
+    LET = None
 from dati_tv import *
 from fonti_italia_eu import (
     LAST_IT_STATS,
@@ -72,7 +76,7 @@ DUBAI_TZ = ZoneInfo("Asia/Dubai")
 ALLOWED_PAY_COUNTRIES = {
     "Italia", "Germania", "Francia", "Inghilterra", "Spagna", "USA",
     "Romania", "Portogallo", "Polonia", "Turchia", "Rep. Ceca",
-    "Serbia", "Croazia", "Bosnia", "Albania", "Grecia",
+    "Serbia", "Croazia", "Bosnia", "Albania", "Grecia", "Bulgaria",
 }
 STREAMING_MULTI_CHANS = {
     "NOW", "DAZN IT", "Discovery+", "HBO Max IT", "Prime Video IT", "Disney+ IT",
@@ -103,23 +107,25 @@ PRESHOW_RE = re.compile(
     re.I,
 )
 OPEN_EPG_FALLBACKS = {
-    "Francia": "https://www.open-epg.com/files/france1.xml.gz",
-    "Spagna": "https://www.open-epg.com/files/spain1.xml.gz",
-    "Polonia": "https://www.open-epg.com/files/poland1.xml.gz",
-    "Portogallo": "https://www.open-epg.com/files/portugal1.xml.gz",
-    "Grecia": "https://www.open-epg.com/files/greece1.xml.gz",
+    "Italia": "https://www.open-epg.com/files/italy.xml.gz",
+    "Germania": "https://www.open-epg.com/files/germany.xml.gz",
+    "Francia": "https://www.open-epg.com/files/france.xml.gz",
+    "Inghilterra": "https://www.open-epg.com/files/unitedkingdom.xml.gz",
+    "Spagna": "https://www.open-epg.com/files/spain.xml.gz",
+    "Polonia": "https://www.open-epg.com/files/poland.xml.gz",
+    "Portogallo": "https://www.open-epg.com/files/portugal.xml.gz",
+    "Grecia": "https://www.open-epg.com/files/greece.xml.gz",
     "Turchia": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
-    "Rep. Ceca": "https://www.open-epg.com/files/czechia1.xml.gz",
-    "Ungheria": "https://www.open-epg.com/files/hungary1.xml.gz",
-    "Albania": "https://www.open-epg.com/files/albania1.xml.gz",
-    "Svezia": "https://www.open-epg.com/files/sweden1.xml.gz",
-    "Norvegia": "https://www.open-epg.com/files/norway1.xml.gz",
-    "Finlandia": "https://www.open-epg.com/files/finland1.xml.gz",
-    "Canada": "https://www.open-epg.com/files/canada1.xml.gz",
-    "USA": "https://www.open-epg.com/files/unitedstates1.xml.gz",
-    "Romania": "https://www.open-epg.com/files/romania1.xml.gz",
+    "Rep. Ceca": "https://www.open-epg.com/files/czechia.xml.gz",
+    "Ungheria": "https://www.open-epg.com/files/hungary.xml.gz",
+    "Albania": "https://www.open-epg.com/files/albania.xml.gz",
+    "Svezia": "https://www.open-epg.com/files/sweden.xml.gz",
+    "Norvegia": "https://www.open-epg.com/files/norway.xml.gz",
+    "Finlandia": "https://www.open-epg.com/files/finland.xml.gz",
+    "Canada": "https://www.open-epg.com/files/canada.xml.gz",
+    "USA": "https://www.open-epg.com/files/unitedstates.xml.gz",
+    "Romania": "https://www.open-epg.com/files/romania.xml.gz",
 }
-
 _EPG_LOCAL = threading.local()
 _EPGSHARE_SEM = threading.Semaphore(8)
 
@@ -709,7 +715,7 @@ def _winter_live_hour_ok(dt, low_txt):
 
 def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_dates=None):
     risultati, tv8_differite, tv8_dirette, it_events, it_dates = [], tv8_differite or [], tv8_dirette or [], it_events or [], it_dates or set()
-    WINTER_SPORTS_SET = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio"}
+    WINTER_SPORTS_SET = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Slittino", "Pattinaggio"}
     it_winter_days = {(e.get("data"), e.get("sport")) for e in it_events if e.get("sport") in WINTER_SPORTS_SET}
     TRUSTED_WINTER_EPG_CHANS = {
         "Rai 1", "Rai 2", "Rai Sport", "FISG TV", "Eurosport 1 IT", "Eurosport 2 IT", "Eurosport 1 DE", "Eurosport 2 DE",
@@ -738,7 +744,7 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         is_epgshare = "epgshare01.online" in epg_url
         acquired = False
         if is_epgshare:
-            wait_deadline = time.monotonic() + 120.0
+            wait_deadline = time.monotonic() + 60.0
             while not stop_event.is_set() and time.monotonic() < wait_deadline:
                 if _EPGSHARE_SEM.acquire(timeout=0.5):
                     acquired = True
@@ -750,7 +756,7 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
             if stop_event.is_set():
                 return None
             sess = _get_epg_session()
-            deadline = time.monotonic() + 35.0
+            deadline = time.monotonic() + 20.0
             with sess.get(epg_url, timeout=(6, 15), stream=True) as resp:
                 if resp.status_code != 200:
                     print(f"⚠️ EPG HTTP {resp.status_code}: {epg_url}")
@@ -798,7 +804,12 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         matched_ids, count, root, auto_chans = {}, 0, None, set()
         try:
             with gzip.GzipFile(fileobj=io.BytesIO(raw_bytes)) as gz:
-                for event_xml, elem in ET.iterparse(gz, events=("start", "end")):
+              xml_iter = (
+                  (("end", el) for _, el in LET.iterparse(gz, events=("end",), tag=("channel", "programme"), recover=True))
+                  if LET is not None
+                  else ET.iterparse(gz, events=("start", "end"))
+              )
+              for event_xml, elem in xml_iter:
                     if stop_event.is_set():
                         return local_res, 0
                     if event_xml == "start":
@@ -1112,7 +1123,7 @@ def _non_team_anchor_key(ev):
         m_d = re.search(r"\b(10|25|50)\s*metr", low)
         if weapon:
             return ("shoot", weapon, gen, m_d.group(1) if m_d else "")
-    elif sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton"):
+    elif sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Slittino"):
         disc = next((lbl for kw, lbl in (
             ("ski cross", "skicross"), ("skicross", "skicross"), ("dual moguls", "dualmoguls"), ("moguls", "moguls"), ("aerials", "aerials"),
             ("big air", "bigair"), ("slopestyle", "slopestyle"), ("halfpipe", "halfpipe"), ("snowboard cross", "sbx"),
@@ -1386,8 +1397,22 @@ def genera_descrizione_evento(ev):
             base = "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
         else:
             base = "Gara di Sci di Fondo valida per il circuito internazionale FIS."
-    elif sport == "Bob & Skeleton":
-        base = "Gara individuale femminile su pista di ghiaccio in 2 manche (Coppa del Mondo IBSF)." if "monobob" in low else ("Discesa individuale su slitta a testa in avanti in 2 manche (Coppa del Mondo IBSF)." if "skeleton" in low else ("Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)." if "slittino" in low else "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."))
+    elif sport == "Slittino":
+     if "doppio" in low:
+         base = "Gara a coppie su slitta ghiacciata in due manche cronometrate (Coppa del Mondo FIL di Slittino)."
+     elif "staffetta" in low:
+         base = "Staffetta a squadre (singolo uomini, singolo donne e doppio) valida per la Coppa del Mondo FIL."
+     else:
+         base = "Gara individuale cronometrata in due manche su pista artificiale ghiacciata (Coppa del Mondo FIL di Slittino)."
+ elif sport == "Bob & Skeleton":
+     if "monobob" in low:
+         base = "Gara individuale femminile su bob monoposto in due manche (Coppa del Mondo IBSF); vale la somma dei tempi."
+     elif "skeleton" in low:
+         base = "Discesa individuale prona (a testa in avanti) in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
+     elif "bob a 4" in low:
+         base = "Gara a equipaggi di 4 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF); vale la somma dei tempi."
+     else:
+         base = "Gara a equipaggi di 2 atleti in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
     elif sport == "Pattinaggio":
         base = "Gare ad alta velocità su pista corta ad eliminazione diretta (circuito ISU)." if "short track" in low else ("Gara cronometrata su anello da 400m valida per la Coppa del Mondo ISU." if ("velocit" in low or "speed skating" in low) else "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio.")
     elif sport == "Equitazione":
@@ -1427,7 +1452,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
     BACK_TO_BACK_SPORTS = {"NBA", "Basket", "Hockey su ghiaccio", "Baseball", "College Basket (NCAA)"}
     STRICT_FREE_WORLD = {"Svezia", "Norvegia", "Danimarca", "Finlandia", "Irlanda", "Olanda", "Slovacchia", "Lussemburgo", "Lituania", "Lettonia", "Ucraina", "Slovenia", "Estonia", "Islanda", "Georgia", "Macedonia del Nord", "Montenegro", "Moldavia", "Israele", "Russia", "Australia", "Nuova Zelanda", "Canada", "Giappone", "Corea del Sud", "Indonesia", "Malesia", "Singapore", "Hong Kong", "Thailandia", "Kazakistan", "India", "Messico", "Argentina", "Cile", "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana", "El Salvador", "Panama", "Honduras", "Guatemala", "Sudafrica", "Ghana", "Senegal", "Nigeria", "Kenya", "Emirati Arabi", "Egitto", "Bulgaria", "Malta"}
     LATAM_COUNTRIES = {"Messico", "Argentina", "Cile", "Colombia", "Perù", "Uruguay", "Ecuador", "Costa Rica", "Rep. Dominicana", "El Salvador", "Panama", "Honduras", "Guatemala"}
-    WINTER_SPORTS = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Biathlon & Fondo", "Pattinaggio"}
+    WINTER_SPORTS = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Slittino", "Biathlon & Fondo", "Pattinaggio"}
     NON_PAIR_SPORTS = WINTER_SPORTS | {"Equitazione", "Scherma", "Tiro a Segno", "Nuoto", "Atletica", "Ginnastica", "Ciclismo", "UFC & MMA", "Motorsport", "Golf", "Vela", "Triathlon"}
     MATCH_SPORTS = {"Calcio", "NBA", "Basket", "College Basket (NCAA)", "Football Americano", "College Football", "Pallavolo", "Pallanuoto", "Pallamano", "Rugby", "Hockey su ghiaccio", "Baseball", "Futsal"}
 
@@ -1829,7 +1854,7 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
 def deduplica(eventi, manuali=None):
     manual_ids = {id(m) for m in (manuali or [])}
     manual_slots = {(m.get("data", ""), m.get("sport", ""), m.get("canale", "")) for m in (manuali or [])}
-    WINTER_DEDUP = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio"}
+   WINTER_DEDUP = {"Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Slittino", "Pattinaggio"}
     NON_PAIR_DEDUP = WINTER_DEDUP | {"Equitazione", "Scherma", "Ciclismo", "UFC & MMA", "Motorsport", "Golf", "Vela", "Triathlon", "Tiro a Segno", "Nuoto", "Atletica", "Ginnastica"}
     ordinati = sorted(eventi, key=lambda x: (0 if id(x) in manual_ids else (5 if x.get("tipo") == "notv" else (1 if not x.get("_epg") and x.get("_live") else (2 if not x.get("_epg") else (3 if x.get("_live") else 4)))), x.get("data", ""), x.get("ora", ""), -len(x.get("evento", ""))))
     visti_exact, visti_canale_match, visti_ch_slot_basket, puliti = set(), {}, {}, []
@@ -1935,7 +1960,42 @@ def genera_disney_it(real_fixtures):
 def genera_prime_video_it(real_fixtures):
     return [{"data": fx["dt"].strftime("%Y-%m-%d"), "ora": fx["dt"].strftime("%H:%M"), "sport": "NBA", "competizione": "NBA", "evento": f"{fx['t1']} - {fx['t2']}", "paese": "Italia", "canale": "Prime Video IT", "link": "https://www.primevideo.com/", "tipo": "pay", "_live": True, "_raw": f"NBA {fx['t1']} - {fx['t2']}"} for fx in real_fixtures if MIN_DT <= fx["dt"] <= MAX_DT and fx.get("sport") == "NBA" and fx.get("comp") == "NBA" and any("PRIME" in n or "AMAZON" in n for n in fx.get("nets", set()))]
 
-
+def genera_mondiale_volley_e_wbd_3gg(real_fixtures):
+    out, seen = [], set()
+    end_3d = NOW + timedelta(days=3)
+    for fx in real_fixtures:
+        dt_fx = fx.get("dt")
+        if not dt_fx or not (MIN_DT <= dt_fx <= MAX_DT):
+            continue
+        sp, comp = fx.get("sport", ""), fx.get("comp") or ""
+        t1, t2 = fx.get("t1", ""), fx.get("t2", "")
+        if sp == "Pallavolo" and "mondiale per club" in comp.lower() and t1 and t2:
+            ev_tit = f"{t1} - {t2}"
+            extras = [
+                ("Europa", "VBTV", "https://tv.volleyballworld.com/", "pay"),
+                ("Italia", "DAZN IT", "https://www.dazn.com/it-IT/home", "pay"),
+                ("Polonia", "Polsat Sport 3", "https://www.polsatsport.pl/", "pay"),
+                ("Albania", "SuperSport 1", "https://www.digitalb.al/", "pay"),
+                ("Bulgaria", "MAX Sport 1", "https://www.a1.bg/max-sport", "pay"),
+            ]
+            if "femminil" in comp.lower():
+                extras.append(("Turchia", "HT Spor", "https://www.htspor.com/", "free"))
+                extras.append(("Perù", "Latina PE", "https://www.latina.pe/tvenvivo", "free"))
+            for p_e, ch_e, lk_e, tp_e in extras:
+                k = (dt_fx.strftime("%Y-%m-%d"), dt_fx.strftime("%H:%M"), ch_e, ev_tit.lower())
+                if k not in seen:
+                    seen.add(k)
+                    out.append({"data": dt_fx.strftime("%Y-%m-%d"), "ora": dt_fx.strftime("%H:%M"), "sport": sp, "competizione": comp, "evento": ev_tit, "paese": p_e, "canale": ch_e, "link": lk_e, "tipo": tp_e, "_live": True, "_fx_confirmed": True, "_raw": f"{comp} {ev_tit}"})
+        # Copertura WBD 3 giorni anticipata per sport invernali confermati dal calendario FISI/IBU
+        if sp in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Slittino") and dt_fx <= end_3d:
+            raw_w = fx.get("raw") or comp
+            comp_w, ev_w = arricchisci_epg(raw_w, "", raw_w, "", sp, "Italia", dt=dt_fx)
+            for ch_w, lk_w in (("Discovery+", "https://www.discoveryplus.com/it/sport"), ("HBO Max IT", "https://www.max.com/")):
+                k = (dt_fx.strftime("%Y-%m-%d"), sp, ch_w, ev_w.lower())
+                if ev_w and k not in seen:
+                    seen.add(k)
+                    out.append({"data": dt_fx.strftime("%Y-%m-%d"), "ora": dt_fx.strftime("%H:%M"), "sport": sp, "competizione": comp_w, "evento": ev_w, "paese": "Italia", "canale": ch_w, "link": lk_w, "tipo": "pay", "_live": True, "_raw": raw_w})
+    return out
 def main():
     t0 = time.monotonic()
     manuali, hidden_rules = carica_manuali()
@@ -1958,6 +2018,7 @@ def main():
         + scarica_destination_calcio(real_fixtures) + scarica_dazn_free_multi(real_fixtures)
         + scarica_cbc_sports_ca() + scarica_yahoo_sports_euroleague(real_fixtures)
         + genera_serie_b_it(real_fixtures) + genera_disney_it(real_fixtures) + genera_prime_video_it(real_fixtures)
+        + genera_mondiale_volley_e_wbd_3gg(real_fixtures)
         + scarica_plus_fifa_free(real_fixtures) + scarica_livesportsontv_usa_canada(real_fixtures)
         + fm_evs + scarica_footyassist_backup(real_fixtures) + scarica_worldsoccertalk_usa(real_fixtures)
         + scarica_xsports_br() + scarica_futebolnatv_br() + scarica_auvaromaia_br()
@@ -1974,7 +2035,7 @@ def main():
     finali = deduplica(tutti_live, manuali)
     salva_storico_match(real_fixtures, finali, past_history=past_history)
 
-    winter_cnt = sum(1 for e in finali if e.get("sport") in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Pattinaggio"))
+    winter_cnt = sum(1 for e in finali if e.get("sport") in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Biathlon & Fondo", "Bob & Skeleton", "Slittino", "Pattinaggio"))
     if finali:
         with open("eventi.json", "w", encoding="utf-8") as f:
             json.dump(finali, f, ensure_ascii=False, indent=2)
