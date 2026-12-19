@@ -1397,7 +1397,7 @@ def genera_descrizione_evento(ev):
             base = "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
         else:
             base = "Gara di Sci di Fondo valida per il circuito internazionale FIS."
-     elif sport == "Slittino":
+    elif sport == "Slittino":
         if "doppio" in low:
             base = "Gara a coppie su slitta ghiacciata in due manche cronometrate (Coppa del Mondo FIL di Slittino)."
         elif "staffetta" in low:
