@@ -36268,5 +36268,65 @@
       "newyorkknicks"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "clubbrugge",
+      "sportingdecharleroi"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "astonvilla",
+      "leedsunited"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "09:32",
+    "sport": "Slittino",
+    "pair": [
+      "singolodonne",
+      "yanqing"
+    ],
+    "comp": "Coppa del Mondo • Yanqing (Cina)"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "20:00",
+    "sport": "Rugby",
+    "pair": [
+      "castlefordtigers",
+      "warringtonwolves"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "20:30",
+    "sport": "NBA",
+    "pair": [
+      "bostonceltics",
+      "miamiheat"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "23:00",
+    "sport": "NBA",
+    "pair": [
+      "losangeleslakers",
+      "philadelphia76ers"
+    ],
+    "comp": "NBA"
   }
 ]
