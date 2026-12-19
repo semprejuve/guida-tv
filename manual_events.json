@@ -1,17 +1,6 @@
 {
   "aggiunti": [
     {
-      "data": "2026-12-14",
-      "ora": "20:45",
-      "sport": "Calcio",
-      "competizione": "Serie A",
-      "evento": "Juventus - Monza",
-      "paese": "Italia",
-      "canale": "Dazn app gratis (FR)",
-      "link": "https://www.google.com/search?q=Dazn%20app%20gratis%20(FR)%20live",
-      "tipo": "free"
-    },
-    {
       "data": "2026-12-19",
       "ora": "15:30",
       "sport": "Calcio",
@@ -43,13 +32,18 @@
       "canale": "Abema TV",
       "link": "https://www.google.com/search?q=Abema%20TV%20live",
       "tipo": "free"
+    },
+    {
+      "data": "2027-01-03",
+      "ora": "20:45",
+      "sport": "Calcio",
+      "competizione": "Ligue 1",
+      "evento": "Lens - Psg",
+      "paese": "Germania",
+      "canale": "Dazn free (DE)",
+      "link": "https://www.google.com/search?q=Dazn%20free%20(DE)%20live",
+      "tipo": "free"
     }
   ],
-  "nascosti": [
-    {
-      "data": "2026-12-13",
-      "sport": "Football Americano",
-      "evento": "CAVALARIA 2 DE JULHO - LOCOMOTIVA F.A"
-    }
-  ]
+  "nascosti": []
 }
