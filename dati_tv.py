@@ -291,6 +291,7 @@ HANDBALL_EURO_REGEX = (
     r"polonia|pol[óo]nia|polen|polska|polsko|lengyelorsz[áa]g|slovenia|eslov[ée]nia|slowenien|slovenija|s[łl]owenia|szlov[ée]nia|montenegro|crna\s+gora|montenegru|[čc]ern[áa]\s+hora|"
     r"islanda|isl[âa]ndia|island|izland|turchia|turquia|turqu[íi]a|t[üu]rkei|t[öo]r[öo]korsz[áa]g|turska|ucraina|ucr[âa]nia|ukraine|ukrajna|ukrajina|grecia|gr[ée]cia|griechenland|gr[čc]ka|croazia|hrvatska|horv[áa]torsz[áa]g|"
     r"romania|rom[âa]nia|rum[äa]nien|rom[áa]nia|rumunija|rumunjska|rumunsko|serbia|srbija|serbien|szerbia|austria|austrija|[öo]sterreich|svizzera|schweiz|suisse|[šs]vajcarska|[šs]vicarska|cechia|czech|tschechien|[čc]esko|[čc]e[šs]ka|slovacchia|slovakia|slovensko|slova[čc]ka|"
+    r"italia|italy|arabia\s+saudita|ar[áa]bia\s+saudita|saudi\s+arabia|mundial|world|"
     r"farska\s+ostrva|farski\s+otoci|egipat|tunis|angola|japan|brazil|ju[žz]na\s+koreja|magdeburg|flensburg|kiel|f[üu]chse|f[üu]sche|veszpr[ée]m|szeged|gy[őo]r\w*|ferencv[áa]ros|\bftc\b|kielce|wis[łl]a|p[łl]ock|"
     r"aalborg|\bgog\b|esbjerg|odense|ikast|kolstad|storhamar|sola|pelister|zagreb|nex[eè]|dinamo\s+bucure|csm\s+bucure|bistri[țt]a|valcea|krim|budu[ćc]nost|metz|brest|nantes|montpellier|psg|bar[çc]a|bidasoa|granollers|sporting\s+cp|porto|δανία|ελλάδα|ισπανία|χάντμπολ)\b"
 )
@@ -339,7 +340,8 @@ REGOLE_SPORT = [
     ("Equitazione", [r"\bequitazione\b", r"\bequestrian\b", r"\bdressage\b", r"\bdressur\b", r"\bsalto\s+ostacoli\b", r"\bshow\s+jumping\b", r"\bspringreiten\b", r"\bconcorso\s+completo\b", r"\beventing\b", r"\bfei\s+(?:world\s+cup|dressage|jumping|eventing|tv)\b", r"\bfei\s+tv\b"]),
     ("Cricket", [r"\bcricket\b", r"\bicc\b", r"\bt20i?\b", r"\bodi\b", r"\bipl\b", r"\bbig\s*bash\b", r"\bkfc\s*bbl\b", r"\bbbl\b", r"\b(?:renegades|scorchers|sixers|hurricanes|strikers)\b", r"\btest\s+match\b", r"\btest\s+cricket\b", r"\btest\s+series\b"]),
     ("Tiro a Segno", [r"\btiro\s+a\s+segno\b", r"\btiro\s+a\s+volo\b", r"\bshooting\b", r"\bissf\b", r"\bcarabina\b", r"\bpistola\b(?=.*\b(?:10|25|50|metr|aria|sportiv|automatic|tiro|issf|world\s+cup|coppa|olimp)\b)", r"\bfossa\s+olimpica\b", r"\b(?:skeet|trap)\b(?=.*\b(?:issf|tiro|shooting|coppa\s+del\s+mondo|world\s+cup|olimp|mondiali|europei)\b)", r"\bsportovn[íi]\s+st[řr]elb[aě]\b", r"\bsportschie[ßs]en\b"]),
-    ("Bob & Skeleton", [r"\bbob\s+a\s+[24]\b", r"\bbob\b(?=.*\b(?:ibsf|skeleton|slittino|coppa\s+del\s+mondo|world\s+cup|weltcup|igls|innsbruck|cortina|winterberg|altenberg|sigulda|st\.?\s*moritz|lake\s+placid|manche|lauf)\b)", r"\bbobsleigh\b", r"\bskeleton\b", r"\bslittino\b", r"\bluge\b", r"\brodeln\b", r"\brennrodeln\b", r"\bmonobob\b", r"\b(?:2er|4er)[\s-]*bob\b", r"\bzweierbob\b", r"\bviererbob\b", r"\bfil\s+luge\b", r"\bsanki\b", r"\bsan[ěe]\b"]),
+    ("Slittino", [r"\bslittino\b", r"\bluge\b", r"\brodeln\b", r"\brennrodeln\b", r"\bfil\s+luge\b", r"\bsanki\b", r"\bsan[ěe]\b"]),
+    ("Bob & Skeleton", [r"\bbob\s+a\s+[24]\b", r"\bbob\b(?=.*\b(?:ibsf|skeleton|coppa\s+del\s+mondo|world\s+cup|weltcup|igls|innsbruck|cortina|winterberg|altenberg|sigulda|st\.?\s*moritz|lake\s+placid|manche|lauf)\b)", r"\bbobsleigh\b", r"\bskeleton\b", r"\bmonobob\b", r"\b(?:2er|4er)[\s-]*bob\b", r"\bzweierbob\b", r"\bviererbob\b"]),
     ("College Football", [r"\bcollege football\b", r"\bncaa football\b", r"\bncaaf\b"]),
     ("Football Americano", [r"\bnfl\b", r"\bfoot us\b", r"\bfutebol americano\b", r"\bfootball americano\b", r"\bamerican football\b", r"\bfútbol americano\b", r"\bamerikai futball\b", r"\bamerický fotbal\b", r"\bsuper bowl\b", r"\bran football\b", r"\bflag football\b", r"red\s*zone", r"американский футбол"]),
     ("Formula 1", [r"\bformula 1\b", r"\bf[óo]rmula 1\b", r"\bformula uno\b", r"\bformel 1\b", r"\bformule 1\b", r"\bforma-?1\b", r"\bf1\b", r"\bgran premio di f1\b", r"\bgarage f1\b", r"\bformula\s*e\b", r"\be-?prix\b", r"формула[\s-]?1", r"φόρμουλα\s*1"]),
@@ -838,8 +840,8 @@ EURO_PHRASES_IT = [
     (r"\bcurych\b|\bz[üu]rich\b|\bzurych\b", "Zurigo"), (r"\b[žz]eneva\b|\bgen[èe]ve\b|\bgenewa\b", "Ginevra"),
     (r"\bberl[íi]n\b|\bberl[íi]n[ěe]\b", "Berlino"), (r"\bkol[íi]n\b|\bk[öo]ln\b|\bkolonia\b", "Colonia"), (r"\bpraha\b|\bprague\b|\bpraga\b", "Praga"),
     (r"\b[řr][íi]m\b|\b[řr][íi]m[ěe]\b|\brzym\b", "Roma"), (r"\bmil[áa]n\b|\bmediolan\b", "Milan"), (r"\btur[íi]n\b|\bturyn\b", "Torino"), (r"\bneapol\b", "Napoli"), (r"\bjanov\b|\bgenua\b", "Genoa"),
+    (r"\btajiquist[aã]o\b|\btajikistan\b", "Tagikistan"), (r"\bduchanbe\b", "Dushanbe"), (r"\bar[áa]bia\s+saudita\b", "Arabia Saudita"),
 ]
-
 _NBA_FRANCHISES_RE = re.compile(
     r"\b(?:hawks|celtics|nets|hornets|bulls|cavaliers|cavs|mavericks|mavs|nuggets|pistons|warriors|"
     r"rockets|pacers|clippers|lakers|grizzlies|heat|bucks|timberwolves|wolves|pelicans|knicks|"
@@ -1187,12 +1189,12 @@ def estrai_winter_dettagli(sport, full_text, title_text="", dt=None):
                 seg = " • Programma Corto" if re.search(r"short|corto|kurz", low) else (" • Programma Libero" if re.search(r"free|libero|k[üu]r", low) else (" • Gala" if "gala" in low else ""))
                 return f"Pattinaggio di Figura{seg}"
             return "Pattinaggio"
+        if sport == "Slittino":
+            kind = " • Doppio" if re.search(r"\b(?:doppio|doubles|doppelsitzer)\b", low) else (" • Staffetta" if re.search(r"\b(?:staffetta|relay)\b", low) else (" • Singolo" if re.search(r"\b(?:singolo|singles|einsitzer)\b", low) else ""))
+            return f"Slittino{kind}"
         if sport == "Bob & Skeleton":
             if re.search(r"\bskeleton\b", low):
                 return "Skeleton"
-            if re.search(r"\bslittino|\bluge\b|\brennrodeln\b|\brodeln\b|\bsanki\b|\bsan[ěe]\b", low):
-                kind = " • Doppio" if re.search(r"\b(?:doppio|doubles|doppelsitzer)\b", low) else (" • Staffetta" if re.search(r"\b(?:staffetta|relay)\b", low) else (" • Singolo" if re.search(r"\b(?:singolo|singles|einsitzer)\b", low) else ""))
-                return f"Slittino{kind}"
             if re.search(r"\bmonobob\b", low):
                 return "Monobob"
             if re.search(r"\bbob\s*a\s*4|\bfour-?man|\bviererbob\b|\b4er[\s-]*bob\b", low):
@@ -1382,7 +1384,7 @@ def _estrai_dettaglio_desc(desc, sport):
 def arricchisci_epg(title, sub_title, desc, cats, sport, paese, dt=None):
     t, st, d = _norm_apos(title).strip(), _norm_apos(sub_title).strip(), _norm_apos(desc).strip()
     head_info, all_info = f"{t} {st} {cats}".strip(), f"{t} {st} {d}".strip()
-    if sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Biathlon & Fondo", "Pattinaggio"):
+    if sport in ("Sci Alpino", "Sci Freestyle", "Snowboard", "Bob & Skeleton", "Slittino", "Biathlon & Fondo", "Pattinaggio"):
         return estrai_winter_dettagli(sport, all_info, title_text=f"{t} {st}".strip(), dt=dt)
     if sport in ("MotoGP", "Formula 1", "Motorsport"):
         return estrai_motori_dettagli(sport, t, st, d, dt=dt)
