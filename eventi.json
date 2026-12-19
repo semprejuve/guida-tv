@@ -578,18 +578,6 @@
   {
     "data": "2026-12-19",
     "ora": "09:30",
-    "sport": "Pallamano",
-    "competizione": "Europa League",
-    "evento": "Sesvete - Savehof",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale EHF di pallamano (Europa League)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "09:30",
     "sport": "Slittino",
     "competizione": "Coppa del Mondo",
     "evento": "Slittino • Singolo Donne",
@@ -2414,30 +2402,6 @@
   {
     "data": "2026-12-19",
     "ora": "14:07",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Engelberg",
-    "evento": "Salto con gli Sci LH Donne - Engelberg",
-    "paese": "YouTube",
-    "canale": "FIS TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=ThjaX2sKGVM",
-    "tipo": "free",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:07",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Uomini (2ª Manche)",
-    "paese": "YouTube",
-    "canale": "FIS TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=jv-epaJDpSc",
-    "tipo": "free",
-    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:07",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina",
     "evento": "Bob - Cortina",
@@ -2470,6 +2434,30 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:26",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • Engelberg",
+    "evento": "Salto con gli Sci LH Donne - Engelberg",
+    "paese": "YouTube",
+    "canale": "FIS TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=ThjaX2sKGVM",
+    "tipo": "free",
+    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "14:26",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Uomini (2ª Manche)",
+    "paese": "YouTube",
+    "canale": "FIS TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=jv-epaJDpSc",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-19",
@@ -2631,18 +2619,6 @@
     "data": "2026-12-19",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Benevento - Pisa",
-    "paese": "Europa",
-    "canale": "Destination Calcio TV",
-    "link": "https://tv.destinationcalcio.com/",
-    "tipo": "free",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Sassuolo - Parma",
     "paese": "Francia",
@@ -2655,42 +2631,6 @@
     "data": "2026-12-19",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Rangers Vicenza - Sudtirol",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Carrarese - US Avellino",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Juve Stabia - Mantova",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Sassuolo - Parma",
     "paese": "Italia",
@@ -2703,25 +2643,13 @@
     "data": "2026-12-19",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Benevento - Pisa",
+    "competizione": "Serie A",
+    "evento": "Ascoli - Modena",
     "paese": "Italia",
     "canale": "DAZN IT",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Padova - Cesena",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
+    "descrizione": "Massima divisione del campionato italiano di calcio."
   },
   {
     "data": "2026-12-19",
@@ -3028,19 +2956,7 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Montpellier - La Tamponnaise",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 4",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
-    "evento": "FC Chambly - Epinal",
+    "evento": "Chambly - Épinal",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 5",
     "link": "https://www.beinsports.com/fr-fr",
@@ -3052,21 +2968,9 @@
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "ES Thaon - US Quevilly",
+    "evento": "Thaon - Quevilly",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 6",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
-    "evento": "Saint-Pryvé Saint Hilaire - Orléans",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 8",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
     "descrizione": "Coupe de France, coppa nazionale francese."
@@ -3449,18 +3353,6 @@
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Southampton - Blackburn Rovers",
-    "paese": "Croazia",
-    "canale": "Arena Sport 6 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Southampton - Blackburn",
     "paese": "Croazia",
     "canale": "Arena Sport 6 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -3938,18 +3830,6 @@
   {
     "data": "2026-12-19",
     "ora": "16:00",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Leicester Tigers - Sale Sharks",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Champions Cup)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Manchester City - Hull City",
@@ -4406,18 +4286,6 @@
   {
     "data": "2026-12-19",
     "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Slovan Bratislava - Budućnost",
-    "paese": "Croazia",
-    "canale": "Arena Sport 4 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
     "evento": "Galatasaray - Alanyaspor",
@@ -4474,18 +4342,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Campionato Turco in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Empoli - Sampdoria",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
   },
   {
     "data": "2026-12-19",
@@ -4826,30 +4682,6 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "New Jersey - Boston",
-    "paese": "Croazia",
-    "canale": "Arena Sport 3 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Široki - Igokea",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Tennessee Volunteers - Iowa Hawkeyes",
@@ -4894,18 +4726,6 @@
     "link": "https://www.dazn.com/fr-FR/home",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Coppa di Francia",
-    "evento": "St Paul en Jarez - Troyes",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 5",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Coupe de France, coppa nazionale francese."
   },
   {
     "data": "2026-12-19",
@@ -5290,18 +5110,6 @@
     "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
     "tipo": "free",
     "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Burgos CF - Girona FC",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-19",
@@ -5958,18 +5766,6 @@
     "competizione": "LaLiga",
     "evento": "Osasuna - Villarreal",
     "paese": "Spagna",
-    "canale": "DAZN LaLiga",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Spagna",
     "canale": "M+ LaLiga",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
@@ -6086,18 +5882,6 @@
   {
     "data": "2026-12-19",
     "ora": "19:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Krka - Cedevita",
-    "paese": "Croazia",
-    "canale": "Arena Sport 4 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:00",
     "sport": "Golf",
     "competizione": "PGA Tour",
     "evento": "Live PGA Tour Golf",
@@ -6142,18 +5926,6 @@
     "link": "https://play.tv3.lv/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Serie BKT",
-    "evento": "Ascoli - Modena",
-    "paese": "Italia",
-    "canale": "DAZN IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Campionato cadetto italiano di calcio a 20 squadre."
   },
   {
     "data": "2026-12-19",
@@ -6629,18 +6401,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Roma - Juventus",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Roma - Juventus",
     "paese": "Svezia",
     "canale": "TV4 SE",
     "link": "https://www.tv4play.se/",
@@ -6772,7 +6532,7 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Saint-Pierre Milizac - PSG",
+    "evento": "Saint Pierre Milizac - Paris Saint Germain",
     "paese": "Francia",
     "canale": "beIN SPORTS 1 FR",
     "link": "https://www.beinsports.com/fr-fr",
@@ -6784,7 +6544,7 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Saint-Pierre Milizac - PSG",
+    "evento": "Saint Pierre Milizac - Paris Saint Germain",
     "paese": "Germania",
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
@@ -6796,7 +6556,7 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
-    "evento": "Saint-Pierre Milizac - PSG",
+    "evento": "Saint Pierre Milizac - Paris Saint Germain",
     "paese": "Germania",
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
@@ -6990,31 +6750,7 @@
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
     "paese": "Spagna",
-    "canale": "M+ LaLiga 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
-    "paese": "Spagna",
     "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 4",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
@@ -7066,18 +6802,6 @@
     "link": "https://www.fubosportsnetwork.com/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di UFC & MMA (Mixed martial arts Sports event Sports)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Edmonton - Utah",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-19",
@@ -7174,18 +6898,6 @@
     "link": "https://www.skysports.com/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "23:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Albacete BP - Maiorca",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 2",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-19",
@@ -7654,18 +7366,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara di velocità tecnica su manche unica (Supergigante) valida per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "08:30",
-    "sport": "Motorsport",
-    "competizione": "IndyCar",
-    "evento": "IndyCar",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Evento motoristico internazionale (IndyCar)."
   },
   {
     "data": "2026-12-20",
@@ -10361,18 +10061,6 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Friburgo - Stoccarda",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 4",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Friburgo - Stoccarda",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
@@ -10810,18 +10498,6 @@
     "link": "https://www.digitalb.al/",
     "tipo": "pay",
     "descrizione": "Incontro di Campionato Turco in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Zadar - Cluj Napoca",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-20",
@@ -11330,18 +11006,6 @@
   {
     "data": "2026-12-20",
     "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Vienna - Dubai",
-    "paese": "Croazia",
-    "canale": "Arena Sport 6 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
     "sport": "Curling",
     "competizione": "Grand Slam of Curling • Finale",
     "evento": "ON - Day 6",
@@ -11422,18 +11086,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
-    "sport": "Football Americano",
-    "competizione": "Football Americano",
-    "evento": "Tennessee Volunteers - Iowa Hawkeyes",
-    "paese": "Spagna",
-    "canale": "M+ Deportes 1",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano."
   },
   {
     "data": "2026-12-20",
@@ -11838,6 +11490,18 @@
     "competizione": "LaLiga",
     "evento": "Alavés - Elche",
     "paese": "Spagna",
+    "canale": "M+ LaLiga 2",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato spagnolo di calcio."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "LaLiga",
+    "evento": "Alavés - Elche",
+    "paese": "Spagna",
     "canale": "M+ LaLiga 3",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
@@ -11878,30 +11542,6 @@
     "link": "https://7plus.com.au/live-tv",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "New York Giants - Cleveland Browns",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone",
-    "paese": "Croazia",
-    "canale": "Arena Sport 5 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL)."
   },
   {
     "data": "2026-12-20",
@@ -11986,18 +11626,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Houston Texans - Jacksonville Jaguars",
-    "paese": "Spagna",
-    "canale": "DAZN 3 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
     "data": "2026-12-20",
@@ -12550,18 +12178,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Match Sconosciuto",
-    "evento": "Atalanta - Napoli",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga 3",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Match Sconosciuto in diretta."
   },
   {
     "data": "2026-12-20",
@@ -13201,18 +12817,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Spagna",
-    "canale": "DAZN 2 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
     "ora": "07:00",
     "sport": "Basket",
     "competizione": "NBA",
@@ -13534,18 +13138,6 @@
     "link": "https://play.tv2.no/",
     "tipo": "free",
     "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "18:15",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar - Gara",
-    "paese": "Spagna",
-    "canale": "M+ Vamos",
-    "link": "https://www.movistarplus.es/",
-    "tipo": "pay",
-    "descrizione": "Tappa giornaliera del Rally Dakar."
   },
   {
     "data": "2026-12-21",
