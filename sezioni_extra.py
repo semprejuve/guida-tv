@@ -191,7 +191,8 @@ OUTLET_TAIL_RE = re.compile(
     r"madeinfoot|onze\s+mondial|sport\s+buzz\s+business|2playbook|palco23|mkt\s*esportivo|"
     r"motorsport-total|goal\.com|rxtvinfo|sportico|front\s+office\s+sports|"
     r"awful\s+announcing|sports\s+media\s+watch|world\s+soccer\s+talk|"
-    r"the\s+guardian|telegraph|sky\s+sports?|sports\s+illustrated|tradingview)",
+    r"the\s+guardian|telegraph|sky\s+sports?|sports\s+illustrated|tradingview|"
+    r"la\s+naci[oó]n|clar[ií]n|infobae|tyc\s+sports|uol|lance!|ge\.globo|o\s+jogo|a\s+bola|record)",
     re.I,
 )
 
@@ -269,14 +270,14 @@ def _looks_italian(text):
         " rights ", " deal ", " broadcast ", " secures ", " acquires ", " extends ", " pulls out ",
         " walks away ", " withdraws ", " wins ", " awards ", " bids ", " bidding ", " streaming ",
         " subscribers ", " viewers ", " ratings ", " broadcaster ", " network ",
-        " derechos ", " audiovisual", " cadena ", " emisión ", " los ", " las ", " para ", " por ",
-        " droits ", " diffusion ", " chaîne ", " diffuseur ", " enchères ", " s'offre ", " rafle ",
+        " derechos ", " audiovisual", " cadena ", " emisión ", " los ", " las ", " para ", " por ", " transmite ", " mundial femenino ",
+        " droits ", " diffusion ", " chaîne ", " chaînes ", " diffuseur ", " enchères ", " s'offre ", " rafle ",
         " décroche ", " pour ", " avec ", " les ", " des ", " du ", " dans ", " sur ", " est ", " sont ",
-        " à ", " selon ", " devant ", " contre ", " entre ",
+        " à ", " selon ", " devant ", " contre ", " entre ", " en clair ", " gratuit ",
         " übertragungsrechte ", " fernsehrechte ", " medienrechte ", " tv-rechte ", " sportrechte ",
-        " sichert ", " für ", " ausstieg ", " verlängert ", " zurück ", " verliert ", " steigt ",
+        " sichert ", " für ", " ausstieg ", " verlängert ", " zurück ", " verliert ", " steigt ", " kostenlos ",
         " und ", " oder ", " der ", " die ", " das ", " mit ", " von ", " bei ", " über ", " nach ",
-        " direitos ", " transmissão ", " emissora ", " campeonato ",
+        " direitos ", " transmissão ", " emissora ", " campeonato ", " grátis ", " sul-americana ", " exibirá ",
     )
     it_hits = sum(1 for w in it_words if w in low)
     foreign_hits = sum(1 for w in foreign_words if w in low)
@@ -448,7 +449,7 @@ def _build_guide_channel_patterns():
         ("ORF", r"\borf(?:\s*1|\s*sport\+?)?\b"),
         ("ServusTV", r"\bservus\s*tv\b"),
         ("RSI", r"\brsi(?:\s*la\s*2|\s*play)?\b"),
-        ("ESPN", r"\bespn(?:\+| plus| deportes)?\b"),
+        ("ESPN", r"\bespn(?:\+| plus| deportes| brasil)?\b"),
         ("FOX Sports", r"\bfox\s+sports?\b"),
         ("TNT Sports", r"\btnt\s+sports?\b"),
         ("Premier Sports", r"\bpremier\s+sports?\b"),
@@ -476,6 +477,7 @@ def _build_guide_channel_patterns():
         ("Globo / GE TV", r"\b(?:tv\s+)?globo\b|\bge\s*tv\b"),
         ("CazéTV", r"\bcaz[eé]\s*tv\b"),
         ("Xsports", r"\bxsports\b"),
+        ("Telefe", r"\btelefe\b"),
         ("FIFA+", r"\bfifa\s*\+|\bfifa\s+plus\b"),
         ("UEFA.tv", r"\buefa\.tv\b"),
         ("ON Sport", r"\bon\s*(?:time\s*)?sports?\b"),
@@ -487,7 +489,7 @@ def _build_guide_channel_patterns():
         ("StarzPlay", r"\bstarzplay\b"),
         ("Play Sports", r"\bplay\s+sports\b"),
         ("Samsung TV Plus", r"\bsamsung\s+tv\s+plus\b"),
-        ("TikTok / YouTube", r"\btiktok\b|\byoutube\b(?=.*\b(?:rights|diritti|stream|live|channel|fast)\b)"),
+        ("TikTok / YouTube", r"\btiktok\b|\byoutube\b(?=.*\b(?:rights|diritti|stream|live|channel|fast|gr[áa]tis|gratuit\w*|chiaro|sul-?americana|sudamericana|libertadores)\b)"),
     ]
     seen = {p[0].lower() for p in patterns}
     blocked_exact = {
@@ -522,28 +524,29 @@ def _build_guide_channel_patterns():
 
 RIGHTS_KW_RE = re.compile(
     r"\b(?:diritti\s+tv|diritti\s+audiovisivi|diritti\s+sportivi|diritti\s+di\s+trasmissione|diritti\s+media|diritti\s+streaming|diritti\s+esteri|diritti\s+internazionali|"
-    r"esclusiva|sublicenza|acquisisce|acquisit[oiae]|acquist[ao]\w*|si\s+aggiudica|rinnov[ao]|rinuncia|in\s+chiaro|gratis\s+su|modalit[àa]\s+gratuita|"
+    r"esclusiva|sublicenza|acquisisce|acquisit[oiae]|acquist[ao]\w*|si\s+aggiudica|rinnov[ao]|rinuncia|in\s+chiaro|gratis|gratuit\w*|modalit[àa]\s+gratuita|freezone|try\s*[&e]\s*buy|"
     r"bando\s+diritti|bando|asta\s+diritti|trattative\s+private|buste|pacchetti\s+diritti|media\s+company|canale\s+di\s+lega|"
     r"ascolti\s+tv|ascolti\s+(?:mondiali|serie\s*a|champions|f1|motogp|olimpiadi|rai|dazn|sky|mediaset|tv8)|auditel|telespettatori|spettatori|share\b|audience\b|"
     r"broadcast\s+rights|media\s+rights|tv\s+rights|streaming\s+rights|exclusive\s+rights|sports\s+rights|"
     r"acquires?\s+(?:rights|broadcast)|secures?\s+rights|wins?\s+rights|lands?\s+rights|awards?\s+rights|strikes?\s+deal|strikes?\s+rights|"
     r"extends?\s+(?:deal|rights|partnership)|renews?\s+(?:deal|rights|partnership)|broadcast\s+deal|media\s+deal|rights\s+deal|"
     r"pulls?\s+out|walks?\s+away|withdraws?\s+from|tender|bidding|auction|sub-?licens\w*|free-to-air|fast\s+channel|"
-    r"droits\s+tv|droits\s+de\s+diffusion|droits\s+audiovisuels|diffuseur|appel\s+d['’]offres|rafle|d[ée]croche|s['’]offre|"
-    r"derechos\s+tv|derechos\s+audiovisuales|direitos\s+tv|direitos\s+de\s+transmiss[ãa]o|"
-    r"übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|sportrechte|senderechte|ausstieg|bieter\w*|zurückzieh\w*|verlänger\w*|sichert\s+sich)\b",
+    r"droits\s+tv|droits\s+de\s+diffusion|droits\s+audiovisuels|diffuseur|appel\s+d['’]offres|rafle|d[ée]croche|s['’]offre|en\s+clair|cha[îi]nes?\s+suppl[ée]mentaires|nouveaux?\s+canaux|lancement|nouvelles?\s+cha[îi]nes?|"
+    r"derechos\s+tv|derechos\s+audiovisuales|en\s+abierto|tv\s+abierta|televisi[óo]n\s+abierta|transmite|transmitir[áa]|acuerdo|"
+    r"direitos\s+tv|direitos\s+de\s+transmiss[ãa]o|em\s+aberto|gr[áa]tis|exibir[áa]|vai\s+transmitir|acordo|"
+    r"übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|sportrechte|senderechte|ausstieg|bieter\w*|zurückzieh\w*|verlänger\w*|sichert\s+sich|kostenlos|frei\s+empfangbar|ohne\s+abo)\b",
     re.I,
 )
 
 SPORT_OR_COMP_RE = re.compile(
     r"\b(?:serie\s*a|serie\s*b|coppa\s+italia|supercoppa|champions\s+league|europa\s+league|conference\s+league|uefa|fifa|"
     r"premier\s+league|la\s*liga|laliga|bundesliga|ligue\s*1|ligue\s*2|coupe\s+de\s+france|copa\s+del\s+rey|fa\s+cup|dfb[\s\-]*pokal|"
-    r"mondiali|world\s+cup|olimpiadi|olympics?|milano[\s-]*cortina|los\s+angeles\s+2028|"
+    r"mondiali|mundial(?:\s+femenin\w*)?|copa\s+del\s+mundo|sul-?americana|sudamericana|libertadores|conmebol|world\s+cup|olimpiadi|olympics?|milano[\s-]*cortina|los\s+angeles\s+2028|"
     r"formula\s*1|formel[\s\-]*1|formule\s*1|f1\b|motogp|superbike|nba|wnba|eurolega|euroleague|lba\b|legabasket|"
     r"tennis|atp|wta|wimbledon|roland\s+garros|australian\s+open|us\s+open|volley|pallavolo|superlega|"
     r"rugby|champions\s+cup|epcr|six\s+nations|sei\s+nazioni|nfl|nhl|mlb|mls|ncaa|cricket|darts|"
     r"sci|biathlon|nuoto|swimming|atletica|pallamano|handball|scherma|calcio|football|soccer|fußball|fussball|basket|basketball|"
-    r"sport\s+rights|sportrechte|sports\s+rights|diritti\s+sportivi|ascolti\s+tv|auditel)\b",
+    r"sport\s+rights|sportrechte|sports\s+rights|diritti\s+sportivi|ascolti\s+tv|auditel|bein\s*sports|gran\s+premio|buenos\s+aires)\b",
     re.I,
 )
 
@@ -579,6 +582,11 @@ TRUSTED_GN_DOMAINS = {
     "2playbook.com", "palco23.com", "marca.com", "as.com", "mundodeportivo.com", "satkurier.pl",
     "mktesportivo.com", "digitalfernsehen.de", "quotenmeter.de", "dwdl.de", "kicker.de",
     "sportschau.de", "sport1.de", "ran.de", "motorsport-total.com", "sportsbusiness.at",
+    "dazngroup.com", "dazn.com", "telesatellite.com", "satellifacts.com", "footmercato.net",
+    "sportune.20minutes.fr", "abola.pt", "ojogo.pt", "record.pt", "maisfutebol.iol.pt",
+    "rtbf.be", "nieuwsblad.be", "dhnet.be", "lalibre.be", "hln.be",
+    "lanacion.com.ar", "clarin.com", "infobae.com", "tycsports.com", "ambito.com", "telefe.com",
+    "uol.com.br", "globo.com", "lance.com.br", "espn.com.br", "maquinadoesporte.com.br", "terra.com.br",
 }
 
 AUTHORITATIVE_MEDIA_KEYS = (
@@ -588,6 +596,7 @@ AUTHORITATIVE_MEDIA_KEYS = (
     "front office sports", "awful announcing", "sportico", "world soccer talk",
     "dwdl", "digitalfernsehen", "quotenmeter", "mediasportif",
     "l'équipe médias", "2playbook", "palco23", "mkt esportivo", "sportdigital presse",
+    "dazn group",
 )
 
 
@@ -697,7 +706,7 @@ def _categorizza_diritti_news(full_txt, fonte):
         return "🇮🇹 Italia"
     if re.search(r"\b(?:formula\s*1|f1\b|motogp|superbike|olimpiad|olympic|milano[\s-]*cortina|sci|biathlon|tennis|atp|wta|nuoto|atletica|scherma)\b", low):
         return "🏅 Motori & Olimpici"
-    if re.search(r"\b(?:champions|europa\s+league|conference|premier\s+league|laliga|la\s*liga|bundesliga|ligue\s*1|scottish|uefa|fifa|mondiali|world\s+cup)\b", low):
+    if re.search(r"\b(?:champions|europa\s+league|conference|premier\s+league|laliga|la\s*liga|bundesliga|ligue\s*1|scottish|uefa|fifa|mondiali|mundial|sul-?americana|sudamericana|libertadores|world\s+cup)\b", low):
         return "🇪🇺 Europa & Coppe"
     return "📡 Media & Streaming"
 
@@ -711,7 +720,8 @@ def _rights_story_signature(title_orig, title_it, canali):
         ("ligue1", r"\bligue\s*1\b"), ("coupefrance", r"\bcoupe\s+de\s+france|\bcoppa\s+di\s+francia\b"),
         ("champions", r"\bchampions\s+league\b"), ("europa", r"\beuropa\s+league\b"), ("conference", r"\bconference\s+league\b"),
         ("premier", r"\bpremier\s+league\b"), ("laliga", r"\bla\s*liga|laliga\b"), ("bundesliga", r"\bbundesliga\b"),
-        ("scottish", r"\bscottish|scozzese|spfl\b"), ("worldcup", r"\bworld\s+cup|mondiali|coppa\s+del\s+mondo\b"),
+        ("scottish", r"\bscottish|scozzese|spfl\b"), ("worldcup", r"\bworld\s+cup|mondiali|mundial|coppa\s+del\s+mondo\b"),
+        ("sudamericana", r"\bsul-?americana|sudamericana\b"), ("libertadores", r"\blibertadores\b"),
         ("f1", r"\bformula\s*1|formel\s*1|\bf1\b"), ("motogp", r"\bmotogp\b"), ("nba", r"\bnba\b"), ("nfl", r"\bnfl\b"),
         ("epcr", r"\bepcr|european\s+rugby\b"), ("superleague_rl", r"\bsuper\s+league\b(?=.*rugby|\bdazn|\bsky)"),
         ("biathlon", r"\bbiathlon\b"), ("olympics", r"\bolympic|olimpiadi\b"),
@@ -726,7 +736,7 @@ def _rights_story_signature(title_orig, title_it, canali):
         ("mediaset", r"\bmediaset\b"), ("rai", r"\brai\b"), ("canalplus", r"\bcanal\+|canal\s+plus\b"),
         ("movistar", r"\bmovistar\b"), ("sportdigital", r"\bsportdigital\b"), ("eurosport", r"\beurosport\b"),
         ("bbc", r"\bbbc\b"), ("tnt", r"\btnt\b"), ("espn", r"\bespn\b"), ("premier_sp", r"\bpremier\s+sports\b"),
-        ("avenue", r"\bavenue\s+capital\b"),
+        ("avenue", r"\bavenue\s+capital\b"), ("telefe", r"\btelefe\b"),
     ):
         if re.search(pat, txt) and k not in bcs:
             bcs.append(k)
@@ -740,10 +750,24 @@ def _rights_story_signature(title_orig, title_it, canali):
         action = "ratings"
     elif re.search(r"\b(?:bando|asta|tender|offert[ae]|bid|trattative|minimi)\b", txt):
         action = "bid"
-    elif re.search(r"\b(?:wins?|secures?|acquires?|aggiudica|acquisis|vince|rinnov|extends?|renews?|sichert|accordo|deal)\b", txt):
+    elif re.search(r"\b(?:wins?|secures?|acquires?|aggiudica|acquisis|vince|rinnov|extends?|renews?|sichert|accordo|deal|gratis|gratuit\w*|chiaro|en\s+clair|abierto|aberto|lancement|cha[îi]nes?|transmite|exibir[áa])\b", txt):
         action = "deal"
+    geo_or_match = ""
+    for g_tag, g_pat in (
+        ("it", r"\b(?:italia|italy|milan|como|roma|lazio|juve|inter|napoli)\b"),
+        ("fr", r"\b(?:francia|france|en\s+clair|frosinone|cha[îi]nes?)\b"),
+        ("es", r"\b(?:spagna|spain|espa[ñn]a|en\s+abierto)\b"),
+        ("pt", r"\b(?:portogallo|portugal|em\s+aberto)\b"),
+        ("be", r"\b(?:belgio|belgium|belgique|belgi[ëe])\b"),
+        ("de", r"\b(?:germania|germany|deutschland|kostenlos)\b"),
+        ("ar", r"\b(?:argentina|telefe|buenos\s+aires)\b"),
+        ("br", r"\b(?:brasile|brazil|brasil|sul-?americana)\b"),
+    ):
+        if re.search(g_pat, txt):
+            geo_or_match = g_tag
+            break
     if props and bcs:
-        return f"{'+'.join(sorted(props[:2]))}|{'+'.join(bcs)}|{action}"
+        return f"{'+'.join(sorted(props[:2]))}|{'+'.join(bcs)}|{action}|{geo_or_match}"
     return None
 
 
@@ -777,24 +801,43 @@ def aggiorna_diritti_tv():
         ("MediaSportif FR", "https://www.mediasportif.fr/feed/"),
         ("L'Équipe Médias", "https://www.lequipe.fr/rss/actu_rss_Medias.xml"),
         ("MKT Esportivo BR", "https://www.mktesportivo.com/feed/"),
+        ("DAZN Group Official", "https://dazngroup.com/feed/"),
     ]
     q_it = quote_plus('("diritti tv" OR "diritti sportivi" OR "ascolti" OR "in chiaro" OR "bando") (DAZN OR Sky OR Rai OR Mediaset OR Prime Video OR Netflix OR Disney OR Eurosport OR Sportitalia OR "Serie A" OR "Coppa Italia") -probabili -formazioni -"dove vedere"')
     q_en = quote_plus('("broadcast rights" OR "media rights" OR "TV rights" OR "rights deal") (DAZN OR Sky OR RTL OR ESPN OR Netflix OR Disney OR BBC OR TNT OR Premier OR Champions OR Formula 1)')
     q_de = quote_plus('(RTL OR Sky OR DAZN OR Sportdigital OR MagentaSport OR Dyn) (Übertragungsrechte OR TV-Rechte OR Sportrechte OR "Formel 1" OR Ausstieg)')
     q_es = quote_plus('("derechos tv" OR "derechos audiovisuales") (DAZN OR Movistar OR RTVE OR LaLiga)')
     q_fr = quote_plus('("droits tv" OR "droits de diffusion") (Canal+ OR beIN OR DAZN OR Disney OR "France Télévisions" OR "Ligue 1")')
+    q_dazn_it = quote_plus('DAZN ("in chiaro" OR "gratis" OR "senza abbonamento" OR "freezone") when:10d')
+    q_dazn_fr = quote_plus('DAZN ("en clair" OR "gratuit" OR "DAZN Gratuit") when:10d')
+    q_dazn_es = quote_plus('DAZN ("en abierto" OR "gratis" OR "gratuito") when:10d')
+    q_dazn_pt = quote_plus('DAZN ("em aberto" OR "grátis" OR "gratuito") when:10d')
+    q_dazn_de = quote_plus('DAZN ("kostenlos" OR "frei empfangbar" OR "ohne Abo") when:10d')
+    q_dazn_be = quote_plus('DAZN ("gratuit" OR "gratis") (Belgique OR Belgium) when:10d')
+    q_ar = quote_plus('(Telefe OR "tv abierta") ("MotoGP" OR "Mundial Femenino" OR "Buenos Aires" OR deportes) when:10d')
+    q_br = quote_plus('(ESPN OR "TNT Sports" OR Globo) (YouTube OR grátis OR direitos) ("Sul-Americana" OR Libertadores) when:10d')
+    q_bein_fr = quote_plus('"beIN Sports" ("chaînes" OR "canaux" OR "droits" OR "Ligue 1" OR "Ligue Europa") when:10d')
     gn_guide = [
         ("Google News IT", f"https://news.google.com/rss/search?q={q_it}&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News IT-DAZN", f"https://news.google.com/rss/search?q={q_dazn_it}&hl=it&gl=IT&ceid=IT:it"),
         ("Google News EN", f"https://news.google.com/rss/search?q={q_en}&hl=en-GB&gl=GB&ceid=GB:en"),
         ("Google News DE", f"https://news.google.com/rss/search?q={q_de}&hl=de&gl=DE&ceid=DE:de"),
+        ("Google News DE-DAZN", f"https://news.google.com/rss/search?q={q_dazn_de}&hl=de&gl=DE&ceid=DE:de"),
         ("Google News ES", f"https://news.google.com/rss/search?q={q_es}&hl=es&gl=ES&ceid=ES:es"),
+        ("Google News ES-DAZN", f"https://news.google.com/rss/search?q={q_dazn_es}&hl=es&gl=ES&ceid=ES:es"),
         ("Google News FR", f"https://news.google.com/rss/search?q={q_fr}&hl=fr&gl=FR&ceid=FR:fr"),
+        ("Google News FR-DAZN", f"https://news.google.com/rss/search?q={q_dazn_fr}&hl=fr&gl=FR&ceid=FR:fr"),
+        ("Google News FR-beIN", f"https://news.google.com/rss/search?q={q_bein_fr}&hl=fr&gl=FR&ceid=FR:fr"),
+        ("Google News PT-DAZN", f"https://news.google.com/rss/search?q={q_dazn_pt}&hl=pt-PT&gl=PT&ceid=PT:pt-150"),
+        ("Google News BE-DAZN", f"https://news.google.com/rss/search?q={q_dazn_be}&hl=fr&gl=BE&ceid=BE:fr"),
+        ("Google News AR", f"https://news.google.com/rss/search?q={q_ar}&hl=es-419&gl=AR&ceid=AR:es-419"),
+        ("Google News BR", f"https://news.google.com/rss/search?q={q_br}&hl=pt-BR&gl=BR&ceid=BR:pt-419"),
     ]
 
     raw_items = []
-    ex_r = concurrent.futures.ThreadPoolExecutor(max_workers=12)
+    ex_r = concurrent.futures.ThreadPoolExecutor(max_workers=14)
     futs_r = {ex_r.submit(_http_text, url, None, 12, False): (src_name, url) for src_name, url in rss_sources + gn_guide}
-    done_r, _ = concurrent.futures.wait(futs_r, timeout=36)
+    done_r, _ = concurrent.futures.wait(futs_r, timeout=45)
     for fut in done_r:
         src_name, _ = futs_r[fut]
         try:
@@ -853,17 +896,21 @@ def aggiorna_diritti_tv():
         desc_clean = _clean_rights_desc(desc, title, src_lbl)
         full = f"{title} {desc_clean}".strip()
 
-        if BAD_NEWS_RE.search(title) or BAD_NEWS_RE.search(desc_clean):
+        is_dazn_free_news = bool(
+            re.search(r"\bdazn\b", full, re.I)
+            and re.search(r"\b(?:gratis|gratuit\w*|in\s+chiaro|en\s+clair|en\s+abierto|em\s+aberto|kostenlos|freezone|try\s*[&e]\s*buy)\b", full, re.I)
+        )
+        if (BAD_NEWS_RE.search(title) or BAD_NEWS_RE.search(desc_clean)) and not is_dazn_free_news:
             continue
         if not RIGHTS_KW_RE.search(full):
             continue
 
         matched_chs = list(dict.fromkeys(lbl for lbl, pat in guide_patterns if re.search(pat, full, re.I)))
-        if not (SPORT_OR_COMP_RE.search(full) or (matched_chs and re.search(r"\b(?:diritti|rights|rechte|droits|derechos|ascolti|auditel|spettatori|telespettatori|share|ratings|viewers|derby|match|partita|partite|sport\w*)\b", full, re.I))):
+        if not (SPORT_OR_COMP_RE.search(full) or (matched_chs and re.search(r"\b(?:diritti|rights|rechte|droits|derechos|ascolti|auditel|spettatori|telespettatori|share|ratings|viewers|derby|match|partita|partite|sport\w*|gratis|gratuit\w*|en\s+clair|en\s+abierto|em\s+aberto|cha[îi]nes?|canaux|transmite|exibir[áa])\b", full, re.I))):
             continue
 
         has_league_rights = bool(re.search(
-            r"\b(?:lega\s+serie\s*a|serie\s*a|coppa\s+italia|supercoppa|uefa|fifa|lfp|laliga|premier\s+league|bundesliga|ligue\s*1|f1|formula\s*1|motogp|olimpiadi|olympics|diritti\s+(?:tv|esteri|media|sportivi)|broadcast\s+rights|media\s+rights)\b",
+            r"\b(?:lega\s+serie\s*a|serie\s*a|coppa\s+italia|supercoppa|uefa|fifa|lfp|laliga|premier\s+league|bundesliga|ligue\s*1|f1|formula\s*1|motogp|olimpiadi|olympics|sul-?americana|sudamericana|libertadores|mundial\s+femenin\w*|bein\s*sports|dazn|telefe|diritti\s+(?:tv|esteri|media|sportivi)|broadcast\s+rights|media\s+rights)\b",
             full,
             re.I,
         ))
@@ -2494,7 +2541,6 @@ def _clean_and_normalize_record(rec, today_str):
     if re.match(r"^(?:calendar|medal\s+summary|sci\s+alpino)$", gara_norm, re.I) and disc == "Sci Alpino":
         gara_norm = "Coppa del Mondo"
     if disc == "Ciclismo" and "ciclocross" in gara_norm.lower() and not re.search(r"\((?:uomini|donne|misto)\)", gara_norm, re.I):
-        # Deduce genere se riconosciuto dal nome gara
         if any(n in _ascii_fold(p.get("atleta", "")) for p in (rec.get("podio") or []) for n in ("casasola", "brand", "bakker", "alvarado", "pieterse", "van empel")):
             gara_norm = f"{gara_norm} (Donne)"
 
