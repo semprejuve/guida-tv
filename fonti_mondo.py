@@ -266,15 +266,11 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
     risultati = []
     print("🇺🇸🇨🇦 Controllo LiveSportsOnTV (USA & Canada)...")
     channels = [
-        ("https://www.livesportsontv.com/channel/yahoo-sports-network", "Yahoo Sports Network", "USA", "https://www.yahoosports.tv/", "free"),
-        ("https://www.livesportsontv.com/channel/telemundo-deportes-ahora", "Telemundo Deportes Ahora", "USA", "https://www.telemundo.com/deportes", "free"),
         ("https://www.livesportsontv.com/channel/cbs-sports-golazo-network", "CBS Sports Golazo", "USA", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free"),
         ("https://www.livesportsontv.com/channel/bein-sports-xtra", "beIN SPORTS XTRA", "USA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free"),
         ("https://www.livesportsontv.com/channel/fubo-sports-network", "Fubo Sports Network", "USA", "https://www.fubosportsnetwork.com/", "free"),
         ("https://www.livesportsontv.com/channel/t2", "Tennis Channel 2", "USA", "https://www.tennischannel.com/", "free"),
-        ("https://www.livesportsontv.com/channel/roku-sports-channel", "Roku Sports Channel", "USA", "https://therokuchannel.roku.com/", "free"),
         ("https://www.livesportsontv.com/channel/stadium", "Stadium", "USA", "https://watchstadium.com/", "free"),
-        ("https://www.livesportsontv.com/channel/the-cw", "The CW", "USA", "https://www.cwtv.com/", "free"),
         ("https://www.livesportsontv.com/channel/cbc-gem", "CBC Gem", "Canada", "https://gem.cbc.ca/live", "free"),
         ("https://www.livesportsontv.com/channel/fandango", "Fandango (USA)", "USA", "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140", "free"),
         ("https://www.livesportsontv.com/channel/espn", "ESPN", "USA", "https://www.espn.com/watch/", "pay"),
@@ -828,21 +824,13 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
         ("https://www.livesoccertv.com/it/channels/como-tv/", "Como TV", "Italia", "https://tv.comofootball.com/", "pay"),
         ("https://www.livesoccertv.com/it/channels/zee5/", "ZEE5", "India", "https://www.zee5.com/sports", "free"),
         ("https://www.livesoccertv.com/it/channels/tabii/", "tabii", "Turchia", "https://www.tabii.com/", "free"),
-        ("https://www.livesoccertv.com/it/channels/abema/", "ABEMA", "Giappone", "https://abema.tv/", "free"),
-        ("https://www.livesoccertv.com/it/channels/viaplay-tv/", "Viaplay TV", "Olanda", "https://www.kijk.nl/programmas/viaplay-tv", "free"),
         ("https://www.livesoccertv.com/it/channels/cbc-gem/", "CBC Gem", "Canada", "https://gem.cbc.ca/live", "free"),
         ("https://www.livesoccertv.com/it/channels/persiana-sports/", "Persiana Sports 1", "Iran", "https://www.google.com/search?q=Persiana+Sports+1+live", "free"),
         ("https://www.livesoccertv.com/it/channels/persiana-sports-2/", "Persiana Sports 2", "Iran", "https://www.google.com/search?q=Persiana+Sports+2+live", "free"),
         ("https://www.livesoccertv.com/it/channels/persiana-sports-3/", "Persiana Sports 3", "Iran", "https://www.google.com/search?q=Persiana+Sports+3+live", "free"),
-        ("https://www.livesoccertv.com/it/channels/on-time-sports/", "ON Sport 1", "Egitto", "https://www.youtube.com/@OnTimeSports", "free"),
-        ("https://www.livesoccertv.com/it/channels/gtv-sports-plus/", "GTV Sports+", "Ghana", "https://www.gbcghanaonline.com/", "free"),
         ("https://www.livesoccertv.com/it/channels/rts-1-senegal/", "RTS 1 SN", "Senegal", "https://www.rts.sn/", "free"),
         ("https://www.livesoccertv.com/it/channels/tvri-sport/", "TVRI Sport", "Indonesia", "https://klik.tvri.go.id/", "free"),
-        ("https://www.livesoccertv.com/it/channels/alkass-one/", "Alkass One", "Qatar", "https://shoof.alkass.net/", "free"),
-        ("https://www.livesoccertv.com/it/channels/alkass-two/", "Alkass Two", "Qatar", "https://shoof.alkass.net/", "free"),
-        ("https://www.livesoccertv.com/it/channels/match-tv/", "Match TV", "Russia", "https://matchtv.ru/on-air", "free"),
         *[(f"https://www.livesoccertv.com/it/channels/cosmote-sport-{i}/", f"Magenta Sport {i}", "Grecia", "https://www.magentatv.gr/", "pay") for i in range(1, 6)],
-        *[(f"https://www.livesoccertv.com/it/channels/kosovo/art-sport-{i}/", f"Art Sport {i}", "Albania", "https://artmotion.net/", "pay") for i in range(1, 7)],
     ]
     ls_count = 0
     ex_ls = concurrent.futures.ThreadPoolExecutor(max_workers=6)
@@ -860,49 +848,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
 
 
 def scarica_footyassist_backup(real_fixtures=None):
-    risultati, seen, by_pair_fx = [], set(), {}
-    for fx in (real_fixtures or []):
-        if fx.get("sport") == "Calcio" and fx.get("comp") != "__EXCLUDED__":
-            for pk in fx.get("keys_list", []):
-                by_pair_fx.setdefault(pk, []).append(fx)
-    for url, paese_def, cc_key in (
-        ("https://www.footyassist.com/it/calcio-in-tv/", "Italia", "it"),
-        ("https://www.footyassist.com/fr/football-a-la-tv/", "Francia", "fr"),
-        ("https://www.footyassist.com/nl/voetbal-op-tv/", "Olanda", "nl"),
-        ("https://www.footyassist.com/pt-pt/futebol-na-tv/", "Portogallo", "pt"),
-        ("https://www.footyassist.com/es/futbol-en-tv/", "Spagna", "es"),
-        ("https://www.footyassist.com/de/fussball-im-tv/", "Germania", "de"),
-        ("https://www.footyassist.com/en/football-on-tv/", "Inghilterra", "gb"),
-    ):
-        r = _safe_get_wm(url, src=f"FootyAssist/{cc_key}", timeout=10)
-        if r is None:
-            continue
-        try:
-            specs = FOTMOB_COUNTRY_SPECS.get(cc_key, (paese_def, []))[1]
-            lines = [re.sub(r"\s+", " ", x).strip() for x in BeautifulSoup(r.text, "html.parser").get_text("\n").splitlines() if x.strip()]
-            for i, ln in enumerate(lines):
-                if not re.match(r"^(\d{1,2}):(\d{2})$", ln) or i + 2 >= len(lines):
-                    continue
-                blk = " ".join(lines[i + 1:min(len(lines), i + 6)])
-                pair = extract_team_pair_py(blk)
-                cands = [fx for fx in by_pair_fx.get(pair, []) if MIN_DT <= fx["dt"] <= MAX_DT] if pair else []
-                if not cands:
-                    continue
-                fx0 = cands[0]
-                if classifica_sport(f"calcio {fx0['comp']} {fx0['t1']} - {fx0['t2']}", f"calcio {fx0['comp']} {blk}", True, paese=paese_def) != "Calcio":
-                    continue
-                for spec in specs:
-                    cname, clink, ctipo, pat = spec[:4]
-                    p_eff = spec[4] if len(spec) > 4 else paese_def
-                    if re.search(pat, blk.lower()) and not is_channel_blocked(cname, p_eff):
-                        ev_tit = f"{fx0['t1']} - {fx0['t2']}"
-                        k = (fx0["dt"].strftime("%Y-%m-%d"), fx0["dt"].strftime("%H:%M"), cname, ev_tit.lower())
-                        if k not in seen:
-                            seen.add(k)
-                            risultati.append({"data": fx0["dt"].strftime("%Y-%m-%d"), "ora": fx0["dt"].strftime("%H:%M"), "sport": "Calcio", "competizione": fx0["comp"] or "Calcio", "evento": ev_tit, "paese": p_eff, "canale": cname, "link": clink, "tipo": ctipo, "_live": True, "_raw": blk})
-        except Exception as e:
-            _log_wm(f"FootyAssist/{cc_key}", url, f"parse {type(e).__name__}: {e}")
-    return risultati
+    return []
 
 
 def _scarica_telemundo_deportes_direct(real_fixtures=None):
@@ -915,8 +861,10 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
             continue
         try:
             if "<item>" in r.text:
-                for it in ET.fromstring(r.content).findall("./channel/item")[:10]:
-                    texts.append(f"{html_lib.unescape(it.findtext('title') or '')} {html_lib.unescape(it.findtext('description') or '')}")
+              for it in BeautifulSoup(r.content, "xml").find_all("item")[:10]:
+                  t_el = it.find("title")
+                  d_el = it.find("description")
+                  texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
             else:
                 texts.append(BeautifulSoup(r.text, "html.parser").get_text("\n")[:15000])
         except Exception as e:
@@ -925,8 +873,10 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
     rg = _safe_get_wm(f"https://news.google.com/rss/search?q={q_tm}&hl=en-US&gl=US&ceid=US:en", src="Telemundo-RSS", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
     if rg is not None and "<item>" in rg.text:
         try:
-            for it in ET.fromstring(rg.content).findall("./channel/item")[:10]:
-                texts.append(f"{html_lib.unescape(it.findtext('title') or '')} {html_lib.unescape(it.findtext('description') or '')}")
+             for it in BeautifulSoup(rg.content, "xml").find_all("item")[:10]:
+                 t_el = it.find("title")
+                 d_el = it.find("description")
+                 texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
         except Exception as e:
             _log_wm("Telemundo-RSS", "", f"parse {type(e).__name__}: {e}")
     for txt in texts:
@@ -1011,7 +961,6 @@ def scarica_sudafrica_free(real_fixtures=None):
         ("https://tvguide.etv.co.za/guide/SABC%201", "SABC 1", False),
         ("https://tvguide.etv.co.za/guide/SABC%202%20HD", "SABC 2", False),
         ("https://tvguide.etv.co.za/guide/SABC%203%20HD", "SABC 3", False),
-        ("https://www.sabcsport.com/tv-schedule", "SABC Sport", True),
     ):
         r = _safe_get_wm(url, src=f"ZA/{ch_name}", timeout=12)
         if r is None:
