@@ -146,18 +146,6 @@
   {
     "data": "2026-12-19",
     "ora": "06:00",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Doppio Donne",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "06:00",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "Portland Trail Blazers - Denver Nuggets",
@@ -213,18 +201,6 @@
     "canale": "FIL Luge (YouTube)",
     "link": "https://www.youtube.com/@FILuge",
     "tipo": "free",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "06:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Doppio Uomini",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
     "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
   },
   {
@@ -387,18 +363,6 @@
     "data": "2026-12-19",
     "ora": "08:00",
     "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "08:00",
-    "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Ramsau",
     "evento": "Combinata Nordica • Salto Uomini - Ramsau",
     "paese": "Italia",
@@ -406,18 +370,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Prova dal trampolino della Combinata Nordica (Coppa del Mondo FIS): determina le partenze del fondo."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "08:18",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Yanqing (Cina)",
-    "evento": "Slittino - Yanqing (Cina)",
-    "paese": "YouTube",
-    "canale": "FIL Luge (YouTube)",
-    "link": "https://www.youtube.com/watch?v=VXz7tv6HvX0",
-    "tipo": "free",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
   },
   {
     "data": "2026-12-19",
@@ -429,18 +381,6 @@
     "canale": "Discovery+",
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "08:20",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino",
-    "paese": "Lettonia",
-    "canale": "TV6 LV",
-    "link": "https://play.tv3.lv/",
-    "tipo": "free",
     "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
   },
   {
@@ -685,6 +625,18 @@
   },
   {
     "data": "2026-12-19",
+    "ora": "09:55",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo • Ramsau",
+    "evento": "Combinata Nordica Donne - Ramsau",
+    "paese": "Austria",
+    "canale": "ORF 1",
+    "link": "https://on.orf.at/live",
+    "tipo": "free",
+    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
+  },
+  {
+    "data": "2026-12-19",
     "ora": "10:00",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina d'Ampezzo",
@@ -699,8 +651,8 @@
     "data": "2026-12-19",
     "ora": "10:00",
     "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Cortina",
-    "evento": "Skeleton Uomini - Cortina",
+    "competizione": "Coppa del Mondo",
+    "evento": "Skeleton Uomini",
     "paese": "Canada",
     "canale": "CBC Gem",
     "link": "https://gem.cbc.ca/live",
@@ -831,8 +783,8 @@
     "data": "2026-12-19",
     "ora": "10:15",
     "sport": "Sci Freestyle",
-    "competizione": "Coppa del Mondo • San Candido",
-    "evento": "Ski Cross - San Candido",
+    "competizione": "Coppa del Mondo",
+    "evento": "Ski Cross",
     "paese": "Canada",
     "canale": "CBC Gem",
     "link": "https://gem.cbc.ca/live",
@@ -922,18 +874,6 @@
     "link": "https://www.raiplay.it/dirette/rai2",
     "tipo": "free",
     "descrizione": "Gara di velocità tecnica su manche unica (Supergigante) valida per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "10:20",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • St. Moritz",
-    "evento": "Slalom Gigante Donne (1ª Manche) - St. Moritz",
-    "paese": "Svizzera",
-    "canale": "RSI Play",
-    "link": "https://www.rsi.ch/play/tv/sport",
-    "tipo": "free",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-19",
@@ -1057,15 +997,51 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "11:00",
+    "ora": "10:50",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • St. Moritz",
+    "evento": "Slalom Gigante Donne (1ª Manche) - St. Moritz",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport",
+    "tipo": "free",
+    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "10:56",
     "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
+    "competizione": "Coppa del Mondo • Yanqing (Cina)",
+    "evento": "Slittino - Yanqing (Cina)",
+    "paese": "YouTube",
+    "canale": "FIL Luge (YouTube)",
+    "link": "https://www.youtube.com/watch?v=VXz7tv6HvX0",
+    "tipo": "free",
     "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "10:56",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Uomini (1ª Manche)",
+    "paese": "YouTube",
+    "canale": "FIS TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=gUVEJnNXIVA",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "10:56",
+    "sport": "Sci Freestyle",
+    "competizione": "Coppa del Mondo",
+    "evento": "Ski Cross Uomini & Donne",
+    "paese": "YouTube",
+    "canale": "FIS TV (YouTube)",
+    "link": "https://www.youtube.com/watch?v=Ecmw_kgjVvw",
+    "tipo": "free",
+    "descrizione": "Gara ad eliminazione diretta a 4 atleti con salti e paraboliche (Coppa del Mondo FIS)."
   },
   {
     "data": "2026-12-19",
@@ -1095,18 +1071,6 @@
     "data": "2026-12-19",
     "ora": "11:00",
     "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Singolo Donne (2ª Manche)",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "11:00",
-    "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Winterberg",
     "evento": "Monobob Donne - Winterberg",
     "paese": "Italia",
@@ -1126,6 +1090,18 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "11:00",
+    "sport": "Bob & Skeleton",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slittino",
+    "paese": "Lettonia",
+    "canale": "TV6 LV",
+    "link": "https://play.tv3.lv/",
+    "tipo": "free",
+    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
   },
   {
     "data": "2026-12-19",
@@ -1138,30 +1114,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "11:30",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Singolo Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "11:45",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Discesa Libera Uomini",
-    "paese": "Germania",
-    "canale": "Eurosport 1 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Prova regina della velocità su neve in manche unica per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-19",
@@ -1220,18 +1172,6 @@
     "paese": "Austria",
     "canale": "ORF 1",
     "link": "https://on.orf.at/live",
-    "tipo": "free",
-    "descrizione": "Prova regina della velocità su neve in manche unica per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "11:55",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Discesa Libera Uomini",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
     "tipo": "free",
     "descrizione": "Prova regina della velocità su neve in manche unica per la Coppa del Mondo FIS."
   },
@@ -1318,30 +1258,6 @@
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free",
     "descrizione": "Prova regina della velocità su neve in manche unica per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "12:15",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Ramsau",
-    "evento": "Combinata Nordica • Salto Donne - Ramsau",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Prova dal trampolino della Combinata Nordica (Coppa del Mondo FIS): determina le partenze del fondo."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "12:55",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "St. Pauli - Hertha BSC",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-19",
@@ -1570,18 +1486,6 @@
     "link": "https://www.skysport.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Pomeridiana",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports F1",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
   },
   {
     "data": "2026-12-19",
@@ -1923,54 +1827,6 @@
     "data": "2026-12-19",
     "ora": "14:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sorrento - Potenza",
-    "paese": "Italia",
-    "canale": "Sky Sport 251",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Alcione Milano - Juve Next Gen",
-    "paese": "Italia",
-    "canale": "Sky Sport 254",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Cosenza - Barletta",
-    "paese": "Italia",
-    "canale": "Sky Sport 255",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Torres - Vis Pesaro",
-    "paese": "Italia",
-    "canale": "Sky Sport 256",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:00",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Racing Santander",
     "paese": "Norvegia",
@@ -2021,9 +1877,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Siviglia - Racing Santander",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -2137,18 +1993,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "14:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sorrento - Potenza",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
     "ora": "14:25",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina",
@@ -2158,18 +2002,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:30",
-    "sport": "Rugby",
-    "competizione": "United Rugby Championship",
-    "evento": "Stormers - Lions",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
   },
   {
     "data": "2026-12-19",
@@ -2194,18 +2026,6 @@
     "link": "https://eurovisionsport.com/",
     "tipo": "free",
     "descrizione": "Torneo internazionale World Aquatics di Pallanuoto tra nazionali."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "14:45",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica • Fondo 10 km",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
   },
   {
     "data": "2026-12-19",
@@ -2333,18 +2153,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Sassuolo - Parma",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Sassuolo - Parma",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -2434,30 +2242,6 @@
     "link": "https://www.ssportplus.com/",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Rheinland - Pfalz",
-    "paese": "Germania",
-    "canale": "Sky Sport Bundesliga 4",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:20",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Bob a 2 Uomini & Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
   },
   {
     "data": "2026-12-19",
@@ -2571,30 +2355,6 @@
     "data": "2026-12-19",
     "ora": "15:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayer Leverkusen - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "Sky Sport Bundesliga",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Bayer Leverkusen - Eintracht Francoforte",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Calcio",
     "competizione": "Bundesliga",
     "evento": "Mainz - Colonia",
     "paese": "Giappone",
@@ -2602,18 +2362,6 @@
     "link": "https://www.google.com/search?q=Abema%20TV%20live",
     "tipo": "free",
     "descrizione": "Massima serie del campionato tedesco di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:30",
-    "sport": "Rugby",
-    "competizione": "United Rugby Championship",
-    "evento": "Cardiff - Dragons",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
   },
   {
     "data": "2026-12-19",
@@ -2693,6 +2441,18 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Bayer Leverkusen - Eintracht Francoforte",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free",
+    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Bayer Leverkusen - Eintracht Francoforte",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
@@ -2722,18 +2482,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "15:50",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci Uomini (1ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-19",
@@ -3473,9 +3221,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Valencia - Espanyol",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -3686,18 +3434,6 @@
   {
     "data": "2026-12-19",
     "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Napoli - Varese",
-    "paese": "Italia",
-    "canale": "LBA TV",
-    "link": "https://www.lbatv.com/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
     "evento": "Galatasaray - Alanyaspor",
@@ -3705,18 +3441,6 @@
     "canale": "Sport TV 4",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
-    "descrizione": "Incontro di Campionato Turco in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Campionato Turco",
-    "evento": "Galatasaray - Alanyaspor",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
     "descrizione": "Incontro di Campionato Turco in diretta."
   },
   {
@@ -3733,30 +3457,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "17:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Audace Cerignola - Bari",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Pescara - Latina",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
     "ora": "17:25",
     "sport": "Rugby",
     "competizione": "United Rugby Championship",
@@ -3766,54 +3466,6 @@
     "link": "https://www.tg4.ie/en/player/watch-live/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:25",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Audace Cerignola - Bari",
-    "paese": "Italia",
-    "canale": "Sky Sport 251",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:25",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Pescara - Latina",
-    "paese": "Italia",
-    "canale": "Sky Sport 252",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:25",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Livorno - Gubbio",
-    "paese": "Italia",
-    "canale": "Sky Sport 254",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:25",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Casertana - Crotone",
-    "paese": "Italia",
-    "canale": "Sky Sport 255",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-19",
@@ -3849,30 +3501,6 @@
     "canale": "CBC Gem",
     "link": "https://gem.cbc.ca/live",
     "tipo": "free",
-    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:45",
-    "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Gigante Parallelo Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Eurosport 1 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "17:45",
-    "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Gigante Parallelo Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
     "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
   },
   {
@@ -4106,18 +3734,6 @@
   {
     "data": "2026-12-19",
     "ora": "18:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Boston Bruins - New Jersey Devils",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Coppa di Francia",
     "evento": "Lannion - Le Mans",
@@ -4138,30 +3754,6 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Llanymddyfri - Cwins Caerfyrddin",
-    "paese": "Inghilterra",
-    "canale": "S4C",
-    "link": "https://www.s4c.cymru/clic/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Rugby."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "sport": "Nuoto",
-    "competizione": "Nuoto",
-    "evento": "All - Star Match",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Nuoto."
   },
   {
     "data": "2026-12-19",
@@ -4289,9 +3881,9 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Milan - Como",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
@@ -4623,18 +4215,6 @@
     "data": "2026-12-19",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Lipsia - Borussia Dortmund",
-    "paese": "Germania",
-    "canale": "DAZN 1 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Liverpool - Tottenham",
     "paese": "Germania",
@@ -4923,13 +4503,13 @@
     "data": "2026-12-19",
     "ora": "18:30",
     "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Osasuna - Villarreal",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Lipsia - Borussia Dortmund",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
+    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
   {
     "data": "2026-12-19",
@@ -5125,15 +4705,15 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "19:00",
-    "sport": "Golf",
-    "competizione": "PGA Tour",
-    "evento": "Live PGA Tour Golf",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Golf",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Golf (PGA Tour)."
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Lipsia - Borussia Dortmund",
+    "paese": "USA",
+    "canale": "Telemundo Deportes Ahora",
+    "link": "https://www.telemundo.com/deportes",
+    "tipo": "free",
+    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
   {
     "data": "2026-12-19",
@@ -5170,18 +4750,6 @@
     "link": "https://play.tv3.lv/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "19:45",
-    "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Halfpipe",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
   },
   {
     "data": "2026-12-19",
@@ -5320,18 +4888,6 @@
     "ora": "20:10",
     "sport": "Tennis",
     "competizione": "Tennis",
-    "evento": "Live: One Last Backhand",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Tennis",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Tennis."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:10",
-    "sport": "Tennis",
-    "competizione": "Tennis",
     "evento": "Tennis: One Last Backhand Stan Wawrinka",
     "paese": "Svizzera",
     "canale": "RSI Play",
@@ -5377,18 +4933,6 @@
   },
   {
     "data": "2026-12-19",
-    "ora": "20:30",
-    "sport": "Rugby",
-    "competizione": "United Rugby Championship",
-    "evento": "Connacht - Edinburgh",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
-  },
-  {
-    "data": "2026-12-19",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -5428,6 +4972,18 @@
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Calcio",
+    "evento": "Roma - Juventus",
+    "paese": "DAZN Free Germania",
+    "canale": "DAZN Free (DE)",
+    "link": "https://www.dazn.com/de-DE/home",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
     "evento": "Sporting de Charleroi - Genk",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
@@ -5446,18 +5002,6 @@
     "link": "https://www.dazn.com/fr-FR/home",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Serale",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
   },
   {
     "data": "2026-12-19",
@@ -5513,9 +5057,9 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Roma - Juventus",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
@@ -5702,30 +5246,6 @@
   {
     "data": "2026-12-19",
     "ora": "21:00",
-    "sport": "Rugby",
-    "competizione": "Top 14",
-    "evento": "Stade Français - Tolosa",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Top 14)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
-    "paese": "Italia",
-    "canale": "DAZN 1 IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Barcellona - Real Sociedad",
@@ -5734,18 +5254,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Rugby",
-    "competizione": "United Rugby Championship",
-    "evento": "Zebre - Benetton Treviso",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
   },
   {
     "data": "2026-12-19",
@@ -5804,18 +5312,6 @@
     "paese": "Romania",
     "canale": "Digi Sport Online",
     "link": "https://www.digisport.ro/live",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Real Sociedad",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -5906,18 +5402,6 @@
   {
     "data": "2026-12-19",
     "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Utah Mammoth - Edmonton Oilers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "21:30",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Arouca - Casa Pia",
@@ -5974,18 +5458,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Campionato universitario americano NCAA Division I."
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "23:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Philadelphia Eagles - Seattle Seahawks",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
     "data": "2026-12-19",
@@ -6087,13 +5559,13 @@
     "data": "2026-12-20",
     "ora": "00:00",
     "sport": "Calcio",
-    "competizione": "Campionato Argentino",
+    "competizione": "Calcio",
     "evento": "River Plate - Belgrano",
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
-    "descrizione": "Incontro di Campionato Argentino in diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -6116,6 +5588,30 @@
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "River Plate - Belgrano",
+    "paese": "Spagna",
+    "canale": "M+ Liga de Campeones",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "River Plate - Belgrano",
+    "paese": "Spagna",
+    "canale": "M+ Vamos",
+    "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
   },
@@ -6158,42 +5654,6 @@
   {
     "data": "2026-12-20",
     "ora": "00:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Portland Trail Blazers - Charlotte Hornets",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Portland Trail Blazers - Charlotte Hornets",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Dubai: Giorno 1",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "00:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
     "evento": "Arizona - Arkansas",
@@ -6226,18 +5686,6 @@
     "link": "https://gem.cbc.ca/live",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Curling (Grand Slam of Curling)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "St. Louis - Washington",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-20",
@@ -6277,18 +5725,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "02:00",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Dubai: Giorno 2",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "02:58",
     "sport": "NBA",
     "competizione": "NBA",
@@ -6325,42 +5761,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "04:30",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Dubai: Giorno 2",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "06:15",
-    "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Snowboard",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "08:15",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Singolo Uomini",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "08:17",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Yanqing (Cina)",
@@ -6373,42 +5773,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "08:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Super-G Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Eurosport 1 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara di velocità tecnica su manche unica (Supergigante) valida per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "08:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Super-G Donne",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara di velocità tecnica su manche unica (Supergigante) valida per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "08:55",
-    "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Gigante Parallelo Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "09:00",
     "sport": "Cricket",
     "competizione": "Big Bash League",
@@ -6418,54 +5782,6 @@
     "link": "https://7plus.com.au/live-tv",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini & Donne (1ª Manche)",
-    "paese": "Germania",
-    "canale": "Eurosport 1 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Donne (1ª Manche)",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Donne (1ª Manche)",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:20",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini & Donne (1ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-20",
@@ -6529,30 +5845,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "09:35",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino Uomini (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "09:35",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Singolo Uomini (2ª Manche)",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "09:40",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Yanqing (Cina)",
@@ -6613,30 +5905,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "10:05",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Singolo Uomini (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "10:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini (1ª Manche)",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "10:15",
     "sport": "Sci Freestyle",
     "competizione": "Coppa del Mondo • San Candido",
@@ -6674,30 +5942,6 @@
   {
     "data": "2026-12-20",
     "ora": "10:25",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica • Fondo 10 km Uomini & Donne",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "10:25",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Ramsau",
-    "evento": "Combinata Nordica • Fondo 10 km Uomini - Ramsau",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "10:25",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Alta Badia",
     "evento": "Slalom Gigante Uomini (1ª Manche) - Alta Badia",
@@ -6727,18 +5971,6 @@
     "evento": "Slalom Gigante Uomini (1ª Manche) - Alta Badia",
     "paese": "Italia",
     "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "10:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Alta Badia",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
@@ -6829,42 +6061,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "11:05",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Doppio Misto",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "11:05",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Doppio Misto",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "11:20",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Bob a 2 Uomini & Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "11:25",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Yanqing (Cina)",
@@ -6889,42 +6085,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "11:45",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo • Pechino",
-    "evento": "Slittino Misto - Pechino",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "11:50",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino Misto",
-    "paese": "Germania",
-    "canale": "Eurosport 2 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "11:50",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slittino • Staffetta Misto",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara internazionale di Slittino su pista artificiale (Coppa del Mondo FIL)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "12:00",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Engelberg",
@@ -6934,66 +6094,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini & Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini & Donne (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Eurosport 1 DE",
-    "link": "https://www.eurosport.de/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Donne (2ª Manche)",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 2",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci Alpino",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Desenzano - Cittadella",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -7169,18 +6269,6 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Fiorentina - Bologna",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "12:30",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Fiorentina - Bologna",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -7249,18 +6337,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "12:45",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Engelberg",
-    "evento": "Salto con gli Sci Donne - Engelberg",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -7322,18 +6398,6 @@
   {
     "data": "2026-12-20",
     "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Manchester City - Everton",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:00",
     "sport": "Judo & Lotta",
     "competizione": "Judo",
     "evento": "3ª Giornata - Tajiquistão",
@@ -7378,30 +6442,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Uomini (2ª Manche)",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:15",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci Donne",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-20",
@@ -7514,35 +6554,11 @@
   {
     "data": "2026-12-20",
     "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Pomeridiana",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports F1",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Alta Badia",
     "evento": "Slalom Gigante Uomini (2ª Manche) - Alta Badia",
     "paese": "Italia",
     "canale": "Discovery+",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "13:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Slalom Gigante Uomini (2ª Manche) - Alta Badia",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
@@ -7658,18 +6674,6 @@
   {
     "data": "2026-12-20",
     "ora": "14:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Ottawa - Chicago",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina d'Ampezzo",
     "evento": "Bob a 4 Uomini (1ª Manche) - Cortina d'Ampezzo",
@@ -7678,66 +6682,6 @@
     "link": "https://www.raiplay.it/dirette/raiplaysport2",
     "tipo": "free",
     "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Catania - Foggia",
-    "paese": "Italia",
-    "canale": "Sky Sport 251",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Union Brescia - Lumezzane",
-    "paese": "Italia",
-    "canale": "Sky Sport 252",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Perugia - Atalanta",
-    "paese": "Italia",
-    "canale": "Sky Sport 253",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Pro Vercelli - Albinoleffe",
-    "paese": "Italia",
-    "canale": "Sky Sport 254",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Giana Erminio - Arzignano V",
-    "paese": "Italia",
-    "canale": "Sky Sport 255",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -7793,9 +6737,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Rayo Vallecano - Málaga",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -7882,30 +6826,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:20",
-    "sport": "Calcio",
-    "competizione": "Eredivisie • 17ª Giornata",
-    "evento": "Feyenoord - FC Twente Enschede",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato olandese di calcio. Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Catania - Foggia",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -8378,30 +7298,6 @@
   {
     "data": "2026-12-20",
     "ora": "15:00",
-    "sport": "Cricket",
-    "competizione": "Cricket • Finale",
-    "evento": "Live: ILT20: Coverage of the final from Zayed Cricket Stadium, Abu Dhabi",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 4",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket (Cricket • Finale)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Engelberg",
-    "evento": "Salto con gli Sci Uomini - Engelberg",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Nottingham Forest - Everton",
@@ -8446,18 +7342,6 @@
     "link": "https://www.raiplay.it/dirette/raiplaysport1",
     "tipo": "free",
     "descrizione": "Prova di Coppa del Mondo / circuito internazionale di Ciclocross."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sunderland - Crystal Palace",
-    "paese": "Italia",
-    "canale": "Sky Sport 257",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -8607,30 +7491,6 @@
     "data": "2026-12-20",
     "ora": "15:00",
     "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Torino - Cagliari",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Serie A",
-    "evento": "Venezia - Monza",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima divisione del campionato italiano di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:00",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Brighton - Ipswich Town",
     "paese": "Serbia",
@@ -8773,18 +7633,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "15:05",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Bob a 4 (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "15:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
@@ -8830,18 +7678,6 @@
     "link": "https://www.raiplay.it/dirette/raiplaysport2",
     "tipo": "free",
     "descrizione": "Gara di Bob su pista di ghiaccio in due manche (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Friburgo - Stoccarda",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
   {
     "data": "2026-12-20",
@@ -8897,6 +7733,18 @@
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
     "evento": "Friburgo - Stoccarda",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
+    "tipo": "free",
+    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "competizione": "Bundesliga • 14ª Giornata",
+    "evento": "Friburgo - Stoccarda",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
@@ -8929,30 +7777,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "15:50",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci Uomini (2ª Manche)",
-    "paese": "Germania",
-    "canale": "Das Erste",
-    "link": "https://www.ardmediathek.de/live",
-    "tipo": "free",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "15:50",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Venezia - Armani Olimpia Milano",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "15:55",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Engelberg",
@@ -8974,30 +7798,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Pallavolo (LVF A1)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Salto con gli Sci Uomini",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara di Salto con gli Sci dal trampolino (NH = normale, LH = lungo) per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Venezia - Armani Olimpia Milano",
-    "paese": "Italia",
-    "canale": "Cielo",
-    "link": "https://www.cielotv.it/streaming.html",
-    "tipo": "free",
-    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
   },
   {
     "data": "2026-12-20",
@@ -9137,9 +7937,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Celta Vigo - Atlético Madrid",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -9338,18 +8138,6 @@
   {
     "data": "2026-12-20",
     "ora": "17:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci Alpino",
-    "paese": "Italia",
-    "canale": "Eurosport 1 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Campionato Turco",
     "evento": "Beşiktaş - Rizespor",
@@ -9358,18 +8146,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Campionato Turco in diretta."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:20",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Lecco - Renate",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-20",
@@ -9471,18 +8247,6 @@
     "data": "2026-12-20",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "1. FC Union Berlino - TSG Hoffenheim",
-    "paese": "Germania",
-    "canale": "DAZN 2 DE",
-    "link": "https://www.dazn.com/de-DE/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Arsenal - Manchester Utd",
     "paese": "Germania",
@@ -9490,18 +8254,6 @@
     "link": "https://www.skysport.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 16ª Giornata",
-    "evento": "Arsenal - Manchester Utd",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio. Fase: 16ª Giornata."
   },
   {
     "data": "2026-12-20",
@@ -9526,18 +8278,6 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Coupe de France, coppa nazionale francese."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "17:30",
-    "sport": "Golf",
-    "competizione": "PGA Tour",
-    "evento": "Live PGA Tour Golf",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Golf",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Golf (PGA Tour)."
   },
   {
     "data": "2026-12-20",
@@ -9733,18 +8473,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "17:50",
-    "sport": "Rugby",
-    "competizione": "United Rugby Championship",
-    "evento": "Caerdydd - Dreigiau",
-    "paese": "Inghilterra",
-    "canale": "S4C",
-    "link": "https://www.s4c.cymru/clic/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -9833,9 +8561,9 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Genoa - Udinese",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 4",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
@@ -10022,30 +8750,6 @@
   {
     "data": "2026-12-20",
     "ora": "18:30",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL RedZone",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Mix",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:30",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Getafe - Levante",
@@ -10121,9 +8825,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Alavés - Elche",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -10298,18 +9002,6 @@
   {
     "data": "2026-12-20",
     "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Carolina Panthers - Cincinnati Bengals",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Estrela da Amadora - Marítimo",
@@ -10318,18 +9010,6 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "New York Giants - Cleveland Browns",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
     "data": "2026-12-20",
@@ -10369,30 +9049,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "19:20",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Reggio Emilia - Virtus Bologna",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:20",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Reggio Emilia - Virtus Bologna",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "19:30",
     "sport": "Calcio",
     "competizione": "Bundesliga • 14ª Giornata",
@@ -10424,30 +9080,6 @@
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 10",
     "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "NFL RedZone",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Bundesliga • 14ª Giornata",
-    "evento": "Schalke 04 - Borussia M'gladbach",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
   },
@@ -10558,18 +9190,6 @@
     "link": "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140",
     "tipo": "free",
     "descrizione": "Massima serie del campionato tedesco di calcio. Fase: 14ª Giornata."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:45",
-    "sport": "Sci Freestyle",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Halfpipe - Copper Mountain",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Gara acrobatica su halfpipe in Coppa del Mondo FIS (le qualifiche assegnano la finale)."
   },
   {
     "data": "2026-12-20",
@@ -10717,18 +9337,6 @@
   },
   {
     "data": "2026-12-20",
-    "ora": "20:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Serale",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
-  },
-  {
-    "data": "2026-12-20",
     "ora": "20:45",
     "sport": "Calcio",
     "competizione": "Serie A",
@@ -10853,9 +9461,9 @@
     "sport": "Calcio",
     "competizione": "Serie A",
     "evento": "Atalanta - Napoli",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 3",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima divisione del campionato italiano di calcio."
   },
@@ -11018,30 +9626,6 @@
   {
     "data": "2026-12-20",
     "ora": "21:00",
-    "sport": "Rugby",
-    "competizione": "Top 14",
-    "evento": "Bordeaux Bègles - Pau",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Top 14)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "21:00",
-    "sport": "Golf",
-    "competizione": "PGA Tour",
-    "evento": "Live PGA Tour Golf",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Golf",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Golf (PGA Tour)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "21:00",
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo La Coruña - Real Madrid",
@@ -11105,9 +9689,9 @@
     "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Deportivo La Coruña - Real Madrid",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
+    "paese": "Romania",
+    "canale": "Prima Sport 2",
+    "link": "https://www.primaplay.ro/",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -11175,30 +9759,6 @@
     "data": "2026-12-20",
     "ora": "21:30",
     "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Toronto Raptors - Houston Rockets",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "21:30",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Toronto Raptors - Houston Rockets",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "21:30",
-    "sport": "Basket",
     "competizione": "NBA",
     "evento": "Houston Rockets - Toronto Raptors",
     "paese": "Lettonia",
@@ -11249,71 +9809,11 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
     "evento": "Los Angeles Rams - Dallas Cowboys",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Los Angeles Rams - Dallas Cowboys",
-    "paese": "Inghilterra",
-    "canale": "Channel 5",
-    "link": "https://www.channel5.com/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Las Vegas Raiders - Denver Broncos",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Los Angeles Rams - Dallas Cowboys",
     "paese": "Portogallo",
     "canale": "DAZN 2 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "23:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Tampa Bay - Detroit",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Anaheim - Edmonton",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-21",
@@ -11326,18 +9826,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Judo & Lotta (Judo). Fase: 3ª Giornata."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "01:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Anaheim Ducks - Edmonton Oilers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-21",
@@ -11381,83 +9869,11 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
     "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Action",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Minnesota Vikings - Detroit Lions",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "07:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Washington Wizards - Brooklyn Nets",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "08:45",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Dubai: Giorno 1",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
   },
   {
     "data": "2026-12-21",
@@ -11473,30 +9889,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "09:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Schalke 04 - Borussia Moenchengladbach",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "10:15",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Dubai: Giorno 2",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-21",
     "ora": "10:15",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -11509,18 +9901,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "12:25",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross",
-    "evento": "Ciclocross",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Prova di Coppa del Mondo / circuito internazionale di Ciclocross."
-  },
-  {
-    "data": "2026-12-21",
     "ora": "13:00",
     "sport": "Motorsport",
     "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
@@ -11530,18 +9910,6 @@
     "link": "https://adsports.ae/",
     "tipo": "free",
     "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "13:00",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Koksijde",
-    "evento": "Ciclocross Donne Élite - Koksijde",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Prova di Coppa del Mondo / circuito internazionale di Ciclocross."
   },
   {
     "data": "2026-12-21",
@@ -11569,18 +9937,6 @@
   },
   {
     "data": "2026-12-21",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Pomeridiana",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports F1",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
-  },
-  {
-    "data": "2026-12-21",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -11590,30 +9946,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "14:20",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Koksijde",
-    "evento": "Ciclocross Uomini Élite - Koksijde",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Prova di Coppa del Mondo / circuito internazionale di Ciclocross."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "15:50",
-    "sport": "Bob & Skeleton",
-    "competizione": "Coppa del Mondo",
-    "evento": "Skeleton",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Discesa individuale su slitta a testa in avanti in 2 manche (Coppa del Mondo IBSF)."
   },
   {
     "data": "2026-12-21",
@@ -11674,30 +10006,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di College Football (NCAA Football • Bowl / Playoff)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "17:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Uomini",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "17:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Uomini (1ª Manche)",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-21",
@@ -11774,42 +10082,6 @@
   {
     "data": "2026-12-21",
     "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Toronto Maple Leafs - Washington Capitals",
-    "paese": "Germania",
-    "canale": "Nitro",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington Capitals - Toronto Maple Leafs",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington Capitals - Toronto Maple Leafs",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Rio Ave - Benfica",
@@ -11861,18 +10133,6 @@
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Rio Ave - Benfica",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "19:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Rio Ave - Benfica",
     "paese": "Serbia",
     "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
@@ -11913,42 +10173,6 @@
     "canale": "DAZN App Gratis (IT)",
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington - Toronto",
-    "paese": "Inghilterra",
-    "canale": "ITV4",
-    "link": "https://www.itv.com/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Washington - Toronto",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Serale",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports F1",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
     "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
   },
   {
@@ -12111,18 +10335,6 @@
     "data": "2026-12-21",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Premier League • 16ª Giornata",
-    "evento": "Chelsea - Aston Villa",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato inglese di calcio. Fase: 16ª Giornata."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
     "competizione": "LaLiga",
     "evento": "Athletic Bilbao - Betis Siviglia",
     "paese": "Grecia",
@@ -12166,18 +10378,6 @@
     "link": "https://www.skysports.com/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Italia",
-    "canale": "DAZN 1 IT",
-    "link": "https://www.dazn.com/it-IT/home",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
   {
     "data": "2026-12-21",
@@ -12284,18 +10484,6 @@
     "paese": "Romania",
     "canale": "Digi Sport 4",
     "link": "https://www.digisport.ro/live/digisport-4",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato spagnolo di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Athletic Bilbao - Betis Siviglia",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
     "tipo": "free",
     "descrizione": "Massima serie del campionato spagnolo di calcio."
   },
@@ -12473,18 +10661,6 @@
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Famalicão - Porto",
-    "paese": "Russia",
-    "canale": "Match TV",
-    "link": "https://matchtv.ru/on-air",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-21",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Famalicão - Porto",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -12528,30 +10704,6 @@
     "descrizione": "Evento motoristico internazionale (Formula 2)."
   },
   {
-    "data": "2026-12-21",
-    "ora": "23:30",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Abu Dhabi Day 2",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "00:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Knicks - Cavaliers",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
     "data": "2026-12-22",
     "ora": "00:59",
     "sport": "NBA",
@@ -12565,66 +10717,6 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "New York Knicks - Cleveland Cavaliers",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "New York Knicks - Cleveland Cavaliers",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Cleveland Cavaliers - New York Knicks",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Cleveland Cavaliers - New York Knicks",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "02:00",
-    "sport": "Vela",
-    "competizione": "SailGP",
-    "evento": "Ginevra: Giorno 1",
-    "paese": "Italia",
-    "canale": "Sky Sport Mix",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Vela (SailGP)."
-  },
-  {
-    "data": "2026-12-22",
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
@@ -12633,30 +10725,6 @@
     "canale": "7mate",
     "link": "https://7plus.com.au/live-tv",
     "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Kansas City Chiefs - New England Patriots",
-    "paese": "Germania",
-    "canale": "RTL",
-    "link": "https://www.rtl.de/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 15",
-    "evento": "Kansas City Chiefs - New England Patriots",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
   },
   {
@@ -12682,18 +10750,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Football Americano (NFL • Week 15)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "05:15",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Crouchy and Cole: Peter Crouch and Joe Cole visit Lords to try their hand at cricket",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 3",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket."
   },
   {
     "data": "2026-12-22",
