@@ -1230,5 +1230,40 @@
     ],
     "fonte": "Wikipedia",
     "commento": "Successo di Iaroslav Borisov (RUS). Completano il podio Ivan Novikov (RUS) e Kaisei Sato / Semeon Ermakov (JPN)."
+  },
+  "salto_con_gli_sci_2026-12-19_individuale_U_engelberg": {
+    "id": "salto_con_gli_sci_2026-12-19_individuale_U_engelberg",
+    "data": "2026-12-19",
+    "disciplina": "Salto con gli Sci",
+    "competizione": "Coppa del Mondo",
+    "gara": "Individuale",
+    "luogo": "Engelberg",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Marius Lindvik",
+        "naz": "NOR",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Ren Nikaido",
+        "naz": "JPN",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Kacper Tomasiak",
+        "naz": "POL",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "commento": "Successo di Marius Lindvik (NOR) a Engelberg. Completano il podio Ren Nikaido (JPN) e Kacper Tomasiak (POL)."
   }
 }

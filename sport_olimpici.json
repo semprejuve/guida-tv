@@ -1,8 +1,43 @@
 {
-  "aggiornato": "19/12/2026 16:45",
+  "aggiornato": "19/12/2026 20:11",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 35,
+  "totale_gare_stagione": 36,
   "gare": [
+    {
+      "id": "salto_con_gli_sci_2026-12-19_individuale_U_engelberg",
+      "data": "2026-12-19",
+      "disciplina": "Salto con gli Sci",
+      "competizione": "Coppa del Mondo",
+      "gara": "Individuale",
+      "luogo": "Engelberg",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Marius Lindvik",
+          "naz": "NOR",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Ren Nikaido",
+          "naz": "JPN",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Kacper Tomasiak",
+          "naz": "POL",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Marius Lindvik (NOR) a Engelberg. Completano il podio Ren Nikaido (JPN) e Kacper Tomasiak (POL)."
+    },
     {
       "id": "sci_alpino_2026-12-18_sg_U_stmoritz",
       "data": "2026-12-18",
@@ -1248,6 +1283,16 @@
       "wr": 0
     },
     {
+      "atleta": "Marius Lindvik",
+      "naz": "NOR",
+      "disciplina": "Salto con gli Sci",
+      "vittorie": 2,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
       "atleta": "Cornelia Hütter",
       "naz": "AUT",
       "disciplina": "Sci Alpino",
@@ -1461,16 +1506,6 @@
       "atleta": "Marcus Mueller",
       "naz": "USA",
       "disciplina": "Slittino",
-      "vittorie": 1,
-      "argenti": 0,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Marius Lindvik",
-      "naz": "NOR",
-      "disciplina": "Salto con gli Sci",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1868,6 +1903,16 @@
       "wr": 0
     },
     {
+      "atleta": "Ren Nikaido",
+      "naz": "JPN",
+      "disciplina": "Salto con gli Sci",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Rodrigue Kwizera",
       "naz": "ESP",
       "disciplina": "Atletica",
@@ -2021,6 +2066,16 @@
       "atleta": "Gus Schumacher",
       "naz": "USA",
       "disciplina": "Sci di Fondo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Kacper Tomasiak",
+      "naz": "POL",
+      "disciplina": "Salto con gli Sci",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,

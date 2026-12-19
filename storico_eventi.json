@@ -36348,5 +36348,255 @@
       "realkashmir"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "northwestern",
+      "virginia"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "jamesmadison",
+      "pitt"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "16:00",
+    "sport": "Rugby",
+    "pair": [
+      "cardiffblues",
+      "dragons"
+    ],
+    "comp": "United Rugby Championship"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Rugby",
+    "pair": [
+      "glasgow",
+      "leinster"
+    ],
+    "comp": "United Rugby Championship"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "alahly",
+      "fooladsirjaniranian"
+    ],
+    "comp": "Mondiale per Club Maschile"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "aluroncmcwartazawiercie",
+      "tobedecided"
+    ],
+    "comp": "Mondiale per Club Maschile"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "05:30",
+    "sport": "Cricket",
+    "pair": [
+      "australia",
+      "srilanka"
+    ],
+    "comp": "Australia Women tour of Sri Lanka 2026/27"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "13:00",
+    "sport": "Cricket",
+    "pair": [
+      "bengalurustrikers",
+      "tiigersofkolkata"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
+    "sport": "Cricket",
+    "pair": [
+      "chennaisingams",
+      "srinagarkeveer"
+    ],
+    "comp": "Indian Street Premier League"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "italy",
+      "jersey"
+    ],
+    "comp": "ICC Cricket World Cup Qualifier Play-off"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:15",
+    "sport": "Cricket",
+    "pair": [
+      "namibia",
+      "uae"
+    ],
+    "comp": "ICC Cricket World Cup Qualifier Play-off"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "03:30",
+    "sport": "Cricket",
+    "pair": [
+      "philippines",
+      "thailand"
+    ],
+    "comp": "Thailand Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "07:30",
+    "sport": "Cricket",
+    "pair": [
+      "philippines",
+      "singapore"
+    ],
+    "comp": "Thailand Tri-Nation T20I Series"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "hobarthurricanes",
+      "perthscorchers"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "hullcity",
+      "liverpool"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "",
+      "kilmarnock"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "asteras",
+      "paok"
+    ],
+    "comp": "Calcio GRČKA LIGA"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "cedevitaolimpija",
+      "krka"
+    ],
+    "comp": "Basket ABA LIGA"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "19:00",
+    "sport": "Pallamano",
+    "pair": [
+      "kiel",
+      "melsungen"
+    ],
+    "comp": "Bundesliga Maschile"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "19:30",
+    "sport": "Basket",
+    "pair": [
+      "joventut",
+      "unicaja"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:15",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "norvegiabronzmerkozes"
+    ],
+    "comp": "Pallamano Femminile"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "17:10",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "norvegiabronzmerkozes"
+    ],
+    "comp": "Pallamano Femminile"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "northwesternwildcats",
+      "virginiacavaliers"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "jamesmadisondukes",
+      "pittsburghpanthers"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "bergamo",
+      "bustoarsizio"
+    ],
+    "comp": "LVF A1"
   }
 ]
