@@ -35570,6 +35570,16 @@
     "comp": "Serie A"
   },
   {
+    "data": "2026-12-23",
+    "ora": "05:05",
+    "sport": "Motorsport",
+    "pair": [
+      "shakedown",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
+  },
+  {
     "data": "2026-12-26",
     "ora": "02:00",
     "sport": "NBA",
@@ -35588,5 +35598,155 @@
       "goldenstatewarriors"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "georgewashington",
+      "sanfrancisco"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:30",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "tulsa",
+      "utahstate"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "04:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "byu",
+      "sandiegostate"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:30",
+    "sport": "Calcio",
+    "pair": [
+      "fc",
+      "hearts"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "22:30",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "oregon",
+      "portlandstate"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "coloradostate",
+      "floridaatlantic"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "02:30",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "loyolachicago",
+      "nevada"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "ilirija",
+      "studentskicentar"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "22:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "sanfrancisco",
+      "tulsa"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "00:30",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "georgewashington",
+      "utahstate"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "alabama",
+      "iowa"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "03:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "arizona",
+      "northernillinois"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "21:30",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "boisestate",
+      "newmexico"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "oregonstate",
+      "santaclara"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "pair": [
+      "fc",
+      "kilmarnock"
+    ],
+    "comp": "Scottish Premiership"
   }
 ]
