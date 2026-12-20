@@ -35528,5 +35528,75 @@
       "seattleseahawks"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:30",
+    "sport": "College Football",
+    "pair": [
+      "minnesotatimberwolves",
+      "ucf"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Basket",
+    "pair": [
+      "coppalbasisalclubvenezia",
+      "olimpiamilano"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "pair": [
+      "hearts",
+      "hibernian"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Basket",
+    "pair": [
+      "lbasisalclubvenezia",
+      "olimpiamilano"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "05:05",
+    "sport": "Motorsport",
+    "pair": [
+      "shakedown",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "minnesotatimberwolves",
+      "oklahomacitythunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "04:30",
+    "sport": "NBA",
+    "pair": [
+      "denvernuggets",
+      "goldenstatewarriors"
+    ],
+    "comp": "NBA"
   }
 ]
