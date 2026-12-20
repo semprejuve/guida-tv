@@ -35908,5 +35908,65 @@
       "kilmarnock"
     ],
     "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "brisbaneheat",
+      "melbournestars"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "chelsea",
+      "coventrycity"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "aquilatrento",
+      "bourgenbresse"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "derthona",
+      "recoletassaludsanpabloburgos"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "Pallamano",
+    "pair": [
+      "hungary",
+      "norway"
+    ],
+    "comp": "Europei • Finale"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "15:00",
+    "sport": "Cricket",
+    "pair": [
+      "albaberlino",
+      "veoliatowershamburg"
+    ],
+    "comp": "Big Bash League"
   }
 ]
