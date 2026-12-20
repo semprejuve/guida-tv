@@ -1,8 +1,113 @@
 {
-  "aggiornato": "19/12/2026 23:02",
+  "aggiornato": "20/12/2026 08:33",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 36,
+  "totale_gare_stagione": 39,
   "gare": [
+    {
+      "id": "scherma_2026-12-19_spadaindividuale_F_x",
+      "data": "2026-12-19",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Spada Individuale (Donne)",
+      "luogo": "",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lotti Horvath",
+          "naz": "HUN",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Astasia Cheredintseva",
+          "naz": "RUS",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Anna Maksymenko / Regina Lee",
+          "naz": "UKR",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Lotti Horvath (HUN). Completano il podio Astasia Cheredintseva (RUS) e Anna Maksymenko / Regina Lee (UKR)."
+    },
+    {
+      "id": "scherma_2026-12-19_sciabolaindividuale_F_x",
+      "data": "2026-12-19",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Sciabola Individuale (Donne)",
+      "luogo": "",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Jeon Yuju",
+          "naz": "KOR",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Gu Jiarong",
+          "naz": "CHN",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Alla Aidarova / Ng Ngai Lam",
+          "naz": "RUS",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Jeon Yuju (KOR). Completano il podio Gu Jiarong (CHN) e Alla Aidarova / Ng Ngai Lam (RUS)."
+    },
+    {
+      "id": "scherma_2026-12-19_fiorettoindividuale_F_x",
+      "data": "2026-12-19",
+      "disciplina": "Scherma",
+      "competizione": "Coppa del Mondo",
+      "gara": "Fioretto Individuale (Donne)",
+      "luogo": "",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Yunjia Zhang",
+          "naz": "CAN",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Anna Beznosikova",
+          "naz": "RUS",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Adeline Senic / Caterina Fedeli",
+          "naz": "MDA",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "commento": "Successo di Yunjia Zhang (CAN). Completano il podio Anna Beznosikova (RUS) e Adeline Senic / Caterina Fedeli (MDA)."
+    },
     {
       "id": "salto_con_gli_sci_2026-12-19_individuale_U_engelberg",
       "data": "2026-12-19",
@@ -1453,6 +1558,16 @@
       "wr": 0
     },
     {
+      "atleta": "Jeon Yuju",
+      "naz": "KOR",
+      "disciplina": "Scherma",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Katrin Beierl",
       "naz": "AUT",
       "disciplina": "Bob",
@@ -1476,6 +1591,16 @@
       "atleta": "Lauren Macuga",
       "naz": "USA",
       "disciplina": "Sci Alpino",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Lotti Horvath",
+      "naz": "HUN",
+      "disciplina": "Scherma",
       "vittorie": 1,
       "argenti": 0,
       "bronzi": 0,
@@ -1613,6 +1738,16 @@
       "wr": 0
     },
     {
+      "atleta": "Yunjia Zhang",
+      "naz": "CAN",
+      "disciplina": "Scherma",
+      "vittorie": 1,
+      "argenti": 0,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Tommaso Giacomel",
       "naz": "ITA",
       "disciplina": "Biathlon",
@@ -1683,9 +1818,29 @@
       "wr": 0
     },
     {
+      "atleta": "Anna Beznosikova",
+      "naz": "RUS",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Antoine Azzolin",
       "naz": "FRA",
       "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Astasia Cheredintseva",
+      "naz": "RUS",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1766,6 +1921,16 @@
       "atleta": "Ester Ledecká",
       "naz": "CZE",
       "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 1,
+      "bronzi": 0,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Gu Jiarong",
+      "naz": "CHN",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -1953,9 +2118,29 @@
       "wr": 0
     },
     {
+      "atleta": "Adeline Senic",
+      "naz": "MDA",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Agathe Guillemot",
       "naz": "FRA",
       "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Alla Aidarova",
+      "naz": "RUS",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -1976,6 +2161,16 @@
       "atleta": "Anatole Berthou",
       "naz": "FRA",
       "disciplina": "Atletica",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Anna Maksymenko",
+      "naz": "UKR",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -2016,6 +2211,16 @@
       "atleta": "Cameron Mason",
       "naz": "GBR",
       "disciplina": "Ciclismo",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Caterina Fedeli",
+      "naz": "MDA",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
@@ -2163,6 +2368,16 @@
       "wr": 0
     },
     {
+      "atleta": "Ng Ngai Lam",
+      "naz": "RUS",
+      "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
       "atleta": "Oceane Michelon",
       "naz": "FRA",
       "disciplina": "Biathlon",
@@ -2176,6 +2391,16 @@
       "atleta": "Raffael Zimmermann",
       "naz": "AUT",
       "disciplina": "Salto con gli Sci",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Regina Lee",
+      "naz": "UKR",
+      "disciplina": "Scherma",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,

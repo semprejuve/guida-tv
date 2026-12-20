@@ -1265,5 +1265,110 @@
     ],
     "fonte": "Wikipedia",
     "commento": "Successo di Marius Lindvik (NOR) a Engelberg. Completano il podio Ren Nikaido (JPN) e Kacper Tomasiak (POL)."
+  },
+  "scherma_2026-12-19_spadaindividuale_F_x": {
+    "id": "scherma_2026-12-19_spadaindividuale_F_x",
+    "data": "2026-12-19",
+    "disciplina": "Scherma",
+    "competizione": "Coppa del Mondo",
+    "gara": "Spada Individuale (Donne)",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Lotti Horvath",
+        "naz": "HUN",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Astasia Cheredintseva",
+        "naz": "RUS",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Anna Maksymenko / Regina Lee",
+        "naz": "UKR",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "commento": "Successo di Lotti Horvath (HUN). Completano il podio Astasia Cheredintseva (RUS) e Anna Maksymenko / Regina Lee (UKR)."
+  },
+  "scherma_2026-12-19_fiorettoindividuale_F_x": {
+    "id": "scherma_2026-12-19_fiorettoindividuale_F_x",
+    "data": "2026-12-19",
+    "disciplina": "Scherma",
+    "competizione": "Coppa del Mondo",
+    "gara": "Fioretto Individuale (Donne)",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Yunjia Zhang",
+        "naz": "CAN",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Anna Beznosikova",
+        "naz": "RUS",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Adeline Senic / Caterina Fedeli",
+        "naz": "MDA",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "commento": "Successo di Yunjia Zhang (CAN). Completano il podio Anna Beznosikova (RUS) e Adeline Senic / Caterina Fedeli (MDA)."
+  },
+  "scherma_2026-12-19_sciabolaindividuale_F_x": {
+    "id": "scherma_2026-12-19_sciabolaindividuale_F_x",
+    "data": "2026-12-19",
+    "disciplina": "Scherma",
+    "competizione": "Coppa del Mondo",
+    "gara": "Sciabola Individuale (Donne)",
+    "luogo": "",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Jeon Yuju",
+        "naz": "KOR",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Gu Jiarong",
+        "naz": "CHN",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Alla Aidarova / Ng Ngai Lam",
+        "naz": "RUS",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "commento": "Successo di Jeon Yuju (KOR). Completano il podio Gu Jiarong (CHN) e Alla Aidarova / Ng Ngai Lam (RUS)."
   }
 }
