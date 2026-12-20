@@ -35498,5 +35498,35 @@
       "blackburnrovers"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:30",
+    "sport": "College Football",
+    "pair": [
+      "illinois",
+      "northcarolina"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "cmichigan",
+      "marshall"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "rams",
+      "seattleseahawks"
+    ],
+    "comp": "NFL"
   }
 ]
