@@ -9,8 +9,7 @@ on:
       - 'meta.json'
       - 'storico_eventi.json'
       - 'diritti_tv.json'
-      - 'sport_olimpici.json'
-      - 'olimpici_storico.json'
+      - 'notizie_sport.json'
       - 'cache_traduzioni.json'
       - 'manual_events.json'
       - 'stato_canali.json'
@@ -59,7 +58,7 @@ jobs:
       - name: Esegui il robottino Guida TV
         run: python -u aggiorna.py
 
-      - name: Esegui sezioni extra (Diritti TV & Sport Olimpici)
+      - name: Esegui sezioni extra (Diritti Sportivi & Notizie di Sport)
         run: |
           if ! python -u sezioni_extra.py; then
             echo "⚠️ Errore parziale sezioni extra (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
@@ -75,8 +74,7 @@ jobs:
               "meta.json",
               "storico_eventi.json",
               "diritti_tv.json",
-              "sport_olimpici.json",
-              "olimpici_storico.json",
+              "notizie_sport.json",
               "cache_traduzioni.json",
           ]
 
@@ -113,8 +111,8 @@ jobs:
               lines = [
                   "### 📊 Riepilogo Aggiornamento",
                   f"- **Eventi Guida TV (`eventi.json`):** {count_items(parsed.get('eventi.json'), ('eventi', 'events', 'items'))}",
-                  f"- **Notizie Diritti TV (`diritti_tv.json`):** {count_items(parsed.get('diritti_tv.json'), ('notizie', 'news', 'articles', 'items'))}",
-                  f"- **Gare Sport Olimpici (`sport_olimpici.json`):** {count_items(parsed.get('sport_olimpici.json'), ('gare', 'eventi', 'races', 'items'))}",
+                  f"- **Diritti Sportivi (`diritti_tv.json`):** {count_items(parsed.get('diritti_tv.json'), ('notizie', 'news', 'articles', 'items'))}",
+                  f"- **Notizie di Sport (`notizie_sport.json`):** {count_items(parsed.get('notizie_sport.json'), ('notizie', 'news', 'articles', 'items'))}",
               ]
               with open(summary_path, "a", encoding="utf-8") as sf:
                   sf.write("\n".join(lines) + "\n")
@@ -122,13 +120,13 @@ jobs:
 
           git fetch origin main
           git checkout -f -B main origin/main
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json sport_olimpici.json olimpici_storico.json cache_traduzioni.json; do
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json notizie_sport.json cache_traduzioni.json; do
             if [ -f "/tmp/new_$f" ]; then mv "/tmp/new_$f" "$f"; git add "$f"; fi
           done
           git config user.name "Robottino Guida TV"
           git config user.email "bot@users.noreply.github.com"
           if ! git diff --cached --quiet; then
-            git commit -m "🤖 Aggiornamento automatico palinsesti e sezioni extra"
+            git commit -m "🤖 Aggiornamento automatico palinsesti e notizie"
             git push origin main || (git pull --rebase -X theirs origin main && git push origin main)
           else
             echo "Nessuna modifica ai file dati."
@@ -139,7 +137,7 @@ jobs:
           mkdir -p _site
           touch _site/.nojekyll
           cp index.html _site/
-          for f in eventi.json meta.json diritti_tv.json sport_olimpici.json olimpici_storico.json manual_events.json; do
+          for f in eventi.json meta.json diritti_tv.json notizie_sport.json manual_events.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
 
