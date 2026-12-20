@@ -35570,16 +35570,6 @@
     "comp": "Serie A"
   },
   {
-    "data": "2026-12-23",
-    "ora": "05:05",
-    "sport": "Motorsport",
-    "pair": [
-      "shakedown",
-      "wrcrally"
-    ],
-    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
-  },
-  {
     "data": "2026-12-26",
     "ora": "02:00",
     "sport": "NBA",
@@ -35598,6 +35588,16 @@
       "goldenstatewarriors"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "anderlecht",
+      "sinttruidensevv"
+    ],
+    "comp": ""
   },
   {
     "data": "2026-12-20",
@@ -35631,6 +35631,26 @@
   },
   {
     "data": "2026-12-20",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "pair": [
+      "benguerdane",
+      "pssakieteddaer"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "15:05",
+    "sport": "Pallamano",
+    "pair": [
+      "norway",
+      "ungarnbronzekamp"
+    ],
+    "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-20",
     "ora": "15:30",
     "sport": "Calcio",
     "pair": [
@@ -35638,6 +35658,36 @@
       "hearts"
     ],
     "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "17:50",
+    "sport": "Pallamano",
+    "pair": [
+      "france",
+      "tyskland"
+    ],
+    "comp": "Pallamano"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:30",
+    "sport": "Rugby",
+    "pair": [
+      "accessallareas",
+      "aharlequinstrainingday"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:40",
+    "sport": "Calcio",
+    "pair": [
+      "deportivofabril",
+      "ourense"
+    ],
+    "comp": "Calcio"
   },
   {
     "data": "2026-12-20",
@@ -35668,6 +35718,56 @@
       "nevada"
     ],
     "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "03:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "conegliano",
+      "novara"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "11:25",
+    "sport": "Calcio",
+    "pair": [
+      "alcorcon",
+      "torrejon"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "11:45",
+    "sport": "Calcio",
+    "pair": [
+      "girona",
+      "manresa"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "15:00",
+    "sport": "Rugby",
+    "pair": [
+      "accessallareas",
+      "aharlequinstrainingday"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "16:45",
+    "sport": "Calcio",
+    "pair": [
+      "imrampenlicht",
+      "sgreateststage"
+    ],
+    "comp": "Champions League"
   },
   {
     "data": "2026-12-21",
@@ -35702,6 +35802,16 @@
   {
     "data": "2026-12-22",
     "ora": "01:00",
+    "sport": "Cricket",
+    "pair": [
+      "brent",
+      "ebonyrainford"
+    ],
+    "comp": "Coppa del Mondo"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "01:00",
     "sport": "College Basket (NCAA)",
     "pair": [
       "alabama",
@@ -35718,6 +35828,96 @@
       "northernillinois"
     ],
     "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "09:10",
+    "sport": "Cricket",
+    "pair": [
+      "bblsydneys",
+      "melbourner"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "scandicci",
+      "turantovuz"
+    ],
+    "comp": "Champions League Femminile"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:25",
+    "sport": "Calcio",
+    "pair": [
+      "konyaspor",
+      "uemraniyespor"
+    ],
+    "comp": "Coppa di Turchia"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "15:35",
+    "sport": "Biathlon & Fondo",
+    "pair": [
+      "ramsau",
+      "uomini"
+    ],
+    "comp": "Coppa del Mondo • Ramsau"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "15:55",
+    "sport": "Calcio",
+    "pair": [
+      "adana01",
+      "amed"
+    ],
+    "comp": "Coppa di Turchia"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "torontomapleleafs",
+      "washingtoncapitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "04:30",
+    "sport": "Basket",
+    "pair": [
+      "dallasmavericks",
+      "goldenstatewarriors"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "05:05",
+    "sport": "Motorsport",
+    "pair": [
+      "shakedown",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:25",
+    "sport": "Pallamano",
+    "pair": [
+      "nykobingfkvartfinalepokal",
+      "odense"
+    ],
+    "comp": "Pallamano Femminile"
   },
   {
     "data": "2026-12-23",
