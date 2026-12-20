@@ -133,8 +133,9 @@ def scarica_nfl_tv_schedule(real_fixtures=None):
 
 
 def scarica_tennis_fixtures(start_ref):
+    """Rimosso tennislive.it (blocco Cloudflare 403 fisso); mantiene livetennis.it."""
     out, seen = [], set()
-    for url in ("https://www.tennislive.it/", "https://www.livetennis.it/"):
+    for url in ("https://www.livetennis.it/",):
         r = _safe_get_wm(url, src="Tennis-Cal", timeout=12)
         if r is None:
             continue
@@ -173,7 +174,7 @@ def scarica_tennis_fixtures(start_ref):
                     out.append({"dt": dt_t, "sport": "Tennis", "comp": cur_tourn or cur_cat, "t1": p1, "t2": p2, "keys_list": keys_t, "team_keys": {ln1, ln2}, "nets": set(), "round": ""})
         except Exception as e:
             _log_wm("Tennis-Cal", url, f"parse {type(e).__name__}: {e}")
-    print(f"✅ Tennis Calendari (tennislive + livetennis): {len(out)} match")
+    print(f"✅ Tennis Calendari (livetennis): {len(out)} match")
     return out
 
 
@@ -264,7 +265,7 @@ def scarica_yahoo_sports_euroleague(real_fixtures=None):
 
 def scarica_livesportsontv_usa_canada(real_fixtures=None):
     risultati = []
-    print("🇺🇸🇨🇦 Controllo LiveSportsOnTV (USA & Canada)...")
+    print("🇺🇸🇨🇦 Controllo LiveSportsOnTV (USA Nazionali & Canada)...")
     channels = [
         ("https://www.livesportsontv.com/channel/cbs-sports-golazo-network", "CBS Sports Golazo", "USA", "https://www.cbssports.com/watch/cbs-sports-golazo-network/", "free"),
         ("https://www.livesportsontv.com/channel/bein-sports-xtra", "beIN SPORTS XTRA", "USA", "https://www.beinsports.com/en-us/bein-sports-xtra", "free"),
@@ -272,7 +273,14 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
         ("https://www.livesportsontv.com/channel/t2", "Tennis Channel 2", "USA", "https://www.tennischannel.com/", "free"),
         ("https://www.livesportsontv.com/channel/stadium", "Stadium", "USA", "https://watchstadium.com/", "free"),
         ("https://www.livesportsontv.com/channel/cbc-gem", "CBC Gem", "Canada", "https://gem.cbc.ca/live", "free"),
-        ("https://www.livesportsontv.com/channel/fandango", "Fandango (USA)", "USA", "https://athome.fandango.com/content/browse/uxpage/Bundesliga/244140", "free"),
+        ("https://www.livesportsontv.com/channel/fox", "FOX", "USA", "https://www.foxsports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/cbs", "CBS", "USA", "https://www.cbssports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/nbc", "NBC", "USA", "https://www.nbcsports.com/", "free"),
+        ("https://www.livesportsontv.com/channel/abc", "ABC", "USA", "https://abc.com/", "free"),
+        ("https://www.livesportsontv.com/channel/usa-network", "USA Network", "USA", "https://www.usanetwork.com/", "pay"),
+        ("https://www.livesportsontv.com/channel/cbs-sports-network", "CBS Sports Network", "USA", "https://www.cbssports.com/cbssn/", "pay"),
+        ("https://www.livesportsontv.com/channel/tnt", "TNT", "USA", "https://www.tntdrama.com/", "pay"),
+        ("https://www.livesportsontv.com/channel/peacock", "Peacock", "USA", "https://www.peacocktv.com/sports", "pay"),
         ("https://www.livesportsontv.com/channel/espn", "ESPN", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/espn2", "ESPN2", "USA", "https://www.espn.com/watch/", "pay"),
         ("https://www.livesportsontv.com/channel/espn-deportes", "ESPN Deportes", "USA", "https://www.espn.com/watch/", "pay"),
@@ -362,7 +370,7 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
                         dt_it = fx_match["dt"]
                 if sport == "Football Americano" and fx_match and fx_match.get("nets"):
                     nets_u = fx_match["nets"]
-                    if (ch_name == "ESPN" and "ESPN" not in nets_u) or (ch_name == "ESPN2" and "ESPN2" not in nets_u and "manning" not in full_ls.lower()) or (ch_name == "ESPN Deportes" and "ESPN DEPORTES" not in nets_u and "ESPN" not in nets_u) or (ch_name == "NFL Network" and not any("NFL" in n for n in nets_u)):
+                    if (ch_name == "ESPN" and "ESPN" not in nets_u) or (ch_name == "ESPN2" and "ESPN2" not in nets_u and "manning" not in full_ls.lower()) or (ch_name == "ESPN Deportes" and "ESPN DEPORTES" not in nets_u and "ESPN" not in nets_u) or (ch_name == "NFL Network" and not any("NFL" in n for n in nets_u)) or (ch_name == "FOX" and "FOX" not in nets_u) or (ch_name == "CBS" and "CBS" not in nets_u) or (ch_name == "NBC" and "NBC" not in nets_u):
                         continue
                 if MIN_DT <= dt_it <= MAX_DT:
                     comp, ev_clean = arricchisci_epg(ev_title, comp_hint, "", "", sport, paese, dt=dt_it)
@@ -375,7 +383,7 @@ def scarica_livesportsontv_usa_canada(real_fixtures=None):
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
     futs = {ex.submit(fetch_ch, c): c[1] for c in channels}
-    done, not_done = concurrent.futures.wait(futs, timeout=32)
+    done, not_done = concurrent.futures.wait(futs, timeout=36)
     for fut in done:
         try:
             risultati.extend(fut.result())
@@ -404,6 +412,19 @@ FOTMOB_COUNTRY_SPECS = {
         ("TrillerTV", "https://www.trillertv.com/", "free", r"triller\s*tv|trillertv|\bfite\b"),
         ("ViX", "https://vix.com/", "free", r"^vix$|\bvix\s*(?:gratis|free|deportes)\b"),
         ("The CW", "https://www.cwtv.com/", "free", r"^the\s*cw$|\bcw\s*network\b"),
+        ("USA Network", "https://www.usanetwork.com/", "pay", r"\busa\s*network\b"),
+        ("CBS Sports Network", "https://www.cbssports.com/cbssn/", "pay", r"\bcbs\s*sports?\s*network\b|\bcbssn\b"),
+        ("Peacock", "https://www.peacocktv.com/sports", "pay", r"\bpeacock\b"),
+        ("TNT", "https://www.tntdrama.com/", "pay", r"^tnt$|\btnt\s+(?:east|west|hd)\b"),
+        ("truTV", "https://www.trutv.com/", "pay", r"\btrutv\b"),
+        ("Telemundo", "https://www.telemundo.com/deportes", "pay", r"^telemundo\b(?!\s+deportes\s+ahora)"),
+        ("Universo", "https://www.nbcuniverso.com/", "pay", r"\buniverso\b"),
+        ("Univision", "https://www.univision.com/", "pay", r"\bunivision\b"),
+        ("UniMás", "https://www.unimas.com/", "pay", r"\bunim[áa]s\b"),
+        ("FOX", "https://www.foxsports.com/", "free", r"^fox(?:\s+hd|\s+network)?$"),
+        ("CBS", "https://www.cbssports.com/", "free", r"^cbs(?:\s+hd|\s+network)?$"),
+        ("NBC", "https://www.nbcsports.com/", "free", r"^nbc(?:\s+hd|\s+network)?$"),
+        ("ABC", "https://abc.com/", "free", r"^abc(?:\s+hd|\s+network)?$"),
         ("Apple TV", "https://tv.apple.com/", "pay", r"apple\s*tv|mls\s*season\s*pass"),
         ("FOX Deportes", "https://www.foxdeportes.com/", "pay", r"fox\s+deportes"),
         ("FS1", "https://www.foxsports.com/", "pay", r"\bfs1\b|fox\s+sports\s+1"),
@@ -568,6 +589,7 @@ FOTMOB_COUNTRY_SPECS = {
         ("Sky Sports Main Event", "https://www.skysports.com/", "pay", r"sky\s*sports\s*main\s*event"),
         ("Sky Sports Premier League", "https://www.skysports.com/", "pay", r"sky\s*sports\s*premier\s*league"),
         ("Sky Sports Football", "https://www.skysports.com/", "pay", r"sky\s*sports\s*football"),
+        ("Sky Sports NFL", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*nfl"),
         ("Sky Sports Cricket", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*cricket"),
         ("Sky Sports Darts", "https://www.skysports.com/", "pay", r"sky\s*sp\w*\s*darts"),
         ("Sky Sports Action", "https://www.skysports.com/", "pay", r"sky\s*sports?\s*action"),
@@ -580,23 +602,23 @@ FOTMOB_COUNTRY_SPECS = {
     ]),
     "hu": ("Ungheria", [("M4 Sport", "https://mediaklikk.hu/m4-sport/", "free", r"m4\s*sport"), ("Duna", "https://mediaklikk.hu/duna/", "free", r"^duna\b"), ("Sport 1 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*1\b"), ("Sport 2 HU", "https://www.sport1tv.hu/", "pay", r"^sport\s*2\b")]),
     "gr": ("Grecia", [*[(f"Magenta Sport {i}", "https://www.magentatv.gr/", "pay", rf"(?:magenta|cosmote)\s*sports?\s*{i}\b") for i in range(1, 6)], ("ERT 1", "https://www.ertflix.gr/", "free", r"ert\s*1|ερτ\s*1"), ("ERT 2", "https://www.ertflix.gr/", "free", r"ert\s*2|ερτ\s*2"), ("ERT 3", "https://www.ertflix.gr/", "free", r"ert\s*3|ερτ\s*3"), ("ERT Sports 1", "https://www.ertflix.gr/", "free", r"ert\s*sports|ερτ\s*σπορ"), ("Action 24", "https://www.action24.gr/live-tv/", "free", r"action\s*24"), ("ANT1", "https://www.antenna.gr/live", "free", r"ant1|αντ1"), ("OPEN", "https://www.tvopen.gr/live", "free", r"\bopen\b"), ("MEGA", "https://www.megatv.com/live/", "free", r"\bmega\b")]),
-    "ro": ("Romania", [("TVR 1", "https://www.tvrplus.ro/", "free", r"tvr\s*1"), ("TVR 2", "https://www.tvrplus.ro/", "free", r"tvr\s*2"), ("TVR Sport", "https://www.tvrplus.ro/", "free", r"tvr\s*sport"), ("Pro TV", "https://voyo.ro/", "free", r"pro\s*tv|protv"), *[(f"Digi Sport {i}", f"https://www.digisport.ro/live/digisport-{i}", "free", rf"digi\s*sport\s*{i}\b") for i in range(1, 5)], *[(f"Prima Sport {i}", "https://www.primaplay.ro/", "free", rf"prima\s*sport\s*{i}\b") for i in range(1, 6)]]),
+    "ro": ("Romania", [("TVR 1", "https://www.tvrplus.ro/", "free", r"tvr\s*1"), ("TVR 2", "https://www.tvrplus.ro/", "free", r"tvr\s*2"), ("TVR Sport", "https://www.tvrplus.ro/", "free", r"tvr\s*sport"), ("Pro TV", "https://voyo.ro/", "free", r"pro\s*tv|protv"), ("Pro Arena", "https://voyo.ro/", "free", r"pro\s*arena|proarena"), *[(f"Digi Sport {i}", f"https://www.digisport.ro/live/digisport-{i}", "free", rf"digi\s*sport\s*{i}\b") for i in range(1, 5)], *[(f"Prima Sport {i}", "https://www.primaplay.ro/", "free", rf"prima\s*sport\s*{i}\b") for i in range(1, 6)]]),
     "al": ("Albania", [*[(f"SuperSport {i}", "https://www.digitalb.al/", "pay", rf"super\s*sport\s*{i}\b") for i in range(1, 8)], *[(f"Tring Sport {i}", "https://tring.al/", "pay", rf"tring\s*sport\s*{i}\b") for i in range(1, 8)], *[(f"Art Sport {i}", "https://artmotion.net/", "pay", rf"(?:art\s*sport|artmotion\s*sport)\s*{i}\b|\bsport\s*{i}\s*ks\b") for i in range(1, 7)], ("RTSH Sport", "https://tvsh.rtsh.al/", "free", r"rtsh\s*sport")]),
-    "hr": ("Croazia", [("HRT 1", "https://hrti.hrt.hr/", "free", r"hrt\s*1|htv\s*1|hrt1|htv1"), ("HRT 2", "https://hrti.hrt.hr/", "free", r"hrt\s*2|htv\s*2|hrt2|htv2"), ("SPTV", "https://www.sptv.hr/", "free", r"sptv|sportska"), *[(f"Arena Sport {i} HR", "https://www.tvarenasport.hr/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 7)]]),
-    "rs": ("Serbia", [("RTS 1", "https://rtsplaneta.rs/", "free", r"rts\s*1"), ("RTS 2", "https://rtsplaneta.rs/", "free", r"rts\s*2"), ("RTS 3", "https://rtsplaneta.rs/", "free", r"rts\s*3"), *[(f"Arena Premium {i} RS", "https://www.tvarenasport.com/", "pay", rf"arena\s*(?:sport\s*)?(?:premium\s*{i}|{i}\s*premium)\b") for i in range(1, 6)], *[(f"Arena Sport {i} RS", "https://www.tvarenasport.com/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 11)], ("Arena Tenis RS", "https://www.tvarenasport.com/", "pay", r"arena\s*tenis"), ("Arena Adrenalin RS", "https://www.tvarenasport.com/", "pay", r"arena.*adrenalin"), ("Arena Sport 1x2 RS", "https://www.tvarenasport.com/", "pay", r"arena.*1x2")]),
-    "ba": ("Bosnia", [("BHT 1", "https://www.bhrt.ba/", "free", r"bht\s*1"), ("FTV", "https://www.federalna.ba/", "free", r"^ftv\b|federalna"), *[(f"Arena Premium {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*(?:sport\s*)?(?:premium\s*{i}|{i}\s*premium)\b") for i in range(1, 4)], *[(f"Arena Sport {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 7)]]),
+    "hr": ("Croazia", [("HRT 1", "https://hrti.hrt.hr/", "free", r"hrt\s*1|htv\s*1|hrt1|htv1"), ("HRT 2", "https://hrti.hrt.hr/", "free", r"hrt\s*2|htv\s*2|hrt2|htv2"), ("SPTV", "https://www.sptv.hr/", "free", r"sptv|sportska"), *[(f"Arena Sport {i} HR", "https://www.tvarenasport.hr/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 6)]]),
+    "rs": ("Serbia", [("RTS 1", "https://rtsplaneta.rs/", "free", r"rts\s*1"), ("RTS 2", "https://rtsplaneta.rs/", "free", r"rts\s*2"), ("RTS 3", "https://rtsplaneta.rs/", "free", r"rts\s*3"), *[(f"Arena Premium {i} RS", "https://www.tvarenasport.com/", "pay", rf"arena\s*(?:sport\s*)?(?:premium\s*{i}|{i}\s*premium)\b") for i in range(1, 6)], *[(f"Arena Sport {i} RS", "https://www.tvarenasport.com/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 6)], ("Arena Tenis RS", "https://www.tvarenasport.com/", "pay", r"arena\s*tenis"), ("Arena Adrenalin RS", "https://www.tvarenasport.com/", "pay", r"arena.*adrenalin"), ("Arena Sport 1x2 RS", "https://www.tvarenasport.com/", "pay", r"arena.*1x2")]),
+    "ba": ("Bosnia", [("BHT 1", "https://www.bhrt.ba/", "free", r"bht\s*1"), ("FTV", "https://www.federalna.ba/", "free", r"^ftv\b|federalna"), *[(f"Arena Premium {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*(?:sport\s*)?(?:premium\s*{i}|{i}\s*premium)\b") for i in range(1, 4)], *[(f"Arena Sport {i} BA", "https://www.tvarenasport.ba/", "pay", rf"arena\s*sport\s*{i}\b") for i in range(1, 6)]]),
     "ch": ("Svizzera", [("RSI La 2", "https://www.rsi.ch/play/tv", "free", r"rsi\s*la\s*2"), ("RSI Play", "https://www.rsi.ch/play/tv/sport", "free", r"rsi\s*play")]),
     "at": ("Austria", [("ORF 1", "https://on.orf.at/live", "free", r"orf\s*(?:1|eins)"), ("ORF SPORT +", "https://on.orf.at/live", "free", r"orf\s*sport"), ("ORF ON", "https://on.orf.at/live", "free", r"orf\s*on"), ("ServusTV", "https://www.servustv.com/sport/", "free", r"servus\s*tv")]),
-    "nl": ("Olanda", [("Viaplay TV", "https://www.kijk.nl/programmas/viaplay-tv", "free", r"viaplay\s*tv"), ("Ziggo Sport Free", "https://www.ziggosport.nl/", "free", r"ziggo\s*sport\s*free"), ("NOS.nl", "https://nos.nl/sport", "free", r"\bnos\b"), ("NPO 1", "https://npo.nl/start/live/npo-1", "free", r"npo\s*1"), ("NPO 2", "https://npo.nl/start/live/npo-2", "free", r"npo\s*2"), ("NPO 3", "https://npo.nl/start/live/npo-3", "free", r"npo\s*3")]),
+    "nl": ("Olanda", [("Ziggo Sport Free", "https://www.ziggosport.nl/", "free", r"ziggo\s*sport\s*free"), ("NOS.nl", "https://nos.nl/sport", "free", r"\bnos\b"), ("NPO 1", "https://npo.nl/start/live/npo-1", "free", r"npo\s*1"), ("NPO 2", "https://npo.nl/start/live/npo-2", "free", r"npo\s*2"), ("NPO 3", "https://npo.nl/start/live/npo-3", "free", r"npo\s*3")]),
     "be": ("Belgio", [("La Une", "https://auvio.rtbf.be/", "free", r"la\s*une"), ("Tipik", "https://auvio.rtbf.be/", "free", r"tipik"), ("Club RTL", "https://www.rtlplay.be/", "free", r"club\s*rtl|rtl\s*club"), ("RTL TVI", "https://www.rtlplay.be/", "free", r"rtl\s*tvi"), ("VRT 1", "https://www.vrt.be/vrtmax/kanalen/vrt-1/", "free", r"vrt\s*1|[ée]én"), ("VRT Canvas", "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/", "free", r"canvas"), ("VTM 2", "https://vtm.be/vtmgo/live-kijken/vtm2", "free", r"vtm\s*2"), ("VTM", "https://vtm.be/vtmgo/live-kijken", "free", r"^vtm\b")]),
     "ie": ("Irlanda", [("RTÉ One", "https://www.rte.ie/player/onnow/66546216067", "free", r"rt[ée]\s*(?:one|1)"), ("RTÉ2", "https://www.rte.ie/player/onnow/66546216068", "free", r"rt[ée]\s*(?:two|2)"), ("TG4", "https://www.tg4.ie/en/player/watch-live/", "free", r"\btg4\b"), ("Virgin Media One", "https://play.virginmediatelevision.ie/live", "free", r"virgin\s*media\s*(?:one|1)"), ("Virgin Media Two", "https://play.virginmediatelevision.ie/live", "free", r"virgin\s*media\s*(?:two|2)")]),
     "se": ("Svezia", [("SVT 1", "https://www.svtplay.se/kanaler/svt1", "free", r"svt\s*1"), ("SVT 2", "https://www.svtplay.se/kanaler/svt2", "free", r"svt\s*2"), ("SVT Play", "https://www.svtplay.se/kategori/sport", "free", r"svt\s*play"), ("TV4 SE", "https://www.tv4play.se/", "free", r"^tv4\b"), ("TV6 SE", "https://www.tv6.se/", "free", r"^tv6\b"), ("TV3 SE", "https://www.tv3.se/", "free", r"^tv3\b")]),
     "no": ("Norvegia", [("NRK 1", "https://tv.nrk.no/direkte/nrk1", "free", r"nrk\s*1"), ("NRK 2", "https://tv.nrk.no/direkte/nrk2", "free", r"nrk\s*2"), ("NRK TV", "https://tv.nrk.no/kategori/sport", "free", r"nrk\s*(?:tv|sport)"), ("TV 2 Direkte", "https://play.tv2.no/", "free", r"tv\s*2(?:\s*direkte)?\b"), ("TVNorge", "https://www.discoveryplus.no/", "free", r"tvnorge")]),
-    "dk": ("Danimarca", [("DR 1", "https://www.dr.dk/drtv/kanal/dr1", "free", r"dr\s*1\b"), ("DR 2", "https://www.dr.dk/drtv/kanal/dr2", "free", r"dr\s*2\b"), ("DRTV", "https://www.dr.dk/drtv/", "free", r"drtv|dr\s*tv")]),
+    "dk": ("Danimarca", [("DR 1", "https://www.dr.dk/drtv/kanal/dr1", "free", r"dr\s*1\b"), ("DR 2", "https://www.dr.dk/drtv/kanal/dr2", "free", r"dr\s*2\b"), ("DRTV", "https://www.dr.dk/drtv/", "free", r"drtv|dr\s*tv"), ("TV 2 Sport X DK", "https://play.tv2.dk/", "pay", r"tv\s*2\s*sport\s*x"), ("TV 2 Sport DK", "https://play.tv2.dk/", "pay", r"tv\s*2\s*sport(?!\s*x)"), ("TV 2 DK", "https://play.tv2.dk/", "pay", r"^tv\s*2\b")]),
     "fi": ("Finlandia", [("Yle TV1", "https://areena.yle.fi/tv/ohjelmat/yle-tv1", "free", r"yle\s*tv\s*1"), ("Yle TV2", "https://areena.yle.fi/tv/ohjelmat/yle-tv2", "free", r"yle\s*tv\s*2"), ("Yle Areena", "https://areena.yle.fi/tv/urheilu", "free", r"yle\s*areena"), ("MTV3 FI", "https://www.mtv.fi/", "free", r"mtv\s*3"), ("Nelonen", "https://www.ruutu.fi/", "free", r"nelonen")]),
-    "cz": ("Rep. Ceca", [("ČT sport", "https://sport.ceskatelevize.cz/", "free", r"[čc]t\s*sport(?!\s*plus)"), ("ČT2", "https://www.ceskatelevize.cz/ivysilani/", "free", r"[čc]t\s*2"), ("Sport 1 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*1\b"), ("Sport 2 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*2\b")]),
-    "sk": ("Slovacchia", [("Jednotka", "https://www.stvr.sk/televizia/live-1", "free", r"jednotka"), ("Dvojka", "https://www.stvr.sk/televizia/live-2", "free", r"dvojka"), ("Markíza", "https://voyo.markiza.sk/", "free", r"mark[íi]za"), ("Dajto", "https://voyo.markiza.sk/", "free", r"dajto"), ("TV JOJ", "https://videoportal.joj.sk/", "free", r"\b(?:tv\s*)?joj\b(?!\s*[sš]port)")]),
-    "bg": ("Bulgaria", [("BNT 1", "https://tv.bnt.bg/bnt1", "free", r"bnt\s*1|бнт\s*1"), ("BNT 2", "https://tv.bnt.bg/bnt2", "free", r"bnt\s*2|бнт\s*2"), ("BNT 3", "https://tv.bnt.bg/bnt3", "free", r"bnt\s*3|бнт\s*3"), ("bTV BG", "https://btvplus.bg/live/", "free", r"^btv\b|бтв"), ("NOVA BG", "https://nova.bg/live", "free", r"\bnova\b|нова")]),
+    "cz": ("Rep. Ceca", [("ČT sport Plus", "https://sport.ceskatelevize.cz/", "free", r"[čc]t\s*sport\s*plus"), ("ČT sport", "https://sport.ceskatelevize.cz/", "free", r"[čc]t\s*sport(?!\s*plus)"), ("ČT2", "https://www.ceskatelevize.cz/ivysilani/", "free", r"[čc]t\s*2"), ("Sport 1 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*1\b"), ("Sport 2 CZ", "https://www.sport1tv.cz/", "pay", r"^sport\s*2\b")]),
+    "sk": ("Slovacchia", [("STVR :Šport", "https://www.stvr.sk/televizia/sport", "free", r"stvr\s*:?[šs]port|rtvs\s*[šs]port|:?[šs]port"), ("Jednotka", "https://www.stvr.sk/televizia/live-1", "free", r"jednotka"), ("Dvojka", "https://www.stvr.sk/televizia/live-2", "free", r"dvojka"), ("Markíza", "https://voyo.markiza.sk/", "free", r"mark[íi]za"), ("Dajto", "https://voyo.markiza.sk/", "free", r"dajto"), ("TV JOJ", "https://videoportal.joj.sk/", "free", r"\b(?:tv\s*)?joj\b(?!\s*[sš]port)")]),
+    "bg": ("Bulgaria", [("BNT 1", "https://tv.bnt.bg/bnt1", "free", r"bnt\s*1|бнт\s*1"), ("BNT 2", "https://tv.bnt.bg/bnt2", "free", r"bnt\s*2|бнт\s*2"), ("BNT 3", "https://tv.bnt.bg/bnt3", "free", r"bnt\s*3|бнт\s*3"), ("bTV BG", "https://btvplus.bg/live/", "free", r"^btv\b|бтв"), ("NOVA BG", "https://nova.bg/live", "free", r"\bnova\b|нова"), ("RING BG", "https://btvplus.bg/", "pay", r"\bring(?:\.bg|\s*bg)?\b|ринг"), *[(f"MAX Sport {i}", "https://www.a1.bg/max-sport", "pay", rf"max\s*sport\s*{i}\b") for i in range(1, 5)]]),
     "si": ("Slovenia", [("TV Slovenija 1", "https://www.rtvslo.si/tv/vzivo/tvs1", "free", r"slovenija\s*1|slo\s*1|tvs\s*1"), ("TV Slovenija 2", "https://www.rtvslo.si/tv/vzivo/tvs2", "free", r"slovenija\s*2|slo\s*2|tvs\s*2"), ("Kanal A", "https://www.24ur.com/", "free", r"kanal\s*a"), ("POP TV", "https://www.24ur.com/", "free", r"pop\s*tv")]),
     "ua": ("Ucraina", [("Suspilne Sport", "https://suspilne.media/sport/", "free", r"suspilne\s*sport|суспільне\s*спорт"), ("Pershyi", "https://suspilne.media/", "free", r"pershyi|перший"), ("MEGOGO Sport", "https://megogo.net/", "free", r"megogo\s*sport")]),
     "ru": ("Russia", [("Match TV", "https://matchtv.ru/on-air", "free", r"match\s*tv|матч\s*тв|^match!$|^матч!$")]),
@@ -606,12 +628,14 @@ FOTMOB_COUNTRY_SPECS = {
     "is": ("Islanda", [("RÚV 2", "https://www.ruv.is/sjonvarp", "free", r"r[úu]v\s*2"), ("RÚV", "https://www.ruv.is/sjonvarp", "free", r"^r[úu]v\b")]),
     "md": ("Moldavia", [("Moldova 1", "https://moldova1.md/", "free", r"moldova\s*1"), ("Moldova 2", "https://trm.md/", "free", r"moldova\s*2"), ("We Sport", "https://wesport.md/", "free", r"we\s*sport")]),
     "lu": ("Lussemburgo", [("RTL Télé Lëtzebuerg", "https://www.rtl.lu/tele", "free", r"rtl\s*t[ée]l[ée]|rtl\s*l[ëe]tzebuerg"), ("RTL Zwee", "https://www.rtl.lu/tele", "free", r"rtl\s*zwee")]),
-    "mt": ("Malta", [("TVMsport+", "https://tvmi.mt/live/2", "free", r"tvmsport|tvm\s*sport"), ("TVM", "https://tvmi.mt/live/1", "free", r"^tvm\b")]),
+    "mt": ("Malta", [("TVMsport+", "https://tvmi.mt/live/2", "free", r"tvmsport|tvm\s*sport"), ("TVM+", "https://tvmi.mt/live/3", "free", r"tvm\s*\+|tvm\s*plus|tvm\s*2"), ("TVM", "https://tvmi.mt/live/1", "free", r"^tvm\b")]),
     "il": ("Israele", [("Kan 11", "https://www.kan.org.il/live/", "free", r"kan\s*11|כאן\s*11"), ("Keshet 12", "https://www.mako.co.il/mako-vod-live-tv/VOD-6540b8dcb64fd31006.htm", "free", r"keshet\s*12|קשת\s*12"), ("Reshet 13", "https://13tv.co.il/live/", "free", r"reshet\s*13|רשת\s*13")]),
+    "az": ("Azerbaigian", [("CBC Sport AZ", "https://cbcsport.az/live/", "free", r"cbc\s*sport"), ("İctimai TV", "https://itv.az/canli-yayim", "free", r"ictimai|i̇ctimai|itv\s*az")]),
     "ca": ("Canada", [("CBC Gem", "https://gem.cbc.ca/live", "free", r"cbc\s*(?:gem|sports)"), ("CBC", "https://gem.cbc.ca/live", "free", r"^cbc\b"), ("ICI Télé", "https://ici.tou.tv/", "free", r"ici\s*t[ée]l[ée]|radio-?canada"), ("FIFA+", "https://www.plus.fifa.com/", "free", r"fifa\+|fifa\s+plus")]),
     "au": ("Australia", [("SBS On Demand", "https://www.sbs.com.au/ondemand/live", "free", r"sbs\s*on\s*demand"), ("SBS Viceland", "https://www.sbs.com.au/ondemand/live", "free", r"sbs\s*viceland"), ("SBS", "https://www.sbs.com.au/ondemand/live", "free", r"^sbs\b"), ("NITV", "https://www.sbs.com.au/ondemand/live", "free", r"nitv"), ("ABC TV", "https://iview.abc.net.au/", "free", r"^abc\b"), ("7plus", "https://7plus.com.au/live-tv", "free", r"7plus"), ("7mate", "https://7plus.com.au/live-tv", "free", r"7mate"), ("Channel 7", "https://7plus.com.au/live-tv", "free", r"channel\s*7|^7$"), ("9Now", "https://www.9now.com.au/live-tv", "free", r"9now"), ("9Gem", "https://www.9now.com.au/live-tv", "free", r"9gem"), ("Channel 9", "https://www.9now.com.au/live-tv", "free", r"channel\s*9|^9$"), ("10 Play", "https://10play.com.au/live", "free", r"10\s*play"), ("Network 10", "https://10play.com.au/live", "free", r"network\s*10|^10$")]),
-    "nz": ("Nuova Zelanda", [("TVNZ 1", "https://www.tvnz.co.nz/livetv", "free", r"tvnz\s*1|tv1"), ("TVNZ 2", "https://www.tvnz.co.nz/livetv", "free", r"tvnz\s*2|tv2"), ("ThreeNow Sport 1", "https://www.threenow.co.nz/live-tv-guide", "free", r"threenow\s*sport\s*1"), ("Three", "https://www.threenow.co.nz/live-tv-guide", "free", r"^three\b"), ("Sky Open", "https://www.skyopen.co.nz/", "free", r"sky\s*open"), ("Whakaata Māori", "https://www.whakaatamaori.co.nz/", "free", r"whakaata|maori\s*tv")]),
+    "nz": ("Nuova Zelanda", [("TVNZ+", "https://www.tvnz.co.nz/livetv", "free", r"tvnz\+|tvnz\s*plus"), ("TVNZ 1", "https://www.tvnz.co.nz/livetv", "free", r"tvnz\s*1|tv1"), ("TVNZ 2", "https://www.tvnz.co.nz/livetv", "free", r"tvnz\s*2|tv2"), ("ThreeNow Sport 1", "https://www.threenow.co.nz/live-tv-guide", "free", r"threenow\s*sport\s*1"), ("Three", "https://www.threenow.co.nz/live-tv-guide", "free", r"^three\b"), ("Sky Open", "https://www.skyopen.co.nz/", "free", r"sky\s*open"), ("Whakaata Māori", "https://www.whakaatamaori.co.nz/", "free", r"whakaata|maori\s*tv")]),
     "jp": ("Giappone", [("ABEMA", "https://abema.tv/", "free", r"\babema\b"), ("TVer", "https://tver.jp/live", "free", r"\btver\b"), ("NHK G", "https://tver.jp/live", "free", r"nhk\s*g|nhk総合"), ("NHK BS", "https://www.nhk.jp/", "free", r"nhk\s*bs"), ("Nippon TV", "https://tver.jp/live", "free", r"nippon\s*tv|\bntv\b|日テレ"), ("TV Asahi", "https://tver.jp/live", "free", r"tv\s*asahi|テレビ朝日"), ("TBS JP", "https://tver.jp/live", "free", r"\btbs\b|tbsテレビ"), ("Fuji TV", "https://tver.jp/live", "free", r"fuji\s*tv|フジテレビ"), ("TV Tokyo", "https://tver.jp/live", "free", r"tv\s*tokyo|テレビ東京")]),
+    "cn": ("Cina", [("CCTV-5+", "https://tv.cctv.com/live/cctv5plus/", "free", r"cctv-?5\+|cctv\s*5\s*plus"), ("CCTV-5", "https://tv.cctv.com/live/cctv5/", "free", r"cctv-?5\b")]),
     "kr": ("Corea del Sud", [("KBS1", "https://onair.kbs.co.kr/", "free", r"kbs\s*1"), ("KBS2", "https://onair.kbs.co.kr/", "free", r"kbs\s*2"), ("MBC KR", "https://onair.imbc.com/", "free", r"\bmbc\b"), ("SBS KR", "https://play.sbs.co.kr/", "free", r"\bsbs\b")]),
     "in": ("India", [("ZEE5", "https://www.zee5.com/sports", "free", r"\bzee\s*5\b"), ("DD Sports", "https://prasarbharati.gov.in/", "free", r"dd\s*sports"), ("Waves OTT", "https://wavespb.com/", "free", r"\bwaves\b"), ("YouTube IN", "https://www.youtube.com/", "free", r"youtube"), ("FIFA+", "https://www.plus.fifa.com/", "free", r"fifa\+|fifa\s+plus")]),
     "id": ("Indonesia", [("TVRI Sport", "https://klik.tvri.go.id/", "free", r"tvri\s*sport"), ("TVRI", "https://klik.tvri.go.id/", "free", r"^tvri\b"), ("RCTI", "https://www.rctiplus.com/", "free", r"rcti"), ("MNCTV", "https://www.rctiplus.com/", "free", r"mnctv"), ("GTV ID", "https://www.rctiplus.com/", "free", r"\bgtv\b"), ("iNews", "https://www.rctiplus.com/", "free", r"inews"), ("Indosiar", "https://www.vidio.com/", "free", r"indosiar"), ("SCTV", "https://www.vidio.com/", "free", r"sctv"), ("MOJI", "https://www.vidio.com/", "free", r"\bmoji\b")]),
@@ -632,6 +656,9 @@ FOTMOB_COUNTRY_SPECS = {
     "do": ("Rep. Dominicana", [("Color Visión", "https://colorvision.com.do/en-vivo/", "free", r"color\s*visi[óo]n"), ("Telesistema 11", "https://telesistema11.com.do/", "free", r"telesistema")]),
     "sv": ("El Salvador", [("TCS GO", "https://www.tcsgo.com/", "free", r"tcs\s*go|tcs\s*ahora"), ("Canal 4 SV", "https://www.tcsgo.com/", "free", r"canal\s*4"), ("Canal 2 SV", "https://www.tcsgo.com/", "free", r"canal\s*2"), ("Canal 6 SV", "https://www.tcsgo.com/", "free", r"canal\s*6")]),
     "za": ("Sudafrica", [("SABC Sport", "https://www.sabcsport.com/", "free", r"sabc\s*sport"), ("SABC 1", "https://www.sabcplus.com/", "free", r"sabc\s*1"), ("SABC 2", "https://www.sabcplus.com/", "free", r"sabc\s*2"), ("SABC 3", "https://www.sabcplus.com/", "free", r"sabc\s*3"), ("SportyTV", "https://tvguide.etv.co.za/guide/SportyTV%20SA", "free", r"sporty\s*tv")]),
+    "ma": ("Marocco", [("Arryadia", "https://arryadia.snrt.ma/", "free", r"arryadia|arriyadia")]),
+    "dz": ("Algeria", [("TV6 DZ", "https://www.entv.dz/", "free", r"\btv6\b|entv\s*6"), ("ENTV", "https://www.entv.dz/", "free", r"entv|programme\s+national")]),
+    "tn": ("Tunisia", [("Watania 1", "https://www.watania1.tn/", "free", r"wataniy?a\s*1"), ("Watania 2", "https://www.watania2.tn/", "free", r"wataniy?a\s*2")]),
     "ng": ("Nigeria", [("AfroSport TV", "https://afrosport.tv/", "free", r"afrosport"), ("SportyTV", "https://www.sportytv.com/", "free", r"sporty\s*tv"), ("NTA Sports 24", "https://nta.ng/", "free", r"nta\s*sports")]),
     "gh": ("Ghana", [("GTV Sports+", "https://www.gbcghanaonline.com/", "free", r"gtv\s*sports"), ("GTV GH", "https://www.gbcghanaonline.com/", "free", r"^gtv\b"), ("TV3 Ghana", "https://3news.com/", "free", r"tv3")]),
     "ke": ("Kenya", [("KBC Channel 1", "https://www.kbc.co.ke/", "free", r"\bkbc\b")]),
@@ -713,9 +740,9 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
 
     PRIORITY_CC = [
         "it", "de", "fr", "gb", "es", "pt", "pl", "tr", "gr", "ro",
-        "rs", "hr", "ba", "al", "us", "ca", "br", "mx", "ar",
+        "rs", "hr", "ba", "al", "us", "ca", "br", "mx", "ar", "bg",
         "nl", "be", "ch", "at", "cz", "hu", "se", "no", "dk", "fi", "ie",
-        "sk", "si", "ua", "bg", "za", "ae", "qa", "eg", "au", "nz",
+        "sk", "si", "ua", "mt", "az", "za", "ma", "dz", "tn", "ae", "qa", "eg", "cn", "au", "nz",
     ]
     ordered_ccs = [cc for cc in PRIORITY_CC if cc in FOTMOB_COUNTRY_SPECS] + [cc for cc in FOTMOB_COUNTRY_SPECS if cc not in PRIORITY_CC]
 
@@ -794,7 +821,6 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
 
     tasks = [(cc, f"https://www.fotmob.com/it/tv-guide/{cc}") for cc in ordered_ccs] + [("us", "https://www.fotmob.com/it/tv-guide/us/cbs-sports-golazo")]
     fm_stats = {}
-    # Concorrenza ridotta a 5 per evitare tarpit/429 su IP GitHub Actions
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
     futs = {ex.submit(fetch_fotmob_url, cc, u): cc for cc, u in tasks}
     done, not_done = concurrent.futures.wait(futs, timeout=105)
@@ -817,6 +843,7 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
         if fx["sport"] == "Calcio":
             for pk in fx["keys_list"]:
                 by_pair_fx.setdefault(pk, []).append(fx)
+    # Corretto: cosmote-sport-{i} -> magentasport-{i} (elimina i 5 errori 404!)
     ls_targets = [
         ("https://www.livesoccertv.com/it/channels/telemundo-deportes-ahora/", "Telemundo Deportes Ahora", "USA", "https://www.telemundo.com/deportes", "free"),
         ("https://www.livesoccertv.com/it/channels/tubi-mexico/", "Tubi MX", "Messico", "https://tubitv.com/live", "free"),
@@ -830,11 +857,13 @@ def scarica_fotmob_multi_e_livesoccertv(real_fixtures=None):
         ("https://www.livesoccertv.com/it/channels/persiana-sports-3/", "Persiana Sports 3", "Iran", "https://www.google.com/search?q=Persiana+Sports+3+live", "free"),
         ("https://www.livesoccertv.com/it/channels/rts-1-senegal/", "RTS 1 SN", "Senegal", "https://www.rts.sn/", "free"),
         ("https://www.livesoccertv.com/it/channels/tvri-sport/", "TVRI Sport", "Indonesia", "https://klik.tvri.go.id/", "free"),
-        *[(f"https://www.livesoccertv.com/it/channels/cosmote-sport-{i}/", f"Magenta Sport {i}", "Grecia", "https://www.magentatv.gr/", "pay") for i in range(1, 6)],
+        ("https://www.livesoccertv.com/it/channels/ring-bg/", "RING BG", "Bulgaria", "https://btvplus.bg/", "pay"),
+        *[(f"https://www.livesoccertv.com/it/channels/max-sport-{i}/", f"MAX Sport {i}", "Bulgaria", "https://www.a1.bg/max-sport", "pay") for i in range(1, 5)],
+        *[(f"https://www.livesoccertv.com/it/channels/magentasport-{i}/", f"Magenta Sport {i}", "Grecia", "https://www.magentatv.gr/", "pay") for i in range(1, 6)],
     ]
     ls_count = 0
     ex_ls = concurrent.futures.ThreadPoolExecutor(max_workers=6)
-    done_ls, _ = concurrent.futures.wait([ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct) for u, cn, cp, cl, ct in ls_targets], timeout=30)
+    done_ls, _ = concurrent.futures.wait([ex_ls.submit(_scrape_livesoccertv_channel, u, cn, cp, cl, by_pair_fx, ct) for u, cn, cp, cl, ct in ls_targets], timeout=35)
     for fut in done_ls:
         try:
             res_ls = fut.result()
@@ -861,10 +890,10 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
             continue
         try:
             if "<item>" in r.text:
-              for it in BeautifulSoup(r.content, "xml").find_all("item")[:10]:
-                  t_el = it.find("title")
-                  d_el = it.find("description")
-                  texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
+                for it in BeautifulSoup(r.content, "xml").find_all("item")[:10]:
+                    t_el = it.find("title")
+                    d_el = it.find("description")
+                    texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
             else:
                 texts.append(BeautifulSoup(r.text, "html.parser").get_text("\n")[:15000])
         except Exception as e:
@@ -873,10 +902,10 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
     rg = _safe_get_wm(f"https://news.google.com/rss/search?q={q_tm}&hl=en-US&gl=US&ceid=US:en", src="Telemundo-RSS", headers={"User-Agent": YT_HEADERS["User-Agent"]}, timeout=12, impersonate=False)
     if rg is not None and "<item>" in rg.text:
         try:
-             for it in BeautifulSoup(rg.content, "xml").find_all("item")[:10]:
-                 t_el = it.find("title")
-                 d_el = it.find("description")
-                 texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
+            for it in BeautifulSoup(rg.content, "xml").find_all("item")[:10]:
+                t_el = it.find("title")
+                d_el = it.find("description")
+                texts.append(f"{html_lib.unescape(t_el.get_text() if t_el else '')} {html_lib.unescape(d_el.get_text() if d_el else '')}")
         except Exception as e:
             _log_wm("Telemundo-RSS", "", f"parse {type(e).__name__}: {e}")
     for txt in texts:
@@ -897,7 +926,7 @@ def _scarica_telemundo_deportes_direct(real_fixtures=None):
 
 def scarica_worldsoccertalk_usa(real_fixtures=None):
     risultati, seen = [], set()
-    print("🇺🇸 Controllo WorldSoccerTalk & Telemundo Deportes Ahora (USA TV)...")
+    print("🇺🇸 Controllo WorldSoccerTalk & Telemundo Deportes Ahora (USA Nazionali)...")
     by_pair_fx = {}
     for fx in (real_fixtures or []):
         if fx["sport"] == "Calcio":
@@ -916,6 +945,19 @@ def scarica_worldsoccertalk_usa(real_fixtures=None):
         ("Pluto TV Sports", "https://pluto.tv/", "free", r"\bpluto\s+tv\b"),
         ("ViX", "https://vix.com/", "free", r"\bvix\s*(?:free|gratis)\b"),
         ("The CW", "https://www.cwtv.com/", "free", r"\bthe\s+cw\b"),
+        ("FOX", "https://www.foxsports.com/", "free", r"\bfox\b(?!\s+(?:deportes|sports|soccer|business|news))"),
+        ("CBS", "https://www.cbssports.com/", "free", r"\bcbs\b(?!\s+sports)"),
+        ("NBC", "https://www.nbcsports.com/", "free", r"\bnbc\b(?!\s+(?:universo|sports\s+now))"),
+        ("ABC", "https://abc.com/", "free", r"\babc\b"),
+        ("USA Network", "https://www.usanetwork.com/", "pay", r"\busa\s+network\b"),
+        ("CBS Sports Network", "https://www.cbssports.com/cbssn/", "pay", r"\bcbs\s+sports\s+network\b|\bcbssn\b"),
+        ("Peacock", "https://www.peacocktv.com/sports", "pay", r"\bpeacock\b"),
+        ("TNT", "https://www.tntdrama.com/", "pay", r"\btnt\b(?!\s+sports)"),
+        ("truTV", "https://www.trutv.com/", "pay", r"\btrutv\b"),
+        ("Telemundo", "https://www.telemundo.com/deportes", "pay", r"\btelemundo\b(?!\s+deportes\s+ahora)"),
+        ("Universo", "https://www.nbcuniverso.com/", "pay", r"\buniverso\b"),
+        ("Univision", "https://www.univision.com/", "pay", r"\bunivision\b"),
+        ("UniMás", "https://www.unimas.com/", "pay", r"\bunim[áa]s\b"),
         ("Apple TV", "https://tv.apple.com/", "pay", r"\bapple\s+tv\b|\bmls\s+season\s+pass\b"),
         ("ESPN Deportes", "https://www.espn.com/watch/", "pay", r"\bespn\s+deportes\b"),
         ("ESPN", "https://www.espn.com/watch/", "pay", r"\bespn\b(?![+\s]*(?:2|deportes))"),
@@ -1118,8 +1160,7 @@ def scarica_youtube_streams():
         ("LiveModeTV (YouTube)", "Portogallo YouTube", "LiveModeTV_PT", "https://www.youtube.com/@LiveModeTV_PT", True, ""),
         ("RTP Desporto (YouTube)", "Portogallo YouTube", "RTPDesporto", "https://www.youtube.com/@RTPDesporto", True, ""),
         ("CayoTV (YouTube)", "Spagna YouTube", "CayoTV", "https://www.youtube.com/@CayoTV", True, ""),
-        ("Bundesliga (YouTube)", "Germania YouTube", "bundesliga", "https://www.youtube.com/@bundesliga", True, "Calcio"),
-        ("Telemundo Deportes Ahora", "USA", "deportes", "https://www.telemundo.com/deportes", True, ""),
+        ("Bundesliga Myanmar (YouTube)", "Myanmar YouTube", "bundesliga", "https://www.youtube.com/@bundesliga", True, "Calcio"),
         ("ON Sport 1", "Egitto", "OnTimeSports", "https://www.youtube.com/@OnTimeSports", True, ""),
         ("SportyTV Africa (YouTube)", "Sudafrica YouTube", "sportytvafrica", "https://www.youtube.com/@sportytvafrica", True, "Calcio"),
         ("CAF TV (YouTube)", "Africa YouTube", "CAFTV", "https://www.youtube.com/@CAFTV", True, "Calcio"),
@@ -1151,7 +1192,7 @@ def scarica_youtube_streams():
             yt_channels.append(g_item)
             seen_handles.add(g_item[2].lower())
 
-    print(f"▶️ Controllo dirette/programmate su {len(yt_channels)} canali YouTube (inclusi GLOBAL_FREE_YOUTUBE_CHANNELS)...")
+    print(f"▶️ Controllo dirette/programmate su {len(yt_channels)} canali YouTube...")
     now_utc_ts = datetime.now(timezone.utc).timestamp()
 
     def fetch_yt(item):
@@ -1211,7 +1252,6 @@ def scarica_youtube_streams():
                         elif st_s == "UPCOMING":
                             is_up = True
                         elif st_s == "DEFAULT":
-                            # I video conclusi hanno una durata "DEFAULT" (es. "2:14:33")
                             is_live = False
                 else:
                     vid = node.get("contentId") or ""
@@ -1219,12 +1259,13 @@ def scarica_youtube_streams():
                     dump_s = json.dumps(node, ensure_ascii=False)
                     dump_low = dump_s.lower()
                     acc_lbl = dump_s
-                    # Scarta sempre VOD/dirette già finite (evita falsi "LIVE"!)
                     is_vod_past = bool(re.search(r'streamed\s+\d+|streamed\s+(?:a|an)\s+|watched|\b\d+\s+(?:hours?|days?|weeks?|months?|years?)\s+ago\b', dump_low))
                     if is_vod_past:
                         continue
                     is_live = bool(re.search(
-                        r'"badgeStyleType"\s*:\s*"LIVE"|"style"\s*:\s*"(?:BADGE_STYLE_TYPE_LIVE_NOW|LIVE)"|"text"\s*:\s*"(?:LIVE|LIVE NOW)"|"isLive"\s*:\s*true',
+                        r'"badgeStyleType"\s*:\s*"LIVE"|"style"\s*:\s*"(?:BADGE_STYLE_TYPE_LIVE_NOW|LIVE)"|'
+                        r'"badgeStyle"\s*:\s*"THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE"|"text"\s*:\s*"(?:LIVE|LIVE NOW)"|'
+                        r'"isLive"\s*:\s*true|"accessibilityLabel"\s*:\s*"LIVE"',
                         dump_s,
                         re.I,
                     ))
@@ -1233,7 +1274,7 @@ def scarica_youtube_streams():
                     if m_ts:
                         start_ts, is_up = m_ts.group(1), True
                     else:
-                        is_up = bool(re.search(r'"style"\s*:\s*"UPCOMING"|"upcomingEventData"|"scheduled\s+for"', dump_s, re.I))
+                        is_up = bool(re.search(r'"style"\s*:\s*"UPCOMING"|"badgeStyle"\s*:\s*"THUMBNAIL_OVERLAY_BADGE_STYLE_UPCOMING"|"upcomingEventData"|"scheduled\s+for"', dump_s, re.I))
 
                 if not title or not (is_live or is_up) or is_members:
                     continue
@@ -1258,7 +1299,10 @@ def scarica_youtube_streams():
                     continue
                 if handle in ("telefe", "TVPublicaArgentina", "golcaracol", "DeportesRCN", "sportytvafrica", "CAFTV", "OFCfootball", "RCTISports", "trtspor", "desimpedidos", "concacaf") and not estrai_match_da_testo(title):
                     continue
-                if handle in ("legavolleyfemminile", "BasketballCL", "nbabrasil", "PowerVolleyball", "CEVolleyball") and not (estrai_match_da_testo(title) or re.search(r"(\bx\b|\bvs\.?\b|\s+[-–—]\s+)", low_t)):
+                if handle in ("legavolleyfemminile", "BasketballCL", "PowerVolleyball", "CEVolleyball") and not (estrai_match_da_testo(title) or re.search(r"(\bx\b|\bvs\.?\b|\s+[-–—]\s+)", low_t)):
+                    continue
+                # Fix: permette il simulcast gratuito NBA Brasil "Crunch Time" anche senza "vs"
+                if handle == "nbabrasil" and not (estrai_match_da_testo(title) or re.search(r"(\bx\b|\bvs\.?\b|\s+[-–—]\s+|crunch\s*time|simulcast)", low_t)):
                     continue
 
                 clean_yt = re.sub(r"\|\s*(?:cnn\s*esportes|caz[ée]\s*tv|ge\s*tv|canal\s*goat|tnt\s*sports.*|xsports.*|sportynet.*)\s*$", "", title, flags=re.I).strip()
@@ -1287,7 +1331,7 @@ def scarica_youtube_streams():
 
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
     futs = {ex.submit(fetch_yt, item): item[2] for item in yt_channels}
-    done, not_done = concurrent.futures.wait(futs, timeout=55)
+    done, not_done = concurrent.futures.wait(futs, timeout=60)
     for fut in done:
         try:
             risultati.extend(fut.result())
@@ -1588,26 +1632,19 @@ def scarica_cricket_fixtures(start_ref):
                 seen.add(uk)
                 out.append({"dt": dt_c, "sport": "Cricket", "comp": comp_c, "t1": t1_it, "t2": t2_it, "keys_list": [pair], "team_keys": {k1, k2}, "nets": set()})
 
-    for url in ("https://site.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket", "https://site.api.espn.com/apis/site/v2/sports/cricket/8044/scoreboard"):
-        r = _safe_get_wm(url, src="Cricket-ESPN", timeout=12, impersonate=False)
-        if r is None or not r.text.strip().startswith("{"):
-            continue
+    # Evita spam HTTP 403 su GitHub Actions: fallback silenzioso con ICC.tv attivo subito dopo
+    for url in ("https://site.api.espn.com/apis/site/v2/sports/cricket/8044/scoreboard",):
         try:
+            r = http_get(url, headers={"Accept": "application/json"}, timeout=10, impersonate=True, retry_on_403=False)
+            if r is None or r.status_code != 200 or not r.text.strip().startswith("{"):
+                continue
             js = r.json()
-            for sp in (js.get("sports") or []):
-                for lg in (sp.get("leagues") or []):
-                    comp_raw = (lg.get("name") or lg.get("shortName") or "Cricket").strip()
-                    comp_c = "Big Bash League" if re.search(r"big\s*bash|bbl", comp_raw, re.I) else traduci_testo_it(comp_raw)
-                    for ev in (lg.get("events") or []):
-                        dt_s, comps = ev.get("date") or "", ev.get("competitors") or []
-                        if dt_s and len(comps) >= 2:
-                            add_crk(datetime.fromisoformat(dt_s.replace("Z", "+00:00")).astimezone(ROME_TZ), comp_c, (comps[0].get("displayName") or comps[0].get("name") or "").strip(), (comps[1].get("displayName") or comps[1].get("name") or "").strip())
             for ev in (js.get("events") or []):
                 dt_s, comps = ev.get("date") or "", ((ev.get("competitions") or [{}])[0].get("competitors") or [])
                 if dt_s and len(comps) >= 2:
                     add_crk(datetime.fromisoformat(dt_s.replace("Z", "+00:00")).astimezone(ROME_TZ), "Big Bash League", ((comps[0].get("team") or {}).get("displayName") or "").strip(), ((comps[1].get("team") or {}).get("displayName") or "").strip())
-        except Exception as e:
-            _log_wm("Cricket-ESPN", url, f"parse {type(e).__name__}: {e}")
+        except Exception:
+            pass
     print(f"✅ Cricket Real Fixtures: {len(out)} partite")
     return out
 
