@@ -1370,5 +1370,41 @@
     ],
     "fonte": "Wikipedia",
     "commento": "Successo di Jeon Yuju (KOR). Completano il podio Gu Jiarong (CHN) e Alla Aidarova / Ng Ngai Lam (RUS)."
+  },
+  "sci_alpino_2026-12-20_gs_U_altabadia": {
+    "id": "sci_alpino_2026-12-20_gs_U_altabadia",
+    "data": "2026-12-20",
+    "disciplina": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "gara": "Slalom Gigante",
+    "luogo": "Alta Badia",
+    "has_ita": false,
+    "has_wr": false,
+    "podio": [
+      {
+        "medaglia": "oro",
+        "atleta": "Lucas Pinheiro Braathen",
+        "naz": "BRA",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "argento",
+        "atleta": "Loïc Meillard",
+        "naz": "SUI",
+        "tempo": "",
+        "wr": false
+      },
+      {
+        "medaglia": "bronzo",
+        "atleta": "Stefan Brennsteiner",
+        "naz": "AUT",
+        "tempo": "",
+        "wr": false
+      }
+    ],
+    "fonte": "Wikipedia",
+    "italiani_nota": "Pagelle Gigante Alta Badia 2026: calendario e cancellazioni strizzano l’occhio a Pinheiro Braathen. L’atavico problema di Vinatzer. PAGELLE GIGANTE ALTA BADIA 2026 Domenica 20 dicembre Lucas Pinheiro Braathen, 10: sta disputando una stagione eccezionale. Sin qui ha già raccolto l",
+    "commento": "Pagelle Gigante Alta Badia 2026: calendario e cancellazioni strizzano l’occhio a Pinheiro Braathen. L’atavico problema di Vinatzer. PAGELLE GIGANTE ALTA BADIA 2026 Domenica 20 dicembre Lucas Pinheiro Braathen, 10: sta disputando una stagione eccezionale. Sin qui ha già raccolto l"
   }
 }

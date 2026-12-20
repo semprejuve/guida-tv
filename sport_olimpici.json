@@ -1,8 +1,44 @@
 {
-  "aggiornato": "20/12/2026 13:25",
+  "aggiornato": "20/12/2026 19:08",
   "anno": "dal 12/12/2026",
-  "totale_gare_stagione": 39,
+  "totale_gare_stagione": 40,
   "gare": [
+    {
+      "id": "sci_alpino_2026-12-20_gs_U_altabadia",
+      "data": "2026-12-20",
+      "disciplina": "Sci Alpino",
+      "competizione": "Coppa del Mondo",
+      "gara": "Slalom Gigante",
+      "luogo": "Alta Badia",
+      "has_ita": false,
+      "has_wr": false,
+      "podio": [
+        {
+          "medaglia": "oro",
+          "atleta": "Lucas Pinheiro Braathen",
+          "naz": "BRA",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "argento",
+          "atleta": "Loïc Meillard",
+          "naz": "SUI",
+          "tempo": "",
+          "wr": false
+        },
+        {
+          "medaglia": "bronzo",
+          "atleta": "Stefan Brennsteiner",
+          "naz": "AUT",
+          "tempo": "",
+          "wr": false
+        }
+      ],
+      "fonte": "Wikipedia",
+      "italiani_nota": "Pagelle Gigante Alta Badia 2026: calendario e cancellazioni strizzano l’occhio a Pinheiro Braathen. L’atavico problema di Vinatzer. PAGELLE GIGANTE ALTA BADIA 2026 Domenica 20 dicembre Lucas Pinheiro Braathen, 10: sta disputando una stagione eccezionale. Sin qui ha già raccolto l",
+      "commento": "Pagelle Gigante Alta Badia 2026: calendario e cancellazioni strizzano l’occhio a Pinheiro Braathen. L’atavico problema di Vinatzer. PAGELLE GIGANTE ALTA BADIA 2026 Domenica 20 dicembre Lucas Pinheiro Braathen, 10: sta disputando una stagione eccezionale. Sin qui ha già raccolto l"
+    },
     {
       "id": "scherma_2026-12-19_spadaindividuale_F_x",
       "data": "2026-12-19",
@@ -1381,10 +1417,10 @@
       "atleta": "Lucas Pinheiro Braathen",
       "naz": "BRA",
       "disciplina": "Sci Alpino",
-      "vittorie": 2,
+      "vittorie": 3,
       "argenti": 0,
       "bronzi": 0,
-      "podi": 2,
+      "podi": 3,
       "wr": 0
     },
     {
@@ -1748,6 +1784,16 @@
       "wr": 0
     },
     {
+      "atleta": "Loïc Meillard",
+      "naz": "SUI",
+      "disciplina": "Sci Alpino",
+      "vittorie": 0,
+      "argenti": 2,
+      "bronzi": 0,
+      "podi": 2,
+      "wr": 0
+    },
+    {
       "atleta": "Tommaso Giacomel",
       "naz": "ITA",
       "disciplina": "Biathlon",
@@ -1991,16 +2037,6 @@
       "atleta": "Loïc Berger",
       "naz": "SUI",
       "disciplina": "Atletica",
-      "vittorie": 0,
-      "argenti": 1,
-      "bronzi": 0,
-      "podi": 1,
-      "wr": 0
-    },
-    {
-      "atleta": "Loïc Meillard",
-      "naz": "SUI",
-      "disciplina": "Sci Alpino",
       "vittorie": 0,
       "argenti": 1,
       "bronzi": 0,
@@ -2441,6 +2477,16 @@
       "atleta": "Semeon Ermakov",
       "naz": "JPN",
       "disciplina": "Scherma",
+      "vittorie": 0,
+      "argenti": 0,
+      "bronzi": 1,
+      "podi": 1,
+      "wr": 0
+    },
+    {
+      "atleta": "Stefan Brennsteiner",
+      "naz": "AUT",
+      "disciplina": "Sci Alpino",
       "vittorie": 0,
       "argenti": 0,
       "bronzi": 1,
