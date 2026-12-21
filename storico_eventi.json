@@ -35028,5 +35028,125 @@
       "hibernian"
     ],
     "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "11:30",
+    "sport": "Calcio",
+    "pair": [
+      "imisli",
+      "sabah"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "qarabag",
+      "shafa"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "00:15",
+    "sport": "Basket",
+    "pair": [
+      "brasilia",
+      "sesibauru"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "03:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "kentstate",
+      "utep"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "kapaz",
+      "sumqayit"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "24erzincanspor",
+      "fenerbahce"
+    ],
+    "comp": "Calcio TURSKI KUP"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Pallamano",
+    "pair": [
+      "fuchseberlin",
+      "gummerbasch"
+    ],
+    "comp": "Bundesliga Maschile"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "aek",
+      "antwerp"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "brentford",
+      "ipswichtown"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "brighton",
+      "fulham"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "everton",
+      "sunderland"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "tottenham"
+    ],
+    "comp": "Premier League"
   }
 ]
