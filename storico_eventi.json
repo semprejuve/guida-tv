@@ -35368,5 +35368,105 @@
       "santaclara"
     ],
     "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "army",
+      "virginiatech"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "14:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "altekma",
+      "galatasaray"
+    ],
+    "comp": "Pallavolo TURSKA LIGA"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:40",
+    "sport": "Calcio",
+    "pair": [
+      "gdestorilpraia",
+      "sportinglissabon"
+    ],
+    "comp": "Liga Portugal • 15ª Giornata"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "09:00",
+    "sport": "Basket",
+    "pair": [
+      "newyorkknicks",
+      "sanantoniospurs"
+    ],
+    "comp": "NBA • Finale"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "11:00",
+    "sport": "Calcio",
+    "pair": [
+      "bayern",
+      "stuttgart"
+    ],
+    "comp": "Coppa di Germania • Finale"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "11:30",
+    "sport": "Calcio",
+    "pair": [
+      "hallescher",
+      "schalke04"
+    ],
+    "comp": "Coppa di Germania"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "14:10",
+    "sport": "Calcio",
+    "pair": [
+      "bayern",
+      "osnabruck"
+    ],
+    "comp": "Coppa di Germania"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "brisbanelions",
+      "fremantledockers"
+    ],
+    "comp": "Football • Finale"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "16:55",
+    "sport": "Calcio",
+    "pair": [
+      "sebatspor",
+      "trabzonspor"
+    ],
+    "comp": "Coppa di Turchia"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "feeling",
+      "pub"
+    ],
+    "comp": "Premier League"
   }
 ]
