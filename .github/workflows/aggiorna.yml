@@ -10,6 +10,7 @@ on:
       - 'storico_eventi.json'
       - 'diritti_tv.json'
       - 'notizie_sport.json'
+      - 'sport_usa.json'
       - 'cache_traduzioni.json'
       - 'manual_events.json'
       - 'stato_canali.json'
@@ -58,7 +59,7 @@ jobs:
       - name: Esegui il robottino Guida TV
         run: python -u aggiorna.py
 
-      - name: Esegui sezioni extra (Diritti Sportivi & Notizie di Sport)
+      - name: Esegui sezioni extra (Diritti Sportivi, Notizie di Sport & Sport USA)
         run: |
           if ! python -u sezioni_extra.py; then
             echo "⚠️ Errore parziale sezioni extra (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
@@ -75,6 +76,7 @@ jobs:
               "storico_eventi.json",
               "diritti_tv.json",
               "notizie_sport.json",
+              "sport_usa.json",
               "cache_traduzioni.json",
           ]
 
@@ -113,6 +115,7 @@ jobs:
                   f"- **Eventi Guida TV (`eventi.json`):** {count_items(parsed.get('eventi.json'), ('eventi', 'events', 'items'))}",
                   f"- **Diritti Sportivi (`diritti_tv.json`):** {count_items(parsed.get('diritti_tv.json'), ('notizie', 'news', 'articles', 'items'))}",
                   f"- **Notizie di Sport (`notizie_sport.json`):** {count_items(parsed.get('notizie_sport.json'), ('notizie', 'news', 'articles', 'items'))}",
+                  f"- **Sport USA (`sport_usa.json`):** {count_items(parsed.get('sport_usa.json'), ('notizie', 'news', 'articles', 'items'))}",
               ]
               with open(summary_path, "a", encoding="utf-8") as sf:
                   sf.write("\n".join(lines) + "\n")
@@ -120,7 +123,7 @@ jobs:
 
           git fetch origin main
           git checkout -f -B main origin/main
-          for f in eventi.json meta.json storico_eventi.json diritti_tv.json notizie_sport.json cache_traduzioni.json; do
+          for f in eventi.json meta.json storico_eventi.json diritti_tv.json notizie_sport.json sport_usa.json cache_traduzioni.json; do
             if [ -f "/tmp/new_$f" ]; then mv "/tmp/new_$f" "$f"; git add "$f"; fi
           done
           git config user.name "Robottino Guida TV"
@@ -137,7 +140,7 @@ jobs:
           mkdir -p _site
           touch _site/.nojekyll
           cp index.html _site/
-          for f in eventi.json meta.json diritti_tv.json notizie_sport.json manual_events.json; do
+          for f in eventi.json meta.json diritti_tv.json notizie_sport.json sport_usa.json manual_events.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
 
