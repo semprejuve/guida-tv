@@ -3327,18 +3327,6 @@
     "data": "2026-12-22",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Sumqayıt - FC Kapaz",
-    "paese": "Azerbaigian",
-    "canale": "CBC Sport AZ",
-    "link": "https://cbcsport.az/live/",
-    "tipo": "free",
-    "descrizione": "Massima serie del campionato inglese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "16:00",
-    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Adana 01 FK - Amed Sportif",
     "paese": "Germania",
@@ -3687,13 +3675,13 @@
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
+    "competizione": "Basket EVROKUP",
+    "evento": "Trento - Bourg",
     "paese": "Serbia",
     "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Incontro di pallacanestro (Basket EVROKUP)."
   },
   {
     "data": "2026-12-22",
@@ -3891,13 +3879,13 @@
     "data": "2026-12-22",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Recoletas Salud San Pablo Burgos - Baglietto Derthona Tortona",
+    "competizione": "Serie A",
+    "evento": "Recoletas Salud San Pablo Burgos - Tortona",
     "paese": "Italia",
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "LBA Serie A, massimo campionato italiano di pallacanestro."
   },
   {
     "data": "2026-12-22",
@@ -4042,18 +4030,6 @@
     "link": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5",
     "tipo": "free",
     "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:00",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Roma Basket - Kids&Us Manresa",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -5458,30 +5434,6 @@
     "link": "https://play.tv3.lv/",
     "tipo": "free",
     "descrizione": "Seconda coppa europea di pallacanestro per club."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Tofas Bursa - Napoli",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Tofas Bursa - Napoli",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-23",
