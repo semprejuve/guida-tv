@@ -1,13 +1,36 @@
 {
-  "aggiornato": "21/12/2026 21:28",
+  "aggiornato": "21/12/2026 21:47",
   "totale": 60,
   "notizie": [
+    {
+      "titolo": "Marta Rossetti: “Voglio salire gradini in classifica”. Italia verso lo slalom di Courchevel",
+      "riassunto": "Martedì 22 dicembre andrà in scena lo slalom femminile di Courchevel, prova valida per la Coppa del Mondo di sci alpino. L’Italia proverà a essere protagonista sulle nevi francesi, anche con Marta Rossetti, che è...",
+      "url": "https://www.oasport.it/2026/12/marta-rossetti-voglio-salire-gradini-in-classifica-italia-verso-lo-slalom-di-courchevel/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "21:46",
+      "ts": 1797885972
+    },
+    {
+      "titolo": "LIVE Sci alpino, Slalom Alta Badia 2026 in DIRETTA: Hallberg si candida al podio",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 21.45 Noel rivede la luce e si porta in testa con 8 centesimi su Hallberg. Basterà per il podio? Tocca al norvegese Henrik Kristoffersen (-0.02), che insegue un risultato di...",
+      "url": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-alta-badia-2026-in-diretta-azzurri-per-dare-un-segnale-nella-prima-notturna-sulla-gran-risa/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "21:40",
+      "ts": 1797885656
+    },
     {
       "titolo": "Coppa Italia di pallanuoto, la finale è Pro Recco-Brescia",
       "riassunto": "La Gazzetta dello Sport",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMm1rZmxiWk1EZ3dYeXFNank4bW9VNDRqcmR2WG00aWphVDBsbTN1VTlnbWRYN2JPVnFrSnlSbEF4LTd5bHoxdmZRaWdVT3Nod0NkVzlESzVFcktVU0tXbTZXRXZmVWoyOG5Bc0RSNGhPT1hCRHhPdWppMF9PTDZmQ2dGSVJJQ0NLWHVXc2VlX1FadWtmSWJ1dE8zNEpvLUtiU3fSAacBQVVfeXFMTXNzZF9DSHFBaHZUQ01CZTVjaF8teEVOc0d5YkUweFRmSnd5b2p2YnJ2c0pUYWIwdWI2ZUcxVm1vT1VwZzdYWk84R0dSSEphTGV0MGVZZk5HNy1hNGlEblJPMFpFQU8xbm10VERIOC1kTkFJaUxNQWtCUWhoRFozMDRGS0k1ZE14MGxORG9EQkVIZEZaREg0ZVdCSDNjajBmUGIwZmtIN1k?oc=5",
       "fonte": "La Gazzetta dello Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "21:08",
       "ts": 1797883719
@@ -18,6 +41,7 @@
       "url": "https://www.oasport.it/2026/12/lan-brescia-doma-la-rari-nantes-savona-alla-distanza-e-sfidera-la-pro-recco-per-la-coppa-italia/",
       "fonte": "OA Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "20:56",
       "ts": 1797882980
@@ -28,6 +52,7 @@
       "url": "https://www.oasport.it/2026/12/live-an-brescia-rn-savona-coppa-italia-pallanuoto-2026-in-diretta-seconda-semifinale-aperta/",
       "fonte": "OA Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "20:50",
       "ts": 1797882608
@@ -38,6 +63,7 @@
       "url": "https://www.oasport.it/2026/12/sofia-goggia-sul-podio-nel-prize-money-ranking-quanti-soldi-guadagnano-le-sciatrici-la-classifica-colturi-superata/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "20:41",
       "ts": 1797882114
@@ -48,6 +74,7 @@
       "url": "https://www.oasport.it/2026/12/focus-ginnastica-morandi-dal-bronzo-olimpico-al-ritorno-agli-anelli/",
       "fonte": "OA Sport",
       "categoria": "🏅 Italia Team & Altri",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "20:25",
       "ts": 1797881136
@@ -58,6 +85,7 @@
       "url": "https://www.oasport.it/2026/12/pattinaggio-artistico-gutmann-svetta-ai-campionati-italiani-duello-serrato-tra-le-coppie/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "20:18",
       "ts": 1797880739
@@ -68,6 +96,7 @@
       "url": "https://www.oasport.it/2026/12/quando-partono-della-mea-e-le-azzurre-nello-slalom-di-courchevel-2026-orari-n-di-pettorale-tv/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "19:01",
       "ts": 1797876085
@@ -78,6 +107,7 @@
       "url": "https://www.oasport.it/2026/12/live-pro-recco-cn-posillipo-coppa-italia-pallanuoto-2026-in-diretta-liguri-favoriti-nella-prima-semifinale/",
       "fonte": "OA Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "18:44",
       "ts": 1797875072
@@ -88,6 +118,7 @@
       "url": "https://www.oasport.it/2026/12/startlist-slalom-courchevel-2026-orario-tv-programma-streaming-pettorali-delle-italiane/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "18:28",
       "ts": 1797874125
@@ -98,6 +129,7 @@
       "url": "https://www.oasport.it/2026/12/giada-dantonio-torna-in-gara-prima-manche-da-urlo-poi-ai-piedi-nel-podio-nello-slalom-fis-in-val-pusteria/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "17:59",
       "ts": 1797872374
@@ -108,6 +140,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEVhemtnSGZQYnJxWkZRaHA1aDBTQXVTU3NTcGplSG9sdHdGWWVMQ0pPeUJGR3dFSWlHZEJ5M09Ia3ZwM3hXcmMwOGhrSFhBU01NRDVvWUdjeWlaTTFMVHpoMXhESTU3cV9hVDFoWjNTaVJVczdUaXdOaFA4NE1pOEhlY1VLdF9TQ2MyUkc5VnhEOFkyaTJVdGhRcGFBV0hvWnRId1IxaG9mSnRyRXpUdU1QX0ZIT2dtSVl1T3RxbzRKSmp2TXE40gHMAUFVX3lxTFAzLVJYNTBiSnJXb1FSS2U5NUM5bVRDaFo2YkVCYWwyTEluemVvMGYxdF8xUUg2eUJOUXhrdlhianNOaXhKNjZJb1ZmRGxvM2o2bmptak4ydThaUXkwTldrcWMtQ3lSbHNHZ2FCM2xNNVdaanN6R2pJcnFRcWE5ckpVbVhoV0p4bHpsS2NGeFFrMnoxaFl6VkFNbkU3am1CUWNGM3dwMURvUXRIdG9zZUIyM3JsZjhveGlyZW9nZWl3THN5R2djZUZoYXVzUQ?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏄 Tuffi, Surf & Italia Team",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "16:00",
       "ts": 1797865237
@@ -118,6 +151,7 @@
       "url": "https://www.oasport.it/2026/12/sci-alpino-tre-azzurre-in-allenamento-in-val-di-fassa/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "15:52",
       "ts": 1797864753
@@ -128,6 +162,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblI3N3dqS2ctV205SkJ3R3NHWjRhc2lJQkI5MTVXa0tGZzllWTlXaXhzWmtNLUJ2dFppUU0tVnlYZ3NVMm5aRS1MOHkzNmI3REdrcmcxLUxhbVBRVVB5N1VtUWlPWWJBLUVxcWdZbGtOY3BBNlNlR083S1Q4M19XaFFWX2RGSWdwU0x3YW05ZnNSTDl5cFFFZjVNZ0M3emV3WENhMG81SlU2WVpi?oc=5",
       "fonte": "Sportface.it",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "15:50",
       "ts": 1797864609
@@ -138,6 +173,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkNwZWhRZmhNUk95YXlZYlJHejh2RE55bk9raGxySzZ1bThTa2pUNVZrWE5OWHFRMmFIMnZNei15UkpUQm1kU01uRTFLemx4Z1BVMzZMZjRwMS1MYml1cUpzOVVaa3dLMVZPa1BpSnJuR2xxRHY0RDhlcTlhS01ncmR2c0NUS3dkMDk3UFdPajBRT0NSTjRaRnIxbXIzM29ONTBvY0xiMUxkV2ZiWmJLMzY5cWZaSWF4TzZFV3hIdFVXUEN3bGhyOFJSU2VKQQ?oc=5",
       "fonte": "Federazione Ciclistica Italiana",
       "categoria": "🏃 Atletica & Cross",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "14:16",
       "ts": 1797858999
@@ -148,6 +184,7 @@
       "url": "https://www.oasport.it/2026/12/biathlon-oltre-lisa-vittozzi-il-vuoto-si-rischia-un-ritorno-indietro-di-20-anni/",
       "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "13:00",
       "ts": 1797854436
@@ -158,6 +195,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEhISDcyUTRSQmtiSTNVY2FBUnR2Tno0bWx4dlF0Mmk0UEg2WmpSdE1KdlJ1UnNDLWR4bXB0VTR0VWtCTzI3aVpGQWtUaGVJaVFjUjBhME9NeG1nb3diSWg3RVBsNUpfOE8xZDFOQnFkcFNBUktCSE5aTTZnSEFZRDJTV3Y4eFR0VllQN2FnOUlvMGtKTEctTl8zSjZBT0IyOWVYdTViOTZsUEZ4emF3WVhuTVptQQ?oc=5",
       "fonte": "FISI | Federazione Italiana Sport Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "12:20",
       "ts": 1797852014
@@ -168,6 +206,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRoZzJXVFpLQXlpM2Jkb2NOdXFqWkF6dWNRWEY2VU5nRFlwY1U3N2hQNkVVX1dvVkNkNnFfSEkyWGVpN3R2TkREeDJmNVpJTWNnZ1pjYmJWNDdnSUV0azIxLVF0aWZVU1lpZktUbTVJemhFejY1LXM0RlNRY0pYVTNIYUJ2ZUZjcGYzU0dJeTNuMDBEbkgtRUo1ejVfVkJXM1ZmOXJJRG9iOVdra3FVWXI3Mkx5ZWNrRlVCMThyWEFOUE0?oc=5",
       "fonte": "Federazione Ciclistica Italiana",
       "categoria": "🏃 Atletica & Cross",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "10:23",
       "ts": 1797845012
@@ -178,16 +217,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0tocVV0NE9KUWV2WlpMdUcxcFFRbXZXUU1CNmc0bG8zZ1M2emU1dlRYVnpya1NFUk8zalloRWFpb1JVVy1GbEtvaUxGWlZLZE92QjlpYXNIRG1CNHo2TFBNVEpNWGNLYnNtcmYydm1tVXhXOHdEbHNpUWxOZ1VkTXR1bV9ha3BUbzhyZ2RjVmE1WnhTcE5aUmo0T1J1dWhybjJGOFdGbFdwbG5QX2dnQ0xnbG5JTTRlTHd0ZTZIdzBPX2fSAcgBQVVfeXFMTjJJR0JNY0ZEUld5MTJZY2NPSlR2WldjQ2VWSmFyYnJtNGowZHBVN1NwMzZsXzNxT2s0bm9UTGN2UmRYVXNWR3FNSG1zRnMwYjZRUXBqMzJYRnJBLUlkQjNyUm53MDVCbXN6bXNHNkl1LWtZbS11SGtjcTdDZzdPYlJXdDEzWkZiOHVHc3ltQU9HeG43akxFbDF0R090cnltVWtkZzEySkdDQmczTVhpeDdlV1YzdTV2VWh1TmNkbUl0U0l6cnJkSzM?oc=5",
       "fonte": "OA Sport",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "10:00",
       "ts": 1797843624
     },
     {
       "titolo": "Sci alpino, in Alta Badia si replica con lo slalom notturno. Pinheiro Braathen sogna la doppietta, Italia aggrappata a Vinatzer",
-      "riassunto": "Dopo un gigante portato a termine per miracolo e solo per l’enorme bravura degli addetti ai lavori, in Alta Badia si replica ma questa volta con i pali stretti dello slalom. Sarà una gara in notturna sulla Gran Risa,...",
-      "url": "https://www.oasport.it/2026/12/sci-alpino-in-alta-badia-si-replica-con-lo-slalom-notturno-pinheiro-braathen-sogna-la-doppietta-italia-aggrappata-a-vinatzer/",
-      "fonte": "OA Sport • Invernali",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcVQ5cVVLRTF3X0JMYmJfUXFPb2lHVC1MX1NpVUYxelVlVFZSX2VUaVJ1WFNILTZFT2lWYzVjTmpKRExhaldxQnFObGhOdHFlSVNiUUQzWExsQUhjUjlzckNkY05wZ0pkZTB0M25WTmVfVFdNUkhSbHhzcV81M3owT3JUaGh0R05iUl9jak0yU25tN3dZeHVrT0dfWUdqcGlqdWc3R29yMEFrakEwLWZCUUs3YVhkU3ByYkZXd2wxSW42NVhnb2RFTm90bUpYV29ncFlCZ1ZIbUZWd21NMUJ6Nmk2ZnE4cWVsREFhOdIB8gFBVV95cUxOOEZMYWtZeFdwOEx3bFBjUkh2WElSZkZyd1V0MW9JckkwLWxjdGU5LUZmQ1NKallWRTlUZ0d2cGV5RklhMFg5Wmp2UUhBalYxVVducnhIMUVRMU15cnM1dTh5YzB6WFNGcEJIMERMdWlvQmhpZVFzN1Fsd0toTmRsRmVvSlhqb1R5VHRNd3JJSkltUTQ2a25vUGZlT3VmTTFVSkVTRTJuYXlFbDQ4MmJGTWw1aWhVTXptLXlId2lMMDlraVFQNW5mR1QyX25JU2dybDJpdmw0NHpfeGdEbTAxNnhidkFiTlYxaUZ2MjZJclpZUQ?oc=5",
+      "fonte": "OA Sport",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "06:55",
       "ts": 1797832540
@@ -198,6 +239,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONlBjbFNRSHFWbEwzcVpiMlhIZm9wMU4zYy1reXNSZ1I4bktQdmp3Tnp3OG9Hdm43cE00cVhEN0U1aWJmNzVtbUFHS1VZRFc3emU1RXVUNnhZWUMwNDQ5dlhZSkdFQVViRmxUQTFWM29iYUZYTGxpYTZjVUFldGN6RHBzV1RrSGtnSTNFa3ZZOVYzaThhckhkTXhSYkxUTVBLOFBJNjdCNmNMYlZDSTYyR3hfZWxuX2VnT2xDREFYaDnSAcYBQVVfeXFMTklQRHk2Q3pZQkg0YTE1UTBnZjBqS1NxRTZvY1hHeGY4WVpTSDNveTNnWW03V182b2JwVUE3Wmx6S0hqZ2phNERfTFJyUWVsYjNwTzZoWFJhTzQtT1lyaXVWT2VfQXJKb3ZRSkFBWHZoeXdmYmRISVhuZ0hFc1l2d3hLMHVaMG0xMFBkZEdOaUtoSE4tN2ZlTWF3QUp5UmsycTdSbURaTFZxbXdhcjI3OXdCbHU0N2dLM2hkQVpBV2c3WXVqb2xB?oc=5",
       "fonte": "OA Sport",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "06:00",
       "ts": 1797829253
@@ -208,6 +250,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDU0NDhWNGVOeHFKR2laRXA2cTlZYnJLaFItQnhBRVhzZTJjYWJUczlfWVVEbU9aVEZYNEtpTTYxWmlPOTJUa1ZTazVJSV9ldUIzYzAzbGh5UGc1cjVlUllUX0U3N0tiMWdidFVLMUNMZFN3eUtkMnp0VkRlMmNSbWJseWt2RnZVMzdYYVoyb3pEQnNnZUszckY1N214MWQxczR0MmFhZXVlNjg1eTFyOFRZU0RBTzlqZWtQMnlUQ3dsc0NvOGxjSDZINkhoUdIB0wFBVV95cUxNLUo2SVRVeTFkRVIxenExdWFqZzhxNlRjRWc0VndSTEVUeFhTR1pxc0pPd0ZFNVhGOHpWdE5aeWU0Snp6WDNSeXBsRV83dmlJaXR0M1dLWUQzeUNuS2tuNWNLYW91bWhVbVNyTVVhVy02QVVUdnZhTEgwd0NmSGRiaVJvUVI3SGNiOFNQS21XdFRXX1IxZ2p5U0wtOVdGTEhzQlQ1dThZYnc1bUFVZHdSUktiYl9NdmhUV1c5ZmE1aEFFSWF0NzFXTjZPUEMyekYybzY4?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "05:10",
       "ts": 1797826256
@@ -218,6 +261,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEh1V1Nmc1lsT2EycTlqLXc1RzBpTUcxMVNJeFR4TG15VXJJeWJQTnVjM09tVjNUczRlQURzYk50UjJ1cFdybS16Ti1RcnE4MGxZMTljcXM3eWZaaDVtdXdYdTlDdUxxOThNNjQwVGFOTmZxb2ZTcjhtRzJnaUVGa1ZGdEdCUGtxdWx6WG9KalhTQV95RmZvSE85YWd6ZF92dV8wcUJSd3ZhYjNUNnJ2S0FLWFRZbkQzN2ZGX0NfM1LSAcYBQVVfeXFMT2Z4TkdKdlJ6UGR3WHo2QmFZWnZIcnNyQzBmRzc5VkhPczZScVMxZkpDWFQySW4ya1czSWh5cDNkbWhLZWpiNFo0bFI5Tk1YTFFwRFB4cFBIZy0tTWRqMGxXYWpZYUtJcHlKU2dkWGloQmFYN2J2VFhDd1lucXRSRkFNcHVGVUYySy1fTUpGbE9UeGhjOFhldk03b0JqUm5VOTRTdlVqRGpuZC1fbDZpVElMWGltakk0b0ZkQzB0Sm0wYTNaOWxn?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "04:55",
       "ts": 1797825308
@@ -228,6 +272,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNmtiZ1NQS0JfLVEtdHNIbHl4MHJOeWlCeWozOVRvcWJpekcyTmRuc3E1ZU1rWWZfT2JqSkI0Z3FncEpFdE9neDM1Ykt6VFRJRGNCVEcxdUU5SFNzbGgyTHdOOHNaWHBGam9XUDh5dlFWQVhBOHVPdHNYdUtNMVR3WExyMHgtZU9qVlpXS2JoTkMwZVp1Z0kwRmp6bldhcUE2bFJKTDBSQWpLMlBjRW9BbDhxMzdMWGxuNGRWVVJ3Qzk5cS13N29KOVdPeV9zU3RkT1NJ?oc=5",
       "fonte": "La Gazzetta dello Sport",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "21/12/2026",
       "ora_str": "02:04",
       "ts": 1797815058
@@ -238,6 +283,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZ2tQZlpGUHJhcG9vQjRXSzFRRUptVVcxX3J5STJEZFFGVWlzd1dZSnhUZVZLSl91NHpGTXRVYW0zN09DM3ZyYjNweVNseUFQd2VRMHA1VGQzUU1odk9pVXhpVFEyR0hvY19wdTMxdW16SHBUaU91VUZFV2U3M21RRUJDcnFUMFZyaUxNMHhubi1SSE1kTWhyZUN0VzNDaHFGRGJoQ2sxU25nalZLZmZZblBlQkViaG05cWV3c1hzT0VmRUg1RDQ0cnlyaF9DRkJTYmVEMzh2MUVETXBJU2Y0VFJYa000cFJiUFdzak1mMmdHaUFFSkFtUkNXc3pySkEwbERSWkRmMHBEa0M2?oc=5",
       "fonte": "Eurosport.it",
       "categoria": "🏅 Italia Team & Altri",
+      "italia": false,
       "data_str": "21/12/2026",
       "ora_str": "00:02",
       "ts": 1797807720
@@ -248,6 +294,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3RHeExJdk1UTXpMSmRQeHNwNmlWQzZxU3NDZFp1UzBBVElDVUVmQTJjSm54QjMycGpEVkxJVDlUSlpIYm5QMngzZUg5WUFNVHVCN0lVQVJsUXBYNktiUU1vS2JTQkdUSTJ4RThIU1hkTTRRbDV3Z3Z5TFFKaVZ1aGg1a1hxSWFFQklhaTZ1di1lV3F0dDdscEo2RWpvWmp4ZDJSYWxVMmFzQjZnTk84ZTFqby1MTFA2X1VBSjFTQVBmN25XcVRzX3BndEs?oc=5",
       "fonte": "la Repubblica",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "23:55",
       "ts": 1797807316
@@ -258,6 +305,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUxjWUhzWDJNemg5Yi1kNm5RRE1mV2plT1VvazZDODFGeGE0akQtVHN6RkotVTE2OUQ2cFlHZjcydW9ZRERDLTR0OWlpZUVGbVNLOTJtalZFY2FsX1JqWDRsUjlLVVNQOU9ETVljQVNEY1g5M09XamtkWWVpS1dKRE5kOGRXVF9ob0dsM05WRmJ4aHZSWEVSWFVR?oc=5",
       "fonte": "Lega Pallavolo Serie A",
       "categoria": "🏐 Pallavolo",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "23:21",
       "ts": 1797805289
@@ -268,6 +316,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYTlJQVJSVHdPSUNGSk8zamNPaWMwQmVpSjZuLWhoWGFtQmNSN2xxV1RIVWJpY2xEZmEwZmRjcjllcnJUd20wemdBTWFIV3RwemNTX3VLVDhPQmFZakdNNzVmc0s1M3pjSXdlT2tUMWxrajIyNndtMzMxY3JrclVEN0V0bTFma2I5eWNvTm5WUUx5ekhvMzNJLWFvNTVraXdEaGNwcEk5SVVvY0x0VG5meWluVTV4MlRTV096NnpjWURJOHNQRHpxX0lGb9IB0AFBVV95cUxQamN3ZHR2eElnQ2VWVWVWbVVSaFZ4WEpUVWFENjF1bjBwdzJlTU9IUnVWbnJ4TEEwZTVHSmR1QUdGVXV3Tm1VaTZRVlpQY3BaZjlhQUZiOUhEdkZlSmdkZVpoTklmRTgxV0hJQnI0RnUyTWpvanFVVG9pTG5heF9SMUpudzJBRV9uazctYjYwSmpNbC1nNm5nTGs0aUpkLXlhU1lZejgwZE9rbW42OXJYdHBDSkMwRXdBMHh0TlNpUkNBdmNUVi1VWkE3TVNsdTZx?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "21:33",
       "ts": 1797798834
@@ -278,6 +327,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRVJtenU0VUl1THZHSEp2bW1sVjh6OFdrOE9EWk9XYjBzMHZLWE1pNGY2ZzdVc1p2WUxwUFg2TGV0SDlzamNSWnZpTFJtbUt3SGlPUWlTVlhTdUxBM2c4Qkg3Z0d4NXUwYmJUTmVsUWk0SFJLZ2RmczVzSF91Y0xmWFZUQkd2WTZCOU53Sy1nY29vbGZ4M2ozeUVlZ203S2tfSmt0RGtIRTI1NTd2eDRiM1hWTE5PbkIzNnI0Y0hMS21UeGwwOFYzS0h3eHB1dzhkOE9qYmZVOVdJQXV0Si0zeHdkakNSOUhKR0pv0gHwAUFVX3lxTE5OYTh1YTRvZVRibDN0aHNjOTctX3IwUHJHQUlRT0hncmtwZjFQT2JvNVV6YXI4cVB3YVlNUDhnZjFiLWVWNU9KSFFwb0xEcXFENVF3MDNGbnQ5N2dERWY4MmtKT0swS0hlaThDZ0JmVVZuTE9pNGppY3czOWxGc3VFbGNJVDFZTFBJdDZZcTF5aUFHd3VJSllpR2xpNzVVaTFWazBmblJyMzFvN1M1MTg1OHUtTjR4cVdRT2t0ZDktdVgyY3lhaGtHSldCZm41emg5TGNPel9uUC1DdnRpSDFwRTFJZlZMMkVRUHFDangwYg?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "21:27",
       "ts": 1797798453
@@ -288,19 +338,10 @@
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObTFjSUFwc0tfYzlqUVAtR0VUdW5vLXN6NHlkVFlTUHlCUGVpMU9HMUdBVEFJMEJTbHZxVG4wR0lNN0tFXzlQQVFza2RONVl2LVhfd0xDQjdOeXJ0Qi16b0F3VklEbXpsZGluRU80aWRFcDRDWC1qeElxYnlkODhjY0dLTUNCRlBSOTlHd19xUzZMNEZKUWMzYjM3RTduSE1hblc0aHJIZTRpaWlKUWJtbWtCRl9LTWhmM2M3aHRLTWhKbFQ5V2s1MDV4Mzl1V3BqdU9YcHpRSWJUM1dLLVducG9hdU4wbndqSV8tWmEyQll2MVRqM0Y3d29WVkp6YzBhV3A0aFNDLTRUQU4xZUFZRU1iamlxaXRWZFNtU0JONndoXzhKTGlranRhRkcxLVdpT0NVatIBugJBVV95cUxQelY4VGQzRWRlZUtTcE16RUZvN1RDTGw5RHE5VnZrcW1tanRhQVZQRUV6c0xWMEZ6V0xxalVOVkNLSTlHdE5RSHhkLXJLemdrNDUtVVpVU2Q5R1RGQlJoYllnZ3ZwNVN6MkFGZU5IbzFwcm1GUm1vUzA4MXF6SWo5dzlSNzhwZzJSWmJEX3FIaGZsVFJhYV81ejNfWjRTTjI3WURhM3VuSjRrMHd4YWNtLU1lRjlidmdWQ25DdU9QcUhLRG90Z1dEdzVIRktpNkVlenFqYXhGUFE5MWMwTnl3eEFtNTV3OVBMTS1QN2RGYlVPY0ZyN0p6TmJDamNuT2swTFNmVk04azUzZHZhQkZubTBmUWtxNVdGMWVhc19zUkNwRVFZcEpNTS10ZWlnUTNKNzZGQkVNWklBdw?oc=5",
       "fonte": "RaiNews",
       "categoria": "⛷️ Sport Invernali",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "20:57",
       "ts": 1797796620
-    },
-    {
-      "titolo": "Pallanuoto: Un Setterosa comunque pimpante batte l’Ungheria 18-17 (dcr)",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckxOUEhQSXR1VUFyM0dQelVTX1J6TFJES0Y1c0lrT01BVnkwODJ3aHRKWDFoYURXZ2JMeHVsNEdha3FlU1AyMTcwcWh1aWxURklmSTlqMzFVUXlnRUM0MUdFWk9qaDJ3bFdRTG9BNWM1b2UyaWUwX1ozQnlxWHFMc0pmbjBzaG5pVlZ1aWtqbTMwcVh4OHlMOWdEUlJIOFd2R1hhSkkzMzB1X3pHQnktVFRCSk1JbXRWVEo1Z25kTU9Lek1tVVE?oc=5",
-      "fonte": "FirenzeViolaSuperSport Live",
-      "categoria": "🏉 Rugby & Pallanuoto",
-      "data_str": "20/12/2026",
-      "ora_str": "20:24",
-      "ts": 1797794681
     },
     {
       "titolo": "Quanti soldi guadagna Perugia con la vittoria al Mondiale per Club? Le cifre per il quarto trionfo",
@@ -308,6 +349,7 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmIwQ1JlTV91Q1VueWViM2JrUTFYZUROalVmWWdDaXJfcHhsRk9VRUkyRFpHUjBFTGR4TFBJcUpoTFVhbG9RYkhCOEdSSW90ZERCaVRiRExPNTlmdl9IVmlxdmlFd3BVWkVmOHdEMWo1MTVzSVRGSS1wdUY0NHpyZ0J6SkpZcVc5VmhQU3JyRzJ4TnMwNzdDNy1wNUNHbmFsekxWYUsxMnJzSlhIbnpGckRmak1pWUlCS05YWC1wamh5WVVqcTd1M9IBzgFBVV95cUxPWWszVzZPeFVuWnZPdzlmNFBtYUI0aW1IalRXZ2pSbGZkbFYyMWljWktobE5RWEx5TUdjOVotcjZmZE0ybk1RT005cFBrMl93bGQzOVdzYkVJMmlIa1dwNmU2XzhLakk1QkpibmxwRW5RRVFWWjNMVUp0Q1E2NUtlVWFNSk5waTRKWVUyQldkQzB4LVEyVDF2YURXSVY0LW9uY3diR2lYandyM2otcnZGemJYblBOM0Z6ZFB4T2xMLXZLdTN2cWZxWEkyR3ZnUQ?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "19:56",
       "ts": 1797792996
@@ -318,6 +360,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ0Z3bkJ6M0dXWXhZZmcyVGVScWdSdFRRaDJSWVJRZGNnV2pmdEhfZjJoTXNINUtEUmVjcDVXY09TQ1FFWl8xYWJpZF9nRlplLXJ5c0haZGVKcUEzOVRYTTYyR1pkNUI0dWhaUElzSFBjQ1RTWmttbWptVWpULW9JWlprUWNUOXJCODEzLU00dllxeG12Z19mSnQzam9wSURtcnB3aXBHd2NEMXRvYU5wNGxoQzZwRVAxNmZxcWQ3NkxPbjNxMDM4MFVvUUR3ZkotelZUaXJXN0doRW9SNUN3NTFQZ1hoZ9IB6wFBVV95cUxOd25zR0FmQXJqUFhhMWw3ZDdlMkYtdGZsTWwxSGI3NDd6WjNmRFBFb2Z6b2dpd0hlU2NVb3Z2akhlN3NrN1R5OGVxNnZkYzFuYWpzRWgwQ05OZUI0eXVCUUpzSnlhbExOc3lEaDAwRTFDSTJiQnNvalNqcVZ2dC0xMWhnbllrU1dFVWpvRWdnZDNRNHMxVzlPYVZiVUs3bEczV1NOdE1GQ1hkZm1jcG5NVUQ5NkM5ZGl5dkdpYWhWM3dpREFkVkRjVHJ2YWNzVll1NG1semN1UEhncENYamtjVkhheW9zSDBtdnk4?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "19:45",
       "ts": 1797792328
@@ -328,6 +371,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOakVHbGRGQUhjdlBoczBiTGRSa1luMVRuelVLbUJpWHI5Z2cyWVVzQ2JwX2FrWFZxRXk1aWdBdU9EeGlDU0dBamlrbXVDNkY2dXdoaVNSS2dfejRGUWRKN2Z4d2dhRnJINzlkQmJUd3VCQUxLeGR2WVhnblczT2xrZ2ktS19fS1puRFZOSk5vVWtoZGE2OGphYmpqdjVKbzNL?oc=5",
       "fonte": "Corriere delle Alpi",
       "categoria": "🏐 Pallavolo",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "19:39",
       "ts": 1797791972
@@ -338,6 +382,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEp6c0d3R2kyZkdwSE1BYTBPSzhwTHN5OE04ZEdmbkRRMDZrNTRTTzVQQjVpRVdmNldsbHR1YU44WjBUZC16Y1ZDdlBIcGMxRXFkNTltZjAtRkJmZE02Wko1cE4yRWJLbEZBeURyam5SZ0FJcG44TWwwbEtfdHNUbDdYUDNtWFFCcXBZWHJ2X3ZaNkFRVmdEdjl0OEk1QQ?oc=5",
       "fonte": "FISI | Federazione Italiana Sport Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "19:27",
       "ts": 1797791257
@@ -348,6 +393,7 @@
       "url": "https://www.oasport.it/2026/12/mathieu-van-der-poel-firma-il-bis-bella-vittoria-ho-fatto-la-mia-mossa-con-del-grosso/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "19:22",
       "ts": 1797790923
@@ -358,6 +404,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWmktQWs5dzNHZlBWcVpUR3hPWVJUZW9Zd3ZoOTc0R1llS0tjR1gzQjRsMmtBaHBFYkdHUThTTVdldmZJWFVJWFkyZWtJWmdHNmtNYi1LendEWWY4Q0lFTW44Z0hNdjBPUTN5QXdZZjZIYWk4aTdwX2FsX1BFWURYUXF6RDZvajNWRlFCMFFIUzAwZGNfS0kwWFFlMWFqMEdGbndTTDk5TGtzX19lZjlxRndnZUVoMmVMbml0eDVvSWdsWDNqNGNoTlNxOVdCQTdNSTlJZFRjY2FBVWdsVVR1RmxVWHpQT1pyWng5ajEza0ZfbjI2VFFwYndHS3RpV2x0dVB5NG5yNHE?oc=5",
       "fonte": "gazzettamatin.com",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "18:12",
       "ts": 1797786735
@@ -368,6 +415,7 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDhOc2gwbVB0SlB5TUJCc05mS3F1TzN3Q1FJUWtTOElGcjh2UWNLak1yYlc3OFk5bi1yLXBUZjR4Uzh4QUFJTmRfWWZvYmFxR2JRLTFIT0hUbURXc2MtM3VHdXNZa3VUYXU2NFdtRUpqTHViSjkwdGNOeTRZaVl6WXRRUTc0ZEFOMUhNS3ZCYjAzTHA5VlpJMktRc2trRFZKM2c?oc=5",
       "fonte": "Sky Sport",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "18:10",
       "ts": 1797786651
@@ -378,6 +426,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVVOVU55WXZ5aG82aDRwVFg4NEUtZVN4YWZLa295NVQtT2VMS1l4U1BORGh2cXJQeXFTenJuelVMWXBBV2ZOY3haX09nVV9ReTBVUTFDZ1VYdjRGaEZwU3ltZkRBellpVzI2QmZPTWhHWlU4Zm9DRVNURlIzYTU1WUViZ3poemhBUGE0blZWS1lENWdyeDV6SmJDSGt5NWJIc0MyOWRHNmpqT1NIc3BRUFNKdV93dkxQVFB5eXhhaDZlSHRiRUM0Y19PdkIwVndJNEV5N3dmZ0JxcXhnWFNn?oc=5",
       "fonte": "Bicisport",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "18:02",
       "ts": 1797786120
@@ -388,6 +437,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMlE4dmkwaDdaejB3Mm1Rc3ppU0Q5V2dSaHRydHRIWlppN2M4SEtyUF8wRkF6UUticThXaVdFZ2I3amprdC15YWlqX09LMndwQS0tUFFUcXhRUTMxaVNrQWF5cElTWXEwWGNUQmJVQjZ4Y05QbmludEtFOFo5QzJEb2dGb1FjcndPaDhGNzJtZ1kyYlBiTW5yazFzSzBRVkphWHNDSDY1am1qV2VEUmtpQ1NYRVc1RTRQTzBCcnJCa1ZmcThiV1QxVUFaWVhTOUJzRXJxOGJrcWhfSHFMY1I2UFpWSlJSa1lrZmYxdUVhd0hpeUZXd0c5YlBMVkpwWHBpY19Jd1dB0gGGAkFVX3lxTE0yUTh2aTBoN1p6MHcybVFzemlTRDlXZ1JodHJ0dEhaWmk3YzhIS3JQXzBGQXpRS2JxOFdpV0VnYjdqamt0LXlhaWpfT0syd3BBLS1QUVRxeFFRMzFpU2tBYXlwSVNZcTBYY1RCYlVCNnhjTlBuaW50S0U4WjlDMkRvZ0ZvUWNyd09oOEY3Mm1nWTJiUGJNbnJrMXNLMFFWSmFYc0NINjVqbWpXZURSa2lDU1hFVzVFNFBPMEJyckJrVmZxOGJXVDFVQVpZWFM5QnNFcnE4YmtxaF9IcUxjUjZQWlZKUlJrWWtmZjF1RWF3SGl5Rld3RzliUExWSnBYcGljX0l3V0E?oc=5",
       "fonte": "ANSA",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "17:53",
       "ts": 1797785618
@@ -398,6 +448,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDlYSDBoZ2hteElCUE1wVHpmYjFicEhoQmx4RmExM2NjWWRRWVU1QTJRdHYxWUVLcGttcHlyR043b2FaZEp2TTEwcEU2Q0JrZGJyTDRqanhhRVY4OEQ2VVhrczZPRmlBMGRtZUM0YU0tZFFxenRyQUJTZDJ0Y3BiTmFTZF9qZzdnTW1WcHV2Y0wzMUJRUy1HOW40NklQR2k5alppYnRWa3ZIdl9DdkR3?oc=5",
       "fonte": "Corriere delle Alpi",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "17:40",
       "ts": 1797784826
@@ -408,6 +459,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0lyWFEwUXQxVlFhX24xX09GQXNlMlotZGJyUnc3MkVwZzVPQ0tsS1lyU0pzS05Rc3ZqbWJ6TE1JSHUxQW0xb1pZdGZiMldZVlJDTlB3Z3pFYjI5dHlxVTdMSEw1TmNTdFZCNHpYZFlwUEZEWmlvVUd3bUNvOTVoczFHVl9zNnZmckhzTjlJZXdCTzNRd2MzVmwwa0s0Nk41RmJPSTdZZENDV2RJU2xKenJRU05oaDRvSkdzY1oyRzgwMHZ0d0dfaWlZVFdzOW9EVWY3U1hDSnJUV05laDhV0gHkAUFVX3lxTE5tOTdzV3FxTm5QbVR4YjVmT2lpaUN1NnRIb3hzRWo3MWRhNVFFVzR2cmlyaTdSNDlIZ2ZvWUVtRXlxMmlDR1RyclVFSVluMl9jZ3BFSEI0TWoyc0VOZ1FER3Uyb3VKeVNmdkdYVWhuU3dGVjNfckNMd1pYdm5vbnF6MmhuNG0wdTNpQnRsUHhyM1VWdEVXMGVfMUFfNnhNMGZzODhCOUR5SlJJaHIyU0FtVHc0M1lDa2o3YlNqTDZORXdIcnRGcmdPdWx4SmdnVlc4dHlxSWF4YkhkTHV6Z2JwTkZWbw?oc=5",
       "fonte": "RaiNews",
       "categoria": "⛷️ Sport Invernali",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "17:12",
       "ts": 1797783120
@@ -418,6 +470,7 @@
       "url": "https://www.oasport.it/2026/12/sara-casasola-allunga-in-testa-alla-coppa-del-mondo-di-ciclocross-poker-galattico-la-nuova-classifica/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏃 Atletica & Cross",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "17:05",
       "ts": 1797782729
@@ -428,6 +481,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlIzX2JIS2gtcVVNYWZiTW50VkNOZ2xGTkxnS2lySUJlWE1DdFdSY2RfS2tlMTAyckhlZGtCaDN2UTZPZHVHRTYtbHoweFdKeGQ4WmpzVmd5d09lS2U0MUtKaGZTenhPSlVid2Zfc1dBY2lZWURmRWFrSkZvbF85LVFFYzMwX09PdlNISmhNTWtTNk1jXy0xaW9nMmIxZVVMWG5BU1BNanFDZXhoZFA4aXNkUWJDc1d0TTJkUVM2SdIBxAFBVV95cUxOTEhFLU5ET0EweUtsSG5iam0tZWx2amNBLXlUbkRwaWtYTFdMRlVKNFRlVjUyYkowcnBDcHRwaHdMYWtUSy14Sm00VU9mamxsUlNINlJFMVMyWUxBOUlFZVhaTDBJeGpEWUtHcEI2VHkwR1lScy1SbHJxYlNiR1JjSnp6ajRRdEVFOThGWkY0ZExuVkJualZfRUZoYXBjWW9WUWJnaHhzdFlzSWtGUDVkTTVES2dOWDBramtlanE3Q0U2cGNn?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "16:48",
       "ts": 1797781680
@@ -438,6 +492,7 @@
       "url": "https://www.oasport.it/2026/12/mahieu-van-der-poel-senza-rivali-anche-a-koksijde-van-aert-sul-podio/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "16:23",
       "ts": 1797780194
@@ -448,6 +503,7 @@
       "url": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-busto-koksijde-2026-in-diretta-immediata-rivincita-per-van-aert-e-van-der-poel/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "16:09",
       "ts": 1797779391
@@ -458,6 +514,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY09uam1TNmpDX204ZEZ0ZkdZWjBPeWZTWTQ1ampWUHU0eFU1NGpiVU9vazgtQU9seC0zSFZVS191QTVpYV9mQUZ0eXNSeEEyakE3T3ZwTXl6LXdoVFRmMDhjYVh3YnVPd1VDYlUweXZqMjFoSWJ4ZmlLRnFsZGYzemF3RkUzdjV5NWhCNW00WnBNYnIzQUZSYmhnUGVPMGE1RWIxUUNuMnFfTjRlVGRKN3M5bncxXzM3X0lz0gHAAUFVX3lxTE1Sc19kZGEzbUdrLWR6U0l0Qk1hMmZDQ25kY0pYTkYwZlFEd2VkWGZSaUN5ald2bDM3cGdRamExbDQ1R21OVWhweS1NbXFESEdNZjdKWVFKSy1FcjVoaDZaR01mQkNFalFEMks1RTRLQTBEdFZpWC1SMzZoUWtqdV9sYV90OEtDMEVwUWNvY0ktUC1zbGIxRjlBdWphQWZpbDlSdU5DYklHanFPcWUwWGc2U3drQWp1TmdQQUM0V3JTNw?oc=5",
       "fonte": "OA Sport",
       "categoria": "⛷️ Sport Invernali",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "16:04",
       "ts": 1797779098
@@ -468,6 +525,7 @@
       "url": "https://www.oasport.it/2026/12/perche-antonella-palmisano-non-ha-gareggiato-a-dublino-debutto-rinviato-nella-maratona-bel-podio-di-giupponi/",
       "fonte": "OA Sport • Atletica",
       "categoria": "🏅 Italia Team & Altri",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "15:55",
       "ts": 1797778537
@@ -478,6 +536,7 @@
       "url": "https://www.oasport.it/2026/12/sofia-fiorini-apre-con-un-bel-podio-nella-mezza-maratona-di-marcia-battuta-una-squalificata-per-doping/",
       "fonte": "OA Sport • Atletica",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "15:43",
       "ts": 1797777802
@@ -488,6 +547,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM1k3YmlER1FGazZUa0taR2x5ZFU2djk0RVJGOUQ3N282aEktRGNWZEtPZFpBVXNpdmtvUTF2V21iY3JQRWEwZzE0S1did2xjVVUtMzhnWlRBVzJTTTV3aHFWSXBhbEFGYlpRNUlweDZzOEJ1NWFlNk00OGhyR3N0ZldQU0RRZTZPeW04MjBleHVyWnloUGRYZk8tcWk4WW1SN3h3TG56UVFSNUFiNENFSWJrcFhKLThvd0dVMFRPNHJMekVGZHI4U0VEMXNUZw?oc=5",
       "fonte": "Federazione Italiana Nuoto",
       "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "15:12",
       "ts": 1797775929
@@ -498,6 +558,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUhKa01hSHVUVkdjd0pnckxQcC1yQWNweGNzYXhHQzhLRGVNWUtzc01OZWhJQ1FOYmVSdHlTQjYxZEM4b1YtQzdDTWlmR0d5M0pYYmN0N053VzFwTmJiRDBraklmWE9faDRjLWhWY0F1RENveXZIM3QyenB3OGRYc0luaDJ4a19YcDhQVUo3TGZweTE4SDFuaWI3MGZHLUZrSTFKN0pnWVdEZmlZamhnZ3lBRWVEUnRIekdKaUl0Y3RUQlhzU3FZOWVB?oc=5",
       "fonte": "Bicisport",
       "categoria": "🏃 Atletica & Cross",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "14:37",
       "ts": 1797773827
@@ -508,6 +569,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1U0Rkptek84ZXFjMnJXX0pfcnV3VHFtLW1Qc2FNSDdaV3ZXS0U4ckYxYk5LZDdUXzZNZFZfdnppQkNqYkxDVjZKZklQaXU0WDZwR1o2b2JpeVBfaHBWZEhSZzBSWDd4ejJ5UlJra3JIaG9pV1k1VThkd0lpUG53VTFsLUU1OUhmSnBwQTZGZ0dnMzEyWi1LaU4yVmdwQ2g0cVJTMUlWU3rSAa4BQVVfeXFMUFJsLU9TQW16UV93MDdOejN1LVBVMG8tTXV2LUpYb1RDLUlEUnJidVdMN3JRZmdyVXZBdVFuNDhacFBaVWhzNUhySV80eFJRME9OeC1rQlJrczQ4WW83ZEhEOXNkVExleE8weHBCUmpFZnFNTDVtWm5hMnNsaUpEUEE2TkZscktvVVdfYlg1N0ZxQWFweDR3MTdrQngyVXBCZVdVMkpQUFUwVVpVSlRn?oc=5",
       "fonte": "La Gazzetta dello Sport",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "14:31",
       "ts": 1797773490
@@ -518,6 +580,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmhJd3pjVnRmTFhnc1g3eEl5bkVneHRPc09IVHZ0UzhNck9pcG9nZlBYVTdXZ0RVY0F4aVl6Yl9jVnktdlNrXzM1VFEyZGNZbVBoR3BmVGY3M1R5dUsxTWRQZkM1Y1FuWFNJbFE4anE2MGJ1QmFrSUt1WTlGWFRpcVdWM25WVVhheGo3Q2VmSHkwNWZKOFJQcl9ndDhfUWc4SWVhX0VTNA?oc=5",
       "fonte": "FISI | Federazione Italiana Sport Invernali",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "14:23",
       "ts": 1797773016
@@ -528,6 +591,7 @@
       "url": "https://www.oasport.it/2026/12/ciclocross-viezzi-si-ferma-ai-piedi-del-podio-nellunder-23-maschile-a-koksijde/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏃 Atletica & Cross",
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "13:14",
       "ts": 1797768843
@@ -538,6 +602,7 @@
       "url": "https://www.oasport.it/2026/12/ciclismo-chiara-consonni-e-martina-fidanza-tra-i-premiati-con-il-giro-donore-dalla-fci/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏄 Tuffi, Surf & Italia Team",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:39",
       "ts": 1797766747
@@ -548,6 +613,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnBqcEwtN0hENHdIVnlyd2pyN181Q01hN09WMVJwbl9LNjdBWUNTVFNJbWp4RWcxby1qVlJucHU5UU02bmhXbHllOFZCWVNhNVNzUTQ5bXNmQUVYUHZ0Vnh4MDNUaktsajhGMEU5ODZmSnZQcDgxMWphU3Z4YTlKa0FzX3E2MUdHaFdkYnNOdTNaWk41cnl6enB3bWFwOGxsTXF0cWpMMEtnZw?oc=5",
       "fonte": "FISI | Federazione Italiana Sport Invernali",
       "categoria": "🏄 Tuffi, Surf & Italia Team",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:28",
       "ts": 1797766089
@@ -558,6 +624,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaHluaVVkRGJXZUw4ZFBkWnYzQXA1OWh3X0xSNmIwSzlXUG9XNko1ZjFHSjA4MTdsUklFa255dm5SYld6a2pmYUZ4X3RhNThrZDVHdkRIc04tck54MUhTSHBONXZYSGtqeExZNHotUzN6SGFCaEZsbFFMQzVLZURiOW9HUEZkNHQxWDl6dWY4NGlrbWVEdkp5Q2FQUGNRVlFWRGtzRHlZaVZJN1c4d0tyeVhsWVlmSkdONlFJdGZ0eE9uRFJ1N3dib2cySV9kc1BPSWFsaVFhLXVWYV9mQ0paV0h3TUk3UkhKZGxMVklMc2poWGkyc05Da0lOWnRueGtMeXpYalliUms1QVdM0gGSAkFVX3lxTE1KanJvRm1tbWYxaVJRVzVCLXhPM3ZqTVBUZGI2LUdEV2pNZWlfUWpsQmFGQ2Q1RWNPam83dG1ZZUItUDN5ZzdfQzVRQTE2VkJYdUdKMTNyV3ZfV1o0SHBnbWV0WXhCNFU1VGRvWnZ3aV80Rk40MHhFZ3p4MTlCdzFiTW5LYTVIU20tNlYweUhuRkhjVmo4eC1XbDBhZms2WGRtRmI2NUdLTU5OMUltNGNEUjNxeTg4MG55LWlIWk1leWFaWldNLVZiTUFGejRzaTlCdjZIcEk4cjN1WGhheDFWZjVTMXR5Sklnbms5OFRGM3FLaXZZVXJKZU82RGdZZmxKdnRvb2Z4VlRKQWQ3OElJZ2c?oc=5",
       "fonte": "RaiNews",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:11",
       "ts": 1797765060
@@ -568,6 +635,7 @@
       "url": "https://www.federhandball.it/qualificazioni-mondiali-2027-litalia-trova-la-romania-ai-play-off/",
       "fonte": "CONI • Italia Team",
       "categoria": "🏅 Italia Team & Altri",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:00",
       "ts": 1797764400
@@ -578,6 +646,7 @@
       "url": "https://www.fisi.org/pinheiro-brathen-fa-festa-sulla-gran-risa-trionfa-nel-gigante-dell-alta-badia-borsotti-14/",
       "fonte": "CONI • Italia Team",
       "categoria": "⛷️ Sport Invernali",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:00",
       "ts": 1797764400
@@ -588,16 +657,7 @@
       "url": "https://www.fisi.org/malsiner-23-a-nella-seconda-sfida-di-engelberg-successo-per-ito/",
       "fonte": "CONI • Italia Team",
       "categoria": "🏅 Italia Team & Altri",
-      "data_str": "20/12/2026",
-      "ora_str": "12:00",
-      "ts": 1797764400
-    },
-    {
-      "titolo": "Cricket: Qualificazioni Mondiali 2027, l'Italia si arrende a Jersey in Nepal: finisce il sogno iridato",
-      "riassunto": "Qualificazioni Mondiali 2027, l'Italia si arrende a Jersey in Nepal: finisce il sogno iridato",
-      "url": "https://cricketitalia.org/litalia-cede-a-jersey-e-saluta-il-sogno-mondiale-rava-orgogliosi-dei-nostri-azzurri/",
-      "fonte": "CONI • Italia Team",
-      "categoria": "🏅 Italia Team & Altri",
+      "italia": true,
       "data_str": "20/12/2026",
       "ora_str": "12:00",
       "ts": 1797764400
