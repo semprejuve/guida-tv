@@ -1,6 +1,6 @@
 {
-  "aggiornato": "21/12/2026 22:02",
-  "totale": 45,
+  "aggiornato": "21/12/2026 23:06",
+  "totale": 46,
   "notizie": [
     {
       "titolo": "HBO Max trasmetterà 77 partite della Libertadores a partire dal 2027",
@@ -33,6 +33,22 @@
         "HBO Max"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
+      "titolo_orig": "",
+      "riassunto": "Le due squadre si affronteranno a San Siro per provare a vincere il primo trofeo della stagione 2026/27.",
+      "url": "https://www.calcioefinanza.it/2026/12/21/supercoppa-italiana-dove-vederla-inter-lazio/",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "17:40",
+      "ts": 1797871230,
+      "canali": [
+        "Mediaset"
+      ],
+      "lingua": "IT"
     },
     {
       "titolo": "France Télévisions mantiene i diritti della Coupe de France fino al 2031",
