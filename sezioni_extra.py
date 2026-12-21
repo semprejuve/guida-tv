@@ -19,6 +19,7 @@ TZ_UTC = ZoneInfo("UTC")
 
 OUTPUT_DIRITTI = "diritti_tv.json"
 OUTPUT_NOTIZIE = "notizie_sport.json"
+OUTPUT_SPORT_USA = "sport_usa.json"
 CACHE_TRANSL_FILE = "cache_traduzioni.json"
 
 MONTHS_EN_IT = {
@@ -32,9 +33,23 @@ MONTHS_EN_IT = {
     "ottobre": 10, "ott": 10, "novembre": 11, "nov": 11, "dicembre": 12, "dic": 12,
 }
 
+_ITALIA_HIGHLIGHT_RE = re.compile(
+    r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|figc|fipav|fin\b|fir\b|"
+    r"serie\s*a|serie\s*b|coppa\s+italia|supercoppa|rai\s*(?:sport|1|2|3|play)?|mediaset|tv8|"
+    r"sky\s+italia|dazn\s+italia|sportitalia|supertennis|lba|superlega|settebello|setterosa|italrugby|"
+    r"sinner|musetti|berrettini|paolini|errani|goggia|brignone|paris|vinatzer|giacomel|vittozzi|wierer|"
+    r"pellegrino|fischnaller|moioli|deromedis|bagnis|battocletti|tamberi|jacobs|paltrinieri|ceccon|"
+    r"egonu|antropova|fioravanti|macchi|marini|errigo|volpi|banchero|fontecchio|gallinari|mannion)\b",
+    re.I,
+)
+
 
 def _now_roma():
     return datetime.now(TZ_ROMA)
+
+
+def _is_italia_news(txt):
+    return bool(_ITALIA_HIGHLIGHT_RE.search(txt or ""))
 
 
 def _http_text(url, headers=None, timeout=14, impersonate=False):
@@ -45,6 +60,50 @@ def _http_text(url, headers=None, timeout=14, impersonate=False):
     except Exception:
         pass
     return ""
+
+
+def _fetch_og_description(url, timeout=7):
+    if not url or "news.google.com" in url or not url.startswith(("http://", "https://")):
+        return ""
+    html = _http_text(url, timeout=timeout, impersonate=False)
+    if not html:
+        return ""
+    try:
+        sp = BeautifulSoup(html[:120000], "html.parser")
+        for attrs in (
+            {"property": "og:description"},
+            {"name": "twitter:description"},
+            {"name": "description"},
+        ):
+            meta = sp.find("meta", attrs=attrs)
+            if meta and meta.get("content"):
+                val = _clean_html(meta.get("content"))
+                if len(val) >= 35:
+                    return (val[:217].rsplit(" ", 1)[0] + "...") if len(val) > 220 else val
+    except Exception:
+        pass
+    return ""
+
+
+def _enrich_missing_summaries(results, max_fetch=18, transl_cache=None):
+    missing = [it for it in results if not (it.get("riassunto") or "").strip() and it.get("url") and "news.google.com" not in it.get("url")][:max_fetch]
+    if not missing:
+        return
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+    futs = {ex.submit(_fetch_og_description, it["url"], 7): it for it in missing}
+    done, _ = concurrent.futures.wait(futs, timeout=20)
+    for fut in done:
+        it = futs[fut]
+        try:
+            desc = _clean_rights_desc(fut.result() or "", it.get("titolo", ""), it.get("fonte", ""))
+            if desc:
+                if transl_cache is not None and not _looks_italian(desc):
+                    desc = _translate_rights_text(desc, transl_cache)
+                if desc and desc.lower() not in BAD_TRANSL_CACHE_VALUES:
+                    it["riassunto"] = desc
+        except Exception:
+            pass
+    ex.shutdown(wait=False, cancel_futures=True)
 
 
 def _clean_html(txt):
@@ -102,7 +161,8 @@ OUTLET_TAIL_RE = re.compile(
     r"awful\s+announcing|sports\s+media\s+watch|world\s+soccer\s+talk|oa\s*sport|"
     r"the\s+guardian|telegraph|sky\s+sports?|sports\s+illustrated|tradingview|svt|"
     r"la\s+naci[oó]n|clar[ií]n|infobae|tyc\s+sports|uol|lance!|ge\.globo|o\s+jogo|a\s+bola|record|"
-    r"gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|rainews|ansa|coni|fisi|fidal)",
+    r"gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|rainews|ansa|coni|fisi|fidal|"
+    r"cbs\s+sports|nbc\s+sports|fox\s+sports|the\s+athletic|bleacher\s+report)",
     re.I,
 )
 
@@ -317,7 +377,6 @@ def _extract_rss_items(xml_text):
     return items
 
 
-# Patterns ripuliti: NIENTE falsi positivi tipo "Record", "Three", "ON Sport"!
 def _build_guide_channel_patterns():
     patterns = [
         ("DAZN", r"\bdazn\b"),
@@ -385,7 +444,6 @@ def _build_guide_channel_patterns():
         ("FIFA+", r"\bfifa\s*\+|\bfifa\s+plus\b"),
         ("UEFA.tv", r"\buefa\.tv\b"),
         ("ON Time Sports", r"\bon\s+time\s+sports?\b|\bon\s+sport\s+[12]\b"),
-        ("Viaplay", r"\bviaplay\b"),
         ("Ziggo Sport", r"\bziggo(?:\s+sport)?\b"),
         ("Sport TV PT", r"\bsport\s*tv\b"),
         ("YouTube", r"\byoutube\b(?=.*\b(?:rights|diritti|stream|live|channel|fast|gr[áa]tis|gratuit\w*|chiaro|sul-?americana|sudamericana|libertadores|bundesliga|nba)\b)"),
@@ -422,7 +480,6 @@ SPORT_OR_COMP_RE = re.compile(
     re.I,
 )
 
-# Blocca sempre spam promozionale, serie TV non sportive, arti marziali minori e "dove vedere"
 BAD_NEWS_RE = re.compile(
     r"\b(?:probabili\s+formazioni|pagelle|voti|moviola|calciomercato|fantacalcio|pronostico|quote\s+scommesse|odds|prediction|"
     r"c[óo]dig[os]+\s+promocion\w*|codic[ei]\s+sconto|promo\s+code|coupon|black\s+friday|prova\s+gratuit\w*|giorni\s+di\s+prova|free\s+trial|"
@@ -577,7 +634,6 @@ def _categorizza_diritti_news(full_txt, fonte):
 
 def _rights_story_signature(title_orig, title_it, canali):
     txt = _ascii_fold(f"{title_orig} {title_it}")
-    # Firme forti anti-duplicato per notizie principali ricorrenti
     if re.search(r"\bbein\b", txt) and re.search(r"\b15\b|\bcanaux\b|\bchaines?\b|\bnuovi\s+canali\b", txt):
         return "story:bein_fr_15_channels"
     if re.search(r"\bmilan\b", txt) and re.search(r"\bcomo\b", txt) and re.search(r"\bdazn\b", txt):
@@ -735,7 +791,6 @@ def aggiorna_diritti_tv():
         desc_clean = _clean_rights_desc(desc, title, src_lbl)
         full = f"{title} {desc_clean}".strip()
 
-        # FIX: NESSUN bypass di BAD_NEWS_RE (blocca spam DAZN, codigos promocionais, 883, muay thai, ecc.!)
         if BAD_NEWS_RE.search(title) or BAD_NEWS_RE.search(desc_clean):
             continue
         if not RIGHTS_KW_RE.search(full):
@@ -778,7 +833,9 @@ def aggiorna_diritti_tv():
             "url": url,
             "fonte": src_lbl,
             "categoria": _categorizza_diritti_news(f"{titolo_it} {full}", src_lbl),
+            "italia": _is_italia_news(f"{titolo_it} {full} {src_lbl}"),
             "data_str": dt.strftime("%d/%m/%Y"),
+            "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
             "canali": matched_chs[:4],
             "lingua": "IT" if is_it_orig else "Tradotta IT",
@@ -808,6 +865,7 @@ def aggiorna_diritti_tv():
 
     results.sort(key=lambda x: x.get("ts", 0), reverse=True)
     results = results[:50]
+    _enrich_missing_summaries(results, max_fetch=14, transl_cache=transl_cache)
     _save_transl_cache(transl_cache)
     with open(OUTPUT_DIRITTI, "w", encoding="utf-8") as f:
         json.dump(
@@ -1014,7 +1072,6 @@ def aggiorna_notizie_sport():
             continue
         if not SPORT_NEWS_KEEP_RE.search(full):
             continue
-        # Richiede contesto di notizia reale (risultato, vittoria, podio, record, torneo)
         if not re.search(r"\b(?:vince|vittoria|trionfa|oro|argento|bronzo|podio|second[oa]|terz[oa]|prim[oa]|record|classifica|batt[eu]|supera|qualifica|finale|semifinale|medaglia|italia|azzurr[oaie]|coni|fisi)\b", full, re.I):
             continue
 
@@ -1027,6 +1084,7 @@ def aggiorna_notizie_sport():
             "url": url,
             "fonte": src_lbl or "Sport News",
             "categoria": cat,
+            "italia": _is_italia_news(f"{title} {desc_clean} {src_lbl}"),
             "data_str": dt.strftime("%d/%m/%Y"),
             "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
@@ -1055,6 +1113,7 @@ def aggiorna_notizie_sport():
 
     results.sort(key=lambda x: x.get("ts", 0), reverse=True)
     results = results[:60]
+    _enrich_missing_summaries(results, max_fetch=14)
     with open(OUTPUT_NOTIZIE, "w", encoding="utf-8") as f:
         json.dump(
             {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results},
@@ -1065,10 +1124,179 @@ def aggiorna_notizie_sport():
     print(f"🏆 Salvate {len(results)} notizie sportive in {OUTPUT_NOTIZIE}")
 
 
+# ==============================================================================
+# SEZIONE 3: SPORT USA (NFL, NBA, NHL, MLB, NCAA) -> sport_usa.json
+# ==============================================================================
+
+TRUSTED_USA_DOMAINS = {
+    "espn.com", "cbssports.com", "nbcsports.com", "foxsports.com", "sports.yahoo.com",
+    "nfl.com", "nba.com", "nhl.com", "mlb.com", "si.com", "theathletic.com",
+    "bleacherreport.com", "sportico.com", "frontofficesports.com", "apnews.com",
+    "oasport.it", "gazzetta.it", "sport.sky.it",
+}
+
+
+def _categorizza_sport_usa(txt):
+    low = _ascii_fold(txt)
+    if re.search(r"\b(?:nfl|super\s+bowl|quarterback|touchdown|chiefs|eagles|bills|49ers|cowboys|packers|ravens|lions|steelers|dolphins|bengals|jets|giants)\b", low):
+        return "🏈 NFL"
+    if re.search(r"\b(?:nba|lakers|celtics|warriors|bucks|nuggets|knicks|heat|suns|mavericks|sixers|76ers|thunder|spurs|lebron|curry|jokic|doncic|wembanyama|banchero|fontecchio)\b", low):
+        return "🏀 NBA"
+    if re.search(r"\b(?:nhl|stanley\s+cup|hockey|ovechkin|mcdavid|crosby|bruins|rangers|maple\s+leafs|oilers|panthers)\b", low):
+        return "🏒 NHL"
+    if re.search(r"\b(?:mlb|world\s+series|baseball|yankees|dodgers|ohtani|astros|braves|phillies|mets)\b", low):
+        return "⚾ MLB"
+    if re.search(r"\b(?:ncaa|college\s+football|college\s+basketball|march\s+madness|bowl|cfp|heisman)\b", low):
+        return "🎓 NCAA"
+    return "🇺🇸 Sport USA"
+
+
+def _host_usa_trusted(url_or_dom, src_lbl=""):
+    host = urlparse(url_or_dom if "://" in (url_or_dom or "") else f"https://{url_or_dom or ''}").netloc.lower().removeprefix("www.")
+    if any(host == d or host.endswith(f".{d}") for d in TRUSTED_USA_DOMAINS):
+        return True
+    low_s = (src_lbl or "").lower()
+    return any(d.split(".")[0] in low_s for d in TRUSTED_USA_DOMAINS)
+
+
+def aggiorna_sport_usa():
+    now = _now_roma()
+    print("🇺🇸 Aggiorno sezione Sport USA (NFL, NBA, NHL, MLB, NCAA)...")
+    transl_cache = _load_transl_cache()
+
+    rss_usa = [
+        ("ESPN • NFL", "https://www.espn.com/espn/rss/nfl/news", "🏈 NFL"),
+        ("ESPN • NBA", "https://www.espn.com/espn/rss/nba/news", "🏀 NBA"),
+        ("ESPN • NHL", "https://www.espn.com/espn/rss/nhl/news", "🏒 NHL"),
+        ("ESPN • MLB", "https://www.espn.com/espn/rss/mlb/news", "⚾ MLB"),
+        ("ESPN • NCAA Football", "https://www.espn.com/espn/rss/ncf/news", "🎓 NCAA"),
+        ("ESPN • NCAA Basket", "https://www.espn.com/espn/rss/ncb/news", "🎓 NCAA"),
+        ("CBS Sports • NFL", "https://www.cbssports.com/rss/headlines/nfl/", "🏈 NFL"),
+        ("CBS Sports • NBA", "https://www.cbssports.com/rss/headlines/nba/", "🏀 NBA"),
+        ("CBS Sports • NHL", "https://www.cbssports.com/rss/headlines/nhl/", "🏒 NHL"),
+        ("Yahoo Sports • NBA", "https://sports.yahoo.com/nba/rss/", "🏀 NBA"),
+        ("Yahoo Sports • NFL", "https://sports.yahoo.com/nfl/rss/", "🏈 NFL"),
+        ("OA Sport • Sport USA", "https://www.oasport.it/category/basket/nba/feed/", "🏀 NBA"),
+    ]
+
+    raw_items = []
+    ex_u = concurrent.futures.ThreadPoolExecutor(max_workers=10)
+    futs = {ex_u.submit(_http_text, url, None, 12, False): (src, cat_hint) for src, url, cat_hint in rss_usa}
+    done, _ = concurrent.futures.wait(futs, timeout=35)
+    for fut in done:
+        src, cat_hint = futs[fut]
+        try:
+            for it in _extract_rss_items(fut.result()):
+                it["source"] = it["source"] or src
+                it["_cat_hint"] = cat_hint
+                raw_items.append(it)
+        except Exception:
+            pass
+    ex_u.shutdown(wait=False, cancel_futures=True)
+
+    existing_by_url = {}
+    if os.path.exists(OUTPUT_SPORT_USA):
+        try:
+            with open(OUTPUT_SPORT_USA, "r", encoding="utf-8") as f:
+                old_u = json.load(f)
+                for n in (old_u.get("notizie") or old_u.get("items") or []):
+                    if n.get("url"):
+                        existing_by_url[n["url"]] = n
+        except Exception:
+            pass
+
+    cutoff_dt = now - timedelta(days=7)
+    future_limit = now + timedelta(days=1)
+    candidates = []
+
+    for it in raw_items:
+        raw_tit, desc, url = it["title"], it["desc"], it["url"]
+        if not raw_tit or not url:
+            continue
+        src_lbl = html_lib.unescape(it.get("source", "")).strip()
+        if not _host_usa_trusted(url, src_lbl):
+            continue
+        title, outlet_tail = _strip_outlet_suffix(raw_tit, is_gn=False)
+        if outlet_tail and not src_lbl:
+            src_lbl = outlet_tail
+        dt = _parse_pubdate(it.get("pub"))
+        if dt is None or dt < cutoff_dt or dt > future_limit:
+            continue
+        desc_clean = _clean_rights_desc(desc, title, src_lbl)
+        if BAD_NEWS_RE.search(title) or SPORT_NEWS_EXCL_RE.search(title):
+            continue
+
+        is_it_orig = _looks_italian(title)
+        old_item = existing_by_url.get(url)
+        if is_it_orig:
+            titolo_it = title
+        elif old_item and _looks_italian(old_item.get("titolo", "")):
+            titolo_it = html_lib.unescape(old_item["titolo"])
+        else:
+            titolo_it = _translate_rights_text(title, transl_cache)
+
+        if desc_clean:
+            if _looks_italian(desc_clean):
+                riassunto_it = desc_clean
+            elif old_item and old_item.get("riassunto") and _looks_italian(old_item["riassunto"]):
+                riassunto_it = html_lib.unescape(old_item["riassunto"])
+            else:
+                riassunto_it = _translate_rights_text(desc_clean, transl_cache)
+        else:
+            riassunto_it = ""
+
+        cat = _categorizza_sport_usa(f"{title} {desc_clean}")
+        if cat == "🇺🇸 Sport USA" and it.get("_cat_hint"):
+            cat = it["_cat_hint"]
+
+        candidates.append({
+            "titolo": titolo_it,
+            "titolo_orig": title if (not is_it_orig and titolo_it != title) else "",
+            "riassunto": riassunto_it,
+            "url": url,
+            "fonte": src_lbl or "Sport USA",
+            "categoria": cat,
+            "italia": _is_italia_news(f"{titolo_it} {title} {desc_clean}"),
+            "data_str": dt.strftime("%d/%m/%Y"),
+            "ora_str": dt.strftime("%H:%M"),
+            "ts": int(dt.timestamp()),
+            "lingua": "IT" if is_it_orig else "Tradotta IT",
+            "_toks": _title_tokens(title),
+            "_t_norm": re.sub(r"[^a-z0-9]", "", _ascii_fold(title))[:58],
+        })
+
+    candidates.sort(key=lambda x: (1 if x.get("italia") else 0, x["ts"]), reverse=True)
+    results, seen_u, seen_t, seen_toks = [], set(), set(), []
+    for item in candidates:
+        u, tn, toks = item["url"], item["_t_norm"], item["_toks"]
+        if u in seen_u or tn in seen_t:
+            continue
+        if any(_jaccard(toks, ot) >= 0.58 and abs(ots - item["ts"]) <= 3 * 86400 for ot, ots in seen_toks):
+            continue
+        seen_u.add(u)
+        seen_t.add(tn)
+        seen_toks.append((toks, item["ts"]))
+        results.append({k: v for k, v in item.items() if not k.startswith("_")})
+
+    results.sort(key=lambda x: x.get("ts", 0), reverse=True)
+    results = results[:50]
+    _enrich_missing_summaries(results, max_fetch=12, transl_cache=transl_cache)
+    _save_transl_cache(transl_cache)
+    with open(OUTPUT_SPORT_USA, "w", encoding="utf-8") as f:
+        json.dump(
+            {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results},
+            f,
+            ensure_ascii=False,
+            indent=2,
+        )
+    print(f"🇺🇸 Salvate {len(results)} notizie Sport USA in {OUTPUT_SPORT_USA}")
+
+
 def main():
     t0 = time.monotonic()
     aggiorna_diritti_tv()
     aggiorna_notizie_sport()
+    aggiorna_sport_usa()
     print(f"✅ Sezioni extra completate in {time.monotonic() - t0:.1f}s")
 
 
