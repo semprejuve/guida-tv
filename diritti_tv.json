@@ -1,6 +1,6 @@
 {
-  "aggiornato": "21/12/2026 21:13",
-  "totale": 45,
+  "aggiornato": "21/12/2026 21:27",
+  "totale": 46,
   "notizie": [
     {
       "titolo": "HBO Max trasmetterà 77 partite della Libertadores a partire dal 2027",
@@ -9,9 +9,7 @@
       "url": "https://www.mktesportivo.com/2026/12/hbo-max-transmitira-77-jogos-da-libertadores-a-partir-de-2027/",
       "fonte": "MKT Esportivo BR",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "21/12/2026",
-      "ora_str": "20:23",
       "ts": 1797880991,
       "canali": [
         "HBO Max"
@@ -25,14 +23,26 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjMzY2ZGYVphSVFNUUxuRzFRdlJ6R2JaUFgyamtQMTBIQTNBYVhyRW5pSVN3aEtKRHlKaXA2Y0hmVzRhVG55T0JNejVHWVRqT0FvbWhHNDRHeGlEaHQ5emRBWG1wb2I2QVg4V2RURFVQeEVwWThxcU5FdHhvM2xya0hEUXJEOEVuc242LVVyRm5Zb0VISWYzOEdSdENGMDFPZmlZWjU2UW1xd010eC1rMndYc2pOWk0?oc=5",
       "fonte": "Máquina do Esporte",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "21/12/2026",
-      "ora_str": "19:22",
       "ts": 1797877320,
       "canali": [
         "HBO Max"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://www.calcioefinanza.it/2026/12/21/supercoppa-italiana-dove-vederla-inter-lazio/",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "data_str": "21/12/2026",
+      "ts": 1797871230,
+      "canali": [
+        "Mediaset"
+      ],
+      "lingua": "IT"
     },
     {
       "titolo": "France Télévisions mantiene i diritti della Coupe de France fino al 2031",
@@ -41,9 +51,7 @@
       "url": "https://www.broadbandtvnews.com/2026/12/21/france-televisions-retains-coupe-de-france-rights-until-2031/",
       "fonte": "Broadband TV News",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "21/12/2026",
-      "ora_str": "13:36",
       "ts": 1797856619,
       "canali": [
         "France Télévisions"
@@ -57,9 +65,7 @@
       "url": "https://www.digital-news.it/news/sport/55317/coppa-d-africa-2027-a-sportitalia-i-diritti-in-esclusiva-tutte-le-partite-in-chiaro-sul-canale-60",
       "fonte": "Digital-News",
       "categoria": "IT",
-      "italia": true,
       "data_str": "21/12/2026",
-      "ora_str": "11:32",
       "ts": 1797849120,
       "canali": [
         "Sportitalia"
@@ -73,9 +79,7 @@
       "url": "https://www.digital-news.it/news/sky-italia/55313/roma-juventus-ascolti-su-sky-e-now-oltre-1-milione-di-spettatori-e-share-al-6-2",
       "fonte": "Digital-News",
       "categoria": "IT",
-      "italia": true,
       "data_str": "20/12/2026",
-      "ora_str": "12:26",
       "ts": 1797765960,
       "canali": [
         "Sky Sport",
@@ -90,9 +94,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOLS02MTA5UE5xd040dzBVQkFiR3RkNE92d3RBNjhHS0pWUllmUkJZVUZkNGxKTm9CS291NUZqekZjaVVkTWVFOWZtdkhZZ1VBYjVtbHl1Qzl3bTRDcEZKcDFqSTY0S1RvbXEteDNiYzIyZ2RRRjVzWFU2U2dfQi1ETGFEMXE5VXNZZlNmZEJZbmIwU3JiQTh1RGtzQk0yVXczV0g3TzlSRHR6VGNVR2hGc2F5YWVmRmVRVXRjVk5Ed0NVYXczZmJkaGZTX0FUSnNzZXNNQVBTdFFUcnZqVE1tY1RHZGJONlU0dkF3RzQ0WlpiRkNtcU40WWdSY1pjSTRRbUNzbERITnhQd2NrXzRCYTBtdVdqOGxyU3czemRNV0hWUm8wVm55R1NxOURfYmc5c1RkN0JrUFVKUQ?oc=5",
       "fonte": "Ouest-France",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "19/12/2026",
-      "ora_str": "09:08",
       "ts": 1797667716,
       "canali": [
         "beIN Sports"
@@ -106,9 +108,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3hheTEtTUlROHRGNVctSGJ5djJlMUw1NWdfaUZSZGdBWnVDaU8xb3Z2X05tS2lqTHFpNllSMEstZTVXX2RwNWZ0UERocVlKckF6dWEwbWFXdklPUlh2MV95MTFZZ2l3QkJtT2NZeXRTek9TcUM0azFib3laSDNmVGduN294b0Q1LWhKZlEyY2UtdURt?oc=5",
       "fonte": "SVT Nyheter",
       "categoria": "EXTRA",
-      "italia": false,
       "data_str": "19/12/2026",
-      "ora_str": "07:51",
       "ts": 1797663112,
       "canali": [
         "SVT"
@@ -122,9 +122,7 @@
       "url": "https://www.sportspro.com/analysis/broadcast-ott/netflix-world-cup-media-rights-2030-2034-usa-fifa-fox-streaming/",
       "fonte": "SportsPro",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "18/12/2026",
-      "ora_str": "18:29",
       "ts": 1797614961,
       "canali": [
         "Netflix"
@@ -138,9 +136,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
-      "italia": true,
       "data_str": "18/12/2026",
-      "ora_str": "12:01",
       "ts": 1797591676,
       "canali": [],
       "lingua": "IT"
@@ -152,9 +148,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNRTh5UGs1SkRpVHViNnpqS0tud0RHSzZuTU5GY1JMYmE3eWlmT0czTVhPUFkwaFktUjlJcWMwOFk5blhESllnbzBhd0NVVTlOVWJkbDNkOXhjN2F6YUtxMzc4c3F5UkdMQXFWa21sU042bXgxdTFPeDY4WlFrbUVVdEFQdkIyT2MyMzFHbWZtT3BSNXNaT0VGeHlFd3l0eUVHUW1xMUZtR1dJRlVKYnVvYlBfSDBPd1FVSXFwaHBJQ2daUDYxOERReXdFZmVwenZEdVdZZDFieVBQNk5RT3BNaW1MTWxHREhRQzN3bzJSd2Q3WnQ2T0NnQ1JLOEFBcDZJdFMxUHd2anFzeGpSYTNkcGVaYW11cGV2SHZ2WDhMRFBZajBNMWV5U1hKTF95RFJraVdyNUNBRnBOWEpJTXp4ZA?oc=5",
       "fonte": "Ouest-France",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "21:55",
       "ts": 1797540908,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -166,9 +160,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQeXotejU5T2l5MTFIVmY0MEVNTGxWWVZkbGJuLWo3MU1PV3Z5dUNNRDlQQmwwaEZncTdRQmcyemtveFFVWF8zdTlBaDUxWUgtbWIwaEJXMHFYeklkQUduYmNGVWtBOFhDVFFuVW9hNU1iTDJybzFIR2ZPaXJUVlNNTzFraG0wejc5U203T1N1cXB5VFdva1ZESlF4TDBlM0c3SWNKVnpQa2VDT2V5cFpkQTFKVzBPYl9fbkdRNVRNLXlBUkhxLTQ1Z0xxbHRkcGR6R0ZVeVE2VHBNRl85Wk9Xb1Fub1pNRjRMTnoxblZ6Y3A3a3oxNVFLaUt0MEp4Q1daMHREc182UHZzbnZ3VTdPSGsxUVktN3dhLVcxa1NkV29NVmRMU1JKQnB2dGpFSzNDS09Ga0RZcVlYOFRwZkE4REFn?oc=5",
       "fonte": "Ouest-France",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "19:05",
       "ts": 1797530700,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -180,9 +172,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaUFJcHM0NFpjeEFSZFlMSFNYekllRlZER3N3LUVCVjdESlZINXhiRVhmQVlfWFI1aTFZSlJDTWlPLWFhb2lsUFFOa0U5ZXBTTUlXMU5nb2RwU0NoY2JNNUsxLUZzRXlHUzdNRDE0ZUJQUkFzbGNhdWptbjJQcWFBc0RqeTRIY0cwNV9xQ0tLNl9hZ3dFMkRhcEV3NUFXU1o2WTNoWGhhQktjNGtoczZRTUdEcTI0UkNQai1HdG1sQnpEcWd6eVRXYWFobmNkVXZEcFhvUzdIZHdZdUJJWXpxdFZfX1psbDdIWG53bWVERUNLYVpPcjRFYzI0Yw?oc=5",
       "fonte": "L'Équipe",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "18:44",
       "ts": 1797529452,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -194,9 +184,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQOW92Nml6WUpmam1MSEZtcWU2ZkotTy04TllGVk9INUM2cU1CVE03cG1YX1VIOHJDLVJZMFl3MHFNM05rT3hwX0dzSnpoVjBVWE51dV84bXpxT0MyZHFxRWFBRmxBenNMSGtZd3AwUXhjTm9yakdKRjVkamlXWkwxQ1E0MHAxRkJiMjNFbkdZalMyRk1yV3VwczlHeWNJaGt0cmt1ejktRGdSZkdISmRsWmlqaG1iMFM5c2l1ekszTmp2ZW95NXREZXNUMjF6NHEtXzJJYl9nVEtwNGFzM2Fjdk4zeVFGYXh6Qnk2al9jNFUxS0lzMGlJU0dJWVVsanlMUFZsSHJwLWhYZVUtLVJyRGJhVEEwWUFyNHQ5czhwckt1UXUxV1V1ZldHNnlCQQ?oc=5",
       "fonte": "RMC Sport",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "15:29",
       "ts": 1797517776,
       "canali": [
         "Canal+",
@@ -211,9 +199,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlU3M3VrTTh6UTJuWnZCU1pIRWJXX3o1MmFkMVBCTm9ZU1dUbVk5LWFlOWtmamJKTFFEa0s0SVJVUFpONzB3VndXdk03Ry1hSWtBVFpmQV9fWWlpLUx0WnlGM3ZsTDBEMmFPcWEtTmRxOTlzZ0k3X1FQWEg1UElZRmdSbjF1WHlhR0ItaENnNTZ5YUtDOTBnOWJmZm9EaC1GRnBJNlJtb29iY25XcGhPWVFLQlVnN1VqS2dTblNpS2hJbm1hdUFWTENQd3QxTHM?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "14:01",
       "ts": 1797512494,
       "canali": [
         "beIN Sports"
@@ -227,9 +213,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
-      "italia": true,
       "data_str": "17/12/2026",
-      "ora_str": "10:45",
       "ts": 1797500717,
       "canali": [
         "DAZN"
@@ -243,9 +227,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVUphZTRUOHlScThMZ21sRERoR3JId0x0b0lCSmhobUVnZ0ZYTDZmOE9BNTBOTFRFRzRCYXZzUjJYV1dfZzFCTmlTX3ZMeE5ObmJnRXdQMzh1UjNRLXBnNXpuOVNiWFVFMUgwYnQxQlJrNnI5QjBoQmJmVGluRFBNbEdFVm5CTG9haHdlaXZzbnRVaEVjWWJVUFlFU3dYODRKSllPXzVZN3AwZFJDbmp4cVA4ZlFBc0xpNENGbUpsbU0yd3FGVzZXUmtIaVlRQi1jeWdBZVhOaVVJYzZNWEZHTERoMG42QUVUcHRBLUVmeW5lTWFBa1RVemhjbzJYaG43ZFdxTXNDQ3Y5NFE?oc=5",
       "fonte": "Le Monde.fr",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "17/12/2026",
-      "ora_str": "06:00",
       "ts": 1797483620,
       "canali": [
         "beIN Sports"
@@ -259,9 +241,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcnlsbzhVeTNWMDJSaEg4eGJGYWE2b1Q3aDV1SmV2MGVfWEd6UGVXOFhRRlFyckJ5TGpaUE5sQkNNVVZCY19oV0Jla21FbWx6MmpyRmFvNHJ4dk50dkpUZmpPeGpHcldjZkR6X0hST2Y5TmdmQlBRYlF1SDM1OWdEOWZvWS1mcFVITnNQXzZRN2RWUUhqWlBWM1NCYzRVaTBWQUJrZGFYTXdXeUo4X2k4VmJiVXdKTk50WXlUbmFyZ2VaaTIxVFpwNTRrbXl3ako1bUVqeVUtN2g0b01wQmloTjFRUnJQejVTV3F0WXBCVzlZNXF3a0htVm50X013YjJfZExmbkVjaGc?oc=5",
       "fonte": "RMC Sport",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "16/12/2026",
-      "ora_str": "12:04",
       "ts": 1797419097,
       "canali": [
         "beIN Sports"
@@ -275,9 +255,7 @@
       "url": "https://www.sportsmediawatch.com/2026/12/nba-cup-viewership-most-watched-prime/",
       "fonte": "Sports Media Watch",
       "categoria": "EXTRA",
-      "italia": false,
       "data_str": "16/12/2026",
-      "ora_str": "05:59",
       "ts": 1797397189,
       "canali": [
         "Prime Video"
@@ -291,9 +269,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbERWcTQyck0xMmtPaTlSX1dXSmdsbnlDYzE4NkdmMkVKeW1rSEFGYTVNc0NsUjFxa1JaVldBRS1aNlBPZ0NwM2NVdHpPWXAtTHgwLWJvZzFBNUNHWkMxdVRTd21JMTcwS0xTU0k2WTRtb1RxSDF5RlNOT3pvcnJGc2hFWnlhZWlleGwzV25HdXlEYm9peFV1aXFxb1BCZkhxRlJ5d3BlSVZob0xl?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "15/12/2026",
-      "ora_str": "20:40",
       "ts": 1797363614,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -305,9 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2dmOXpXbEVNQmZReTFKb05RWHFuMUdNQjZKTjAtSG9EVzdMVVpKc05la2JxSGE4T29aYXU3Z3gtcnJpb0hUQ1QwUTVlbEJfV3NOT3hlM1B5dk5BWW0yQlBEMmh6Qnk3T1FmVmhjMnR3QzVxT0VmbjRZaFRmdmRLVlVsQmRETFNONWlwbEVtOXAwOE9OcFNFYkI5NUl6cFU?oc=5",
       "fonte": "Il Sole 24 ORE",
       "categoria": "IT",
-      "italia": true,
       "data_str": "14/12/2026",
-      "ora_str": "21:34",
       "ts": 1797280445,
       "canali": [
         "Mediaset",
@@ -322,9 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajNjUElnY2psM2tCaXRPaEhDdmFJUGNaMHRaNjNKbEEwMmNvRW10RDRXMGhfMDYySEtXeTM1QWVkNUlwb3pyUEFHaFBEOEhYZ2JVa0R1bnp3em5HaG9BaWEzcGNDdlp0NTJHY0g4R1plTjdhRFFOZzZ2dENzQnNTaHFNN2VDcW1NSjh6cXpEU25QR0tDUHZBRUdJUHFaaU9lTVNoa2VyVVlMVFZCbWotRkpreVU5UWNJNHdoQ2NBejlWWkdL?oc=5",
       "fonte": "digital fernsehen",
       "categoria": "EXTRA",
-      "italia": false,
       "data_str": "14/12/2026",
-      "ora_str": "11:50",
       "ts": 1797245453,
       "canali": [
         "Sky Sport"
@@ -338,9 +310,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTRLMl8zUkdfcGxEMmtrdkR2czRfRmJLM3IyYkdUUkswbmJ5MnhZQTNsaXRTYkd0N3IxVDdkalAtNXdaM3pRRlZvRTg0bllYT0h4Qmk2cGZKNHhnNktlOTZ0MnVHdXJhN2R6OUtMdVZldEJmWDNtU2FpTmtLazd3bjkzemZuM0N4M3Fkc3BqanZMN1VERmJydUdVN2NhbV9ZMGZoY1NsTQ?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "12/12/2026",
-      "ora_str": "09:00",
       "ts": 1797062400,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -352,9 +322,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUmVKLTgxUnAyeDUzNXJLQkpOdjhPRjJPXzctcERrSDk1MERzbThtcS1venhsTTVOLVlTTWZTNy1ORU5wSjZUWE1mb1ZHZzQtX3lWekJZZWdYUXlNTUpiWmFsWDllUnd1cmdrYW5HTEd0TzFXWFVIamc5SE9fUy05VTdaeTNNWUhuRFBaV3F4T3BiVmRCcklkQ3lWMFU0WXE2NEQ1TVFqRHlTNTltLVB5ejZHM21qbXA0VE1Kd3QtdGZidjJUMTJhY3dUazl1Y2dGN3ZyTHp6M3lBbTVEWnBoVTdlS05MbU9WMGtUY0IzeVQ0STkydGRSX3lJbVhGUlVIQXpxbGdFWlNTQ1k3QmFUZXRBTENmbDZ3QS1JeG5ETDBRdkttT2Q4TUY3OWg5NFcyNUhqb1kzcmJKWUx5?oc=5",
       "fonte": "Le Monde.fr",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "11/12/2026",
-      "ora_str": "09:00",
       "ts": 1796976000,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -366,9 +334,7 @@
       "url": "https://www.sportdigital.de/presse",
       "fonte": "Sportdigital Presse",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "10/12/2026",
-      "ora_str": "12:00",
       "ts": 1796900400,
       "canali": [
         "Sportdigital"
@@ -382,9 +348,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmxEMVBBREJfVnlSYUJWT2ZCaGlDcVJBeEc4QmFHSmJSMVBBTHVjZG9xdmducEhpVHBuakRJc2lhOUIxODR0bEk0RjI2c0dKT0t6YV9GN1pXSHBfRUp2aWZhRDBfLVJaQk9hb2tWRDdyVDRvVnZrNWxVZ1VCbkg4ME5JZzF5YjJLYkFwcDJMc1R6a05KQVYtWEdiSFR4aWdHaFlxMWRwUGJvZ3BsZGc?oc=5",
       "fonte": "digital fernsehen",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "10/12/2026",
-      "ora_str": "09:00",
       "ts": 1796889600,
       "canali": [
         "DAZN",
@@ -399,9 +363,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdlVwS05ncTB2WEJhcHFKeEVKZW9keF91bW1YTlhaZDVlQmsyX1NxLU1WZFVEMGdYOE0xUlEzNUtUY3F2bTl5Wmt6SFNSMUhnM1hUbGg2XzF4WDN3eW1GMnNkZVN4U25ZT2x4SWlRZFMtRjlNZHg3WWNKNGh5X0VHLVh0NmlPdnp0LWVzNzBNLVJUSXZSTlBmdVI2WXdET01Hd0lXbFNLY1dZeWlqS3BiRkhSZzZGWkg3TzBHMGRVNm5kdEtJaDh3cXk0UV8wT1h0aTNUaXRTV0F4eGhmNXN1MEZWNTdsRTdLaF9ZYUFQakVOWG93N3lQb3Bvd3g1SzdqTnZXZUF1amVTMjNEalVXSHRWWUtXcmhWemI3cVRFM3pBNjJDVnJtUDR3X3ZiaDlZYjZxTw?oc=5",
       "fonte": "Ouest-France",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "21:00",
       "ts": 1796846403,
       "canali": [
         "Canal+",
@@ -412,13 +374,11 @@
     {
       "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
       "titolo_orig": "",
-      "riassunto": "Lunedì 14 dicembre scade il termine per la presentazione delle offerte, con pacchetti separati per le due competizioni. » Leggi i dettagli",
+      "riassunto": "",
       "url": "https://www.digital-news.it/news/sport/55266/coppa-italia-e-supercoppa-diritti-tv-asta-da-76-milioni-a-stagione-possibili-trattative-private",
       "fonte": "Digital-News",
       "categoria": "IT",
-      "italia": true,
       "data_str": "09/12/2026",
-      "ora_str": "19:14",
       "ts": 1796840040,
       "canali": [],
       "lingua": "IT"
@@ -430,9 +390,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
       "fonte": "Gazzetta del Sud",
       "categoria": "IT",
-      "italia": true,
       "data_str": "09/12/2026",
-      "ora_str": "16:00",
       "ts": 1796828421,
       "canali": [
         "DAZN"
@@ -446,9 +404,7 @@
       "url": "https://www.sportspro.com/analysis/broadcast-ott/ligue-1-bein-sports-tv-rights-disney-lfp-streaming-platform-explainer/",
       "fonte": "SportsPro",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "14:42",
       "ts": 1796823721,
       "canali": [
         "beIN Sports"
@@ -462,9 +418,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm9fRDREd2h4VHp1c1Z1am1GelpOQi1qY280OXY2SE9TaHAxMXItQ2RfTlA0dFJiRDJVSzBQN21wVkF6UjFpQWJ3elB3NjlTRGZsWWNPTWhHRmFjOTZpb3FyR3AyQjI2MTZGTF9TWkFUSHFCc2pWcks4NktSNGtnVjlwUUtJaGtGVGdpaXJSQTA1cGtTbHdhRkI4b1kzQQ?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
-      "italia": true,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
       "lingua": "IT"
@@ -476,9 +430,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM2g1Uy0yZVR0cnZwUVJiS2NRZ3dCWE41WEhfZkNBSFgySDJEbDRFeC0teHNkREJoaS0wTjJBcFFTaHBjdjdKLVJFcVNNTVVVQ2RLZnhJTWRTOFJjMS1QWGZsYzExYTAwaHJjYm9UWDlpNnltRG1CWHNmWjhiR2FCcVhFUDNfM1RKcTQ0TVNvY1JoZVFHLS1UeS1ILTdQaEJ3UGdSaXIyZnhvelBFT28yUkpaNXJQaV83V2d2MFdHMWZFdUJmZGY4X2hudjFSdGhzbV9tZklPUGpuZjU1X1pPTnpqZERoa2s5bGg5ZFZhUzhId0ZHcW9vaDBn?oc=5",
       "fonte": "RMC Sport",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [
         "beIN Sports",
@@ -494,9 +446,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [
         "Disney+",
@@ -511,9 +461,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWNmRldwbzBaLWNuVVhTbDFOTV82SHIxYjlNSGduWkF6eS1xVnAzNVY5d3VMWDNSZVQxSXRCWl9DUldLbWFpc0pHWE5Nck9EdEZkVkVqSmNGMXIxeHE3U0pKSEdBbTEzUDhDcC01eHYzREFEZ0tmTGRrSmQxUzRaTFJsQzZ3NXRUbnpMT2RmaW9MQ0gwalRuYkdEWjRYVjBRVzVXRzVqSW1lXzAxaGlzYzlOcVF4S2lhRURieHdXblhJOHdBYmlwdTFCWjlCZXpUUFhaal9MMFl0dUZnYXRLSTNnRU5rdkp1Vl9wbEZJM3haazYzQnc4?oc=5",
       "fonte": "RMC Sport",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [
         "Canal+",
@@ -528,9 +476,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPLVZTODNKR3EtNW9vWkZ6Q1Z4SnE4VnhCTmxaWTB5RkJ3dTBGaVRqdnd5ZEVPWTNRczlIQm9MQUNtY2txS1RNZzdVMnc3X1piRlRBZVF2anNyOVFZd3psTmJWSEE2WHF0UFkyNkFGeDB5MXMzdjFoejBhalNmWERPY0dIZXpRM2JWbzEzbUFZRUVUT0l1d3pVYllQRE42WmFUcXQ4RTJqODNlMHQyamtJeFZEWDd2SkEyUXI1TjU5c0RNa2RSRG9MeVVueWstdm50V2h3M0Rlam03dy01a3VtMldFZVBLSkt3Skx3RlRIVUVoTlVvaURfVmtfemhxazlvYmpHOWw4MW1fb2hHYW54Z2FKNVJDUzZQN2ExNF9jQV9DUU1fSHJJTkNNUmF4MHhLSXlqQjYzOUI2bWVH?oc=5",
       "fonte": "Ouest-France",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [
         "beIN Sports"
@@ -544,9 +490,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
       "fonte": "RMC Sport",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -558,9 +502,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
       "fonte": "France TV",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "09/12/2026",
-      "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -572,9 +514,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2Fmb0ZyQVZpWlN0MEJsV2JRVVhubmlYVGJuZHkzNnU3VWQ3MTc4TmM3b2VuMlF2VktNX2VCRks5SlR1WTBiWktMQmZ4S2g4QURxNFdYSkFtVmxyQUZuVWxEeTMwUnNzeWdIZUR5dFZCTV9jRDg0NXhvalZidnEyNzNSUDBIME10LXZwZV9ZaEtJbjVSSk8xS05lbEl4eWt2dVdWYg?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "08/12/2026",
-      "ora_str": "09:00",
       "ts": 1796716800,
       "canali": [
         "Disney+"
@@ -588,9 +528,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEVPemhzVzZfVk42eVJhN2w4RHRqcDAzc0VmQXFycXEzRUhZWHl4MXpPSnVKMFhNRU1NTVNPeE9aUUx0SGRnZUdTeklxTFFLVmFSZVItUEQ1Qi1fYS1jOGQtZmY1WlJfMFhnTXNkUDRYdnlOcDBsdjVwU0Zyck13a0MxTnJMQ3JILUFXbWszajl0RDd0QmJlQTVvLVMwV1VsbDMtSUd5UEFSTXZsQ3IzZWtIR0pITk9PUXlkV29QSnpXdmRIS2hYb3RlMWNTQ3NoNDdQemhpYmI2YzF3TkZLT0RZdVZ1X0ZRcEtEd213VEJIY2tXbkhR?oc=5",
       "fonte": "L'Équipe",
       "categoria": "COPPE",
-      "italia": true,
       "data_str": "08/12/2026",
-      "ora_str": "09:00",
       "ts": 1796716800,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -602,9 +540,7 @@
       "url": "https://www.sportbusiness.com/2026/12/concacaf-champions-cup-embraces-new-direction-with-cbs-sports/?utm_source=rss&utm_medium=rss&utm_campaign=concacaf-champions-cup-embraces-new-direction-with-cbs-sports",
       "fonte": "SportBusiness",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "07/12/2026",
-      "ora_str": "11:12",
       "ts": 1796638374,
       "canali": [
         "CBS / Paramount+"
@@ -618,9 +554,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2oySHpZWVFKbkJid1F2Wk1SemVaZGo1V2hlWm9oWDllbEVUYkdPLWg1OEZqLTdVMHo4OTVrTDhYOWdJaUxpMkg2cmdJcVhRU0MwVDlLaHlMc2pRVXA5emZyUHJwdk0zaWZpekxreHZQd2k2aF9yNzBSMW5LejVvblpPRzk5cTJrME4yRUl0WVFLVEFfWFZ2bVFDQkctSWRueXVMREtpZDJRTmw0bkNNSWd6SlN5Rnc?oc=5",
       "fonte": "Foot Mercato",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "06/12/2026",
-      "ora_str": "09:00",
       "ts": 1796544000,
       "canali": [],
       "lingua": "Tradotta IT"
@@ -632,9 +566,7 @@
       "url": "https://www.sportspro.com/news/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/",
       "fonte": "SportsPro",
       "categoria": "MEDIA",
-      "italia": false,
       "data_str": "03/12/2026",
-      "ora_str": "18:17",
       "ts": 1796318233,
       "canali": [
         "Disney+"
@@ -648,9 +580,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1h3c04tZWl3LW1HTk12VVVEQTdoc3E3eW00bzVMUVJWR0dQUkhSZ2pVb3RpNFVSWl9mcV96WkhBQUFka3h2bzdVQ3dsNXhWVjc1UkRSUXBGRGpVU0ZlQlhodjdIV3hSVzVaOUc1M212WUU3M1NkaVM3RHZDQnpzWWxBZDJJSGRQQ2FEbkQtdjI1NHVyT1RJLW1yVWlMNjJ2aWFXYW9reVJpdjcy?oc=5",
       "fonte": "ItaliaOggi",
       "categoria": "IT",
-      "italia": true,
       "data_str": "01/12/2026",
-      "ora_str": "09:00",
       "ts": 1796112000,
       "canali": [],
       "lingua": "IT"
@@ -662,9 +592,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDNrOFUtdkhuS281anZ5Z3NCX0pacHpoc3JLUE1HQ3M3TDlFcjVzRm5GMHZKRERqZXlVQWtCalREOXFYSWh3b2R3Wnl6Y2ZDdlBZY1VCdnhjVGtob0I0SV9GRUg5WTF2ZGhqZ0tlY2NqUXF2Z2k5Tk1PXzlxX21RY01Fa3czZW5RR183cFU2M1hDV1ZfSHZ2UXkySQ?oc=5",
       "fonte": "BBC",
       "categoria": "COPPE",
-      "italia": false,
       "data_str": "01/12/2026",
-      "ora_str": "09:00",
       "ts": 1796112000,
       "canali": [
         "BBC"
@@ -678,9 +606,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2FJdW03UzFmTXQyTy1XSkw0TmowRUlBU05sS1NyNVYyWjFvMGdhT3h2aHhfT1ZrNURHaHBlX01ianhzWWp2NHdjQ19lbDNqZUx1ZjJMaUEyMFFFQkgybmtJemFHZ2ZIcHBLZHloUUlCY0RHcm1PRkQwOXZZSmh1TEo5V2ZCYzVhWVFKcEhsVGpHWXRNSy0w?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
-      "italia": true,
       "data_str": "30/11/2026",
-      "ora_str": "09:00",
       "ts": 1796025600,
       "canali": [
         "Mediaset"
@@ -694,9 +620,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnViYUZTaXlMa09JSXJYWVdpN3FMSmdsUjg0TEZuUmlvV2hZZHF1ZHVhaWV0c0VPLXV4NXlVOWJ6b2FKTUt5d01faU9RYkxmRzdQT2U1WXNSSmQwUWJnZXFERS1NTlBycEhUSFk4bmxMVUFqUnNjeFJzdlFxMERWM2cxRm1rODloOXFDa1lQOEVhZnRPN3V1VkExVFdfeWljYkVtajM3UEdCbW1GaV9Od29odWJDSWg2UWN2Tk5aWjI2aWs?oc=5",
       "fonte": "Calcio Casteddu",
       "categoria": "IT",
-      "italia": true,
       "data_str": "25/11/2026",
-      "ora_str": "09:00",
       "ts": 1795593600,
       "canali": [],
       "lingua": "IT"
