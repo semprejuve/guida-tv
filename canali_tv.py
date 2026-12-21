@@ -231,7 +231,6 @@ PAESI_TV = {
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "epg_fallback_url": "https://www.open-epg.com/files/unitedstates.xml.gz",
         "canali": {
-            # FAST / Free USA
             "Yahoo Sports Network": _ch("https://www.yahoosports.tv/", ["yahoo! sports network", "yahoo sports network", "yahoo sports"], ["yahoo!.sports.network.us2", "yahoo.sports.network.us2", "yahoo!.sports.network.plex"], True),
             "FanDuel TV Extra": _ch("https://www.fanduel.com/watch", ["fanduel tv extra", "fanduel tv", "fanduel extra"], ["fanduel.tv.extra.us2", "fanduel.tv.extra.plex", "fanduel-tv-extra"], True),
             "CBS Sports Golazo": _ch("https://www.cbssports.com/watch/cbs-sports-golazo-network/", ["cbs sports golazo network", "cbs sports golazo", "golazo network"], ["cbs.sports.golazo.network.us2", "cbs.sports.golazo.network.plex"], True),
@@ -246,13 +245,11 @@ PAESI_TV = {
             "Stadium": _ch("https://watchstadium.com/", ["stadium", "watch stadium", "stadium sports"], ["stadium.us2", "stadium.plex"], True),
             "TrillerTV": _ch("https://www.trillertv.com/", ["trillertv", "triller tv", "triller tv free", "fite"], ["trillertv.us2", "triller.tv.us2"], True),
             "ViX": _ch("https://vix.com/", ["vix", "vix gratis", "vix free", "vix deportes"], ["vix.us2", "vix.mx"], True),
-            # OTA Nazionali USA (FREE - niente locali/regionali)
             "The CW": _ch("https://www.cwtv.com/", ["the cw", "cw", "cw network"], ["cw.us2", "the.cw.us2"]),
             "FOX": _ch("https://www.foxsports.com/", ["fox", "fox hd", "fox network", "fox east"], ["fox.us2", "fox.east.us2", "fox.us"]),
             "CBS": _ch("https://www.cbssports.com/", ["cbs", "cbs hd", "cbs network", "cbs east"], ["cbs.us2", "cbs.east.us2", "cbs.us"]),
             "NBC": _ch("https://www.nbcsports.com/", ["nbc", "nbc hd", "nbc network", "nbc east"], ["nbc.us2", "nbc.east.us2", "nbc.us"]),
             "ABC": _ch("https://abc.com/", ["abc", "abc hd", "abc network", "abc east"], ["abc.us2", "abc.east.us2", "abc.us"]),
-            # Cable & Streaming Nazionali USA (PAY - zero RSN regionali)
             "USA Network": _ch("https://www.usanetwork.com/", ["usa network", "usa network hd", "usa network east", "usa"], ["usa.network.us2", "usa.east.us2", "usa.us2", "usa.us"], True, "pay"),
             "CBS Sports Network": _ch("https://www.cbssports.com/cbssn/", ["cbs sports network", "cbs sports network hd", "cbssn", "cbs sports net"], ["cbs.sports.network.us2", "cbssn.us2", "cbs.sports.net.us2"], True, "pay"),
             "TNT": _ch("https://www.tntdrama.com/", ["tnt", "tnt hd", "tnt east"], ["tnt.us2", "tnt.east.us2", "tnt.us"], True, "pay"),
@@ -394,7 +391,8 @@ PAESI_TV = {
             "Canal 7 GT": _ch("https://www.chapintv.com/", ["canal 7 de guatemala"], ["canal.7.de.guatemala.sv"], override="Guatemala"),
         },
     },
-    "Svizzera": {
+
+"Svizzera": {
         "allow_auto": False,
         "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "epg_fallback_url": "https://www.open-epg.com/files/switzerland.xml.gz",
@@ -672,7 +670,7 @@ PAESI_TV = {
     },
     "Azerbaigian": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/azerbaijan.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso; coperto via sporekrani.com in fonti_italia_eu.py
         "canali": {
             "CBC Sport AZ": _ch("https://cbcsport.az/live/", ["cbc sport", "cbc sport hd", "cbc sport az"], ["cbc.sport.az"], True),
             "İctimai TV": _ch("https://itv.az/canli-yayim", ["ictimai tv", "i̇ctimai tv", "itv az", "ictimai"], ["ictimai.az", "itv.az"]),
@@ -842,7 +840,7 @@ PAESI_TV = {
             "TRT Spor": _ch("https://www.trtspor.com.tr/canli-yayin-izle/trt-spor", ["trt spor", "trt spor hd"], ["trt.spor.hd.tr", "trt.spor.tr", "trtspor.tr"], True),
             "TRT Spor Yıldız": _ch("https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz", ["trt spor yıldız", "trt spor yildiz", "trt spor 2", "trt 3 spor", "trt 3 - spor", "trt3 spor"], ["trt.3.-..spor.tr", "trt.spor.yildiz.tr", "trt.3.spor.tr", "trtsporyildiz.tr"], True),
             "tabii": _ch("https://www.tabii.com/", ["tabii", "trt tabii", "tabii tv"], ["tabii.tr", "tabii.1.tr"], True),
-            "HT Spor": _ch("https://www.htspor.com/yayin-akisi", ["ht spor", "ht spor hd"], ["ht.spor.tr"], True),
+            "HT Spor": _ch("https://www.htspor.com/", ["ht spor", "ht spor hd"], ["ht.spor.tr"], True),
             "A Spor": _ch("https://www.aspor.com.tr/webtv/canli-yayin", ["a spor", "aspor", "a spor hd"], ["a.spor.tr", "a.spor.hd.tr"], True),
             "TV8,5": _ch("https://www.tv8bucuk.com/", ["tv8,5", "tv8.5", "tv 8,5", "tv8,5 hd"], ["tv8.5.tr"]),
             "ATV": _ch("https://www.atv.com.tr/canli-yayin", ["atv", "atv hd"], ["atv.tr", "atv.hd.tr"]),
@@ -868,7 +866,7 @@ PAESI_TV = {
         "canali": {
             "Jednotka": _ch("https://www.stvr.sk/televizia/live-1", ["jednotka", "jednotka hd", "stvr jednotka"], ["jednotka.hd.sk", "jednotka.sk"]),
             "Dvojka": _ch("https://www.stvr.sk/televizia/live-2", ["dvojka", "dvojka hd", "stvr dvojka"], ["dvojka.hd.sk", "dvojka.sk"]),
-            "STVR :Šport": _ch("https://www.stvr.sk/televizia/sport", ["stvr :šport", "rtvs šport", ":šport", "sport stvr", "rtvs sport"], ["sport.sk", "rtvs.sport.sk", "stvr.sport.sk"], True),
+            "STVR :Šport": _ch("https://www.stvr.sk/televizia/sport", ["stvr :šport", "rtvs šport", "rtvs sport", "stvr sport", ":šport"], ["sport.sk", "rtvs.sport.sk", "stvr.sport.sk"], True),
             "Markíza": _ch("https://voyo.markiza.sk/", ["markíza", "tv markíza", "markiza", "markíza hd"], ["markíza.hd.sk", "markiza.sk"]),
             "Dajto": _ch("https://voyo.markiza.sk/", ["dajto", "tv dajto", "dajto hd"], ["dajto.hd.sk", "dajto.sk"]),
             "TV JOJ": _ch("https://videoportal.joj.sk/", ["joj", "tv joj", "joj hd"], ["joj.hd.sk", "joj.sk"]),
@@ -1084,7 +1082,7 @@ PAESI_TV = {
     },
     "Algeria": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/algeria.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "TV6 DZ": _ch("https://www.entv.dz/", ["tv6", "tv6 dz", "entv 6", "algeria tv6"], sport_only=True),
             "ENTV": _ch("https://www.entv.dz/", ["entv", "programme national", "algerie 1"]),
@@ -1092,7 +1090,7 @@ PAESI_TV = {
     },
     "Tunisia": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/tunisia.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "Watania 1": _ch("https://www.watania1.tn/", ["watania 1", "al watania 1", "wataniya 1"]),
             "Watania 2": _ch("https://www.watania2.tn/", ["watania 2", "al watania 2", "wataniya 2"]),
@@ -1108,7 +1106,7 @@ PAESI_TV = {
     },
     "Togo": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/togo.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "TVT TG": _ch("https://www.tvt.tg/", ["tvt", "tvt togo", "television togolaise"]),
         },
@@ -1118,6 +1116,7 @@ PAESI_TV = {
         "epg_url": "https://www.open-epg.com/files/ghana.xml.gz",
         "epg_fallback_url": "https://www.open-epg.com/files/ghana.xml.gz",
         "canali": {
+            "SportyTV": _ch("https://www.sportytv.com/", ["sportytv", "sporty tv", "sportytv gh", "sportytv africa"], sport_only=True),
             "GTV Sports+": _ch("https://www.gbcghanaonline.com/", ["gtv sports+", "gtv sports +", "gtv sports plus", "gtv sport+"], ["gtv.sports+.gh", "gtv.sports.plus.gh"], True),
             "GTV GH": _ch("https://www.gbcghanaonline.com/", ["gtv", "gtv ghana", "gbc gtv"], ["gtv.gh"]),
             "TV3 Ghana": _ch("https://3news.com/", ["tv3", "tv3 ghana"], ["tv3.gh"]),
@@ -1171,14 +1170,14 @@ PAESI_TV = {
     },
     "Kuwait": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/kuwait.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "Kuwait Sport TV": _ch("https://media.gov.kw/", ["kuwait sport", "ktv sport", "kuwait sports", "ktv sports"], sport_only=True),
         },
     },
     "Bahrein": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/bahrain.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "Bahrain Sports 1": _ch("https://www.bahrain.bh/", ["bahrain sports 1", "bahrain sport 1", "bahrain sports"], sport_only=True),
             "Bahrain Sports 2": _ch("https://www.bahrain.bh/", ["bahrain sports 2", "bahrain sport 2"], sport_only=True),
@@ -1186,21 +1185,21 @@ PAESI_TV = {
     },
     "Oman": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/oman.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "Oman Sports": _ch("https://ayn.om/", ["oman sports", "oman sport", "oman sports hd"], sport_only=True),
         },
     },
     "Giordania": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/jordan.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "Jordan Sports": _ch("https://jrtv.gov.jo/", ["jordan sports", "jordan sport"], sport_only=True),
         },
     },
     "Iran": {
         "allow_auto": False,
-        "epg_url": "https://www.open-epg.com/files/iran.xml.gz",
+        "epg_url": "",  # open-epg 404 rimosso
         "canali": {
             "IRIB Varzesh": _ch("https://varzeshtv.ir/", ["irib varzesh", "varzesh tv", "varzesh"], sport_only=True),
         },
@@ -1376,7 +1375,7 @@ PAY_NETWORK_RE = (
     r"arena\s*(?:sport|premium|tenis|adrenalin)|supersport\w*|tring\s*sport|art\s*sport|art\s*motion|artmotion|magentasport|magenta\s*sport|"
     r"como\s*tv|comotv|lba\s*tv|lbatv|fei\s*\.?\s*tv|clipmyhorse|netflix|apple\s*tv|hbo\s*max|prime\s*video|unite8\w*|jio\s*hotstar|sony\s*liv|fancode|tabii\s*spor|"
     r"movistar|sport\s*tv|eleven\s*sports?|polsat\s*sport|ring\s*bg|ring\.bg|tv\s*2\s*(?:dk|sport)|"
-    r"usa\s*network|cbs\s*sports?\s*(?:network|net)|peacock|\btnt\b|\btrutv\b|univision|universo|unim[áa]s|telemundo(?!\s+deportes\s+ahora)|"
+    r"usa\s*network|cbs\s*sports?\s*(?:network|net)|cbssn|peacock|\btnt\b|\btrutv\b|univision|universo|unim[áa]s|telemundo(?!\s+deportes\s+ahora)|"
     r"fox\s*(?:sports?\d*|cricket|soccer|deportes|league|footy)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|tennis\s*channel(?!\s*2)|golf\s*channel|"
     r"nesn|yes\s*network|masn|marquee|bally|fanduel\s*sports|monumental\s*sports|spectrum|optus|stan\s*sport|kayo|foxtel|o2\s*tv|oneplay|magenta|dyn\b|s\s*sport|"
     r"ziggo(?!\s*sport\s*free)|viaplay|v\s*sport|tyc\s*sports|directv|dsports|win\s*sports|afizzionados|tudn|futv|td\+|td\s*m[áa]s|deportes\s*tvc|"
@@ -1550,7 +1549,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         (r"\bxsports\b", "https://www.xsports.com.br/"),
         (r"\blivemode\b", "https://www.youtube.com/@LiveModeTV_PT"),
         (r"\bafrosport\b", "https://afrosport.tv/"),
-        (r"\bsportytv\b", "https://tvguide.etv.co.za/guide/SportyTV%20SA"),
+        (r"\bsportytv\b", "https://www.sportytv.com/"),
         (r"\bsabc\b", "https://www.sabcsport.com/"),
         (r"\bon\s*(?:time\s*)?sports?\b", "https://www.youtube.com/@OnTimeSports"),
         (r"\btcs\s*go\b|\bcanal\s*[246]\s*sv\b", "https://www.tcsgo.com/"),
@@ -1566,7 +1565,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         (r"\bwe\s*sport\b", "https://wesport.md/"),
         (r"\bmoldova\b", "https://moldova1.md/"),
         (r"\bkan\s*11\b", "https://www.kan.org.il/live/"),
-        (r"\bht\s*spor\b", "https://www.htspor.com/yayin-akisi"),
+        (r"\bht\s*spor\b", "https://www.htspor.com/"),
         (r"\ba\s*spor\b", "https://www.aspor.com.tr/webtv/canli-yayin"),
         (r"\btrt\s*1\b", "https://www.trtizle.com/canli/tv/trt-1"),
         (r"\btv8,5\b", "https://www.tv8bucuk.com/"),
