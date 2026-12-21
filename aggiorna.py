@@ -86,10 +86,11 @@ STREAMING_MULTI_CHANS = {
 }
 NON_SPORT_EPG_CHANNELS = {"20 mediaset", "e.tv", "rete 4", "iris", "cine34", "la5"}
 HARD_REPLAY_RE = re.compile(
-    r"\b(?:zv\.?|zeitversetzt|hl\.?\s+|highlights?|features?|helden|world\s+record|"
+    r"\b(?:zv\.?|zeitversetzt|hl\.?\s+|highlights?|highlighty|features?|helden|world\s+record|"
     r"look\s+ahead|wraparound|big\s+bang\s+theory|teorema\s+del\s+football|"
     r"action\s+adventure|movies?\b|films?\b|replay|re-?run|reruns?|re-?live|"
-    r"replic[ah]e?|differita|encores?|on\s*demand|gegner)\b",
+    r"replic[ah]e?|differita|encores?|on\s*demand|gegner|zo\s+z[áa]znamu|z[áa]znam\w*|repr[íi]za|"
+    r"rediffusion|en\s+diff[ée]r[ée]|wiederholung|powt[óo]rka)\b",
     re.I,
 )
 ASIAN_WINTER_VENUES_RE = re.compile(
@@ -106,30 +107,11 @@ PRESHOW_RE = re.compile(
     r"buildup|build-up|warm-?up|grid\s+walk|paddock)\b",
     re.I,
 )
+# Rimossi gli URL open-epg.com inesistenti (404 / morti)
 OPEN_EPG_FALLBACKS = {
-    "Italia": "https://www.open-epg.com/files/italy.xml.gz",
-    "Germania": "https://www.open-epg.com/files/germany.xml.gz",
-    "Francia": "https://www.open-epg.com/files/france.xml.gz",
-    "Inghilterra": "https://www.open-epg.com/files/unitedkingdom.xml.gz",
-    "Spagna": "https://www.open-epg.com/files/spain.xml.gz",
-    "Polonia": "https://www.open-epg.com/files/poland.xml.gz",
-    "Portogallo": "https://www.open-epg.com/files/portugal.xml.gz",
-    "Grecia": "https://www.open-epg.com/files/greece.xml.gz",
     "Turchia": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
-    "Rep. Ceca": "https://www.open-epg.com/files/czechia.xml.gz",
-    "Ungheria": "https://www.open-epg.com/files/hungary.xml.gz",
-    "Albania": "https://www.open-epg.com/files/albania.xml.gz",
-    "Svezia": "https://www.open-epg.com/files/sweden.xml.gz",
-    "Norvegia": "https://www.open-epg.com/files/norway.xml.gz",
-    "Danimarca": "https://www.open-epg.com/files/denmark.xml.gz",
-    "Finlandia": "https://www.open-epg.com/files/finland.xml.gz",
-    "Bulgaria": "https://www.open-epg.com/files/bulgaria.xml.gz",
-    "Canada": "https://www.open-epg.com/files/canada.xml.gz",
-    "USA": "https://www.open-epg.com/files/unitedstates.xml.gz",
-    "Romania": "https://www.open-epg.com/files/romania.xml.gz",
 }
 _EPG_LOCAL = threading.local()
-# Ridotto da 8 a 3: evita tarpit/rate-limit su epgshare01.online (risolve timeout Tier 1A!)
 _EPGSHARE_SEM = threading.Semaphore(3)
 
 
@@ -368,9 +350,70 @@ def _parse_euroleague_dt(dt_s, home_team=""):
 
 
 def _scarica_acb_calendar(start_ref):
-    """Parser robusto ACB (Liga Endesa) che alimenta anche tutte le dirette gratis su DAZN Free (PT)."""
+    """Parser ACB (Liga Endesa) con supporto Next.js (__NEXT_DATA__) + fallback HTML/testuale per DAZN Free (PT)."""
     out, seen_acb = [], set()
     mesi_es = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+
+    def _add_acb(dt_a, h_a, a_a, rnd=""):
+        if not dt_a or not (start_ref <= dt_a <= MAX_DT):
+            return
+        h_a, a_a = (h_a or "").strip(), (a_a or "").strip()
+        k1, k2 = norm_team_py(h_a), norm_team_py(a_a)
+        if len(k1) < 3 or len(k2) < 3 or k1 == k2:
+            return
+        pair = tuple(sorted((k1, k2)))
+        uk = (dt_a.strftime("%Y-%m-%d %H:%M"), pair)
+        if uk not in seen_acb:
+            seen_acb.add(uk)
+            out.append({
+                "dt": dt_a, "sport": "Basket", "comp": "Liga Endesa",
+                "t1": traduci_squadra_it(h_a), "t2": traduci_squadra_it(a_a),
+                "keys_list": [pair], "team_keys": {k1, k2}, "nets": set(), "round": rnd,
+            })
+
+    def _extract_team_name(obj):
+        if isinstance(obj, str):
+            return obj.strip()
+        if isinstance(obj, dict):
+            return str(obj.get("name") or obj.get("nombre") or obj.get("fullName") or obj.get("shortName") or obj.get("clubName") or "").strip()
+        return ""
+
+    def _walk_next_acb(obj):
+        if isinstance(obj, dict):
+            dt_raw = obj.get("date") or obj.get("matchDate") or obj.get("startDate") or obj.get("fecha") or obj.get("utcDate") or ""
+            h_obj = obj.get("home") or obj.get("homeTeam") or obj.get("local") or obj.get("equipoLocal") or obj.get("teamA")
+            a_obj = obj.get("away") or obj.get("awayTeam") or obj.get("visitor") or obj.get("equipoVisitante") or obj.get("teamB")
+            if dt_raw and h_obj and a_obj:
+                h_n, a_n = _extract_team_name(h_obj), _extract_team_name(a_obj)
+                dt_a = None
+                s_dt = str(dt_raw).strip()
+                if "T" in s_dt:
+                    try:
+                        dt_a = datetime.fromisoformat(s_dt.replace("Z", "+00:00"))
+                        if dt_a.tzinfo is None:
+                            dt_a = dt_a.replace(tzinfo=ROME_TZ)
+                        else:
+                            dt_a = dt_a.astimezone(ROME_TZ)
+                    except Exception:
+                        dt_a = None
+                else:
+                    m_d = re.search(r"(\d{1,2})/(\d{1,2})/(202\d)", s_dt)
+                    m_h = re.search(r"(\d{1,2}):(\d{2})", f"{s_dt} {obj.get('time') or obj.get('hora') or ''}")
+                    if m_d and m_h:
+                        try:
+                            dt_a = datetime(int(m_d.group(3)), int(m_d.group(2)), int(m_d.group(1)), int(m_h.group(1)), int(m_h.group(2)), tzinfo=ROME_TZ)
+                        except Exception:
+                            dt_a = None
+                if dt_a and h_n and a_n:
+                    r_val = obj.get("round") or obj.get("matchday") or obj.get("jornada") or ""
+                    rnd = f"{int(r_val)}ª Giornata" if str(r_val).isdigit() else (str(r_val).strip() if r_val and len(str(r_val)) < 25 else "")
+                    _add_acb(dt_a, h_n, a_n, rnd)
+            for v in obj.values():
+                _walk_next_acb(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                _walk_next_acb(v)
+
     for url in ("https://www.acb.com/calendario",):
         try:
             r_acb = http_get(url, timeout=14, impersonate=True)
@@ -378,34 +421,32 @@ def _scarica_acb_calendar(start_ref):
                 print(f"⚠️ [ACB] HTTP {r_acb.status_code} ({url})")
                 continue
             sp = BeautifulSoup(r_acb.text, "html.parser")
-            # 1. Prova prima blocchi strutturati HTML (article / tr / div partita)
-            for blk in sp.find_all(["article", "tr", "div"]):
-                txt = re.sub(r"\s+", " ", blk.get_text(" | ", strip=True)).strip()
-                if not (18 <= len(txt) <= 220) or txt.count("|") > 12:
-                    continue
-                md_a = re.search(r"\b(\d{1,2})/(\d{1,2})/(202\d)\b", txt)
-                mt_a = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
-                if not md_a or not mt_a:
-                    continue
+            # 1. Parser primario Next.js (__NEXT_DATA__)
+            nd = sp.find("script", id="__NEXT_DATA__")
+            if nd and nd.string:
                 try:
-                    dt_a = datetime(int(md_a.group(3)), int(md_a.group(2)), int(md_a.group(1)), int(mt_a.group(1)), int(mt_a.group(2)), tzinfo=ROME_TZ)
-                except Exception:
-                    continue
-                if not (start_ref <= dt_a <= MAX_DT):
-                    continue
-                parts = [p.strip() for p in txt.split("|") if p.strip() and not re.search(r"^\d+$|\d{1,2}/\d{1,2}/202\d|\d{1,2}:\d{2}|jornada|final|dazn|movistar|ver", p.lower())]
-                if len(parts) >= 2:
-                    h_a, a_a = parts[0], parts[1]
-                    k1, k2 = norm_team_py(h_a), norm_team_py(a_a)
-                    if len(k1) >= 3 and len(k2) >= 3 and k1 != k2:
-                        pair = tuple(sorted((k1, k2)))
-                        uk = (dt_a.strftime("%Y-%m-%d %H:%M"), pair)
-                        if uk not in seen_acb:
-                            seen_acb.add(uk)
-                            m_j = re.search(r"jornada\s+(\d{1,2})", txt.lower())
-                            rnd = f"{int(m_j.group(1))}ª Giornata" if m_j else ""
-                            out.append({"dt": dt_a, "sport": "Basket", "comp": "Liga Endesa", "t1": traduci_squadra_it(h_a), "t2": traduci_squadra_it(a_a), "keys_list": [pair], "team_keys": {k1, k2}, "nets": set(), "round": rnd})
-            # 2. Fallback testuale riga per riga
+                    _walk_next_acb(json.loads(nd.string))
+                except Exception as e_nd:
+                    print(f"⚠️ [ACB/__NEXT_DATA__] {type(e_nd).__name__}: {e_nd}")
+            # 2. Fallback blocchi strutturati HTML (article / tr / div partita)
+            if not out:
+                for blk in sp.find_all(["article", "tr", "div"]):
+                    txt = re.sub(r"\s+", " ", blk.get_text(" | ", strip=True)).strip()
+                    if not (18 <= len(txt) <= 220) or txt.count("|") > 12:
+                        continue
+                    md_a = re.search(r"\b(\d{1,2})/(\d{1,2})/(202\d)\b", txt)
+                    mt_a = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
+                    if not md_a or not mt_a:
+                        continue
+                    try:
+                        dt_a = datetime(int(md_a.group(3)), int(md_a.group(2)), int(md_a.group(1)), int(mt_a.group(1)), int(mt_a.group(2)), tzinfo=ROME_TZ)
+                    except Exception:
+                        continue
+                    parts = [p.strip() for p in txt.split("|") if p.strip() and not re.search(r"^\d+$|\d{1,2}/\d{1,2}/202\d|\d{1,2}:\d{2}|jornada|final|dazn|movistar|ver", p.lower())]
+                    if len(parts) >= 2:
+                        m_j = re.search(r"jornada\s+(\d{1,2})", txt.lower())
+                        _add_acb(dt_a, parts[0], parts[1], f"{int(m_j.group(1))}ª Giornata" if m_j else "")
+            # 3. Fallback testuale riga per riga
             if not out:
                 lines_acb = [re.sub(r"\s+", " ", x).strip() for x in sp.get_text("\n").splitlines() if x.strip()]
                 cur_d, cur_rnd = NOW.date(), ""
@@ -426,14 +467,7 @@ def _scarica_acb_calendar(start_ref):
                     if mt_a and 1 <= i and i + 1 < len(lines_acb):
                         h_a, a_a = lines_acb[i - 1], lines_acb[i + 1]
                         if 2 <= len(h_a) <= 35 and 2 <= len(a_a) <= 35 and not re.search(r"^\d+$|\d{1,2}:\d{2}|jornada|final|movistar|dazn", f"{h_a} {a_a}".lower()):
-                            dt_a = datetime(cur_d.year, cur_d.month, cur_d.day, int(mt_a.group(1)), int(mt_a.group(2)), tzinfo=ROME_TZ)
-                            if start_ref <= dt_a <= MAX_DT:
-                                k1, k2 = norm_team_py(h_a), norm_team_py(a_a)
-                                pair = tuple(sorted((k1, k2)))
-                                uk = (dt_a.strftime("%Y-%m-%d %H:%M"), pair)
-                                if len(k1) >= 3 and len(k2) >= 3 and k1 != k2 and uk not in seen_acb:
-                                    seen_acb.add(uk)
-                                    out.append({"dt": dt_a, "sport": "Basket", "comp": "Liga Endesa", "t1": traduci_squadra_it(h_a), "t2": traduci_squadra_it(a_a), "keys_list": [pair], "team_keys": {k1, k2}, "nets": set(), "round": cur_rnd})
+                            _add_acb(datetime(cur_d.year, cur_d.month, cur_d.day, int(mt_a.group(1)), int(mt_a.group(2)), tzinfo=ROME_TZ), h_a, a_a, cur_rnd)
         except Exception as e:
             print(f"⚠️ [ACB] {type(e).__name__}: {e}")
     print(f"✅ ACB Liga Endesa (DAZN PT Free): {len(out)} partite")
@@ -649,7 +683,7 @@ def scarica_calendari_reali():
                 is_women_excl = bool(re.search(CALCIO_FEMMINILE_REGEX, low_lg)) and not is_women_top
                 is_excl = (
                     (not is_ita_b and re.search(SECONDA_DIVISIONE_REGEX, low_lg) and not re.search(r"\b(?:u-?17|under\s*17|u-?20|under\s*20)\b", low_lg))
-                    or (ccode in ("CZE", "HUN", "HRV", "POL", "DEN", "CYP", "SVK", "ROU", "COL", "MNE", "SUI", "BIH", "NIR", "WAL", "ALB", "KOS", "SRB", "AUT", "RUS", "GTM", "HND", "SLV", "CRI") and not re.search(EURO_CUPS_REGEX, low_lg) and not re.search(r"\b(?:libertadores|sudamericana|copa\s+am[ée]rica|intercontinental|challenger\s+cup)\b", low_lg))
+                    or (ccode in ("CZE", "HUN", "HRV", "POL", "DEN", "CYP", "SVK", "ROU", "COL", "MNE", "SUI", "BIH", "NIR", "WAL", "ALB", "KOS", "SRB", "AUT", "RUS", "GTM", "HND", "SLV", "CRI", "AZE", "IND") and not re.search(EURO_CUPS_REGEX, low_lg) and not re.search(r"\b(?:libertadores|sudamericana|copa\s+am[ée]rica|intercontinental|challenger\s+cup)\b", low_lg))
                     or (ccode == "AUS" and "a-league" in low_lg)
                     or (ccode == "BRA" and bool(re.search(r"\b(?:serie|série)\s*[bc]\b", low_lg)))
                     or (ccode == "ENG" and re.search(r"\b(?:championship|league\s+one|league\s+two|national\s+league|wsl)\b", low_lg))
@@ -774,6 +808,7 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
         "DAZN 1 ES", "DAZN 2 ES", "DAZN 3 ES", "DAZN 4 ES", "DAZN F1 ES",
         "DAZN 1 DE", "DAZN 2 DE", "DAZN 1 IT", "DAZN 2 IT",
         "FightKlub PL", "Polsat Sport Fight", "Sky Sports Action", "Sky Sports Arena",
+        "Dubai Sports 2", "Dajto",
     }
 
     def _fetch_epg_bytes(epg_url, stop_event, max_age_sec=14400):
@@ -918,12 +953,17 @@ def scarica_epg_paesi(tv8_differite=None, tv8_dirette=None, it_events=None, it_d
                                         (is_auto and not has_live)
                                         or (paese_eff == "Portogallo" and nc.startswith("DAZN ") and not has_live)
                                         or (nc == "TVP Sport" and (re.search(REPLAY_REGEX, low_txt) or not has_live))
-                                        or (nc in ("SuperTennis", "SuperTennis+", "Sky Sport F1", "Sky Sports F1", "Sky Sports Darts", "Sky Sport MotoGP", "Sky Sport Golf", "Sky Sport Tennis", "Sky Sport Tennis DE", "FightKlub PL", "Polsat Sport Fight") and not has_live)
+                                        or (nc in STRICT_TITLE_LIVE_CHANS and not has_live)
                                     )
                                     if not skip:
                                         sport = classifica_sport(title_sub, full_text, sport_only, paese=paese_eff, cats_text=cats, canale=nc)
                                         if sport and title and not (is_auto and sport == "Match Sconosciuto"):
                                             if sport == "Boxe" and (not has_live or re.search(REPLAY_REGEX, low_txt) or BOXE_EXCL_RE.search(low_txt)):
+                                                elem.clear()
+                                                if root is not None:
+                                                    root.clear()
+                                                continue
+                                            if sport == "Judo & Lotta" and not has_live:
                                                 elem.clear()
                                                 if root is not None:
                                                     root.clear()
@@ -1047,6 +1087,10 @@ _STALE_WINTER_VENUES_RE = re.compile(
     r"\b(?:sölden|solden|kvitfjell|königssee|konigssee|montafon|kontiolahti|dobbiaco|toblach|"
     r"val\s+di\s+fiemme|titisee[-\s]*neustadt|innsbruck|igls|levi|gurgl|beaver\s+creek|killington|"
     r"oberhof|ruhpolding|anterselva|antholz|pokljuka|kitzbühel|kitzbuhel|adelboden|wengen|schladming)\b",
+    re.I,
+)
+_REMOVED_LEAGUES_AGG_RE = re.compile(
+    r"\b(?:azerbaijan|azerbaigian|misli\s+premyer|indian\s+super\s+league|\bi-?league\b|\bisl\b.*india)\b",
     re.I,
 )
 
@@ -1275,6 +1319,19 @@ def _pick_anchor_time(cands, is_epg_only=False):
     return min(in_bucket) if in_bucket else chosen_b
 
 
+def _arena_channel_priority(ch_name):
+    low = (ch_name or "").lower()
+    m_num = re.search(r"(\d+)", low)
+    num = int(m_num.group(1)) if m_num else 99
+    if "arena premium" in low:
+        return (0, num)
+    if "arena sport" in low:
+        return (1, num)
+    if "arena tenis" in low or "arena adrenalin" in low:
+        return (2, num)
+    return (3, num)
+
+
 def _risolvi_multiplex_e_conflitti(eventi):
     MULTI_OK_SPORTS = {"Calcio", "NBA", "Basket", "College Basket (NCAA)", "Football Americano", "College Football", "Pallavolo", "Pallanuoto", "Pallamano", "Rugby", "Hockey su ghiaccio", "Baseball", "Tennis", "Futsal", "Curling"}
     by_slot_ch = {}
@@ -1304,6 +1361,32 @@ def _risolvi_multiplex_e_conflitti(eventi):
             for p, ev in items:
                 if ev.get("tipo") == "pay" and any(id(alt) not in drop_ids and alt.get("canale") != ch for alt in pair_channels.get((d_str, bucket, paese, sp, p), [])):
                     drop_ids.add(id(ev))
+
+    # Dedup Arena Sport sullo stesso match nello stesso Paese (preferisce Arena Premium > Arena Sport, numero più basso)
+    arena_seen = {}
+    for ev in eventi:
+        if id(ev) in drop_ids:
+            continue
+        ch_l = (ev.get("canale") or "").lower()
+        if "arena" not in ch_l or ev.get("paese") not in ("Serbia", "Croazia", "Bosnia"):
+            continue
+        pair = extract_team_pair_py(ev.get("evento", ""))
+        ntk = None if pair else _non_team_anchor_key(ev)
+        sig = pair or ntk or norm_team_py(ev.get("evento", ""))
+        if not sig:
+            continue
+        ak = (ev.get("data"), ev.get("paese"), ev.get("sport"), sig)
+        mins = int(ev["ora"][:2]) * 60 + int(ev["ora"][3:])
+        prev = arena_seen.get(ak)
+        if prev and abs(mins - prev[0]) <= 60:
+            prev_ev = prev[1]
+            if _arena_channel_priority(ev.get("canale")) < _arena_channel_priority(prev_ev.get("canale")):
+                drop_ids.add(id(prev_ev))
+                arena_seen[ak] = (mins, ev)
+            else:
+                drop_ids.add(id(ev))
+        else:
+            arena_seen[ak] = (mins, ev)
 
     darts_seen = {}
     for ev in eventi:
@@ -1581,6 +1664,15 @@ def filtra_repliche_e_arricchisci(tutti, real_fixtures, manuali, it_events=None,
         txt_check = f"{comp} {titolo} {raw_txt}"
         if HARD_REPLAY_RE.search(f"{comp} {titolo}") or HARD_REPLAY_RE.search(raw_txt):
             drop_reasons["replica_o_spazzatura_hard"] += 1
+            continue
+        if _REMOVED_LEAGUES_AGG_RE.search(txt_check):
+            drop_reasons["lega_rimossa_az_in"] += 1
+            continue
+        if dt.month in (11, 12, 1, 2) and re.search(r"\bindy\s*car\b", txt_check, re.I):
+            drop_reasons["indycar_fuori_stagione"] += 1
+            continue
+        if (sport == "Judo & Lotta" or canale in ("Dubai Sports 2", "Dajto")) and ev.get("_epg") and not ev.get("_live"):
+            drop_reasons["replica_senza_live"] += 1
             continue
         m_dt_exp = _EXPLICIT_DATE_RE.search(titolo)
         if m_dt_exp:
@@ -1970,7 +2062,7 @@ def _sanitize_saved_event(ev, hidden_rules=None):
     if not ev["evento"] or len(ev["evento"]) < 4:
         return None
     full_t = f"{ev.get('sport', '')} {ev.get('competizione', '')} {ev.get('evento', '')}"
-    if HARD_REPLAY_RE.search(full_t) or BANNED_EVENT_RE.search(full_t) or re.search(MASL_EXCL_REGEX, full_t, re.I) or re.search(r"\b(?:chevalier|princesse|migali)\b", full_t, re.I) or ha_anno_passato(full_t.lower()) or re.search(REPLAY_REGEX, full_t, re.I):
+    if HARD_REPLAY_RE.search(full_t) or _REMOVED_LEAGUES_AGG_RE.search(full_t) or BANNED_EVENT_RE.search(full_t) or re.search(MASL_EXCL_REGEX, full_t, re.I) or re.search(r"\b(?:chevalier|princesse|migali)\b", full_t, re.I) or ha_anno_passato(full_t.lower()) or re.search(REPLAY_REGEX, full_t, re.I):
         return None
     if ev.get("sport") == "Boxe" and BOXE_EXCL_RE.search(full_t):
         return None
@@ -2040,7 +2132,7 @@ def genera_mondiale_volley_e_wbd_3gg(real_fixtures):
                 ("Bulgaria", "MAX Sport 1", "https://www.a1.bg/max-sport", "pay"),
             ]
             if "femminil" in comp.lower():
-                extras.append(("Turchia", "HT Spor", "https://www.htspor.com/yayin-akisi", "free"))
+                extras.append(("Turchia", "HT Spor", "https://www.htspor.com/", "free"))
                 extras.append(("Perù", "Latina PE", "https://www.latina.pe/tvenvivo", "free"))
             for p_e, ch_e, lk_e, tp_e in extras:
                 k = (dt_fx.strftime("%Y-%m-%d"), dt_fx.strftime("%H:%M"), ch_e, ev_tit.lower())
@@ -2108,7 +2200,7 @@ def main():
                 "salute_fonti": {
                     "calendari_base": len(real_fixtures), **LAST_IT_STATS,
                     "epg": len(epg_filtrati), "fotmob_livesoccer": len(fm_evs),
-                    "youtube": len(yt_evs), "icc_tv": len(icc_tv := icc_evs),
+                    "youtube": len(yt_evs), "icc_tv": len(icc_evs),
                     "sport_invernali_finali": winter_cnt, "scarti_top": LAST_DROP_TOP,
                     "durata_sec": round(time.monotonic() - t0, 1),
                 },
