@@ -2269,30 +2269,6 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "00:15",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Brasília - SESI Bauru",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
-    "tipo": "free",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "00:15",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Brasília - SESI Bauru",
-    "paese": "Brasile YouTube",
-    "canale": "Xsports (YouTube)",
-    "link": "https://www.youtube.com/@xsports.brasil",
-    "tipo": "free",
-    "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-22",
     "ora": "00:30",
     "sport": "Basket",
     "competizione": "NBA",
@@ -3454,6 +3430,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:55",
+    "sport": "Pallanuoto",
+    "competizione": "Coppa Italia • Finale",
+    "evento": "Pro Recco - AN Brescia",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Incontro ufficiale di pallanuoto. Fase: Finale."
   },
   {
     "data": "2026-12-22",
