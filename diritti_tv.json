@@ -1,16 +1,30 @@
 {
-  "aggiornato": "21/12/2026 11:29",
-  "totale": 39,
+  "aggiornato": "21/12/2026 15:27",
+  "totale": 42,
   "notizie": [
     {
-      "titolo": "Ufficiale, la Coppa d’Africa su Sportitalia: acquisiti i diritti tv dell’edizione 2027",
+      "titolo": "France Télévisions mantiene i diritti della Coupe de France fino al 2031",
+      "titolo_orig": "France Télévisions retains Coupe de France rights until 2031",
+      "riassunto": "France Télévisions ha rinnovato il suo accordo di trasmissione con la Federcalcio francese (FFF), assicurandosi i diritti esclusivi in ​​chiaro della Coupe de France per altre cinque stagioni, fino al 2031. L'accordo...",
+      "url": "https://www.broadbandtvnews.com/2026/12/21/france-televisions-retains-coupe-de-france-rights-until-2031/",
+      "fonte": "Broadband TV News",
+      "categoria": "COPPE",
+      "data_str": "21/12/2026",
+      "ts": 1797856619,
+      "canali": [
+        "France Télévisions"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Coppa d’Africa 2027, a Sportitalia i diritti in esclusiva: tutte le partite in chiaro sul canale 60",
       "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://www.calcioefinanza.it/2026/12/21/ufficiale-coppa-dafrica-sportitalia-diritti-tv-2027/",
-      "fonte": "Calcio e Finanza",
+      "riassunto": "Dal 19 giugno al 17 luglio il torneo sarà ospitato per la prima volta da Kenya, Tanzania e Uganda, con 24 nazionali in gara. Sportitalia trasmetterà integralmente la competizione, accompagnando le partite con...",
+      "url": "https://www.digital-news.it/news/sport/55317/coppa-d-africa-2027-a-sportitalia-i-diritti-in-esclusiva-tutte-le-partite-in-chiaro-sul-canale-60",
+      "fonte": "Digital-News",
       "categoria": "IT",
       "data_str": "21/12/2026",
-      "ts": 1797846198,
+      "ts": 1797849120,
       "canali": [
         "Sportitalia"
       ],
@@ -31,21 +45,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "TNT Sports ridicolizzato per aver ripetutamente chiamato Mario Cristobal \"Playoff Marco\"",
-      "titolo_orig": "TNT Sports ridiculed for repeatedly calling Mario Cristobal ‘Playoff Marco’",
-      "riassunto": "Credito: gli appassionati di football del TNT College sanno che TNT Sports ha iniziato a dilettarsi nell'impresa del football universitario negli ultimi anni. La rete concede in licenza alcuni giochi Big 12 da ESPN, ha un contratto con The Mountain...",
-      "url": "https://awfulannouncing.com/college-football/tnt-ridiculed-mario-cristobal-playoff-marco.html",
-      "fonte": "Awful Announcing",
-      "categoria": "MEDIA",
-      "data_str": "20/12/2026",
-      "ts": 1797777041,
-      "canali": [
-        "ESPN",
-        "TNT Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Roma-Juventus, ascolti su Sky e NOW: oltre 1 milione di spettatori e share al 6,2%",
       "titolo_orig": "",
       "riassunto": "Il big match della 16ª giornata di Serie A Enilive, vinto dai bianconeri all’Olimpico, raggiunge su Sky e NOW 1 milione e 66 mila spettatori medi in total audience e 1 milione e 925 mila spettatori unici. Ottimi...",
@@ -59,6 +58,20 @@
         "NOW"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
+      "titolo_orig": "Ligue Europa, Euro 2028, Coupe du monde 2030… beIN Sports lance 15 nouvelles chaînes dès janvier pour diffuser ses nouvelles compétitions",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOLS02MTA5UE5xd040dzBVQkFiR3RkNE92d3RBNjhHS0pWUllmUkJZVUZkNGxKTm9CS291NUZqekZjaVVkTWVFOWZtdkhZZ1VBYjVtbHl1Qzl3bTRDcEZKcDFqSTY0S1RvbXEteDNiYzIyZ2RRRjVzWFU2U2dfQi1ETGFEMXE5VXNZZlNmZEJZbmIwU3JiQTh1RGtzQk0yVXczV0g3TzlSRHR6VGNVR2hGc2F5YWVmRmVRVXRjVk5Ed0NVYXczZmJkaGZTX0FUSnNzZXNNQVBTdFFUcnZqVE1tY1RHZGJONlU0dkF3RzQ0WlpiRkNtcU40WWdSY1pjSTRRbUNzbERITnhQd2NrXzRCYTBtdVdqOGxyU3czemRNV0hWUm8wVm55R1NxOURfYmc5c1RkN0JrUFVKUQ?oc=5",
+      "fonte": "Ouest-France",
+      "categoria": "COPPE",
+      "data_str": "19/12/2026",
+      "ts": 1797667716,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Hockey su ghiaccio: SVT trasmette NHL - Ultime notizie: NHL",
@@ -75,20 +88,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "beIN Sports annuncia il lancio di 15 nuovi canali da gennaio per trasmettere i suoi nuovi diritti sportivi",
-      "titolo_orig": "beIN Sports annonce le lancement de 15 nouvelles chaînes dès janvier pour diffuser ses nouveaux droits sportifs",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV0lFUkh0dlkyanlyVjN0Y2FON3BNTUtFa3VXU3pqeGd0ZTdER20wZnJtODZyY1RnWWlsZ1JOS2d5eEsydzRTWS1xS21DdnVxRFlqdk9HVTJaOEo2Q3VOVW9xa0FaZFF0NmhBOWJXYWtjam12ek5jUFlCdnQ3V1lVUURBR1FyRFkxWTlzMzd3aE5wRl93WVZNakpjZmRVZFhIQ0NtVTBGUFR0VDVOZ2pCa0N2NFdWS2RtR0R6VEF6VmlIQ3BJMjlWSlFXQVFBdzdDR1I2SlljVm9vbkJlRjdHelAyUEtZWDgwbnNEXw?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "data_str": "18/12/2026",
-      "ts": 1797628423,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "In che modo il colpo di stato di Netflix ai Mondiali rimodellerà il mercato dei diritti sportivi negli Stati Uniti?",
       "titolo_orig": "How will Netflix’s World Cup coup reshape the US sports rights market?",
       "riassunto": "Un accordo esclusivo per i diritti statunitensi sulla Coppa del Mondo FIFA maschile del 2030 e del 2034 – che secondo quanto riferito vale fino a 4 miliardi di dollari – è la più grande mossa sportiva dal vivo mai realizzata da Netflix. È questo un segnale che lo streaming globale...",
@@ -99,20 +98,6 @@
       "ts": 1797614961,
       "canali": [
         "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
-      "titolo_orig": "Coupe de France: France Télévisions prolonge ses droits TV jusqu’en 2031",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXBPZHdod3VxTmN6emdPNnJfbWszOHhrZG9wOUJSN0JwOTVGR1YwbXhCd3dFV0pvMTctQWlyV0hGWVFac1JFeGcyeHUyV3ZLSTNnLVI3OUQwMEtfRmd1MTNfU2hoRF91a1hIaG1HZjc0c0VXM2dMNVVXRElEMUdYZm1vS0NiNXNXbi1iZVhpelBvQlQ0cVNBT1FNTi0zWFg5Y3dnYXFIY1FKRU44bHR4MmItTmdvS3VSdFJFTGhtbUxQTVJWTXJyYWZuNGpOZVg4Rmc?oc=5",
-      "fonte": "Le Figaro",
-      "categoria": "COPPE",
-      "data_str": "18/12/2026",
-      "ts": 1797595161,
-      "canali": [
-        "France Télévisions"
       ],
       "lingua": "Tradotta IT"
     },
@@ -208,6 +193,20 @@
       "lingua": "IT"
     },
     {
+      "titolo": "I leader della LFP ascoltati dal Senato sulle condizioni del bando di gara vinto da BeIN Sports",
+      "titolo_orig": "Les dirigeants de la LFP auditionnés par le Sénat sur les conditions de l’appel d’offres remporté par BeIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVUphZTRUOHlScThMZ21sRERoR3JId0x0b0lCSmhobUVnZ0ZYTDZmOE9BNTBOTFRFRzRCYXZzUjJYV1dfZzFCTmlTX3ZMeE5ObmJnRXdQMzh1UjNRLXBnNXpuOVNiWFVFMUgwYnQxQlJrNnI5QjBoQmJmVGluRFBNbEdFVm5CTG9haHdlaXZzbnRVaEVjWWJVUFlFU3dYODRKSllPXzVZN3AwZFJDbmp4cVA4ZlFBc0xpNENGbUpsbU0yd3FGVzZXUmtIaVlRQi1jeWdBZVhOaVVJYzZNWEZHTERoMG42QUVUcHRBLUVmeW5lTWFBa1RVemhjbzJYaG43ZFdxTXNDQ3Y5NFE?oc=5",
+      "fonte": "Le Monde.fr",
+      "categoria": "MEDIA",
+      "data_str": "17/12/2026",
+      "ts": 1797483620,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "INFORMAZIONI SULLO SPORT RMC. beIN Sports ha scritto ai membri del Senato per difendersi sull'assegnazione dei diritti televisivi della Ligue 1",
       "titolo_orig": "INFO RMC SPORT. beIN Sports a écrit aux membres du Sénat pour se défendre sur l'attribution des droits TV de la Ligue 1",
       "riassunto": "",
@@ -301,19 +300,31 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Sportdigital e DAZN acquistano nuovi diritti sportivi",
-      "titolo_orig": "Sportdigital und DAZN kaufen neue Sportrechte",
+      "titolo": "Prezzo dell'abbonamento, Canal+, Ligue 3… Le domande che sorgono dopo l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
+      "titolo_orig": "Prix de l’abonnement, Canal+, Ligue 3… Les questions qui se posent après l’attribution des droits TV de la Ligue 1 à beIN Sports",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmxEMVBBREJfVnlSYUJWT2ZCaGlDcVJBeEc4QmFHSmJSMVBBTHVjZG9xdmducEhpVHBuakRJc2lhOUIxODR0bEk0RjI2c0dKT0t6YV9GN1pXSHBfRUp2aWZhRDBfLVJaQk9hb2tWRDdyVDRvVnZrNWxVZ1VCbkg4ME5JZzF5YjJLYkFwcDJMc1R6a05KQVYtWEdiSFR4aWdHaFlxMWRwUGJvZ3BsZGc?oc=5",
-      "fonte": "digital fernsehen",
-      "categoria": "MEDIA",
-      "data_str": "10/12/2026",
-      "ts": 1796889600,
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdlVwS05ncTB2WEJhcHFKeEVKZW9keF91bW1YTlhaZDVlQmsyX1NxLU1WZFVEMGdYOE0xUlEzNUtUY3F2bTl5Wmt6SFNSMUhnM1hUbGg2XzF4WDN3eW1GMnNkZVN4U25ZT2x4SWlRZFMtRjlNZHg3WWNKNGh5X0VHLVh0NmlPdnp0LWVzNzBNLVJUSXZSTlBmdVI2WXdET01Hd0lXbFNLY1dZeWlqS3BiRkhSZzZGWkg3TzBHMGRVNm5kdEtJaDh3cXk0UV8wT1h0aTNUaXRTV0F4eGhmNXN1MEZWNTdsRTdLaF9ZYUFQakVOWG93N3lQb3Bvd3g1SzdqTnZXZUF1amVTMjNEalVXSHRWWUtXcmhWemI3cVRFM3pBNjJDVnJtUDR3X3ZiaDlZYjZxTw?oc=5",
+      "fonte": "Ouest-France",
+      "categoria": "COPPE",
+      "data_str": "09/12/2026",
+      "ts": 1796846403,
       "canali": [
-        "DAZN",
-        "Sportdigital"
+        "Canal+",
+        "beIN Sports"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://www.digital-news.it/news/sport/55266/coppa-italia-e-supercoppa-diritti-tv-asta-da-76-milioni-a-stagione-possibili-trattative-private",
+      "fonte": "Digital-News",
+      "categoria": "IT",
+      "data_str": "09/12/2026",
+      "ts": 1796840040,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
@@ -344,18 +355,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObzF1NGd4UVA4Q2I2ZzZkMGxjVmFENlJLN19uSFdOd1ZNaG9wajRFd3RoTTBuNHFtSmpmQURnM2FtQTc2UXFCVjBOZk43b01VcnNacU5Ec1psUnVDSTJTWTlYQkZ6SldEdFpEWW9ac1RIUEVvWHJUQmozaXZGMEVfOTI5UHhvRWFHOFdLdEg3OHB5Tl9QWkc3eHVDZVF1Y0ZWNmxHTmV6c21CWHYtUGtfWkFScUhIMVZ3cEpzQ0JuWTdEaHBnUGdGY2ZHRlRTR2FxYTVCaUtlSQ?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "data_str": "09/12/2026",
-      "ts": 1796803200,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -366,6 +365,66 @@
       "ts": 1796803200,
       "canali": [],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",
+      "titolo_orig": "Droits TV: pourquoi l'accord avec beIN Sports pourrait impacter les images de la Ligue 1 sur TF1 et France 2?",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM2g1Uy0yZVR0cnZwUVJiS2NRZ3dCWE41WEhfZkNBSFgySDJEbDRFeC0teHNkREJoaS0wTjJBcFFTaHBjdjdKLVJFcVNNTVVVQ2RLZnhJTWRTOFJjMS1QWGZsYzExYTAwaHJjYm9UWDlpNnltRG1CWHNmWjhiR2FCcVhFUDNfM1RKcTQ0TVNvY1JoZVFHLS1UeS1ILTdQaEJ3UGdSaXIyZnhvelBFT28yUkpaNXJQaV83V2d2MFdHMWZFdUJmZGY4X2hudjFSdGhzbV9tZklPUGpuZjU1X1pPTnpqZERoa2s5bGg5ZFZhUzhId0ZHcW9vaDBn?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "data_str": "09/12/2026",
+      "ts": 1796803200,
+      "canali": [
+        "beIN Sports",
+        "TF1",
+        "France Télévisions"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
+      "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWNmRldwbzBaLWNuVVhTbDFOTV82SHIxYjlNSGduWkF6eS1xVnAzNVY5d3VMWDNSZVQxSXRCWl9DUldLbWFpc0pHWE5Nck9EdEZkVkVqSmNGMXIxeHE3U0pKSEdBbTEzUDhDcC01eHYzREFEZ0tmTGRrSmQxUzRaTFJsQzZ3NXRUbnpMT2RmaW9MQ0gwalRuYkdEWjRYVjBRVzVXRzVqSW1lXzAxaGlzYzlOcVF4S2lhRURieHdXblhJOHdBYmlwdTFCWjlCZXpUUFhaal9MMFl0dUZnYXRLSTNnRU5rdkp1Vl9wbEZJM3haazYzQnc4?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "data_str": "09/12/2026",
+      "ts": 1796803200,
+      "canali": [
+        "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
+      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "COPPE",
+      "data_str": "09/12/2026",
+      "ts": 1796803200,
+      "canali": [
+        "Disney+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "\"Siamo lontani dal risolvere tutti i problemi del calcio francese\": i diritti tv assegnati a beIN Sports, solo \"una boccata d'aria fresca\"",
+      "titolo_orig": "« On est loin de résoudre tous les problèmes du foot français »: les droits TV attribués à beIN Sports, seulement « une bouffée d’oxygène »",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPLVZTODNKR3EtNW9vWkZ6Q1Z4SnE4VnhCTmxaWTB5RkJ3dTBGaVRqdnd5ZEVPWTNRczlIQm9MQUNtY2txS1RNZzdVMnc3X1piRlRBZVF2anNyOVFZd3psTmJWSEE2WHF0UFkyNkFGeDB5MXMzdjFoejBhalNmWERPY0dIZXpRM2JWbzEzbUFZRUVUT0l1d3pVYllQRE42WmFUcXQ4RTJqODNlMHQyamtJeFZEWDd2SkEyUXI1TjU5c0RNa2RSRG9MeVVueWstdm50V2h3M0Rlam03dy01a3VtMldFZVBLSkt3Skx3RlRIVUVoTlVvaURfVmtfemhxazlvYmpHOWw4MW1fb2hHYW54Z2FKNVJDUzZQN2ExNF9jQV9DUU1fSHJJTkNNUmF4MHhLSXlqQjYzOUI2bWVH?oc=5",
+      "fonte": "Ouest-France",
+      "categoria": "MEDIA",
+      "data_str": "09/12/2026",
+      "ts": 1796803200,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
@@ -389,21 +448,6 @@
       "data_str": "09/12/2026",
       "ts": 1796803200,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Consultazione: tra beIN Sports e Disney+, dove va la vostra preferenza per i diritti TV della Ligue 1?",
-      "titolo_orig": "Consultation: entre beIN Sports et Disney+, où va votre préférence pour les droits TV de la Ligue 1?",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmZWUzF0VkM3U0t0bnJpcGxCbDFFemd6NzNpLWMwRmZ2bE5kYmdLRVZoWVdLUFU5em5jdEtSdWZYTklyZUxKQjdnRDVSUGc4QXVha3hMcDFWWTVxZmotc19rdjJGaEF5cU5Oc1RTZUdVNVRUeHJlNWlIaUNVZjRGMEJCSmlpVU1PaDUwTHhsLUVaR3VqMnkwbm5wbFFybzRPRmN5Yms3bVJHRDctQ2JweDkxMTFXQ3ljLTBBcXdPWGJVS0dQYS1MclFQSnRKRDd3d3prY3daUi1pdVpPV3Z5SA?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "data_str": "08/12/2026",
-      "ts": 1796716800,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
       "lingua": "Tradotta IT"
     },
     {

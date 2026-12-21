@@ -35148,5 +35148,125 @@
       "tottenham"
     ],
     "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "athletic",
+      "betis"
+    ],
+    "comp": "LaLiga"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "12:00",
+    "sport": "Slittino",
+    "pair": [
+      "juniorsworldcupobdach",
+      "winterleiten"
+    ],
+    "comp": "Coppa del Mondo"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "pair": [
+      "meribel",
+      "meribelcourchevel"
+    ],
+    "comp": "Coppa del Mondo"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "09:35",
+    "sport": "Biathlon & Fondo",
+    "pair": [
+      "ramsau",
+      "uomini"
+    ],
+    "comp": "Coppa del Mondo • Ramsau"
+  },
+  {
+    "data": "2026-12-21",
+    "ora": "11:25",
+    "sport": "Calcio",
+    "pair": [
+      "alcorcon",
+      "torrejon"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "08:00",
+    "sport": "Basket",
+    "pair": [
+      "panathinaikoseuroleague",
+      "r18"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "fans",
+      "taktik"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "euroleague",
+      "r19"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "19:55",
+    "sport": "Basket",
+    "pair": [
+      "roma",
+      "veneza"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "05:10",
+    "sport": "Motorsport",
+    "pair": [
+      "shakedown",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:00",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:45",
+    "sport": "Calcio",
+    "pair": [
+      "britonferryllansawel",
+      "trefelinbgc"
+    ],
+    "comp": "Premier League"
   }
 ]
