@@ -1,5 +1,5 @@
 {
-  "aggiornato": "22/12/2026 21:19",
+  "aggiornato": "22/12/2026 21:32",
   "totale": 50,
   "notizie": [
     {
@@ -146,6 +146,22 @@
         "NOW"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "19/12/2026",
+      "ora_str": "14:50",
+      "ts": 1797688200,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
@@ -506,22 +522,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
-      "fonte": "Gazzetta del Sud",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "16:00",
-      "ts": 1796828421,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -563,6 +563,22 @@
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
+      "fonte": "Gazzetta del Sud",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "DAZN"
+      ],
       "lingua": "IT"
     },
     {
@@ -681,23 +697,6 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRjdwaVBhaHZCcDBIX1lVYzB3bUpDNmM4STd3ZGRfY05od3VrVTlHYzZKbXl1c1FIZ3A2WGVQa25LY0Q0akxBY0YteTZnSFZ6ZEFyaUh5Mmk1UlJiTFBwMzJPU1VtM2M2YmtLSTVpVGRPMHhVenAtbDlGQzVKS2NiYmdTOExLc2pCdEtaaHItNlFDUGdMYVIwaVBkRUVDZTcwcXNYeEVaQUN0R05PeGl3b2tVRGpueGV6b3g4aEhNWWNLMHRyODhaTFE1S2QtWTNla3NhNlN2QnpRYzBpbXgwdzlsTnQwTmRudEh2VVk2UGpnVDZLb0MzVHMwWHA5cXZxYXRFV2tieW1NeWRKZ2pNQ0RPLUJFQXRF?oc=5",
       "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "Canal+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: beIN Sports parla di un possibile ritorno della partita di domenica sera su Canal+!",
-      "titolo_orig": "Droits TV: beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+!",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGJHY1YwSUdvRjE4YkdSOVpXaU9sM3ltU2VQeG0yYjFfRVVtZ1JjUk1CRFEwYTFkV2dybXpFWUJYdEJYVDEzRlVTQlVhRmRhX3BGdXQ3VkxzUm96Z2c2NnF4d0V5REdibFg0bXJOOU4xYS1DeEk4MXBzeG55NGtaVXRlRThJMnJ4cXRjTlVkQ0ZjSkRqZWJhWlJlNFdNdTFBMjNLY29HNllqSnhKZTRBZ3VRaXpJWVhMWDlsX3N2d0lxWTFvTld0SGRQU1FYdG9j?oc=5",
-      "fonte": "Foot Mercato",
       "categoria": "MEDIA",
       "italia": false,
       "data_str": "08/12/2026",
