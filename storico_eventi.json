@@ -1,15 +1,5 @@
 [
   {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "hibernian",
-      "nyrangers"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
     "data": "2026-12-12",
     "ora": "16:00",
     "sport": "Calcio",
@@ -48,16 +38,6 @@
       "motherwell"
     ],
     "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "goztepe",
-      "kasimpasa"
-    ],
-    "comp": "Campionato Turco"
   },
   {
     "data": "2026-12-11",
@@ -150,46 +130,6 @@
     "comp": "Campionato Turco"
   },
   {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "france",
-      "japan"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "brazil",
-      "italy"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "mali",
-      "senegal"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "argentinau17",
-      "spainu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
     "data": "2026-12-10",
     "ora": "21:00",
     "sport": "Calcio",
@@ -208,56 +148,6 @@
       "spain"
     ],
     "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "montrealcanadiens",
-      "ottawasenators"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "blackhawks",
-      "oilers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "ducks",
-      "jets"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "kraken",
-      "sabres"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "avalanche",
-      "islanders"
-    ],
-    "comp": "NHL"
   },
   {
     "data": "2026-12-08",
@@ -740,16 +630,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "malaga",
-      "sevilla"
-    ],
-    "comp": "LaLiga"
-  },
-  {
     "data": "2026-12-09",
     "ora": "20:00",
     "sport": "Calcio",
@@ -1148,16 +1028,6 @@
       "stuttgart"
     ],
     "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "pair": [
-      "guiseley",
-      "nottscounty"
-    ],
-    "comp": "FA Cup"
   },
   {
     "data": "2026-12-11",
@@ -1640,16 +1510,6 @@
     "comp": "Champions Cup"
   },
   {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Calcio",
-    "pair": [
-      "boca",
-      "rosariocentral"
-    ],
-    "comp": "Campionato Argentino"
-  },
-  {
     "data": "2026-12-12",
     "ora": "21:00",
     "sport": "Calcio",
@@ -1810,16 +1670,6 @@
     "comp": "Challenge Cup"
   },
   {
-    "data": "2026-12-07",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "pair": [
-      "alverca",
-      "moreirense"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
     "data": "2026-12-11",
     "ora": "21:15",
     "sport": "Calcio",
@@ -1898,56 +1748,6 @@
       "porto"
     ],
     "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "NBA",
-    "pair": [
-      "cavaliers",
-      "magic"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "NBA",
-    "pair": [
-      "newyorkknicks",
-      "washingtonwizards"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "clippers",
-      "timberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "losangeleslakers",
-      "oklahomacitythunder"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "NBA",
-    "pair": [
-      "kings",
-      "nuggets"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-12-08",
@@ -2360,26 +2160,6 @@
     "comp": "Eredivisie"
   },
   {
-    "data": "2026-12-07",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "sassuolo",
-      "venezia"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "cagliari",
-      "fiorentina"
-    ],
-    "comp": "Serie A"
-  },
-  {
     "data": "2026-12-11",
     "ora": "20:45",
     "sport": "Calcio",
@@ -2476,16 +2256,6 @@
     "pair": [
       "cowboys",
       "seahawks"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "pair": [
-      "steelers",
-      "texans"
     ],
     "comp": "NFL"
   },
@@ -3176,86 +2946,6 @@
     "pair": [
       "holyheadhotspur",
       "penybont"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "maliu17",
-      "senegalu17"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "alittihad",
-      "alwasl"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "alqadisiyah",
-      "alshamal"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:15",
-    "sport": "Calcio",
-    "pair": [
-      "alquwaaljawiya",
-      "alsadd"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:15",
-    "sport": "Calcio",
-    "pair": [
-      "alain",
-      "alhilal"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:15",
-    "sport": "Calcio",
-    "pair": [
-      "esteghlal",
-      "neftchifergana"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "pair": [
-      "bournemouthu21",
-      "plymouthargyleu21"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "pair": [
-      "leedsunitedu21",
-      "stockportcountyu21"
     ],
     "comp": ""
   },
@@ -4728,316 +4418,6 @@
       "kolnwomen"
     ],
     "comp": ""
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "Calcio",
-    "pair": [
-      "elclasicoindependiente",
-      "river"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "chicagoblackhawks",
-      "edmontonoilers"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Calcio",
-    "pair": [
-      "bocajuniors",
-      "rosariocentral"
-    ],
-    "comp": "Campionato Argentino"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "buffalosabres",
-      "seattlekraken"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "anaheimducks",
-      "winnipegjets"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "pair": [
-      "houstontexans",
-      "pittsburghsteelers"
-    ],
-    "comp": "NFL • Week 13"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "03:00",
-    "sport": "NBA",
-    "pair": [
-      "denvernuggets",
-      "sacramentokings"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "06:00",
-    "sport": "Sci Alpino",
-    "pair": [
-      "beavercreek",
-      "discesalibera"
-    ],
-    "comp": "Coppa del Mondo • Beaver Creek"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "07:00",
-    "sport": "Sci Alpino",
-    "pair": [
-      "beavercreek",
-      "scialpino"
-    ],
-    "comp": "Coppa del Mondo • Beaver Creek"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:00",
-    "sport": "Cricket",
-    "pair": [
-      "bangladesh",
-      "southafrica"
-    ],
-    "comp": "One Day International • 3° Match"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:30",
-    "sport": "Cricket",
-    "pair": [
-      "dayinternationalcricket",
-      "one"
-    ],
-    "comp": "One Day International"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "franciau17",
-      "giapponeu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "brasileu17",
-      "italiau17"
-    ],
-    "comp": "Mondiali Under 17 • Quarti di finale"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:30",
-    "sport": "Basket",
-    "pair": [
-      "andorra",
-      "realmadrid"
-    ],
-    "comp": "Liga Endesa"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:00",
-    "sport": "Basket",
-    "pair": [
-      "layrio",
-      "megarida"
-    ],
-    "comp": "Basket"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Basket",
-    "pair": [
-      "badirma",
-      "besiktas"
-    ],
-    "comp": "Basket"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "argentinau17",
-      "spagnau17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:15",
-    "sport": "Calcio",
-    "pair": [
-      "sporting",
-      "vcviana"
-    ],
-    "comp": "Voleibol"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:20",
-    "sport": "Pallamano",
-    "pair": [
-      "ciernahorapriamy",
-      "slovinsko"
-    ],
-    "comp": "Europei Femminile"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "atromitos",
-      "panaitolikos"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "pair": [
-      "eslovaquia",
-      "germany"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "sassuolo",
-      "venetsiya"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:32",
-    "sport": "Pallavolo",
-    "pair": [
-      "nladamensmaeschpfeffingen",
-      "raiffeisenvolleytoggenburg"
-    ],
-    "comp": "Pallavolo"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "colorado",
-      "nyislanders"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "aeklarnakas",
-      "anorthosi"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:50",
-    "sport": "Pallamano",
-    "pair": [
-      "iceland",
-      "maarskopriamy"
-    ],
-    "comp": "Europei Femminile"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:54",
-    "sport": "Pallamano",
-    "pair": [
-      "hungary",
-      "iceland"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "19:54",
-    "sport": "Pallamano",
-    "pair": [
-      "denmark",
-      "greece"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "pair": [
-      "france",
-      "ilhasfaroe"
-    ],
-    "comp": "Pallamano"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:55",
-    "sport": "Calcio",
-    "pair": [
-      "prim",
-      "spfl"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "chibernian",
-      "reidzers"
-    ],
-    "comp": "Calcio"
   },
   {
     "data": "2026-12-08",
@@ -6730,16 +6110,6 @@
     "comp": "Campionato Belga"
   },
   {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "canadiens",
-      "senators"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-08",
     "ora": "03:00",
     "sport": "Hockey su ghiaccio",
@@ -7090,16 +6460,6 @@
     "comp": "LaLiga"
   },
   {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "NBA",
-    "pair": [
-      "knicks",
-      "wizards"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-08",
     "ora": "01:30",
     "sport": "NBA",
@@ -7390,16 +6750,6 @@
     "comp": ""
   },
   {
-    "data": "2026-12-07",
-    "ora": "11:30",
-    "sport": "NBA",
-    "pair": [
-      "basketball",
-      "ligade"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-14",
     "ora": "20:00",
     "sport": "Snooker & Darts",
@@ -7470,26 +6820,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "franceu17",
-      "japanu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "brazilu17",
-      "italyu17"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
     "data": "2026-12-10",
     "ora": "06:00",
     "sport": "Tennis",
@@ -7528,36 +6858,6 @@
       "espanyol"
     ],
     "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "00:00",
-    "sport": "NBA",
-    "pair": [
-      "clevelandcavaliers",
-      "orlandomagic"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "laclippers",
-      "minnesotatimberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "lakers",
-      "thunder"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-12-11",
@@ -7728,36 +7028,6 @@
       "monza"
     ],
     "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "06:00",
-    "sport": "UFC & MMA",
-    "pair": [
-      "lopes",
-      "oliveira"
-    ],
-    "comp": "UFC"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "12:00",
-    "sport": "Cricket",
-    "pair": [
-      "odi",
-      "southafricavbangladeshg3"
-    ],
-    "comp": "Cricket"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:00",
-    "sport": "Pallamano",
-    "pair": [
-      "macedoniadelnord",
-      "norvegia"
-    ],
-    "comp": "Pallamano"
   },
   {
     "data": "2026-12-08",
@@ -8020,16 +7290,6 @@
     "comp": "NHL"
   },
   {
-    "data": "2026-12-07",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "pair": [
-      "romania",
-      "svizzera"
-    ],
-    "comp": "Pallamano"
-  },
-  {
     "data": "2026-12-09",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -8038,16 +7298,6 @@
       "jets"
     ],
     "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "pair": [
-      "argentina",
-      "spain"
-    ],
-    "comp": "Mondiali Under 17"
   },
   {
     "data": "2026-12-14",
@@ -8080,16 +7330,6 @@
     "comp": "NFL"
   },
   {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "pair": [
-      "austria",
-      "repceca"
-    ],
-    "comp": "Pallamano"
-  },
-  {
     "data": "2026-12-10",
     "ora": "18:45",
     "sport": "Calcio",
@@ -8098,46 +7338,6 @@
       "lugano"
     ],
     "comp": "Conference League"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:49",
-    "sport": "Calcio",
-    "pair": [
-      "bocajuniors",
-      "meias"
-    ],
-    "comp": "Campionato Argentino • Semifinale"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:35",
-    "sport": "NBA",
-    "pair": [
-      "d6",
-      "fibawaslfinal8"
-    ],
-    "comp": "Basket & NBA • Finale"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "independiente",
-      "sfriverplate"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "pair": [
-      "germany",
-      "slovakia"
-    ],
-    "comp": "Pallamano"
   },
   {
     "data": "2026-12-08",
@@ -15670,16 +14870,6 @@
     "comp": "Premier League"
   },
   {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "losangelesclippers",
-      "minnesotatimberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-08",
     "ora": "02:00",
     "sport": "NBA",
@@ -16160,16 +15350,6 @@
     "comp": "FIFA Intercontinental Cup"
   },
   {
-    "data": "2026-12-07",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "colorado",
-      "newyorkknicks"
-    ],
-    "comp": "NHL"
-  },
-  {
     "data": "2026-12-08",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
@@ -16410,16 +15590,6 @@
     "comp": "Coppa di Francia"
   },
   {
-    "data": "2026-12-07",
-    "ora": "02:20",
-    "sport": "Football Americano",
-    "pair": [
-      "houstonrockets",
-      "pittsburgh"
-    ],
-    "comp": "NFL"
-  },
-  {
     "data": "2026-12-11",
     "ora": "02:15",
     "sport": "Football Americano",
@@ -16558,26 +15728,6 @@
       "stavangersundec13sun"
     ],
     "comp": "Mondiali"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "anaheim",
-      "winnipeg"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "buffalo",
-      "seattle"
-    ],
-    "comp": "NHL"
   },
   {
     "data": "2026-12-08",
@@ -16820,16 +15970,6 @@
     "comp": "LaLiga"
   },
   {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "losangeles",
-      "oklahomacitythunder"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-18",
     "ora": "20:30",
     "sport": "Basket",
@@ -17048,26 +16188,6 @@
       "neworleanspelicans"
     ],
     "comp": "NFL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "montreal",
-      "ottawa"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "chicagobulls",
-      "edmonton"
-    ],
-    "comp": "NHL"
   },
   {
     "data": "2026-12-10",
@@ -17758,16 +16878,6 @@
       "zalgiris"
     ],
     "comp": "Eurolega"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "",
-      "hibernian"
-    ],
-    "comp": "Scottish Premiership"
   },
   {
     "data": "2026-12-19",
@@ -19440,16 +18550,6 @@
     "comp": "Premier League"
   },
   {
-    "data": "2026-12-07",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "pair": [
-      "montenegro",
-      "slovenia"
-    ],
-    "comp": "Europei Femminili"
-  },
-  {
     "data": "2026-12-08",
     "ora": "20:00",
     "sport": "Pallamano",
@@ -19460,42 +18560,12 @@
     "comp": "Europei Femminili"
   },
   {
-    "data": "2026-12-07",
-    "ora": "16:30",
-    "sport": "Pallamano",
-    "pair": [
-      "spain",
-      "turkey"
-    ],
-    "comp": "Europei Femminili"
-  },
-  {
     "data": "2026-12-08",
     "ora": "18:00",
     "sport": "Pallamano",
     "pair": [
       "austria",
       "czech"
-    ],
-    "comp": "Europei Femminili"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "pair": [
-      "poland",
-      "ukraine"
-    ],
-    "comp": "Europei Femminili"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "20:30",
-    "sport": "Pallamano",
-    "pair": [
-      "faroe",
-      "france"
     ],
     "comp": "Europei Femminili"
   },
@@ -21578,16 +20648,6 @@
       "genclerbirli"
     ],
     "comp": "Campionato Turco"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "franciau17",
-      "japanu17"
-    ],
-    "comp": "Mondiali Under 17"
   },
   {
     "data": "2026-12-12",
@@ -29340,26 +28400,6 @@
     "comp": "Liga Portugal"
   },
   {
-    "data": "2026-12-07",
-    "ora": "14:00",
-    "sport": "Calcio",
-    "pair": [
-      "france",
-      "giappone"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "brasile",
-      "italy"
-    ],
-    "comp": "Mondiali Under 17"
-  },
-  {
     "data": "2026-12-19",
     "ora": "14:30",
     "sport": "Rugby",
@@ -29368,16 +28408,6 @@
       "tolone"
     ],
     "comp": "Top 14"
-  },
-  {
-    "data": "2026-12-07",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "malaga",
-      "siviglia"
-    ],
-    "comp": "LaLiga"
   },
   {
     "data": "2026-12-11",
@@ -35568,5 +34598,405 @@
       "prorecco"
     ],
     "comp": "Coppa Italia • Finale"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "23:00",
+    "sport": "College Football",
+    "pair": [
+      "arizonawildcats",
+      "dukebluedevils"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "14:30",
+    "sport": "Pallanuoto",
+    "pair": [
+      "cnposillipo",
+      "rnsavona"
+    ],
+    "comp": "Coppa Italia • Finale"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "pair": [
+      "gence",
+      "scmuniversitateacraiova"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "aboqirsemad",
+      "wadidegla"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "pair": [
+      "kolossoshhotels",
+      "rilskisportist"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "coretecoostende",
+      "nhszszolnokiolajbanyasz"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "dinamobucharest",
+      "zastalzielonagora"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "tartu",
+      "wurzburgbaskets"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "dzikiwarszawa",
+      "mztskopjeaerodrom"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "girona",
+      "patriotilevice"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "almokawloonalarab",
+      "ghazlalmahalla"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:00",
+    "sport": "Pallanuoto",
+    "pair": [
+      "anbrescia",
+      "proreccowaterpolo"
+    ],
+    "comp": "Coppa Italia • Finale"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "choruslifebergamo",
+      "olimpiamilano"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "chieri",
+      "novara"
+    ],
+    "comp": "Pallavolo"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "albatrosiracusa",
+      "maschilecassanomagnago"
+    ],
+    "comp": "Supercoppa • Finale"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "carstenfuss",
+      "experte"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:25",
+    "sport": "Calcio",
+    "pair": [
+      "inter",
+      "laziorome"
+    ],
+    "comp": "Supercoppa • Finale"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "13:50",
+    "sport": "Calcio",
+    "pair": [
+      "baniyas",
+      "kalba"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "borac",
+      "sencur"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "aelarissa",
+      "paokthessaloniki"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "virtuszg",
+      "zlatibor"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "06:00",
+    "sport": "Basket",
+    "pair": [
+      "clevelandcavaliers",
+      "newyorkknicks"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "07:34",
+    "sport": "Basket",
+    "pair": [
+      "balluominisuperligagraz",
+      "panthers"
+    ],
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "09:10",
+    "sport": "Cricket",
+    "pair": [
+      "bblmelbourner",
+      "hobarth"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:40",
+    "sport": "Rugby",
+    "pair": [
+      "ireland",
+      "scotland"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "14:50",
+    "sport": "Rugby",
+    "pair": [
+      "england",
+      "france"
+    ],
+    "comp": "Rugby"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "18:30",
+    "sport": "Vela",
+    "pair": [
+      "racingontheedge",
+      "sailgp"
+    ],
+    "comp": "SailGP"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "22:59",
+    "sport": "Calcio",
+    "pair": [
+      "estudiantes",
+      "palmeiras"
+    ],
+    "comp": "Coppa Libertadores"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "23:48",
+    "sport": "Calcio",
+    "pair": [
+      "paisdegales",
+      "portogallo"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "00:18",
+    "sport": "Calcio",
+    "pair": [
+      "norway",
+      "portogallo"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "00:48",
+    "sport": "Calcio",
+    "pair": [
+      "denmark",
+      "portogallo"
+    ],
+    "comp": "Nations League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "01:30",
+    "sport": "Vela",
+    "pair": [
+      "racingontheedge",
+      "sailgp"
+    ],
+    "comp": "SailGP"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "04:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "detroitredwings",
+      "torontomapleleafs"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "09:35",
+    "sport": "Calcio",
+    "pair": [
+      "netherlands",
+      "tyskland"
+    ],
+    "comp": "Nations League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "13:10",
+    "sport": "Calcio",
+    "pair": [
+      "denmark",
+      "norway"
+    ],
+    "comp": "Nations League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "15:05",
+    "sport": "Calcio",
+    "pair": [
+      "denmark",
+      "galles"
+    ],
+    "comp": "Nations League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "11:10",
+    "sport": "Cricket",
+    "pair": [
+      "melbournestars",
+      "perth"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "braga",
+      "maritimo"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "bostonceltics",
+      "clevelandcavaliers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "04:30",
+    "sport": "NBA",
+    "pair": [
+      "denvernuggets",
+      "minnesotatimberwolves"
+    ],
+    "comp": "NBA"
   }
 ]
