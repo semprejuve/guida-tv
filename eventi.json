@@ -1083,25 +1083,25 @@
     "data": "2026-12-22",
     "ora": "18:00",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Lietkabelis - Balkan Botevgrad",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
     "ora": "18:00",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
+    "competizione": "Eurolega",
+    "evento": "Beşiktaş - Fenerbahçe",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-22",
@@ -1131,13 +1131,13 @@
     "data": "2026-12-22",
     "ora": "18:00",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
+    "competizione": "Eurolega",
+    "evento": "Besiktas - Fenerbahçe",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-22",
@@ -1514,6 +1514,18 @@
   {
     "data": "2026-12-22",
     "ora": "20:00",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Euroleague - R19",
+    "paese": "Emirati Arabi",
+    "canale": "Dubai Sports 1",
+    "link": "https://www.awaan.ae/",
+    "tipo": "free",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -1576,7 +1588,7 @@
     "ora": "20:00",
     "sport": "Basket",
     "competizione": "Eurolega • 19ª Giornata",
-    "evento": "ASVEL Lyon-Villeurbanne - Barcellona",
+    "evento": "ASVEL Villeurbanne - Barcellona",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
@@ -1909,6 +1921,18 @@
   },
   {
     "data": "2026-12-22",
+    "ora": "20:50",
+    "sport": "Calcio",
+    "competizione": "Supercoppa",
+    "evento": "Inter Milão - Lazio",
+    "paese": "Portogallo",
+    "canale": "Sport TV 3",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay",
+    "descrizione": "Supercoppa Italiana in gara secca: sfida tra i campioni di Serie A/Coppa Italia e la finalista di Coppa Italia (supplementari e rigori in caso di parità)."
+  },
+  {
+    "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Supercoppa",
@@ -1960,7 +1984,7 @@
     "ora": "21:00",
     "sport": "Calcio",
     "competizione": "Supercoppa",
-    "evento": "Inter - Lazio",
+    "evento": "INTER - LAZIO, Calcio",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -2061,18 +2085,6 @@
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/",
     "tipo": "pay",
-    "descrizione": "Supercoppa Italiana in gara secca: sfida tra i campioni di Serie A/Coppa Italia e la finalista di Coppa Italia (supplementari e rigori in caso di parità)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Supercoppa",
-    "evento": "Inter - Lazio",
-    "paese": "Romania",
-    "canale": "Digi Sport Online",
-    "link": "https://www.digisport.ro/live",
-    "tipo": "free",
     "descrizione": "Supercoppa Italiana in gara secca: sfida tra i campioni di Serie A/Coppa Italia e la finalista di Coppa Italia (supplementari e rigori in caso di parità)."
   },
   {
@@ -2377,15 +2389,15 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "00:23",
-    "sport": "Calcio",
-    "competizione": "Supercoppa",
-    "evento": "Inter Milão - Lazio",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "New York Rangers - New Jersey Devils",
+    "paese": "Serbia",
+    "canale": "Arena Premium 2 RS",
+    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Supercoppa Italiana in gara secca: sfida tra i campioni di Serie A/Coppa Italia e la finalista di Coppa Italia (supplementari e rigori in caso di parità)."
+    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
   },
   {
     "data": "2026-12-23",
@@ -2578,6 +2590,18 @@
     "link": "https://www.peacocktv.com/sports",
     "tipo": "pay",
     "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "05:05",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
+    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
+    "paese": "Emirati Arabi",
+    "canale": "AD Sports 2",
+    "link": "https://adsports.ae/",
+    "tipo": "free",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-23",
@@ -2774,30 +2798,6 @@
   {
     "data": "2026-12-23",
     "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Dubai Basket - Panathinaikos",
-    "paese": "Bulgaria",
-    "canale": "MAX Sport 1",
-    "link": "https://www.a1.bg/max-sport",
-    "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Dubai Basket - Panathinaikos",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "17:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
     "evento": "Alanyaspor - Düzyurtspor",
@@ -2811,13 +2811,13 @@
     "data": "2026-12-23",
     "ora": "17:00",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Dubai Basket - Panathinaikos",
+    "competizione": "Eurolega",
+    "evento": "Panathinaikos - Dubai",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-23",
@@ -3110,6 +3110,18 @@
   {
     "data": "2026-12-23",
     "ora": "19:00",
+    "sport": "Basket",
+    "competizione": "Eurolega",
+    "evento": "Zalgiris - Valencia",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Calcio GRČKA LIGA",
     "evento": "Olympiacos - AEK",
@@ -3118,6 +3130,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio GRČKA LIGA in diretta."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "19:00",
+    "sport": "Basket",
+    "competizione": "Basket EVROKUP",
+    "evento": "Ulm - PAOK",
+    "paese": "Serbia",
+    "canale": "Arena Sport 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (Basket EVROKUP)."
   },
   {
     "data": "2026-12-23",
@@ -3255,25 +3279,25 @@
     "data": "2026-12-23",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Armani Olimpia Milan - Paris Basket",
+    "competizione": "Eurolega",
+    "evento": "Armani Olimpia Milano - Paris",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-23",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Armani Olimpia Milan - Paris Basket",
+    "competizione": "Eurolega",
+    "evento": "Armani Olimpia Milano - Paris",
     "paese": "Italia",
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-23",
@@ -3291,13 +3315,13 @@
     "data": "2026-12-23",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Armani Olimpia Milan - Paris Basket",
+    "competizione": "Eurolega",
+    "evento": "Olimpia Milano - Paris",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-23",
@@ -3430,18 +3454,6 @@
     "link": "https://www.usanetwork.com/",
     "tipo": "pay",
     "descrizione": "Campionato universitario americano NCAA Division I."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "23:00",
-    "sport": "Basket",
-    "competizione": "Eurolega",
-    "evento": "Armani Olimpia Milano - Paris",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-23",
@@ -3586,6 +3598,18 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di College Football (NCAA Football • Bowl / Playoff)."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "05:10",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
+    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
+    "paese": "Emirati Arabi",
+    "canale": "AD Sports 2",
+    "link": "https://adsports.ae/",
+    "tipo": "free",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-24",
@@ -3817,6 +3841,18 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "20:00",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
+    "evento": "WRC Rally - Tappa 1 (Rally de Portugal (Portogallo))",
+    "paese": "Emirati Arabi",
+    "canale": "AD Sports 2",
+    "link": "https://adsports.ae/",
+    "tipo": "free",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "20:30",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
@@ -3970,6 +4006,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "16:00",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
+    "evento": "WRC Rally - Tappa 1 (Rally de Portugal (Portogallo))",
+    "paese": "Emirati Arabi",
+    "canale": "AD Sports 2",
+    "link": "https://adsports.ae/",
+    "tipo": "free",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-25",
@@ -4434,7 +4482,7 @@
     "competizione": "Coppa di Turchia",
     "evento": "Aldershot Town - Woking",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
@@ -4446,7 +4494,7 @@
     "competizione": "Coppa di Turchia",
     "evento": "Eastleigh - Worthing",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Sport 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
@@ -6867,13 +6915,13 @@
     "data": "2026-12-29",
     "ora": "18:45",
     "sport": "Basket",
-    "competizione": "Eurolega • 20ª Giornata",
-    "evento": "Fenerbahce Tarfin Istanbul - Panathinaikos",
+    "competizione": "Eurolega",
+    "evento": "Fenerbahçe - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 20ª Giornata."
+    "descrizione": "Massima competizione europea per club di pallacanestro."
   },
   {
     "data": "2026-12-29",
