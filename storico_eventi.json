@@ -35740,24 +35740,24 @@
     "comp": "Coppa Italia Femminile • Quarti"
   },
   {
-    "data": "2026-12-23",
-    "ora": "18:00",
+    "data": "2026-12-22",
+    "ora": "20:50",
     "sport": "Calcio",
     "pair": [
-      "cibona",
-      "galatasaray"
+      "intermilao",
+      "lazio"
     ],
-    "comp": "Champions League"
+    "comp": "Supercoppa"
   },
   {
-    "data": "2026-12-23",
-    "ora": "19:00",
+    "data": "2026-12-26",
+    "ora": "13:30",
     "sport": "Calcio",
     "pair": [
-      "aek",
-      "olympiacos"
+      "clubbrugge",
+      "sportingcharleroi"
     ],
-    "comp": "Calcio GRČKA LIGA"
+    "comp": "Calcio"
   },
   {
     "data": "2026-12-26",
@@ -35791,6 +35791,16 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "pair": [
+      "anderlecht",
+      "sinttruiden"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-27",
     "ora": "17:00",
     "sport": "Pallavolo",
     "pair": [
@@ -35798,6 +35808,16 @@
       "vallefoglia"
     ],
     "comp": "LVF A1"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "gent",
+      "royalantwerp"
+    ],
+    "comp": "Calcio"
   },
   {
     "data": "2026-12-27",
@@ -35860,14 +35880,44 @@
     "comp": "Mondiali Hockey U20"
   },
   {
+    "data": "2026-12-29",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "clemsontigers",
+      "oklahomastatecowboys"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
     "data": "2026-12-22",
-    "ora": "20:50",
+    "ora": "21:00",
     "sport": "Calcio",
     "pair": [
-      "intermilao",
+      "interdemilao",
       "lazio"
     ],
-    "comp": "Supercoppa"
+    "comp": "Coppa Italia"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Calcio",
+    "pair": [
+      "cibona",
+      "galatasaray"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "19:00",
+    "sport": "Calcio",
+    "pair": [
+      "aek",
+      "olympiacos"
+    ],
+    "comp": "Calcio GRČKA LIGA"
   },
   {
     "data": "2026-12-23",
@@ -35878,6 +35928,16 @@
       "ulm"
     ],
     "comp": "Basket EVROKUP"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "primorje",
+      "zivinice"
+    ],
+    "comp": "Basket"
   },
   {
     "data": "2026-12-29",
