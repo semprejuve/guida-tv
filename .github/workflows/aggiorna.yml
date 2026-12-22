@@ -38,7 +38,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Scarica i file del sito
         uses: actions/checkout@v5
@@ -52,7 +52,7 @@ jobs:
         run: pip install --no-cache-dir requests beautifulsoup4 curl_cffi biathlonresults lxml
 
       - name: Cache feed EPG XMLTV (riusa fino a 4 ore)
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: /tmp/epg_cache
           key: epg-${{ runner.os }}-${{ github.run_id }}
