@@ -1,7 +1,71 @@
 {
-  "aggiornato": "22/12/2026 11:19",
-  "totale": 46,
+  "aggiornato": "22/12/2026 15:25",
+  "totale": 48,
   "notizie": [
+    {
+      "titolo": "Telefe trasmetterà i Mondiali di calcio femminile 2027 che si terranno in Brasile",
+      "titolo_orig": "Telefe transmitirá el Mundial Femenino de fútbol 2027 que se disputará en Brasil",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTdpQm80Y2hjaE5GS2N0dkpvdmxMLWpFVk9ueFJkak5ZaEtwRDhKYnZscGlhLVJzbGQ4aTdQWkRMVHB5OTZpUGIxTmRXZUhrZk1lanZGOExWN3J1U0ltRy0yWU5jT280QTFCRXE4QXNDQndXV0hWMkdWdU5fTzRTSW9ya1NPQ2ZINlMxSVBjOEV3RDVTYTdzQi0yUkNSX0oyVjZYRlhtY19hUmR5U0w0bnFxbmlyVHpoRkHSAboBQVVfeXFMTVk3aUJvNGNoY2hORktjdHZKb3ZsTC1qRVZPbnhSZGpOWWhLcEQ4SmJ2bHBpYS1Sc2xkOGk3UFpETFRweTk2aVBiMU5kV2VIa2ZNZWp2RjhMVjdydVNJbUctMllOY09vNEExQkVxOEFzQ0J3V1dIVjJHVnVOX080U0lvcmtTT0NmSDZTMUlQYzhFd0Q1U2E3c0ItMlJDUl9KMlY2WEZYbWNfYVJkeVNMNG5xcW5pclR6aEZB?oc=5",
+      "fonte": "11 Noticias",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "14:12",
+      "ts": 1797945167,
+      "canali": [
+        "Telefe"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "RTL Croazia e Voyo si assicurano i diritti esclusivi per l'Europa League",
+      "titolo_orig": "RTL Croatia and Voyo secure exclusive Europa League rights",
+      "riassunto": "RTL Croazia e la sua piattaforma di streaming Voyo si sono assicurati i diritti esclusivi di trasmissione croata della UEFA Europa League e della UEFA Conference League a partire dall'autunno 2027. L'accordo quadriennale copre ogni partita in entrambi...",
+      "url": "https://www.broadbandtvnews.com/2026/12/22/rtl-croatia-and-voyo-secure-exclusive-europa-league-rights/",
+      "fonte": "Broadband TV News",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "13:32",
+      "ts": 1797942746,
+      "canali": [
+        "RTL"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti tv: la scelta di beIN Sports provoca una nuova rottura",
+      "titolo_orig": "Droits TV: le choix beIN Sports provoque une nouvelle cassure",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3VQX1hYMXRqbDk4bDRZSVljeUJkSm1xUTdaUjA1OUNnbHJpVjlwYnhXNnhuWS01NzEzYlA1ZmxOejZWdjdPcGsycWJTeldubXpubktDWTFyWHhidk5ETldWMmdxR3lmWkFZbUNZUl9RT1FaazZTTXU4VF9XZ3MwdmJScnRGQ0FxaGdRZXNHSTZQblJhZy14Vmg5VUR6eEJxY0lTdXUxUktJeGlHV1E?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "12:47",
+      "ts": 1797940020,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "France Télévisions rinnova la Coupe de France per 5 stagioni",
+      "titolo_orig": "France Télévisions renews Coupe de France for 5 seasons",
+      "riassunto": "France Télévisions ha rinnovato la sua partnership nazionale con la Federcalcio francese come emittente ufficiale in chiaro della Coppa di Francia per le prossime cinque stagioni. L'accordo rinnovato include anche...",
+      "url": "https://www.advanced-television.com/2026/12/22/france-televisions-renews-for-five-seasons/",
+      "fonte": "Advanced Television",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "12:00",
+      "ts": 1797937200,
+      "canali": [
+        "France Télévisions"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "HBO Max trasmetterà 77 partite della Libertadores a partire dal 2027",
       "titolo_orig": "HBO Max transmitirá 77 jogos da Libertadores a partir de 2027",
@@ -33,22 +97,6 @@
         "HBO Max"
       ],
       "lingua": "IT"
-    },
-    {
-      "titolo": "France Télévisions mantiene i diritti della Coupe de France fino al 2031",
-      "titolo_orig": "France Télévisions retains Coupe de France rights until 2031",
-      "riassunto": "France Télévisions ha rinnovato il suo accordo di trasmissione con la Federcalcio francese (FFF), assicurandosi i diritti esclusivi in ​​chiaro della Coupe de France per altre cinque stagioni, fino al 2031. L'accordo...",
-      "url": "https://www.broadbandtvnews.com/2026/12/21/france-televisions-retains-coupe-de-france-rights-until-2031/",
-      "fonte": "Broadband TV News",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "21/12/2026",
-      "ora_str": "13:36",
-      "ts": 1797856619,
-      "canali": [
-        "France Télévisions"
-      ],
-      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Coppa d’Africa 2027, a Sportitalia i diritti in esclusiva: tutte le partite in chiaro sul canale 60",
@@ -84,22 +132,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
-      "fonte": "DAZN",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "19/12/2026",
-      "ora_str": "14:50",
-      "ts": 1797688200,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
       "titolo_orig": "Ligue Europa, Euro 2028, Coupe du monde 2030… beIN Sports lance 15 nouvelles chaînes dès janvier pour diffuser ses nouvelles compétitions",
       "riassunto": "",
@@ -130,6 +162,20 @@
         "Netflix"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "18/12/2026",
+      "ora_str": "12:01",
+      "ts": 1797591676,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "Critiche ai diritti televisivi, sostegno a Philippe Diallo... Il presidente della Liga Javier Tebas si pronuncia sullo stato del calcio francese",
@@ -310,8 +356,8 @@
       "categoria": "EXTRA",
       "italia": false,
       "data_str": "14/12/2026",
-      "ora_str": "11:50",
-      "ts": 1797245453,
+      "ora_str": "09:00",
+      "ts": 1797235200,
       "canali": [
         "Sky Sport"
       ],
@@ -365,22 +411,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "“Una vera boccata d'aria fresca”, Létang riassapora l'accordo sui diritti tv e il ritorno di beIN Sports",
-      "titolo_orig": "\"Une véritable bouffée d'oygène\", Létang savoure l'accord sur les droits TV et le retour de beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ05pUnVFS2xpQldnUlg3MzNDQ3ctWUwzazF5QmF5YVBzcWFLTUtFV2xGWUs3OXhFbWFLVzZydVNCd21yemFHNUlWSUpVNVVKZmtOSXg0TnBVNExyYnBhRFpPcmh1TGszOW52cXJoTC1seWpTSHktem1DSjZuSmJTU3E4NE92MXEzRGg5bFlBR1ExaGpMTG5oNDJNMGlSOFFxMzhacTVLVWxUVWNhMjFjblN4aHFybmdXUDhzcDRnUzVqb1dqa3MyN0dfSjB2bVBGNTdxeGxwNENveFRnTE1EN1d3R3NaODNxWVBjSVlKemU?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti TV: un altro big della Ligue 1 sfonda la LFP",
       "titolo_orig": "Droits TV: un autre gros club de Ligue 1 cartonne la LFP",
       "riassunto": "",
@@ -426,6 +456,22 @@
       "lingua": "IT"
     },
     {
+      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
+      "fonte": "Gazzetta del Sud",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "16:00",
+      "ts": 1796828421,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -453,22 +499,6 @@
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
-      "fonte": "Gazzetta del Sud",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "DAZN"
-      ],
       "lingua": "IT"
     },
     {
