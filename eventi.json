@@ -133,6 +133,18 @@
   },
   {
     "data": "2026-12-22",
+    "ora": "01:14",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally Italia Sardegna (Italia)",
+    "evento": "WRC Rally - Prove Speciali (Rally Italia Sardegna (Italia))",
+    "paese": "Italia",
+    "canale": "ACI Sport TV",
+    "link": "https://www.acisport.it/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
+  },
+  {
+    "data": "2026-12-22",
     "ora": "02:15",
     "sport": "Football Americano",
     "competizione": "NFL • Week 15",
@@ -406,18 +418,6 @@
     "link": "https://www.raiplay.it/dirette/rai2",
     "tipo": "free",
     "descrizione": "Gara di velocità tecnica su manche unica (Supergigante) valida per la Coppa del Mondo FIS."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "11:00",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Prove Speciali (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-22",
@@ -795,13 +795,13 @@
     "data": "2026-12-22",
     "ora": "17:00",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "Bahçeşehir Koleji - KK Bosna",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Bahcesehir College Istanbul - BOSNA BH Telecom Sarajevo",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1263,13 +1263,13 @@
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "Aquila Trento - Bourg en Bresse",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1299,13 +1299,13 @@
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "Aquila Trento - Bourg en Bresse",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
     "paese": "Italia",
     "canale": "Sky Sport Max",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1490,18 +1490,6 @@
   {
     "data": "2026-12-22",
     "ora": "20:00",
-    "sport": "Basket",
-    "competizione": "Eurolega",
-    "evento": "Euroleague - R19",
-    "paese": "Emirati Arabi",
-    "canale": "Dubai Sports 1",
-    "link": "https://www.awaan.ae/",
-    "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -1634,6 +1622,30 @@
   {
     "data": "2026-12-22",
     "ora": "20:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (2ª Manche)",
+    "paese": "Germania",
+    "canale": "Eurosport 1 DE",
+    "link": "https://www.eurosport.de/",
+    "tipo": "pay",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Recoletas Salud San Pablo Burgos - Baglietto Derthona Tortona",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
     "sport": "Pallamano",
     "competizione": "Supercoppa Italiana",
     "evento": "Cassano Magnago - Albatro Siracusa",
@@ -1642,18 +1654,6 @@
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
     "descrizione": "Supercoppa Italiana di pallamano (gara secca che assegna il trofeo stagionale FIGH)."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:30",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Virtus Bologna - Real Madrid",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1683,13 +1683,13 @@
     "data": "2026-12-22",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "San Pablo Burgos - Tortona",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Recoletas Salud San Pablo Burgos - Baglietto Derthona Tortona",
     "paese": "Italia",
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1971,13 +1971,13 @@
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "BC Roma - Manresa",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Roma Basket - Kids&Us Manresa",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1995,13 +1995,13 @@
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "BC Roma - Manresa",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Roma Basket - Kids&Us Manresa",
     "paese": "Italia",
     "canale": "Sky Sport Max",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -2067,13 +2067,13 @@
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Basket EVROKUP",
-    "evento": "Roma - Manresa",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Roma Basket - Kids&Us Manresa",
     "paese": "Serbia",
     "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (Basket EVROKUP)."
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -2344,30 +2344,6 @@
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Toronto - Detroit",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Pistons - Thunder",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "01:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
     "evento": "St. Louis Blues - Tampa Bay Lightning",
     "paese": "USA",
     "canale": "TNT",
@@ -2398,6 +2374,30 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "02:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Oklahoma City Thunder - Detroit Pistons",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (Basket)."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "02:00",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Oklahoma City Thunder - Detroit Pistons",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Incontro di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-23",
@@ -2464,18 +2464,6 @@
     "ora": "03:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
-    "evento": "Vegas - Anaheim",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 1",
-    "link": "https://www.premiersports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Hockey su ghiaccio (NHL)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "03:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
     "evento": "Vegas Golden Knights - Anaheim Ducks",
     "paese": "USA",
     "canale": "TNT",
@@ -2499,25 +2487,13 @@
     "data": "2026-12-23",
     "ora": "04:30",
     "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Mavericks - Warriors",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "04:30",
-    "sport": "Basket",
-    "competizione": "NBA",
+    "competizione": "Basket",
     "evento": "Golden State Warriors - Dallas Mavericks",
     "paese": "Italia",
     "canale": "Sky Sport Basket",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Incontro di pallacanestro (NBA)."
+    "descrizione": "Incontro di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-23",
@@ -2545,30 +2521,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "05:05",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "08:00",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Ben Stokes Special",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "08:05",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
@@ -2590,30 +2542,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Adelaide.S - Sydney.T",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Adelaide.S - Sydney.T",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-23",
@@ -2717,18 +2645,6 @@
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Pomeridiana",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Campionato del Mondo PDC di freccette dall'Alexandra Palace di Londra (tabellone ad eliminazione diretta)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Pomeridiana",
     "paese": "Serbia",
     "canale": "Arena Sport 5 RS",
     "link": "https://www.tvarenasport.com/",
@@ -2745,18 +2661,6 @@
     "canale": "Club RTL",
     "link": "https://www.rtlplay.be/",
     "tipo": "free",
-    "descrizione": "Prova del circuito internazionale di Ciclocross (X2O / Coppa del Mondo)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "13:45",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross",
-    "evento": "Ciclocross Donne Élite",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
     "descrizione": "Prova del circuito internazionale di Ciclocross (X2O / Coppa del Mondo)."
   },
   {
@@ -2806,18 +2710,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "15:00",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross",
-    "evento": "Ciclocross Uomini Élite",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Prova del circuito internazionale di Ciclocross (X2O / Coppa del Mondo)."
   },
   {
     "data": "2026-12-23",
@@ -2890,18 +2782,6 @@
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
     "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "17:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Uomini",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-23",
@@ -3046,6 +2926,30 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Incontro di pallacanestro (Basket)."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Basket",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Tofas Bursa - Napoli",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Basket",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Tofas Bursa - Napoli",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
   },
   {
     "data": "2026-12-23",
@@ -3218,18 +3122,6 @@
   {
     "data": "2026-12-23",
     "ora": "20:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Serale",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Campionato del Mondo PDC di freccette dall'Alexandra Palace di Londra (tabellone ad eliminazione diretta)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Jacksonville State Gamecocks - Louisiana Ragin' Cajuns",
@@ -3274,6 +3166,18 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di College Football (NCAA Football • Bowl / Playoff)."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:23",
+    "sport": "Motorsport",
+    "competizione": "WRC Rally • Rally d'Italia (Roma)",
+    "evento": "WRC Rally - Prove Speciali (Rally d'Italia (Roma))",
+    "paese": "Italia",
+    "canale": "ACI Sport TV",
+    "link": "https://www.acisport.it/",
+    "tipo": "pay",
+    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-23",
@@ -3589,18 +3493,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "05:10",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "07:34",
     "sport": "Basket",
     "competizione": "Basket",
@@ -3634,30 +3526,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Incontro di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Melbourne.R - Hobart.H",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "09:10",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL Melbourne.R - Hobart.H",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-24",
@@ -3706,18 +3574,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "13:15",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Ben Stokes Special",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket."
   },
   {
     "data": "2026-12-24",
@@ -3901,18 +3757,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "20:00",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Tappa 1 (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "20:30",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
@@ -3997,18 +3841,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "00:15",
-    "sport": "Cricket",
-    "competizione": "Cricket",
-    "evento": "Ben Stokes Special",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Cricket",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Cricket."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "00:18",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -4078,18 +3910,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "16:00",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Tappa 1 (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-25",
