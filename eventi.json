@@ -817,6 +817,18 @@
   },
   {
     "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Basket",
+    "competizione": "Eurocup • 11ª Giornata",
+    "evento": "Bahcesehir College Istanbul - BOSNA BH Telecom Sarajevo",
+    "paese": "Turchia",
+    "canale": "TRT Spor",
+    "link": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor",
+    "tipo": "free",
+    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+  },
+  {
+    "data": "2026-12-22",
     "ora": "17:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
@@ -1502,18 +1514,6 @@
   {
     "data": "2026-12-22",
     "ora": "20:00",
-    "sport": "Basket",
-    "competizione": "Eurolega",
-    "evento": "Euroleague - R19",
-    "paese": "Emirati Arabi",
-    "canale": "Dubai Sports 1",
-    "link": "https://www.awaan.ae/",
-    "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -1642,6 +1642,18 @@
     "link": "https://www.youtube.com/@xsports.brasil",
     "tipo": "free",
     "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (2ª Manche)",
+    "paese": "Germania",
+    "canale": "Eurosport 1 DE",
+    "link": "https://www.eurosport.de/",
+    "tipo": "pay",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-22",
@@ -1791,6 +1803,18 @@
     "data": "2026-12-22",
     "ora": "20:45",
     "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (Gara 2)",
+    "paese": "Canada",
+    "canale": "CBC Gem",
+    "link": "https://gem.cbc.ca/live",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:45",
+    "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Courchevel",
     "evento": "Slalom Donne (2ª Manche) - Courchevel",
     "paese": "Italia",
@@ -1870,6 +1894,18 @@
     "link": "https://www.raiplay.it/dirette",
     "tipo": "free",
     "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:45",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (Gara 2)",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-22",
@@ -2581,6 +2617,18 @@
   },
   {
     "data": "2026-12-23",
+    "ora": "09:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (2ª Manche)",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-23",
     "ora": "10:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Courchevel",
@@ -2593,18 +2641,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "12:00",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Corto",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "12:25",
     "sport": "Pallamano",
     "competizione": "Pallamano Femminile",
@@ -2614,18 +2650,6 @@
     "link": "https://play.tv2.dk/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano Femminile)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "12:45",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero Uomini",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
   },
   {
     "data": "2026-12-23",
@@ -2713,18 +2737,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "13:55",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero Donne",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -2741,23 +2753,23 @@
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
     "evento": "Fatih Karagümrük - Rizespor",
+    "paese": "Croazia",
+    "canale": "SportKlub 5 HR",
+    "link": "https://sportklub.n1info.hr/",
+    "tipo": "pay",
+    "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Turchia",
+    "evento": "Fatih Karagümrük - Rizespor",
     "paese": "Turchia",
     "canale": "A Spor",
     "link": "https://www.aspor.com.tr/webtv/canli-yayin",
     "tipo": "free",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "16:50",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
   },
   {
     "data": "2026-12-23",
@@ -2823,13 +2835,13 @@
     "data": "2026-12-23",
     "ora": "17:30",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Gigante Uomini (1ª Manche)",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
-    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-23",
@@ -3085,6 +3097,18 @@
   },
   {
     "data": "2026-12-23",
+    "ora": "18:55",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Combinata Nordica (Gara 1)",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
+  },
+  {
+    "data": "2026-12-23",
     "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Calcio GRČKA LIGA",
@@ -3094,18 +3118,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio GRČKA LIGA in diretta."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "19:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Combinata Nordica (Gara 2)",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Tappa di Coppa del Mondo FIS di Combinata Nordica (salto + fondo)."
   },
   {
     "data": "2026-12-23",
@@ -3291,6 +3303,18 @@
     "data": "2026-12-23",
     "ora": "20:45",
     "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Madonna di Campiglio",
+    "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
+    "paese": "Canada",
+    "canale": "CBC Gem",
+    "link": "https://gem.cbc.ca/live",
+    "tipo": "free",
+    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:45",
+    "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
     "evento": "Slalom Gigante Uomini (2ª Manche)",
     "paese": "Italia",
@@ -3327,6 +3351,18 @@
     "data": "2026-12-23",
     "ora": "21:00",
     "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Uomini (Gara 2)",
+    "paese": "Canada",
+    "canale": "CBC Gem",
+    "link": "https://gem.cbc.ca/live",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "21:00",
+    "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
     "paese": "Italia",
@@ -3358,6 +3394,18 @@
     "link": "https://www.raiplay.it/dirette/rai2",
     "tipo": "free",
     "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "21:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Uomini (Gara 2)",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-23",
@@ -3579,37 +3627,37 @@
     "data": "2026-12-24",
     "ora": "09:30",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
-    "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "10:10",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Gigante Uomini (1ª Manche) - Madonna di Campiglio",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (2ª Manche)",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
-    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-24",
-    "ora": "12:00",
+    "ora": "10:30",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Gigante Uomini (1ª Manche)",
     "paese": "Italia",
-    "canale": "Eurosport 2 IT",
-    "link": "https://www.discoveryplus.com/it/sport",
-    "tipo": "pay",
-    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Gigante Uomini (2ª Manche)",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2026-12-24",
@@ -3625,18 +3673,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "13:30",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Corto",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -3649,18 +3685,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "14:05",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero Uomini",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "14:50",
     "sport": "Rugby",
     "competizione": "Rugby",
@@ -3670,18 +3694,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "15:15",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero Donne",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
   },
   {
     "data": "2026-12-24",
@@ -3721,18 +3733,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "18:15",
-    "sport": "Pattinaggio",
-    "competizione": "Coppa del Mondo",
-    "evento": "Pattinaggio di Figura • Programma Libero",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Competizione internazionale ISU di Pattinaggio di Figura su ghiaccio."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
@@ -3752,6 +3752,18 @@
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay",
+    "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Coppa di Turchia",
+    "evento": "Beşiktaş - Eskişehirspor",
+    "paese": "Croazia",
+    "canale": "SportKlub 1 HR",
+    "link": "https://sportklub.n1info.hr/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
   },
@@ -4422,7 +4434,7 @@
     "competizione": "Coppa di Turchia",
     "evento": "Aldershot Town - Woking",
     "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
+    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
@@ -4434,7 +4446,7 @@
     "competizione": "Coppa di Turchia",
     "evento": "Eastleigh - Worthing",
     "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
+    "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası, coppa nazionale turca ad eliminazione diretta / gironi."
@@ -4761,6 +4773,18 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Fulham - Brighton",
+    "paese": "Nigeria",
+    "canale": "SportyTV",
+    "link": "https://www.sportytv.com/",
+    "tipo": "free",
     "descrizione": "Massima serie del campionato inglese di calcio."
   },
   {
@@ -5194,6 +5218,18 @@
     "link": "https://www.cbssports.com/cbssn/",
     "tipo": "pay",
     "descrizione": "Massima divisione del campionato scozzese."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "19:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Courchevel",
+    "evento": "Slalom Donne (2ª Manche) - Courchevel",
+    "paese": "Canada",
+    "canale": "CBC Gem",
+    "link": "https://gem.cbc.ca/live",
+    "tipo": "free",
+    "descrizione": "Slalom speciale in notturna di Coppa del Mondo FIS (due manche: somma dei tempi)."
   },
   {
     "data": "2026-12-26",

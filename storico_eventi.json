@@ -35164,8 +35164,8 @@
     "ora": "20:00",
     "sport": "College Football",
     "pair": [
-      "eastcarolinapirates",
-      "southcarolinagamecocks"
+      "eastcarolina",
+      "southcarolina"
     ],
     "comp": "NCAA Football"
   },
@@ -35174,7 +35174,7 @@
     "ora": "21:00",
     "sport": "Basket",
     "pair": [
-      "dubaibasket",
+      "dubaibasketball",
       "realmadrid"
     ],
     "comp": "Eurolega"
@@ -35220,124 +35220,84 @@
     "comp": "Eurolega"
   },
   {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
     "pair": [
-      "acquasantannacuneo",
-      "cisternavolley"
+      "balkanbotevgrad",
+      "kidsmanresa"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-26",
-    "ora": "18:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
     "pair": [
-      "cisternavolley",
-      "perugia"
+      "maximaroma",
+      "siauliai"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-20",
-    "ora": "18:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "Basket",
     "pair": [
-      "cisternavolley",
-      "verona"
+      "lalagunatenerife",
+      "venice"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "Basket",
     "pair": [
-      "civitanova",
-      "verona"
+      "bagliettoderthonatortona",
+      "rostockseawolves"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-26",
-    "ora": "18:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "19:30",
+    "sport": "Basket",
     "pair": [
-      "acquasantannacuneo",
-      "modena"
+      "bahcesehircollege",
+      "paokthessaloniki"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-20",
-    "ora": "16:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "19:30",
+    "sport": "Basket",
     "pair": [
-      "acquasantannacuneo",
-      "trento"
+      "coseajlbourgenbresse",
+      "ninerschemnitz"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-13",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "pair": [
-      "olimpiamilano",
-      "piacenza"
-    ],
-    "comp": "SuperLega"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "18:00",
-    "sport": "Pallavolo",
-    "pair": [
-      "piacenza",
-      "tinetpratadipordenone"
-    ],
-    "comp": "SuperLega"
-  },
-  {
-    "data": "2026-12-26",
+    "data": "2026-12-29",
     "ora": "19:00",
-    "sport": "Pallavolo",
+    "sport": "Basket",
     "pair": [
-      "piacenza",
-      "trento"
+      "buducnostvolipodgorica",
+      "dolomitienergiatrento"
     ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
-    "data": "2026-12-27",
-    "ora": "18:00",
-    "sport": "Pallavolo",
+    "data": "2026-12-29",
+    "ora": "17:30",
+    "sport": "Basket",
     "pair": [
-      "monza",
-      "olimpiamilano"
+      "londonlions",
+      "turktelekom"
     ],
-    "comp": "SuperLega"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "pair": [
-      "padova",
-      "tinetpratadipordenone"
-    ],
-    "comp": "SuperLega"
-  },
-  {
-    "data": "2026-12-13",
-    "ora": "17:00",
-    "sport": "Pallavolo",
-    "pair": [
-      "modena",
-      "tinetpratadipordenone"
-    ],
-    "comp": "SuperLega"
+    "comp": "Eurocup"
   },
   {
     "data": "2026-12-29",
@@ -35358,6 +35318,256 @@
       "tottenham"
     ],
     "comp": ""
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "bilbao",
+      "igokea"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "06:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolinahurricanes",
+      "vegasgoldenknights"
+    ],
+    "comp": "NHL • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "10:25",
+    "sport": "Calcio",
+    "pair": [
+      "norway",
+      "szenegal"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "13:30",
+    "sport": "Rugby",
+    "pair": [
+      "wakefieldtrinity",
+      "warringtonwolves"
+    ],
+    "comp": "Rugby • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "18:00",
+    "sport": "Rugby",
+    "pair": [
+      "australien",
+      "neuseeland"
+    ],
+    "comp": "Coppa del Mondo • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:15",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "bostonceltics",
+      "miamiheat"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "21:25",
+    "sport": "Calcio",
+    "pair": [
+      "france",
+      "norway"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "23:00",
+    "sport": "Basket",
+    "pair": [
+      "losangeleslakers",
+      "philadelphia76ers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "prime",
+      "sds"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "18:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "clemson",
+      "virginia"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "eastcarolinapirates",
+      "southcarolinagamecocks"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "maximaroma",
+      "siauliaibasket"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "cisternavolley",
+      "perugia"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "olimpiamilano",
+      "piacenza"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "padova",
+      "tinetpratadipordenone"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "acquasantannacuneo",
+      "trento"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "civitanova",
+      "verona"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "19:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "piacenza",
+      "trento"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "piacenza",
+      "tinetpratadipordenone"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "monza",
+      "olimpiamilano"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "cisternavolley",
+      "verona"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "acquasantannacuneo",
+      "modena"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "17:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "modena",
+      "tinetpratadipordenone"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-13",
+    "ora": "18:00",
+    "sport": "Pallavolo",
+    "pair": [
+      "acquasantannacuneo",
+      "cisternavolley"
+    ],
+    "comp": "SuperLega"
   },
   {
     "data": "2026-12-29",
@@ -35441,16 +35651,6 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "20:00",
-    "sport": "Basket",
-    "pair": [
-      "bilbao",
-      "igokea"
-    ],
-    "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-22",
     "ora": "20:30",
     "sport": "Pallamano",
     "pair": [
@@ -35490,16 +35690,6 @@
     "comp": "Basket"
   },
   {
-    "data": "2026-12-25",
-    "ora": "16:00",
-    "sport": "Motorsport",
-    "pair": [
-      "tappa",
-      "wrcrally"
-    ],
-    "comp": "WRC Rally • Rally de Portugal (Portogallo)"
-  },
-  {
     "data": "2026-12-27",
     "ora": "15:00",
     "sport": "Basket",
@@ -35510,114 +35700,14 @@
     "comp": "BBL Bundesliga (Basket)"
   },
   {
-    "data": "2026-12-28",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "pair": [
-      "prime",
-      "sds"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "18:00",
-    "sport": "College Basket (NCAA)",
-    "pair": [
-      "clemson",
-      "virginia"
-    ],
-    "comp": "NCAA Basket"
-  },
-  {
     "data": "2026-12-29",
     "ora": "21:00",
     "sport": "Basket",
     "pair": [
-      "dubaibasketball",
+      "dubaibasket",
       "realmadrid"
     ],
     "comp": "Eurolega"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "balkanbotevgrad",
-      "kidsmanresa"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "maximaroma",
-      "siauliaibasket"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
-    "sport": "Basket",
-    "pair": [
-      "lalagunatenerife",
-      "venice"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
-    "sport": "Basket",
-    "pair": [
-      "bagliettoderthonatortona",
-      "rostockseawolves"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "19:30",
-    "sport": "Basket",
-    "pair": [
-      "bahcesehircollege",
-      "paokthessaloniki"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "19:30",
-    "sport": "Basket",
-    "pair": [
-      "coseajlbourgenbresse",
-      "ninerschemnitz"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "19:00",
-    "sport": "Basket",
-    "pair": [
-      "buducnostvolipodgorica",
-      "dolomitienergiatrento"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "17:30",
-    "sport": "Basket",
-    "pair": [
-      "londonlions",
-      "turktelekom"
-    ],
-    "comp": "Eurocup"
   },
   {
     "data": "2026-12-22",
