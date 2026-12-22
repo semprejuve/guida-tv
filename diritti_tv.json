@@ -1,6 +1,6 @@
 {
-  "aggiornato": "22/12/2026 21:57",
-  "totale": 50,
+  "aggiornato": "22/12/2026 22:09",
+  "totale": 55,
   "notizie": [
     {
       "titolo": "Calcio Supercoppa Italiana 2026, Finale Inter - Lazio (diretta tv esclusiva Canale 5)",
@@ -83,6 +83,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Mondiali Hockey U20 2027 (26/12 – 5/1): copertura gratuita su ČT sport, ČT sport Plus e iVysílání",
+      "titolo_orig": "",
+      "riassunto": "Dal 26 dicembre 2026 al 5 gennaio 2027 (Edmonton & Red Deer): dirette gratuite sulla TV pubblica ceca (app iVysílání / ČT sport Plus, geoblocco Rep. Ceca) con tutte le gare della Rep. Ceca, fase finale e selezioni del torneo.",
+      "url": "https://sport.ceskatelevize.cz/",
+      "fonte": "Česká televize • iVysílání",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "10:00",
+      "ts": 1797930000,
+      "canali": [
+        "ČT sport / iVysílání"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "HBO Max trasmetterà 77 partite della Libertadores a partire dal 2027",
       "titolo_orig": "HBO Max transmitirá 77 jogos da Libertadores a partir de 2027",
       "riassunto": "",
@@ -111,6 +127,23 @@
       "ts": 1797877320,
       "canali": [
         "HBO Max"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "NHL 2026-27: Sportsnet e YouTube trasmettono GRATIS 4 grandi eventi in simulcast (Canada)",
+      "titolo_orig": "Sportsnet and YouTube Announce Digital Simulcast of 2026-27 NHL Tentpole Events",
+      "riassunto": "Diretta gratuita su YouTube Canada (@Sportsnet, geoblocco CA) per Winter Classic (31/12/2026, 00:00 CET), All-Star Skills (5/02/2027), All-Star Game (6/02/2027) e Stadium Series (20/02/2027).",
+      "url": "https://www.rogerssportsandmedia.com/the-latest/sportsnet-and-youtube-announce-digital-simulcast-of-2026-27-nhl-tentpole-events/",
+      "fonte": "Rogers Sports & Media",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "14:00",
+      "ts": 1797858000,
+      "canali": [
+        "Sportsnet (YouTube)",
+        "YouTube"
       ],
       "lingua": "IT"
     },
@@ -475,6 +508,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "“Una vera boccata d'aria fresca”, Létang riassapora l'accordo sui diritti tv e il ritorno di beIN Sports",
+      "titolo_orig": "\"Une véritable bouffée d'oygène\", Létang savoure l'accord sur les droits TV et le retour de beIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ05pUnVFS2xpQldnUlg3MzNDQ3ctWUwzazF5QmF5YVBzcWFLTUtFV2xGWUs3OXhFbWFLVzZydVNCd21yemFHNUlWSUpVNVVKZmtOSXg0TnBVNExyYnBhRFpPcmh1TGszOW52cXJoTC1seWpTSHktem1DSjZuSmJTU3E4NE92MXEzRGg5bFlBR1ExaGpMTG5oNDJNMGlSOFFxMzhacTVLVWxUVWNhMjFjblN4aHFybmdXUDhzcDRnUzVqb1dqa3MyN0dfSjB2bVBGNTdxeGxwNENveFRnTE1EN1d3R3NaODNxWVBjSVlKemU?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "10/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796889600,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti TV: un altro big della Ligue 1 sfonda la LFP",
       "titolo_orig": "Droits TV: un autre gros club de Ligue 1 cartonne la LFP",
       "riassunto": "",
@@ -634,6 +683,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
       "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
       "riassunto": "",
@@ -654,20 +717,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
       "fonte": "RMC Sport",
       "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -786,6 +835,36 @@
         "BBC"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Al via gli ottavi di finale di Coppa Italia: tre gare in esclusiva in chiaro su Mediaset",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2FJdW03UzFmTXQyTy1XSkw0TmowRUlBU05sS1NyNVYyWjFvMGdhT3h2aHhfT1ZrNURHaHBlX01ianhzWWp2NHdjQ19lbDNqZUx1ZjJMaUEyMFFFQkgybmtJemFHZ2ZIcHBLZHloUUlCY0RHcm1PRkQwOXZZSmh1TEo5V2ZCYzVhWVFKcEhsVGpHWXRNSy0w?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "30/11/2026",
+      "ora_str": "09:00",
+      "ts": 1796025600,
+      "canali": [
+        "Mediaset"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Diritti tv Coppa Italia 2027/2030: i bandi sono due con apertura anche alle reti pay",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnViYUZTaXlMa09JSXJYWVdpN3FMSmdsUjg0TEZuUmlvV2hZZHF1ZHVhaWV0c0VPLXV4NXlVOWJ6b2FKTUt5d01faU9RYkxmRzdQT2U1WXNSSmQwUWJnZXFERS1NTlBycEhUSFk4bmxMVUFqUnNjeFJzdlFxMERWM2cxRm1rODloOXFDa1lQOEVhZnRPN3V1VkExVFdfeWljYkVtajM3UEdCbW1GaV9Od29odWJDSWg2UWN2Tk5aWjI2aWs?oc=5",
+      "fonte": "Calcio Casteddu",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "25/11/2026",
+      "ora_str": "09:00",
+      "ts": 1795593600,
+      "canali": [],
+      "lingua": "IT"
     }
   ]
 }

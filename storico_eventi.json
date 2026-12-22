@@ -35700,16 +35700,6 @@
     "comp": "BBL Bundesliga (Basket)"
   },
   {
-    "data": "2026-12-29",
-    "ora": "21:00",
-    "sport": "Basket",
-    "pair": [
-      "dubaibasket",
-      "realmadrid"
-    ],
-    "comp": "Eurolega"
-  },
-  {
     "data": "2026-12-22",
     "ora": "01:35",
     "sport": "Pallanuoto",
@@ -35740,24 +35730,24 @@
     "comp": "Coppa Italia Femminile • Quarti"
   },
   {
-    "data": "2026-12-22",
-    "ora": "20:50",
+    "data": "2026-12-23",
+    "ora": "18:00",
     "sport": "Calcio",
     "pair": [
-      "intermilao",
-      "lazio"
+      "cibona",
+      "galatasaray"
     ],
-    "comp": "Supercoppa"
+    "comp": "Champions League"
   },
   {
-    "data": "2026-12-26",
-    "ora": "13:30",
+    "data": "2026-12-23",
+    "ora": "19:00",
     "sport": "Calcio",
     "pair": [
-      "clubbrugge",
-      "sportingcharleroi"
+      "aek",
+      "olympiacos"
     ],
-    "comp": "Calcio"
+    "comp": "Calcio GRČKA LIGA"
   },
   {
     "data": "2026-12-26",
@@ -35791,16 +35781,6 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "pair": [
-      "anderlecht",
-      "sinttruiden"
-    ],
-    "comp": "Calcio"
-  },
-  {
-    "data": "2026-12-27",
     "ora": "17:00",
     "sport": "Pallavolo",
     "pair": [
@@ -35808,16 +35788,6 @@
       "vallefoglia"
     ],
     "comp": "LVF A1"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "pair": [
-      "gent",
-      "royalantwerp"
-    ],
-    "comp": "Calcio"
   },
   {
     "data": "2026-12-27",
