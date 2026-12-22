@@ -1,7 +1,39 @@
 {
-  "aggiornato": "22/12/2026 15:25",
-  "totale": 48,
+  "aggiornato": "22/12/2026 21:19",
+  "totale": 50,
   "notizie": [
+    {
+      "titolo": "Calcio Supercoppa Italiana 2026, Finale Inter - Lazio (diretta tv esclusiva Canale 5)",
+      "titolo_orig": "",
+      "riassunto": "Nerazzurri e biancocelesti si contendono in diretta su Canale 5 l’EA SPORTS FC Supercup al Meazza, nella terza finale tra le due squadre dopo i successi laziali del 2000 e del 2009. Tutto in 90 minuti, o forse più:...",
+      "url": "https://www.digital-news.it/news/sport/55320/calcio-supercoppa-italiana-2026-finale-inter-lazio-diretta-tv-esclusiva-canale-5",
+      "fonte": "Digital-News",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "19:30",
+      "ts": 1797964200,
+      "canali": [
+        "Mediaset"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Ligue 1: il presidente dell'OM considera “molto preoccupante” l'accordo sui diritti tv con beIN Sports",
+      "titolo_orig": "Ligue 1: le président de l’OM juge \"très préoccupant\" l’accord sur les droits TV avc beIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd2pEX3dWVEZnWVNlVzZMWkF4d0t0TlN1QzVVT2tmUWVPbHBMNEY1OGFSMm1pX1hLSWZKajdxcnA3TzUyajBnVVYzMlBQejhmOVBaalVCRFdBeWtFaDdqcXlTZ3RsZkEtS2ZQMFBYTzJFZzdhM0JKSXV5Yks4UDF5cFp1dHRNUm5xcUNlcnV1VDllSGpOS1o5QS1zQjZ6Uy1XUmtKUWd0NzN1QnZMRzZkMWRsX29yRnBmNnpLM1FXZmV6ZmVzbXFLbjhnNEtYYW9xQ3NvTkVFYkhSZlBBeGw4VHZVWHU1aDg?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "16:32",
+      "ts": 1797953540,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Telefe trasmetterà i Mondiali di calcio femminile 2027 che si terranno in Brasile",
       "titolo_orig": "Telefe transmitirá el Mundial Femenino de fútbol 2027 que se disputará en Brasil",
@@ -11,8 +43,8 @@
       "categoria": "COPPE",
       "italia": false,
       "data_str": "22/12/2026",
-      "ora_str": "14:12",
-      "ts": 1797945167,
+      "ora_str": "14:13",
+      "ts": 1797945237,
       "canali": [
         "Telefe"
       ],
@@ -47,22 +79,6 @@
       "ts": 1797940020,
       "canali": [
         "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "France Télévisions rinnova la Coupe de France per 5 stagioni",
-      "titolo_orig": "France Télévisions renews Coupe de France for 5 seasons",
-      "riassunto": "France Télévisions ha rinnovato la sua partnership nazionale con la Federcalcio francese come emittente ufficiale in chiaro della Coppa di Francia per le prossime cinque stagioni. L'accordo rinnovato include anche...",
-      "url": "https://www.advanced-television.com/2026/12/22/france-televisions-renews-for-five-seasons/",
-      "fonte": "Advanced Television",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "12:00",
-      "ts": 1797937200,
-      "canali": [
-        "France Télévisions"
       ],
       "lingua": "Tradotta IT"
     },
@@ -148,6 +164,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Hockey su ghiaccio: SVT trasmette NHL - Ultime notizie: NHL",
+      "titolo_orig": "Ishockey: SVT sänder NHL – Senaste nytt: NHL",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3hheTEtTUlROHRGNVctSGJ5djJlMUw1NWdfaUZSZGdBWnVDaU8xb3Z2X05tS2lqTHFpNllSMEstZTVXX2RwNWZ0UERocVlKckF6dWEwbWFXdklPUlh2MV95MTFZZ2l3QkJtT2NZeXRTek9TcUM0azFib3laSDNmVGduN294b0Q1LWhKZlEyY2UtdURt?oc=5",
+      "fonte": "SVT Nyheter",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "19/12/2026",
+      "ora_str": "07:51",
+      "ts": 1797663112,
+      "canali": [
+        "SVT"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "In che modo il colpo di stato di Netflix ai Mondiali rimodellerà il mercato dei diritti sportivi negli Stati Uniti?",
       "titolo_orig": "How will Netflix’s World Cup coup reshape the US sports rights market?",
       "riassunto": "Un accordo esclusivo per i diritti statunitensi sulla Coppa del Mondo FIFA maschile del 2030 e del 2034 – che secondo quanto riferito vale fino a 4 miliardi di dollari – è la più grande mossa sportiva dal vivo mai realizzata da Netflix. È questo un segnale che lo streaming globale...",
@@ -160,6 +192,22 @@
       "ts": 1797614961,
       "canali": [
         "Netflix"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
+      "titolo_orig": "Coupe de France: France Télévisions prolonge ses droits TV jusqu’en 2031",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXBPZHdod3VxTmN6emdPNnJfbWszOHhrZG9wOUJSN0JwOTVGR1YwbXhCd3dFV0pvMTctQWlyV0hGWVFac1JFeGcyeHUyV3ZLSTNnLVI3OUQwMEtfRmd1MTNfU2hoRF91a1hIaG1HZjc0c0VXM2dMNVVXRElEMUdYZm1vS0NiNXNXbi1iZVhpelBvQlQ0cVNBT1FNTi0zWFg5Y3dnYXFIY1FKRU44bHR4MmItTmdvS3VSdFJFTGhtbUxQTVJWTXJyYWZuNGpOZVg4Rmc?oc=5",
+      "fonte": "Le Figaro",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "18/12/2026",
+      "ora_str": "12:59",
+      "ts": 1797595161,
+      "canali": [
+        "France Télévisions"
       ],
       "lingua": "Tradotta IT"
     },
@@ -339,8 +387,8 @@
       "categoria": "IT",
       "italia": true,
       "data_str": "14/12/2026",
-      "ora_str": "21:34",
-      "ts": 1797280445,
+      "ora_str": "09:00",
+      "ts": 1797235200,
       "canali": [
         "Mediaset",
         "Netflix"
@@ -411,6 +459,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "“Una vera boccata d'aria fresca”, Létang riassapora l'accordo sui diritti tv e il ritorno di beIN Sports",
+      "titolo_orig": "\"Une véritable bouffée d'oygène\", Létang savoure l'accord sur les droits TV et le retour de beIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ05pUnVFS2xpQldnUlg3MzNDQ3ctWUwzazF5QmF5YVBzcWFLTUtFV2xGWUs3OXhFbWFLVzZydVNCd21yemFHNUlWSUpVNVVKZmtOSXg0TnBVNExyYnBhRFpPcmh1TGszOW52cXJoTC1seWpTSHktem1DSjZuSmJTU3E4NE92MXEzRGg5bFlBR1ExaGpMTG5oNDJNMGlSOFFxMzhacTVLVWxUVWNhMjFjblN4aHFybmdXUDhzcDRnUzVqb1dqa3MyN0dfSjB2bVBGNTdxeGxwNENveFRnTE1EN1d3R3NaODNxWVBjSVlKemU?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "10/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796889600,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti TV: un altro big della Ligue 1 sfonda la LFP",
       "titolo_orig": "Droits TV: un autre gros club de Ligue 1 cartonne la LFP",
       "riassunto": "",
@@ -440,20 +504,6 @@
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
-      "titolo_orig": "",
-      "riassunto": "Lunedì 14 dicembre scade il termine per la presentazione delle offerte, con pacchetti separati per le due competizioni. » Leggi i dettagli",
-      "url": "https://www.digital-news.it/news/sport/55266/coppa-italia-e-supercoppa-diritti-tv-asta-da-76-milioni-a-stagione-possibili-trattative-private",
-      "fonte": "Digital-News",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "19:14",
-      "ts": 1796840040,
-      "canali": [],
-      "lingua": "IT"
     },
     {
       "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
@@ -493,6 +543,20 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm9fRDREd2h4VHp1c1Z1am1GelpOQi1qY280OXY2SE9TaHAxMXItQ2RfTlA0dFJiRDJVSzBQN21wVkF6UjFpQWJ3elB3NjlTRGZsWWNPTWhHRmFjOTZpb3FyR3AyQjI2MTZGTF9TWkFUSHFCc2pWcks4NktSNGtnVjlwUUtJaGtGVGdpaXJSQTA1cGtTbHdhRkI4b1kzQQ?oc=5",
       "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObzF1NGd4UVA4Q2I2ZzZkMGxjVmFENlJLN19uSFdOd1ZNaG9wajRFd3RoTTBuNHFtSmpmQURnM2FtQTc2UXFCVjBOZk43b01VcnNacU5Ec1psUnVDSTJTWTlYQkZ6SldEdFpEWW9ac1RIUEVvWHJUQmozaXZGMEVfOTI5UHhvRWFHOFdLdEg3OHB5Tl9QWkc3eHVDZVF1Y0ZWNmxHTmV6c21CWHYtUGtfWkFScUhIMVZ3cEpzQ0JuWTdEaHBnUGdGY2ZHRlRTR2FxYTVCaUtlSQ?oc=5",
+      "fonte": "Digital-News.it",
       "categoria": "IT",
       "italia": true,
       "data_str": "09/12/2026",
@@ -629,6 +693,23 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Diritti TV: beIN Sports parla di un possibile ritorno della partita di domenica sera su Canal+!",
+      "titolo_orig": "Droits TV: beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+!",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGJHY1YwSUdvRjE4YkdSOVpXaU9sM3ltU2VQeG0yYjFfRVVtZ1JjUk1CRFEwYTFkV2dybXpFWUJYdEJYVDEzRlVTQlVhRmRhX3BGdXQ3VkxzUm96Z2c2NnF4d0V5REdibFg0bXJOOU4xYS1DeEk4MXBzeG55NGtaVXRlRThJMnJ4cXRjTlVkQ0ZjSkRqZWJhWlJlNFdNdTFBMjNLY29HNllqSnhKZTRBZ3VRaXpJWVhMWDlsX3N2d0lxWTFvTld0SGRQU1FYdG9j?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "canali": [
+        "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti TV Ligue 1: anche Disney+ ha aumentato la sua offerta e ha promesso uno spettacolo in stile americano!",
       "titolo_orig": "Droits TV Ligue 1: Disney+ a également augmenté son offre et a promis un show à l’américaine!",
       "riassunto": "",
@@ -705,50 +786,6 @@
         "BBC"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Al via gli ottavi di finale di Coppa Italia: tre gare in esclusiva in chiaro su Mediaset",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2FJdW03UzFmTXQyTy1XSkw0TmowRUlBU05sS1NyNVYyWjFvMGdhT3h2aHhfT1ZrNURHaHBlX01ianhzWWp2NHdjQ19lbDNqZUx1ZjJMaUEyMFFFQkgybmtJemFHZ2ZIcHBLZHloUUlCY0RHcm1PRkQwOXZZSmh1TEo5V2ZCYzVhWVFKcEhsVGpHWXRNSy0w?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "30/11/2026",
-      "ora_str": "09:00",
-      "ts": 1796025600,
-      "canali": [
-        "Mediaset"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Entrate dai diritti televisivi della Premier League: l'ultimo club inglese guadagna quasi 60 milioni di euro in più rispetto al primo percettore della Serie A",
-      "titolo_orig": "Premier League TV rights revenue: bottom English club earns almost €60m more than Serie A's top earner",
-      "riassunto": "La Gazzetta dello Sport",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWZ4dDlkLWF4bFJzb0pWTkhWS05VYVA2ZlZoanJ6M0dVTjhZRjJmczJZV3BSQVgycVFVTmFfZE91ZUlXQU55ck1OSEEtbjJKWlBFaVZXdVdPZUJWa0lTNWFRUngtNGx2NHp5ajFyQVNUNFFRZjJqbXNjTlFxWWNmSjJsQmdRTzVNaUxNc2k3WjZBdXRkSk04T3VlaEtoUWNsdzB3cWxOaXZqVG1pam5ob3VwT3dyYWhjS1JBWExTWEtXUFM5ckHSAcsBQVVfeXFMT3VyTjJMRkVCQ1RheHlURnM4aGNmUktqb0piMFhFUDRsd2h3N3ZGUWJzSzczRzBudXJTd29ZME12azFraWd3MlhfcFZSRmZEN0ZMSkJJdmpfUUt2dThvYnM2OFBEYjVEOTlKUTVxbmg2QWJiOEJfNXV4UEpEczJleWJheUhIRnBBQUFFUk1YWHJXZnd3dlVaTWs4MGgzVGZRSDhDNlluUl9mRmxya0hLX01SMHo3cDRFaUNlaXdtQTBoN2c5YkJlMU5tZDg?oc=5",
-      "fonte": "La Gazzetta dello Sport",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "27/11/2026",
-      "ora_str": "09:00",
-      "ts": 1795766400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti tv Coppa Italia 2027/2030: i bandi sono due con apertura anche alle reti pay",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnViYUZTaXlMa09JSXJYWVdpN3FMSmdsUjg0TEZuUmlvV2hZZHF1ZHVhaWV0c0VPLXV4NXlVOWJ6b2FKTUt5d01faU9RYkxmRzdQT2U1WXNSSmQwUWJnZXFERS1NTlBycEhUSFk4bmxMVUFqUnNjeFJzdlFxMERWM2cxRm1rODloOXFDa1lQOEVhZnRPN3V1VkExVFdfeWljYkVtajM3UEdCbW1GaV9Od29odWJDSWg2UWN2Tk5aWjI2aWs?oc=5",
-      "fonte": "Calcio Casteddu",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "25/11/2026",
-      "ora_str": "09:00",
-      "ts": 1795593600,
-      "canali": [],
-      "lingua": "IT"
     }
   ]
 }

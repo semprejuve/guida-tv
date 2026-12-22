@@ -35158,5 +35158,285 @@
       "meribelcourchevel"
     ],
     "comp": "Coppa del Mondo"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "eastcarolina",
+      "southcarolina"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "21:00",
+    "sport": "Basket",
+    "pair": [
+      "dubaibasketball",
+      "realmadrid"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:45",
+    "sport": "Basket",
+    "pair": [
+      "partizan",
+      "zalgiris"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "baskonia",
+      "valencia"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "hapoeltelaviv",
+      "maccabitelaviv"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "18:45",
+    "sport": "Basket",
+    "pair": [
+      "fenerbahcetarfin",
+      "panathinaikos"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "balkanbotevgrad",
+      "kidsmanresa"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "maximaroma",
+      "siauliai"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "lalagunatenerife",
+      "venice"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "bagliettoderthonatortona",
+      "rostockseawolves"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "19:30",
+    "sport": "Basket",
+    "pair": [
+      "bahcesehircollege",
+      "paokthessaloniki"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "19:30",
+    "sport": "Basket",
+    "pair": [
+      "coseajlbourgenbresse",
+      "ninerschemnitz"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "buducnostvolipodgorica",
+      "dolomitienergiatrento"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "17:30",
+    "sport": "Basket",
+    "pair": [
+      "londonlions",
+      "turktelekom"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "hullcity",
+      "leedsunited"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "brighton",
+      "tottenham"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "bilbao",
+      "igokea"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "06:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolinahurricanes",
+      "vegasgoldenknights"
+    ],
+    "comp": "NHL • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "10:25",
+    "sport": "Calcio",
+    "pair": [
+      "norway",
+      "szenegal"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "13:30",
+    "sport": "Rugby",
+    "pair": [
+      "wakefieldtrinity",
+      "warringtonwolves"
+    ],
+    "comp": "Rugby • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "18:00",
+    "sport": "Rugby",
+    "pair": [
+      "australien",
+      "neuseeland"
+    ],
+    "comp": "Coppa del Mondo • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:15",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa",
+      "wrcrally"
+    ],
+    "comp": "WRC Rally"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "bostonceltics",
+      "miamiheat"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "21:25",
+    "sport": "Calcio",
+    "pair": [
+      "france",
+      "norway"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "23:00",
+    "sport": "Basket",
+    "pair": [
+      "losangeleslakers",
+      "philadelphia76ers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "prime",
+      "sds"
+    ],
+    "comp": "Calcio"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "18:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "clemson",
+      "virginia"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "eastcarolinapirates",
+      "southcarolinagamecocks"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
   }
 ]

@@ -1,17 +1,204 @@
 {
-  "aggiornato": "22/12/2026 15:26",
+  "aggiornato": "22/12/2026 21:19",
   "totale": 60,
   "notizie": [
     {
-      "titolo": "Arrampicata sportiva, un 2026 in ascesa per l’Italia. Ma preoccupa un settore che era di riferimento",
-      "riassunto": "L’Italia ha saputo essere grande protagonista agli Europei di arrampicata sportiva, che hanno rappresentato l’evento più importante della stagione per quanto riguarda l’universo del climbing: un oro, un argento e un...",
-      "url": "https://www.oasport.it/2026/12/arrampicata-sportiva-un-2026-in-ascesa-per-litalia-ma-preoccupa-un-settore-che-era-di-riferimento/",
+      "titolo": "Basket: Varese vince su Murcia, chiude terza il girone in Champions League",
+      "riassunto": "L’Itelyum Varese, nella sua canotta gialloblu a tinte storiche, vince per 90-81 sull’UCAM Murcia nell’ultima giornata del girone D di Basketball Champions League 2026-2027. La squadra allenata da Ioannis Kastritis,...",
+      "url": "https://www.oasport.it/2026/12/basket-varese-vince-su-murcia-chiude-terza-il-girone-in-champions-league/",
+      "fonte": "OA Sport",
+      "categoria": "🏅 Italia Team & Altri",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "21:13",
+      "ts": 1797970388
+    },
+    {
+      "titolo": "Pallanuoto, Coppa Italia decisa dal Var all'ultimo secondo: vince la Pro Recco, per la An Brescia lacrime di rabbia ma tanto orgoglio",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPSmp4NlczeWZmaWlyeDB0c1ZGTi04aG4tbVBWRVNBWjB0XzhWUEZiejZZdGdiNTlabjhJNmczQllmVkN0MjRWQlFiSmsydnowMjNLQXhxbGt4YlFKajU1VlpBTFVPRjN1Nk5nMjQ5cmVfQVhzUDRKQ3BiblFlSVA1WnlfMEk0Qm1abTY4OVM2R1AzWTY0WnNmUmdENlMyd3N5YmpkX0dYRENWVGlPclByVXRvMWlFeks0UmptMDhKdWlYbnFHYzd0MzRZa2h3SHIzTm1XNzlOUmpMWWx6SnR5am8wRElPem9LMmdVTVhhZjkyN2xJNkdabGdPVW1TQnNKakVRTlNoNzd1X3BVSnVGdGRUY2wtMHdVaWxBX3pWZVlsS3hzN1RGeXlPZ1NyYkFOckwwVlFHV3M0VDVyeFNrX1cxVEVZTFhfTFBFaUkyaHhXZXdWZm55RzI5Vms3RVZBbmxrQllvb3VrbHRFa0ZjeURMWDFOVWdLTllNZ0JBUkRKekVMR2pOTUZLbEJCRWvSAdQCQVVfeXFMT2xoRU9kQTZtNmtkZlZtM2M3azV0X0U1Ym5JWEtwWk42WlRfdGlFdzZ5SnlHYlJPOU5hSEFwNWdCa2pQVXB0RXpyTkJtbWxoMm90RzY5NGk0NFJwdFZrcU5DVVZLSzdzM2xVZHFzdGFDNEVFSEFNZWFSYVpTU1BfcGlvaGFZNklLVzY0TEZENkZiOEtLUWVUSEFuMnVvcmpacVY5U0RGZm5IN2xOV3Q4bWJrS2ttNGk0aktNa010VE1rQ1piT2lBQkNfLWFJN0xRWGZNRWd0Uzd0ZDJ6M3BRdGIyU0FNcjlmSk14SXBOeGtsUDl3X0w2OXRMX2p3MzRNalhuMXUxMXV3MTgzUXd5Wnd0Y3YtNlExdjctU2FDbVFDS19TTnNINVlEZmh2LXdjeS1aYXdNcWtXZm9FVDRBYThOT01XUFZJampCWHlXcXdDcjhEQQ?oc=5",
+      "fonte": "Corriere Brescia",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "21:09",
+      "ts": 1797970180
+    },
+    {
+      "titolo": "Basket, Trento vince lo scontro diretto con Bourg-en-Bresse in EuroCup",
+      "riassunto": "Arriva il successo numero 6 per la Dolomiti Energia Trento, che batte il Bourg-en-Bresse in quello che era un vero e proprio scontro diretto tra due squadre ai margini della zona playoff di EuroCup. Un successo,...",
+      "url": "https://www.oasport.it/2026/12/basket-trento-vince-lo-scontro-diretto-con-bourg-en-bresse-in-eurocup/",
+      "fonte": "OA Sport",
+      "categoria": "🏅 Italia Team & Altri",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "21:08",
+      "ts": 1797970124
+    },
+    {
+      "titolo": "LIVE Sci alpino, Slalom Courchevel 2026 in DIRETTA: Italia da stropicciarsi gli occhi! Bene tutte le azzurre, Trocker torna a far sognare!",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 21.15: All’intermedio Aicher ha 46 centesimi di vantaggio 21.14. Si blocca per un errore di linea proprio all’ingresso del piano, dove non si può...",
+      "url": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-courchevel-2026-in-diretta-grande-occasione-per-colturi-senza-shiffrin/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "21:05",
+      "ts": 1797969955
+    },
+    {
+      "titolo": "Beach volley, il 2026 dell’Italia con poche luci e tante ombre",
+      "riassunto": "La strada che porta a Los Angeles è ancora lunga e, per il beach volley italiano, si annuncia anche piuttosto accidentata. Il 2026 della sabbia azzurra va in archivio con qualche bella soddisfazione, parecchie...",
+      "url": "https://www.oasport.it/2026/12/beach-volley-il-2026-dellitalia-con-poche-luci-e-tante-ombre/",
+      "fonte": "OA Sport",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "21:00",
+      "ts": 1797969625
+    },
+    {
+      "titolo": "Pallanuoto: Coppa Italia alla Pro Recco, 14-13 al Brescia deciso dal Var!",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHYtQ3RyRzRqNmlydlR5aFlhckEtNEowd1Y5NDBwQkVBUDgwd1g2T3ZNRDlVR3h5aWxDTUxBZkFKT2JnWTJWY3lDcmhpRjlYekg1UkpfVW9GeXpkZWxtV0l3UHQyLUNkaU9QZUY4R1VidDUtdjhvbUVlNzlHbzFlakY2SE4xMWktMWhqYnBBVU1RWTVUS2FNeHRZaTZuekRsX2JkVzRrRlFjUHM?oc=5",
+      "fonte": "Radio Sportiva",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "20:51",
+      "ts": 1797969105
+    },
+    {
+      "titolo": "Coppa del Mondo, lo slalom speciale femminile a Courchevel; Colturi in testa nella prima manche",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObTFjSUFwc0tfYzlqUVAtR0VUdW5vLXN6NHlkVFlTUHlCUGVpMU9HMUdBVEFJMEJTbHZxVG4wR0lNN0tFXzlQQVFza2RONVl2LVhfd0xDQjdOeXJ0Qi16b0F3VklEbXpsZGluRU80aWRFcDRDWC1qeElxYnlkODhjY0dLTUNCRlBSOTlHd19xUzZMNEZKUWMzYjM3RTduSE1hblc0aHJIZTRpaWlKUWJtbWtCRl9LTWhmM2M3aHRLTWhKbFQ5V2s1MDV4Mzl1V3BqdU9YcHpRSWJUM1dLLVducG9hdU4wbndqSV8tWmEyQll2MVRqM0Y3d29WVkp6YzBhV3A0aFNDLTRUQU4xZUFZRU1iamlxaXRWZFNtU0JONndoXzhKTGlranRhRkcxLVdpT0NVatIBugJBVV95cUxQelY4VGQzRWRlZUtTcE16RUZvN1RDTGw5RHE5VnZrcW1tanRhQVZQRUV6c0xWMEZ6V0xxalVOVkNLSTlHdE5RSHhkLXJLemdrNDUtVVpVU2Q5R1RGQlJoYllnZ3ZwNVN6MkFGZU5IbzFwcm1GUm1vUzA4MXF6SWo5dzlSNzhwZzJSWmJEX3FIaGZsVFJhYV81ejNfWjRTTjI3WURhM3VuSjRrMHd4YWNtLU1lRjlidmdWQ25DdU9QcUhLRG90Z1dEdzVIRktpNkVlenFqYXhGUFE5MWMwTnl3eEFtNTV3OVBMTS1QN2RGYlVPY0ZyN0p6TmJDamNuT2swTFNmVk04azUzZHZhQkZubTBmUWtxNVdGMWVhc19zUkNwRVFZcEpNTS10ZWlnUTNKNzZGQkVNWklBdw?oc=5",
+      "fonte": "RaiNews",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "20:47",
+      "ts": 1797968820
+    },
+    {
+      "titolo": "Pallanuoto, la Pro Recco piega il Brescia a 2″ dalla sirena e vince la Coppa Italia!",
+      "riassunto": "Al “ Polo Natatorio My Sport Sciorba ” di Genova la Coppa Italia 2026 di pallanuoto va alla Pro Recco, che nell’ultimo atto supera il Brescia per 14-13 con la rete decisiva di Iocchi Gratta a 2″ dalla sirena. Nella...",
+      "url": "https://www.oasport.it/2026/12/pallanuoto-la-pro-recco-piega-il-brescia-a-2-dalla-sirena-e-vince-la-coppa-italia/",
+      "fonte": "OA Sport",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "20:33",
+      "ts": 1797968033
+    },
+    {
+      "titolo": "Setterosa, ultimo posto e tanti interrogativi. Cergol guarda ai Mondiali 2027",
+      "riassunto": "Nuovo appuntamento con Waterpolo Preview su OA Sport TV, dedicato al bilancio della Division I di World Cup di pallanuoto femminile disputata a Coimbra, in Portogallo. L’Italia di Maurizio Mirarchi chiude all’ultimo...",
+      "url": "https://www.oasport.it/2026/12/setterosa-ultimo-posto-e-tanti-interrogativi-cergol-guarda-ai-mondiali-2027/",
+      "fonte": "OA Sport",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "19:40",
+      "ts": 1797964812
+    },
+    {
+      "titolo": "La riscossa di Anna Trocker! Prima qualificazione a Courchevel. E al primo intermedio era pari con Colturi…",
+      "riassunto": "Anna Trocker era particolarmente attesa da tutti gli appassionati italiani di sci alpino, visto che il potenziale di questa promettente atleta altoatesina era parso ben evidente nel corso della passata stagione,...",
+      "url": "https://www.oasport.it/2026/12/la-riscossa-di-anna-trocker-prima-qualificazione-a-courchevel-e-al-primo-intermedio-era-pari-con-colturi/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "19:25",
+      "ts": 1797963951
+    },
+    {
+      "titolo": "Vittoria Fontana a Sprint Zone | Dall’incubo di Tokyo all’assalto al record italiano dei 200!",
+      "riassunto": "Vittoria Fontana corre verso il record italiano dei 200 metri! Nuovo appuntamento del martedì con Sprint Zone, la trasmissione di OA Sport TV dedicata all’atletica leggera. Ospite di Ferdinando Savarese è Vittoria...",
+      "url": "https://www.oasport.it/2026/12/vittoria-fontana-a-sprint-zone-dallincubo-di-tokyo-allassalto-al-record-italiano-dei-200/",
+      "fonte": "OA Sport",
+      "categoria": "🏃 Atletica & Cross",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "18:52",
+      "ts": 1797961965
+    },
+    {
+      "titolo": "Lara Colturi guida lo slalom di Courchevel e pianifica la fuga. Buone risposte dalle italiane",
+      "riassunto": "Lara Colturi comincia a sognare davvero in grande. L’albanese si conferma la slalomista più forte in questo momento e guida la classifica dopo la prima manche dello slalom notturno di Courchevel. Colturi ha sfruttato...",
+      "url": "https://www.oasport.it/2026/12/lara-colturi-guida-lo-slalom-di-courchevel-e-pianifica-la-fuga-buone-risposte-dalle-italiane/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "18:38",
+      "ts": 1797961132
+    },
+    {
+      "titolo": "Quando partono Vinatzer e gli azzurri nello slalom di Madonna di Campiglio 2026: orari, n. di pettorale, tv",
+      "riassunto": "Alex Vinatzer sarà la punta dell’Italia nello slalom maschile di Madonna di Campiglio, prova valida per la Coppa del Mondo 2026-2027 di sci alpino. Il ventesimo posto conseguito lunedì sera in Alta Badia rappresenta...",
+      "url": "https://www.oasport.it/2026/12/quando-partono-vinatzer-e-gli-azzurri-nello-slalom-di-madonna-di-campiglio-2026-orari-n-di-pettorale-tv/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "17:47",
+      "ts": 1797958031
+    },
+    {
+      "titolo": "Rimandata la seconda gara di Giada D’Antonio in Val Pusteria: disciplina e avversarie",
+      "riassunto": "Giada D’Antonio è tornata in gara dopo una lunga assenza per infortunio, riuscendo a conquistare il quarto posto nello slalom della Val Pusteria, evento di livello FIS andato in scena sulla pista di Kronplatz....",
+      "url": "https://www.oasport.it/2026/12/rimandata-la-seconda-gara-di-giada-dantonio-in-val-pusteria-disciplina-e-avversarie/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "17:35",
+      "ts": 1797957330
+    },
+    {
+      "titolo": "Tiro a segno, Italia in preoccupante involuzione. 2026 negativo e rischio pass limitati per Los Angeles 2028",
+      "riassunto": "Il 2026 del tiro a segno azzurro può considerarsi sottotono: iniziato col botto, grazie all’oro europeo di Danilo Dennis Sollazzo nella carabina ad aria compressa da 10 metri maschile, le gioie sono arrivate col...",
+      "url": "https://www.oasport.it/2026/12/tiro-a-segno-italia-in-preoccupante-involuzione-2026-negativo-e-rischio-pass-limitati-per-los-angeles-2028/",
       "fonte": "OA Sport",
       "categoria": "🏅 Italia Team & Altri",
       "italia": true,
       "data_str": "22/12/2026",
-      "ora_str": "15:00",
-      "ts": 1797948043
+      "ora_str": "17:30",
+      "ts": 1797957051
+    },
+    {
+      "titolo": "Pallanuoto, Coppa Italia maschile: Posillipo terzo dopo una rimonta da sogno sul Savona, rivivi le emozioni su FIN TV",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPREhjR0paZkdGX0dhSDFoTS14UXlZYWZnSXhYdVRCazZOSXZrZlpHaC1PQjhfelB3Q19JQ3Z6aFo4NEZnd0huRzdLTFZYczNFVGRxSFZtRHM1WkNNX2o2TlRITHJXZzZZdHgyWDVWV2s4aTd1NDFvUjl2SnBPTVNDUHJoNVhnRlNfdGxLMHlSc3NlOHVJdU5YanRvNGdMakdqRjF5Z3JrdVVVd1FWVlNqTDVfWnc?oc=5",
+      "fonte": "Sportface.it",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "16:40",
+      "ts": 1797954046
+    },
+    {
+      "titolo": "Pallanuoto, Coppa Italia: Savona perde ai rigori contro il Posillipo",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSFRJWXpvYmRNdTVfNDNyMHBRaE9KSWNoR3MxcWk5WXh2ZmNNSjR1VVZmRk5tc1RBOFNyZXN4YlZXaTJnZEFIdndtak9kdEMtQ3RvclVfRm9wc051MURHT2FaaUxyQU40ZmZhVzlxT1RLbDNKbG5JR1JFOUg0RmVYU25rRXh3cUtWYVY4a09ZSVFsTF91UG0wM3ZObEVHLThkejNUUEZoTXloOG1QOE5EbU1kM0luc1d0UVJkeVp0LWZ4Z3FGLXlic09uMHJxZjRWT1BuVTVxbm5iZ0YtU18zYmhQaVA1dWQ0RFozbkZqUl9lZ9IB9wFBVV95cUxQalk1X1hyXzRDcTJ0eE05TGdjRGRMWDQ5QVBzQXdKT3JvZ2x1Zm9KR05SRjFxZk1LXzJCMXh6NlVZRUo5SUF5MnNZM2lYbzVrZDItZ29ieS1HOWg0dmNnZ1dGVFdlV2dCV1hCemxzelJ0bjlGYzRrdFRfbVF6cmphaG5qOTVOXzVoOUJUd0didng5eXNQN1M3bEFnUHU4ektrZnUzYzlDMzdJNnJvZF82UFktakZfSFB2ZkRrRkpJQjRYZ0pHTXFHcXZETnJyb2t3dzRkTmF1N0VsMDl3ZVJWVFNuNlIwRWJLYUdpQVpJYU9JVzh1NWxJ?oc=5",
+      "fonte": "RaiNews",
+      "categoria": "🏉 Rugby & Pallanuoto",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "16:18",
+      "ts": 1797952680
+    },
+    {
+      "titolo": "Gli italiani già qualificati ai Mondiali 2027 di atletica: tra wild card e minimi, gli azzurri verso Pechino",
+      "riassunto": "La finestra di qualificazione ai Mondiali 2027 di atletica è aperta da qualche mese: dal 23 agosto 2026 al 22 agosto 2027 per tutte le discipline su pista ad esclusione dei 10.000 metri, delle prove multiple e delle...",
+      "url": "https://www.oasport.it/2026/12/gli-italiani-gia-qualificati-ai-mondiali-2027-di-atletica-tra-wild-card-e-minimi-gli-azzurri-verso-pechino/",
+      "fonte": "OA Sport • Atletica",
+      "categoria": "🏃 Atletica & Cross",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "15:28",
+      "ts": 1797949730
     },
     {
       "titolo": "Scherma, presidente Mazzone: \"Cancellate storiche tappe, per l'Italia grave perdita\"",
@@ -23,39 +210,6 @@
       "data_str": "22/12/2026",
       "ora_str": "14:59",
       "ts": 1797947949
-    },
-    {
-      "titolo": "Colaci: “Perugia ha cambiato tre titolari, pensavo servisse più tempo. Lorenzetti trova sempre il vestito giusto”",
-      "riassunto": "Max Colaci è stato l’ospite dell’ultima puntata di Volley Night, in onda sul canale Youtube di OA Sport. Il direttore sportivo della Sir Safety Umbria Volley Perugia, fresca di vittoria nel Mondiale per Club, ha...",
-      "url": "https://www.oasport.it/2026/12/colaci-perugia-ha-cambiato-tre-titolari-pensavo-servisse-piu-tempo-lorenzetti-trova-sempre-il-vestito-giusto/",
-      "fonte": "OA Sport",
-      "categoria": "🏐 Pallavolo",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "14:30",
-      "ts": 1797946245
-    },
-    {
-      "titolo": "Paola Egonu dominatrice in Serie A1: miglior marcatrice a suon di punti, Tolok e Van Ryk staccate",
-      "riassunto": "Paola Egonu ha messo a segno 356 punti nelle prime quindici giornate della Serie A1 di volley femminile e si è issata in testa alla classifica marcatrici, distanziando in maniera perentoria altre due giocatrici di...",
-      "url": "https://www.oasport.it/2026/12/paola-egonu-dominatrice-in-serie-a1-miglior-marcatrice-a-suon-di-punti-tolok-e-van-ryk-staccate/",
-      "fonte": "OA Sport",
-      "categoria": "🏐 Pallavolo",
-      "italia": true,
-      "data_str": "22/12/2026",
-      "ora_str": "13:37",
-      "ts": 1797943034
-    },
-    {
-      "titolo": "MotoGP, per il 2027 Ducati è stata costretta ad azzardare. Però, di solito, le scommesse le vince!",
-      "riassunto": "Il 2026 ha segnato la fine di tante epoche, a cominciare da quella di Marc Marquez. Basta l’addio del più grande centauro di tutti i tempi a rendere l’anno corrente un autentico spartiacque nella storia del...",
-      "url": "https://www.oasport.it/2026/12/motogp-per-il-2027-ducati-e-stata-costretta-ad-azzardare-pero-di-solito-le-scommesse-le-vince/",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Italia Team & Altri",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "13:15",
-      "ts": 1797941748
     },
     {
       "titolo": "Sci alpino, i convocati dell’Italia per lo slalom di Madonna di Campiglio. Vinatzer ritroverà il feeling?",
@@ -91,15 +245,15 @@
       "ts": 1797937200
     },
     {
-      "titolo": "Vela, l’Italia brilla ai Mondiali Youth di Vilamoura. Medea Falcioni di un’altra categoria",
-      "riassunto": "Per il quarto anno consecutivo l’Italia si è aggiudicata il Nations Trophy (classifica per nazioni) ai Campionati Mondiali Youth di vela, collezionando ben cinque podi e primeggiando nel medagliere della...",
-      "url": "https://www.oasport.it/2026/12/vela-litalia-brilla-ai-mondiali-youth-di-vilamoura-medea-falcioni-di-unaltra-categoria/",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Italia Team & Altri",
+      "titolo": "Pallanuoto, oggi si assegna la Coppa Italia maschile: segui su Sportface la finale per il terzo posto",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcUl1ZkpORmJpZzFRZFVkNlE1NERyRzFQM3d2eEpkWWFDdTR5a0g5NEtIaTF2TklHMHdzUzJ1TDd3NUlEWS1iRkdzRHFXTEViRlBrNDZpOGN3WUs1R1htZEZwNGFwTjdkMWduZ1poeHJvZ0QzM3BvYnNhS3FRM19RRGlGUy1Ub29aNFEzUE9pS1U0QlZxTVFzeTJEZHJXWG1vaUpadnE2ZmtSRjJ1SGFqZV9heU5aLWNZb1Y0d1RzekpyeWpOajFjM2tWcnQxN1FpQTI1TVM0MlNZT3Rf?oc=5",
+      "fonte": "Sportface.it",
+      "categoria": "🏉 Rugby & Pallanuoto",
       "italia": true,
       "data_str": "22/12/2026",
       "ora_str": "11:00",
-      "ts": 1797933629
+      "ts": 1797933625
     },
     {
       "titolo": "LA PALMA D’ORO AL MERITO TECNICO A VINCENZO QUERO: IL CONI CELEBRA UNA LEGGENDA DELLA BOXE TARANTINA. - 2out.it",
@@ -109,8 +263,8 @@
       "categoria": "🏄 Tuffi, Surf & Italia Team",
       "italia": true,
       "data_str": "22/12/2026",
-      "ora_str": "09:58",
-      "ts": 1797929913
+      "ora_str": "10:08",
+      "ts": 1797930511
     },
     {
       "titolo": "Sci alpino, i precedenti dell’Italia a Madonna di Campiglio: un podio per Vinatzer, ultima vittoria 21 anni fa",
@@ -133,17 +287,6 @@
       "data_str": "22/12/2026",
       "ora_str": "07:33",
       "ts": 1797921208
-    },
-    {
-      "titolo": "LIVE Sci alpino, Slalom Courchevel 2026 in DIRETTA: Colturi cerca l’allungo, azzurre per stupire, assente Shiffrin",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA Buonasera e benvenuti alla DIRETTA LIVE dello slalom speciale femminile di Courchevel, quarto appuntamento stagionale tra i pali stretti della Coppa...",
-      "url": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-courchevel-2026-in-diretta-grande-occasione-per-colturi-senza-shiffrin/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "22/12/2026",
-      "ora_str": "07:32",
-      "ts": 1797921175
     },
     {
       "titolo": "Sci alpino, Colturi favorita a Courchevel. Aicher e Rast pronte e dare battaglia, le azzurre vogliono stupire",
@@ -267,17 +410,6 @@
       "ts": 1797882114
     },
     {
-      "titolo": "Pattinaggio artistico, Gutmann svetta ai Campionati Italiani. Duello serrato tra le coppie",
-      "riassunto": "Sul ghiaccio della Fiera di Rho – Milano è andata in scena la prima giornata dei Campionati Italiani di pattinaggio artistico, che proseguiranno fino a mercoledì 23 dicembre. La gara femminile era la più attesa del...",
-      "url": "https://www.oasport.it/2026/12/pattinaggio-artistico-gutmann-svetta-ai-campionati-italiani-duello-serrato-tra-le-coppie/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "20:18",
-      "ts": 1797880739
-    },
-    {
       "titolo": "LIVE Pro Recco-CN Posillipo 19-10, Coppa Italia pallanuoto 2026 in DIRETTA: facile vittoria per i liguri che volano in finale!",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW9JMW5NWWF0OHJqYnprRFdQVDNyOG9aM18wZjRnM3F6OTdEY1p2SGZmbE50Z3JFLWk3bDZnM21zbDhGOXF4QkdTQTZxMktfUjgwUWVDZEZuczhOc0xaSGhSeGx0dXpPalZ0T3Z1dnFiR2k0eGQtOVJwLVY0anI1Vlo0LVNIWmJtRGJrLWRIOHV1ZHVzQWpWajRVVlFrbEFCNXpDS1N1bG14MDg2WWxRZ3JtOHhRU25mN05iUkRkVzVLaU5LVnhWVDNiMEVLT3F6NkN6ZtIB2gFBVV95cUxPRm4tSmFMeXJubDF3OWZvSkZ5NDN3YUF3a0lLYzRFeWtST01PRGQyWUFZU0E3NHh1aXVaRTIzaWVFeTBRaXdiMXFzT3ZNNm43WnF4ZHdQUHBTMTRzcXFSbTlKdkJxWmpuMkNXNHN3WlA4Tk5qVzlKZGFwbDJreGprZ3lrT2I0ZjgwRTNCNXZSNnFOMWhoTWV5WTJJc3QwY0otZlhGaDI5UVNIOGxnaEV1MkZYRkh2eXRYa0Y0Rmg2bEJmNkJtOWx2cjg0Q0hMOE9Ub2NpVDZkeDVYZw?oc=5",
@@ -287,28 +419,6 @@
       "data_str": "21/12/2026",
       "ora_str": "20:18",
       "ts": 1797880725
-    },
-    {
-      "titolo": "Startlist slalom Courchevel 2026: orario, tv, programma, streaming, pettorali delle italiane",
-      "riassunto": "Martedì 22 dicembre ad Courchevel (Francia) si disputerà la tappa della Coppa del Mondo 2026-2027 di sci alpino: in programma lo slalom femminile, che vedrà scattare la prima manche alle ore 17.45. Saranno al...",
-      "url": "https://www.oasport.it/2026/12/startlist-slalom-courchevel-2026-orario-tv-programma-streaming-pettorali-delle-italiane/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "18:28",
-      "ts": 1797874125
-    },
-    {
-      "titolo": "Giada D’Antonio torna in gara! Prima manche da urlo, poi ai piedi nel podio nello slalom FIS in Val Pusteria",
-      "riassunto": "Lo slalom FIS di Dobbiaco (Bolzano), in Val Pusteria, valido per i Campionati Nazionali Ciprioti, segna il ritorno in gara dopo l’infortunio subito in allenamento nello scorso febbraio di Giada D’Antonio: l’azzurra...",
-      "url": "https://www.oasport.it/2026/12/giada-dantonio-torna-in-gara-prima-manche-da-urlo-poi-ai-piedi-nel-podio-nello-slalom-fis-in-val-pusteria/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "17:59",
-      "ts": 1797872374
     },
     {
       "titolo": "Filippo Lanza: “Dopo 10 anni non riesco ancora a guardare la finale di Rio. Per l’Italia arriverà il momento dell’oro olimpico”",
@@ -333,15 +443,15 @@
       "ts": 1797865237
     },
     {
-      "titolo": "Sci alpino, tre azzurre in allenamento in Val di Fassa",
-      "riassunto": "La Coppa del Mondo 2026-2027 di sci alpino per il settore femminile proseguirà domani, martedì 22 dicembre, con lo slalom di Courchevel, in Francia: non saranno al via tra i pali snodati Sofia Goggia, Marta Bassino e...",
-      "url": "https://www.oasport.it/2026/12/sci-alpino-tre-azzurre-in-allenamento-in-val-di-fassa/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
+      "titolo": "Coppa Italia Unipol di pallanuoto, scatta la Final Four alla Sciorba di Genova",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblI3N3dqS2ctV205SkJ3R3NHWjRhc2lJQkI5MTVXa0tGZzllWTlXaXhzWmtNLUJ2dFppUU0tVnlYZ3NVMm5aRS1MOHkzNmI3REdrcmcxLUxhbVBRVVB5N1VtUWlPWWJBLUVxcWdZbGtOY3BBNlNlR083S1Q4M19XaFFWX2RGSWdwU0x3YW05ZnNSTDl5cFFFZjVNZ0M3emV3WENhMG81SlU2WVpi?oc=5",
+      "fonte": "Sportface.it",
+      "categoria": "🏉 Rugby & Pallanuoto",
       "italia": true,
       "data_str": "21/12/2026",
-      "ora_str": "15:52",
-      "ts": 1797864753
+      "ora_str": "15:50",
+      "ts": 1797864609
     },
     {
       "titolo": "B-Team Cycling Project vince il Campionato Italiano Ciclocross per società",
@@ -386,17 +496,6 @@
       "data_str": "21/12/2026",
       "ora_str": "10:00",
       "ts": 1797843624
-    },
-    {
-      "titolo": "Sci alpino, in Alta Badia si replica con lo slalom notturno. Pinheiro Braathen sogna la doppietta, Italia aggrappata a Vinatzer",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcVQ5cVVLRTF3X0JMYmJfUXFPb2lHVC1MX1NpVUYxelVlVFZSX2VUaVJ1WFNILTZFT2lWYzVjTmpKRExhaldxQnFObGhOdHFlSVNiUUQzWExsQUhjUjlzckNkY05wZ0pkZTB0M25WTmVfVFdNUkhSbHhzcV81M3owT3JUaGh0R05iUl9jak0yU25tN3dZeHVrT0dfWUdqcGlqdWc3R29yMEFrakEwLWZCUUs3YVhkU3ByYkZXd2wxSW42NVhnb2RFTm90bUpYV29ncFlCZ1ZIbUZWd21NMUJ6Nmk2ZnE4cWVsREFhOdIB8gFBVV95cUxOOEZMYWtZeFdwOEx3bFBjUkh2WElSZkZyd1V0MW9JckkwLWxjdGU5LUZmQ1NKallWRTlUZ0d2cGV5RklhMFg5Wmp2UUhBalYxVVducnhIMUVRMU15cnM1dTh5YzB6WFNGcEJIMERMdWlvQmhpZVFzN1Fsd0toTmRsRmVvSlhqb1R5VHRNd3JJSkltUTQ2a25vUGZlT3VmTTFVSkVTRTJuYXlFbDQ4MmJGTWw1aWhVTXptLXlId2lMMDlraVFQNW5mR1QyX25JU2dybDJpdmw0NHpfeGdEbTAxNnhidkFiTlYxaUZ2MjZJclpZUQ?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "06:55",
-      "ts": 1797832540
     },
     {
       "titolo": "Sci alpino, gioie azzurre e rimpianti nel nefasto fine settimana tra Val Gardena e St. Moritz",
@@ -487,17 +586,6 @@
       "ts": 1797798453
     },
     {
-      "titolo": "Coppa del Mondo, martedì lo slalom speciale femminile a Courchevel. Prima manche alle 17.45",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObTFjSUFwc0tfYzlqUVAtR0VUdW5vLXN6NHlkVFlTUHlCUGVpMU9HMUdBVEFJMEJTbHZxVG4wR0lNN0tFXzlQQVFza2RONVl2LVhfd0xDQjdOeXJ0Qi16b0F3VklEbXpsZGluRU80aWRFcDRDWC1qeElxYnlkODhjY0dLTUNCRlBSOTlHd19xUzZMNEZKUWMzYjM3RTduSE1hblc0aHJIZTRpaWlKUWJtbWtCRl9LTWhmM2M3aHRLTWhKbFQ5V2s1MDV4Mzl1V3BqdU9YcHpRSWJUM1dLLVducG9hdU4wbndqSV8tWmEyQll2MVRqM0Y3d29WVkp6YzBhV3A0aFNDLTRUQU4xZUFZRU1iamlxaXRWZFNtU0JONndoXzhKTGlranRhRkcxLVdpT0NVatIBugJBVV95cUxQelY4VGQzRWRlZUtTcE16RUZvN1RDTGw5RHE5VnZrcW1tanRhQVZQRUV6c0xWMEZ6V0xxalVOVkNLSTlHdE5RSHhkLXJLemdrNDUtVVpVU2Q5R1RGQlJoYllnZ3ZwNVN6MkFGZU5IbzFwcm1GUm1vUzA4MXF6SWo5dzlSNzhwZzJSWmJEX3FIaGZsVFJhYV81ejNfWjRTTjI3WURhM3VuSjRrMHd4YWNtLU1lRjlidmdWQ25DdU9QcUhLRG90Z1dEdzVIRktpNkVlenFqYXhGUFE5MWMwTnl3eEFtNTV3OVBMTS1QN2RGYlVPY0ZyN0p6TmJDamNuT2swTFNmVk04azUzZHZhQkZubTBmUWtxNVdGMWVhc19zUkNwRVFZcEpNTS10ZWlnUTNKNzZGQkVNWklBdw?oc=5",
-      "fonte": "RaiNews",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "20:57",
-      "ts": 1797796620
-    },
-    {
       "titolo": "Quanti soldi guadagna Perugia con la vittoria al Mondiale per Club? Le cifre per il quarto trionfo",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmIwQ1JlTV91Q1VueWViM2JrUTFYZUROalVmWWdDaXJfcHhsRk9VRUkyRFpHUjBFTGR4TFBJcUpoTFVhbG9RYkhCOEdSSW90ZERCaVRiRExPNTlmdl9IVmlxdmlFd3BVWkVmOHdEMWo1MTVzSVRGSS1wdUY0NHpyZ0J6SkpZcVc5VmhQU3JyRzJ4TnMwNzdDNy1wNUNHbmFsekxWYUsxMnJzSlhIbnpGckRmak1pWUlCS05YWC1wamh5WVVqcTd1M9IBzgFBVV95cUxPWWszVzZPeFVuWnZPdzlmNFBtYUI0aW1IalRXZ2pSbGZkbFYyMWljWktobE5RWEx5TUdjOVotcjZmZE0ybk1RT005cFBrMl93bGQzOVdzYkVJMmlIa1dwNmU2XzhLakk1QkpibmxwRW5RRVFWWjNMVUp0Q1E2NUtlVWFNSk5waTRKWVUyQldkQzB4LVEyVDF2YURXSVY0LW9uY3diR2lYandyM2otcnZGemJYblBOM0Z6ZFB4T2xMLXZLdTN2cWZxWEkyR3ZnUQ?oc=5",
@@ -573,94 +661,6 @@
       "data_str": "20/12/2026",
       "ora_str": "18:10",
       "ts": 1797786651
-    },
-    {
-      "titolo": "CdM Ciclocross, van der Poel dopo la vittoria di Koksijde: «Ho commesso qualche errore sulla sabbia, ma capita",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVVOVU55WXZ5aG82aDRwVFg4NEUtZVN4YWZLa295NVQtT2VMS1l4U1BORGh2cXJQeXFTenJuelVMWXBBV2ZOY3haX09nVV9ReTBVUTFDZ1VYdjRGaEZwU3ltZkRBellpVzI2QmZPTWhHWlU4Zm9DRVNURlIzYTU1WUViZ3poemhBUGE0blZWS1lENWdyeDV6SmJDSGt5NWJIc0MyOWRHNmpqT1NIc3BRUFNKdV93dkxQVFB5eXhhaDZlSHRiRUM0Y19PdkIwVndJNEV5N3dmZ0JxcXhnWFNn?oc=5",
-      "fonte": "Bicisport",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "18:02",
-      "ts": 1797786120
-    },
-    {
-      "titolo": "Ciclocross: doppia vittoria per il rientrante Van der Poel, secondo oggi Van Aert",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMlE4dmkwaDdaejB3Mm1Rc3ppU0Q5V2dSaHRydHRIWlppN2M4SEtyUF8wRkF6UUticThXaVdFZ2I3amprdC15YWlqX09LMndwQS0tUFFUcXhRUTMxaVNrQWF5cElTWXEwWGNUQmJVQjZ4Y05QbmludEtFOFo5QzJEb2dGb1FjcndPaDhGNzJtZ1kyYlBiTW5yazFzSzBRVkphWHNDSDY1am1qV2VEUmtpQ1NYRVc1RTRQTzBCcnJCa1ZmcThiV1QxVUFaWVhTOUJzRXJxOGJrcWhfSHFMY1I2UFpWSlJSa1lrZmYxdUVhd0hpeUZXd0c5YlBMVkpwWHBpY19Jd1dB0gGGAkFVX3lxTE0yUTh2aTBoN1p6MHcybVFzemlTRDlXZ1JodHJ0dEhaWmk3YzhIS3JQXzBGQXpRS2JxOFdpV0VnYjdqamt0LXlhaWpfT0syd3BBLS1QUVRxeFFRMzFpU2tBYXlwSVNZcTBYY1RCYlVCNnhjTlBuaW50S0U4WjlDMkRvZ0ZvUWNyd09oOEY3Mm1nWTJiUGJNbnJrMXNLMFFWSmFYc0NINjVqbWpXZURSa2lDU1hFVzVFNFBPMEJyckJrVmZxOGJXVDFVQVpZWFM5QnNFcnE4YmtxaF9IcUxjUjZQWlZKUlJrWWtmZjF1RWF3SGl5Rld3RzliUExWSnBYcGljX0l3V0E?oc=5",
-      "fonte": "ANSA",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "17:53",
-      "ts": 1797785618
-    },
-    {
-      "titolo": "Bob: Italia ancora sul podio a Cortina, il quartetto azzurro è terzo",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDlYSDBoZ2hteElCUE1wVHpmYjFicEhoQmx4RmExM2NjWWRRWVU1QTJRdHYxWUVLcGttcHlyR043b2FaZEp2TTEwcEU2Q0JrZGJyTDRqanhhRVY4OEQ2VVhrczZPRmlBMGRtZUM0YU0tZFFxenRyQUJTZDJ0Y3BiTmFTZF9qZzdnTW1WcHV2Y0wzMUJRUy1HOW40NklQR2k5alppYnRWa3ZIdl9DdkR3?oc=5",
-      "fonte": "Corriere delle Alpi",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "20/12/2026",
-      "ora_str": "17:40",
-      "ts": 1797784826
-    },
-    {
-      "titolo": "Baumgartner fa il bis: podio anche nel bob a quattro",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0lyWFEwUXQxVlFhX24xX09GQXNlMlotZGJyUnc3MkVwZzVPQ0tsS1lyU0pzS05Rc3ZqbWJ6TE1JSHUxQW0xb1pZdGZiMldZVlJDTlB3Z3pFYjI5dHlxVTdMSEw1TmNTdFZCNHpYZFlwUEZEWmlvVUd3bUNvOTVoczFHVl9zNnZmckhzTjlJZXdCTzNRd2MzVmwwa0s0Nk41RmJPSTdZZENDV2RJU2xKenJRU05oaDRvSkdzY1oyRzgwMHZ0d0dfaWlZVFdzOW9EVWY3U1hDSnJUV05laDhV0gHkAUFVX3lxTE5tOTdzV3FxTm5QbVR4YjVmT2lpaUN1NnRIb3hzRWo3MWRhNVFFVzR2cmlyaTdSNDlIZ2ZvWUVtRXlxMmlDR1RyclVFSVluMl9jZ3BFSEI0TWoyc0VOZ1FER3Uyb3VKeVNmdkdYVWhuU3dGVjNfckNMd1pYdm5vbnF6MmhuNG0wdTNpQnRsUHhyM1VWdEVXMGVfMUFfNnhNMGZzODhCOUR5SlJJaHIyU0FtVHc0M1lDa2o3YlNqTDZORXdIcnRGcmdPdWx4SmdnVlc4dHlxSWF4YkhkTHV6Z2JwTkZWbw?oc=5",
-      "fonte": "RaiNews",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "17:12",
-      "ts": 1797783120
-    },
-    {
-      "titolo": "Sara Casasola allunga in testa alla Coppa del Mondo di ciclocross! Poker galattico: la nuova classifica",
-      "riassunto": "Sara Casasola svetta in testa alla classifica della Coppa del Mondo 2026-2027 di ciclocross dopo la disputa delle prime cinque prove. Dopo i s igilli di Tabor e Glasgow, l’azzurra ha confezionato una splendida...",
-      "url": "https://www.oasport.it/2026/12/sara-casasola-allunga-in-testa-alla-coppa-del-mondo-di-ciclocross-poker-galattico-la-nuova-classifica/",
-      "fonte": "OA Sport • Ciclismo",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": true,
-      "data_str": "20/12/2026",
-      "ora_str": "17:05",
-      "ts": 1797782729
-    },
-    {
-      "titolo": "Conegliano rimonta da 11-17, batte Busto Arsizio e difende l’imbattibilità: prima in Serie A1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlIzX2JIS2gtcVVNYWZiTW50VkNOZ2xGTkxnS2lySUJlWE1DdFdSY2RfS2tlMTAyckhlZGtCaDN2UTZPZHVHRTYtbHoweFdKeGQ4WmpzVmd5d09lS2U0MUtKaGZTenhPSlVid2Zfc1dBY2lZWURmRWFrSkZvbF85LVFFYzMwX09PdlNISmhNTWtTNk1jXy0xaW9nMmIxZVVMWG5BU1BNanFDZXhoZFA4aXNkUWJDc1d0TTJkUVM2SdIBxAFBVV95cUxOTEhFLU5ET0EweUtsSG5iam0tZWx2amNBLXlUbkRwaWtYTFdMRlVKNFRlVjUyYkowcnBDcHRwaHdMYWtUSy14Sm00VU9mamxsUlNINlJFMVMyWUxBOUlFZVhaTDBJeGpEWUtHcEI2VHkwR1lScy1SbHJxYlNiR1JjSnp6ajRRdEVFOThGWkY0ZExuVkJualZfRUZoYXBjWW9WUWJnaHhzdFlzSWtGUDVkTTVES2dOWDBramtlanE3Q0U2cGNn?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏐 Pallavolo",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "16:48",
-      "ts": 1797781680
-    },
-    {
-      "titolo": "Mathieu Van der Poel senza rivali anche a Koksijde! Van Aert sul podio",
-      "riassunto": "Mathieu van der Poel non lascia spazio agli avversari e conquista anche la quinta tappa della Coppa del Mondo di ciclocross 2026-2027. Dopo il successo di ieri ad Anversa, il fuoriclasse olandese ha concesso il bis a...",
-      "url": "https://www.oasport.it/2026/12/mahieu-van-der-poel-senza-rivali-anche-a-koksijde-van-aert-sul-podio/",
-      "fonte": "OA Sport • Ciclismo",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "16:23",
-      "ts": 1797780194
-    },
-    {
-      "titolo": "LIVE Ciclocross, Coppa del Mondo Busto Koksijde 2026 in DIRETTA: Van der Poel non si batte, Van Aert si migliora!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELLA COPPA DEL MONDO DI CICLOCROSS ELITE DONNE DALLE 13.40 16.19 Termina qui la DIRETTA LIVE testuale della prova élite maschile di Koksijde. Vi ringraziamo...",
-      "url": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-busto-koksijde-2026-in-diretta-immediata-rivincita-per-van-aert-e-van-der-poel/",
-      "fonte": "OA Sport • Ciclismo",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "16:09",
-      "ts": 1797779391
     }
   ]
 }
