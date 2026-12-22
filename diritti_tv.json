@@ -1,6 +1,6 @@
 {
-  "aggiornato": "22/12/2026 22:22",
-  "totale": 54,
+  "aggiornato": "22/12/2026 22:38",
+  "totale": 50,
   "notizie": [
     {
       "titolo": "Calcio Supercoppa Italiana 2026, Finale Inter - Lazio (diretta tv esclusiva Canale 5)",
@@ -83,22 +83,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Mondiali Hockey U20 2027 (26/12 – 5/1): copertura gratuita su ČT sport, ČT sport Plus e iVysílání",
-      "titolo_orig": "",
-      "riassunto": "Dal 26 dicembre 2026 al 5 gennaio 2027 (Edmonton & Red Deer): dirette gratuite sulla TV pubblica ceca (app iVysílání / ČT sport Plus, geoblocco Rep. Ceca) con tutte le gare della Rep. Ceca, fase finale e selezioni del torneo.",
-      "url": "https://sport.ceskatelevize.cz/",
-      "fonte": "Česká televize • iVysílání",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "10:00",
-      "ts": 1797930000,
-      "canali": [
-        "ČT sport / iVysílání"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "HBO Max trasmetterà 77 partite della Libertadores a partire dal 2027",
       "titolo_orig": "HBO Max transmitirá 77 jogos da Libertadores a partir de 2027",
       "riassunto": "",
@@ -127,23 +111,6 @@
       "ts": 1797877320,
       "canali": [
         "HBO Max"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "NHL 2026-27: Sportsnet e YouTube trasmettono GRATIS 4 grandi eventi in simulcast (Canada)",
-      "titolo_orig": "Sportsnet and YouTube Announce Digital Simulcast of 2026-27 NHL Tentpole Events",
-      "riassunto": "Diretta gratuita su YouTube Canada (@Sportsnet, geoblocco CA) per Winter Classic (31/12/2026, 00:00 CET), All-Star Skills (5/02/2027), All-Star Game (6/02/2027) e Stadium Series (20/02/2027).",
-      "url": "https://www.rogerssportsandmedia.com/the-latest/sportsnet-and-youtube-announce-digital-simulcast-of-2026-27-nhl-tentpole-events/",
-      "fonte": "Rogers Sports & Media",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "21/12/2026",
-      "ora_str": "14:00",
-      "ts": 1797858000,
-      "canali": [
-        "Sportsnet (YouTube)",
-        "YouTube"
       ],
       "lingua": "IT"
     },
@@ -179,6 +146,22 @@
         "NOW"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "19/12/2026",
+      "ora_str": "14:50",
+      "ts": 1797688200,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
@@ -539,22 +522,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
-      "fonte": "Gazzetta del Sud",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "16:00",
-      "ts": 1796828421,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -596,6 +563,22 @@
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
+      "fonte": "Gazzetta del Sud",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "DAZN"
+      ],
       "lingua": "IT"
     },
     {
@@ -726,8 +709,8 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV: beIN Sports parla di un possibile ritorno della partita di domenica sera su Canal+!",
-      "titolo_orig": "Droits TV: beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+!",
+      "titolo": "Droits TV: beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+!",
+      "titolo_orig": "",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGJHY1YwSUdvRjE4YkdSOVpXaU9sM3ltU2VQeG0yYjFfRVVtZ1JjUk1CRFEwYTFkV2dybXpFWUJYdEJYVDEzRlVTQlVhRmRhX3BGdXQ3VkxzUm96Z2c2NnF4d0V5REdibFg0bXJOOU4xYS1DeEk4MXBzeG55NGtaVXRlRThJMnJ4cXRjTlVkQ0ZjSkRqZWJhWlJlNFdNdTFBMjNLY29HNllqSnhKZTRBZ3VRaXpJWVhMWDlsX3N2d0lxWTFvTld0SGRQU1FYdG9j?oc=5",
       "fonte": "Foot Mercato",
@@ -801,52 +784,6 @@
       "data_str": "01/12/2026",
       "ora_str": "09:00",
       "ts": 1796112000,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Copertura calcistica internazionale in diretta per Scozia, Galles e Irlanda del Nord in chiaro fino al 2028 mentre la BBC estende l'accordo sui diritti con la UEFA",
-      "titolo_orig": "Live international football coverage for Scotland, Wales, and Northern Ireland free-to-air until 2028 as BBC extends rights deal with UEFA",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDNrOFUtdkhuS281anZ5Z3NCX0pacHpoc3JLUE1HQ3M3TDlFcjVzRm5GMHZKRERqZXlVQWtCalREOXFYSWh3b2R3Wnl6Y2ZDdlBZY1VCdnhjVGtob0I0SV9GRUg5WTF2ZGhqZ0tlY2NqUXF2Z2k5Tk1PXzlxX21RY01Fa3czZW5RR183cFU2M1hDV1ZfSHZ2UXkySQ?oc=5",
-      "fonte": "BBC",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "01/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796112000,
-      "canali": [
-        "BBC"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Al via gli ottavi di finale di Coppa Italia: tre gare in esclusiva in chiaro su Mediaset",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2FJdW03UzFmTXQyTy1XSkw0TmowRUlBU05sS1NyNVYyWjFvMGdhT3h2aHhfT1ZrNURHaHBlX01ianhzWWp2NHdjQ19lbDNqZUx1ZjJMaUEyMFFFQkgybmtJemFHZ2ZIcHBLZHloUUlCY0RHcm1PRkQwOXZZSmh1TEo5V2ZCYzVhWVFKcEhsVGpHWXRNSy0w?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "30/11/2026",
-      "ora_str": "09:00",
-      "ts": 1796025600,
-      "canali": [
-        "Mediaset"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Diritti tv Coppa Italia 2027/2030: i bandi sono due con apertura anche alle reti pay",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnViYUZTaXlMa09JSXJYWVdpN3FMSmdsUjg0TEZuUmlvV2hZZHF1ZHVhaWV0c0VPLXV4NXlVOWJ6b2FKTUt5d01faU9RYkxmRzdQT2U1WXNSSmQwUWJnZXFERS1NTlBycEhUSFk4bmxMVUFqUnNjeFJzdlFxMERWM2cxRm1rODloOXFDa1lQOEVhZnRPN3V1VkExVFdfeWljYkVtajM3UEdCbW1GaV9Od29odWJDSWg2UWN2Tk5aWjI2aWs?oc=5",
-      "fonte": "Calcio Casteddu",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "25/11/2026",
-      "ora_str": "09:00",
-      "ts": 1795593600,
       "canali": [],
       "lingua": "IT"
     }
