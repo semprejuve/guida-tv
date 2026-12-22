@@ -351,8 +351,8 @@
     "data": "2026-12-22",
     "ora": "03:10",
     "sport": "Snowboard",
-    "competizione": "Coppa del Mondo",
-    "evento": "Snowboard",
+    "competizione": "Coppa del Mondo • Copper Mountain",
+    "evento": "Halfpipe Uomini & Donne - Copper Mountain",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -363,8 +363,8 @@
     "data": "2026-12-22",
     "ora": "03:10",
     "sport": "Snowboard",
-    "competizione": "Coppa del Mondo • Copper Mountain",
-    "evento": "Halfpipe Uomini & Donne - Copper Mountain",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
     "paese": "Italia",
     "canale": "Rai Sport",
     "link": "https://www.raiplay.it/dirette/raisport",
@@ -602,6 +602,102 @@
   {
     "data": "2026-12-22",
     "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Courchevel",
+    "evento": "Sci Alpino - Courchevel",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Courchevel",
+    "evento": "Sci Alpino - Courchevel",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "12:00",
     "sport": "Sci Freestyle",
     "competizione": "Coppa del Mondo • San Candido",
     "evento": "Ski Cross Uomini & Donne (Gara 1) - San Candido",
@@ -694,6 +790,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Snooker & Darts (Mondiali PDC Darts)."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "X2O Badkamers Trofee – Hofstade",
+    "evento": "X2O Badkamers Trofee - Hofstade",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Incontro di X2O Badkamers Trofee – Hofstade in diretta."
   },
   {
     "data": "2026-12-22",
@@ -1045,6 +1153,18 @@
   },
   {
     "data": "2026-12-22",
+    "ora": "17:00",
+    "sport": "Basket",
+    "competizione": "Eurocup",
+    "evento": "Bahçeşehir Koleji - KK Bosna",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
+  },
+  {
+    "data": "2026-12-22",
     "ora": "17:30",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
@@ -1335,13 +1455,13 @@
     "data": "2026-12-22",
     "ora": "18:00",
     "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Besiktas Fuzul Istanbul - Fenerbahce Tarfin Istanbul",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 4",
-    "link": "https://www.beinsports.com/fr-fr",
+    "competizione": "Basket Champions League",
+    "evento": "Sabah BC - Rytas Vilnius",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
   },
   {
     "data": "2026-12-22",
@@ -1443,6 +1563,42 @@
     "data": "2026-12-22",
     "ora": "18:30",
     "sport": "Basket",
+    "competizione": "Basket Champions League",
+    "evento": "Bamberg - Peristeri",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Supercoppa",
+    "evento": "Erice - Jomi Salerno",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Supercoppa",
+    "evento": "Erice - Jomi Salerno",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:30",
+    "sport": "Basket",
     "competizione": "Champions League",
     "evento": "Varese - Murcia",
     "paese": "Serbia",
@@ -1539,13 +1695,13 @@
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
+    "competizione": "Eurocup",
+    "evento": "Aquila Trento - Bourg en Bresse",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-22",
@@ -1575,25 +1731,37 @@
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
+    "competizione": "Eurocup",
+    "evento": "Aquila Trento - Bourg en Bresse",
     "paese": "Italia",
     "canale": "Sky Sport Max",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-22",
     "ora": "19:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Dolomiti Energia Trento - Cosea JL Bourg en Bresse",
+    "competizione": "Basket EVROKUP",
+    "evento": "Trento - Bourg",
     "paese": "Serbia",
     "canale": "Arena Sport 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Incontro di pallacanestro (Basket EVROKUP)."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:15",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "win2day ICE Hockey League",
+    "evento": "Olimpija Lubiana - Vienna",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Hockey su ghiaccio (win2day ICE Hockey League)."
   },
   {
     "data": "2026-12-22",
@@ -1606,6 +1774,18 @@
     "link": "https://www.dazn.com/en-CA/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di College Football (NCAA Football • Bowl / Playoff)."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "19:30",
+    "sport": "Basket",
+    "competizione": "Basket Champions League",
+    "evento": "Antwerp Giants - AEK Atene",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
   },
   {
     "data": "2026-12-22",
@@ -1730,18 +1910,6 @@
   {
     "data": "2026-12-22",
     "ora": "20:00",
-    "sport": "Basket",
-    "competizione": "Eurolega",
-    "evento": "Euroleague - R19",
-    "paese": "Emirati Arabi",
-    "canale": "Dubai Sports 1",
-    "link": "https://www.awaan.ae/",
-    "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -1778,6 +1946,18 @@
   {
     "data": "2026-12-22",
     "ora": "20:00",
+    "sport": "Basket",
+    "competizione": "Basket Champions League",
+    "evento": "Alba Berlino - Slavia Praga",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Basketball Champions League (BCL), torneo FIBA per club europei."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
     "sport": "Pallavolo",
     "competizione": "Pallavolo",
     "evento": "Chieri - Novara",
@@ -1786,6 +1966,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Pallavolo."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
+    "evento": "ASVEL Lyon-Villeurbanne - Barcellona",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1838,18 +2030,6 @@
   {
     "data": "2026-12-22",
     "ora": "20:30",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Recoletas Salud San Pablo Burgos - Baglietto Derthona Tortona",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Supercoppa • Finale",
     "evento": "maschile Cassano Magnago - Albatro Siracusa",
@@ -1858,6 +2038,30 @@
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
     "descrizione": "Trofeo nazionale che assegna la Supercoppa. Fase: Finale."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Supercoppa",
+    "evento": "Cassano Magnago - Albatro Siracusa",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Basket",
+    "competizione": "Eurolega • 19ª Giornata",
+    "evento": "Virtus Bologna - Real Madrid",
+    "paese": "Italia",
+    "canale": "NOW",
+    "link": "https://www.nowtv.it/",
+    "tipo": "pay",
+    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
     "data": "2026-12-22",
@@ -1870,6 +2074,18 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Trofeo nazionale che assegna la Supercoppa. Fase: Finale."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Supercoppa",
+    "evento": "Cassano Magnago - Albatro Siracusa",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
   },
   {
     "data": "2026-12-22",
@@ -1887,13 +2103,13 @@
     "data": "2026-12-22",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Recoletas Salud San Pablo Burgos - Baglietto Derthona Tortona",
+    "competizione": "Eurocup",
+    "evento": "San Pablo Burgos - Tortona",
     "paese": "Italia",
     "canale": "Sky Sport Mix",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-22",
@@ -1917,18 +2133,6 @@
     "canale": "Azteca Deportes",
     "link": "https://www.tvazteca.com/aztecadeportes",
     "tipo": "free",
-    "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "20:30",
-    "sport": "Basket",
-    "competizione": "Eurolega • 19ª Giornata",
-    "evento": "Virtus Bologna - Real Madrid",
-    "paese": "Portogallo",
-    "canale": "Sport TV 6",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
     "descrizione": "Massima competizione europea per club di pallacanestro. Fase: 19ª Giornata."
   },
   {
@@ -2019,13 +2223,13 @@
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Calcio",
-    "competizione": "Supercoppa • Finale",
+    "competizione": "Calcio",
     "evento": "Inter - Lazio",
-    "paese": "Francia",
-    "canale": "DAZN 1 FR",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "pay",
-    "descrizione": "Trofeo nazionale che assegna la Supercoppa. Fase: Finale."
+    "paese": "DAZN Free Spagna",
+    "canale": "DAZN App Gratis (ES)",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-22",
@@ -2067,37 +2271,25 @@
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Roma Basket - Kids&Us Manresa",
+    "competizione": "Eurocup",
+    "evento": "BC Roma - Manresa",
     "paese": "Italia",
     "canale": "NOW",
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-22",
     "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Roma Basket - Kids&Us Manresa",
+    "competizione": "Eurocup",
+    "evento": "BC Roma - Manresa",
     "paese": "Italia",
     "canale": "Sky Sport Max",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Supercoppa",
-    "evento": "Inter - Lazio",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
+    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-22",
@@ -2109,6 +2301,18 @@
     "canale": "Sport 1 CZ",
     "link": "https://www.sport1tv.cz/",
     "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Inter - Lazio",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live",
+    "tipo": "free",
     "descrizione": "Incontro di Calcio in diretta."
   },
   {
@@ -2185,30 +2389,6 @@
   },
   {
     "data": "2026-12-22",
-    "ora": "21:33",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Sporting Clube de Portugal - Estoril",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio."
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "21:40",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal • 15ª Giornata",
-    "evento": "Sporting Lissabon - GD Estoril Praia",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Massima serie del campionato portoghese di calcio. Fase: 15ª Giornata."
-  },
-  {
-    "data": "2026-12-22",
     "ora": "21:45",
     "sport": "Calcio",
     "competizione": "Liga Portugal",
@@ -2261,6 +2441,18 @@
     "sport": "Calcio",
     "competizione": "Liga Portugal",
     "evento": "Sporting Lisbona - Estoril",
+    "paese": "Italia",
+    "canale": "DAZN IT",
+    "link": "https://www.dazn.com/it-IT/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sporting Lisbona - Estoril",
     "paese": "Polonia",
     "canale": "Eleven Sports 1 PL",
     "link": "https://www.elevensports.pl/",
@@ -2277,6 +2469,30 @@
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
+    "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sporting Lisbona - Estoril",
+    "paese": "Romania",
+    "canale": "Digi Sport 1",
+    "link": "https://www.digisport.ro/live/digisport-1",
+    "tipo": "free",
+    "descrizione": "Massima serie del campionato portoghese di calcio."
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "21:45",
+    "sport": "Calcio",
+    "competizione": "Liga Portugal",
+    "evento": "Sporting Lisbona - Estoril",
+    "paese": "Romania",
+    "canale": "Digi Sport Online",
+    "link": "https://www.digisport.ro/live",
+    "tipo": "free",
     "descrizione": "Massima serie del campionato portoghese di calcio."
   },
   {
@@ -2401,18 +2617,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "00:23",
-    "sport": "Calcio",
-    "competizione": "Supercoppa",
-    "evento": "Inter Milão - Lazio",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Trofeo nazionale che assegna la Supercoppa."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -2470,18 +2674,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Vela (America's Cup • Fase a gironi)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "01:59",
-    "sport": "NBA",
-    "competizione": "NBA",
-    "evento": "Oklahoma City Thunder - Detroit Pistons",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
   },
   {
     "data": "2026-12-23",
@@ -2581,18 +2773,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "04:29",
-    "sport": "NBA",
-    "competizione": "NBA",
-    "evento": "Golden State Warriors - Dallas Mavericks",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "04:30",
     "sport": "Basket",
     "competizione": "NBA",
@@ -2662,18 +2842,6 @@
     "link": "https://www.peacocktv.com/sports",
     "tipo": "pay",
     "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "05:05",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-23",
@@ -2895,6 +3063,42 @@
     "data": "2026-12-23",
     "ora": "12:00",
     "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Davos",
     "evento": "Uomini - Davos",
     "paese": "Italia",
@@ -2902,6 +3106,42 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara di Sci di Fondo valida per il circuito internazionale FIS."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "12:00",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Gara di Coppa del Mondo FIS Snowboard valida per la classifica di specialità."
   },
   {
     "data": "2026-12-23",
@@ -2926,18 +3166,6 @@
     "link": "https://play.tv2.dk/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano Femminile)."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "12:25",
-    "sport": "Calcio",
-    "competizione": "Supercoppa • Finale",
-    "evento": "Inter - Lazio Rome",
-    "paese": "Francia",
-    "canale": "DAZN 1 FR",
-    "link": "https://www.dazn.com/fr-FR/home",
-    "tipo": "pay",
-    "descrizione": "Trofeo nazionale che assegna la Supercoppa. Fase: Finale."
   },
   {
     "data": "2026-12-23",
@@ -3043,6 +3271,18 @@
     "evento": "Kalba FC - Baniyas",
     "paese": "Emirati Arabi",
     "canale": "AD Sports 1",
+    "link": "https://adsports.ae/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "13:50",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Hatta - United FC",
+    "paese": "Emirati Arabi",
+    "canale": "AD Sports 2",
     "link": "https://adsports.ae/",
     "tipo": "free",
     "descrizione": "Incontro di Calcio in diretta."
@@ -3374,30 +3614,6 @@
   {
     "data": "2026-12-23",
     "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Tofas Bursa - Napoli",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Eurocup • 11ª Giornata",
-    "evento": "Tofas Bursa - Napoli",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club. Fase: 11ª Giornata."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "18:00",
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "PAOK Thessaloniki - AE Larissa",
@@ -3481,6 +3697,18 @@
   },
   {
     "data": "2026-12-23",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Galatasaray - Muş Spor",
+    "paese": "Turchia",
+    "canale": "A Spor",
+    "link": "https://www.aspor.com.tr/webtv/canli-yayin",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-23",
     "ora": "18:55",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Ramsau",
@@ -3502,18 +3730,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "19:55",
-    "sport": "Basket",
-    "competizione": "Eurocup",
-    "evento": "Veneza - Roma",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Seconda coppa europea di pallacanestro per club."
   },
   {
     "data": "2026-12-23",
@@ -3973,18 +4189,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "05:10",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally • Rally de Portugal (Portogallo)",
-    "evento": "WRC Rally - Shakedown (Rally de Portugal (Portogallo))",
-    "paese": "Emirati Arabi",
-    "canale": "AD Sports 2",
-    "link": "https://adsports.ae/",
-    "tipo": "free",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "06:00",
     "sport": "Atletica",
     "competizione": "Atletica",
@@ -4166,6 +4370,30 @@
   {
     "data": "2026-12-24",
     "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
@@ -4174,6 +4402,30 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Biathlon & Fondo",
+    "competizione": "Coppa del Mondo",
+    "evento": "Biathlon & Fondo",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Gara di Biathlon (sci di fondo + tiro con carabina) valida per la Coppa del Mondo IBU."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Tappa del circuito internazionale FIS di Sci Alpino."
   },
   {
     "data": "2026-12-24",
@@ -4186,18 +4438,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Discesa individuale prona (a testa in avanti) in due manche su pista ghiacciata (Coppa del Mondo IBSF)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "12:40",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Irlanda - Scozia",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby."
   },
   {
     "data": "2026-12-24",
@@ -4273,18 +4513,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "14:50",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Francia - Inghilterra",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "15:15",
     "sport": "Pattinaggio",
     "competizione": "Coppa del Mondo",
@@ -4330,18 +4558,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "16:39",
-    "sport": "Motorsport",
-    "competizione": "WRC Rally",
-    "evento": "WRC Rally - Tappa 1",
-    "paese": "Francia",
-    "canale": "Canal+ Sport",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Prova speciale cronometrata del Campionato del Mondo Rally FIA (WRC)."
   },
   {
     "data": "2026-12-24",
@@ -4633,18 +4849,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "22:59",
-    "sport": "Calcio",
-    "competizione": "Coppa Libertadores",
-    "evento": "Palmeiras - Estudiantes",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Massima competizione CONMEBOL per club sudamericani."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "23:00",
     "sport": "Atletica",
     "competizione": "Atletica",
@@ -4666,18 +4870,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "23:48",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Portogallo - País De Gales",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-25",
@@ -4717,18 +4909,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "00:18",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Norvegia - Portogallo",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "00:45",
     "sport": "Nuoto",
     "competizione": "Nuoto",
@@ -4738,18 +4918,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Nuoto."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "00:48",
-    "sport": "Calcio",
-    "competizione": "Nations League",
-    "evento": "Danimarca - Portogallo",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Competizione UEFA per squadre nazionali."
   },
   {
     "data": "2026-12-25",
@@ -4837,18 +5005,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "13:10",
-    "sport": "Calcio",
-    "competizione": "Nations League",
-    "evento": "Norvegia - Danimarca",
-    "paese": "Danimarca",
-    "canale": "TV 2 Sport X DK",
-    "link": "https://play.tv2.dk/",
-    "tipo": "pay",
-    "descrizione": "Competizione UEFA per squadre nazionali."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -4858,6 +5014,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "14:10",
+    "sport": "Calcio",
+    "competizione": "Nations League",
+    "evento": "Norvegia - Danimarca",
+    "paese": "Danimarca",
+    "canale": "TV 2 Sport X DK",
+    "link": "https://play.tv2.dk/",
+    "tipo": "pay",
+    "descrizione": "Competizione UEFA per squadre nazionali."
   },
   {
     "data": "2026-12-25",
@@ -5322,7 +5490,7 @@
     "competizione": "Calcio",
     "evento": "Aldershot Town - Woking",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
@@ -5334,10 +5502,22 @@
     "competizione": "Calcio",
     "evento": "Eastleigh - Worthing",
     "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
+    "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Leeds United",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
   },
   {
     "data": "2026-12-26",
@@ -5776,6 +5956,30 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
+    "evento": "Fulham - Brighton",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Tottenham - Bournemouth",
+    "paese": "Spagna",
+    "canale": "DAZN 2 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
     "evento": "Ipswich Town - Brentford",
     "paese": "USA",
     "canale": "Peacock",
@@ -5984,6 +6188,18 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Liverpool",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
   },
@@ -6222,7 +6438,31 @@
     "competizione": "Premier League",
     "evento": "Newcastle - Manchester City",
     "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
+    "paese": "Spagna",
     "canale": "M+ Liga de Campeones",
+    "link": "https://www.movistarplus.es/",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
+    "paese": "Spagna",
+    "canale": "M+ Vamos",
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
@@ -6638,6 +6878,18 @@
   {
     "data": "2026-12-27",
     "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Coventry City - Chelsea",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "15:00",
     "sport": "Cricket",
     "competizione": "Big Bash League",
     "evento": "Alba Berlino - Veolia Towers Hamburg",
@@ -6836,6 +7088,18 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester Utd - Nottingham Forest",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
     "tipo": "pay",
     "descrizione": "Massima serie del campionato inglese di calcio."
   },
@@ -7049,6 +7313,18 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Crystal Palace - Arsenal",
+    "paese": "Spagna",
+    "canale": "DAZN 1 ES",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "pay",
+    "descrizione": "Massima serie del campionato inglese di calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Crystal Palace - Arsenal",
     "paese": "USA",
     "canale": "NBC",
     "link": "https://www.nbcsports.com/",
@@ -7141,6 +7417,18 @@
   },
   {
     "data": "2026-12-28",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Discesa Libera Uomini",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
+    "descrizione": "Prova regina della velocità su neve in manche unica per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-28",
     "ora": "12:55",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
@@ -7161,6 +7449,18 @@
     "canale": "CBC Gem",
     "link": "https://gem.cbc.ca/live",
     "tipo": "free",
+    "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "13:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Gigante Donne (Gara 2)",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
     "descrizione": "Gara tecnica di Slalom Gigante in due manche per la Coppa del Mondo FIS."
   },
   {
@@ -7309,6 +7609,30 @@
   },
   {
     "data": "2026-12-29",
+    "ora": "02:00",
+    "sport": "NBA",
+    "competizione": "NBA",
+    "evento": "Cleveland Cavaliers - Boston Celtics",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
+    "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "04:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Cornell - Washington",
+    "paese": "USA",
+    "canale": "Peacock",
+    "link": "https://www.peacocktv.com/sports",
+    "tipo": "pay",
+    "descrizione": "Campionato universitario americano NCAA Division I."
+  },
+  {
+    "data": "2026-12-29",
     "ora": "04:30",
     "sport": "NBA",
     "competizione": "NBA",
@@ -7318,6 +7642,30 @@
     "link": "https://www.nbcsports.com/",
     "tipo": "free",
     "descrizione": "Partita di Regular Season NBA, massimo campionato nordamericano."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "09:55",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (1ª Manche)",
+    "paese": "Svizzera",
+    "canale": "RSI Play",
+    "link": "https://www.rsi.ch/play/tv/sport",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "10:00",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Donne (1ª Manche)",
+    "paese": "Canada",
+    "canale": "CBC Gem",
+    "link": "https://gem.cbc.ca/live",
+    "tipo": "free",
+    "descrizione": "Gara tra i pali snodati in due manche per la Coppa del Mondo FIS."
   },
   {
     "data": "2027-01-03",
