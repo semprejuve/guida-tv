@@ -46,13 +46,14 @@
     .theme-btn { cursor:pointer; color:#f8fafc; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.28); transition:all .15s; }
     .theme-btn:hover { background:rgba(255,255,255,.22); }
 
-    .container { max-width:1220px; margin:0 auto; padding:16px 14px; }
-    .main-tabs { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; margin-bottom:15px; background:var(--surface); padding:5px; border-radius:13px; border:1px solid var(--border-strong); }
-    .main-tab-btn { background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:10px 6px; font-size:.82rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; white-space:nowrap; }
+    .container { max-width:1240px; margin:0 auto; padding:16px 14px; }
+    .main-tabs { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; margin-bottom:15px; background:var(--surface); padding:5px; border-radius:13px; border:1px solid var(--border-strong); }
+    .main-tab-btn { background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:10px 6px; font-size:.8rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; white-space:nowrap; }
     .main-tab-btn:hover { background:var(--surface-alt); color:var(--text); }
     .main-tab-btn.active { background:linear-gradient(135deg,#0284c7,#059669); color:#fff; border-color:var(--blue-border); box-shadow:0 3px 10px rgba(0,0,0,.25); }
-    @media (max-width:900px) { .main-tabs { grid-template-columns:repeat(3,1fr); } }
-    @media (max-width:540px) { .main-tabs { grid-template-columns:repeat(2,1fr); } .main-tab-btn { font-size:.78rem; padding:9px 5px; } }
+    .tab-cnt-pill { display:inline-block; margin-left:4px; padding:0 6px; border-radius:999px; font-size:.68rem; background:rgba(255,255,255,.18); }
+    @media (max-width:1040px) { .main-tabs { grid-template-columns:repeat(4,1fr); } }
+    @media (max-width:560px) { .main-tabs { grid-template-columns:repeat(2,1fr); } .main-tab-btn { font-size:.77rem; padding:9px 5px; } }
     .tab-section { display:none; }
     .tab-section.active { display:block; }
 
@@ -99,8 +100,8 @@
 
     .toolbar-row { margin:12px 0 14px; padding:9px 13px; background:var(--surface); border:1px solid var(--border); border-radius:11px; font-size:.84rem; color:var(--text-dim); font-weight:600; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
     .toolbar-right { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-    .view-switch { display:inline-flex; background:var(--surface-alt); border:1px solid var(--border-strong); border-radius:8px; overflow:hidden; }
-    .view-btn { background:transparent; border:none; color:var(--muted); padding:4px 9px; font-size:.77rem; font-weight:700; cursor:pointer; }
+    .view-switch { display:inline-flex; background:var(--surface-alt); border:1px solid var(--border-strong); border-radius:8px; overflow:hidden; flex-wrap:wrap; }
+    .view-btn { background:transparent; border:none; color:var(--muted); padding:5px 9px; font-size:.76rem; font-weight:700; cursor:pointer; }
     .view-btn.active { background:#0284c7; color:#fff; }
     .tz-badge { font-size:.75rem; font-weight:700; color:var(--muted); background:var(--surface-alt); border:1px solid var(--border); padding:3px 8px; border-radius:6px; }
     .reset-btn { background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); border-radius:7px; padding:4px 10px; font-size:.77rem; font-weight:700; cursor:pointer; display:none; }
@@ -127,14 +128,7 @@
     .card.live-card { border-color:rgba(248,113,113,.55); border-left-color:var(--live); }
     .card.concluded { opacity:.66; }
 
-    /* FIX HEADER CARD: Testata rigida a 2 righe — il badge "IN ONDA" non si sposta mai! */
-    .card-top {
-      display:grid;
-      grid-template-columns:1fr auto;
-      grid-template-rows:auto auto;
-      align-items:center;
-      gap:7px 8px;
-    }
+    .card-top { display:grid; grid-template-columns:1fr auto; grid-template-rows:auto auto; align-items:center; gap:7px 8px; }
     .time-badge { grid-column:1; grid-row:1; font-variant-numeric:tabular-nums; color:var(--text); font-weight:800; font-size:1.15rem; white-space:nowrap; }
     .card.concluded .time-badge { color:var(--muted); }
     .card-actions-top { grid-column:2; grid-row:1; display:flex; align-items:center; gap:5px; justify-self:end; }
@@ -158,7 +152,7 @@
     .live-progress-bar { height:100%; background:linear-gradient(90deg,#ef4444,#f97316); border-radius:999px; }
     .comp-name { font-size:.75rem; font-weight:700; color:var(--blue-light); text-transform:uppercase; letter-spacing:.04em; margin-top:8px; opacity:.92; }
     .event-title { font-size:1.06rem; font-weight:750; color:var(--text); line-height:1.34; margin-top:3px; }
-    .event-desc { font-size:.78rem; color:var(--muted); line-height:1.42; margin-top:5px; }
+    .event-desc { font-size:.79rem; color:var(--text-dim); opacity:.86; line-height:1.46; margin-top:6px; padding-top:5px; border-top:1px dashed var(--border); }
     .card-tabs { display:flex; gap:6px; padding-top:8px; border-top:1px solid var(--border); }
     .card-tab-btn { flex:1; padding:5px 8px; border-radius:7px; border:1px solid var(--border); background:var(--surface-alt); color:var(--muted); font-size:.76rem; font-weight:700; cursor:pointer; }
     .card-tab-btn.active-free { background:var(--free-bg); color:var(--free); border-color:var(--free-border); }
@@ -209,71 +203,211 @@
       .tl-chans { grid-column:1/-1; max-width:none; justify-content:flex-start; }
     }
 
-    /* ===== SEZIONI EXTRA: DUE GRAFICHE SELEZIONABILI (STILE A: CARD / STILE B: LISTA COMPATTA) ===== */
-    .news-ticker { display:flex; align-items:center; gap:10px; overflow:hidden; background:var(--surface); border:1px solid var(--border-strong); border-radius:11px; padding:8px 12px; margin-bottom:12px; font-size:.82rem; }
-    .news-ticker-badge { background:var(--amber-bg); color:var(--amber); border:1px solid var(--amber-border); font-weight:800; font-size:.7rem; padding:2px 8px; border-radius:999px; white-space:nowrap; flex-shrink:0; }
+    /* =====================================================================
+       SEZIONE NOTIZIE — 6 PALETTE & 5 LAYOUT SELEZIONABILI (solo .news-scope!)
+       ===================================================================== */
+    .news-scope {
+      --n-bg:transparent;
+      --n-surface:#131c31;
+      --n-surface-alt:#1b2742;
+      --n-surface-hover:#243356;
+      --n-border:#2d3f66;
+      --n-text:#f8fafc;
+      --n-dim:#cbd5e1;
+      --n-muted:#94a3b8;
+      --n-accent:#38bdf8;
+      --n-accent-text:#7dd3fc;
+      --n-accent-bg:rgba(56,189,248,.14);
+      --n-accent-border:rgba(56,189,248,.42);
+      --n-ita:#10b981;
+      --n-ita-bg:rgba(16,185,129,.12);
+      --n-ita-border:rgba(52,211,153,.42);
+      --n-warm:#fbbf24;
+      --n-warm-bg:rgba(245,158,11,.14);
+      --n-warm-border:rgba(245,158,11,.42);
+      --n-shadow:0 4px 16px rgba(0,0,0,.2);
+      --n-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;
+      --n-head-font:inherit;
+      border-radius:16px;
+      padding:14px;
+      background:var(--n-bg);
+      transition:background .2s ease;
+    }
+    .news-scope[data-news-palette="oled"] {
+      --n-bg:#000000; --n-surface:#090d11; --n-surface-alt:#11171f; --n-surface-hover:#17212b;
+      --n-border:#1f2c38; --n-text:#f1f5f9; --n-dim:#b8c7d6; --n-muted:#7d8ea1;
+      --n-accent:#10b981; --n-accent-text:#34d399; --n-accent-bg:rgba(16,185,129,.14); --n-accent-border:rgba(16,185,129,.45);
+      --n-ita:#22d3ee; --n-ita-bg:rgba(34,211,238,.12); --n-ita-border:rgba(34,211,238,.4);
+      --n-warm:#f59e0b; --n-warm-bg:rgba(245,158,11,.14); --n-warm-border:rgba(245,158,11,.4);
+      --n-shadow:0 4px 18px rgba(0,0,0,.55);
+    }
+    .news-scope[data-news-palette="paper"] {
+      --n-bg:#f7f2e7; --n-surface:#fffdf8; --n-surface-alt:#efe7d6; --n-surface-hover:#e6dcc6;
+      --n-border:#d7cab2; --n-text:#1c1917; --n-dim:#44403c; --n-muted:#78716c;
+      --n-accent:#9f1239; --n-accent-text:#881337; --n-accent-bg:rgba(159,18,57,.1); --n-accent-border:rgba(159,18,57,.35);
+      --n-ita:#0f766e; --n-ita-bg:rgba(15,118,110,.1); --n-ita-border:rgba(15,118,110,.35);
+      --n-warm:#92400e; --n-warm-bg:rgba(217,119,6,.12); --n-warm-border:rgba(217,119,6,.36);
+      --n-shadow:0 3px 12px rgba(68,64,60,.08);
+      --n-head-font:Georgia,"Times New Roman",serif;
+    }
+    .news-scope[data-news-palette="clean"] {
+      --n-bg:#f1f5f9; --n-surface:#ffffff; --n-surface-alt:#f1f5f9; --n-surface-hover:#e2e8f0;
+      --n-border:#cbd5e1; --n-text:#0f172a; --n-dim:#334155; --n-muted:#64748b;
+      --n-accent:#1d4ed8; --n-accent-text:#1e40af; --n-accent-bg:rgba(29,78,216,.09); --n-accent-border:rgba(29,78,216,.32);
+      --n-ita:#047857; --n-ita-bg:rgba(4,120,87,.09); --n-ita-border:rgba(4,120,87,.32);
+      --n-warm:#b45309; --n-warm-bg:rgba(217,119,6,.11); --n-warm-border:rgba(217,119,6,.35);
+      --n-shadow:0 3px 14px rgba(15,23,42,.08);
+    }
+    .news-scope[data-news-palette="navy"] {
+      --n-bg:#0c1730; --n-surface:#142347; --n-surface-alt:#1c305e; --n-surface-hover:#253d75;
+      --n-border:#2d4885; --n-text:#f8fafc; --n-dim:#d1dcf0; --n-muted:#90a7cf;
+      --n-accent:#f59e0b; --n-accent-text:#fcd34d; --n-accent-bg:rgba(245,158,11,.15); --n-accent-border:rgba(245,158,11,.45);
+      --n-ita:#34d399; --n-ita-bg:rgba(16,185,129,.14); --n-ita-border:rgba(52,211,153,.4);
+      --n-warm:#fb7185; --n-warm-bg:rgba(251,113,133,.15); --n-warm-border:rgba(251,113,133,.4);
+      --n-shadow:0 6px 20px rgba(0,0,0,.3);
+    }
+    .news-scope[data-news-palette="graphite"] {
+      --n-bg:#18181b; --n-surface:#232327; --n-surface-alt:#2e2e33; --n-surface-hover:#3a3a41;
+      --n-border:#3f3f46; --n-text:#fafafa; --n-dim:#d4d4d8; --n-muted:#a1a1aa;
+      --n-accent:#f97316; --n-accent-text:#fdba74; --n-accent-bg:rgba(249,115,22,.14); --n-accent-border:rgba(249,115,22,.44);
+      --n-ita:#4ade80; --n-ita-bg:rgba(74,222,128,.12); --n-ita-border:rgba(74,222,128,.38);
+      --n-warm:#facc15; --n-warm-bg:rgba(250,204,21,.13); --n-warm-border:rgba(250,204,21,.38);
+      --n-shadow:0 4px 16px rgba(0,0,0,.32);
+    }
+
+    .news-scope .search-box { background:var(--n-surface); border-color:var(--n-border); color:var(--n-text); }
+    .news-scope .search-box::placeholder { color:var(--n-muted); }
+    .news-scope .search-box:focus { border-color:var(--n-accent); box-shadow:0 0 0 3px var(--n-accent-bg); }
+    .news-scope .toolbar-row { background:var(--n-surface); border-color:var(--n-border); color:var(--n-dim); }
+    .news-scope .empty-msg { background:var(--n-surface); border-color:var(--n-border); color:var(--n-muted); }
+
+    /* Barra selettore temporaneo Grafica + Colori Notizie */
+    .news-style-bar {
+      display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; justify-content:space-between;
+      padding:10px 13px; margin-bottom:12px; border-radius:12px;
+      background:var(--n-surface); border:1px dashed var(--n-accent-border); color:var(--n-dim); font-size:.77rem;
+    }
+    .nsb-group { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+    .nsb-label { font-weight:800; color:var(--n-muted); text-transform:uppercase; letter-spacing:.05em; font-size:.69rem; margin-right:2px; }
+    .nsb-btn {
+      background:var(--n-surface-alt); color:var(--n-dim); border:1px solid var(--n-border);
+      border-radius:8px; padding:4px 9px; font-size:.74rem; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; gap:5px; transition:all .14s;
+    }
+    .nsb-btn:hover { background:var(--n-surface-hover); color:var(--n-text); }
+    .nsb-btn.active { background:var(--n-accent-bg); color:var(--n-accent-text); border-color:var(--n-accent); }
+    .pal-dot { width:11px; height:11px; border-radius:50%; border:1px solid rgba(255,255,255,.35); display:inline-block; flex-shrink:0; }
+
+    .news-ticker { display:flex; align-items:center; gap:10px; overflow:hidden; background:var(--n-surface); border:1px solid var(--n-border); border-radius:11px; padding:8px 12px; margin-bottom:12px; font-size:.82rem; }
+    .news-ticker-badge { background:var(--n-warm-bg); color:var(--n-warm); border:1px solid var(--n-warm-border); font-weight:800; font-size:.7rem; padding:2px 8px; border-radius:999px; white-space:nowrap; flex-shrink:0; }
     .news-ticker-wrap { overflow:hidden; flex:1; min-width:0; }
-    .news-ticker-track { display:inline-block; white-space:nowrap; color:var(--text-dim); font-weight:600; animation:newsTicker 36s linear infinite; }
+    .news-ticker-track { display:inline-block; white-space:nowrap; color:var(--n-dim); font-weight:600; animation:newsTicker 38s linear infinite; }
     .news-ticker:hover .news-ticker-track { animation-play-state:paused; }
     .news-ticker-track a { color:inherit; text-decoration:none; }
-    .news-ticker-track a:hover { color:var(--blue-light); text-decoration:underline; }
+    .news-ticker-track a:hover { color:var(--n-accent-text); text-decoration:underline; }
     @keyframes newsTicker { 0% { transform:translateX(12%); } 100% { transform:translateX(-100%); } }
 
     .news-chips { display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; padding-bottom:4px; margin-bottom:12px; }
     .news-chips::-webkit-scrollbar { display:none; }
-    .news-chip { flex:0 0 auto; background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:999px; padding:8px 14px; font-size:.82rem; font-weight:700; cursor:pointer; white-space:nowrap; transition:all .15s; min-height:36px; }
-    .news-chip:hover { background:var(--surface-alt); color:var(--text); }
-    .news-chip.active { background:var(--blue-bg); color:var(--blue-light); border-color:var(--blue); }
-    .news-chip.ita-chip.active { background:var(--free-bg); color:var(--free); border-color:var(--free); }
+    .news-chip { flex:0 0 auto; background:var(--n-surface); color:var(--n-dim); border:1px solid var(--n-border); border-radius:999px; padding:7px 13px; font-size:.81rem; font-weight:700; cursor:pointer; white-space:nowrap; transition:all .15s; min-height:35px; }
+    .news-chip:hover { background:var(--n-surface-hover); color:var(--n-text); }
+    .news-chip.active { background:var(--n-accent-bg); color:var(--n-accent-text); border-color:var(--n-accent); }
+    .news-chip.ita-chip.active { background:var(--n-ita-bg); color:var(--n-ita); border-color:var(--n-ita-border); }
 
-    /* STILE A: Card Editoriali */
+    /* Componenti comuni news */
+    .news-date-pill { font-size:.7rem; font-weight:800; color:var(--n-text); font-variant-numeric:tabular-nums; background:var(--n-surface-alt); border:1px solid var(--n-border); padding:2px 8px; border-radius:7px; }
+    .news-new-badge { font-size:.65rem; font-weight:900; letter-spacing:.05em; padding:2px 6px; border-radius:999px; background:rgba(239,68,68,.18); color:#f87171; border:1px solid rgba(248,113,113,.5); }
+    .news-ita-badge { font-size:.67rem; font-weight:800; padding:2px 7px; border-radius:999px; background:var(--n-ita-bg); color:var(--n-ita); border:1px solid var(--n-ita-border); }
+    .news-cat-pill { font-size:.7rem; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--n-accent-bg); color:var(--n-accent-text); border:1px solid var(--n-accent-border); }
+    .news-cat-pill.tv { background:var(--n-warm-bg); color:var(--n-warm); border-color:var(--n-warm-border); }
+    .news-cat-pill.it { background:var(--n-ita-bg); color:var(--n-ita); border-color:var(--n-ita-border); }
+    .news-src-pill { font-size:.73rem; font-weight:700; color:var(--n-muted); }
+    .news-ch-row { display:flex; flex-wrap:wrap; gap:5px; }
+    .news-ch-chip { font-size:.69rem; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--n-surface-alt); border:1px solid var(--n-border); color:var(--n-dim); }
+    .news-bm-btn {
+      background:var(--n-surface-alt); color:var(--n-muted); border:1px solid var(--n-border);
+      border-radius:8px; padding:3px 8px; font-size:.74rem; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:4px; white-space:nowrap; transition:all .14s;
+    }
+    .news-bm-btn:hover { color:var(--n-text); border-color:var(--n-accent); }
+    .news-bm-btn.saved { background:var(--n-warm-bg); color:var(--n-warm); border-color:var(--n-warm-border); }
+    .news-link-a { color:inherit; text-decoration:none; }
+    .news-link-a:hover { color:var(--n-accent-text); text-decoration:underline; }
+
+    /* LAYOUT 1: CARDS (Griglia classica) */
     .news-grid { display:grid; grid-template-columns:1fr; gap:13px; }
     @media (min-width:780px) { .news-grid { grid-template-columns:repeat(2,1fr); gap:15px; } }
     .news-card {
       display:flex; flex-direction:column; gap:9px; padding:16px 17px;
-      background:var(--surface); border:1px solid var(--border-strong); border-left:4px solid var(--blue);
-      border-radius:14px; text-decoration:none; color:inherit;
-      box-shadow:0 4px 16px rgba(0,0,0,.18); transition:transform .15s, border-color .15s, box-shadow .15s;
+      background:var(--n-surface); border:1px solid var(--n-border); border-left:4px solid var(--n-accent);
+      border-radius:14px; color:var(--n-text); box-shadow:var(--n-shadow); transition:transform .15s, border-color .15s;
     }
-    .news-card:hover { transform:translateY(-2px); border-color:var(--blue); box-shadow:0 8px 22px rgba(0,0,0,.26); }
-    .news-card.ita-card { border-left-color:#10b981; background:linear-gradient(135deg, rgba(16,185,129,.07) 0%, var(--surface) 42%); }
+    .news-card:hover { transform:translateY(-2px); border-color:var(--n-accent); }
+    .news-card.ita-card { border-left-color:var(--n-ita); }
     .news-card-top { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
     .news-card-meta { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
-    .news-date-pill { font-size:.71rem; font-weight:800; color:var(--text); font-variant-numeric:tabular-nums; background:var(--surface-alt); border:1px solid var(--border-strong); padding:3px 8px; border-radius:7px; letter-spacing:.02em; }
-    .news-new-badge { font-size:.66rem; font-weight:900; letter-spacing:.05em; padding:2px 7px; border-radius:999px; background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); }
-    .news-ita-badge { font-size:.68rem; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--free-bg); color:var(--free); border:1px solid var(--free-border); }
-    .news-cat-pill { font-size:.71rem; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--blue-bg); color:var(--blue-light); border:1px solid var(--blue-border); }
-    .news-cat-pill.tv { background:var(--amber-bg); color:var(--amber); border-color:var(--amber-border); }
-    .news-cat-pill.it { background:var(--free-bg); color:var(--free); border-color:var(--free-border); }
-    .news-src-pill { font-size:.73rem; font-weight:700; color:var(--muted); }
-    .news-card-title { font-size:1.03rem; font-weight:800; color:var(--text); line-height:1.38; display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
-    .news-row-arrow { color:var(--blue); font-size:.95rem; font-weight:900; flex-shrink:0; margin-top:2px; }
-    .news-card-desc { font-size:.86rem; color:var(--text-dim); line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-    .news-card-foot { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:8px; border-top:1px solid var(--border); }
-    .news-ch-row { display:flex; flex-wrap:wrap; gap:5px; }
-    .news-ch-chip { font-size:.7rem; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border-strong); color:var(--text-dim); }
+    .news-card-title { font-family:var(--n-head-font); font-size:1.03rem; font-weight:800; color:var(--n-text); line-height:1.38; display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
+    .news-card-desc { font-size:.86rem; color:var(--n-dim); line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+    .news-card-foot { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:8px; border-top:1px solid var(--n-border); }
 
-    /* STILE B: Lista Magazine / Compatta ad Alta Densità */
+    /* LAYOUT 2: MAGAZINE (Hero grande + griglia sotto) */
+    .news-mag { display:flex; flex-direction:column; gap:16px; }
+    .news-mag-hero {
+      padding:22px 24px; border-radius:16px; background:var(--n-surface);
+      border:1px solid var(--n-border); border-top:5px solid var(--n-accent); box-shadow:var(--n-shadow);
+      display:flex; flex-direction:column; gap:11px;
+    }
+    .news-mag-hero.ita-card { border-top-color:var(--n-ita); }
+    .news-mag-hero .news-card-title { font-size:1.45rem; line-height:1.26; }
+    .news-mag-hero .news-card-desc { font-size:.97rem; -webkit-line-clamp:4; }
+    .news-mag-grid { display:grid; grid-template-columns:1fr; gap:13px; }
+    @media (min-width:720px) { .news-mag-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (min-width:1050px) { .news-mag-grid { grid-template-columns:repeat(3,1fr); } }
+    .news-mag-card {
+      padding:15px 16px; border-radius:12px; background:var(--n-surface);
+      border:1px solid var(--n-border); border-top:3px solid var(--n-accent); box-shadow:var(--n-shadow);
+      display:flex; flex-direction:column; gap:8px;
+    }
+    .news-mag-card.ita-card { border-top-color:var(--n-ita); }
+
+    /* LAYOUT 3: LISTA COMPATTA */
     .news-list-b { display:flex; flex-direction:column; gap:7px; }
     .news-row-b {
-      display:grid; grid-template-columns:108px 1fr auto; align-items:center; gap:12px;
-      padding:11px 14px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--blue);
-      border-radius:10px; text-decoration:none; color:inherit; transition:background .12s, border-color .12s;
+      display:grid; grid-template-columns:118px 1fr auto; align-items:center; gap:12px;
+      padding:11px 14px; background:var(--n-surface); border:1px solid var(--n-border); border-left:3px solid var(--n-accent);
+      border-radius:10px; color:var(--n-text); transition:background .12s, border-color .12s;
     }
-    .news-row-b:hover { background:var(--surface-alt); border-color:var(--blue); }
-    .news-row-b.ita-card { border-left-color:#10b981; }
-    .news-b-left { display:flex; flex-direction:column; gap:4px; }
-    .news-b-date { font-size:.72rem; font-weight:800; font-variant-numeric:tabular-nums; color:var(--text-dim); }
-    .news-b-src { font-size:.7rem; font-weight:700; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .news-row-b:hover { background:var(--n-surface-alt); border-color:var(--n-accent); }
+    .news-row-b.ita-card { border-left-color:var(--n-ita); }
+    .news-b-left { display:flex; flex-direction:column; gap:3px; }
+    .news-b-date { font-size:.71rem; font-weight:800; font-variant-numeric:tabular-nums; color:var(--n-dim); }
+    .news-b-src { font-size:.69rem; font-weight:700; color:var(--n-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .news-b-main { min-width:0; }
-    .news-b-title { font-size:.94rem; font-weight:750; color:var(--text); line-height:1.32; }
-    .news-b-desc { font-size:.78rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
+    .news-b-title { font-family:var(--n-head-font); font-size:.94rem; font-weight:750; color:var(--n-text); line-height:1.34; }
+    .news-b-desc { font-size:.79rem; color:var(--n-muted); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin-top:3px; }
     .news-b-right { display:flex; align-items:center; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
-    @media (max-width:680px) {
+    @media (max-width:720px) {
       .news-row-b { grid-template-columns:1fr; gap:6px; }
       .news-b-left { flex-direction:row; justify-content:space-between; }
       .news-b-right { justify-content:flex-start; }
     }
+
+    /* LAYOUT 4: TIMELINE VERTICALE */
+    .news-tl-wrap { position:relative; padding-left:22px; display:flex; flex-direction:column; gap:12px; }
+    .news-tl-wrap::before { content:""; position:absolute; left:7px; top:8px; bottom:8px; width:2px; background:var(--n-border); }
+    .news-tl-item { position:relative; background:var(--n-surface); border:1px solid var(--n-border); border-radius:12px; padding:13px 15px; display:flex; flex-direction:column; gap:7px; box-shadow:var(--n-shadow); }
+    .news-tl-item::before { content:""; position:absolute; left:-20px; top:18px; width:10px; height:10px; border-radius:50%; background:var(--n-accent); border:2px solid var(--n-bg,#0b1120); }
+    .news-tl-item.ita-card::before { background:var(--n-ita); }
+
+    /* LAYOUT 5: SPLIT READER (Desktop lista sx + lettura dx) */
+    .news-split { display:grid; grid-template-columns:minmax(290px,42%) 1fr; gap:14px; align-items:start; }
+    .news-split-list { display:flex; flex-direction:column; gap:6px; max-height:70vh; overflow-y:auto; padding-right:4px; }
+    .news-split-item { text-align:left; width:100%; background:var(--n-surface); border:1px solid var(--n-border); border-left:3px solid transparent; border-radius:10px; padding:10px 12px; cursor:pointer; color:var(--n-text); display:flex; flex-direction:column; gap:4px; transition:all .12s; }
+    .news-split-item:hover { background:var(--n-surface-alt); }
+    .news-split-item.active { background:var(--n-accent-bg); border-color:var(--n-accent-border); border-left-color:var(--n-accent); }
+    .news-split-preview { position:sticky; top:14px; background:var(--n-surface); border:1px solid var(--n-border); border-top:4px solid var(--n-accent); border-radius:14px; padding:22px; box-shadow:var(--n-shadow); display:flex; flex-direction:column; gap:13px; }
+    .news-split-preview .news-card-title { font-size:1.3rem; line-height:1.32; }
+    .news-split-preview .news-split-body { font-size:.96rem; color:var(--n-dim); line-height:1.62; }
+    .news-split-cta { align-self:flex-start; display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:9px; background:var(--n-accent); color:#fff; text-decoration:none; font-size:.85rem; font-weight:800; }
+    @media (max-width:860px) { .news-split { grid-template-columns:1fr; } .news-split-list { max-height:none; } .news-split-preview { position:static; } }
 
     .empty-msg { text-align:center; padding:28px 18px; background:var(--surface); border:1px solid var(--border); border-radius:12px; color:var(--muted); margin-top:12px; }
     .hint-jumps { margin-top:12px; display:flex; justify-content:center; flex-wrap:wrap; gap:8px; }
@@ -328,10 +462,11 @@
     <nav class="main-tabs">
       <button type="button" class="main-tab-btn active" data-section="tabGuida">📺 Palinsesto TV</button>
       <button type="button" class="main-tab-btn" data-section="tabDiritti">📡 Diritti Sportivi</button>
-      <button type="button" class="main-tab-btn" data-section="tabNotizie">🏆 Notizie &amp; Basket</button>
+      <button type="button" class="main-tab-btn" data-section="tabNotizie">🏆 Notizie Sportive</button>
       <button type="button" class="main-tab-btn" data-section="tabMercato">🔁 Calciomercato</button>
       <button type="button" class="main-tab-btn" data-section="tabUsa">🇺🇸 Sport USA</button>
       <button type="button" class="main-tab-btn" data-section="tabFantasy">🎮 Fantasy USA</button>
+      <button type="button" class="main-tab-btn" data-section="tabSaved">🔖 Da leggere<span class="tab-cnt-pill" id="savedCountBadge">0</span></button>
     </nav>
 
     <section id="tabGuida" class="tab-section active">
@@ -427,7 +562,7 @@
             <a href="https://auvio.rtbf.be/" target="_blank" rel="noopener">RTBF / VRT MAX / VTM 2 / Club RTL</a>
             <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">RSI La 2 / RSI Play CH</a>
             <a href="https://on.orf.at/live" target="_blank" rel="noopener">ORF / ORF Sport+ / ServusTV / Puls 4</a>
-            <a href="https://sport.ceskatelevize.cz/" target="_blank" rel="noopener">ČT sport / + (iVysílání) / Nova Action</a>
+            <a href="https://www.ceskatelevize.cz/ivysilani/" target="_blank" rel="noopener">ČT sport / iVysílání / Nova Action</a>
             <a href="https://www.stvr.sk/televizia/sport" target="_blank" rel="noopener">STVR :Šport / JOJ Šport SK</a>
             <a href="https://mediaklikk.hu/m4-sport/" target="_blank" rel="noopener">M4 Sport HU</a>
             <a href="https://www.tvrplus.ro/" target="_blank" rel="noopener">TVR / Antena 1 / Digi / Prima RO</a>
@@ -531,13 +666,14 @@
       </div>
     </section>
 
-    <section id="tabDiritti" class="tab-section">
+    <section id="tabDiritti" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
       <div class="news-ticker" id="dirittiTickerBox" style="display:none;">
         <span class="news-ticker-badge">⚡ DIRITTI TV</span>
         <div class="news-ticker-wrap"><div class="news-ticker-track" id="dirittiTickerTrack"></div></div>
       </div>
       <div class="search-wrap">
-        <input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca emittente, lega o accordo (es. DAZN, ZEE5, WAVES, Sportsnet, iVysílání, MBC)..." />
+        <input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca emittente, lega o accordo (es. DAZN, Pluto TV, ZEE5, WAVES, Sportsnet, iVysílání)..." />
         <button type="button" id="dirittiSearchClear" class="search-clear" title="Cancella ricerca">✕</button>
       </div>
       <div class="news-chips" id="dirittiFilters">
@@ -546,54 +682,41 @@
         <button type="button" class="news-chip" data-dcat="IT">🇮🇹 Mercato Italia</button>
         <button type="button" class="news-chip" data-dcat="COPPE">🇪🇺 Europa &amp; Coppe</button>
         <button type="button" class="news-chip" data-dcat="EXTRA">🏅 Motori, Hockey &amp; Altri</button>
+        <button type="button" class="news-chip" data-dcat="PLUTO">📺 Pluto TV &amp; FAST</button>
         <button type="button" class="news-chip" data-dcat="IN">🇮🇳 India &amp; Free OTT</button>
         <button type="button" class="news-chip" data-dcat="MEDIA">📡 Media &amp; Streaming</button>
       </div>
-      <div class="toolbar-row">
-        <span id="dirittiStatus">Seleziona questa sezione per caricare i Diritti Sportivi...</span>
-        <div class="toolbar-right">
-          <div class="view-switch extra-style-switch">
-            <button type="button" class="view-btn active" data-estyle="A">📰 Stile A (Card)</button>
-            <button type="button" class="view-btn" data-estyle="B">📋 Stile B (Lista)</button>
-          </div>
-        </div>
-      </div>
+      <div class="toolbar-row"><span id="dirittiStatus">Seleziona questa sezione per caricare i Diritti Sportivi...</span></div>
       <div id="dirittiContainer"></div>
     </section>
 
-    <section id="tabNotizie" class="tab-section">
+    <section id="tabNotizie" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
       <div class="news-ticker" id="notizieTickerBox" style="display:none;">
-        <span class="news-ticker-badge">🏆 ULTIM'ORA</span>
+        <span class="news-ticker-badge">🏆 NOTIZIE SPORTIVE</span>
         <div class="news-ticker-wrap"><div class="news-ticker-track" id="notizieTickerTrack"></div></div>
       </div>
       <div class="search-wrap">
-        <input type="text" id="notizieSearch" class="search-box" placeholder="🔍 Cerca atleta, squadra o sport (es. Virtus, Olimpia, Pianeta Basket, Sinner, Goggia, Superlega)..." />
+        <input type="text" id="notizieSearch" class="search-box" placeholder="🔍 Cerca atleta, squadra o sport (es. Conegliano, Perugia, Virtus, Sinner, Goggia, Superlega)..." />
         <button type="button" id="notizieSearchClear" class="search-clear" title="Cancella ricerca">✕</button>
       </div>
       <div class="news-chips" id="notizieFilters">
         <button type="button" class="news-chip active" data-ncat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip ita-chip" data-ncat="ITA_ONLY">🇮🇹 Italia / Azzurri</button>
         <button type="button" class="news-chip" data-ncat="🏀 Basket Italiano">🏀 Basket Italiano</button>
-        <button type="button" class="news-chip" data-ncat="⛷️ Sport Invernali">⛷️ Invernali</button>
         <button type="button" class="news-chip" data-ncat="🏐 Pallavolo">🏐 Pallavolo</button>
+        <button type="button" class="news-chip" data-ncat="⛷️ Sport Invernali">⛷️ Invernali</button>
         <button type="button" class="news-chip" data-ncat="🤺 Scherma">🤺 Scherma</button>
         <button type="button" class="news-chip" data-ncat="🏃 Atletica & Cross">🏃 Atletica &amp; Cross</button>
         <button type="button" class="news-chip" data-ncat="🏉 Rugby & Pallanuoto">🏉 Rugby &amp; Pallanuoto</button>
         <button type="button" class="news-chip" data-ncat="🏄 Tuffi, Surf & Italia Team">🏄 Tuffi, Surf &amp; CONI</button>
       </div>
-      <div class="toolbar-row">
-        <span id="notizieStatus">Seleziona questa sezione per caricare le Notizie di Sport...</span>
-        <div class="toolbar-right">
-          <div class="view-switch extra-style-switch">
-            <button type="button" class="view-btn active" data-estyle="A">📰 Stile A (Card)</button>
-            <button type="button" class="view-btn" data-estyle="B">📋 Stile B (Lista)</button>
-          </div>
-        </div>
-      </div>
+      <div class="toolbar-row"><span id="notizieStatus">Seleziona questa sezione per caricare le Notizie Sportive...</span></div>
       <div id="notizieContainer"></div>
     </section>
 
-    <section id="tabMercato" class="tab-section">
+    <section id="tabMercato" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
       <div class="news-ticker" id="mercatoTickerBox" style="display:none;">
         <span class="news-ticker-badge">🔁 MERCATO</span>
         <div class="news-ticker-wrap"><div class="news-ticker-track" id="mercatoTickerTrack"></div></div>
@@ -608,25 +731,18 @@
         <button type="button" class="news-chip" data-mcat="🇮🇹 Serie A">🇮🇹 Serie A</button>
         <button type="button" class="news-chip" data-mcat="🌍 Estero & Altri">🌍 Estero &amp; Altri</button>
       </div>
-      <div class="toolbar-row">
-        <span id="mercatoStatus">Seleziona questa sezione per caricare il Calciomercato...</span>
-        <div class="toolbar-right">
-          <div class="view-switch extra-style-switch">
-            <button type="button" class="view-btn active" data-estyle="A">📰 Stile A (Card)</button>
-            <button type="button" class="view-btn" data-estyle="B">📋 Stile B (Lista)</button>
-          </div>
-        </div>
-      </div>
+      <div class="toolbar-row"><span id="mercatoStatus">Seleziona questa sezione per caricare il Calciomercato...</span></div>
       <div id="mercatoContainer"></div>
     </section>
 
-    <section id="tabUsa" class="tab-section">
+    <section id="tabUsa" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
       <div class="news-ticker" id="usaTickerBox" style="display:none;">
         <span class="news-ticker-badge">🇺🇸 SPORT USA</span>
         <div class="news-ticker-wrap"><div class="news-ticker-track" id="usaTickerTrack"></div></div>
       </div>
       <div class="search-wrap">
-        <input type="text" id="usaSearch" class="search-box" placeholder="🔍 Cerca squadra, lega o giocatore (es. NFL, NBA, Lakers, Banchero, Fontecchio, NHL)..." />
+        <input type="text" id="usaSearch" class="search-box" placeholder="🔍 Cerca squadra, lega o fonte (es. ProFootballTalk, NFL, NBA, Banchero, NHL)..." />
         <button type="button" id="usaSearchClear" class="search-clear" title="Cancella ricerca">✕</button>
       </div>
       <div class="news-chips" id="usaFilters">
@@ -638,19 +754,12 @@
         <button type="button" class="news-chip" data-ucat="⚾ MLB">⚾ MLB</button>
         <button type="button" class="news-chip" data-ucat="🎓 NCAA">🎓 NCAA</button>
       </div>
-      <div class="toolbar-row">
-        <span id="usaStatus">Seleziona questa sezione per caricare le notizie di Sport USA...</span>
-        <div class="toolbar-right">
-          <div class="view-switch extra-style-switch">
-            <button type="button" class="view-btn active" data-estyle="A">📰 Stile A (Card)</button>
-            <button type="button" class="view-btn" data-estyle="B">📋 Stile B (Lista)</button>
-          </div>
-        </div>
-      </div>
+      <div class="toolbar-row"><span id="usaStatus">Seleziona questa sezione per caricare le notizie di Sport USA...</span></div>
       <div id="usaContainer"></div>
     </section>
 
-    <section id="tabFantasy" class="tab-section">
+    <section id="tabFantasy" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
       <div class="news-ticker" id="fantasyTickerBox" style="display:none;">
         <span class="news-ticker-badge">🎮 FANTASY USA</span>
         <div class="news-ticker-wrap"><div class="news-ticker-track" id="fantasyTickerTrack"></div></div>
@@ -667,25 +776,56 @@
         <button type="button" class="news-chip" data-fcat="🏒 Fantasy NHL">🏒 Fantasy NHL</button>
         <button type="button" class="news-chip" data-fcat="🎓 Fantasy CFB">🎓 Fantasy CFB</button>
       </div>
+      <div class="toolbar-row"><span id="fantasyStatus">Seleziona questa sezione per caricare le news Fantasy USA...</span></div>
+      <div id="fantasyContainer"></div>
+    </section>
+
+    <section id="tabSaved" class="tab-section news-scope" data-news-layout="cards" data-news-palette="slate">
+      <div class="news-style-bar" data-style-host></div>
+      <div class="search-wrap">
+        <input type="text" id="savedSearch" class="search-box" placeholder="🔍 Cerca negli articoli salvati da leggere..." />
+        <button type="button" id="savedSearchClear" class="search-clear" title="Cancella ricerca">✕</button>
+      </div>
+      <div class="news-chips" id="savedFilters">
+        <button type="button" class="news-chip active" data-scat="Tutti">🌍 Tutti</button>
+        <button type="button" class="news-chip" data-scat="Diritti">📡 Diritti</button>
+        <button type="button" class="news-chip" data-scat="Notizie">🏆 Notizie Sportive</button>
+        <button type="button" class="news-chip" data-scat="Mercato">🔁 Mercato</button>
+        <button type="button" class="news-chip" data-scat="USA">🇺🇸 Sport USA</button>
+        <button type="button" class="news-chip" data-scat="Fantasy">🎮 Fantasy USA</button>
+      </div>
       <div class="toolbar-row">
-        <span id="fantasyStatus">Seleziona questa sezione per caricare le news Fantasy USA...</span>
+        <span id="savedStatus">0 articoli salvati da leggere</span>
         <div class="toolbar-right">
-          <div class="view-switch extra-style-switch">
-            <button type="button" class="view-btn active" data-estyle="A">📰 Stile A (Card)</button>
-            <button type="button" class="view-btn" data-estyle="B">📋 Stile B (Lista)</button>
-          </div>
+          <button type="button" id="savedClearAllBtn" class="reset-btn">🗑️ Svuota elenco</button>
         </div>
       </div>
-      <div id="fantasyContainer"></div>
+      <div id="savedContainer"></div>
     </section>
   </div>
 
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
   <div id="toast" class="toast"></div>
-
   <script>
-    const MAGAZINE_KEY = "Programmi & Magazine", STORAGE_KEY = "guidaTvSportiva_v2", FAVS_KEY = "guidaTvSportFavs_v1", GH_PAT_KEY = "guidaTvGhPat_v1", THEME_KEY = "guidaTvTheme_v1", EXTRA_STYLE_KEY = "guidaTvExtraStyle_v1", PREVIEW_CHANNELS_COUNT = 3;
-    const GH_REPO = "semprejuve/guida-tv", MANUAL_FILE = "manual_events.json";
+    const MAGAZINE_KEY = "Programmi & Magazine", STORAGE_KEY = "guidaTvSportiva_v2", FAVS_KEY = "guidaTvSportFavs_v1", GH_PAT_KEY = "guidaTvGhPat_v1", THEME_KEY = "guidaTvTheme_v1";
+    const NEWS_LAYOUT_KEY = "guidaTvNewsLayout_v1", NEWS_PALETTE_KEY = "guidaTvNewsPalette_v1", BOOKMARKS_KEY = "guidaTvBookmarks_v1";
+    const PREVIEW_CHANNELS_COUNT = 3, GH_REPO = "semprejuve/guida-tv", MANUAL_FILE = "manual_events.json";
+
+    const NEWS_LAYOUTS = [
+      { id: "cards", label: "⊞ Card" },
+      { id: "magazine", label: "📰 Magazine" },
+      { id: "list", label: "☰ Lista" },
+      { id: "timeline", label: "│ Timeline" },
+      { id: "split", label: "◫ Split" }
+    ];
+    const NEWS_PALETTES = [
+      { id: "slate", label: "Dark Slate", dot: "#38bdf8" },
+      { id: "oled", label: "Midnight OLED", dot: "#10b981" },
+      { id: "paper", label: "Carta Giornale", dot: "#9f1239" },
+      { id: "clean", label: "Clean White", dot: "#1d4ed8" },
+      { id: "navy", label: "Navy Sport", dot: "#f59e0b" },
+      { id: "graphite", label: "Graphite", dot: "#f97316" }
+    ];
 
     const SPORT_GROUPS = {
       "ALL_MOTORI": { label:"🏎️ Motori (F1, MotoGP & Motorsport)", sports:["Formula 1","MotoGP","Motorsport"] },
@@ -693,7 +833,6 @@
       "ALL_COMBATTIMENTO": { label:"🥊 Combattimento (Boxe, UFC & Judo)", sports:["Boxe","UFC & MMA","Judo & Lotta"] }
     };
 
-    // Sbloccati: Arena Sport 6-8 HR, SportKlub 1-6 HR, JOJ Šport, Canal 11, Sportsnet (YouTube)
     const REMOVED_CHANNELS = new Set([
       "RSI La 1","SRF 1","SRF zwei","SRF info","RTS 1","RTS 2","RTS Un","RTS Deux","MASL+",
       "Magenta Sport 6","Magenta Sport 7","Magenta Sport 8","Magenta Sport 9",
@@ -719,8 +858,10 @@
     ]);
 
     const BLOCKED_CH_RE = /^(?:espnu|espn\s*u|cbs\s*sports?\s*hq|nfl\s*channel|f1\s*channel|pga\s*tour|uefa\s*champions\s+league|mlb(?:\s*channel)?|nba(?:\s*fast)?(?:\s*channel)?|nhl(?:\s*channel)?|fox\s*sports?(?:\s*now)?|si\s*tv|tennis\+|pfl(?:\s+mma)?|team\s+usa\s+tv|azteca\s+deportes\s+network|canela(?:\.tv)?\s*deportes?|estrella(?:\s*tv)?\s*deportes?|fuel\s*tv|ryz\b.*|hbcugo\b.*|acc\s*(?:digital|network)\b.*|big\s*12\b.*|speed\s*sport\b.*|racing\s*america\b.*|floracing\b.*|scripps\s*sports?\b.*|one\s+championship\s+tv|vix\s+premium|fast\s*sports?|outside(?:\s*(?:tv|\+))?|canal\s*5\s*mx|masl\+?|rsi\s*la\s*1(?:\s*hd)?|srf\s*(?:1|2|zwei|info)(?:\s*hd)?|rts\s*(?:un|deux)(?:\s*hd)?|band(?:\s*tv|\s*sp)?|rptv|tv5\s*ph|ptv\s*4|vtv\s*(?:[12356]|c[aầ]n\s*th[oơ]))$|\b(?:viaplay\s*tv|a\s*bola\s*tv|tudn|ayozat\w*|claro\s*sports?|v[ôo]lei\s*brasil|cev\s*volleyball\s*\(youtube\)|arena\s*fight(?:\s+(?:rs|hr|ba))?|arena\s*sport\s*(?:[6-9]|10)\s*(?:rs|ba)\b|arena\s*sport\s*(?:9|10)\b|\blmc(?:\s*\d+)?\b|movies?\s*action|action\s*movies?|lfctv|gallop\s*tv|msg\w*|chsn|fox\s*(?:cricket|soccer)|willow\w*|altitude|nba\s*league\s*pass|nesn|yes\s*network|masn|marquee|bally\s*sports|fanduel\s*sports\s*network|spectrum\s*sports|monumental\s*sports|gulf\s*coast|cosmote|magenta\s*sports?\s*[6-9]|novasports?|nova\s*sport|sportsgrid|qello|espn\s*(?:mx|br|\+|u)|espn\s*brasil(?!\s*\(youtube\))|cnbc|nbc\s*sports\s*now|rds\d*|sportsnet(?!\s*\(youtube\))|bbc\s*r5|inter\s*tv|btv\d*|sporting\s*tv|porto\s*canal|match!\s*(?:football|premier|arena|game|strana)|матч!\s*(?:футбол|премьер|арена|игра|страна)|spotv\w*|one\s*sports\+?|rik\s*[12]|cytavision|cablenet|primetel|n\s*sports|tyc\s*sports?\s*play|unite8\w*|jio\s*hotstar|hotstar|sony\s*liv|fancode|tabii\s*spor)\b/i;
-    const PAY_FORCE_RE = /\b(?:sky\s*sp\w*(?!\s*open)|dazn\s*[1-9]|dazn\s+(?:it|de|fr|es|pt|laliga|f1)|espn\w*|eurosport|bein(?!\s*sports?\s*(?:xtra|news|haber))|tnt\s*sport|premier\s*sport|viaplay|arena\s*(?:sport|premium|tenis|adrenalin)|sport\s*klub|sportklub|supersport|tring\s*sport|art\s*sport|art\s*motion|artmotion|magentasport|magenta\s*sport|dyn\b|canal\+|movistar|m\+\s*|sport\s*tv|eleven\s*sports|polsat\s*sport|ring\s*bg|ring\.bg|tv\s*2\s*(?:dk|sport)|usa\s*network|cbs\s*sports?\s*(?:network|net)|peacock|\btnt\b|\btrutv\b|univision|universo|unim[áa]s|telemundo(?!\s+deportes\s+ahora)|fox\s*(?:deportes|cricket|soccer)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|s\s*sport|sportdigital\w*|tudn|futv|td\+|td\s*m[áa]s|deportes\s*tvc|prime\s*video|disney\+|discovery\+|hbo\s*max|netflix|apple\s*tv|laliga\+|ligue\s*1\+|rtl\+|motowizja|fightklub|ziggo(?!\s*sport\s*free)|spotv\w*|one\s*sports\+|the\s*rugby\s*channel|como\s*tv|lba\s*tv|fei\s*\.?\s*tv|clipmyhorse|unite8\w*|jio\s*hotstar|sony\s*liv|fancode|tabii\s*spor)\b/i;
-    const BAD_EVENT_RE = /\b(?:fu[ßs]{1,2}ball[\s-]*talk|sport[\s-]*talk|canal\s+rugby\s+club|jour\s+de\s+rugby|les\s+meilleurs\s+moments|riunione\s+internazionale|ekaterinburg|masl\+?|major\s+arena\s+soccer|arena\s+soccer|empire\s+strykers|san\s+diego\s+sockers|milwaukee\s+wave|chevalier|princesse|migali|radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|london\s+city\s+lionesses|dukes\s+klosterneuburg|gunners\s+oberwart|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey|bristol\s+flyers|leicester\s+riders|cheshire\s+phoenix|eisenach|ostrowia|wetzlar|im\s+west|hinnehmen|gelingt\s+zuhause|wiedergutmachung|remis\s*[-–—]|retransmisja|a-?league(?:\s+(?:men|women))?|australian\s+a-?league|auckland\s+fc|sydney\s+fc|delta\s*[-–—]\s*lusitanos|campeonato\s+nacional\s+(?:de\s+)?honra|wwe|aew|tna\s+wrestling|impact\s+wrestling|smackdown|wrestlemania|monday\s+night\s+raw|nbb|novo\s+basquete\s+brasil|sesi\s*bauru|abo\s+qir\s+semad|abu\s+qir\s+semad|crouchy.*cole|ebony\s+rainford|carsten\s+fu[ßs]{1,2}|taktik\s*[-–—]\s*fans|pub\s*[-–—]\s*feeling|jovens\s+talentos|speciale\s+(?:il\s+202\d\s+)?atletica|una\s+stagione\s+da|oltre\s+l['’]oro|la\s+forza\s+dell['’]acqua)\b/i;
+    const PAY_FORCE_RE = /\b(?:sky\s*sp\w*(?!\s*open)|dazn\s*[1-9]|dazn\s+(?:it|de|fr|es|pt|laliga|f1)|espn\w*|eurosport|bein(?!\s*sports?\s*(?:xtra|news|haber))|tnt\s*sport|premier\s*sport|viaplay|arena\s*(?:sport|premium|tenis|adrenalin)|sport\s*klub|sportklub|supersport|tring\s*sport|art\s*sport|art\s*motion|artmotion|magentasport|magenta\s*sport|dyn\b|canal\+|movistar|m\+\s*|sport\s*tv|eleven\s*sports|polsat\s*sport|ring\s*bg|ring\.bg|tv\s*2\s*(?:dk|sport)|tv\s*6\s*(?:lt|lietuva)|tv6\s+lt|usa\s*network|cbs\s*sports?\s*(?:network|net)|peacock|\btnt\b|\btrutv\b|univision|universo|unim[áa]s|telemundo(?!\s+deportes\s+ahora)|fox\s*(?:deportes|cricket|soccer)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|s\s*sport|sportdigital\w*|tudn|futv|td\+|td\s*m[áa]s|deportes\s*tvc|prime\s*video|disney\+|discovery\+|hbo\s*max|netflix|apple\s*tv|laliga\+|ligue\s*1\+|rtl\+|motowizja|fightklub|ziggo(?!\s*sport\s*free)|spotv\w*|one\s*sports\+|the\s*rugby\s*channel|como\s*tv|lba\s*tv|fei\s*\.?\s*tv|clipmyhorse|unite8\w*|jio\s*hotstar|sony\s*liv|fancode|tabii\s*spor)\b/i;
+    const BAD_EVENT_RE = /\b(?:uae\s+pro\s+league|adnoc\s+pro\s+league|arabian\s+gulf\s+league|hatta\b|dubai\s+united|\bajman\b|al[- ]?wasl|kalba\b|bani\s*yas|fu[ßs]{1,2}ball[\s-]*talk|sport[\s-]*talk|canal\s+rugby\s+club|jour\s+de\s+rugby|les\s+meilleurs\s+moments|riunione\s+internazionale|ekaterinburg|masl\+?|major\s+arena\s+soccer|arena\s+soccer|empire\s+strykers|san\s+diego\s+sockers|milwaukee\s+wave|chevalier|princesse|migali|radiocronaca|pre\s*-\s*game|football\s*-\s*b[üu]hne|agenda\s+setters|unfiltered:|multichampions|rob\s*&\s*romesh|zin\s+in\s+zappelin|kinderen\s+avontuur|entertainment\s+factual|evropi\s*-\s*uefa\s+ligi|estudio\s+estadio|tablero\s+deportivo|liga\s*f\s*moeve|deportivo\s+abanca|london\s+city\s+lionesses|dukes\s+klosterneuburg|gunners\s+oberwart|sultanlar\s+ligi|efeler\s+ligi|basketbol\s+s[üu]per\s+ligi|superliga\s+(?:feminin\w*|masculin\w*|brasileir\w*)|afrasia\s+bank|millennium\s+open|mauritius\s+open|30\s+years\s+of|date\s+with\s+destiny|higlights|outre\s*-\s*atlantique|ange\s*-\s*yoan|futebol\s+de\s+base|calcio\s+de\s+base|sport\s+review|pro\s+football|pro\s+hockey|bristol\s+flyers|leicester\s+riders|cheshire\s+phoenix|eisenach|ostrowia|wetzlar|im\s+west|hinnehmen|gelingt\s+zuhause|wiedergutmachung|remis\s*[-–—]|retransmisja|a-?league(?:\s+(?:men|women))?|australian\s+a-?league|auckland\s+fc|sydney\s+fc|delta\s*[-–—]\s*lusitanos|campeonato\s+nacional\s+(?:de\s+)?honra|wwe|aew|tna\s+wrestling|impact\s+wrestling|smackdown|wrestlemania|monday\s+night\s+raw|nbb|novo\s+basquete\s+brasil|sesi\s*bauru|abo\s+qir\s+semad|abu\s+qir\s+semad|crouchy.*cole|ebony\s+rainford|carsten\s+fu[ßs]{1,2}|taktik\s*[-–—]\s*fans|pub\s*[-–—]\s*feeling|jovens\s+talentos|speciale\s+(?:il\s+202\d\s+)?atletica|una\s+stagione\s+da|oltre\s+l['’]oro|la\s+forza\s+dell['’]acqua)\b/i;
+    const BASKET_OVERRIDE_RE = /(?:\b(?:fiba\s+europe\s+cup|basketball\s+champions\s+league|fiba\s+champions\s+league|\bbcl\b|aba\s+(?:liga|league)\s*2?|landau\s+lions|landau\b|bc\s+vienna|nitra\s+blue\s+wings|lokomotiv\s+plovdiv|cibona|zlatibor|cedevita\s+junior|virtus\s+zagreb)\b|galatasaray.{0,25}cibona|cibona.{0,25}galatasaray|landau.{0,25}benfica|benfica.{0,25}landau|neft[cç]h?i.{0,25}lokomotiv|lokomotiv.{0,25}neft[cç]h?i)/i;
+    const NIGHT_SLALOM_RE = /\b(?:madonna\s+di\s+campiglio|campiglio|3\s*tre|courchevel|flachau|schladming)\b/i;
     const BOXE_EXCL_CLIENT_RE = /\b(?:undercard|prelims?|preliminary|co-?main|weigh-?in|classic|highlights|sintesi|arena\s+fight)\b/i;
     const JUNIOR_EXCL_RE = /\b(?:junior|junioren|juniorky|juniorzy)\b/i;
     const ALBANIA_CALCIO_RE = /\b(?:feronikeli|drenica|ballkani|llapi|prishtina|pristina|drita|gjilani|malisheva|dukagjini|ferizaj|tirana|partizani|vllaznia|egnatia|teuta|sk[ëe]nderbeu|elbasani|dinamo\s+city)\b/i;
@@ -786,7 +927,6 @@
     const EU_COUNTRIES = ["Svizzera","Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Moldavia","Portogallo","Polonia","Grecia","Bulgaria","Malta","Israele","Turchia","Rep. Ceca","Slovacchia","Lussemburgo","Lituania","Lettonia","Ucraina","Russia","Bielorussia","Slovenia","Estonia","Islanda","Georgia","Macedonia del Nord","Montenegro","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Europa"];
     const ASIA_OCEANIA_COUNTRIES = ["Giappone","Cina","Bangladesh","Brunei","Cambogia","Kazakistan","Kirghizistan","Laos","Macao","Maldive","Mongolia","Myanmar","Nepal","Pakistan","Sri Lanka","Tagikistan","Taiwan","Timor Est","Turkmenistan","Uzbekistan","Indonesia","Corea del Sud","Malesia","Singapore","Hong Kong","Thailandia","India","Australia","Nuova Zelanda","Figi","Isole Salomone","Papua Nuova Guinea","Samoa","Tonga","Vanuatu"];
     const AMERICAS_AFRICA_COUNTRIES = ["USA","Canada","Brasile","Messico","Argentina","Uruguay","Cile","Colombia","Perù","Ecuador","Costa Rica","Rep. Dominicana","El Salvador","Honduras","Guatemala","Panama","Arabia Saudita","Emirati Arabi","Qatar","Kuwait","Bahrein","Oman","Giordania","Iran","Iraq","Libano","Palestina","Siria","Yemen","Azerbaigian","Egitto","Panafrica","Sudafrica","Marocco","Algeria","Tunisia","Costa d'Avorio","Togo","Ghana","Senegal","Nigeria","Kenya","Angola","Benin","Botswana","Burkina Faso","Burundi","Camerun","Ciad","Comore","Etiopia","Gabon","Gambia","Gibuti","Guinea","Guinea Equatoriale","Liberia","Libia","Madagascar","Malawi","Mali","Mauritania","Mozambico","Namibia","Niger","RD Congo","Rep. del Congo","Ruanda","Sierra Leone","Tanzania","Uganda","Zambia","Zimbabwe"];
-    const WORLD_COUNTRIES = [...ASIA_OCEANIA_COUNTRIES, ...AMERICAS_AFRICA_COUNTRIES];
     const YT_COUNTRIES = ["Italia YouTube","Spagna YouTube","Germania YouTube","Inghilterra YouTube","Portogallo YouTube","Canada YouTube","Panafrica YouTube","Myanmar YouTube","Brasile YouTube","Argentina YouTube","Colombia YouTube","Indonesia YouTube","Sudafrica YouTube","Africa YouTube","Oceania YouTube","Messico YouTube","Sudamerica YouTube","YouTube"];
     const DAZN_COUNTRIES = ["DAZN Free Italia","DAZN Free Belgio","DAZN Free Germania","DAZN Free Francia","DAZN Free Spagna","DAZN Free Portogallo","DAZN Free Canada","DAZN Free Giappone","Giappone ABEMA Free"];
 
@@ -810,6 +950,8 @@
       "stati uniti":"usa","united states":"usa","etats unis":"usa","usa":"usa","brasile":"brasile","brazil":"brasile","brasil":"brasile","argentina":"argentina",
       "egitto":"egitto","egypt":"egitto","egipat":"egitto","tunisia":"tunisia","tunis":"tunisia","algeria":"algeria","alzir":"algeria",
       "pro recco":"prorecco","pro recco waterpolo":"prorecco","recco":"prorecco","an brescia":"anbrescia","coretec oostende":"oostende","filou oostende":"oostende","bc oostende":"oostende","oostende":"oostende",
+      "kk zlatibor":"zlatibor","zlatibor mozzart":"zlatibor","zlatibor":"zlatibor","cedevita junior":"virtuszagreb","kk virtus zagreb":"virtuszagreb","virtus zagreb":"virtuszagreb",
+      "bc vienna":"vienna","vienna basket":"vienna","nitra blue wings":"nitrabluewings","landau lions":"landaulions","lokomotiv plovdiv":"lokomotivplovdiv","consolini":"consolini","omag consolini":"consolini",
       "choruslife bergamo":"bergamo","volley bergamo":"bergamo","cassano magnago":"cassanomagnago","proger cassano magnago":"cassanomagnago","albatro siracusa":"albatrosiracusa","teamnetwork albatro":"albatrosiracusa",
       "bayern monaco":"bayern","bayern munich":"bayern","bayern munchen":"bayern","b munique":"bayern","munique":"bayern","bayern":"bayern",
       "schalke 04":"schalke04","fc schalke 04":"schalke04","s04":"schalke04",
@@ -833,7 +975,7 @@
     const GENERIC_COMP_RE = /^(?:match\s+sconosciuto|calcio(?:\s+de\s+base)?|futsal|basket|nba|basketball|basket-?ball|basquetebol|basquete|pallavolo|volley|voleibol|voleybol|pallamano|pallanuoto|rugby|nuoto|atletica|tennis|tennistavolo|badminton|golf|boxe|judo\s*&\s*lotta|equitazione|hockey|hockey\s+su\s+ghiaccio|cricket|tiro\s+a\s+segno|bob\s*&\s*skeleton|slittino|ufc\s*&\s*mma|baseball|ciclismo|pattinaggio|curling|vela|triathlon|snooker\s*&\s*darts|sci\s+alpino|sci\s+freestyle|snowboard|biathlon\s*&\s*fondo|scherma|motorsport|futebol|futbol|fu[ßs]ball|futbolli.*|[ée]l[őo]\s*k[öo]zvet[íi]t[ée]s|sport\s+mag.*|entertainment.*|kinderen.*|:?[šs]port|sport(?:\s+[\w-]+){0,3}|sports(?:\s+[\w-]+){0,3}|esporte(?:\s+[\w-]+){0,3}|australiano)$/i;
     let rawBaseEvents = [], manualBoxData = { aggiunti: [], nascosti: [] }, allEvents = [];
     let selectedSport = "Tutti", selectedCountry = "Tutti", selectedTimeSlot = "tutti", selectedTipo = "tutti", onlyFavorites = false, viewMode = "cards", selectedDay = "", searchQuery = "", showConcluded = false, lastRenderedDay = "", favKeys = new Set();
-    let extraStyle = "A";
+    let newsLayout = "cards", newsPalette = "slate", bookmarks = [], splitActiveIdx = {};
 
     function applyTheme(mode) {
       const isLight = mode === "light";
@@ -848,19 +990,91 @@
       try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
     });
 
-    try { extraStyle = localStorage.getItem(EXTRA_STYLE_KEY) === "B" ? "B" : "A"; } catch (_) {}
-    function syncExtraStyleButtons() {
-      document.querySelectorAll(".extra-style-switch .view-btn").forEach(b => {
-        b.classList.toggle("active", b.dataset.estyle === extraStyle);
-      });
+    try {
+      const svL = localStorage.getItem(NEWS_LAYOUT_KEY);
+      const svP = localStorage.getItem(NEWS_PALETTE_KEY);
+      if (NEWS_LAYOUTS.some(x => x.id === svL)) newsLayout = svL;
+      if (NEWS_PALETTES.some(x => x.id === svP)) newsPalette = svP;
+    } catch (_) {}
+    try { bookmarks = JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || "[]"); if (!Array.isArray(bookmarks)) bookmarks = []; } catch (_) { bookmarks = []; }
+
+    function saveBookmarks() {
+      try { localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(bookmarks)); } catch (_) {}
+      updateSavedBadge();
     }
-    document.querySelectorAll(".extra-style-switch .view-btn").forEach(btn => btn.addEventListener("click", () => {
-      extraStyle = btn.dataset.estyle === "B" ? "B" : "A";
-      try { localStorage.setItem(EXTRA_STYLE_KEY, extraStyle); } catch (_) {}
-      syncExtraStyleButtons();
-      renderDiritti(); renderNotizie(); renderMercato(); renderUsa(); renderFantasy();
-    }));
-    syncExtraStyleButtons();
+    function updateSavedBadge() {
+      const el = document.getElementById("savedCountBadge");
+      if (el) el.textContent = String(bookmarks.length);
+    }
+    function getBmKey(x) { return String(x.url || x.link || x.titolo || "").trim(); }
+    function isBookmarked(x) { const k = getBmKey(x); return Boolean(k) && bookmarks.some(b => getBmKey(b) === k); }
+    function toggleBookmark(item, sectionLabel) {
+      const k = getBmKey(item);
+      if (!k) return false;
+      const idx = bookmarks.findIndex(b => getBmKey(b) === k);
+      if (idx >= 0) {
+        bookmarks.splice(idx, 1);
+        saveBookmarks();
+        showToast("🗑️ Rimosso da Da leggere");
+        return false;
+      }
+      bookmarks.unshift({
+        titolo: item.titolo || "",
+        titolo_orig: item.titolo_orig || "",
+        riassunto: item.riassunto || "",
+        url: item.url || item.link || "#",
+        fonte: item.fonte || "",
+        categoria: item.categoria || sectionLabel,
+        sezione: sectionLabel,
+        italia: Boolean(item.italia),
+        data_str: item.data_str || "",
+        ora_str: item.ora_str || "",
+        ts: item.ts || 0,
+        canali: Array.isArray(item.canali) ? item.canali : [],
+        lingua: item.lingua || "",
+        savedAt: Math.floor(Date.now() / 1000)
+      });
+      saveBookmarks();
+      showToast("🔖 Salvato in Da leggere!");
+      return true;
+    }
+
+    function applyNewsAppearance() {
+      document.querySelectorAll(".news-scope").forEach(sec => {
+        sec.dataset.newsLayout = newsLayout;
+        sec.dataset.newsPalette = newsPalette;
+      });
+      document.querySelectorAll("[data-set-nlayout]").forEach(b => b.classList.toggle("active", b.dataset.setNlayout === newsLayout));
+      document.querySelectorAll("[data-set-npalette]").forEach(b => b.classList.toggle("active", b.dataset.setNpalette === newsPalette));
+    }
+
+    function mountNewsStyleBars() {
+      const html = `
+        <div class="nsb-group">
+          <span class="nsb-label">🎨 Layout:</span>
+          ${NEWS_LAYOUTS.map(l => `<button type="button" class="nsb-btn" data-set-nlayout="${l.id}">${l.label}</button>`).join("")}
+        </div>
+        <div class="nsb-group">
+          <span class="nsb-label">Colori:</span>
+          ${NEWS_PALETTES.map(p => `<button type="button" class="nsb-btn" data-set-npalette="${p.id}"><span class="pal-dot" style="background:${p.dot}"></span>${p.label}</button>`).join("")}
+        </div>`;
+      document.querySelectorAll("[data-style-host]").forEach(host => {
+        host.innerHTML = html;
+        host.querySelectorAll("[data-set-nlayout]").forEach(btn => btn.addEventListener("click", () => {
+          newsLayout = btn.dataset.setNlayout;
+          try { localStorage.setItem(NEWS_LAYOUT_KEY, newsLayout); } catch (_) {}
+          applyNewsAppearance();
+          rerenderAllLoadedNews();
+        }));
+        host.querySelectorAll("[data-set-npalette]").forEach(btn => btn.addEventListener("click", () => {
+          newsPalette = btn.dataset.setNpalette;
+          try { localStorage.setItem(NEWS_PALETTE_KEY, newsPalette); } catch (_) {}
+          applyNewsAppearance();
+        }));
+      });
+      applyNewsAppearance();
+      updateSavedBadge();
+    }
 
     function hasAdminToken() { return Boolean((localStorage.getItem(GH_PAT_KEY) || "").trim()); }
     function showToast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._tm); t._tm = setTimeout(() => t.classList.remove("show"), 2500); }
@@ -920,7 +1134,7 @@
       if (p==="Italia") rank=1; else if (p==="Italia YouTube") rank=2; else if (p==="DAZN Free Italia"||p==="San Marino") rank=3;
       else if (p==="Svizzera") rank=4; else if (p==="Germania"||p==="Austria") rank=6;
       else if (p==="Francia"||p==="Inghilterra"||p==="Spagna") rank=7; else if (EU_COUNTRIES.includes(p)) rank=8;
-      else if (YT_COUNTRIES.includes(p)) rank=10; else if (WORLD_COUNTRIES.includes(p)) rank=11;
+      else if (YT_COUNTRIES.includes(p)) rank=10; else if (AMERICAS_AFRICA_COUNTRIES.includes(p) || ASIA_OCEANIA_COUNTRIES.includes(p)) rank=11;
       else if (p==="Giappone ABEMA Free") rank=12; else if (p.startsWith("DAZN Free")) rank=13;
       return isPay + rank;
     }
@@ -933,7 +1147,7 @@
 
     function normalizeTeam(raw) {
       let s = foldChars(toLatin(String(raw||"").replace(/\([^)]*\)/g," "))).replace(/[&'’]/g," ")
-        .replace(/,\s*flutlicht.*$/g," ").replace(/\b(?:turul\s*\d+|handbal|baschet|volei|voleybol|fotbal|calcio|basquet|baloncesto|ao\s+vivo|direto|reyer|bertram|umana|cucine|lube|itas|sir\s+susa|valsa\s+group|gas\s+sales|bluenergy|allianz|numia|vero\s+volley|prosecco\s+doc|imoco|savino\s+del\s+bene|honda\s+olivero|igor\s+gorgonzola|eurotek|uyba|morabanc|fiatc|hiopos|leyma|7bet|ugd|tarkin|beko|aktor|kosner|ibi|rapyd|olidata|segafredo|ea7|emporio|armani|meridianbet|mozzart|bet|ldlc|piraeus|istanbul|belgrade|beograd|vitoria|gasteiz|basketball|sitav|femi\s*cz|waterpolo|choruslife|proger|teamnetwork)\b/g," ")
+        .replace(/,\s*flutlicht.*$/g," ").replace(/\b(?:turul\s*\d+|handbal|baschet|volei|voleybol|fotbal|calcio|basquet|baloncesto|ao\s+vivo|direto|reyer|bertram|umana|cucine|lube|itas|sir\s+susa|valsa\s+group|gas\s+sales|bluenergy|allianz|numia|vero\s+volley|prosecco\s+doc|imoco|savino\s+del\s+bene|honda\s+olivero|igor\s+gorgonzola|eurotek|uyba|morabanc|fiatc|hiopos|leyma|7bet|ugd|tarkin|beko|aktor|kosner|ibi|rapyd|olidata|segafredo|ea7|emporio|armani|meridianbet|mozzart|bet|ldlc|piraeus|istanbul|belgrade|beograd|vitoria|gasteiz|basketball|sitav|femi\s*cz|waterpolo|choruslife|proger|teamnetwork|omag(?:\s*mt)?)\b/g," ")
         .replace(/\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|asv|tsv|ssc|ue|rc|rcd|ogc|losc|bsc|bc|ok|kk|rk|1|rb)\b/g," ")
         .replace(/\b(?:05|07|96|98|18\d{2}|19\d{2})\b/g," ").replace(/[^a-z0-9\s]/g," ").replace(/\s+/g," ").trim();
       if (TEAM_ALIASES[s]) s = TEAM_ALIASES[s];
@@ -954,8 +1168,12 @@
         else { const lc=clean.lastIndexOf(":"), a=clean.slice(lc+1).trim(); if (a.length>=5 && sepRe.test(a)) clean=a; }
       }
       clean = clean.replace(/^(?:finale\s*\d+[°º]?\s*posto|semifinal[ei])[,\s]+/i,"").trim();
+      if (!sepRe.test(clean)) {
+        const mh = /^([A-Za-zÀ-ÿ.' ]{3,24})-([A-Za-zÀ-ÿ.' ]{3,24})$/.exec(clean);
+        if (mh) clean = `${mh[1].trim()} - ${mh[2].trim()}`;
+      }
       const parts = clean.split(sepRe);
-      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|test|day\s*\d+|giornata\s*\d+|posto|paddock|rueda de prensa|finale|semifinale|meias?|slalom|discesa|super-?g|gigante|ski\s*cross|flutlicht|road|park|lane|gate|trafford|moor|molineux|pre-?game|liga|basketball|b[üu]hne|campeonato|biathlon|slittino|bob|skeleton|combinata|salto|freestyle|snowboard|pattinaggio|scherma|fioretto|spada|sciabola|dressage|equitazione|ebu|wbc|wba|wbo|ibf|pyeongchang|annecy|hochfilzen|davos|shanghai|ciclocross|cross|open\s+bls|itapema)\b|\bin$/i;
+      const nonTeam = /\b(?:qualifying|qualifiche|race|gara|sprint|practice|prove|test|day\s*\d+|giornata\s*\d+|posto|paddock|rueda de prensa|finale|semifinale|meias?|slalom|discesa|super-?g|gigante|ski\s*cross|flutlicht|road|park|lane|gate|trafford|moor|molineux|pre-?game|liga|basketball|b[üu]hne|campeonato|biathlon|slittino|bob|skeleton|combinata|salto|freestyle|snowboard|pattinaggio|scherma|fioretto|spada|sciabola|dressage|equitazione|ebu|wbc|wba|wbo|ibf|pyeongchang|annecy|hochfilzen|davos|shanghai|ciclocross|cross|open\s+bls|itapema|campiglio|3tre)\b|\bin$/i;
       if (parts.length >= 2) {
         const sideA = (parts.length>=3?parts[parts.length-2]:parts[0]).trim(), sideB = (parts.length>=3?parts[parts.length-1]:parts[1]).trim().replace(/,\s*\d{1,2}\s*$/,"");
         if (!nonTeam.test(sideA) && !nonTeam.test(sideB)) {
@@ -980,6 +1198,11 @@
       }
       if (["Sci Alpino","Sci Freestyle","Snowboard","Bob & Skeleton","Slittino","Biathlon & Fondo"].includes(ev.sport)) {
         const raw = normSearch(`${ev.competizione||""} ${ev.evento||""}`), mins = timeToMinutes(ev.ora);
+        if (ev.sport === "Sci Alpino" && NIGHT_SLALOM_RE.test(raw)) {
+          const genN = /courchevel|flachau|donne|femmin|women/.test(raw) ? "F" : "M";
+          const runN = mins < 1140 ? "1" : "2";
+          return { isMatch:false, full:`winter_Sci Alpino_slalom_${genN}_${runN}` };
+        }
         let disc="race";
         if (/ski[\s-]*cross|skicross/.test(raw)) disc="skicross";
         else if (/dual\s+moguls/.test(raw)) disc="dualmoguls"; else if (/moguls/.test(raw)) disc="moguls"; else if (/aerials/.test(raw)) disc="aerials";
@@ -1378,6 +1601,7 @@
 
     function updateUI() { renderControls(); renderEvents(); }
     loadSavedState();
+    mountNewsStyleBars();
 
     let searchTimer = null;
     document.getElementById("sportSelect").addEventListener("change",e=>{selectedSport=e.target.value;showConcluded=false;saveFilters();updateUI();});
@@ -1402,6 +1626,28 @@
       if (/^on\s*time\s*sports(?:\s*1)?$/i.test(ch)) ch = "ON Sport 1";
       else if (/^on\s*time\s*sports\s*2$/i.test(ch)) ch = "ON Sport 2";
       let sp = ev.sport === "Basket & NBA" ? (/\bnba\b|crunch\s*time|simulcast/i.test(`${ev.competizione||""} ${ev.evento||""}`) ? "NBA" : "Basket") : ev.sport;
+      let compClean = ev.competizione || "", evTitle = ev.evento || "";
+      const rawTxt = `${compClean} ${evTitle}`;
+
+      // Fix immediato Basket EU (Galatasaray-Cibona, Landau-Benfica, BC Vienna, Neftchi-Lokomotiv, Zlatibor)
+      if ((sp === "Calcio" || sp === "Basket" || sp === "Match Sconosciuto") && BASKET_OVERRIDE_RE.test(rawTxt)) {
+        sp = "Basket";
+        if (/\b(?:aba\s+(?:liga|league)\s*2?|zlatibor|cedevita\s+junior|virtus\s+zagreb)\b/i.test(rawTxt)) {
+          compClean = "ABA League 2";
+          if (/^\s*(?:kk\s+)?zlatibor(?:\s+mozzart)?\s*$/i.test(evTitle) && ev.data === "2026-12-23") evTitle = "KK Zlatibor - KK Virtus Zagreb (Cedevita Junior)";
+        } else if (/\b(?:fiba\s+europe\s+cup|landau|bc\s+vienna|nitra|neft[cç]h?i|lokomotiv\s+plovdiv)\b/i.test(rawTxt)) {
+          compClean = "FIBA Europe Cup";
+        } else {
+          compClean = "Basketball Champions League";
+        }
+      }
+      // Fix immediato Madonna di Campiglio (1ª vs 2ª manche uniforme)
+      if (sp === "Sci Alpino" && /madonna\s+di\s+campiglio|campiglio|3\s*tre/i.test(rawTxt)) {
+        compClean = "Coppa del Mondo • Madonna di Campiglio";
+        const mins = timeToMinutes(ev.ora);
+        evTitle = `Slalom Uomini (${mins < 1140 ? "1ª Manche" : "2ª Manche"}) - Madonna di Campiglio`;
+      }
+
       const isNoTv = ch === "Nessuna TV / Streaming" && ev.tipo === "notv";
       if (!isNoTv && (!ch || ["armenia","cipro","filippine","vietnam"].includes((ev.paese||"").toLowerCase()) || REMOVED_CHANNELS.has(ch) || BLOCKED_CH_RE.test(ch))) return null;
       if (ev.paese === "Svizzera" && /^(?:rsi\s*la\s*1|srf\b|rts\b)/i.test(ch)) return null;
@@ -1409,9 +1655,9 @@
       if (ch.toLowerCase()==="tv6" && !["Svezia","Lituania","Lettonia"].includes(ev.paese)) return null;
       if (/eurosport/i.test(ch) && !["Italia","Germania"].includes(ev.paese)) return null;
       if (sp === MAGAZINE_KEY && ev.paese !== "DAZN Free Italia") return null;
-      if (sp === "Calcio" && (/voleibol|v[ôo]lei/i.test(ev.competizione||"") || /\b(?:verona\s*-\s*tours|eisenach\s*-\s*hannover)\b/i.test(ev.evento||""))) return null;
-      if (ev.paese === "Turchia" && sp === "Basket" && !/eurolega|eurocup|avrupa|mondiali|europei|fiba/i.test(ev.competizione||"")) return null;
-      const fullTxt = `${ev.competizione||""} ${ev.evento||""}`;
+      if (sp === "Calcio" && (/voleibol|v[ôo]lei/i.test(compClean) || /\b(?:verona\s*-\s*tours|eisenach\s*-\s*hannover)\b/i.test(evTitle))) return null;
+      if (ev.paese === "Turchia" && sp === "Basket" && !/eurolega|eurocup|avrupa|mondiali|europei|fiba|champions\s+league|\bbcl\b/i.test(compClean)) return null;
+      const fullTxt = `${compClean} ${evTitle}`;
       if (sp === "Boxe" && BOXE_EXCL_CLIENT_RE.test(fullTxt)) return null;
       if ((ch === "Sportitalia" || ch === "SoloCalcio") && sp === "Calcio" && /\b(?:serie\s*a|champions\s+league|europa\s+league|conference\s+league|premier\s+league|la\s*liga|laliga|bundesliga|ligue\s*1)\b/i.test(fullTxt) && !/\b(?:primavera|under\s*(?:19|20)|u-?(?:19|20))\b/i.test(fullTxt)) return null;
       const curMon = parseInt(getRomeNow().dateStr.slice(5,7), 10);
@@ -1422,12 +1668,12 @@
       if (sp === "Calcio" && CALCIO_FEMMINILE_RE.test(fullTxt) && !CALCIO_FEMMINILE_TOP_RE.test(fullTxt)) return null;
       if (!EURO_CUPS_CLIENT_RE.test(fullTxt) && (UK_SP_MINOR_RE.test(fullTxt) || HUNGARY_CROATIA_RE.test(fullTxt) || CENTROAMERICA_CALCIO_RE.test(fullTxt) || (sp==="Calcio" && (CZECH_CALCIO_RE.test(fullTxt) || ALBANIA_CALCIO_RE.test(fullTxt) || CYPRUS_SLOVAKIA_RE.test(fullTxt))))) return null;
       if (BAD_EVENT_RE.test(fullTxt)) return null;
-      if ((ev.evento||"").includes(" - ") && /\b(?:meias|semifinal|finale|quarti|ottavi)\b/i.test((ev.evento||"").split(" - ").pop()||"")) return null;
+      if (evTitle.includes(" - ") && /\b(?:meias|semifinal|finale|quarti|ottavi)\b/i.test(evTitle.split(" - ").pop()||"")) return null;
       const tipo = isNoTv ? "notv" : ((ev.tipo === "free" && ev._force_free) ? "free" : (PAY_FORCE_RE.test(ch) && !(ev.paese||"").startsWith("DAZN Free") ? "pay" : (ev.tipo || "free")));
+      if (tipo === "pay" && ev.paese === "Lituania") return null;
       const paeseEff = /art\s*sport|artmotion/i.test(ch) ? "Albania" : ev.paese;
-      let compClean = ev.competizione || "";
       if (/^australiano$/i.test(compClean.trim())) compClean = "A-League Men";
-      return { ...ev, sport: sp, canale: ch, paese: paeseEff, tipo, competizione: compClean };
+      return { ...ev, sport: sp, canale: ch, paese: paeseEff, tipo, competizione: compClean, evento: evTitle };
     }
 
     function isHiddenByManual(ev) {
@@ -1458,7 +1704,7 @@
         const sf = meta.salute_fonti, hBox = document.getElementById("adminHealthSummary");
         if (hBox) {
           hBox.style.display = "block";
-          hBox.innerHTML = `<strong>🩺 Salute Fonti Ultima Run (${sf.durata_sec || 0}s):</strong> OA: ${sf.oa_sport ?? 0} • FISI: ${sf.fisi ?? 0} • DataSport: ${sf.datasport ?? 0} • Sportitalia: ${sf.sportitalia ?? 0} • DAZN News: ${sf.digital_news_dazn ?? 0} • LBA/Cielo: ${sf.lba_cielo ?? 0} • EPG: ${sf.epg ?? 0} • Invern. tenuti: ${sf.sport_invernali_finali ?? 0}`;
+          hBox.innerHTML = `<strong>🩺 Salute Fonti (${sf.durata_sec || 0}s):</strong> OA: ${sf.oa_sport ?? 0} • FISI: ${sf.fisi ?? 0} • DataSport: ${sf.datasport ?? 0} • Volley IT: ${sf.volley_it_raw ?? "?"} • Sci IT: ${sf.alpine_it_raw ?? "?"} • Sedi invern. oggi: ${sf.winter_venues_today ?? "?"} • EPG: ${sf.epg ?? 0} • Invern. finali: ${sf.sport_invernali_finali ?? 0}`;
         }
       }
     }).catch(()=>{});
@@ -1540,7 +1786,7 @@
       else if (/wec|le mans|indycar|formula 2|\bf2\b|rally|dakar|wrc/.test(low)) spGuess = "Motorsport";
       else if (/ncaa basket|college basket|march madness/.test(low)) spGuess = "College Basket (NCAA)";
       else if (/\bnba\b|crunch time/.test(low)) spGuess = "NBA";
-      else if (/basket|lba|endesa|eurolega/.test(low)) spGuess = "Basket";
+      else if (/basket|lba|endesa|eurolega|bcl|aba/.test(low)) spGuess = "Basket";
       else if (/pallamano|handball/.test(low)) spGuess = "Pallamano";
       else if (/pallanuoto|water polo/.test(low)) spGuess = "Pallanuoto";
       else if (/volley|pallavolo|beach/.test(low)) spGuess = "Pallavolo";
@@ -1572,27 +1818,26 @@
       } catch (err) { fb.textContent = "❌ " + err.message; showToast("❌ " + err.message); }
     });
 
-    // ===== TAB SWITCHING & SEZIONI EXTRA (CON DOPPIA GRAFICA STILE A / STILE B) =====
+    // ===== SEZIONI NOTIZIE: 5 LAYOUT + 6 PALETTE + SEGNALIBRI "DA LEGGERE" =====
     let dirittiData = null, dirittiCat = "Tutti", dirittiQ = "";
     let notizieData = null, notizieCat = "Tutti", notizieQ = "";
     let mercatoData = null, mercatoCat = "Tutti", mercatoQ = "";
     let usaData = null, usaCat = "Tutti", usaQ = "";
     let fantasyData = null, fantasyCat = "Tutti", fantasyQ = "";
+    let savedCat = "Tutti", savedQ = "";
 
     const NEWS_MESI_IT = ["GEN","FEB","MAR","APR","MAG","GIU","LUG","AGO","SET","OTT","NOV","DIC"];
-    const ITA_FALLBACK_RE = /\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|serie\s*a|serie\s*b|coppa\s+italia|rai(?:\s*sport)?|mediaset|tv8|dazn\s+italia|sky\s+italia|sportitalia|supertennis|lba|superlega|sinner|goggia|brignone|paris|vinatzer|giacomel|vittozzi|wierer|battocletti|egonu|antropova|fioravanti|macchi|banchero|fontecchio|virtus\s+bologna|olimpia\s+milano)\b/i;
+    const ITA_FALLBACK_RE = /\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|serie\s*a|serie\s*b|coppa\s+italia|rai(?:\s*sport)?|mediaset|tv8|dazn\s+italia|sky\s+italia|sportitalia|supertennis|pluto\s*tv|lba|superlega|sinner|goggia|brignone|paris|vinatzer|giacomel|vittozzi|wierer|battocletti|egonu|antropova|fioravanti|macchi|banchero|fontecchio|virtus\s+bologna|olimpia\s+milano|conegliano|perugia|velasco|de\s+giorgi)\b/i;
 
     function isItaliaNews(x) {
       if (typeof x.italia === "boolean") return x.italia;
       return ITA_FALLBACK_RE.test(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""}`);
     }
-
     function isFreshNews(x) {
       if (!x.ts) return false;
       const ageSec = Math.floor(Date.now() / 1000) - Number(x.ts);
       return ageSec >= -3600 && ageSec <= 6 * 3600;
     }
-
     function formatNewsDateTime(x) {
       if (x.ts) {
         try {
@@ -1603,8 +1848,7 @@
           return `${m.day} ${mon} • ${m.hour}:${m.minute}`;
         } catch (_) {}
       }
-      const dStr = String(x.data_str || x.data || "").trim();
-      const oStr = String(x.ora_str || "").trim();
+      const dStr = String(x.data_str || x.data || "").trim(), oStr = String(x.ora_str || "").trim();
       const dm = /^(\d{2})\/(\d{2})\/\d{4}$/.exec(dStr);
       if (dm) {
         const mon = NEWS_MESI_IT[Math.max(0, Math.min(11, parseInt(dm[2], 10) - 1))];
@@ -1613,32 +1857,60 @@
       return [dStr, oStr].filter(Boolean).join(" • ");
     }
 
-    function renderNewsCardHtml(x, catLabel, catClass) {
-      const isIta = isItaliaNews(x);
-      const isNew = isFreshNews(x);
+    function bmButtonHtml(x) {
+      const k = getBmKey(x), saved = isBookmarked(x);
+      return `<button type="button" class="news-bm-btn ${saved ? "saved" : ""}" data-bm-key="${escapeHtml(k)}" title="${saved ? "Rimuovi da Da leggere" : "Salva in Da leggere"}">${saved ? "🔖 Salvato" : "🔖 Salva"}</button>`;
+    }
+
+    function buildSplitPreviewHtml(x, catLabel, catClass) {
       const dtLabel = formatNewsDateTime(x);
       const src = [x.fonte || "", x.lingua && x.lingua !== "IT" ? x.lingua : ""].filter(Boolean).join(" • ");
       const chansHtml = (x.canali && x.canali.length) ? `<div class="news-ch-row">${x.canali.map(ch => `<span class="news-ch-chip">📺 ${escapeHtml(ch)}</span>`).join("")}</div>` : "";
-      if (extraStyle === "B") {
+      return `
+        <div class="news-card-top">
+          <div class="news-card-meta">
+            ${dtLabel ? `<span class="news-date-pill">${escapeHtml(dtLabel)}</span>` : ""}
+            ${isItaliaNews(x) ? `<span class="news-ita-badge">🇮🇹 ITALIA</span>` : ""}
+            <span class="news-cat-pill ${catClass}">${escapeHtml(catLabel)}</span>
+          </div>
+          ${bmButtonHtml(x)}
+        </div>
+        <div class="news-card-title">${escapeHtml(x.titolo)}</div>
+        ${x.titolo_orig ? `<div class="news-src-pill" style="font-style:italic;">Orig: ${escapeHtml(x.titolo_orig)}</div>` : ""}
+        <div class="news-split-body">${x.riassunto ? escapeHtml(x.riassunto) : "Nessuna anteprima disponibile per questo articolo. Apri la fonte originale per leggerlo."}</div>
+        ${chansHtml}
+        <div class="news-card-foot">
+          <span class="news-src-pill">${escapeHtml(src)}</span>
+          <a class="news-split-cta" href="${escapeHtml(x.url || x.link || "#")}" target="_blank" rel="noopener">Leggi articolo ↗</a>
+        </div>`;
+    }
+
+    function renderSingleNewsArticle(x, catLabel, catClass, clsName) {
+      const isIta = isItaliaNews(x), isNew = isFreshNews(x), dtLabel = formatNewsDateTime(x);
+      const src = [x.fonte || "", x.lingua && x.lingua !== "IT" ? x.lingua : ""].filter(Boolean).join(" • ");
+      const chansHtml = (x.canali && x.canali.length) ? `<div class="news-ch-row">${x.canali.map(ch => `<span class="news-ch-chip">📺 ${escapeHtml(ch)}</span>`).join("")}</div>` : "";
+      const href = escapeHtml(x.url || x.link || "#");
+      const titleOrig = x.titolo_orig ? ` title="${escapeHtml(x.titolo_orig)}"` : "";
+      if (newsLayout === "list") {
         return `
-          <a class="news-row-b ${isIta ? "ita-card" : ""}" href="${escapeHtml(x.url || x.link || "#")}" target="_blank" rel="noopener"${x.titolo_orig ? ` title="${escapeHtml(x.titolo_orig)}"` : ""}>
+          <article class="news-row-b ${isIta ? "ita-card" : ""}">
             <div class="news-b-left">
               <span class="news-b-date">${escapeHtml(dtLabel || "—")}</span>
               <span class="news-b-src">${escapeHtml(src)}</span>
             </div>
             <div class="news-b-main">
-              <div class="news-b-title">${isNew ? `<span class="news-new-badge" style="margin-right:6px;">NUOVA</span>` : ""}${escapeHtml(x.titolo)}</div>
+              <div class="news-b-title">${isNew ? `<span class="news-new-badge" style="margin-right:5px;">NUOVA</span>` : ""}<a class="news-link-a" href="${href}" target="_blank" rel="noopener"${titleOrig}>${escapeHtml(x.titolo)}</a></div>
               ${x.riassunto ? `<div class="news-b-desc">${escapeHtml(x.riassunto)}</div>` : ""}
             </div>
             <div class="news-b-right">
               ${isIta ? `<span class="news-ita-badge">🇮🇹</span>` : ""}
               <span class="news-cat-pill ${catClass}">${escapeHtml(catLabel)}</span>
-              ${chansHtml}
+              ${bmButtonHtml(x)}
             </div>
-          </a>`;
+          </article>`;
       }
       return `
-        <a class="news-card ${isIta ? "ita-card" : ""}" href="${escapeHtml(x.url || x.link || "#")}" target="_blank" rel="noopener"${x.titolo_orig ? ` title="${escapeHtml(x.titolo_orig)}"` : ""}>
+        <article class="${clsName} ${isIta ? "ita-card" : ""}">
           <div class="news-card-top">
             <div class="news-card-meta">
               ${dtLabel ? `<span class="news-date-pill">${escapeHtml(dtLabel)}</span>` : ""}
@@ -1646,18 +1918,98 @@
               ${isIta ? `<span class="news-ita-badge">🇮🇹 ITALIA</span>` : ""}
               <span class="news-cat-pill ${catClass}">${escapeHtml(catLabel)}</span>
             </div>
+            ${bmButtonHtml(x)}
           </div>
-          <div class="news-card-title"><span>${escapeHtml(x.titolo)}</span><span class="news-row-arrow">↗</span></div>
+          <div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener"${titleOrig}>${escapeHtml(x.titolo)}</a><a class="news-link-a" href="${href}" target="_blank" rel="noopener" style="flex-shrink:0;">↗</a></div>
           ${x.riassunto ? `<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>` : ""}
           <div class="news-card-foot">
             <span class="news-src-pill">${escapeHtml(src)}</span>
             ${chansHtml}
           </div>
-        </a>`;
+        </article>`;
     }
 
-    function wrapNewsCollection(itemsHtml) {
-      return extraStyle === "B" ? `<div class="news-list-b">${itemsHtml}</div>` : `<div class="news-grid">${itemsHtml}</div>`;
+    function renderNewsIntoContainer(containerId, items, sectionKey, sezioneLabel, metaFn) {
+      const box = document.getElementById(containerId);
+      if (!box) return;
+      if (!items.length) {
+        box.innerHTML = `<div class="empty-msg">Nessun articolo trovato per questi filtri.</div>`;
+        return;
+      }
+      const map = new Map();
+      items.forEach(it => map.set(getBmKey(it), it));
+
+      if (newsLayout === "magazine") {
+        const [first, ...rest] = items;
+        const m0 = metaFn(first);
+        box.innerHTML = `<div class="news-mag">
+          ${renderSingleNewsArticle(first, m0.label, m0.cls, "news-mag-hero")}
+          ${rest.length ? `<div class="news-mag-grid">${rest.map(x => { const m = metaFn(x); return renderSingleNewsArticle(x, m.label, m.cls, "news-mag-card"); }).join("")}</div>` : ""}
+        </div>`;
+      } else if (newsLayout === "list") {
+        box.innerHTML = `<div class="news-list-b">${items.map(x => { const m = metaFn(x); return renderSingleNewsArticle(x, m.label, m.cls, "news-row-b"); }).join("")}</div>`;
+      } else if (newsLayout === "timeline") {
+        box.innerHTML = `<div class="news-tl-wrap">${items.map(x => { const m = metaFn(x); return renderSingleNewsArticle(x, m.label, m.cls, "news-tl-item"); }).join("")}</div>`;
+      } else if (newsLayout === "split") {
+        let idx = splitActiveIdx[sectionKey] || 0;
+        if (idx >= items.length) idx = 0;
+        splitActiveIdx[sectionKey] = idx;
+        const cur = items[idx], mc = metaFn(cur);
+        box.innerHTML = `<div class="news-split">
+          <div class="news-split-list">${items.map((x, i) => {
+            const m = metaFn(x), dtLbl = formatNewsDateTime(x);
+            return `<button type="button" class="news-split-item ${i === idx ? "active" : ""}" data-sp-idx="${i}">
+              <div class="news-card-meta">${dtLbl ? `<span class="news-date-pill">${escapeHtml(dtLbl)}</span>` : ""}<span class="news-cat-pill ${m.cls}">${escapeHtml(m.label)}</span>${isBookmarked(x) ? `<span>🔖</span>` : ""}</div>
+              <div class="news-b-title">${escapeHtml(x.titolo)}</div>
+              <span class="news-b-src">${escapeHtml(x.fonte || "")}</span>
+            </button>`;
+          }).join("")}</div>
+          <div class="news-split-preview" data-sp-prev>${buildSplitPreviewHtml(cur, mc.label, mc.cls)}</div>
+        </div>`;
+        const bindSplitBm = () => {
+          box.querySelectorAll("[data-sp-prev] .news-bm-btn").forEach(b => b.onclick = () => {
+            const item = map.get(b.dataset.bmKey);
+            if (!item) return;
+            toggleBookmark(item, sezioneLabel);
+            renderNewsIntoContainer(containerId, items, sectionKey, sezioneLabel, metaFn);
+            if (sectionKey === "saved") renderSaved();
+          });
+        };
+        box.querySelectorAll("[data-sp-idx]").forEach(btn => btn.addEventListener("click", () => {
+          const i = parseInt(btn.dataset.spIdx, 10);
+          splitActiveIdx[sectionKey] = i;
+          box.querySelectorAll("[data-sp-idx]").forEach(el => el.classList.toggle("active", el === btn));
+          const sel = items[i], ms = metaFn(sel);
+          const prev = box.querySelector("[data-sp-prev]");
+          if (prev) { prev.innerHTML = buildSplitPreviewHtml(sel, ms.label, ms.cls); bindSplitBm(); }
+        }));
+        bindSplitBm();
+        return;
+      } else {
+        box.innerHTML = `<div class="news-grid">${items.map(x => { const m = metaFn(x); return renderSingleNewsArticle(x, m.label, m.cls, "news-card"); }).join("")}</div>`;
+      }
+
+      box.querySelectorAll(".news-bm-btn").forEach(btn => btn.addEventListener("click", () => {
+        const item = map.get(btn.dataset.bmKey);
+        if (!item) return;
+        const on = toggleBookmark(item, sezioneLabel);
+        if (sectionKey === "saved") {
+          renderSaved();
+        } else {
+          btn.classList.toggle("saved", on);
+          btn.textContent = on ? "🔖 Salvato" : "🔖 Salva";
+          btn.title = on ? "Rimuovi da Da leggere" : "Salva in Da leggere";
+        }
+      }));
+    }
+
+    function rerenderAllLoadedNews() {
+      if (dirittiData) renderDiritti();
+      if (notizieData) renderNotizie();
+      if (mercatoData) renderMercato();
+      if (usaData) renderUsa();
+      if (fantasyData) renderFantasy();
+      renderSaved();
     }
 
     document.querySelectorAll(".main-tab-btn").forEach(btn => btn.addEventListener("click", () => {
@@ -1671,13 +2023,17 @@
       if (secId === "tabMercato" && !mercatoData) loadMercato();
       if (secId === "tabUsa" && !usaData) loadUsa();
       if (secId === "tabFantasy" && !fantasyData) loadFantasy();
+      if (secId === "tabSaved") renderSaved();
     }));
 
     function isIndiaRightsItem(x) {
       const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""} ${(x.canali||[]).join(" ")}`);
       return /\b(?:zee5|waves(?:\s*ott)?|dd\s*sports|unite\s*8|jiohotstar|sony\s*liv|fancode|indian\s*television|sportsmint|exchange4media|bestmediainfo|medianews4u|khel\s*now|india)\b/.test(t);
     }
-
+    function isPlutoRightsItem(x) {
+      const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""} ${(x.canali||[]).join(" ")}`);
+      return /\b(?:pluto\s*tv|fast\s+channel|fast\s+tv|samsung\s+tv\s+plus|rakuten\s+tv|lg\s+channels)\b/.test(t);
+    }
     function inferDirittiCategory(x) {
       const cat = String(x.categoria || "").trim();
       if (["IT","COPPE","EXTRA","MEDIA"].includes(cat)) return cat;
@@ -1687,7 +2043,7 @@
       if (cat.includes("Media")) return "MEDIA";
       const t = normSearch(`${x.titolo||""} ${x.riassunto||""} ${x.fonte||""} ${(x.canali||[]).join(" ")}`);
       if (/serie a|serie b|coppa italia|rai|mediaset|tv8|sportitalia|dazn italia|sky italia|calcio e finanza|sporteconomy|dday|digital-news/.test(t)) return "IT";
-      if (/formula 1|formel 1|\bf1\b|motogp|superbike|olimpi|sci|biathlon|nuoto|atletica|tennis|scherma|nhl|hockey|world juniors|nba|nfl|acb/.test(t)) return "EXTRA";
+      if (/formula 1|formel 1|\bf1\b|motogp|superbike|olimpi|sci|biathlon|nuoto|atletica|tennis|scherma|nhl|hockey|world juniors|nba|nfl|acb|pluto\s*tv/.test(t)) return "EXTRA";
       if (/champions|europa league|conference|premier|laliga|bundesliga|ligue 1|uefa|fifa|coupe de france|sul-?americana|sudamericana|afcon/.test(t)) return "COPPE";
       return "MEDIA";
     }
@@ -1704,23 +2060,18 @@
       fetch(`diritti_tv.json?v=${Date.now()}`).then(r=>r.json()).then(d => { dirittiData = d; renderDiritti(); })
       .catch(()=>{ document.getElementById("dirittiContainer").innerHTML=`<div class="empty-msg">📡 Nessuna notizia ancora disponibile (attendi il prossimo aggiornamento del bot).</div>`; });
     }
-
     function renderDiritti() {
       if (!dirittiData) return;
       const q = normSearch(dirittiQ.trim());
-      const allMapped = (dirittiData.notizie || dirittiData.items || []).map(x => ({ ...x, _cat: inferDirittiCategory(x), _ita: isItaliaNews(x), _in: isIndiaRightsItem(x) }));
+      const allMapped = (dirittiData.notizie || dirittiData.items || []).map(x => ({ ...x, _cat: inferDirittiCategory(x), _ita: isItaliaNews(x), _in: isIndiaRightsItem(x), _pluto: isPlutoRightsItem(x) }));
       renderTicker("dirittiTickerBox", "dirittiTickerTrack", allMapped);
-
-      const catCounts = {}, itaCnt = allMapped.filter(x => x._ita).length, inCnt = allMapped.filter(x => x._in).length;
+      const catCounts = {}, itaCnt = allMapped.filter(x => x._ita).length, inCnt = allMapped.filter(x => x._in).length, plCnt = allMapped.filter(x => x._pluto).length;
       allMapped.forEach(x => { catCounts[x._cat] = (catCounts[x._cat] || 0) + 1; });
-      const dLabels = { "Tutti":`🌍 Tutte (${allMapped.length})`, "ITA_ONLY":`🇮🇹 Italia / Azzurri (${itaCnt})`, "IT":`🇮🇹 Mercato Italia (${catCounts["IT"]||0})`, "COPPE":`🇪🇺 Europa & Coppe (${catCounts["COPPE"]||0})`, "EXTRA":`🏅 Motori, Hockey & Altri (${catCounts["EXTRA"]||0})`, "IN":`🇮🇳 India & Free OTT (${inCnt})`, "MEDIA":`📡 Media (${catCounts["MEDIA"]||0})` };
+      const dLabels = { "Tutti":`🌍 Tutte (${allMapped.length})`, "ITA_ONLY":`🇮🇹 Italia / Azzurri (${itaCnt})`, "IT":`🇮🇹 Mercato Italia (${catCounts["IT"]||0})`, "COPPE":`🇪🇺 Europa & Coppe (${catCounts["COPPE"]||0})`, "EXTRA":`🏅 Motori, Hockey & Altri (${catCounts["EXTRA"]||0})`, "PLUTO":`📺 Pluto TV & FAST (${plCnt})`, "IN":`🇮🇳 India & Free OTT (${inCnt})`, "MEDIA":`📡 Media (${catCounts["MEDIA"]||0})` };
       document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(btn => { if (dLabels[btn.dataset.dcat]) btn.textContent = dLabels[btn.dataset.dcat]; });
-
-      const items = allMapped.filter(x => (dirittiCat==="Tutti" || (dirittiCat==="ITA_ONLY" ? x._ita : (dirittiCat==="IN" ? x._in : x._cat===dirittiCat))) && (!q || normSearch(`${x.titolo} ${x.titolo_orig||""} ${x.riassunto} ${x.fonte} ${DIRITTI_CAT_LABEL[x._cat]||""} ${(x.canali||[]).join(" ")}`).includes(q)));
+      const items = allMapped.filter(x => (dirittiCat==="Tutti" || (dirittiCat==="ITA_ONLY" ? x._ita : (dirittiCat==="IN" ? x._in : (dirittiCat==="PLUTO" ? x._pluto : x._cat===dirittiCat)))) && (!q || normSearch(`${x.titolo} ${x.titolo_orig||""} ${x.riassunto} ${x.fonte} ${DIRITTI_CAT_LABEL[x._cat]||""} ${(x.canali||[]).join(" ")}`).includes(q)));
       document.getElementById("dirittiStatus").textContent = `📡 ${items.length} notizie sui diritti sportivi • Aggiornato ${dirittiData.aggiornato||""}`;
-      document.getElementById("dirittiContainer").innerHTML = items.length
-        ? wrapNewsCollection(items.map(x => renderNewsCardHtml(x, x._in ? "🇮🇳 India & Free OTT" : (DIRITTI_CAT_LABEL[x._cat] || "📡 Media"), x._cat==="IT" ? "it" : "tv")).join(""))
-        : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+      renderNewsIntoContainer("dirittiContainer", items, "diritti", "Diritti", x => ({ label: x._pluto ? "📺 Pluto TV & FAST" : (x._in ? "🇮🇳 India & Free OTT" : (DIRITTI_CAT_LABEL[x._cat] || "📡 Media")), cls: x._cat==="IT" ? "it" : "tv" }));
     }
     document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(btn => btn.addEventListener("click", () => { dirittiCat = btn.dataset.dcat; document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b => b.classList.toggle("active", b===btn)); renderDiritti(); }));
     document.getElementById("dirittiSearch").addEventListener("input", e => { dirittiQ = e.target.value; document.getElementById("dirittiSearchClear").classList.toggle("visible", dirittiQ.length > 0); renderDiritti(); });
@@ -1728,35 +2079,29 @@
 
     function loadNotizie() {
       fetch(`notizie_sport.json?v=${Date.now()}`).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(d => { notizieData = d; renderNotizie(); })
-      .catch(()=>{ document.getElementById("notizieContainer").innerHTML=`<div class="empty-msg">🏆 Sezione <strong>Notizie di Sport</strong> in attesa del prossimo aggiornamento automatico del bot.</div>`; });
+      .catch(()=>{ document.getElementById("notizieContainer").innerHTML=`<div class="empty-msg">🏆 Sezione <strong>Notizie Sportive</strong> in attesa del prossimo aggiornamento automatico del bot.</div>`; });
     }
-
     function renderNotizie() {
       if (!notizieData) return;
       const q = normSearch(notizieQ.trim());
       const allN = (notizieData.notizie || notizieData.items || []).map(x => ({ ...x, _ita: isItaliaNews(x) }));
       renderTicker("notizieTickerBox", "notizieTickerTrack", allN);
-
       const catCounts = {}, itaCnt = allN.filter(x => x._ita).length;
       allN.forEach(x => { const c = x.categoria || "🏅 Italia Team & Altri"; catCounts[c] = (catCounts[c] || 0) + 1; });
       const nLabels = {
-        "Tutti": `🌍 Tutte (${allN.length})`,
-        "ITA_ONLY": `🇮🇹 Italia / Azzurri (${itaCnt})`,
+        "Tutti": `🌍 Tutte (${allN.length})`, "ITA_ONLY": `🇮🇹 Italia / Azzurri (${itaCnt})`,
         "🏀 Basket Italiano": `🏀 Basket Italiano (${catCounts["🏀 Basket Italiano"]||0})`,
-        "⛷️ Sport Invernali": `⛷️ Invernali (${catCounts["⛷️ Sport Invernali"]||0})`,
         "🏐 Pallavolo": `🏐 Pallavolo (${catCounts["🏐 Pallavolo"]||0})`,
+        "⛷️ Sport Invernali": `⛷️ Invernali (${catCounts["⛷️ Sport Invernali"]||0})`,
         "🤺 Scherma": `🤺 Scherma (${catCounts["🤺 Scherma"]||0})`,
         "🏃 Atletica & Cross": `🏃 Atletica & Cross (${catCounts["🏃 Atletica & Cross"]||0})`,
         "🏉 Rugby & Pallanuoto": `🏉 Rugby & Pallanuoto (${catCounts["🏉 Rugby & Pallanuoto"]||0})`,
         "🏄 Tuffi, Surf & Italia Team": `🏄 Tuffi, Surf & CONI (${catCounts["🏄 Tuffi, Surf & Italia Team"]||0})`
       };
       document.querySelectorAll("#notizieFilters [data-ncat]").forEach(btn => { if (nLabels[btn.dataset.ncat]) btn.textContent = nLabels[btn.dataset.ncat]; });
-
       const items = allN.filter(x => (notizieCat==="Tutti" || (notizieCat==="ITA_ONLY" ? x._ita : (x.categoria||"")===notizieCat)) && (!q || normSearch(`${x.titolo} ${x.riassunto||""} ${x.fonte||""} ${x.categoria||""}`).includes(q)));
       document.getElementById("notizieStatus").textContent = `🏆 ${items.length} notizie sportive • Aggiornato ${notizieData.aggiornato||""}`;
-      document.getElementById("notizieContainer").innerHTML = items.length
-        ? wrapNewsCollection(items.map(x => renderNewsCardHtml(x, x.categoria || "🏅 Sport", "it")).join(""))
-        : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+      renderNewsIntoContainer("notizieContainer", items, "notizie", "Notizie", x => ({ label: x.categoria || "🏅 Sport", cls: "it" }));
     }
     document.querySelectorAll("#notizieFilters [data-ncat]").forEach(btn => btn.addEventListener("click", () => { notizieCat = btn.dataset.ncat; document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b => b.classList.toggle("active", b===btn)); renderNotizie(); }));
     document.getElementById("notizieSearch").addEventListener("input", e => { notizieQ = e.target.value; document.getElementById("notizieSearchClear").classList.toggle("visible", notizieQ.length > 0); renderNotizie(); });
@@ -1766,23 +2111,18 @@
       fetch(`calciomercato.json?v=${Date.now()}`).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(d => { mercatoData = d; renderMercato(); })
       .catch(()=>{ document.getElementById("mercatoContainer").innerHTML=`<div class="empty-msg">🔁 Sezione <strong>Calciomercato</strong> in attesa del prossimo aggiornamento automatico del bot.</div>`; });
     }
-
     function renderMercato() {
       if (!mercatoData) return;
       const q = normSearch(mercatoQ.trim());
       const allM = (mercatoData.notizie || []).map(x => ({ ...x, _ita: isItaliaNews(x) }));
       renderTicker("mercatoTickerBox", "mercatoTickerTrack", allM);
-
       const catCounts = {};
       allM.forEach(x => { const c = x.categoria || "🇮🇹 Serie A"; catCounts[c] = (catCounts[c] || 0) + 1; });
       const mLabels = { "Tutti": `🌍 Tutte (${allM.length})`, "✅ Ufficiale": `✅ Ufficiali (${catCounts["✅ Ufficiale"]||0})`, "🇮🇹 Serie A": `🇮🇹 Serie A (${catCounts["🇮🇹 Serie A"]||0})`, "🌍 Estero & Altri": `🌍 Estero & Altri (${catCounts["🌍 Estero & Altri"]||0})` };
       document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(btn => { if (mLabels[btn.dataset.mcat]) btn.textContent = mLabels[btn.dataset.mcat]; });
-
       const items = allM.filter(x => (mercatoCat==="Tutti" || (x.categoria||"")===mercatoCat) && (!q || normSearch(`${x.titolo} ${x.riassunto||""} ${x.fonte||""} ${x.categoria||""}`).includes(q)));
       document.getElementById("mercatoStatus").textContent = `🔁 ${items.length} notizie di Calciomercato • Aggiornato ${mercatoData.aggiornato||""}`;
-      document.getElementById("mercatoContainer").innerHTML = items.length
-        ? wrapNewsCollection(items.map(x => renderNewsCardHtml(x, x.categoria || "🔁 Mercato", x.categoria==="✅ Ufficiale" ? "it" : "tv")).join(""))
-        : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+      renderNewsIntoContainer("mercatoContainer", items, "mercato", "Mercato", x => ({ label: x.categoria || "🔁 Mercato", cls: x.categoria==="✅ Ufficiale" ? "it" : "tv" }));
     }
     document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(btn => btn.addEventListener("click", () => { mercatoCat = btn.dataset.mcat; document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(b => b.classList.toggle("active", b===btn)); renderMercato(); }));
     document.getElementById("mercatoSearch").addEventListener("input", e => { mercatoQ = e.target.value; document.getElementById("mercatoSearchClear").classList.toggle("visible", mercatoQ.length > 0); renderMercato(); });
@@ -1792,31 +2132,18 @@
       fetch(`sport_usa.json?v=${Date.now()}`).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(d => { usaData = d; renderUsa(); })
       .catch(()=>{ document.getElementById("usaContainer").innerHTML=`<div class="empty-msg">🇺🇸 Sezione <strong>Sport USA</strong> in attesa del prossimo aggiornamento automatico del bot.</div>`; });
     }
-
     function renderUsa() {
       if (!usaData) return;
       const q = normSearch(usaQ.trim());
       const allU = (usaData.notizie || usaData.items || []).map(x => ({ ...x, _ita: isItaliaNews(x) }));
       renderTicker("usaTickerBox", "usaTickerTrack", allU);
-
       const catCounts = {}, itaCnt = allU.filter(x => x._ita).length;
       allU.forEach(x => { const c = x.categoria || "🇺🇸 Sport USA"; catCounts[c] = (catCounts[c] || 0) + 1; });
-      const uLabels = {
-        "Tutti": `🌍 Tutte (${allU.length})`,
-        "ITA_ONLY": `🇮🇹 Italia / Azzurri (${itaCnt})`,
-        "🏈 NFL": `🏈 NFL (${catCounts["🏈 NFL"]||0})`,
-        "🏀 NBA": `🏀 NBA (${catCounts["🏀 NBA"]||0})`,
-        "🏒 NHL": `🏒 NHL (${catCounts["🏒 NHL"]||0})`,
-        "⚾ MLB": `⚾ MLB (${catCounts["⚾ MLB"]||0})`,
-        "🎓 NCAA": `🎓 NCAA (${catCounts["🎓 NCAA"]||0})`
-      };
+      const uLabels = { "Tutti": `🌍 Tutte (${allU.length})`, "ITA_ONLY": `🇮🇹 Italia / Azzurri (${itaCnt})`, "🏈 NFL": `🏈 NFL (${catCounts["🏈 NFL"]||0})`, "🏀 NBA": `🏀 NBA (${catCounts["🏀 NBA"]||0})`, "🏒 NHL": `🏒 NHL (${catCounts["🏒 NHL"]||0})`, "⚾ MLB": `⚾ MLB (${catCounts["⚾ MLB"]||0})`, "🎓 NCAA": `🎓 NCAA (${catCounts["🎓 NCAA"]||0})` };
       document.querySelectorAll("#usaFilters [data-ucat]").forEach(btn => { if (uLabels[btn.dataset.ucat]) btn.textContent = uLabels[btn.dataset.ucat]; });
-
       const items = allU.filter(x => (usaCat==="Tutti" || (usaCat==="ITA_ONLY" ? x._ita : (x.categoria||"")===usaCat)) && (!q || normSearch(`${x.titolo} ${x.titolo_orig||""} ${x.riassunto||""} ${x.fonte||""} ${x.categoria||""}`).includes(q)));
       document.getElementById("usaStatus").textContent = `🇺🇸 ${items.length} notizie di Sport USA • Aggiornato ${usaData.aggiornato||""}`;
-      document.getElementById("usaContainer").innerHTML = items.length
-        ? wrapNewsCollection(items.map(x => renderNewsCardHtml(x, x.categoria || "🇺🇸 Sport USA", x._ita ? "it" : "")).join(""))
-        : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+      renderNewsIntoContainer("usaContainer", items, "usa", "USA", x => ({ label: x.categoria || "🇺🇸 Sport USA", cls: x._ita ? "it" : "" }));
     }
     document.querySelectorAll("#usaFilters [data-ucat]").forEach(btn => btn.addEventListener("click", () => { usaCat = btn.dataset.ucat; document.querySelectorAll("#usaFilters [data-ucat]").forEach(b => b.classList.toggle("active", b===btn)); renderUsa(); }));
     document.getElementById("usaSearch").addEventListener("input", e => { usaQ = e.target.value; document.getElementById("usaSearchClear").classList.toggle("visible", usaQ.length > 0); renderUsa(); });
@@ -1826,35 +2153,42 @@
       fetch(`fantasy_usa.json?v=${Date.now()}`).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(d => { fantasyData = d; renderFantasy(); })
       .catch(()=>{ document.getElementById("fantasyContainer").innerHTML=`<div class="empty-msg">🎮 Sezione <strong>Fantasy USA</strong> in attesa del prossimo aggiornamento automatico del bot.</div>`; });
     }
-
     function renderFantasy() {
       if (!fantasyData) return;
       const q = normSearch(fantasyQ.trim());
       const allF = (fantasyData.notizie || []);
       renderTicker("fantasyTickerBox", "fantasyTickerTrack", allF);
-
       const catCounts = {};
       allF.forEach(x => { const c = x.categoria || "🏈 Fantasy NFL"; catCounts[c] = (catCounts[c] || 0) + 1; });
-      const fLabels = {
-        "Tutti": `🌍 Tutte (${allF.length})`,
-        "🏈 Fantasy NFL": `🏈 Fantasy NFL (${catCounts["🏈 Fantasy NFL"]||0})`,
-        "🏀 Fantasy NBA": `🏀 Fantasy NBA (${catCounts["🏀 Fantasy NBA"]||0})`,
-        "⚾ Fantasy MLB": `⚾ Fantasy MLB (${catCounts["⚾ Fantasy MLB"]||0})`,
-        "🏒 Fantasy NHL": `🏒 Fantasy NHL (${catCounts["🏒 Fantasy NHL"]||0})`,
-        "🎓 Fantasy CFB": `🎓 Fantasy CFB (${catCounts["🎓 Fantasy CFB"]||0})`
-      };
+      const fLabels = { "Tutti": `🌍 Tutte (${allF.length})`, "🏈 Fantasy NFL": `🏈 Fantasy NFL (${catCounts["🏈 Fantasy NFL"]||0})`, "🏀 Fantasy NBA": `🏀 Fantasy NBA (${catCounts["🏀 Fantasy NBA"]||0})`, "⚾ Fantasy MLB": `⚾ Fantasy MLB (${catCounts["⚾ Fantasy MLB"]||0})`, "🏒 Fantasy NHL": `🏒 Fantasy NHL (${catCounts["🏒 Fantasy NHL"]||0})`, "🎓 Fantasy CFB": `🎓 Fantasy CFB (${catCounts["🎓 Fantasy CFB"]||0})` };
       document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(btn => { if (fLabels[btn.dataset.fcat]) btn.textContent = fLabels[btn.dataset.fcat]; });
-
       const items = allF.filter(x => (fantasyCat==="Tutti" || (x.categoria||"")===fantasyCat) && (!q || normSearch(`${x.titolo} ${x.titolo_orig||""} ${x.riassunto||""} ${x.fonte||""} ${x.categoria||""}`).includes(q)));
       document.getElementById("fantasyStatus").textContent = `🎮 ${items.length} notizie Fantasy USA • Aggiornato ${fantasyData.aggiornato||""}`;
-      document.getElementById("fantasyContainer").innerHTML = items.length
-        ? wrapNewsCollection(items.map(x => renderNewsCardHtml(x, x.categoria || "🎮 Fantasy USA", "tv")).join(""))
-        : `<div class="empty-msg">Nessuna notizia trovata per questi filtri.</div>`;
+      renderNewsIntoContainer("fantasyContainer", items, "fantasy", "Fantasy", x => ({ label: x.categoria || "🎮 Fantasy USA", cls: "tv" }));
     }
     document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(btn => btn.addEventListener("click", () => { fantasyCat = btn.dataset.fcat; document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(b => b.classList.toggle("active", b===btn)); renderFantasy(); }));
     document.getElementById("fantasySearch").addEventListener("input", e => { fantasyQ = e.target.value; document.getElementById("fantasySearchClear").classList.toggle("visible", fantasyQ.length > 0); renderFantasy(); });
     document.getElementById("fantasySearchClear").addEventListener("click", () => { document.getElementById("fantasySearch").value = ""; fantasyQ = ""; document.getElementById("fantasySearchClear").classList.remove("visible"); renderFantasy(); });
+
+    function renderSaved() {
+      const q = normSearch(savedQ.trim());
+      const catCounts = {};
+      bookmarks.forEach(x => { const s = x.sezione || "Notizie"; catCounts[s] = (catCounts[s] || 0) + 1; });
+      const sLabels = { "Tutti":`🌍 Tutti (${bookmarks.length})`, "Diritti":`📡 Diritti (${catCounts["Diritti"]||0})`, "Notizie":`🏆 Notizie Sportive (${catCounts["Notizie"]||0})`, "Mercato":`🔁 Mercato (${catCounts["Mercato"]||0})`, "USA":`🇺🇸 Sport USA (${catCounts["USA"]||0})`, "Fantasy":`🎮 Fantasy USA (${catCounts["Fantasy"]||0})` };
+      document.querySelectorAll("#savedFilters [data-scat]").forEach(btn => { if (sLabels[btn.dataset.scat]) btn.textContent = sLabels[btn.dataset.scat]; });
+      const items = bookmarks.filter(x => (savedCat==="Tutti" || (x.sezione||"Notizie")===savedCat) && (!q || normSearch(`${x.titolo} ${x.riassunto||""} ${x.fonte||""} ${x.categoria||""} ${x.sezione||""}`).includes(q)));
+      document.getElementById("savedStatus").textContent = `🔖 ${items.length} ${items.length===1?"articolo salvato":"articoli salvati"} da leggere`;
+      document.getElementById("savedClearAllBtn").classList.toggle("visible", bookmarks.length > 0);
+      renderNewsIntoContainer("savedContainer", items, "saved", "Da leggere", x => ({ label: `${x.sezione || "News"} • ${x.categoria || ""}`.replace(/ • $/, ""), cls: x.sezione==="Notizie" ? "it" : "tv" }));
+    }
+    document.querySelectorAll("#savedFilters [data-scat]").forEach(btn => btn.addEventListener("click", () => { savedCat = btn.dataset.scat; document.querySelectorAll("#savedFilters [data-scat]").forEach(b => b.classList.toggle("active", b===btn)); renderSaved(); }));
+    document.getElementById("savedSearch").addEventListener("input", e => { savedQ = e.target.value; document.getElementById("savedSearchClear").classList.toggle("visible", savedQ.length > 0); renderSaved(); });
+    document.getElementById("savedSearchClear").addEventListener("click", () => { document.getElementById("savedSearch").value = ""; savedQ = ""; document.getElementById("savedSearchClear").classList.remove("visible"); renderSaved(); });
+    document.getElementById("savedClearAllBtn").addEventListener("click", () => {
+      if (!bookmarks.length || !confirm("Vuoi rimuovere tutti gli articoli salvati da Da leggere?")) return;
+      bookmarks = []; saveBookmarks(); rerenderAllLoadedNews();
+    });
   </script>
 </body>
 </html>
-
+  
