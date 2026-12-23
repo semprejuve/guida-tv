@@ -1,5 +1,5 @@
 {
-  "aggiornato": "23/12/2026 21:56",
+  "aggiornato": "23/12/2026 22:08",
   "totale": 58,
   "notizie": [
     {
@@ -189,6 +189,23 @@
       "ts": 1797880991,
       "canali": [
         "HBO Max"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Skydance rende DMAX & Co. disponibile su Pluto TV",
+      "titolo_orig": "Skydance macht DMAX & Co. bei Pluto TV verfügbar",
+      "riassunto": "Dopo l'acquisizione di Warner Bros. Discovery da parte di Skydance, i canali TV gratuiti DMAX, TLC, HGTV e Tele 5 vengono ora distribuiti anche tramite la piattaforma di streaming Pluto TV. Ci sono anche tre canali VoD.",
+      "url": "https://www.dwdl.de/nachrichten/109053/skydance_macht_dmax__co_bei_pluto_tv_verfuegbar/",
+      "fonte": "DWDL.de",
+      "categoria": "EXTRA",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "15:48",
+      "ts": 1797864480,
+      "canali": [
+        "Pluto TV",
+        "NOVE / Discovery"
       ],
       "lingua": "Tradotta IT"
     },
@@ -711,9 +728,9 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
-      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
-      "riassunto": "| Notizie sui tronchesi per cavi",
+      "titolo": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "titolo_orig": "",
+      "riassunto": "| Cord Cutters News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
       "fonte": "| Cord Cutters News",
       "categoria": "EXTRA",
@@ -745,23 +762,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
-      "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWNmRldwbzBaLWNuVVhTbDFOTV82SHIxYjlNSGduWkF6eS1xVnAzNVY5d3VMWDNSZVQxSXRCWl9DUldLbWFpc0pHWE5Nck9EdEZkVkVqSmNGMXIxeHE3U0pKSEdBbTEzUDhDcC01eHYzREFEZ0tmTGRrSmQxUzRaTFJsQzZ3NXRUbnpMT2RmaW9MQ0gwalRuYkdEWjRYVjBRVzVXRzVqSW1lXzAxaGlzYzlOcVF4S2lhRURieHdXblhJOHdBYmlwdTFCWjlCZXpUUFhaal9MMFl0dUZnYXRLSTNnRU5rdkp1Vl9wbEZJM3haazYzQnc4?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Canal+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
       "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
       "riassunto": "",
@@ -774,6 +774,23 @@
       "ts": 1796803200,
       "canali": [
         "Disney+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
+      "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWNmRldwbzBaLWNuVVhTbDFOTV82SHIxYjlNSGduWkF6eS1xVnAzNVY5d3VMWDNSZVQxSXRCWl9DUldLbWFpc0pHWE5Nck9EdEZkVkVqSmNGMXIxeHE3U0pKSEdBbTEzUDhDcC01eHYzREFEZ0tmTGRrSmQxUzRaTFJsQzZ3NXRUbnpMT2RmaW9MQ0gwalRuYkdEWjRYVjBRVzVXRzVqSW1lXzAxaGlzYzlOcVF4S2lhRURieHdXblhJOHdBYmlwdTFCWjlCZXpUUFhaal9MMFl0dUZnYXRLSTNnRU5rdkp1Vl9wbEZJM3haazYzQnc4?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Canal+",
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
@@ -809,12 +826,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
+      "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
+      "fonte": "France TV",
+      "categoria": "COPPE",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -823,12 +840,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
-      "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
-      "fonte": "France TV",
-      "categoria": "COPPE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -900,20 +917,6 @@
       "canali": [
         "CBS / Paramount+"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: finalmente è tutto più chiaro per la futura emittente della Ligue 1!",
-      "titolo_orig": "Droits TV: ça se précise enfin pour le futur diffuseur de la Ligue 1!",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2oySHpZWVFKbkJid1F2Wk1SemVaZGo1V2hlWm9oWDllbEVUYkdPLWg1OEZqLTdVMHo4OTVrTDhYOWdJaUxpMkg2cmdJcVhRU0MwVDlLaHlMc2pRVXA5emZyUHJwdk0zaWZpekxreHZQd2k2aF9yNzBSMW5LejVvblpPRzk5cTJrME4yRUl0WVFLVEFfWFZ2bVFDQkctSWRueXVMREtpZDJRTmw0bkNNSWd6SlN5Rnc?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "06/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796544000,
-      "canali": [],
       "lingua": "Tradotta IT"
     }
   ]

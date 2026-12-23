@@ -35620,16 +35620,6 @@
     "comp": "Basket EVROKUP"
   },
   {
-    "data": "2026-12-30",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "kentucky",
-      "pennstate"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
@@ -35641,62 +35631,112 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "houstonrockets",
-      "philadelphia76ers"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
     "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "losangeleschargers",
-      "miamidolphins"
+      "chicagobulls",
+      "greenbay"
     ],
     "comp": "NFL"
   },
   {
-    "data": "2026-12-27",
-    "ora": "19:00",
+    "data": "2026-12-25",
+    "ora": "22:30",
     "sport": "Football Americano",
     "pair": [
-      "arizonacardinals",
-      "neworleanssaints"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "panthers",
-      "steelers"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "detroitpistons",
-      "newyorkknicks"
+      "buffalobills",
+      "denverbroncos"
     ],
     "comp": "NFL"
   },
   {
     "data": "2026-12-30",
-    "ora": "20:45",
+    "ora": "20:00",
     "sport": "Basket",
     "pair": [
-      "parisbasket",
-      "stellarossa"
+      "napoli",
+      "neptunasklaipeda"
     ],
-    "comp": "Eurolega"
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "hapoelmidtownjerusalem",
+      "lemanssarthebasket"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "19:30",
+    "sport": "Basket",
+    "pair": [
+      "bosnabhtelecomsarajevo",
+      "roma"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "lietkabelis",
+      "ratiopharmulm"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "aristhessaloniki",
+      "cedevitaolimpijaljubljana"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "slaskwroclaw",
+      "tofasbursa"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "clujnapoca",
+      "skylinersfrankfurt"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "recoletassaludsanpabloburgos",
+      "rigazelli"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "pair": [
+      "besiktas",
+      "eskieshirspor"
+    ],
+    "comp": "Coppa di Turchia"
   }
 ]
