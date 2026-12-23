@@ -1,5 +1,5 @@
 {
-  "aggiornato": "23/12/2026 21:41",
+  "aggiornato": "23/12/2026 21:56",
   "totale": 58,
   "notizie": [
     {
@@ -189,23 +189,6 @@
       "ts": 1797880991,
       "canali": [
         "HBO Max"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Skydance rende DMAX & Co. disponibile su Pluto TV",
-      "titolo_orig": "Skydance macht DMAX & Co. bei Pluto TV verfügbar",
-      "riassunto": "Dopo l'acquisizione di Warner Bros. Discovery da parte di Skydance, i canali TV gratuiti DMAX, TLC, HGTV e Tele 5 vengono ora distribuiti anche tramite la piattaforma di streaming Pluto TV. Ci sono anche tre canali VoD.",
-      "url": "https://www.dwdl.de/nachrichten/109053/skydance_macht_dmax__co_bei_pluto_tv_verfuegbar/",
-      "fonte": "DWDL.de",
-      "categoria": "EXTRA",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "15:48",
-      "ts": 1797864480,
-      "canali": [
-        "Pluto TV",
-        "NOVE / Discovery"
       ],
       "lingua": "Tradotta IT"
     },
@@ -728,6 +711,22 @@
       "lingua": "IT"
     },
     {
+      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
+      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "riassunto": "| Notizie sui tronchesi per cavi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
+      "fonte": "| Cord Cutters News",
+      "categoria": "EXTRA",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Pluto TV"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",
       "titolo_orig": "Droits TV: pourquoi l'accord avec beIN Sports pourrait impacter les images de la Ligue 1 sur TF1 et France 2?",
       "riassunto": "",
@@ -742,23 +741,6 @@
         "beIN Sports",
         "TF1",
         "France Télévisions"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
-      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
       ],
       "lingua": "Tradotta IT"
     },
@@ -780,6 +762,23 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
+      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Disney+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "\"Siamo lontani dal risolvere tutti i problemi del calcio francese\": i diritti tv assegnati a beIN Sports, solo \"una boccata d'aria fresca\"",
       "titolo_orig": "« On est loin de résoudre tous les problèmes du foot français »: les droits TV attribués à beIN Sports, seulement « une bouffée d’oxygène »",
       "riassunto": "",
@@ -796,12 +795,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
+      "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -810,12 +809,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
-      "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
