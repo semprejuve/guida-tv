@@ -35158,5 +35158,235 @@
       "losangeleslakers"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "sanantoniospurs"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeutd",
+      "falkirk"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "lalouviere",
+      "waaslandbeveren"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "houstonrockets",
+      "philadelphia76ers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "bears",
+      "packers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "22:30",
+    "sport": "Football Americano",
+    "pair": [
+      "buffalobills",
+      "denverbroncos"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "pair": [
+      "commanders",
+      "vikings"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "atlantahawks",
+      "tampabay"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "baltimore",
+      "clevelandcavaliers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "clemson",
+      "oklahomast"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "17:30",
+    "sport": "College Football",
+    "pair": [
+      "auburn",
+      "louisville"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "bayern",
+      "besiktas"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "asvel",
+      "olympiacos"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "anadoluefes",
+      "barcelona"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "14:00",
+    "sport": "Basket",
+    "pair": [
+      "benfica",
+      "landaulions"
+    ],
+    "comp": "FIBA Europe Cup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "17:00",
+    "sport": "Basket",
+    "pair": [
+      "nitrabluewings",
+      "vienna"
+    ],
+    "comp": "FIBA Europe Cup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "17:30",
+    "sport": "Basket",
+    "pair": [
+      "lokomotivplovdiv",
+      "neftchi"
+    ],
+    "comp": "FIBA Europe Cup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "cibona",
+      "galatasaray"
+    ],
+    "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "spartak",
+      "vechta"
+    ],
+    "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "portlandtrailblazers",
+      "washingtonwizards"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "05:35",
+    "sport": "Cricket",
+    "pair": [
+      "centralstags",
+      "northernbrave"
+    ],
+    "comp": "Cricket"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "17:30",
+    "sport": "College Football",
+    "pair": [
+      "auburntigers",
+      "louisvillecardinals"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "latviau20",
+      "norvegiau20"
+    ],
+    "comp": "Mondiali Hockey U20"
   }
 ]
