@@ -1,7 +1,29 @@
 {
-  "aggiornato": "23/12/2026 22:08",
-  "totale": 32,
+  "aggiornato": "23/12/2026 22:22",
+  "totale": 35,
   "notizie": [
+    {
+      "titolo": "Moneke e Jones, la Stella Rossa stende il Baskonia in EuroLeague",
+      "riassunto": "La Stella Rossa Belgrado ha conquistato la vittoria in EuroLeague contro il Baskonia, non facendo passi falsi e facendosi guidare dal duo formato da Chima Moneke e Chris Jones. Il risultato finale è 82-73, con i...",
+      "url": "https://sportando.basketball/moneke-e-jones-la-stella-rossa-stende-il-baskonia-in-euroleague/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:22",
+      "ts": 1798060954
+    },
+    {
+      "titolo": "Terrore al Forum per Leandro Bolmaro: caduta terrificante, le sue condizioni…",
+      "riassunto": "Attimi di terrore al Forum durante il terzo periodo di Olimpia Milano-Paris Basketball: Leandro Bolmaro vola a schiacciare in contropiede, ma perde l’equilibrio e cade a terra battendo la testa ed il collo. Gelato il...",
+      "url": "https://sportando.basketball/terrore-al-forum-caduta-impressionante-di-leandro-bolmaro-viene-portato-via-in-barella/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:13",
+      "ts": 1798060380
+    },
     {
       "titolo": "La Fortitudo celebra Stefano Mancinelli e supera Cividale",
       "riassunto": "E’ la festa di Stefano Mancinelli, col ritiro della maglia (numero 6) e numero due di stagione, dopo quella di un altro idolo biancoblù come Gianluca Basile non meno di un mese e mezzo fa. Non ce ne saranno altre –...",
@@ -14,15 +36,26 @@
       "ts": 1798059920
     },
     {
-      "titolo": "LIVE Olimpia Milano-Paris 61-54, Eurolega basket in DIRETTA: Bolmaro portato via cosciente, meneghini avanti a metà terzo quarto",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 74-59 Ancora Ousmane Diop a segno dal pitturato. Milano chiude benissimo le maglie in difesa e incide in attacco, senza lasciar prendere il ritmo ad una squadra veloce come...",
-      "url": "https://www.oasport.it/2026/12/live-olimpia-milano-paris-eurolega-basket-in-diretta-proseguire-la-striscia-per-credere-nella-post-season/",
-      "fonte": "OA Sport",
+      "titolo": "Paura al Forum, brutta caduta per Bolmaro: esce in barella",
+      "riassunto": "Attimi di grande apprensione al Forum durante il terzo periodo della sfida di EuroLeague tra l’ Olimpia Milano e il Paris Basketball. Leandro Bolmaro si è reso protagonista di una spaventosa caduta dopo essere volato...",
+      "url": "https://backdoorpodcast.com/bolmaro-olimpia-milano-eurolega-infortunio/",
+      "fonte": "Backdoor Podcast",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "23/12/2026",
-      "ora_str": "22:00",
-      "ts": 1798059659
+      "ora_str": "22:03",
+      "ts": 1798059808
+    },
+    {
+      "titolo": "Reyer Venezia, colpo pesante contro la Maxima Roma: Watson trascina gli orogranata",
+      "riassunto": "L’Umana Reyer Venezia conquista una vittoria di grande importanza in EuroCup, superando la Maxima Roma per 86-79 e compiendo un passo significativo nella corsa alla qualificazione alla post-season. Gli orogranata...",
+      "url": "https://sportando.basketball/live-eurocup-reyer-venezia-maxima-roma-la-diretta-testuale/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:03",
+      "ts": 1798059780
     },
     {
       "titolo": "Basket, Venezia non si ferma in EuroCup e batte anche la Maxima Roma nel derby italiano",
@@ -34,17 +67,6 @@
       "data_str": "23/12/2026",
       "ora_str": "21:59",
       "ts": 1798059561
-    },
-    {
-      "titolo": "Terrore al Forum: caduta impressionante di Leandro Bolmaro, viene portato via in barella",
-      "riassunto": "Attimi di terrore al Forum durante il terzo periodo di Olimpia Milano-Paris Basketball: Leandro Bolmaro vola a schiacciare in contropiede, ma perde l’equilibrio e cade a terra battendo la testa ed il collo. Gelato il...",
-      "url": "https://sportando.basketball/terrore-al-forum-caduta-impressionante-di-leandro-bolmaro-viene-portato-via-in-barella/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "21:55",
-      "ts": 1798059356
     },
     {
       "titolo": "Serie A2, 17° turno: Ferraroni JuVi Cremona – Unieuro Forlì",
@@ -113,17 +135,6 @@
       "ts": 1798056108
     },
     {
-      "titolo": "Alessandro Gassmann e Marco Calamai ospiti di “Campus Talks”: il basket tra cinema e inclusione",
-      "riassunto": "È disponibile da oggi sulle piattaforme digitali un nuovo episodio di Campus Talks, il podcast originale di Macron che attraverso lo sport invita a conoscere persone, esperienze e storie capaci di ispirare....",
-      "url": "https://sportando.basketball/alessandro-gassmann-e-marco-calamai-ospiti-di-campus-talks-il-basket-tra-cinema-e-inclusione/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "20:45",
-      "ts": 1798055110
-    },
-    {
       "titolo": "Basket, Napoli crolla nell’ultimo quarto e cede al Tofas",
       "riassunto": "Seconda sconfitta nel cammino in EuroCup per Napoli. Nell’undicesimo tutno la squadra di Repesa crolla nell’ultimo quarto contro i turchi del Tofas Bursa, cedendo 92-87. Fatale proprio il clamoroso parziale negli...",
       "url": "https://www.oasport.it/2026/12/basket-napoli-crolla-nellultimo-quarto-e-cede-al-tofas/",
@@ -135,15 +146,15 @@
       "ts": 1798054548
     },
     {
-      "titolo": "LIVE EuroLeague | Olimpia Milano-Paris Basketball, la diretta testuale",
-      "riassunto": "Palla a due alle ore 20.30 per Olimpia Milano-Paris Basketball, diciannovesima giornata di EuroLeague. Si gioca all’Unipol Forum di Assago, arbitrano Garcia, Mogulkoc e Juras. Diretta su Sky Sport Uno, Sky Sport...",
-      "url": "https://sportando.basketball/live-euroleague-olimpia-milano-paris-basketball-la-diretta-testuale/",
-      "fonte": "Sportando",
+      "titolo": "Partizan, serata amara a Sofia: Penarroya trova la sala stampa vuota",
+      "riassunto": "Serata amara per Joan Penarroya dopo la sconfitta del Partizan per 101-90 contro l’ Hapoel Tel Aviv a Sofia, nel Round 19 di EuroLeague. Per i serbi si tratta del nono ko nella competizione europea. Partizan:...",
+      "url": "https://backdoorpodcast.com/partizan-penarroya-stal-stampa-deserta/",
+      "fonte": "Backdoor Podcast",
       "categoria": "🏀 Basket Italiano",
-      "italia": true,
+      "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "20:30",
-      "ts": 1798054221
+      "ora_str": "19:49",
+      "ts": 1798051764
     },
     {
       "titolo": "Dubai Basketball aggancia il Panathinaikos: non bastano 22 punti di Nunn",
@@ -157,6 +168,17 @@
       "ts": 1798049700
     },
     {
+      "titolo": "Zalgiris Kaunas, ufficiale l’arrivo di Darius Songaila: contratto fino al 2028",
+      "riassunto": "Lo Zalgiris Kaunas ha ufficializzato Darius Songaila come nuovo capo allenatore, con un contratto fino all’estate 2028. Il 48 enne subentra a Mantas Sernius, incaricato dell’interim dopo le dimissioni di Tomas...",
+      "url": "https://backdoorpodcast.com/zalgiris-kaunas-darius-songaila-nuovo-coach/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "18:24",
+      "ts": 1798046660
+    },
+    {
       "titolo": "Virtus Bologna, da squadra di esordienti ad ammazzagrandi: la crescita di Carr e Diarra. Hackett: «Questo gruppo ha qualcosa di speciale»",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVV9GcDMwV0dZZjVtWWF5cnE4eGkzdWJNQldjMmpsYm9RNkhfSzdudGRQWU9xZ3EtdU5sOEktbmRTcWF3NDlxRGhjSEZ3cDJTZzVxTV9yTVBnMFBCdHdLbXN4X0hYdDZhWDg1TkZvZWVDMk5Hd1ZtOVVQSjdSbWFtdWtHc2JWbDVDbjJ4VzBxdHBJaW1HODdBbm5EdXBuZ2llel9VeVRNWW9MSWJxYnByRVBGWkZheUhrOWQwY290cUV0NG82YkpyWW9reTg1MERzQTI0MkpvaUZhUDZzUTk1TGJoZy1uUlB0b0RpZERJTVpiQkNZNWJmUTNJREJtV0RkMmc?oc=5",
@@ -168,15 +190,26 @@
       "ts": 1798046520
     },
     {
-      "titolo": "Ufficiale: Darius Songaila è il nuovo allenatore dello Zalgiris Kaunas, contratto fino al 2028",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaFE1T0FfdURLNkxCQVR1bnJ2amxQZW5sN3kwLTdpNWRTdEtpMHlDVEZVV3lTVjFldmRFZlhKNVRLMGZFZC1NUjVScERlSG4zcnh3SVVEQld3Q0NCTGZwNy10S3NQODUyZWtFYkxSWW1uNVM2MDJlOEZuU1VYdE9oMTdNbHU2MHp1aW9SU203T2lOWXFraWh0TDV2VmhPS3FfVGVJLTJ4aWh3SE44ME5uMFdBLXBHaXFSeS1zWVRIUlFYcVBQVmdJdG1R?oc=5",
-      "fonte": "Pianeta Basket",
+      "titolo": "Christmas Day NBA 2026: programma, orari italiani e la sfida tra LeBron e Doncic",
+      "riassunto": "Anche quest’anno l’ NBA ha fatto le cose in grande con un programma clamoroso per il giorno di Natale, preceduto da altre 3 partite estremamente spettacolari. Christmas Day NBA: la maratona di Natale a partire dalle...",
+      "url": "https://backdoorpodcast.com/christmas-day-nba-2026-programma-lebron-doncic/",
+      "fonte": "Backdoor Podcast",
       "categoria": "🏀 Basket Italiano",
-      "italia": false,
+      "italia": true,
       "data_str": "23/12/2026",
-      "ora_str": "16:30",
-      "ts": 1798039800
+      "ora_str": "17:38",
+      "ts": 1798043905
+    },
+    {
+      "titolo": "Olimpia Milano, caccia al rinforzo: mercato aperto per Luca Banchi",
+      "riassunto": "L’ Olimpia Milano continua a monitorare il mercato. Secondo quanto scrive Fabrizio Lorenzi su Repubblica Milano, la dirigenza mantiene aperta la possibilità di rinforzare il roster, valutando le opportunità che...",
+      "url": "https://backdoorpodcast.com/olimpia-mercato-luca-banchi-visto-infortuni/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "16:52",
+      "ts": 1798041149
     },
     {
       "titolo": "Dan Peterson esalta la Virtus Bologna: «100 punti e zero paura. La partita dell'anno»",
@@ -188,6 +221,28 @@
       "data_str": "23/12/2026",
       "ora_str": "16:23",
       "ts": 1798039380
+    },
+    {
+      "titolo": "Treviso, Jeremy Senglin verso l’addio a metà gennaio: il punto su mercato e infortuni",
+      "riassunto": "Secondo quanto riferisce Federico Bettuzzi su La Tribuna di Treviso, il principale indiziato a lasciare la Nutribullet Treviso è Jeremy Senglin, ingaggiato a metà ottobre con un contratto trimestrale per sopperire...",
+      "url": "https://backdoorpodcast.com/treviso-basket-senglin-addio-gennaio-mercato/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "16:12",
+      "ts": 1798038730
+    },
+    {
+      "titolo": "Nick Smith Jr. verso l’addio al Real Madrid: diversi club di EuroLeague su di lui",
+      "riassunto": "Il Real Madrid potrebbe salutare Nick Smith Jr. prima della chiusura della finestra di mercato tra club di EuroLeague, fissata al 29 dicembre. Secondo quanto riferito da BasketNews, diverse società della massima...",
+      "url": "https://backdoorpodcast.com/real-madrid-nick-smith-jr-addio-mercato/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "15:34",
+      "ts": 1798036488
     },
     {
       "titolo": "Mercato EuroLeague, Olympiacos su Tomas Satoransky: l'Hapoel Tel Aviv segue Tyler Dorsey",
@@ -210,6 +265,28 @@
       "data_str": "23/12/2026",
       "ora_str": "15:13",
       "ts": 1798035180
+    },
+    {
+      "titolo": "Tomas Satoransky verso l’addio all’Hapoel Tel Aviv: non vuole vivere in Israele",
+      "riassunto": "L’avventura di Tomáš Satoranský con la maglia dell’ Hapoel Tel Aviv potrebbe chiudersi con largo anticipo. Secondo quanto riportato da Sport5, il club israeliano e il playmaker ceco sono sempre più vicini alla...",
+      "url": "https://backdoorpodcast.com/satoransky-hapoel-tel-aviv-addio/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:52",
+      "ts": 1798033925
+    },
+    {
+      "titolo": "Virtus, la danza della felicità: 10-9 in Eurolega e lezione di ritmo al Real",
+      "riassunto": "La scena di Massimo Zanetti che balla con la squadra a fine partita è la perfetta rappresentazione del momento della Virtus, che ha chiuso il girone di andata di Eurolega con 10 vittorie e 9 sconfitte, in piena zona...",
+      "url": "https://backdoorpodcast.com/virtus-bologna-eurolega-ritmo-play-in/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:22",
+      "ts": 1798032139
     },
     {
       "titolo": "Partizan, Carlik Jones risponde a Ofer Yannay: «Poteva dirmelo di persona»",
@@ -309,50 +386,6 @@
       "data_str": "23/12/2026",
       "ora_str": "09:36",
       "ts": 1798014960
-    },
-    {
-      "titolo": "Hapoel Tel Aviv, Tomas Satoransky verso l'addio: il motivo",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEdXN0w2cUtpc29HRW54a0JKcmVwUm8zazJSeERNaXV5M0dqOFdYa21ZczJqYVhLNHBTNWtxSFRvTWNuUlp4b3JBcGNNc083bm1QLV9FWm5xdHk3T3FSVmtwaE1oU1pLdzRrdEpXck9lN0lNeDdxNXloLXR4UG9BaUNEVW1ybTVXN2NqdXRqVzhWVjhPTHdJOA?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "09:28",
-      "ts": 1798014480
-    },
-    {
-      "titolo": "Olimpia Milano, Messina: «Non mi sono pentito delle dimissioni. La fine del rapporto ha lasciato delle ferite»",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXJBUGhBYms5d3BpTmNxYUV0OHlHMjA4bzhtQ05JRG5YWVpLRmNFaUZnZEUtU3ZiMFUteWZ5VGdRbEROVXpsdUpxS25hU0xlcndUTVZrcmx1QXhsNTFOUjlLUHdER1EwVFpxTVhtS19odXBGN3hIamtXbXNNamZ5NWVMcjFuVkhuVGNlX0VpNmQ3ZFM2RF8tNl92cUpsbXZPMlZmLVJzWDJUOGFFWGZlSld0aDlqaEVSemh5b3VyQl9QZWlybFdqeF9XTXo0bzdfSWtBemlQbjRuQ2paZDg2dlkzMDRGbFhnUnc?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "09:04",
-      "ts": 1798013040
-    },
-    {
-      "titolo": "Tortona, Fioretti: «Terza sconfitta di due punti, non è semplice da accettare»",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNXcxRnpnNU01dm43RzUwSHY0OHRkWVFlSDQ5VFJac01Hd0RtR2dEYlFESUliWnFNNVNZU3lELW93QlIySlBJUkpvNFRDRktrUVlKOGpPR21idFdUZ0VnM0tIcXgyOEUyelhiQ3RVa3k2M182ODBGQ0hNRTBGQmJzeUVweDVlZnRCZndBN1RpTWwzbzFuSjBSSFZRSk1TWFNDX1NXM3BRM0NhWjBaYUY0czdNOVV6dkRJdzlxNVFPNUd5LWdIemc?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "08:15",
-      "ts": 1798010100
-    },
-    {
-      "titolo": "Flagg trascina Dallas contro Golden State, Curry ancora ai box",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnh6SXhYbXpPenpCVjRZYjc2VGM1RF9UWXNmQ1psSGZhc1c5UXVjZWlFaEZxUjhYdFB6YXk0QUxLR0ZWbEdNX25QbnBhOXo4NXFLNTE3Sm1XcElkSUtiUDIzdWluNkdpdXNLcFljbG9RVkdqQXVtLWNVbk5BcUJlT2hGUXlUcE9mR2pmVWk4LW51SkFTOVktYVQ2QQ?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "07:45",
-      "ts": 1798008300
     }
   ]
 }

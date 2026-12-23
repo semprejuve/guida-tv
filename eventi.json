@@ -553,6 +553,18 @@
   },
   {
     "data": "2026-12-23",
+    "ora": "12:30",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "BBL: BBL Post Match",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
+  },
+  {
+    "data": "2026-12-23",
     "ora": "13:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
@@ -1887,18 +1899,6 @@
     "data": "2026-12-23",
     "ora": "20:55",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Uomini (2ª Manche)",
-    "paese": "Austria",
-    "canale": "ORF 1",
-    "link": "https://on.orf.at/live",
-    "tipo": "free",
-    "descrizione": "Slalom Speciale di Coppa del Mondo FIS: due manche tra pali snodati ravvicinati; in 2ª si parte in ordine inverso per i primi 30."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:55",
-    "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
     "paese": "Svizzera",
@@ -3022,18 +3022,6 @@
     "link": "https://www.foxdeportes.com/",
     "tipo": "pay",
     "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Seattle Seahawks (9-5) vs Los Angeles Rams (8-6) • Impianto: Lumen Field."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "03:00",
-    "sport": "Boxe",
-    "competizione": "BKFC • Pesi Massimi",
-    "evento": "Perdomo - Adams",
-    "paese": "USA",
-    "canale": "Stadium",
-    "link": "https://watchstadium.com/",
-    "tipo": "free",
-    "descrizione": "Main event in diretta valida per BKFC • Pesi Massimi."
   },
   {
     "data": "2026-12-26",
@@ -4649,6 +4637,18 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Newcastle - Manchester City",
+    "paese": "Albania",
+    "canale": "SuperSport 2",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -4760,6 +4760,18 @@
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
+    "paese": "Serbia",
+    "canale": "Arena Premium 1 RS",
+    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
   },
@@ -5045,6 +5057,18 @@
     "sport": "Cricket",
     "competizione": "Big Bash League",
     "evento": "Sydney Thunder - Melbourne Renegades",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "12:30",
+    "sport": "Cricket",
+    "competizione": "Big Bash League",
+    "evento": "BBL: BBL Post Match",
     "paese": "Australia",
     "canale": "7mate",
     "link": "https://7plus.com.au/live-tv",
@@ -6025,18 +6049,6 @@
   },
   {
     "data": "2026-12-28",
-    "ora": "10:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Slalom Gigante Donne (1ª Manche)",
-    "paese": "YouTube",
-    "canale": "FIS TV (YouTube)",
-    "link": "https://www.youtube.com/watch?v=68IpG6fj54k",
-    "tipo": "free",
-    "descrizione": "Slalom Gigante di Coppa del Mondo FIS: due manche su porte ampie, somma dei tempi (solo i migliori 30 accedono alla 2ª)."
-  },
-  {
-    "data": "2026-12-28",
     "ora": "11:25",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Bormio",
@@ -6686,18 +6698,6 @@
   {
     "data": "2026-12-29",
     "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Forest Green Rovers - Solihull Moors",
-    "paese": "Serbia",
-    "canale": "Arena Sport 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "South Carolina Gamecocks - East Carolina Pirates",
@@ -6956,30 +6956,6 @@
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Boston United - Harrogate Town",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Wealdstone - Eastleigh",
-    "paese": "Serbia",
-    "canale": "Arena Sport 2 RS",
-    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
   },

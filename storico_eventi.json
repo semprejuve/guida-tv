@@ -35490,32 +35490,12 @@
     "comp": "Mondiali Hockey U20"
   },
   {
-    "data": "2026-12-26",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lalouviere",
-      "waaslandbeveren"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "dundeeutd",
-      "falkirk"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:15",
+    "data": "2026-12-25",
+    "ora": "22:30",
     "sport": "Football Americano",
     "pair": [
-      "losangeles",
-      "seattle"
+      "buffalobills",
+      "denverbroncos"
     ],
     "comp": "NFL"
   },
@@ -35534,8 +35514,28 @@
     "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "panthers",
-      "pittsburghsteelers"
+      "atlantahawks",
+      "tampabay"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "losangeleschargers",
+      "miamidolphins"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "arizonacardinals",
+      "neworleanssaints"
     ],
     "comp": "NFL"
   },
@@ -35564,8 +35564,8 @@
     "ora": "21:00",
     "sport": "College Football",
     "pair": [
-      "kentuckywildcats",
-      "pennstatenittanylions"
+      "kentucky",
+      "pennstate"
     ],
     "comp": "NCAA Football"
   },
@@ -35574,80 +35574,10 @@
     "ora": "20:45",
     "sport": "Basket",
     "pair": [
-      "paris",
+      "parisbasket",
       "stellarossa"
     ],
     "comp": "Eurolega"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "celtic",
-      "dundeeunited"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "pair": [
-      "astonvilla",
-      "liverpool"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "pair": [
-      "chelsea",
-      "ipswichtown"
-    ],
-    "comp": ""
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "21:00",
-    "sport": "Basket",
-    "pair": [
-      "skyliners",
-      "tenerife"
-    ],
-    "comp": "Basket EVROKUP"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "cerclebruggeksv",
-      "kvkortrijk"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "chicagobulls",
-      "greenbay"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "22:30",
-    "sport": "Football Americano",
-    "pair": [
-      "buffalobills",
-      "denverbroncos"
-    ],
-    "comp": "NFL"
   },
   {
     "data": "2026-12-30",
@@ -35730,6 +35660,36 @@
     "comp": "Eurocup"
   },
   {
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "celtic",
+      "dundeeunited"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "pair": [
+      "astonvilla",
+      "liverpool"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:15",
+    "sport": "Calcio",
+    "pair": [
+      "chelsea",
+      "ipswichtown"
+    ],
+    "comp": ""
+  },
+  {
     "data": "2026-12-24",
     "ora": "18:30",
     "sport": "Calcio",
@@ -35738,5 +35698,15 @@
       "eskieshirspor"
     ],
     "comp": "Coppa di Turchia"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:00",
+    "sport": "College Football",
+    "pair": [
+      "kentuckywildcats",
+      "pennstatenittanylions"
+    ],
+    "comp": "NCAA Football • Bowl / Playoff"
   }
 ]

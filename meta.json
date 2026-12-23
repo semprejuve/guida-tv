@@ -1,8 +1,8 @@
 {
-  "ultimo_aggiornamento": "23/12/2026 alle 21:58",
-  "totale_eventi": 642,
+  "ultimo_aggiornamento": "23/12/2026 alle 22:11",
+  "totale_eventi": 640,
   "salute_fonti": {
-    "calendari_base": 529,
+    "calendari_base": 526,
     "oa_sport": 71,
     "fisi": 4,
     "sportitalia": 0,
@@ -15,27 +15,27 @@
     "winter_venues_today": 11,
     "volley_it_raw": 9,
     "alpine_it_raw": 66,
-    "epg": 1161,
-    "fotmob_livesoccer": 458,
-    "youtube": 2,
+    "epg": 1003,
+    "fotmob_livesoccer": 425,
+    "youtube": 1,
     "icc_tv": 0,
-    "sport_invernali_finali": 83,
+    "sport_invernali_finali": 81,
     "winter_fx_days": 1,
     "winter_day_venues": 0,
     "scarti_top": {
-      "comp_senza_match_ora": 255,
-      "replica_notturna_calcio_rugby": 182,
-      "match_sconosciuto_non_risolto": 176,
-      "match_sport_no_pair": 148,
-      "replica_storico_14gg": 107,
-      "tennis_epg_no_live": 49,
-      "fast_non_live": 40,
+      "comp_senza_match_ora": 253,
+      "replica_notturna_calcio_rugby": 168,
+      "match_sport_no_pair": 147,
+      "match_sconosciuto_non_risolto": 120,
+      "replica_storico_14gg": 102,
       "pay_paese": 33,
       "calcio_coppa_o_naz_replica": 21,
       "replica_fuori_finestra_fixture": 20,
       "motori_fuori_stagione": 17,
-      "pallamano_no_live_no_fx": 13
+      "tennis_epg_no_live": 17,
+      "pallamano_no_live_no_fx": 13,
+      "epg_non_live": 11
     },
-    "durata_sec": 611.2
+    "durata_sec": 662.1
   }
 }

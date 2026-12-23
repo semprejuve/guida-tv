@@ -1,7 +1,23 @@
 {
-  "aggiornato": "23/12/2026 22:08",
-  "totale": 58,
+  "aggiornato": "23/12/2026 22:22",
+  "totale": 55,
   "notizie": [
+    {
+      "titolo": "HBO Max trasmette 41 partite della Libertadores all'anno in Brasile dal 2027",
+      "titolo_orig": "HBO Max transmite 41 jogos da Libertadores por ano no Brasil a partir de 2027",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX0dDQndIakxZQ1YySDNCNjdoSk1Wa3RESkVOaTcyRUNMXzhwSS1TZ0t2anplaWwtNkRBRDQ0V3ZlcEppTjhoc0FibUFaWUZ4MkZPVi1iaFpkLUdJd2h6d05XZElaTWRhci1WOV9fMjE1bmNXY2stMEFMYlRyZXZXRWVGWHhTbUxEZUFub3N5a3pUd3hPZVhHOGQyQkJlVHVTTURyMzIwYlN2a29PS3J1Q3NWdkhMZk0?oc=5",
+      "fonte": "Máquina do Esporte",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "21:31",
+      "ts": 1798057860,
+      "canali": [
+        "HBO Max"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "HBO Max annuncia la trasmissione di 41 partite della Libertadores a stagione in Brasile",
       "titolo_orig": "HBO Max anuncia transmissão de 41 jogos da Libertadores por temporada no Brasil",
@@ -33,18 +49,18 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Sky Sports mantiene i diritti dei Lions e aggiunge il tour femminile inaugurale",
-      "titolo_orig": "Sky Sports retains Lions rights and adds inaugural women’s tour",
-      "riassunto": "Sky Sports si è assicurata i diritti esclusivi di trasmissione nel Regno Unito e in Irlanda per il tour inaugurale femminile British & Irish Lions nel 2027 e per il tour maschile nel 2029. Ogni partita di entrambi i tour della Nuova Zelanda sarà disponibile in diretta...",
-      "url": "https://www.broadbandtvnews.com/2026/12/23/sky-sports-retains-lions-rights-and-adds-inaugural-womens-tour/",
-      "fonte": "Broadband TV News",
+      "titolo": "Diritti tv: la scelta di beIN Sports provoca una nuova rottura",
+      "titolo_orig": "Droits TV: le choix beIN Sports provoque une nouvelle cassure",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3VQX1hYMXRqbDk4bDRZSVljeUJkSm1xUTdaUjA1OUNnbHJpVjlwYnhXNnhuWS01NzEzYlA1ZmxOejZWdjdPcGsycWJTeldubXpubktDWTFyWHhidk5ETldWMmdxR3lmWkFZbUNZUl9RT1FaazZTTXU4VF9XZ3MwdmJScnRGQ0FxaGdRZXNHSTZQblJhZy14Vmg5VUR6eEJxY0lTdXUxUktJeGlHV1E?oc=5",
+      "fonte": "Foot Mercato",
       "categoria": "MEDIA",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "11:06",
-      "ts": 1798020397,
+      "ora_str": "13:43",
+      "ts": 1798029782,
       "canali": [
-        "Sky Sport"
+        "beIN Sports"
       ],
       "lingua": "Tradotta IT"
     },
@@ -113,42 +129,10 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "HBO Max trasmetterà 77 partite della Libertadores dal 2027, ma il pacchetto non include il Brasile",
-      "titolo_orig": "HBO Max vai transmitir 77 jogos da Libertadores a partir de 2027, mas pacote não inclui o Brasil",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZnJCMHZUNmo3Sjh6TXk1N0Y0RmppczdxZVpYdDJvSk1sY3dtVWwtZmRsNU01dXA0ajdOX0FDVjhnWjA1eG1GUzZMVGJLeXJqa1ozVzFyemRWUVpiOWpBbFZjSFZJbWUyYVlvVE9wSi1HaXBHMG8yeUJGUWZfTll1Q0ROTDZDZnR6VmZvT1JIUV9GRVJ5Q2MtaHFaR1NTTm5vVTByeTNPdGxtQXBnNExHd1FRcDdYeDVVRlpERkhic0JMQzlTVENWQ0JSMTN2bHBzOXc?oc=5",
-      "fonte": "Rádio Bandeirantes Goiânia",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "12:57",
-      "ts": 1797940667,
-      "canali": [
-        "HBO Max"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti tv: la scelta di beIN Sports provoca una nuova rottura",
-      "titolo_orig": "Droits TV: le choix beIN Sports provoque une nouvelle cassure",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3VQX1hYMXRqbDk4bDRZSVljeUJkSm1xUTdaUjA1OUNnbHJpVjlwYnhXNnhuWS01NzEzYlA1ZmxOejZWdjdPcGsycWJTeldubXpubktDWTFyWHhidk5ETldWMmdxR3lmWkFZbUNZUl9RT1FaazZTTXU4VF9XZ3MwdmJScnRGQ0FxaGdRZXNHSTZQblJhZy14Vmg5VUR6eEJxY0lTdXUxUktJeGlHV1E?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "12:47",
-      "ts": 1797940020,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Mondiali Hockey U20 2027 (26/12 – 5/1): copertura gratuita su ČT sport, ČT sport Plus e iVysílání",
       "titolo_orig": "",
       "riassunto": "Dal 26 dicembre 2026 al 5 gennaio 2027 (Edmonton & Red Deer): dirette gratuite sulla TV pubblica ceca (app iVysílání / ČT sport Plus, geoblocco Rep. Ceca) con tutte le gare della Rep. Ceca, fase finale e selezioni del torneo.",
-      "url": "https://www.ceskatelevize.cz/ivysilani/",
+      "url": "https://sport.ceskatelevize.cz/",
       "fonte": "Česká televize • iVysílání",
       "categoria": "EXTRA",
       "italia": false,
@@ -157,22 +141,6 @@
       "ts": 1797930000,
       "canali": [
         "ČT sport / iVysílání"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Marco Mengoni, ‘Fammi sapere’ performance esclusiva e colonna sonora 2026 Sky Sport",
-      "titolo_orig": "",
-      "riassunto": "Il nuovo singolo, in uscita radiofonica il 1° gennaio, accompagna le immagini dei grandi trionfi e delle emozioni sportive dell’anno vissute su Sky Sport Il nuovo singolo di Marco Mengoni, “Fammi sapere”, in uscita...",
-      "url": "https://www.digital-news.it/news/sky-italia/55319/marco-mengoni-fammi-sapere-performance-esclusiva-e-colonna-sonora-2026-sky-sport",
-      "fonte": "Digital-News",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "06:00",
-      "ts": 1797915600,
-      "canali": [
-        "Sky Sport"
       ],
       "lingua": "IT"
     },
@@ -193,37 +161,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Skydance rende DMAX & Co. disponibile su Pluto TV",
-      "titolo_orig": "Skydance macht DMAX & Co. bei Pluto TV verfügbar",
-      "riassunto": "Dopo l'acquisizione di Warner Bros. Discovery da parte di Skydance, i canali TV gratuiti DMAX, TLC, HGTV e Tele 5 vengono ora distribuiti anche tramite la piattaforma di streaming Pluto TV. Ci sono anche tre canali VoD.",
-      "url": "https://www.dwdl.de/nachrichten/109053/skydance_macht_dmax__co_bei_pluto_tv_verfuegbar/",
-      "fonte": "DWDL.de",
-      "categoria": "EXTRA",
-      "italia": true,
+      "titolo": "HBO Max transmitirá 77 jogos da Libertadores a partir de 2027 na América do Sul",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjMzY2ZGYVphSVFNUUxuRzFRdlJ6R2JaUFgyamtQMTBIQTNBYVhyRW5pSVN3aEtKRHlKaXA2Y0hmVzRhVG55T0JNejVHWVRqT0FvbWhHNDRHeGlEaHQ5emRBWG1wb2I2QVg4V2RURFVQeEVwWThxcU5FdHhvM2xya0hEUXJEOEVuc242LVVyRm5Zb0VISWYzOEdSdENGMDFPZmlZWjU2UW1xd010eC1rMndYc2pOWk0?oc=5",
+      "fonte": "Máquina do Esporte",
+      "categoria": "COPPE",
+      "italia": false,
       "data_str": "21/12/2026",
-      "ora_str": "15:48",
-      "ts": 1797864480,
+      "ora_str": "19:22",
+      "ts": 1797877320,
       "canali": [
-        "Pluto TV",
-        "NOVE / Discovery"
+        "HBO Max"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dopo la fusione: Pluto TV ora attiva questi canali TV gratuiti",
-      "titolo_orig": "Nach Fusion: Pluto TV schaltet jetzt diese Free-TV-Sender auf",
-      "riassunto": "Pluto TV sta espandendo la sua offerta gratuita nella regione DACH: quattro canali vengono ora lanciati come canali FAST gratuiti in simulcast, come risultato diretto della fusione Skydance.",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/streaming/nach-fusion-pluto-tv-schaltet-jetzt-diese-free-tv-sender-auf-1193602/",
-      "fonte": "Digitalfernsehen.de",
-      "categoria": "EXTRA",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "15:41",
-      "ts": 1797864075,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
+      "lingua": "IT"
     },
     {
       "titolo": "NHL 2026-27: Sportsnet e YouTube trasmettono GRATIS 4 grandi eventi in simulcast (Canada)",
@@ -276,12 +227,28 @@
       "lingua": "IT"
     },
     {
+      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "19/12/2026",
+      "ora_str": "14:50",
+      "ts": 1797688200,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
       "titolo_orig": "Ligue Europa, Euro 2028, Coupe du monde 2030… beIN Sports lance 15 nouvelles chaînes dès janvier pour diffuser ses nouvelles compétitions",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOLS02MTA5UE5xd040dzBVQkFiR3RkNE92d3RBNjhHS0pWUllmUkJZVUZkNGxKTm9CS291NUZqekZjaVVkTWVFOWZtdkhZZ1VBYjVtbHl1Qzl3bTRDcEZKcDFqSTY0S1RvbXEteDNiYzIyZ2RRRjVzWFU2U2dfQi1ETGFEMXE5VXNZZlNmZEJZbmIwU3JiQTh1RGtzQk0yVXczV0g3TzlSRHR6VGNVR2hGc2F5YWVmRmVRVXRjVk5Ed0NVYXczZmJkaGZTX0FUSnNzZXNNQVBTdFFUcnZqVE1tY1RHZGJONlU0dkF3RzQ0WlpiRkNtcU40WWdSY1pjSTRRbUNzbERITnhQd2NrXzRCYTBtdVdqOGxyU3czemRNV0hWUm8wVm55R1NxOURfYmc5c1RkN0JrUFVKUQ?oc=5",
       "fonte": "Ouest-France",
-      "categoria": "MEDIA",
+      "categoria": "COPPE",
       "italia": false,
       "data_str": "19/12/2026",
       "ora_str": "09:08",
@@ -322,22 +289,6 @@
         "Netflix"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Milan-Como in chiaro e in esclusiva: Dazn prepara un altro weekend di grande calcio",
-      "titolo_orig": "",
-      "riassunto": "La Gazzetta dello Sport",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd19LODZlbkxLczJSX1d0cGcxUVppOU5MWHpFa002YkI5YlY4Z1dZU3hzSG5TZlF4blhaYTRsaVAzSWRGdkI1RDhRd0RVaDUtOUJwSnJTU0FVUC1xXzZ1dnc3aTRaVFYwUnhYVXFuTFN1ZFNidzJucm0wZVZCNFNlWXljOWJQelpTMHdfbXR5eXNvVkNxN1VQS2NxeWJOdE42czd1b0V1bUUwMkxIbEZrblczemVsbTZoZzBVWkhOS1BqajRXRDc0a3dHUUl3Xzd1VVhXWE9YaEZwSTVM0gHiAUFVX3lxTE1oVWoxVldtZEVuYlV0eWFPVWN6MVJCT0VFNVNoSERwNVpWU2tqb29IcEFkQmtVc2FZc21JdExDV2xNRHhlYjdsQlJKbmF2VXViX2JuSEl3ZWlDcEpHSXdUcHB5c0RuemZUNEUwbThHcndMWDFVM1gyNGNzS3dFUmdoeFhQNS0zVFFUMHFRTGRkRjBwZHQyWmNGUVVNSGFldWxFQ1NWUTF0WERzRWZrSUhnb2tNQ05GVHNRaEtrMFlaWUw3Z2JmUERpZWxBYkxGazd0eXNqQUpmNFhtQTBJbU91VlE?oc=5",
-      "fonte": "La Gazzetta dello Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "18/12/2026",
-      "ora_str": "17:18",
-      "ts": 1797610703,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
     },
     {
       "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
@@ -441,22 +392,6 @@
       "ts": 1797512494,
       "canali": [
         "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il 2026 in rassegna: l’anno del business sportivo in affari",
-      "titolo_orig": "2026 in review: The sports business year in deals",
-      "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
-      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "11:05",
-      "ts": 1797501944,
-      "canali": [
-        "Disney+"
       ],
       "lingua": "Tradotta IT"
     },
@@ -579,7 +514,7 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajNjUElnY2psM2tCaXRPaEhDdmFJUGNaMHRaNjNKbEEwMmNvRW10RDRXMGhfMDYySEtXeTM1QWVkNUlwb3pyUEFHaFBEOEhYZ2JVa0R1bnp3em5HaG9BaWEzcGNDdlp0NTJHY0g4R1plTjdhRFFOZzZ2dENzQnNTaHFNN2VDcW1NSjh6cXpEU25QR0tDUHZBRUdJUHFaaU9lTVNoa2VyVVlMVFZCbWotRkpreVU5UWNJNHdoQ2NBejlWWkdL?oc=5",
       "fonte": "digital fernsehen",
-      "categoria": "MEDIA",
+      "categoria": "EXTRA",
       "italia": false,
       "data_str": "14/12/2026",
       "ora_str": "09:00",
@@ -700,20 +635,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Gli accordi di trasmissione portano soldi, ma chi sta costruendo la prossima generazione di appassionati di sport?",
-      "titolo_orig": "Broadcast deals bring in the money, but who’s building the next generation of sports fans?",
-      "riassunto": "Poiché il consumo di sport si estende oltre le trasmissioni in diretta, i detentori dei diritti devono affrontare una sfida crescente: come integrare una maggiore flessibilità digitale negli accordi sui diritti dei media senza compromettere il valore della trasmissione...",
-      "url": "https://www.sportspro.com/spotlight-agency/broadcast-deals-bring-in-the-money-but-whos-building-the-next-generation-of-sports-fans/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "13:48",
-      "ts": 1796820494,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -728,20 +649,18 @@
       "lingua": "IT"
     },
     {
-      "titolo": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "titolo": "Coppa Italia e Supercoppa, diritti TV: asta da 76 milioni a stagione, possibili trattative private",
       "titolo_orig": "",
-      "riassunto": "| Cord Cutters News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
-      "fonte": "| Cord Cutters News",
-      "categoria": "EXTRA",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObzF1NGd4UVA4Q2I2ZzZkMGxjVmFENlJLN19uSFdOd1ZNaG9wajRFd3RoTTBuNHFtSmpmQURnM2FtQTc2UXFCVjBOZk43b01VcnNacU5Ec1psUnVDSTJTWTlYQkZ6SldEdFpEWW9ac1RIUEVvWHJUQmozaXZGMEVfOTI5UHhvRWFHOFdLdEg3OHB5Tl9QWkc3eHVDZVF1Y0ZWNmxHTmV6c21CWHYtUGtfWkFScUhIMVZ3cEpzQ0JuWTdEaHBnUGdGY2ZHRlRTR2FxYTVCaUtlSQ?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
       "italia": true,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
       "ts": 1796803200,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",
@@ -762,23 +681,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
-      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
       "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
       "riassunto": "",
@@ -791,6 +693,23 @@
       "ts": 1796803200,
       "canali": [
         "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
+      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Disney+",
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
@@ -826,12 +745,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
-      "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
-      "fonte": "France TV",
-      "categoria": "COPPE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -840,12 +759,12 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
+      "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
+      "fonte": "France TV",
+      "categoria": "COPPE",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
@@ -916,6 +835,36 @@
       "ts": 1796638374,
       "canali": [
         "CBS / Paramount+"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV: finalmente è tutto più chiaro per la futura emittente della Ligue 1!",
+      "titolo_orig": "Droits TV: ça se précise enfin pour le futur diffuseur de la Ligue 1!",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2oySHpZWVFKbkJid1F2Wk1SemVaZGo1V2hlWm9oWDllbEVUYkdPLWg1OEZqLTdVMHo4OTVrTDhYOWdJaUxpMkg2cmdJcVhRU0MwVDlLaHlMc2pRVXA5emZyUHJwdk0zaWZpekxreHZQd2k2aF9yNzBSMW5LejVvblpPRzk5cTJrME4yRUl0WVFLVEFfWFZ2bVFDQkctSWRueXVMREtpZDJRTmw0bkNNSWd6SlN5Rnc?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "06/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796544000,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Disney+ punta su dieci diritti sportivi chiave e almeno cinque nuovi mercati",
+      "titolo_orig": "Disney+ eyes up to ten key sports rights and at least five new markets",
+      "riassunto": "Diego Londono della Disney afferma che la società “non è ancora contenta” del proprio portafoglio poiché lo sport diventa una componente fondamentale del servizio di streaming.",
+      "url": "https://www.sportspro.com/news/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/",
+      "fonte": "SportsPro",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "03/12/2026",
+      "ora_str": "18:17",
+      "ts": 1796318233,
+      "canali": [
+        "Disney+"
       ],
       "lingua": "Tradotta IT"
     }
