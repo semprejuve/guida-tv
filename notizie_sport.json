@@ -1,25 +1,366 @@
 {
-  "aggiornato": "23/12/2026 22:22",
-  "totale": 65,
+  "aggiornato": "24/12/2026 00:29",
+  "totale": 75,
   "notizie": [
     {
-      "titolo": "Moneke e Jones, la Stella Rossa stende il Baskonia in EuroLeague",
-      "riassunto": "La Stella Rossa Belgrado ha conquistato la vittoria in EuroLeague contro il Baskonia, non facendo passi falsi e facendosi guidare dal duo formato da Chima Moneke e Chris Jones. Il risultato finale è 82-73, con i...",
-      "url": "https://sportando.basketball/moneke-e-jones-la-stella-rossa-stende-il-baskonia-in-euroleague/",
+      "titolo": "Domenica derby in casa contro Brugherio per un posto in Coppa Italia - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVhaU1Q0QWM0R0V0czZPSlFmYmFvZm9IZTI1VUxkbWd6ODF2dl9KSlVTbno2YUEyRGo1Y0ZOSWxqT0pXUVM4QnlsdVdrWmd5VXFkVmItUHdPdGpBU2ZCMGFmOXlPSXEta21OcEVlUjlGcDVGdDlQVGhWeGhSbEZuOHFTN3RmdzFFTXhPN1FUWDNyOTloN1A5MDRKYkg0aVRmWlE?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:28",
+      "ts": 1798068480
+    },
+    {
+      "titolo": "Del Monte® Coppa Italia, abbinamenti e programmazione dei Quarti - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUxjWUhzWDJNemg5Yi1kNm5RRE1mV2plT1VvazZDODFGeGE0akQtVHN6RkotVTE2OUQ2cFlHZjcydW9ZRERDLTR0OWlpZUVGbVNLOTJtalZFY2FsX1JqWDRsUjlLVVNQOU9ETVljQVNEY1g5M09XamtkWWVpS1dKRE5kOGRXVF9ob0dsM05WRmJ4aHZSWEVSWFVR?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:06",
+      "ts": 1798067160
+    },
+    {
+      "titolo": "Basket, la classifica di Eurolega a fine girone d’andata: Virtus Bologna e Milano in piena lotta per la post-season",
+      "riassunto": "Dopo un tour de force di tre mesi, va ufficialmente in archivio il girone d’andata di regular season dell’ Eurolega 2026-2027 di basket. A metà del guado il miglior record appartiene all’Olympiacos con 15 vittorie e...",
+      "url": "https://www.oasport.it/2026/12/basket-la-classifica-generale-di-eurolega-a-fine-girone-dandata-virtus-bologna-e-milano-in-piena-lotta-per-la-post-season/",
+      "fonte": "OA Sport",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:05",
+      "ts": 1798067113
+    },
+    {
+      "titolo": "Santo Stefano di grande volley: al PalabancaSport arriva Itas Trentino. Prima della gara il Teddy Bear Toss. - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUx0azdOc20xOXZpZ1BnN2xlSTNvMHBzVGZ4Tktid2p0WlB2QnJOQmN5WmU2aU0xOHdncUpGeUhfTTZoM2c0UnhDdE9TSzZpaExqa05icWpiZ3NWQlFRUTFiX2FHbFhyenB5WWhuelUtUG92RVNEZE9STGE0VTY5Tkx5RHlXZVMzVHVlSzV3Mm04WlBFUmRIMndqLXhSTHk0elRR?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:03",
+      "ts": 1798066980
+    },
+    {
+      "titolo": "Coppa Italia, Scandicci va in Final Four: Vallefoglia ci prova, ma cede al tie-break",
+      "riassunto": "Alle Final Four di Coppa Italia a Torino ci va la Savino Del Bene di Scandicci, che fa valere nei momenti clou un pizzico di cinismo in più, ma la partita con la Megabox Vallefoglia è stata un vero e proprio...",
+      "url": "https://www.volleynews.it/coppa-italia-scandicci-va-in-final-four-vallefoglia-ci-prova-ma-cede-al-tie-break/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:49",
+      "ts": 1798066168
+    },
+    {
+      "titolo": "NBA LIVE | Quindici partite nella notte",
+      "riassunto": "Prosegue lo spettacolo della NBA: nella notte italiana in arrivo si disputeranno infatti ben quindici partite, quindi tutte le squadre saranno in campo. Di seguito vi riportiamo l’intero programma della notte NBA tra...",
+      "url": "https://sportando.basketball/nba-live-quindici-partite-nella-notte-3/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:47",
+      "ts": 1798066072
+    },
+    {
+      "titolo": "Luca Banchi: Abbiamo mostrato la migliore faccia nell’emergenza. Le preghiere vanno tutte a Bolmaro",
+      "riassunto": "Così coach Luca Banchi ha commentato la gara col Paris: “ Abbiamo fatto un grande sforzo per conquistare la vittoria contro una squadra che gioca in una maniera specifica, con talento. Abbiamo mostrato la migliore...",
+      "url": "https://sportando.basketball/luca-banchi-abbiamo-mostrato-la-migliore-faccia-nellemergenza-le-preghiere-vanno-tutte-a-bolmaro/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:33",
+      "ts": 1798065200
+    },
+    {
+      "titolo": "Calendario semifinali Coppa Italia volley femminile 2027: orari Conegliano-Scandicci e Milano-Novara, tv, streaming",
+      "riassunto": "Torino si prepara ad accogliere il grande spettacolo del volley rosa. Archiviati i quarti di finale della serata del 23 dicembre, la Coppa Italia 2027 di volley femminile conosce finalmente le quattro regine che si...",
+      "url": "https://www.oasport.it/2026/12/calendario-semifinali-coppa-italia-volley-femminile-2027-orari-conegliano-scandicci-e-milano-novara-tv-streaming/",
+      "fonte": "OA Sport",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:25",
+      "ts": 1798064753
+    },
+    {
+      "titolo": "EuroLeague Round 19 | I risultati, la classifica aggiornata ed il calendario del Round 20",
+      "riassunto": "Si è concluso il Round 19 di EuroLeague, turno in cui la Virtus Bologna ha conquistato la vittoria contro il Real Madrid e l’Olimpia Milano ha battuto il Paris Basketball. Di seguito vi riportiamo tutti i risultati,...",
+      "url": "https://sportando.basketball/euroleague-round-19-i-risultati-la-classifica-aggiornata-ed-il-calendario-del-round-20-2/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:23",
+      "ts": 1798064608
+    },
+    {
+      "titolo": "Conegliano, arriva la dodicesima semifinale di Coppa Italia: San Giovanni in Marignano cede 3-0",
+      "riassunto": "Dodicesima semifinale di Coppa Italia Frecciarossa, undicesima di fila: le Pantere staccano il biglietto per la Final Four della Inalpi Arena di Torino. La Prosecco DOC A. Carraro Imoco Conegliano ottiene una rotonda...",
+      "url": "https://www.volleynews.it/conegliano-arriva-la-dodicesima-semifinale-di-coppa-italia-san-giovanni-in-marignano-cede-3-0/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:20",
+      "ts": 1798064428
+    },
+    {
+      "titolo": "Cardani: Prova difensiva di alto livello contro una squadra dal talento diffuso",
+      "riassunto": "<<E’ stata una vittoria particolarmente significativa, ottenuta contro un avversario dal talento diffuso, infarcito di tiratori implacabili; se qualcuno ha assistito alla loro vittoria contro la Fortitudo, ha potuto...",
+      "url": "https://sportando.basketball/cardani-prova-difensiva-di-alto-livello-contro-una-squadra-dal-talento-diffuso/",
       "fonte": "Sportando",
       "categoria": "🏀 Basket Italiano",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "22:22",
-      "ts": 1798060954
+      "ora_str": "23:16",
+      "ts": 1798064175
     },
     {
-      "titolo": "Terrore al Forum per Leandro Bolmaro: caduta terrificante, le sue condizioni…",
-      "riassunto": "Attimi di terrore al Forum durante il terzo periodo di Olimpia Milano-Paris Basketball: Leandro Bolmaro vola a schiacciare in contropiede, ma perde l’equilibrio e cade a terra battendo la testa ed il collo. Gelato il...",
-      "url": "https://sportando.basketball/terrore-al-forum-caduta-impressionante-di-leandro-bolmaro-viene-portato-via-in-barella/",
+      "titolo": "Coppa Italia, quattro big per il trofeo: a Torino si ritrovano Conegliano, Scandicci, Milano e Novara",
+      "riassunto": "Le fantastiche quattro della Coppa Italia si ritrovano a Torino. La Prosecco Doc A.Carraro Imoco Conegliano, la Numia Vero Volley Milano, l’Igor Gorgonzola Novara e la Savino Del Bene Scandicci si giocheranno il...",
+      "url": "https://www.oasport.it/2026/12/coppa-italia-quattro-big-per-il-trofeo-a-torino-si-ritrovano-conegliano-scandicci-milano-e-novara/",
+      "fonte": "OA Sport",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:15",
+      "ts": 1798064120
+    },
+    {
+      "titolo": "Serie A2, calendario, risultati della 17° giornata e la classifica",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXJYcktjTzNSZ19yVUpRbEZrNmNFclhRem1mb1piSHJ1M1QyUl9PakU3VzJTT0lKR1h5d1U1bkJfSm5KcHptZ2hPc3ViNzNYX0JBekVpQXlwLXNQSUNhMDFoVVAzQ215YW9uQzk1eDgtTFY0UHR0OFkybXFFaGRZY0htclUyX1RtaGJJcGNwb2NnbmJZVVpkZ1c5Zk5Oc3paOVIwbg?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:13",
+      "ts": 1798063980
+    },
+    {
+      "titolo": "Halley Campania Avellino Basket corsara a Rieti: sconfitta la Sebastiani",
+      "riassunto": "L’ Halley Campania Avellino Basket al PalaSojourner di Rieti ha conquistato due punti fondamentali, per riprendere la corsa in campionato ed allontanare una diretta concorrente. Vittoria importante per il morale ed...",
+      "url": "https://sportando.basketball/halley-campania-avellino-basket-corsara-a-rieti-sconfitta-la-sebastiani/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:10",
+      "ts": 1798063831
+    },
+    {
+      "titolo": "Prevendita per la gara di Coppa Italia con Modena del 29 dicembre. - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWk5ycl9Vb004aTEtcUotOTJIQUtrSGZVMF9kdnVWQ2pwMUo4TWxNcmVNQXF0MklhSnhsSUJwdGhVa1JESFk3bDRHRzYtVDU5ZjViWmtKWk84MVpLdXY1R3RWNFZTNTZUUndDZHdrMTlxVTdPb192R19uajN0ZWk1ajRVR0ZWTjdtQldOLU0tUmVJempkR1I1aEdnaVJEZw?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:08",
+      "ts": 1798063680
+    },
+    {
+      "titolo": "La Numia Vero Volley Milano vola in Final Four di Coppa Italia Frecciarossa: superata Bergamo in tre set e pass per Torino conquistato",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZTIwNHZERUZxZkNGOXdXUFVHLUFzSGFGOFloQ1VzT3BWVE1TSHVMNVM5aVMtQ0VkeXBmRFlCNW1FOG1JYUc5dkgtalV6WWJwWXJUeTVaMktZazZlMmsyWnlaNXhDMG9aUFo4NXlnRWlZam9fcXhhenZpODJjakp5TkdNYlk3bWdtanpaaHI1emxWRzliNl9ZUC1QQjZ3Ry1KY2VMODR6MW14WUtqWUpGUGlOc2xabExXNjhRRGZnR0lXOFNodU5hbHQ5eGs5V1lfZDR0dmlwcTdRcFFmRFhxZUk4R05vUXBEaTUxNkM3c2Q4b2xNRThyZzduNlNEZw?oc=5",
+      "fonte": "Lega Volley Femminile",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:07",
+      "ts": 1798063650
+    },
+    {
+      "titolo": "I biancorossi superano Prata, quarto posto in classifica. - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc05ISUs0NThobkdmMFVPS1RMcnJZVzRBSDhjYUcyVS1rRExNYUlRRWdVS1JldkFidHJmR2ptMmt5Ulp1N1huNW95eFJhNlRqTjRpU00zSUZ5b0hfTHE4c00xYmZQSmpNd3hfYVZFLTJ6WVhtTGdLWWhpRWVYRGlIeEdNd0NPcGx1bVNBWlhqSXM?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:06",
+      "ts": 1798063560
+    },
+    {
+      "titolo": "Basket, Milano continua a vincere in Eurolega. Wright domina Parigi, ma che paura per Bolmaro",
+      "riassunto": "L’Olimpia Milano si regala per Natale la sua ottava vittoria consecutiva in Eurolega. Continua la clamorosa striscia positiva della squadra di Luca Banchi, che supera al Forum il Paris Basketball per 103-94. Una...",
+      "url": "https://www.oasport.it/2026/12/basket-milano-continua-a-vincere-in-eurolega-wright-domina-parigi-ma-che-paura-per-bolmaro/",
+      "fonte": "OA Sport",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:04",
+      "ts": 1798063456
+    },
+    {
+      "titolo": "La Libertas Livorno domina nella ripresa: sconfitta Pesaro",
+      "riassunto": "La Libertas Livorno 1947 ha conquistato la vittoria contro la CMT Orange Tools Pesaro con il risultato di 74-56, maturato grazie ad una grandissima prova difensiva negli ultimi 30 minuti di gioco (dopo il 22 pari di...",
+      "url": "https://sportando.basketball/la-libertas-livorno-domina-nella-ripresa-sconfitta-pesaro/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:03",
+      "ts": 1798063421
+    },
+    {
+      "titolo": "Novara non perdona, batte Chieri (1-3) e vola in semifinale di Coppa Italia",
+      "riassunto": "Niente final four di Coppa Italia Frecciarossa per la Reale Mutua Fenera Chieri ’76: l’Igor Gorgonzola Novara vince 1-3 al PalaFenera il quarto di finale e nega alle biancoblù la seconda partecipazione consecutiva...",
+      "url": "https://www.volleynews.it/novara-non-perdona-batte-chieri-1-3-e-vola-in-semifinale-di-coppa-italia/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:59",
+      "ts": 1798063196
+    },
+    {
+      "titolo": "Spettacolo ed emozioni a Campiglio alla 3Tre: vittoria al francese Rassat",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb3NVaTlsSWpQODQyZHZXaXNEejdvNW1wZVVMbzI1TW9vUGdEUjdfNVI2RHJ0UGpZTV9CRTMzSlh3dkJPNE1HdXhSYTNFTHBqcGZfQk1HRFZ3QTB5U2lsSmkwYnM5VXVDQUlOdnVFT3hMX1o0WUNaWHhIN1R0SHIwS0pPUk5iSUtZMkljN2RzVW5QakdZUTVYZmdZTEh4Z1lMQkZEUEktVmxrT0ZSLTUzMGFDVHZ0T0Z6NHNHY0J0bUFwbl8temFYM0Fkb3FkY3BtNGhQNWU0RzlpcDdlRjBYVjZjWTIwUW1ZNmZlXzNLNHh6QWI0dFAw0gH8AUFVX3lxTE1JbzhWVDBuLWQ3OF9UVml4YWVlMVNEZkVURzF3akVMUHl0SXEzRmxXRUlaT0lCS2lpVUZfUDRweWVBZW9ueEpuZ29iRVQxaG1sc3ZKak9LRFN4bWZGMGpyc2l0RXdIRW5vSW9ZZlItRUJXTUpNVUtXYkVzVW5zc0x2aTB2T3lnOVZzVDdsYkstTzB5RWstMk9ZdnBzSTJBZXJGMGE1YV9ObklQWnVocGl2aHZycHluMTljUGVUVXllMnlqRVNLSl9sYkRYeGRiak92YVU3QTF0bjZpdlE5cW81dmlGN0R6VjhERGx2ckpNWFhXUHNuci1ueTVBYg?oc=5",
+      "fonte": "RaiNews",
+      "categoria": "🏅 Italia Team & Altri",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:54",
+      "ts": 1798062840
+    },
+    {
+      "titolo": "La Stella Rossa festeggia il Natale battendo il Baskonia: brillano Jones e Moneke",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHBmRHZOcXFZNGJ6UVRCYV9nUS15YVNla0dsemZCMFVQRW9sSGRDTXk4bEQ5YlpUMFpPeE5ham9OcE5EM2diVFcxcFpWTVhoclhHbDNOVEZ3azBFQ0RSSWZ0WTVsZm5Tc08wRjlzdWdUQ1VtWDJwZWVTM0VsX19XLVhMZmtXSkVwNDV6WGljRGZIWHRoa2NUVkVLb2hEWktCbDc1NGY4UDdKMExEdldSRUZpempHbXJqRjFoTWRn?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:52",
+      "ts": 1798062720
+    },
+    {
+      "titolo": "Nanni: Ci è mancata l’energia, Cremona ci è stata superiore",
+      "riassunto": "<<Complimenti a Cremona che ha manifestato un atteggiamento più volitivo di noi, che ci ha impartito più lezioni. Eravamo reduci da un periodo intenso, il medesimo da cui era reduce Cremona, che, però ci è stata...",
+      "url": "https://sportando.basketball/nanni-ci-e-mancata-lenergia-cremona-ci-e-stata-superiore/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:49",
+      "ts": 1798062575
+    },
+    {
+      "titolo": "Olimpia Milano trova il record di vittorie consecutive in Eurolega, sono 8. Paura per Bolmaro.",
+      "riassunto": "Olimpia Milano trova l’ottava vittoria consecutiva nel suo cammino europeo. Vittima Paris Basketball. la squadra di Banchi è guidata da Cole, Mathews, Wright e Bolmaro fino che è stato nel match. Il giocatore...",
+      "url": "https://sportando.basketball/live-euroleague-olimpia-milano-paris-basketball-la-diretta-testuale/",
       "fonte": "Sportando",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:47",
+      "ts": 1798062457
+    },
+    {
+      "titolo": "LIVE Olimpia Milano-Paris 103-94, Eurolega basket in DIRETTA: ottava vittoria consecutiva dei meneghini, Wright e Matthews decisivi",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 22:43 Termina qui la nostra diretta Live per questa sera. Grazie a tutti voi, amiche e amici di OA Sport, per averci seguito anche quest’oggi. Buon proseguimento di serata e...",
+      "url": "https://www.oasport.it/2026/12/live-olimpia-milano-paris-eurolega-basket-in-diretta-proseguire-la-striscia-per-credere-nella-post-season/",
+      "fonte": "OA Sport",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:40",
+      "ts": 1798062059
+    },
+    {
+      "titolo": "Pallavolo Coppa Italia F – Conegliano non concede spazio alle sorprese, le Pantere conquistano la Final Four di Torino",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTGJVb2NLeFFvVVVoeWdfM1pwcFNwckVJUlEyOG9uQUY1M01sQ29CQ3JYNFVTZWZfTkVKRUd0RmhHWmhTdFFhbWNIVFNtZkkwZGNiS1BWSW1VdE5CVURNS0hueGd3MG9BQmxGWTB1WEFKZFBFZnFwc3ltaU84OFhLTkVJclhVWXI5Tnk1aE9NbjFYQkFraVRYVmRiN3RzVXhhRmx5NGRPWDViMEdPcG5QUk1PSU1kVnBSWHJaSkY4cmU1cC1jS2w2dXhyZktmRXJvWTZLaUoxdGFKUWFLZ0FlekZJTXgxLTF6YzdvUjBZNA?oc=5",
+      "fonte": "iVolley Magazine",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:38",
+      "ts": 1798061935
+    },
+    {
+      "titolo": "Milano fa impressione: demolisce Bergamo (3-0) e passa il turno in Coppa Italia",
+      "riassunto": "Destinazione Torino per la Numia Vero Volley Milano. Nella gara secca valida per i Quarti di Finale Coppa Italia Frecciarossa prestazione perfetta per Egonu e compagne che, in poco più di un’ora, si sono imposte con...",
+      "url": "https://www.volleynews.it/milano-fa-impressione-demolisce-bergamo-3-0-e-passa-il-turno-in-coppa-italia/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:32",
+      "ts": 1798061573
+    },
+    {
+      "titolo": "Colpo Maccabi Tel Aviv: sconfitto l’Efes",
+      "riassunto": "Il Maccabi Tel Aviv ha conquistato una grande vittoria in EuroLeague contro l’Anadolu Efes nel Round 19 di EuroLeague. Il risultato finale è 103-94 ed è arrivato grazie ad una grande prova offensiva da parte degli...",
+      "url": "https://sportando.basketball/colpo-maccabi-tel-aviv-sconfitto-lefes/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:31",
+      "ts": 1798061505
+    },
+    {
+      "titolo": "Basket, la Reggiana firma il terzo successo in Champions League. Battuti i cechi del Pardubice",
+      "riassunto": "Terza vittoria per la Reggiana nel suo percorso nella Champions League di basket 2026-2027. Gli emiliani sono riusciti in trasferta a superare i cechi del B K KVIS Pardubice per 93-105, al termine di una partita...",
+      "url": "https://www.oasport.it/2026/12/basket-la-reggiana-firma-il-terzo-successo-in-champions-league-battuti-i-cechi-del-pardubice/",
+      "fonte": "OA Sport",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:29",
+      "ts": 1798061358
+    },
+    {
+      "titolo": "La Fortitudo Bologna si riscatta: Cividale battuta 68-60 nella serata di Mancinelli",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDg0Z1dfYl8xeU1yVUVEcGp2YUd0NWJHM3J0MnRNeEFOSHlqTjg2UEsyR2JYWnIwWU1MQV9zOFBwazJBNVctZUI5TXotaWxCc0dWRVN6Z0c1VHBDa0dTVWc1X0QwZVptdlhLVFB5bF81QzVyU3dwV2FBQVRGdDV4YmZLY3pYYmxjM2VvRnNvTmlrcUI3T05QbDBtRUk0MUM1ckNfUnRWVGZ3UVJxWFN3ZkRubmRBcXpLa2lReDRR?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:29",
+      "ts": 1798061340
+    },
+    {
+      "titolo": "Forlì cade a Cremona battuta dalla prima JuVi al completo in stagione",
+      "riassunto": "Ferraroni JuVi Cremona – Unieuro Forlì: 79-72 CREMONA – Per la prima volta in stagione, la JuVi si presenta al completo; ne esce la migliore prestazione stagionale, conclusa con una vittoria convincente perchè...",
+      "url": "https://sportando.basketball/serie-a2-17-turno-ferraroni-juvi-cremona-unieuro-forli/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:26",
+      "ts": 1798061160
+    },
+    {
+      "titolo": "Pallavolo Coppa Italia F – Egonu non si ferma, Milano travolge Bergamo e conquista il pass per Torino",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZkhGcGhkaGVoZnRtazNneG1YYkVvc2Jad2phOC1CenZtNS1OUEF5ek9VUE11dTI3dDNqQjRySm1MVDhwajNXUllPSUEwbHR3cEFKM0tKNGxvQ0ZPREFldWxlbkp5bkM3NEpRN2RpUEtrV0FqOFpjb19RTFlXUW9GRVJRUEQ4YlRVLU9jWUdUTVJoZWVsTk5uRmxoYnZwQnBCTDBReUNPQ1hCVHdtc3FMS0JULV9oamFNRXJDZzBCMU56QVlIRVRqdGhVRnM0T1lsUWdjMHd6Q0k?oc=5",
+      "fonte": "iVolley Magazine",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:22",
+      "ts": 1798060950
+    },
+    {
+      "titolo": "Coppa del Mondo, slalom speciale maschile a Madonna di Campiglio: vince Rassat",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1pFMzJCMnB2dTlPM09LSnhXZVpNeC13REpWZ0QteXoxeHA1RzlaQTBzcGF5aTcwR0JFVWFSVno1bnlxMGEzWFJmczdqSFlvYVhRLV81TlFhN0xFNTh3b1EwSHMxQlRBbkhLSHFodDZYUzJqYTh0dWg5RWV3amJPeExQdHY2YnZDeGVtclhSSm1DdlViakJ6czk2NEw5a0ZobW5uem5lNXVlRE5iTXY4R0c5eEo5Q0RBbWJIamdtQXQyZkpWa2tBMmVaUzZSa1NjRzM0dkticTVPTTV0UmxyQ1dJX3hlSkNKSDFEVW1VRThtMWE3MU14U1k0aVNJeFJnRHFZSzBnUklkUdIBjwJBVV95cUxNdDR6X1JJU0JvdmdhaExZcGF5M2Y0dHhmazZkQV84bjA2eHRuREo5dEdIQ2NBVkRWcXZ1VzBoWFBwekFnWHlzTW5PNG43ZjdiQkdwQ2lQQnZKRS1yT05SR1RrVkYyS0NkR1ZLZTVsZmowWFgwSVJTVkxTWDR0andMTldjRzBZZEEwRURqck1ISkNuU0JydWtOUGhQM2dwV1pORWhlcnhmamRFUjVYYTRZTVFVVHJPS1VycXl4SG9SMXJQRXBBRnMwVUNvNkpQQmJZYWJTRHZUbWFFay11ZTE1aEMyazR0V1RpR0VWSFJjWWItc0FOUHZRZUx3eWZwM3cxdG4yMUlTMmVpWVdXU3Rj?oc=5",
+      "fonte": "RaiNews",
+      "categoria": "⛷️ Sport Invernali",
+      "italia": false,
       "data_str": "23/12/2026",
       "ora_str": "22:13",
       "ts": 1798060380
@@ -36,6 +377,28 @@
       "ts": 1798060333
     },
     {
+      "titolo": "La Nazionale Under 16 femminile si avvicina al Wevza con un raduno a Milano",
+      "riassunto": "Prosegue il percorso di preparazione della Nazionale femminile Under 16, che si ritroverà a Milano dal 27 al 30 dicembre per un nuovo stage di allenamento al Centro Pavesi. Quattro giorni di lavoro per il gruppo...",
+      "url": "https://www.volleynews.it/la-nazionale-under-16-femminile-si-avvicina-al-wevza-con-un-raduno-a-milano/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:08",
+      "ts": 1798060084
+    },
+    {
+      "titolo": "Paura per Leandro Bolmaro: brutta caduta in Olimpia Milano-Paris, argentino in ospedale",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1BNUHdOeXhxd3JUN2ViMTZVNzJYMnFBRGx0M3hneXRGLUlyMVRobXZMbkdvTEFBMU45ZmRMTHo1UmJoR1RwRmp4YnlNNVlfQXRicHdMc1UtQWN4bzhrVGNtTUh5VllYXy0wU3FwX3JxTjY3d1hPZkdxVzJubXc3Q2cwX3lfVUZKS19HeXlhMGZVcTNqNGZmbHBMMFJQR2hISXVMWG5sTlpCMGg4V0FfVnhxRm5zaWExV3daSDdFODNERVhs?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:08",
+      "ts": 1798060080
+    },
+    {
       "titolo": "Classifica Coppa del Mondo sci alpino maschile 2026-2027: Pinheiro Braathen sempre più leader",
       "riassunto": "Il Canalone Miramonti si conferma teatro di imprese memorabili e verdetti pesanti. Nella 73ª edizione dello slalom notturno della 3Tre, a prendersi la scena sotto i riflettori del Trentino è un impeccabile Paco...",
       "url": "https://www.oasport.it/2026/12/classifica-coppa-del-mondo-sci-alpino-maschile-2026-2027/",
@@ -47,43 +410,10 @@
       "ts": 1798060077
     },
     {
-      "titolo": "La Fortitudo celebra Stefano Mancinelli e supera Cividale",
-      "riassunto": "E’ la festa di Stefano Mancinelli, col ritiro della maglia (numero 6) e numero due di stagione, dopo quella di un altro idolo biancoblù come Gianluca Basile non meno di un mese e mezzo fa. Non ce ne saranno altre –...",
-      "url": "https://sportando.basketball/la-fortitudo-celebra-stefano-mancinelli-e-supera-cividale/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "22:05",
-      "ts": 1798059920
-    },
-    {
-      "titolo": "Paura al Forum, brutta caduta per Bolmaro: esce in barella",
-      "riassunto": "Attimi di grande apprensione al Forum durante il terzo periodo della sfida di EuroLeague tra l’ Olimpia Milano e il Paris Basketball. Leandro Bolmaro si è reso protagonista di una spaventosa caduta dopo essere volato...",
-      "url": "https://backdoorpodcast.com/bolmaro-olimpia-milano-eurolega-infortunio/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "22:03",
-      "ts": 1798059808
-    },
-    {
-      "titolo": "Reyer Venezia, colpo pesante contro la Maxima Roma: Watson trascina gli orogranata",
-      "riassunto": "L’Umana Reyer Venezia conquista una vittoria di grande importanza in EuroCup, superando la Maxima Roma per 86-79 e compiendo un passo significativo nella corsa alla qualificazione alla post-season. Gli orogranata...",
-      "url": "https://sportando.basketball/live-eurocup-reyer-venezia-maxima-roma-la-diretta-testuale/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "22:03",
-      "ts": 1798059780
-    },
-    {
       "titolo": "Basket, Venezia non si ferma in EuroCup e batte anche la Maxima Roma nel derby italiano",
       "riassunto": "Prosegue il momento positivo in EuroCup 2026-2027 per l’Umana Reyer Venezia. Al Taliercio, i lagunari sono riusciti a superare la Maxima Roma nel derby italiano valido per l’undicesima giornata, portando a quattro i...",
       "url": "https://www.oasport.it/2026/12/basket-venezia-non-si-ferma-in-eurocup-e-batte-anche-la-maxima-roma-nel-derby-italiano/",
-      "fonte": "OA Sport • Basket",
+      "fonte": "OA Sport",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "23/12/2026",
@@ -113,6 +443,17 @@
       "ts": 1798059476
     },
     {
+      "titolo": "La Nazionale Under 16 maschile chiude l’anno in collegiale a Roma",
+      "riassunto": "La Nazionale Under 16 maschile si prepara a tornare al lavoro con un nuovo stage di allenamento, in programma a Roma dal 27 al 31 dicembre. Gli atleti convocati si ritroveranno presso il Centro di Preparazione...",
+      "url": "https://www.volleynews.it/la-nazionale-under-16-maschile-chiude-lanno-in-collegiale-a-roma/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "21:56",
+      "ts": 1798059387
+    },
+    {
       "titolo": "LIVE Sci alpino, Slalom Madonna di Campiglio 2026 in DIRETTA: Rassat batte Pinheiro, Pizio unica luce azzurra",
       "riassunto": "C LICCA QUI PER AGGIORNARE LA DIRETTA LIVE 21.54 Ora due giorni di pausa, amici di OA Sport, poi a Santo Stefano la prima prova di discesa a Bormio. Grazie per averci seguito, buone feste e un saluto sportivo. 21.53...",
       "url": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-madonna-di-campiglio-2026-in-diretta-show-sulla-mitica-3tre/",
@@ -122,17 +463,6 @@
       "data_str": "23/12/2026",
       "ora_str": "21:53",
       "ts": 1798059214
-    },
-    {
-      "titolo": "Serie A2, 17° turno: Ferraroni JuVi Cremona – Unieuro Forlì",
-      "riassunto": "1° QUARTO Avvio di gara combattuto ed equilibrato, giocato in velocità. Dopo un vantaggio iniziale juvino, è Forlì a portarsi in vantaggio di misura; l’appoggio di Josovic sulla prima sirena, sigla il parziale del...",
-      "url": "https://sportando.basketball/serie-a2-17-turno-ferraroni-juvi-cremona-unieuro-forli/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:52",
-      "ts": 1798059120
     },
     {
       "titolo": "Alex Vinatzer deluso: “Volevo rimontare, ma sono rimasto incastrato poco prima del muro”",
@@ -146,26 +476,15 @@
       "ts": 1798059069
     },
     {
-      "titolo": "Matic Rebec torna all’FMP per la terza volta in carriera",
-      "riassunto": "Il playmaker sloveno Matic Rebec torna in un ambiente che conosce molto bene. Per la terza volta nella sua carriera vestirà la maglia dell’FMP MrBit. Forte di una maggiore esperienza, Rebec porterà qualità ai...",
-      "url": "https://sportando.basketball/matic-rebec-torna-allfmp-per-la-terza-volta-in-carriera/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
+      "titolo": "Il volley dove non si era mai visto: Chieri-Novara di Coppa Italia Frecciarossa live anche sul canale TikTok della pallavolista Eggleston",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVctR0w1UUEzZTBLWm90dVhEM3g0bTFGMHhBbEEzYTNBT19TUjA2Wko1ZUlQM3FUd2p5VHV0MWRSMl9naG9ScndDM1lFQnBrSHdtWElfUTMycnMzSVR3R1dwWlVod2hUVDdQekFhVGYwRlQ1MzF2X0xuTC1pdEFyU2dIR0ZZcXBVRjl6cFZwWHhiZ3pWbGpuRnNDb1dZZmMzcUt1RkhUTlk4Q2lNbzZTaXJHSkRVdVdYalVsb0xzLVotSkFnUGJBbks3aFdxdDhYZ3g1VGgtVjVoVzVLVS1veEZuZTJUOG9YZE1WdnRPMC16Ql9ialhTZmpfeXg3UXM1N1E?oc=5",
+      "fonte": "Lega Volley Femminile",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
       "data_str": "23/12/2026",
-      "ora_str": "21:38",
-      "ts": 1798058339
-    },
-    {
-      "titolo": "Napoli Basketball, Repesa: “In questo momento non possiamo essere competitivi per 40 minuti”",
-      "riassunto": "Così coach Jasmin Repesa ha commentato la sconfitta del suo Napoli Basketball in EuroCup contro il Tofas Bursa. “ Voglio ringraziare tutti per l’accoglienza ricevuta questa sera a Bursa. Ovviamente devo congratularmi...",
-      "url": "https://sportando.basketball/napoli-basketball-repesa-in-questo-momento-non-possiamo-essere-competitivi-per-40-minuti/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:28",
-      "ts": 1798057702
+      "ora_str": "21:30",
+      "ts": 1798057857
     },
     {
       "titolo": "LIVE Milano-Bergamo 3-0, Coppa Italia volley femminile in DIRETTA: le meneghine staccano il pass per le Final Four di Torino",
@@ -179,48 +498,15 @@
       "ts": 1798057607
     },
     {
-      "titolo": "Il Valencia espugna Kaunas: sconfitto lo Zalgiris con il duo Taylor-Brooks sugli scudi",
-      "riassunto": "Il Valencia ha conquistato una grande vittoria in EuroLeague sul campo dello Zalgiris Kaunas, al termine di una sfida spettacolare in cui gli ospiti hanno comandato praticamente per 40 minuti, senza mai chiudere però...",
-      "url": "https://sportando.basketball/il-valencia-espugna-kaunas-sconfitto-lo-zalgiris-con-il-duo-taylor-brooks-sugli-scudi/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:20",
-      "ts": 1798057232
-    },
-    {
-      "titolo": "Kristupas Zemaitis lascia il Neptunas Klaipeda e firma con il Braunschweig",
-      "riassunto": "I Basketball Löwen Braunschweig rinforzano il proprio reparto esterni con l’arrivo del playmaker della nazionale lituana Kristupas Žemaitis. Il trentenne arriva direttamente dalla squadra di EuroCup Neptunas Klaipeda...",
-      "url": "https://sportando.basketball/kristupas-zemaitis-lascia-il-neptunas-klaipeda-e-firma-con-il-braunschweig/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:11",
-      "ts": 1798056703
-    },
-    {
-      "titolo": "Toronto Raptors: sul mercato si monitora la situazione di Jamal Murray",
-      "riassunto": "I Toronto Raptors potrebbero inserirsi con decisione nella corsa a Jamal Murray. Secondo quanto riferito da Jake Fischer, la franchigia canadese sarebbe disposta a fare all-in per arrivare alla guardia dei Denver...",
-      "url": "https://sportando.basketball/toronto-raptors-sul-mercato-si-monitora-la-situazione-di-jamal-murray/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:01",
-      "ts": 1798056108
-    },
-    {
-      "titolo": "CdM, slalom speciale maschile a Madonna di Campiglio: seconda manche, a Rassat la prima",
+      "titolo": "Napoli Basket, Repesa: «Non possiamo essere competitivi per 40 minuti a questo livello»",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1pFMzJCMnB2dTlPM09LSnhXZVpNeC13REpWZ0QteXoxeHA1RzlaQTBzcGF5aTcwR0JFVWFSVno1bnlxMGEzWFJmczdqSFlvYVhRLV81TlFhN0xFNTh3b1EwSHMxQlRBbkhLSHFodDZYUzJqYTh0dWg5RWV3amJPeExQdHY2YnZDeGVtclhSSm1DdlViakJ6czk2NEw5a0ZobW5uem5lNXVlRE5iTXY4R0c5eEo5Q0RBbWJIamdtQXQyZkpWa2tBMmVaUzZSa1NjRzM0dkticTVPTTV0UmxyQ1dJX3hlSkNKSDFEVW1VRThtMWE3MU14U1k0aVNJeFJnRHFZSzBnUklkUdIBjwJBVV95cUxNdDR6X1JJU0JvdmdhaExZcGF5M2Y0dHhmazZkQV84bjA2eHRuREo5dEdIQ2NBVkRWcXZ1VzBoWFBwekFnWHlzTW5PNG43ZjdiQkdwQ2lQQnZKRS1yT05SR1RrVkYyS0NkR1ZLZTVsZmowWFgwSVJTVkxTWDR0andMTldjRzBZZEEwRURqck1ISkNuU0JydWtOUGhQM2dwV1pORWhlcnhmamRFUjVYYTRZTVFVVHJPS1VycXl4SG9SMXJQRXBBRnMwVUNvNkpQQmJZYWJTRHZUbWFFay11ZTE1aEMyazR0V1RpR0VWSFJjWWItc0FOUHZRZUx3eWZwM3cxdG4yMUlTMmVpWVdXU3Rj?oc=5",
-      "fonte": "RaiNews",
-      "categoria": "⛷️ Sport Invernali",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkFuUkQ5NHBodXllMmpDM1N3dFdUSG9FWDlHOFZTQmwtYlJLbHJWUWplVTFmYVNLTWJuQlpKaUM2WnhPbDduTGRudmdWNm9QcDVwY04wZzFLWEVuS09FMEhFemQwc1FreTF6Z0VDYTZsNEFXMGxvZEJuWGY3a05sbzJNOVhTYWtrdnZZWHhmOFI4d0N0bFhaMmI4VTg0bGpkdXJhYktTNlJkeGV0S244bnF6SFdWdmtNX2t5VHQtVEFnQTJVVTd5bkpZN3gzTEd4Tnpz?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "20:45",
-      "ts": 1798055100
+      "ora_str": "21:17",
+      "ts": 1798057020
     },
     {
       "titolo": "Basket, Napoli crolla nell’ultimo quarto e cede al Tofas",
@@ -234,48 +520,15 @@
       "ts": 1798054548
     },
     {
-      "titolo": "ELISA PALMERO 1h07:47: Retroscena del RECORD ITALIANO in Mezza Maratona | RUN2U 55",
-      "riassunto": "A volte, per scoprire chi sei davvero come atleta, devi avere il coraggio di fare un passo nel vuoto. Elisa Palmero ha lasciato la zona di comfort della pista e si è fidata del suo istinto. A Siviglia, in una fredda...",
-      "url": "https://www.oasport.it/2026/12/elisa-palmero-1h0747-retroscena-del-record-italiano-in-mezza-maratona-run2u-55/",
-      "fonte": "OA Sport",
-      "categoria": "🏃 Atletica & Cross",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "20:25",
-      "ts": 1798053958
-    },
-    {
-      "titolo": "Gabriele Targhetta, dopo 113 anni nella storia! Il segreto del campione | Ginnasticomania",
-      "riassunto": "Gabriele Targhetta, il ragazzo che ha riscritto la storia della ginnastica italiana! A soli vent’anni ha riportato l’Italia sul tetto d’Europa e su un podio mondiale che mancava da ben 113 anni. Il grande...",
-      "url": "https://www.oasport.it/2026/12/gabriele-targhetta-dopo-113-anni-nella-storia-il-segreto-del-campione-ginnasticomania/",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Italia Team & Altri",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "19:55",
-      "ts": 1798052152
-    },
-    {
       "titolo": "🔴 LIVE | Tutta la Coppa Italia minuto per minuto! I quarti di finale di volley femminile",
-      "riassunto": "TUTTA LA COPPA ITALIA MINUTO PER MINUTO! Quattro partite, otto squadre e quattro pass per le semifinali da conquistare in una sola, imperdibile serata! Mercoledì 23 dicembre dalle ore 19.55 in diretta su OA Sport TV...",
-      "url": "https://www.oasport.it/2026/12/%f0%9f%94%b4-live-tutta-la-coppa-italia-minuto-per-minuto-i-quarti-di-finale-di-volley-femminile/",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2NhOGRCUXpNa1htOVJBTUV6LWxEd01UdWREai10RXFEbkswbzhkczJnVDFwaFlYNXR0MWU4TjFrN3BDTnhvbG9KellhRXdLRjRmM3VDZkdKOWlOU1g3ZVZGUVd2V2lvRGpoeWlrb0gtM09DZXRwS0RyaUhIenMtV1FrQ3ZxaU9fV0dWMjg3ZElFNmNvVHpnRUx5bEE5ZGZVOU80TFZmUHYxX19kUWJfdHF1SlprT1FmZVExMk95TXlFSW5XcTdR?oc=5",
       "fonte": "OA Sport",
       "categoria": "🏐 Pallavolo",
       "italia": true,
       "data_str": "23/12/2026",
       "ora_str": "19:50",
       "ts": 1798051820
-    },
-    {
-      "titolo": "Partizan, serata amara a Sofia: Penarroya trova la sala stampa vuota",
-      "riassunto": "Serata amara per Joan Penarroya dopo la sconfitta del Partizan per 101-90 contro l’ Hapoel Tel Aviv a Sofia, nel Round 19 di EuroLeague. Per i serbi si tratta del nono ko nella competizione europea. Partizan:...",
-      "url": "https://backdoorpodcast.com/partizan-penarroya-stal-stampa-deserta/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "19:49",
-      "ts": 1798051764
     },
     {
       "titolo": "Chi è Alessandro Pizio: qualificato a Campiglio alla seconda presenza in Coppa del Mondo",
@@ -289,6 +542,17 @@
       "ts": 1798051201
     },
     {
+      "titolo": "Atlantide Brescia: risoluzione consensuale con Nicolò Ciccolella",
+      "riassunto": "Atlantide Pallavolo Brescia rende noto di aver definito con il centrale Nicolò Ciccolella la risoluzione consensuale del rapporto contrattuale relativo alla stagione sportiva 2026/2027. La società rivolge a Nicolò un...",
+      "url": "https://www.volleynews.it/atlantide-brescia-risoluzione-consensuale-con-nicolo-ciccolella/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "19:21",
+      "ts": 1798050082
+    },
+    {
       "titolo": "Dubai Basketball aggancia il Panathinaikos: non bastano 22 punti di Nunn",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlI4WmpRd3ZDVFhKOE5CUFA1WExyRXlORlktcWhyS0VYcldpd3QzWk9vS0pJeDJNa3dqX2NGalZiYnBBUTc0RHUwdlUyS2FfZTNZRTZqOWtHVEFMYWJXVTFmRjlZc25sRnVlc2pkZGc5UG4tQzlJbl9sU0M1N2U3dEoxRy1lZTdPbE5TTHhtSzB1cWJaNmNNeWZVeFlZVTlzLUZfd1E1ZHExNzVUSjZtaUpB?oc=5",
@@ -298,6 +562,17 @@
       "data_str": "23/12/2026",
       "ora_str": "19:15",
       "ts": 1798049700
+    },
+    {
+      "titolo": "Tutta la pallavolo sotto l’Albero: il calendario del volley fino al 6 gennaio",
+      "riassunto": "È tempo di feste, ma la pallavolo non va in vacanza! LVF A1 e SuperLega ci terranno compagnia anche nel periodo natalizio con tante partite in programma in una stagione che entra sempre più nel vivo. Il programma lo...",
+      "url": "https://www.volleynews.it/tutta-la-pallavolo-sotto-lalbero-il-calendario-del-volley-fino-al-6-gennaio/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "19:11",
+      "ts": 1798049494
     },
     {
       "titolo": "Nuoto, l’esplosione di Sara Curtis e la crescita a rilento delle nuove leve nel 2026 dell’Italia",
@@ -322,17 +597,6 @@
       "ts": 1798047784
     },
     {
-      "titolo": "Zalgiris Kaunas, ufficiale l’arrivo di Darius Songaila: contratto fino al 2028",
-      "riassunto": "Lo Zalgiris Kaunas ha ufficializzato Darius Songaila come nuovo capo allenatore, con un contratto fino all’estate 2028. Il 48 enne subentra a Mantas Sernius, incaricato dell’interim dopo le dimissioni di Tomas...",
-      "url": "https://backdoorpodcast.com/zalgiris-kaunas-darius-songaila-nuovo-coach/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "18:24",
-      "ts": 1798046660
-    },
-    {
       "titolo": "Virtus Bologna, da squadra di esordienti ad ammazzagrandi: la crescita di Carr e Diarra. Hackett: «Questo gruppo ha qualcosa di speciale»",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVV9GcDMwV0dZZjVtWWF5cnE4eGkzdWJNQldjMmpsYm9RNkhfSzdudGRQWU9xZ3EtdU5sOEktbmRTcWF3NDlxRGhjSEZ3cDJTZzVxTV9yTVBnMFBCdHdLbXN4X0hYdDZhWDg1TkZvZWVDMk5Hd1ZtOVVQSjdSbWFtdWtHc2JWbDVDbjJ4VzBxdHBJaW1HODdBbm5EdXBuZ2llel9VeVRNWW9MSWJxYnByRVBGWkZheUhrOWQwY290cUV0NG82YkpyWW9reTg1MERzQTI0MkpvaUZhUDZzUTk1TGJoZy1uUlB0b0RpZERJTVpiQkNZNWJmUTNJREJtV0RkMmc?oc=5",
@@ -344,26 +608,15 @@
       "ts": 1798046520
     },
     {
-      "titolo": "Christmas Day NBA 2026: programma, orari italiani e la sfida tra LeBron e Doncic",
-      "riassunto": "Anche quest’anno l’ NBA ha fatto le cose in grande con un programma clamoroso per il giorno di Natale, preceduto da altre 3 partite estremamente spettacolari. Christmas Day NBA: la maratona di Natale a partire dalle...",
-      "url": "https://backdoorpodcast.com/christmas-day-nba-2026-programma-lebron-doncic/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
+      "titolo": "Coppa Italia A3, le possibili combinazioni verso i Quarti di Finale - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmVGOWcwREUzOEptUEVaYzVnYTF3QVZVSnZCbzVvaGx1VWI5alc1dFdQZm91Tk90c0hfZzFVMzJtcWJNX1Z0SzFxNEhOQnJ3cU5NS3Zram5WVjhfWkFUQmQ4S0RqSGJ5cS1OdEJlWnpCNnBlNm9FSjl4YXYzMzZCaExmZlB0RTlVdE05cGxjN3c3QjJmME5mV1dVZw?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
       "italia": true,
       "data_str": "23/12/2026",
-      "ora_str": "17:38",
-      "ts": 1798043905
-    },
-    {
-      "titolo": "Olimpia Milano, caccia al rinforzo: mercato aperto per Luca Banchi",
-      "riassunto": "L’ Olimpia Milano continua a monitorare il mercato. Secondo quanto scrive Fabrizio Lorenzi su Repubblica Milano, la dirigenza mantiene aperta la possibilità di rinforzare il roster, valutando le opportunità che...",
-      "url": "https://backdoorpodcast.com/olimpia-mercato-luca-banchi-visto-infortuni/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "16:52",
-      "ts": 1798041149
+      "ora_str": "16:57",
+      "ts": 1798041420
     },
     {
       "titolo": "Patrick Baumgartner: “I tedeschi investono nei materiali da più di 20 anni, ma ci stiamo avvicinando”",
@@ -375,6 +628,17 @@
       "data_str": "23/12/2026",
       "ora_str": "16:30",
       "ts": 1798039852
+    },
+    {
+      "titolo": "Ufficiale: Darius Songaila è il nuovo allenatore dello Zalgiris Kaunas, contratto fino al 2028",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaFE1T0FfdURLNkxCQVR1bnJ2amxQZW5sN3kwLTdpNWRTdEtpMHlDVEZVV3lTVjFldmRFZlhKNVRLMGZFZC1NUjVScERlSG4zcnh3SVVEQld3Q0NCTGZwNy10S3NQODUyZWtFYkxSWW1uNVM2MDJlOEZuU1VYdE9oMTdNbHU2MHp1aW9SU203T2lOWXFraWh0TDV2VmhPS3FfVGVJLTJ4aWh3SE44ME5uMFdBLXBHaXFSeS1zWVRIUlFYcVBQVmdJdG1R?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "16:30",
+      "ts": 1798039800
     },
     {
       "titolo": "Dan Peterson esalta la Virtus Bologna: «100 punti e zero paura. La partita dell'anno»",
@@ -399,28 +663,6 @@
       "ts": 1798039260
     },
     {
-      "titolo": "Treviso, Jeremy Senglin verso l’addio a metà gennaio: il punto su mercato e infortuni",
-      "riassunto": "Secondo quanto riferisce Federico Bettuzzi su La Tribuna di Treviso, il principale indiziato a lasciare la Nutribullet Treviso è Jeremy Senglin, ingaggiato a metà ottobre con un contratto trimestrale per sopperire...",
-      "url": "https://backdoorpodcast.com/treviso-basket-senglin-addio-gennaio-mercato/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "16:12",
-      "ts": 1798038730
-    },
-    {
-      "titolo": "Nick Smith Jr. verso l’addio al Real Madrid: diversi club di EuroLeague su di lui",
-      "riassunto": "Il Real Madrid potrebbe salutare Nick Smith Jr. prima della chiusura della finestra di mercato tra club di EuroLeague, fissata al 29 dicembre. Secondo quanto riferito da BasketNews, diverse società della massima...",
-      "url": "https://backdoorpodcast.com/real-madrid-nick-smith-jr-addio-mercato/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "15:34",
-      "ts": 1798036488
-    },
-    {
       "titolo": "Mercato EuroLeague, Olympiacos su Tomas Satoransky: l'Hapoel Tel Aviv segue Tyler Dorsey",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFlReW5LWF8wM2hxd21iMkZYTEQxajlaSTZBTml3YTBoTWhvNXBiTGlITC05b01mUVh4YzdGRnJZMmN5ZTR1dXpOUU5TNERGVm1qa1gzNFVUaWc2bHpENHVfUDFScVR4VnFnU1NrN0lrcWRGUUU3WjZsR3UtZ0pwWXlQNTBzNmlFWkVYTkM2YTQzdTZVV0hJSTJoOE1DRkJjZDJEdjZpN3ZON3h5eFlISmUxa2xZYmZrQjhzN0FPMWo?oc=5",
@@ -441,6 +683,17 @@
       "data_str": "23/12/2026",
       "ora_str": "15:13",
       "ts": 1798035180
+    },
+    {
+      "titolo": "Monviso, Alyssa Enneking operata dopo l’infortunio al ginocchio sinistro: intervento riuscito",
+      "riassunto": "La Wash4Green Monviso Volley comunica che, nel corso dell’ultima partita casalinga, Alyssa Enneking ha riportato un grave infortunio al ginocchio sinistro. Gli accertamenti clinici e strumentali, effettuati...",
+      "url": "https://www.volleynews.it/monviso-alyssa-enneking-operata-dopo-linfortunio-al-ginocchio-sinistro-intervento-riuscito/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🏐 Pallavolo",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "15:12",
+      "ts": 1798035130
     },
     {
       "titolo": "Sci di fondo: l’Italia sta ritrovando anche il settore femminile. Si tornerà a podio?",
@@ -465,17 +718,6 @@
       "ts": 1798033939
     },
     {
-      "titolo": "Tomas Satoransky verso l’addio all’Hapoel Tel Aviv: non vuole vivere in Israele",
-      "riassunto": "L’avventura di Tomáš Satoranský con la maglia dell’ Hapoel Tel Aviv potrebbe chiudersi con largo anticipo. Secondo quanto riportato da Sport5, il club israeliano e il playmaker ceco sono sempre più vicini alla...",
-      "url": "https://backdoorpodcast.com/satoransky-hapoel-tel-aviv-addio/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "14:52",
-      "ts": 1798033925
-    },
-    {
       "titolo": "Amedeo Bagnis: “Credo alla Coppa del Mondo, ho capito il valore della pazienza. Incognia Koenigssee”",
       "riassunto": "Amedeo Bagnis prosegue nella sua stagione di altissimo livello nello skeleton e, dopo una raffica di ottimi risultati, ha addirittura messo le mani sulla vetta della classifica generale della Coppa del Mondo. Il...",
       "url": "https://www.oasport.it/2026/12/amedeo-bagnis-credo-alla-coppa-del-mondo-ho-capito-il-valore-della-pazienza-incognia-koenigssee/",
@@ -485,17 +727,6 @@
       "data_str": "23/12/2026",
       "ora_str": "14:30",
       "ts": 1798032650
-    },
-    {
-      "titolo": "Virtus, la danza della felicità: 10-9 in Eurolega e lezione di ritmo al Real",
-      "riassunto": "La scena di Massimo Zanetti che balla con la squadra a fine partita è la perfetta rappresentazione del momento della Virtus, che ha chiuso il girone di andata di Eurolega con 10 vittorie e 9 sconfitte, in piena zona...",
-      "url": "https://backdoorpodcast.com/virtus-bologna-eurolega-ritmo-play-in/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "14:22",
-      "ts": 1798032139
     },
     {
       "titolo": "Partizan, Carlik Jones risponde a Ofer Yannay: «Poteva dirmelo di persona»",
@@ -595,127 +826,6 @@
       "data_str": "23/12/2026",
       "ora_str": "10:51",
       "ts": 1798019486
-    },
-    {
-      "titolo": "Del Monte® Coppa Italia, abbinamenti e programmazione dei Quarti - Lega Volley Serie A",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUxjWUhzWDJNemg5Yi1kNm5RRE1mV2plT1VvazZDODFGeGE0akQtVHN6RkotVTE2OUQ2cFlHZjcydW9ZRERDLTR0OWlpZUVGbVNLOTJtalZFY2FsX1JqWDRsUjlLVVNQOU9ETVljQVNEY1g5M09XamtkWWVpS1dKRE5kOGRXVF9ob0dsM05WRmJ4aHZSWEVSWFVR?oc=5",
-      "fonte": "Lega Volley Serie A",
-      "categoria": "🏐 Pallavolo",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "10:41",
-      "ts": 1798018860
-    },
-    {
-      "titolo": "EuroCup, Trento reagisce e batte il Bourg. Rossi: «Siamo ancora in vita, tre finali per continuare a vivere il nostro sogno»",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc01pMUdmSm02cmxNaFNmc1hzQzUxQ2N4anFOMV9iV3BOVHRrOHFyYlQ0RG9GZkN0V3VhU3VGdGJCMXcta3lsMlA3SVlqd3NIZmppdHhlSHJfN3FMYXJkS285MVVDcmo1ek41QXdhNGd3MS1OWTVpMm5faHBrSG9DNEFOMlZVcVljODhwaGdSYlpneW9rU1FuMm5PajJYR1dSa2VoUHppSU5QRUVaSGlXR1RiTEJNMDF5SXpMUHYxY0hJaWNaOWFFX2FnWVhBbnVib0JPMEFKZU9waU5HdmNMeThYR3FqSmdOSnhyTlpXelJWZHdrNnlKM2xMVG9veWZ3eGc?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "10:17",
-      "ts": 1798017420
-    },
-    {
-      "titolo": "Repubblica: Olimpia Milano sul mercato, la dirigenza valuta eventuali innesti",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzVydGduT2ZFdllsenpkTHlEeW9ndmxJY3IzS3JwUnNOOFVPQmFyR1RPWERpZ0QxclptX1NNbWtLOVZzRXdxNC03Z1ltMjVCMFYxVUlIOW1PckxBU184by1nRno5eXlSZ0NMdW94QXF0OE1Pb3IxNXdDLXg1MFVXeHlSZ29OMGVJbGF4aktMSGdDdFB2aTdHSVhqZE0zMFJydk1jTUgzaTlPd1BNbXE1aF9OMA?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "10:04",
-      "ts": 1798016640
-    },
-    {
-      "titolo": "Fioravanti, il re delle Hawaii: \"Io, il Vale dell'onda. Sognavo questa vittoria da sempre\"",
-      "riassunto": "La Gazzetta dello Sport",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3JsMnZYR2JyLXIxc0Z2ckRvNEc1R1NQWkFhbmFQcThjU2FLSUx5VUZXYWVnZGhPSFBCNUR3ODJ3MXZWdC1QaGVkTDZ4LUZneWpSYlhpZUh6eXlkVDZianFYM1ZKeFlNemZkSWNpT3Z2dnk0WmRpVWtfQzNkaklNT1BWN25wSmRMVVJJMzZvTUxhTnJPM0FKZC14Q1BINFlw0gGmAUFVX3lxTE9VekJqYmhWMDJfQzh1NjRCYU83dHdyWXJFeGloSE5yTVRhbDF4VTlrbmE4aWs3MWhiVVRhZEtwZEM5TkpWd183YzF5UXNEemN3SGd0endtbEZwOFVXUlllS0FfaFpQRDBxSEd2elJ2cEZGRUNGa3VJR1k0Vk1oM0k0TjcwbVEzSmUwNWtSRGw4V2FIc1pTYlh2anlwUVBZc2NhX0pQNEE?oc=5",
-      "fonte": "La Gazzetta dello Sport",
-      "categoria": "🏄 Tuffi, Surf & Italia Team",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "10:03",
-      "ts": 1798016598
-    },
-    {
-      "titolo": "Sci di fondo: da Graz in poi è un’Italia che sta raccogliendo l’eredità di Pellegrino",
-      "riassunto": "Ci potrebbero essere tante immagini capaci di caratterizzare lo sci di fondo italiano in questo inizio di stagione 2026-2027. Nove gare, sette piazzamenti nei primi dieci posti, due uomini nelle prime dieci posizioni...",
-      "url": "https://www.oasport.it/2026/12/sci-di-fondo-da-graz-in-poi-e-unitalia-che-sta-raccogliendo-leredita-di-pellegrino/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "10:00",
-      "ts": 1798016458
-    },
-    {
-      "titolo": "Mercato Verona, Tazé Moore in arrivo: le ultime su Brockington, sulle sue tracce club australiani",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFUwVnl2ZElRczAtNW5tU3hSTXRmaC1vR2Q2OU1EeDBsYm5sTGxTdWg0VzZFUGgwdG1aZV9FbnFfZEZnY3lqdU1CX3FsU2FTNmFLVEd4RllmMl9wZmJZUjk5cVZPV3JrWUZ5eUE3MmNnWktsX2pMMnJOTUdycmlIbWNXZDFCR2tpaTlIVUZJSVhZMXFCYzk4ek9fZUtnMHZPRjAyQ25DbUZVT0FNazJYaGRyZXJlZXBSN0NlSkViOGtsRFpsQzJmZmhOc3U?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "09:43",
-      "ts": 1798015380
-    },
-    {
-      "titolo": "Mercato Treviso, Senglin verso l'addio a gennaio: interesse da Serie A e A2. Le ultime su Anigbogu e Croswell",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR0JDMlJ4bGNReG1ETzFRZlpjTk5PYjNhbElzVXlTelJ1LWlDbmxzdGdIQVhqRkkwOG9EbGxRbUpRMGJpekhzbEItaEpXRzNYZ0J1OVM3a2IzNW1GalAxMTRUVjZLQjJzZEpPdzQtY1FCUkNITTBkUWFXVXJwYWVsMGVpR2dCMU55RlJEUElaSUlKMUlLNmFNaDYxY2s0ejJFVHQ1MUZZSWFMc3Vfc1JQeTl4OEFnOHF3LWZSY2c4ZVJrRUtsNmU3MUQ3MTVVR0RVRmwzS2FhUnN1SXM?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "09:36",
-      "ts": 1798014960
-    },
-    {
-      "titolo": "Fossati_Micillo_stella-argento-coni",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZURTaENQdVV1RGlOZVdIWEo5d1NVbno4MTR1RktoSmpCdC1jWnV1WUxPck9uaWQ3VmV4X0hnN3hNbnVrRm51WThmOU50R3FwNG9YSHBTSS1va0tUT1VNVFJQZEZJSHlsb0J4WVRpYlRWVDlyam9Db0JBZDN5T3JrWXZxY1BvOEV5TlZDdEUzQ2dzZDIwcUxHSU9ldTcydlpEZTNkQ2VpNjJ4S2hfNk9fSjJPVm9MYWo1Sm01a0NkNmVMOGVFRC1TTlFDXy1rZGs1Vk9YaGMyX3I2OHJ0V2dqemdCNnc1NURJZkRXYkxnVlZrbEhhVjlCeGFmdHltVm1ydDkxNnBQNDh6NUNrdERz?oc=5",
-      "fonte": "Liguriasport",
-      "categoria": "🏄 Tuffi, Surf & Italia Team",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "09:13",
-      "ts": 1798013635
-    },
-    {
-      "titolo": "Olimpia Milano, Messina: «Non mi sono pentito delle dimissioni. La fine del rapporto ha lasciato delle ferite»",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXJBUGhBYms5d3BpTmNxYUV0OHlHMjA4bzhtQ05JRG5YWVpLRmNFaUZnZEUtU3ZiMFUteWZ5VGdRbEROVXpsdUpxS25hU0xlcndUTVZrcmx1QXhsNTFOUjlLUHdER1EwVFpxTVhtS19odXBGN3hIamtXbXNNamZ5NWVMcjFuVkhuVGNlX0VpNmQ3ZFM2RF8tNl92cUpsbXZPMlZmLVJzWDJUOGFFWGZlSld0aDlqaEVSemh5b3VyQl9QZWlybFdqeF9XTXo0bzdfSWtBemlQbjRuQ2paZDg2dlkzMDRGbFhnUnc?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "09:04",
-      "ts": 1798013040
-    },
-    {
-      "titolo": "Ambesi: “L’Italia fatica nelle discipline tecniche maschili e non c’è fermento. Paris molto sottovalutato”",
-      "riassunto": "La stagione degli sport invernali entra sempre più nel vivo ed è tempo di analizzare quanto fatto dai nostri atleti nelle varie discipline. Di questo e molto altro si è parlato nell’ultima puntata di “Salotto Bianco”...",
-      "url": "https://www.oasport.it/2026/12/ambesi-litalia-fatica-nelle-discipline-tecniche-maschili-e-non-ce-fermento-paris-molto-sottovalutato/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Italia Team & Altri",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "08:30",
-      "ts": 1798011014
-    },
-    {
-      "titolo": "Tortona, Fioretti: «Terza sconfitta di due punti, non è semplice da accettare»",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNXcxRnpnNU01dm43RzUwSHY0OHRkWVFlSDQ5VFJac01Hd0RtR2dEYlFESUliWnFNNVNZU3lELW93QlIySlBJUkpvNFRDRktrUVlKOGpPR21idFdUZ0VnM0tIcXgyOEUyelhiQ3RVa3k2M182ODBGQ0hNRTBGQmJzeUVweDVlZnRCZndBN1RpTWwzbzFuSjBSSFZRSk1TWFNDX1NXM3BRM0NhWjBaYUY0czdNOVV6dkRJdzlxNVFPNUd5LWdIemc?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "08:15",
-      "ts": 1798010100
     }
   ]
 }
