@@ -1,7 +1,21 @@
 {
-  "aggiornato": "23/12/2026 00:34",
+  "aggiornato": "23/12/2026 15:17",
   "totale": 55,
   "notizie": [
+    {
+      "titolo": "L’espansione da 10,5 miliardi di dollari della NBA porta grandi agevolazioni fiscali per i nuovi proprietari",
+      "titolo_orig": "NBA’s $10.5B Expansion Brings Big Tax Breaks for New Owners",
+      "riassunto": "Le squadre sportive sono state proprietà di tendenza negli ultimi anni, con gli investitori che danno maggiore credito ai diritti dei media, al valore di scarsità, alle opportunità accessorie e alla bassa correlazione dei rendimenti con altri asset. Gli ultimi dati...",
+      "url": "https://www.sportico.com/business/finance/2026/nba-expansion-las-vegas-tax-breaks-owners-1234961547/",
+      "fonte": "Sportico",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "15:00",
+      "ts": 1798034400,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Calcio Supercoppa Italiana 2026, Finale Inter - Lazio (diretta tv esclusiva Canale 5)",
       "titolo_orig": "",
@@ -596,22 +610,6 @@
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "La serie A in chiaro: il derby Lazio-Roma e Milan-Como gratis su Dazn",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXBwYmVnSlpXbjFLU1NxemF1YXQ0cFVIaUVSdDM4NzV6UzRoT1pqWm9ucWJucS1BbUgxUUVLVFFNUFhvUFdSa2lVNk54cmVRME5IZzlYcjQ4UzY4RkpmTUYycXRoeEFaYlBfTUV5RmlnaFN3MzNVdDlUY3ZqRzcxUlZ0ejB2WGJZRkVtSzZSTFUwT21NS0JGcm9VTG5KVC1rZDlRUlZKWVdXLVpOWS1kN3hBRnlIVzZDNjBnck05ckY1SzRkdk9CSFdoUVBEa1lvUjlBS3I1M0NxSjR5QTlpZndHeFdUVjdqX01QUy1uM2M?oc=5",
-      "fonte": "Gazzetta del Sud",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "DAZN"
-      ],
       "lingua": "IT"
     },
     {
