@@ -129,7 +129,7 @@
     "canale": "DAZN Free (CA)",
     "link": "https://www.dazn.com/en-CA/home",
     "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Washington Huskies (9-4) vs Arizona State Sun Devils (6-7) • Impianto: Independence Stadium."
   },
   {
     "data": "2026-12-23",
@@ -141,7 +141,7 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Washington Huskies (9-4) vs Arizona State Sun Devils (6-7) • Impianto: Independence Stadium."
   },
   {
     "data": "2026-12-23",
@@ -153,7 +153,7 @@
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Washington Huskies (9-4) vs Arizona State Sun Devils (6-7) • Impianto: Independence Stadium."
   },
   {
     "data": "2026-12-23",
@@ -1617,7 +1617,7 @@
     "canale": "DAZN Free (CA)",
     "link": "https://www.dazn.com/en-CA/home",
     "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Jacksonville State Gamecocks (10-3) vs Louisiana Ragin' Cajuns (9-3) • Impianto: Caesars Superdome."
   },
   {
     "data": "2026-12-23",
@@ -1653,7 +1653,7 @@
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Jacksonville State Gamecocks (10-3) vs Louisiana Ragin' Cajuns (9-3) • Impianto: Caesars Superdome."
   },
   {
     "data": "2026-12-23",
@@ -1719,37 +1719,13 @@
     "data": "2026-12-23",
     "ora": "20:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Jacksonville State - Louisiana",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:00",
-    "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Jacksonville State Gamecocks - Louisiana Ragin' Cajuns",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:00",
-    "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Jacksonville State - Louisiana",
-    "paese": "USA",
-    "canale": "ESPN Deportes",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Jacksonville State Gamecocks (10-3) vs Louisiana Ragin' Cajuns (9-3) • Impianto: Caesars Superdome."
   },
   {
     "data": "2026-12-23",
@@ -1761,7 +1737,7 @@
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Jacksonville State Gamecocks (10-3) vs Louisiana Ragin' Cajuns (9-3) • Impianto: Caesars Superdome."
   },
   {
     "data": "2026-12-23",
@@ -1906,6 +1882,18 @@
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
     "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket (stagione regolare a girone unico, poi Play-In, Playoff e Final Four). Fase: 19ª Giornata."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:55",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Slalom Uomini (2ª Manche)",
+    "paese": "Austria",
+    "canale": "ORF 1",
+    "link": "https://on.orf.at/live",
+    "tipo": "free",
+    "descrizione": "Slalom Speciale di Coppa del Mondo FIS: due manche tra pali snodati ravvicinati; in 2ª si parte in ordine inverso per i primi 30."
   },
   {
     "data": "2026-12-23",
@@ -2089,18 +2077,6 @@
   },
   {
     "data": "2026-12-23",
-    "ora": "21:16",
-    "sport": "Pallavolo",
-    "competizione": "Coppa Italia Femminile",
-    "evento": "Conegliano - San Giovanni in M.No | Quarter Finals Coppa Italia Frecciarossa | LVF 2026/27",
-    "paese": "Italia YouTube",
-    "canale": "LVF - Serie A (YouTube)",
-    "link": "https://www.youtube.com/watch?v=yJE9g3jj0xg",
-    "tipo": "free",
-    "descrizione": "Coppa Italia Frecciarossa Serie A1 femminile: quarto di finale in gara secca che assegna il pass per la Final Four."
-  },
-  {
-    "data": "2026-12-23",
     "ora": "21:30",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
@@ -2110,6 +2086,18 @@
     "link": "https://www.usanetwork.com/",
     "tipo": "pay",
     "descrizione": "NCAA Division I Men's Basketball: basket universitario USA che porta alla celebre March Madness di marzo."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "21:31",
+    "sport": "Pallavolo",
+    "competizione": "Coppa Italia Femminile",
+    "evento": "Conegliano - San Giovanni in M.No | Quarter Finals Coppa Italia Frecciarossa | LVF 2026/27",
+    "paese": "Italia YouTube",
+    "canale": "LVF - Serie A (YouTube)",
+    "link": "https://www.youtube.com/watch?v=yJE9g3jj0xg",
+    "tipo": "free",
+    "descrizione": "Coppa Italia Frecciarossa Serie A1 femminile: quarto di finale in gara secca che assegna il pass per la Final Four."
   },
   {
     "data": "2026-12-23",
@@ -2127,25 +2115,49 @@
     "data": "2026-12-23",
     "ora": "23:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Air Force - UTSA",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Air Force Falcons - UTSA Roadrunners",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Air Force Falcons (9-3) vs UTSA Roadrunners (11-2) • Impianto: Amon G. Carter Stadium."
   },
   {
     "data": "2026-12-23",
     "ora": "23:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Air Force - UTSA",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Air Force Falcons - UTSA Roadrunners",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Air Force Falcons (9-3) vs UTSA Roadrunners (11-2) • Impianto: Amon G. Carter Stadium."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Air Force Falcons - UTSA Roadrunners",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Air Force Falcons (9-3) vs UTSA Roadrunners (11-2) • Impianto: Amon G. Carter Stadium."
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Air Force Falcons - UTSA Roadrunners",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Air Force Falcons (9-3) vs UTSA Roadrunners (11-2) • Impianto: Amon G. Carter Stadium."
   },
   {
     "data": "2026-12-23",
@@ -2173,6 +2185,18 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "01:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Oregon State Beavers - Stanford Cardinal",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Oregon State Beavers (7-5) vs Stanford Cardinal (7-5) • Impianto: Snapdragon Stadium."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "02:00",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
@@ -2187,25 +2211,61 @@
     "data": "2026-12-24",
     "ora": "03:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "New Mexico - Liberty",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "New Mexico Lobos - Liberty Flames",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: New Mexico Lobos (11-2) vs Liberty Flames (11-2) • Impianto: Ford Center At The Star."
   },
   {
     "data": "2026-12-24",
     "ora": "03:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "New Mexico - Liberty",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "New Mexico Lobos - Liberty Flames",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: New Mexico Lobos (11-2) vs Liberty Flames (11-2) • Impianto: Ford Center At The Star."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "03:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "New Mexico Lobos - Liberty Flames",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: New Mexico Lobos (11-2) vs Liberty Flames (11-2) • Impianto: Ford Center At The Star."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "03:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "New Mexico Lobos - Liberty Flames",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: New Mexico Lobos (11-2) vs Liberty Flames (11-2) • Impianto: Ford Center At The Star."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "07:34",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Superliga Graz - Panthers",
+    "paese": "Austria",
+    "canale": "ORF SPORT +",
+    "link": "https://on.orf.at/live",
+    "tipo": "free",
+    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-24",
@@ -2391,25 +2451,49 @@
     "data": "2026-12-24",
     "ora": "20:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Tulane - Wyoming",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Tulane Green Wave - Wyoming Cowboys",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
   },
   {
     "data": "2026-12-24",
     "ora": "20:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Tulane - Wyoming",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Tulane Green Wave - Wyoming Cowboys",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Tulane Green Wave - Wyoming Cowboys",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Tulane Green Wave - Wyoming Cowboys",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
   },
   {
     "data": "2026-12-24",
@@ -2439,25 +2523,49 @@
     "data": "2026-12-25",
     "ora": "01:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "UNLV - San Diego State",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UNLV Rebels - San Diego State Aztecs",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UNLV Rebels (8-4) vs San Diego State Aztecs (6-7) • Impianto: Clarence T.C. Ching Athletics Complex."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "01:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UNLV Rebels - San Diego State Aztecs",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UNLV Rebels (8-4) vs San Diego State Aztecs (6-7) • Impianto: Clarence T.C. Ching Athletics Complex."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "01:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UNLV Rebels - San Diego State Aztecs",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UNLV Rebels (8-4) vs San Diego State Aztecs (6-7) • Impianto: Clarence T.C. Ching Athletics Complex."
   },
   {
     "data": "2026-12-25",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Eagles - Texans",
+    "competizione": "NFL • Week 16",
+    "evento": "Philadelphia Eagles - Houston Texans",
     "paese": "Portogallo",
     "canale": "DAZN 1 PT",
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
   },
   {
     "data": "2026-12-25",
@@ -2614,6 +2722,18 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In)."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 16",
+    "evento": "Chicago Bears - Green Bay Packers",
+    "paese": "Bulgaria",
+    "canale": "MAX Sport 2",
+    "link": "https://www.a1.bg/max-sport",
+    "tipo": "pay",
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Chicago Bears (11-3) vs Green Bay Packers (8-6) • Impianto: Soldier Field."
   },
   {
     "data": "2026-12-25",
@@ -2895,25 +3015,37 @@
     "data": "2026-12-26",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Los Angeles Rams - Seattle Seahawks",
+    "competizione": "NFL • Week 16",
+    "evento": "Seattle Seahawks - Los Angeles Rams",
     "paese": "USA",
     "canale": "FOX",
     "link": "https://www.foxsports.com/",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Seattle Seahawks (9-5) vs Los Angeles Rams (8-6) • Impianto: Lumen Field."
   },
   {
     "data": "2026-12-26",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Los Angeles Rams - Seattle Seahawks",
+    "competizione": "NFL • Week 16",
+    "evento": "Seattle Seahawks - Los Angeles Rams",
     "paese": "USA",
     "canale": "FOX Deportes",
     "link": "https://www.foxdeportes.com/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Seattle Seahawks (9-5) vs Los Angeles Rams (8-6) • Impianto: Lumen Field."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "03:00",
+    "sport": "Boxe",
+    "competizione": "BKFC • Pesi Massimi",
+    "evento": "Perdomo - Adams",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Main event in diretta valida per BKFC • Pesi Massimi."
   },
   {
     "data": "2026-12-26",
@@ -4071,13 +4203,37 @@
     "data": "2026-12-26",
     "ora": "18:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Northwestern - Virginia",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Northwestern Wildcats - Virginia Cavaliers",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Northwestern Wildcats - Virginia Cavaliers",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Northwestern Wildcats - Virginia Cavaliers",
     "paese": "USA",
     "canale": "ABC",
     "link": "https://abc.com/",
     "tipo": "free",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium."
   },
   {
     "data": "2026-12-26",
@@ -4454,6 +4610,18 @@
   {
     "data": "2026-12-26",
     "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Pittsburgh Panthers - James Madison Dukes",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:00",
     "sport": "Pallavolo",
     "competizione": "LVF A1",
     "evento": "Bergamo - Busto Arsizio",
@@ -4467,13 +4635,25 @@
     "data": "2026-12-26",
     "ora": "20:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Pittsburgh - James Madison",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Pittsburgh Panthers - James Madison Dukes",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Pittsburgh Panthers - James Madison Dukes",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park."
   },
   {
     "data": "2026-12-26",
@@ -4683,13 +4863,37 @@
     "data": "2026-12-26",
     "ora": "21:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "North Carolina - Illinois",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "North Carolina Tar Heels - Illinois Fighting Illini",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "North Carolina Tar Heels - Illinois Fighting Illini",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "North Carolina Tar Heels - Illinois Fighting Illini",
     "paese": "USA",
     "canale": "ABC",
     "link": "https://abc.com/",
     "tipo": "free",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium."
   },
   {
     "data": "2026-12-26",
@@ -4707,37 +4911,61 @@
     "data": "2026-12-26",
     "ora": "22:30",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Indianapolis Colts - Cincinnati Bengals",
+    "competizione": "NFL • Week 16",
+    "evento": "Indianapolis Colts - Cincinnati Bengals",
     "paese": "Danimarca",
     "canale": "TV 2 Sport DK",
     "link": "https://play.tv2.dk/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Indianapolis Colts (4-10) vs Cincinnati Bengals (9-5) • Impianto: Lucas Oil Stadium."
   },
   {
     "data": "2026-12-26",
     "ora": "22:30",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Cincinnati Bengals - Indianapolis Colts",
+    "competizione": "NFL • Week 16",
+    "evento": "Indianapolis Colts - Cincinnati Bengals",
     "paese": "USA",
-    "canale": "ESPN Deportes",
-    "link": "https://www.espn.com/watch/",
+    "canale": "NFL Network",
+    "link": "https://www.nfl.com/network/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Indianapolis Colts (4-10) vs Cincinnati Bengals (9-5) • Impianto: Lucas Oil Stadium."
   },
   {
     "data": "2026-12-26",
     "ora": "23:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Central Michigan - Marshall",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Central Michigan Chippewas - Marshall Thundering Herd",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Central Michigan Chippewas - Marshall Thundering Herd",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Central Michigan Chippewas - Marshall Thundering Herd",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium."
   },
   {
     "data": "2026-12-27",
@@ -4755,25 +4983,49 @@
     "data": "2026-12-27",
     "ora": "01:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "UCF - Minnesota",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UCF Knights - Minnesota Golden Gophers",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UCF Knights - Minnesota Golden Gophers",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UCF Knights - Minnesota Golden Gophers",
     "paese": "USA",
     "canale": "ABC",
     "link": "https://abc.com/",
     "tipo": "free",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium."
   },
   {
     "data": "2026-12-27",
     "ora": "02:00",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Washington Commanders - Minnesota Vikings",
+    "competizione": "NFL • Week 16",
+    "evento": "Minnesota Vikings - Washington Commanders",
     "paese": "USA",
-    "canale": "ESPN Deportes",
-    "link": "https://www.espn.com/watch/",
+    "canale": "NFL Network",
+    "link": "https://www.nfl.com/network/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Minnesota Vikings (10-4) vs Washington Commanders (6-7-1) • Impianto: U.S. Bank Stadium."
   },
   {
     "data": "2026-12-27",
@@ -5404,12 +5656,36 @@
     "ora": "19:00",
     "sport": "Football Americano",
     "competizione": "NFL • Week 16",
-    "evento": "NFL: New England Patriots - New York Jets",
+    "evento": "New York Jets - New England Patriots",
+    "paese": "Australia",
+    "canale": "7mate",
+    "link": "https://7plus.com.au/live-tv",
+    "tipo": "free",
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: New York Jets (5-9) vs New England Patriots (8-6) • Impianto: MetLife Stadium."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL",
+    "evento": "NFL RedZone",
+    "paese": "DAZN Free Spagna",
+    "canale": "DAZN App Gratis (ES)",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "free",
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 16",
+    "evento": "New York Jets - New England Patriots",
     "paese": "Nuova Zelanda",
     "canale": "TVNZ Duke",
     "link": "https://www.tvnz.co.nz/livetv",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: New York Jets (5-9) vs New England Patriots (8-6) • Impianto: MetLife Stadium."
   },
   {
     "data": "2026-12-27",
@@ -5422,18 +5698,6 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:02",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 16",
-    "evento": "NFL: Patriots - Jets",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16."
   },
   {
     "data": "2026-12-27",
@@ -5653,39 +5917,39 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "21:55",
+    "ora": "22:05",
     "sport": "Football Americano",
     "competizione": "NFL • Week 16",
-    "evento": "NFL: Titans - Raiders",
+    "evento": "Las Vegas Raiders - Tennessee Titans",
     "paese": "Australia",
     "canale": "7mate",
     "link": "https://7plus.com.au/live-tv",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Las Vegas Raiders (5-9) vs Tennessee Titans (3-11) • Impianto: Allegiant Stadium."
   },
   {
     "data": "2026-12-27",
     "ora": "22:05",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Tennessee Titans - Las Vegas Raiders",
+    "competizione": "NFL • Week 16",
+    "evento": "Las Vegas Raiders - Tennessee Titans",
     "paese": "USA",
     "canale": "FOX",
     "link": "https://www.foxsports.com/",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Las Vegas Raiders (5-9) vs Tennessee Titans (3-11) • Impianto: Allegiant Stadium."
   },
   {
     "data": "2026-12-27",
     "ora": "22:25",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: San Francisco 49ers - Kansas City Chiefs",
+    "competizione": "NFL • Week 16",
+    "evento": "Kansas City Chiefs - San Francisco 49ers",
     "paese": "USA",
     "canale": "CBS",
     "link": "https://www.cbssports.com/",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Kansas City Chiefs (9-5) vs San Francisco 49ers (13-1) • Impianto: Arrowhead Stadium."
   },
   {
     "data": "2026-12-28",
@@ -5703,25 +5967,25 @@
     "data": "2026-12-28",
     "ora": "02:20",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Jacksonville Jaguars - Dallas Cowboys",
+    "competizione": "NFL • Week 16",
+    "evento": "Dallas Cowboys - Jacksonville Jaguars",
     "paese": "USA",
     "canale": "NBC",
     "link": "https://www.nbcsports.com/",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Dallas Cowboys (5-9) vs Jacksonville Jaguars (10-4) • Impianto: AT&T Stadium."
   },
   {
     "data": "2026-12-28",
     "ora": "02:20",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: Jacksonville Jaguars - Dallas Cowboys",
+    "competizione": "NFL • Week 16",
+    "evento": "Dallas Cowboys - Jacksonville Jaguars",
     "paese": "USA",
     "canale": "Peacock",
     "link": "https://www.peacocktv.com/sports",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Dallas Cowboys (5-9) vs Jacksonville Jaguars (10-4) • Impianto: AT&T Stadium."
   },
   {
     "data": "2026-12-28",
@@ -5966,6 +6230,18 @@
   {
     "data": "2026-12-28",
     "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Virginia Tech Hokies - Army Black Knights",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium."
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -5979,25 +6255,37 @@
     "data": "2026-12-28",
     "ora": "20:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Virginia Tech - Army",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Virginia Tech Hokies - Army Black Knights",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium."
   },
   {
     "data": "2026-12-28",
     "ora": "20:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Virginia Tech - Army",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Virginia Tech Hokies - Army Black Knights",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium."
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Virginia Tech Hokies - Army Black Knights",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium."
   },
   {
     "data": "2026-12-28",
@@ -6010,6 +6298,18 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "23:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Arizona Wildcats - Duke Blue Devils",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Arizona Wildcats (9-3) vs Duke Blue Devils (7-5) • Impianto: Snapdragon Stadium."
   },
   {
     "data": "2026-12-29",
@@ -6051,49 +6351,37 @@
     "data": "2026-12-29",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: New York Giants - Detroit Lions",
+    "competizione": "NFL • Week 16",
+    "evento": "Detroit Lions - New York Giants",
     "paese": "USA",
     "canale": "ABC",
     "link": "https://abc.com/",
     "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Detroit Lions (11-3) vs New York Giants (8-5-1) • Impianto: Ford Field."
   },
   {
     "data": "2026-12-29",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: New York Giants - Detroit Lions",
+    "competizione": "NFL • Week 16",
+    "evento": "Detroit Lions - New York Giants",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Detroit Lions (11-3) vs New York Giants (8-5-1) • Impianto: Ford Field."
   },
   {
     "data": "2026-12-29",
     "ora": "02:15",
     "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: New York Giants - Detroit Lions",
+    "competizione": "NFL • Week 16",
+    "evento": "Detroit Lions - New York Giants",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "NFL: New York Giants - Detroit Lions",
-    "paese": "USA",
-    "canale": "ESPN2",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Detroit Lions (11-3) vs New York Giants (8-5-1) • Impianto: Ford Field."
   },
   {
     "data": "2026-12-29",
@@ -6362,6 +6650,18 @@
   {
     "data": "2026-12-29",
     "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "South Carolina Gamecocks - East Carolina Pirates",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: South Carolina Gamecocks (6-6) vs East Carolina Pirates (7-5) • Impianto: Protective Stadium."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -6370,6 +6670,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "PDC World Darts Championship: il mondiale di freccette dall'iconica Alexandra Palace di Londra (eliminazione diretta)."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "South Carolina Gamecocks - East Carolina Pirates",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: South Carolina Gamecocks (6-6) vs East Carolina Pirates (7-5) • Impianto: Protective Stadium."
   },
   {
     "data": "2026-12-29",
@@ -6387,13 +6699,13 @@
     "data": "2026-12-29",
     "ora": "20:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "South Carolina - East Carolina",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "South Carolina Gamecocks - East Carolina Pirates",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: South Carolina Gamecocks (6-6) vs East Carolina Pirates (7-5) • Impianto: Protective Stadium."
   },
   {
     "data": "2026-12-29",
@@ -6939,25 +7251,49 @@
     "data": "2026-12-29",
     "ora": "23:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Clemson - Oklahoma State",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Clemson Tigers - Oklahoma State Cowboys",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Clemson Tigers (8-4) vs Oklahoma State Cowboys (8-4) • Impianto: Camping World Stadium."
   },
   {
     "data": "2026-12-29",
     "ora": "23:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Clemson - Oklahoma State",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Clemson Tigers - Oklahoma State Cowboys",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Clemson Tigers (8-4) vs Oklahoma State Cowboys (8-4) • Impianto: Camping World Stadium."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Clemson Tigers - Oklahoma State Cowboys",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Clemson Tigers (8-4) vs Oklahoma State Cowboys (8-4) • Impianto: Camping World Stadium."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "23:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Clemson Tigers - Oklahoma State Cowboys",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Clemson Tigers (8-4) vs Oklahoma State Cowboys (8-4) • Impianto: Camping World Stadium."
   },
   {
     "data": "2026-12-30",
@@ -7023,25 +7359,49 @@
     "data": "2026-12-30",
     "ora": "03:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Oregon - Houston",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Oregon Ducks - Houston Cougars",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Oregon Ducks (8-4) vs Houston Cougars (9-3) • Impianto: Alamodome."
   },
   {
     "data": "2026-12-30",
     "ora": "03:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Oregon - Houston",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Oregon Ducks - Houston Cougars",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Oregon Ducks (8-4) vs Houston Cougars (9-3) • Impianto: Alamodome."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "03:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Oregon Ducks - Houston Cougars",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Oregon Ducks (8-4) vs Houston Cougars (9-3) • Impianto: Alamodome."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "03:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Oregon Ducks - Houston Cougars",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Oregon Ducks (8-4) vs Houston Cougars (9-3) • Impianto: Alamodome."
   },
   {
     "data": "2026-12-30",
@@ -7107,13 +7467,37 @@
     "data": "2026-12-30",
     "ora": "17:30",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Auburn - Louisville",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Auburn Tigers - Louisville Cardinals",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Auburn Tigers (8-4) vs Louisville Cardinals (8-4) • Impianto: EverBank Stadium."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "17:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Auburn Tigers - Louisville Cardinals",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Auburn Tigers (8-4) vs Louisville Cardinals (8-4) • Impianto: EverBank Stadium."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "17:30",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Auburn Tigers - Louisville Cardinals",
     "paese": "USA",
     "canale": "ESPN",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Auburn Tigers (8-4) vs Louisville Cardinals (8-4) • Impianto: EverBank Stadium."
   },
   {
     "data": "2026-12-30",
@@ -7227,25 +7611,49 @@
     "data": "2026-12-30",
     "ora": "21:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Kentucky - Penn State",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Kentucky Wildcats - Penn State Nittany Lions",
+    "paese": "DAZN Free Canada",
+    "canale": "DAZN Free (CA)",
+    "link": "https://www.dazn.com/en-CA/home",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Kentucky Wildcats (8-4) vs Penn State Nittany Lions (7-5) • Impianto: Nissan Stadium."
   },
   {
     "data": "2026-12-30",
     "ora": "21:00",
     "sport": "College Football",
-    "competizione": "College Football",
-    "evento": "Kentucky - Penn State",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Kentucky Wildcats - Penn State Nittany Lions",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Kentucky Wildcats (8-4) vs Penn State Nittany Lions (7-5) • Impianto: Nissan Stadium."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Kentucky Wildcats - Penn State Nittany Lions",
+    "paese": "USA",
+    "canale": "ESPN",
+    "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Kentucky Wildcats (8-4) vs Penn State Nittany Lions (7-5) • Impianto: Nissan Stadium."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "Kentucky Wildcats - Penn State Nittany Lions",
     "paese": "USA",
     "canale": "ESPN Deportes",
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
-    "descrizione": "NCAA College Football: campionato universitario americano."
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Kentucky Wildcats (8-4) vs Penn State Nittany Lions (7-5) • Impianto: Nissan Stadium."
   },
   {
     "data": "2026-12-30",

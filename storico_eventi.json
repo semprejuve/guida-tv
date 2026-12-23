@@ -35500,11 +35500,81 @@
     "comp": "Campionato Belga"
   },
   {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeutd",
+      "falkirk"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "losangeles",
+      "seattle"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "22:30",
+    "sport": "Football Americano",
+    "pair": [
+      "bengals",
+      "colts"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "panthers",
+      "pittsburghsteelers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "baltimore",
+      "clevelandcavaliers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "clemson",
+      "oklahomast"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "21:00",
+    "sport": "College Football",
+    "pair": [
+      "kentuckywildcats",
+      "pennstatenittanylions"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
     "data": "2026-12-30",
     "ora": "20:45",
     "sport": "Basket",
     "pair": [
-      "parisbasket",
+      "paris",
       "stellarossa"
     ],
     "comp": "Eurolega"
@@ -35548,55 +35618,5 @@
       "tenerife"
     ],
     "comp": "Basket EVROKUP"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "01:00",
-    "sport": "College Football",
-    "pair": [
-      "sandiegostate",
-      "unlv"
-    ],
-    "comp": "College Football"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
-    "sport": "College Football",
-    "pair": [
-      "jamesmadison",
-      "pittsburgh"
-    ],
-    "comp": "College Football"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "23:30",
-    "sport": "College Football",
-    "pair": [
-      "centralmichigan",
-      "marshall"
-    ],
-    "comp": "College Football"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "23:30",
-    "sport": "College Football",
-    "pair": [
-      "clemson",
-      "oklahomastate"
-    ],
-    "comp": "College Football"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:00",
-    "sport": "College Football",
-    "pair": [
-      "kentucky",
-      "pennstate"
-    ],
-    "comp": "College Football"
   }
 ]
