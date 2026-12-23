@@ -35170,36 +35170,6 @@
     "comp": "Premier League"
   },
   {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "pair": [
-      "dundeeutd",
-      "falkirk"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:45",
-    "sport": "Calcio",
-    "pair": [
-      "lalouviere",
-      "waaslandbeveren"
-    ],
-    "comp": "Campionato Belga"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "houstonrockets",
-      "philadelphia76ers"
-    ],
-    "comp": "NFL"
-  },
-  {
     "data": "2026-12-25",
     "ora": "19:00",
     "sport": "Football Americano",
@@ -35214,8 +35184,18 @@
     "ora": "22:30",
     "sport": "Football Americano",
     "pair": [
-      "buffalobills",
-      "denverbroncos"
+      "buffalo",
+      "denvernuggets"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "rams",
+      "seahawks"
     ],
     "comp": "NFL"
   },
@@ -35234,8 +35214,8 @@
     "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "atlantahawks",
-      "tampabay"
+      "buccaneers",
+      "falcons"
     ],
     "comp": "NFL"
   },
@@ -35244,20 +35224,50 @@
     "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "baltimore",
-      "clevelandcavaliers"
+      "losangeles",
+      "miamiheat"
     ],
     "comp": "NFL"
   },
   {
-    "data": "2026-12-29",
-    "ora": "23:30",
-    "sport": "College Football",
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
     "pair": [
-      "clemson",
-      "oklahomast"
+      "cardinals",
+      "saints"
     ],
-    "comp": "NCAA Football"
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "browns",
+      "ravens"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "22:05",
+    "sport": "Football Americano",
+    "pair": [
+      "lasvegas",
+      "tennessee"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "02:20",
+    "sport": "Football Americano",
+    "pair": [
+      "dallasmavericks",
+      "jacksonville"
+    ],
+    "comp": "NFL"
   },
   {
     "data": "2026-12-30",
@@ -35268,6 +35278,36 @@
       "louisville"
     ],
     "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "kvcwesterlo",
+      "ohleuven"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "standardliege",
+      "unionsg"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "olimpiamilan",
+      "virtusbologna"
+    ],
+    "comp": "Eurolega"
   },
   {
     "data": "2026-12-30",
@@ -35298,6 +35338,56 @@
       "barcelona"
     ],
     "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "brentford",
+      "coventrycity"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "bournemouth",
+      "crystalpalace"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "arsenal",
+      "fulham"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "manunited",
+      "sunderland"
+    ],
+    "comp": ""
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "pair": [
+      "newcastle",
+      "nottinghamforest"
+    ],
+    "comp": ""
   },
   {
     "data": "2026-12-23",
@@ -35348,6 +35438,16 @@
       "vechta"
     ],
     "comp": "Champions League"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:30",
+    "sport": "Pallavolo",
+    "pair": [
+      "acarraroconegliano",
+      "consolinivolley"
+    ],
+    "comp": "Coppa Italia Femminile • Quarti"
   },
   {
     "data": "2026-12-26",
