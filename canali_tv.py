@@ -510,7 +510,6 @@ PAESI_TV = {
             "Nelonen": _ch("https://www.ruutu.fi/", ["nelonen"]),
             "TV5 FI": _ch("https://www.discoveryplus.fi/", ["tv5", "tv5 fi", "tv5 hd"]),
             "Kutonen": _ch("https://www.discoveryplus.fi/", ["kutonen", "kutonen hd"]),
-            # MTV Urheilu 1 è PAY TV (ex C More), escluso dai free!
         },
     },
     "Irlanda": {
@@ -858,7 +857,8 @@ PAESI_TV = {
         "epg_fallback_url": "https://www.open-epg.com/files/czechia.xml.gz",
         "canali": {
             "ČT sport": _ch("https://sport.ceskatelevize.cz/", ["čt sport", "ct sport", "čt sport hd", "ct sport hd", "ct4 sport"], ["ct.sport.cz", "ctsport.cz", "ct.sport.hd.cz"], True),
-            "ČT sport Plus": _ch("https://sport.ceskatelevize.cz/", ["čt sport plus", "ct sport plus", "ct sport+", "ivysílání", "ivysilani"], ["ct.sport.plus.cz"], True),
+            "ČT sport Plus": _ch("https://www.ceskatelevize.cz/ivysilani/", ["čt sport plus", "ct sport plus", "ct sport+", "čt sport plus (ivysílání)", "ivysílání", "ivysilani"], ["ct.sport.plus.cz"], True),
+            "iVysílání": _ch("https://www.ceskatelevize.cz/ivysilani/", ["ivysílání", "ivysilani", "čt ivysílání"], ["ivysilani.cz"], True),
             "ČT2": _ch("https://www.ceskatelevize.cz/ivysilani/", ["čt2", "ct2", "čt 2", "ct 2", "čt2 hd"], ["ct2.cz", "ct.2.cz"]),
             "Nova Action": _ch("https://tv.nova.cz/nova-action", ["nova action", "nova action hd"], ["nova.action.cz"]),
             **{f"Sport {i} CZ": _ch("https://www.sport1tv.cz/", [f"sport {i}", f"sport{i}", f"sport {i} hd", f"sport{i} hd", f"sport {i} cz"], [f"sport{i}.cz", f"sport.{i}.cz", f"sport{i}.hd.cz"], True, "pay") for i in (1, 2)},
@@ -879,7 +879,7 @@ PAESI_TV = {
         },
     },
     "Lussemburgo": {"allow_auto": False, "epg_url": "https://www.open-epg.com/files/luxembourg.xml.gz", "canali": {"RTL Télé Lëtzebuerg": _ch("https://www.rtl.lu/tele", ["rtl télé lëtzebuerg", "rtl tele letzebuerg", "rtl letzebuerg", "rtl télé", "rtl tele", "rtl télé lëtzebuerg hd"]), "RTL Zwee": _ch("https://www.rtl.lu/tele", ["rtl zwee", "rtl 2 letzebuerg", "rtl zwee hd"])}},
-    "Lituania": {"allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz", "epg_fallback_url": "https://www.open-epg.com/files/lithuania.xml.gz", "canali": {"LRT Televizija": _ch("https://www.lrt.lt/mediateka/tiesiogiai/lrt-televizija", ["lrt televizija", "lrt", "lrt tv", "lrt hd", "lrt televizija hd"], ["lrt.televizija.lt", "lrt.lt"]), "LRT Plius": _ch("https://www.lrt.lt/mediateka/tiesiogiai/lrt-plius", ["lrt plius", "lrt plius hd", "lrt kultūra", "lrt kultura"], ["lrt.plius.lt"]), "LNK": _ch("https://lnk.lt/", ["lnk", "lnk hd"], ["lnk.lt", "lnk.hd.lt"]), "TV3 LT": _ch("https://play.tv3.lt/", ["tv3", "tv3 lt", "tv3 hd", "tv3 lietuva", "tv3 lithuania"], ["tv3.lt", "tv3.hd.lt"]), "TV6 LT": _ch("https://play.tv3.lt/", ["tv6", "tv6 lt", "tv6 hd", "tv6 lietuva"], ["tv6.lt", "tv6.hd.lt"]), "BTV LT": _ch("https://lnk.lt/", ["btv", "btv lt", "btv hd"], ["btv.lt"])}},
+    "Lituania": {"allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz", "epg_fallback_url": "https://www.open-epg.com/files/lithuania.xml.gz", "canali": {"LRT Televizija": _ch("https://www.lrt.lt/mediateka/tiesiogiai/lrt-televizija", ["lrt televizija", "lrt", "lrt tv", "lrt hd", "lrt televizija hd"], ["lrt.televizija.lt", "lrt.lt"]), "LRT Plius": _ch("https://www.lrt.lt/mediateka/tiesiogiai/lrt-plius", ["lrt plius", "lrt plius hd", "lrt kultūra", "lrt kultura"], ["lrt.plius.lt"]), "LNK": _ch("https://lnk.lt/", ["lnk", "lnk hd"], ["lnk.lt", "lnk.hd.lt"]), "TV3 LT": _ch("https://play.tv3.lt/", ["tv3", "tv3 lt", "tv3 hd", "tv3 lietuva", "tv3 lithuania"], ["tv3.lt", "tv3.hd.lt"]), "TV6 LT": _ch("https://play.tv3.lt/", ["tv6", "tv6 lt", "tv6 hd", "tv6 lietuva"], ["tv6.lt", "tv6.hd.lt"], tipo="pay"), "BTV LT": _ch("https://lnk.lt/", ["btv", "btv lt", "btv hd"], ["btv.lt"])}},
     "Lettonia": {"allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz", "epg_fallback_url": "https://www.open-epg.com/files/latvia.xml.gz", "canali": {"LTV1": _ch("https://ltv.lsm.lv/lv/tiesraide/ltv1", ["ltv1", "ltv 1", "ltv1 hd"], ["ltv1.lv", "ltv.1.lv"]), "LTV7": _ch("https://ltv.lsm.lv/lv/tiesraide/ltv7", ["ltv7", "ltv 7", "ltv7 hd"], ["ltv7.lv", "ltv.7.lv"]), "TV3 LV": _ch("https://play.tv3.lv/", ["tv3", "tv3 lv", "tv3 hd", "tv3 latvija", "tv3 latvia"], ["tv3.lv", "tv3.hd.lv"]), "TV6 LV": _ch("https://play.tv3.lv/", ["tv6", "tv6 lv", "tv6 hd", "tv6 latvija"], ["tv6.lv", "tv6.hd.lv"])}},
     "Ucraina": {"allow_auto": False, "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz", "epg_fallback_url": "https://www.open-epg.com/files/ukraine.xml.gz", "canali": {"Suspilne Sport": _ch("https://suspilne.media/sport/", ["suspilne sport", "суспільне спорт", "суспільне. спорт", "pershyi sport"], sport_only=True), "Pershyi": _ch("https://suspilne.media/", ["pershyi", "перший", "suspilne pershyi", "ua: перший", "перший (суспільне)"]), "MEGOGO Sport": _ch("https://megogo.net/", ["megogo sport", "мегого спорт", "megogo спорт"], sport_only=True)}},
     "Russia": {"allow_auto": False, "epg_url": "https://www.open-epg.com/files/russia.xml.gz", "canali": {"Match TV": _ch("https://matchtv.ru/on-air", ["match tv", "match!", "матч!", "матч тв", "матч! тв", "матч-тв"], sport_only=True)}},
@@ -1315,7 +1315,7 @@ PAY_NETWORK_RE = (
     r"(?:\b(?:sky\s*sp\w*(?!\s*open)|dazn\d*|espn\w*|eurosport\w*|bein(?!\s*sports?\s*(?:xtra|news|haber))|tnt\s*sports?|premier\s*sports?|"
     r"arena\s*(?:sport|premium|tenis|adrenalin)|sport\s*klub|sportklub|supersport\w*|tring\s*sport|art\s*sport|art\s*motion|artmotion|magentasport|magenta\s*sport|"
     r"como\s*tv|comotv|lba\s*tv|lbatv|fei\s*\.?\s*tv|clipmyhorse|netflix|apple\s*tv|hbo\s*max|prime\s*video|unite8\w*|jio\s*hotstar|sony\s*liv|fancode|tabii\s*spor|"
-    r"movistar|sport\s*tv|eleven\s*sports?|polsat\s*sport|ring\s*bg|ring\.bg|tv\s*2\s*(?:dk|sport)|"
+    r"movistar|sport\s*tv|eleven\s*sports?|polsat\s*sport|ring\s*bg|ring\.bg|tv\s*2\s*(?:dk|sport)|tv\s*6\s*(?:lt|lietuva)|tv6\s+lt|"
     r"usa\s*network|cbs\s*sports?\s*(?:network|net)|cbssn|peacock|\btnt\b|\btrutv\b|univision|universo|unim[áa]s|telemundo(?!\s+deportes\s+ahora)|"
     r"fox\s*(?:sports?\d*|cricket|soccer|deportes|league|footy)|fs[12]|nfl\s*network|nba\s*tv|nhl\s*network|mlb\s*network|tennis\s*channel(?!\s*2)|golf\s*channel|"
     r"nesn|yes\s*network|masn|marquee|bally|fanduel\s*sports|monumental\s*sports|spectrum|optus|stan\s*sport|kayo|foxtel|o2\s*tv|oneplay|magenta|dyn\b|s\s*sport|"
@@ -1374,7 +1374,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         r"world\s*table\s*tennis|world\s*aquatics|diamond\s*league|world\s*athletics|ijf\s*judo|trillertv|triller\s*tv|stadium|vix|tabii|tver|"
         r"svt|nrk|vgtv|dr\d|drtv|yle|rt[ée]|tg4|npo|nos\.nl|ziggo|sbs|nitv|7plus|7mate|7two|racing\.com|9now|9gem|10\s*play|10\s*drama|tvnz|three|sky\s*open|whakaata|trackside|"
         r"cbc|sportsnet\s*\(youtube\)|chilevisi[óo]n|caracol|rcn|azteca|telefe|tv\s*p[úu]blica|raiplay|mediaset\s*infinity|bbc\s*(?:iplayer|red\s*button)|itvx|e4|4seven|5action|ran\.de|"
-        r"ert|ερτ|magenta\s*sport|m4\s*sport|[čc]t\s*sport|nova\s*action|stvr\s*:?[šs]port|joj\s*[šs]port|rtsh|trt\s*1|trt\s*spor|ht\s*spor|a\s*spor|bein\s*sports\s*(?:news|haber)|tv8,5|teledeporte|rtve|canal\s*11|supertennis|sportitalia|sport\s*en\s*france|puls\s*4|pluto|bnt|sabc|sportytv|afrosport|afree\s*tv|africa24|caf\s*tv|we\s*sport|"
+        r"ert|ερτ|magenta\s*sport|m4\s*sport|[čc]t\s*sport|ivys[ií]l[áa]n[ií]|nova\s*action|stvr\s*:?[šs]port|joj\s*[šs]port|rtsh|trt\s*1|trt\s*spor|ht\s*spor|a\s*spor|bein\s*sports\s*(?:news|haber)|tv8,5|teledeporte|rtve|canal\s*11|supertennis|sportitalia|sport\s*en\s*france|puls\s*4|pluto|bnt|sabc|sportytv|afrosport|afree\s*tv|africa24|caf\s*tv|we\s*sport|"
         r"mbc\s*action|thmanyah|ad\s*sports|dubai\s*sports|dubai\s*racing|yas\s*tv|alkass|kuwait\s*sport|bahrain\s*sports|oman\s*sports|jordan\s*sports|varzesh|aparat\s*sport|iraqiya\s*sports|rabiaa\s*sport|arryadia|el\s*heddaf|watania|rti\s*[12]|tvt\s*tg|cctv-?(?:5|16|4k|8k)|"
         r"on\s*time\s*sports|on\s*sport|nile\s*sport|dd\s*sports|waves|zee5|tvm|la\s*une|tipik|vrt\s*max|sporza|vtm\s*2?|club\s*rtl|tvr|antena\s*1|pro\s*tv|pro\s*arena|hrt|rts|bht|lrt|ltv|etv|slovenija|kanal\s*a|r[úu]v|suspilne|megogo|kan\s*11|moldova|belarus\s*5|"
         r"qazsport|tvri|sukan\s*rtm|pptv|gtv\s*sports|t\s*sports|ptv\s*sports|geo\s*super|a\s*sports|utrk\s*sport|varzish|futbol\s*tv|hey\s*play|mrtv\s*sports|fbc\s*sports|tubi|match\s*tv|abema|fin\s*tv|sportface|the\s*rugby\s*channel|fil\s*luge|tcs\s*go|a\s*m[áa]s\s*guate|la7|3cat|mitele|orf\s*on|usa\s*network|cbssn|ring\s*bg|tv\s*2\s*sport)\b",
@@ -1538,6 +1538,7 @@ def infer_auto_channel_meta(nome_canale, paese, cats_text=""):
         (r"\bert(?:\s*[123]|\s*sports?|\s*flix)?\b|\bερτ", "https://www.ertflix.gr/"),
         (r"\baction\s*24\b", "https://www.action24.gr/live-tv/"),
         (r"\bm4\b", "https://mediaklikk.hu/m4-sport/"),
+        (r"\bivys[ií]l[áa]n[ií]\b|\b[čc]t\s*sport\s*plus\b", "https://www.ceskatelevize.cz/ivysilani/"),
         (r"\b[čc]t\s*sport\b|\b[čc]t2\b", "https://sport.ceskatelevize.cz/"),
         (r"\bstvr\s*:?[šs]port\b", "https://www.stvr.sk/televizia/sport"),
         (r"\btvp\s*sport\s*online\b", "https://sport.tvp.pl/transmisje"),
