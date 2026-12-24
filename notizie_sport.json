@@ -1,7 +1,18 @@
 {
-  "aggiornato": "24/12/2026 19:33",
+  "aggiornato": "24/12/2026 19:51",
   "totale": 75,
   "notizie": [
+    {
+      "titolo": "Mario Hezonja ai margini della rotazione dei Cavs, possibile il ritorno in Europa?",
+      "riassunto": "Dopo un promettente inizio di regular season, sembrano già in picchiata le quotazioni di Mario Hezonja ai Cleveland Cavaliers. Il 31enne croato è finito progressivamente ai margini della rotazione di coach Atkinson,...",
+      "url": "https://sportando.basketball/mario-hezonja-ai-margini-della-rotazione-dei-cavs-possibile-il-ritorno-in-europa/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "19:45",
+      "ts": 1798137939
+    },
     {
       "titolo": "Olympiacos pronta a farsi il regalo di Natale: in arrivo Jordan Loyd",
       "riassunto": "Da diverse settimane, ormai, l’ Olympiacos è alla ricerca di un altro esterno da aggiungere alle proprie rotazioni per coprire meglio l’assenza di Jean Montero. Il mercato, però, si è rivelato molto più difficile del...",
@@ -58,7 +69,7 @@
       "ts": 1798134530
     },
     {
-      "titolo": "MotoGP, Bagnaia si mette alle spalle due stagioni da incubo. Il 2027 l’occasione per la redenzione con Aprilia ed una svolta regolamentare",
+      "titolo": "Bagnaia si mette alle spalle due stagioni da incubo. Il 2027 per la redenzione con Aprilia ed una svolta regolamentare",
       "riassunto": "Francesco Bagnaia riparte da zero. Letteralmente, non solo in senso figurato. Perché il piemontese è stato azzerato dall’ultimo biennio in Ducati e dal 2026 in particolare. Nessuna vittoria, qualche podio e...",
       "url": "https://www.oasport.it/2026/12/motogp-bagnaia-si-mette-alle-spalle-due-stagioni-da-incubo-il-2027-loccasione-per-la-redenzione-con-aprilia-ed-una-svolta-regolamentare/",
       "fonte": "OA Sport",
@@ -94,7 +105,7 @@
       "titolo": "Basket, il 2026 a due facce dell’Italia: azzurre in crescita costante, uomini con mezzo piede fuori dai Mondiali",
       "riassunto": "Se si dovesse descrivere il 2026 della pallacanestro italiana, a uno spettatore neutro, estraneo alle vicende tricolori, sembrerebbe che sia accaduto di tutto e siano passati tre anni. Invece, tutto quello che stiamo...",
       "url": "https://www.oasport.it/2026/12/basket-il-2026-a-due-facce-dellitalia-azzurre-in-crescita-costante-uomini-con-mezzo-piede-fuori-dai-mondiali/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Basket",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "24/12/2026",
@@ -182,7 +193,7 @@
       "titolo": "Salto con gli sci, è il momento della Tournèe dei 4 Trampolini. A chi l’Aquila d’Oro dell’edizione 75?",
       "riassunto": "La Tournée dei 4 Trampolini si appresta a vivere la sua edizione numero 75. Siamo oramai giunti a tre quarti di secolo di storia di un appuntamento fattosi sinonimo di vacanze natalizie. L’evento non è solo sportivo....",
       "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-e-il-momento-della-tournee-dei-4-trampolini-a-chi-laquila-doro-delledizione-75/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
       "italia": false,
       "data_str": "24/12/2026",
@@ -292,7 +303,7 @@
       "titolo": "Simone Deromedis lancia la sfida per la Coppa del Mondo! Vetta vicina, può sfatare il tabù: i prossimi scenari",
       "riassunto": "Simone Deromedis è in piena lotta per la conquista della Coppa del Mondo di skicross, quando si sono disputate quattro gare sulle diciotto in programma. Il Campione Olimpico di Milano Cortina 2026 occupa il secondo...",
       "url": "https://www.oasport.it/2026/12/simone-deromedis-lancia-la-sfida-per-la-coppa-del-mondo-vetta-vicina-puo-sfatare-il-tabu-i-prossimi-scenari/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
       "italia": true,
       "data_str": "24/12/2026",
@@ -342,6 +353,17 @@
       "data_str": "24/12/2026",
       "ora_str": "16:45",
       "ts": 1798127100
+    },
+    {
+      "titolo": "NBA, Donte DiVincenzo torna in campo a Natale dopo otto mesi: sorride anche l'Italbasket",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1JWcTZtTGYtLUpJX1RacFpaREtwV0VDbktPTFlvWUJLS2YtYUNsTWZIMEItV1NRN1Rwd2p4MVRhak8tUzZuS3E0TVJyT29URE14aFd3Z05QaFF0ODFjcDhuYXBQSWpLOFIza0piTWZjMklvcHVydmJ4bVNYZHNSMWprVm1qSWk5QTMwQ0s5ZS0tVk9QN0gtb3FJdXcxdF9kOGU3UWNVM3Azd1Y2RHltUVNqNHlhUG9qSDk0?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "16:40",
+      "ts": 1798126800
     },
     {
       "titolo": "Matteo Morandi: “All’Italia oggi manca un po’ di preparazione fisica per gli anelli”",
@@ -804,28 +826,6 @@
       "data_str": "24/12/2026",
       "ora_str": "00:06",
       "ts": 1798067160
-    },
-    {
-      "titolo": "Basket, la classifica di Eurolega a fine girone d’andata: Virtus Bologna e Milano in piena lotta per la post-season",
-      "riassunto": "Dopo un tour de force di tre mesi, va ufficialmente in archivio il girone d’andata di regular season dell’ Eurolega 2026-2027 di basket. A metà del guado il miglior record appartiene all’Olympiacos con 15 vittorie e...",
-      "url": "https://www.oasport.it/2026/12/basket-la-classifica-generale-di-eurolega-a-fine-girone-dandata-virtus-bologna-e-milano-in-piena-lotta-per-la-post-season/",
-      "fonte": "OA Sport • Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "00:05",
-      "ts": 1798067113
-    },
-    {
-      "titolo": "Santo Stefano di grande volley: al PalabancaSport arriva Itas Trentino. Prima della gara il Teddy Bear Toss. - Lega Volley Serie A",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUx0azdOc20xOXZpZ1BnN2xlSTNvMHBzVGZ4Tktid2p0WlB2QnJOQmN5WmU2aU0xOHdncUpGeUhfTTZoM2c0UnhDdE9TSzZpaExqa05icWpiZ3NWQlFRUTFiX2FHbFhyenB5WWhuelUtUG92RVNEZE9STGE0VTY5Tkx5RHlXZVMzVHVlSzV3Mm04WlBFUmRIMndqLXhSTHk0elRR?oc=5",
-      "fonte": "Lega Volley Serie A",
-      "categoria": "🏐 Pallavolo",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "00:03",
-      "ts": 1798066980
     }
   ]
 }

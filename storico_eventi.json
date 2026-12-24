@@ -6198,5 +6198,215 @@
       "roma"
     ],
     "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-14",
+    "ora": "11:40",
+    "sport": "Tennis",
+    "pair": [
+      "emmalene",
+      "mariatimofeeva"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "12:00",
+    "sport": "Tennis",
+    "pair": [
+      "vendulavaldmannova",
+      "zhangshuai"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "11:35",
+    "sport": "Tennis",
+    "pair": [
+      "minnen",
+      "pigato"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "16:35",
+    "sport": "Tennis",
+    "pair": [
+      "alexandrova",
+      "tubello"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "23:00",
+    "sport": "College Football",
+    "pair": [
+      "georgiasoutherneagles",
+      "toledorockets"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:30",
+    "sport": "College Football",
+    "pair": [
+      "illinoisfightingillini",
+      "northcarolinatarheels"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonceltics",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "montrealcanadiens"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "detroitpistons",
+      "torontoraptors"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "floridapanthers",
+      "tampabaylightning"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonceltics",
+      "newyorkknicks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "calgaryflames",
+      "vancouvercanucks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "panthers",
+      "predators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "edmontonoilers",
+      "washingtoncapitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolinahurricanes",
+      "tampabaylightning"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "sanjose",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "montrealcanadiens"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "rangers",
+      "redwings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newjersey",
+      "utahjazz"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bruins",
+      "oilers"
+    ],
+    "comp": "NHL"
   }
 ]

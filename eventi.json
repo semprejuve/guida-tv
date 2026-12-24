@@ -349,30 +349,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "16:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Olimpia Milano - Roma",
-    "paese": "Italia",
-    "canale": "LBA TV",
-    "link": "https://www.lbatv.com/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "16:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Olimpia Milano - Roma",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "17:00",
     "sport": "Rugby",
     "competizione": "United Rugby Championship",
@@ -385,18 +361,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Trieste - Trento",
-    "paese": "Italia",
-    "canale": "LBA TV",
-    "link": "https://www.lbatv.com/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "17:30",
     "sport": "Rugby",
     "competizione": "United Rugby Championship",
@@ -406,30 +370,6 @@
     "link": "https://www.premiersports.com/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "17:30",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Varese - Treviso",
-    "paese": "Italia",
-    "canale": "LBA TV",
-    "link": "https://www.lbatv.com/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "17:45",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross",
-    "evento": "Ciclocross",
-    "paese": "Italia",
-    "canale": "Rai Sport",
-    "link": "https://www.raiplay.it/dirette/raisport",
-    "tipo": "free",
-    "descrizione": "Ciclocross internazionale: gara su circuito tecnico di fango, sabbia e ostacoli a tempo."
   },
   {
     "data": "2026-12-24",
@@ -490,18 +430,6 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Longobardi Scafati Basket - UNA Hotels Reggio Emilia",
-    "paese": "Italia",
-    "canale": "LBA TV",
-    "link": "https://www.lbatv.com/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-24",
@@ -569,18 +497,6 @@
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Tulane Green Wave - Wyoming Cowboys",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "20:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Tulane Green Wave - Wyoming Cowboys",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -617,18 +533,6 @@
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "UNLV Rebels - San Diego State Aztecs",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: UNLV Rebels (8-4) vs San Diego State Aztecs (6-7) • Impianto: Clarence T.C. Ching Athletics Complex."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "01:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "UNLV Rebels - San Diego State Aztecs",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -657,6 +561,18 @@
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 16",
+    "evento": "Philadelphia Eagles - Houston Texans",
+    "paese": "DAZN Free Spagna",
+    "canale": "DAZN App Gratis (ES)",
+    "link": "https://www.dazn.com/es-ES/home",
+    "tipo": "free",
     "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
   },
   {
@@ -2391,18 +2307,6 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Fulham - Brighton",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Fulham (2-7-7) vs Brighton & Hove Albion (9-3-4) • Impianto: Craven Cottage."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Wolverhampton - Swansea City",
     "paese": "Norvegia",
@@ -2722,18 +2626,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "pay",
     "descrizione": "Serie BKT: campionato cadetto italiano a 20 squadre che vale la promozione in Serie A. Record: US Avellino (7-6-5) vs Juve Stabia (6-5-7) • Impianto: Partenio."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Northwestern Wildcats - Virginia Cavaliers",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium."
   },
   {
     "data": "2026-12-26",
@@ -3290,18 +3182,6 @@
   {
     "data": "2026-12-26",
     "ora": "20:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Pittsburgh Panthers - James Madison Dukes",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
     "sport": "Pallavolo",
     "competizione": "Serie A1 Femminile",
     "evento": "Bergamo - Busto Arsizio",
@@ -3614,18 +3494,6 @@
   {
     "data": "2026-12-26",
     "ora": "21:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "North Carolina Tar Heels - Illinois Fighting Illini",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:30",
     "sport": "NBA",
     "competizione": "NBA • Regular Season",
     "evento": "Atlanta Hawks - Charlotte Hornets",
@@ -3766,18 +3634,6 @@
     "link": "https://www.nba.com/watch/league-pass-stream",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: Utah Jazz (8-23) vs Indiana Pacers (13-17) • Impianto: Delta Center."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "23:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Central Michigan Chippewas - Marshall Thundering Herd",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium."
   },
   {
     "data": "2026-12-26",
@@ -3982,18 +3838,6 @@
     "link": "https://www.nba.com/watch/league-pass-stream",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: Orlando Magic (15-14) vs Toronto Raptors (12-18) • Impianto: Kia Center."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "01:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "UCF Knights - Minnesota Golden Gophers",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium."
   },
   {
     "data": "2026-12-27",
@@ -4666,6 +4510,18 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Serie A1 Tigotà: massima serie italiana femminile, casa delle stelle olimpiche azzurre."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "17:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester Utd - Nottingham Forest",
+    "paese": "Albania",
+    "canale": "SuperSport 2",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
     "data": "2026-12-27",
@@ -5690,18 +5546,6 @@
   {
     "data": "2026-12-28",
     "ora": "20:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Virginia Tech Hokies - Army Black Knights",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -5770,18 +5614,6 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "23:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Arizona Wildcats - Duke Blue Devils",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Arizona Wildcats (9-3) vs Duke Blue Devils (7-5) • Impianto: Snapdragon Stadium."
   },
   {
     "data": "2026-12-29",
@@ -6094,18 +5926,6 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "South Carolina Gamecocks - East Carolina Pirates",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: South Carolina Gamecocks (6-6) vs East Carolina Pirates (7-5) • Impianto: Protective Stadium."
   },
   {
     "data": "2026-12-29",
@@ -6593,18 +6413,6 @@
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Clemson Tigers - Oklahoma State Cowboys",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Clemson Tigers (8-4) vs Oklahoma State Cowboys (8-4) • Impianto: Camping World Stadium."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "23:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Clemson Tigers - Oklahoma State Cowboys",
     "paese": "Italia",
     "canale": "Disney+ IT",
     "link": "https://www.disneyplus.com/",
@@ -6866,18 +6674,6 @@
   {
     "data": "2026-12-30",
     "ora": "03:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Oregon Ducks - Houston Cougars",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Oregon Ducks (8-4) vs Houston Cougars (9-3) • Impianto: Alamodome."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "03:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Colorado Avalanche - St. Louis Blues",
@@ -7054,18 +6850,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "17:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Auburn Tigers - Louisville Cardinals",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Auburn Tigers (8-4) vs Louisville Cardinals (8-4) • Impianto: EverBank Stadium."
   },
   {
     "data": "2026-12-30",
@@ -7360,18 +7144,6 @@
     "ora": "20:30",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Newcastle - Nottingham Forest",
-    "paese": "Nigeria",
-    "canale": "SportyTV",
-    "link": "https://www.sportytv.com/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
     "evento": "Fulham - Arsenal",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
@@ -7546,18 +7318,6 @@
     "link": "https://www.premiersports.com/",
     "tipo": "pay",
     "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Kentucky Wildcats - Penn State Nittany Lions",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Kentucky Wildcats (8-4) vs Penn State Nittany Lions (7-5) • Impianto: Nissan Stadium."
   },
   {
     "data": "2026-12-30",
@@ -7874,18 +7634,6 @@
   {
     "data": "2026-12-31",
     "ora": "01:30",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Utah Utes - Miami Hurricanes",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Utah Utes (13-0) vs Miami Hurricanes (12-2) • Impianto: State Farm Stadium."
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "01:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
     "evento": "Boston Bruins - Edmonton Oilers",
@@ -8086,18 +7834,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "18:00",
-    "sport": "College Football",
-    "competizione": "NCAA Football • Bowl / Playoff",
-    "evento": "Nebraska Cornhuskers - Florida Gators",
-    "paese": "DAZN Free Canada",
-    "canale": "DAZN Free (CA)",
-    "link": "https://www.dazn.com/en-CA/home",
-    "tipo": "free",
-    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: Nebraska Cornhuskers (7-5) vs Florida Gators (8-4) • Impianto: Raymond James Stadium."
   },
   {
     "data": "2026-12-31",
