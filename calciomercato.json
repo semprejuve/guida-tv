@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 20:36",
+  "aggiornato": "24/12/2026 20:52",
   "totale": 45,
   "notizie": [
     {
@@ -78,17 +78,6 @@
       "data_str": "24/12/2026",
       "ora_str": "18:31",
       "ts": 1798133461
-    },
-    {
-      "titolo": "Genoa, il Cagliari non molla Vitinha. Altri 4 giocatori potrebbero partire in prestito",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXJRWDNiMmx5S2wtLVVNQ3luSENzTVJVdGlNVHVTY2ZsX3Zfd1hVOWljLS12OU9vYmY0LU5wcVBuYkd3NkJ5VWRjLURfMWhLT2dBVnFIZGFuMkloQ3BzUzlVRW9WVTRDSWlKYmxBNm0waWd2cEFPbVhyc2JaTVQyMzFWSlhFVldlcnFzMnU0aUhWdDl1YzZPSk9ScjRFUkpMQnFabTg4RnlkbWtpRFg3ZXFjQ3djQkU?oc=5",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "17:45",
-      "ts": 1798130702
     },
     {
       "titolo": "Panchina Vicenza: prima scelta Liverani (da ieri sera)",
@@ -322,6 +311,17 @@
       "ts": 1797968480
     },
     {
+      "titolo": "Inter-Roma, idea scambio Luis Henrique-Ghilardi: le cifre e cosa filtra",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2FwZGs5bk5Md2xYYWRPQ3BiY2F1VTQtN19FYXd2elFpWjZYWWVLNlJBaVhtbktfYTQ5alNubm5keXJoNklDdkhod0t1Y0FnVGRDaEtET0FJMk5UdkpwbFFiaTd5Y2ZhS1pVUHdPbWlHWnE1NXBmbWNLTlBfRnZfcjlYcURTQWN6ZFRJU2hVVDFQSUFuSFR0Rk9sLTB6T3NHZHEzUUpzblh3MjVtMHhTYWNSOWM1Yk9mZE1fc3NMdkVOMEpzWnc?oc=5",
+      "fonte": "Calciomercato",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "18:52",
+      "ts": 1797961925
+    },
+    {
       "titolo": "Marca - L'Atletico Madrid mette sul mercato Robin Le Normand, sul difensore spagnolo in lista c'è anche l'Inter",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZmFrSUF0R1ZWcnQ4M1BpMlpoZUlxNk9oX3luNGJTNENJOC1RQVJXenlaSmdMVXlOczVPY0dvUGhzT1ZGWDFjdkZjYUdPYm1RNUY3NDd4Ty01aDdObkZWVUNrZE4zSU1oUXByZEVSYktNbmZYcVlvOFBfM0I1OGlweGt4OUREUWhXVFFIM3lQTUtFMjY5c0xrV09MUnZaWUxreXU1RUp2REp3SjlYY0h1Z0UxVGd1bS0tNWZmNGVyeGgtWlVWYVpFMXRHUThRZk8xMmlrME1sY3h2S3VmTW5pNUpWRHhoVk1BbEQtS3ZmR004LWlkUDZwR2VR?oc=5",
@@ -375,6 +375,17 @@
       "data_str": "22/12/2026",
       "ora_str": "13:40",
       "ts": 1797943246
+    },
+    {
+      "titolo": "Genoa, le ultime su Lorenzo Lucca. Operazione in prestito secco dal Napoli",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjdsa2RnTnVwLVdqVG1KalpGb2QzY1RuaFcxalV5akpILWlnS1BvUGJqTjRlOUdlSUlLV1RiWkl3R0lzNllfSDYxOFNiaExBbTdOUTJYcnhsd3lRUjN0eHJoMmExZERDdzA3NnVpa24za0pPbTZsSWcxWjNXLTZQQ0d4MFUyS21QTTN3R20teC1UdnpoOTlzb1hqRE9qdzdBUkJQeHJZU1ZTRm8?oc=5",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "13:04",
+      "ts": 1797941040
     },
     {
       "titolo": "Lecce, frenata nella trattativa con Cannavaro. La ricerca del tecnico va avanti",
@@ -485,17 +496,6 @@
       "data_str": "21/12/2026",
       "ora_str": "16:50",
       "ts": 1797868216
-    },
-    {
-      "titolo": "Mercato bloccato? La Lazio smentisce con un comunicato",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlA3ZEhnWmEtTVo1R21sYTFHMkRNekw4dW1qakJHV2J0bnFCSk9xN01FaEVvbjB5aDRCdHgwSjF3di1WMndURUp0eF90V0MxRElxRWNpN1BXVy00TFd1Sm1yRU1mWm4tQnZoUW5Kdk9sWjVlYkhVVE8wekdBUlNzYV9tSWtDNUZYWDA5bkdWNGgtWHBoT1NSZnJVekRMUmt2NGVIUUxmcFppU2pyenFjNw?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "✅ Ufficiale",
-      "italia": false,
-      "data_str": "21/12/2026",
-      "ora_str": "15:18",
-      "ts": 1797862712
     }
   ]
 }

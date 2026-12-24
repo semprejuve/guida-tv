@@ -6798,5 +6798,65 @@
       "steelers"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "01:00",
+    "sport": "NBA",
+    "pair": [
+      "atlantahawks",
+      "chicagobulls"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "anaheim",
+      "colorado"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "04:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "anaheim",
+      "torontoraptors"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "houstontexans",
+      "philadelphiaeagles"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "22:30",
+    "sport": "Football Americano",
+    "pair": [
+      "buffalo",
+      "denvernuggets"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "newengland",
+      "newyorkknicks"
+    ],
+    "comp": "NFL"
   }
 ]

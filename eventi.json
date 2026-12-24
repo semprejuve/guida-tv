@@ -4853,6 +4853,18 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Crystal Palace - Arsenal",
+    "paese": "Serbia",
+    "canale": "Arena Premium 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "20:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Crystal Palace - Arsenal",
     "paese": "Spagna",
     "canale": "DAZN 1 ES",
     "link": "https://www.dazn.com/es-ES/home",
@@ -5703,13 +5715,25 @@
     "data": "2026-12-29",
     "ora": "18:45",
     "sport": "Basket",
-    "competizione": "Eurolega",
+    "competizione": "Eurolega • 20ª Giornata",
+    "evento": "Fenerbahçe - Panathinaikos",
+    "paese": "Brasile",
+    "canale": "Xsports",
+    "link": "https://www.xsports.com.br/",
+    "tipo": "free",
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "18:45",
+    "sport": "Basket",
+    "competizione": "Eurolega • 20ª Giornata",
     "evento": "Fenerbahçe - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket."
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
   },
   {
     "data": "2026-12-29",
@@ -5989,15 +6013,15 @@
   },
   {
     "data": "2026-12-29",
-    "ora": "20:45",
+    "ora": "21:00",
     "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "EUROLIGA DE Basket Real Madrid - Dubai",
+    "competizione": "Eurolega • 20ª Giornata",
+    "evento": "Real Madrid - Dubai Basket",
     "paese": "Brasile",
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
     "tipo": "free",
-    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
   },
   {
     "data": "2026-12-29",
@@ -7023,13 +7047,13 @@
     "data": "2026-12-30",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurolega",
+    "competizione": "Eurolega • 20ª Giornata",
     "evento": "Virtus Bologna - Olimpia Milano",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket."
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
   },
   {
     "data": "2026-12-30",

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 20:36",
+  "aggiornato": "24/12/2026 20:52",
   "totale": 58,
   "notizie": [
     {
@@ -635,22 +635,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "“Una vera boccata d'aria fresca”, Létang riassapora l'accordo sui diritti tv e il ritorno di beIN Sports",
-      "titolo_orig": "\"Une véritable bouffée d'oygène\", Létang savoure l'accord sur les droits TV et le retour de beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ05pUnVFS2xpQldnUlg3MzNDQ3ctWUwzazF5QmF5YVBzcWFLTUtFV2xGWUs3OXhFbWFLVzZydVNCd21yemFHNUlWSUpVNVVKZmtOSXg0TnBVNExyYnBhRFpPcmh1TGszOW52cXJoTC1seWpTSHktem1DSjZuSmJTU3E4NE92MXEzRGg5bFlBR1ExaGpMTG5oNDJNMGlSOFFxMzhacTVLVWxUVWNhMjFjblN4aHFybmdXUDhzcDRnUzVqb1dqa3MyN0dfSjB2bVBGNTdxeGxwNENveFRnTE1EN1d3R3NaODNxWVBjSVlKemU?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -697,22 +681,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
-      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
-      "riassunto": "| Notizie sui tronchesi per cavi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
-      "fonte": "| Cord Cutters News",
-      "categoria": "EXTRA",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -739,6 +707,22 @@
       "ts": 1796803200,
       "canali": [],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
+      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "riassunto": "| Notizie sui tronchesi per cavi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
+      "fonte": "| Cord Cutters News",
+      "categoria": "EXTRA",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Pluto TV"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",
@@ -912,6 +896,22 @@
       "ts": 1796112000,
       "canali": [],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Copertura calcistica internazionale in diretta per Scozia, Galles e Irlanda del Nord in chiaro fino al 2028 mentre la BBC estende l'accordo sui diritti con la UEFA",
+      "titolo_orig": "Live international football coverage for Scotland, Wales, and Northern Ireland free-to-air until 2028 as BBC extends rights deal with UEFA",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDNrOFUtdkhuS281anZ5Z3NCX0pacHpoc3JLUE1HQ3M3TDlFcjVzRm5GMHZKRERqZXlVQWtCalREOXFYSWh3b2R3Wnl6Y2ZDdlBZY1VCdnhjVGtob0I0SV9GRUg5WTF2ZGhqZ0tlY2NqUXF2Z2k5Tk1PXzlxX21RY01Fa3czZW5RR183cFU2M1hDV1ZfSHZ2UXkySQ?oc=5",
+      "fonte": "BBC",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "01/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796112000,
+      "canali": [
+        "BBC"
+      ],
+      "lingua": "Tradotta IT"
     }
   ]
 }
