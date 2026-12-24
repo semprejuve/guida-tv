@@ -47,11 +47,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
       - name: Installa librerie
-        run: |
-          pip install requests beautifulsoup4 curl_cffi biathlonresults lxml
+        run: pip install --no-cache-dir requests beautifulsoup4 curl_cffi biathlonresults lxml
 
       - name: Cache feed EPG XMLTV (riusa file recenti)
         uses: actions/cache@v4
