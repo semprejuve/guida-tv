@@ -1,7 +1,106 @@
 {
-  "aggiornato": "24/12/2026 08:07",
+  "aggiornato": "24/12/2026 08:23",
   "totale": 32,
   "notizie": [
+    {
+      "titolo": "Malore per una ballerina durante Heat-Bulls: È sveglia e vigile",
+      "riassunto": "Una ballerina dei Miami Heat ha accusato un malore durante lo spettacolo dell’intervallo della partita contro i Chicago Bulls, disputata al Kaseya Center e conclusa 143-110 per Chicago. Le compagne sono intervenute...",
+      "url": "https://sportando.basketball/miami-heat-ballerina-malore-intervallo-bulls/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:21",
+      "ts": 1798096919
+    },
+    {
+      "titolo": "Simone Fontecchio torna in campo: 7 minuti senza punti nel pesante ko di Miami",
+      "riassunto": "Simone Fontecchio torna in campo per 7 minuti nella pesante sconfitta dei Miami Heat contro i Chicago Bulls, vittoriosi per 143-110. L’ala azzurra chiude senza punti e senza tentare conclusioni dal campo,...",
+      "url": "https://sportando.basketball/simone-fontecchio-torna-in-campo-7-minuti-senza-punti-nel-pesante-ko-di-miami/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "08:16",
+      "ts": 1798096612
+    },
+    {
+      "titolo": "Gordon rilancia i Clippers, la rimonta di Curry si ferma sul più bello",
+      "riassunto": "I Clippers superano Golden State 114-109 e tornano a vincere dopo otto sconfitte consecutive. Aaron Gordon segna 19 punti, mentre Max Strus e Brook Lopez ne aggiungono 18 a testa dalla panchina. Los Angeles...",
+      "url": "https://sportando.basketball/gordon-rilancia-i-clippers-la-rimonta-di-curry-si-ferma-sul-piu-bello/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:12",
+      "ts": 1798096362
+    },
+    {
+      "titolo": "Flagg inventa, Martin chiude: Dallas passa anche a Sacramento",
+      "riassunto": "Dallas batte Sacramento 117-111, trascinata dai 39 punti e 15 assist di Cooper Flagg, al proprio massimo in carriera nei passaggi vincenti. Caleb Martin aggiunge 26 punti, completando un’altra serata decisiva. I...",
+      "url": "https://sportando.basketball/flagg-inventa-martin-chiude-dallas-passa-anche-a-sacramento/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:11",
+      "ts": 1798096313
+    },
+    {
+      "titolo": "Murray bombarda i Lakers, Doncic esce e Denver dilaga",
+      "riassunto": "Denver supera i Lakers 132-110, guidata dai 39 punti, sette rimbalzi e sette assist di Jamal Murray. Il canadese realizza otto triple, mentre Nikola Jokic aggiunge 14 punti e dieci assist. I Nuggets conducono 71-58...",
+      "url": "https://sportando.basketball/murray-bombarda-i-lakers-doncic-esce-e-denver-dilaga/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:11",
+      "ts": 1798096275
+    },
+    {
+      "titolo": "Indiana ribalta Phoenix, Toppin e Nesmith spengono i Suns",
+      "riassunto": "Indiana travolge Phoenix 111-82, dopo essere precipitata inizialmente a -19. Obi Toppin segna 25 punti, Aaron Nesmith ne aggiunge 24 e Pascal Siakam contribuisce con 20 punti e otto rimbalzi. I Suns scattano sul...",
+      "url": "https://sportando.basketball/indiana-ribalta-phoenix-toppin-e-nesmith-spengono-i-suns/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:10",
+      "ts": 1798096232
+    },
+    {
+      "titolo": "Mara si prende la scena, Oklahoma City ritrova il successo",
+      "riassunto": "Oklahoma City passa a New Orleans 108-98, trascinata dai 25 punti di Aday Mara, nuovo massimo in carriera. Il centro aggiunge sette rimbalzi, sette assist e tre stoppate; Jared McCain segna 22 punti, Shai...",
+      "url": "https://sportando.basketball/mara-si-prende-la-scena-oklahoma-city-ritrova-il-successo/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:09",
+      "ts": 1798096195
+    },
+    {
+      "titolo": "Gobert domina e soffre, Minnesota resiste al ritorno dei Bucks",
+      "riassunto": "Minnesota batte Milwaukee 104-96 e interrompe una serie di tre sconfitte. Rudy Gobert firma 23 punti e 18 rimbalzi, mentre Jonathan Kuminga aggiunge 23 punti e otto rimbalzi. I Timberwolves prendono il controllo...",
+      "url": "https://sportando.basketball/gobert-domina-e-soffre-minnesota-resiste-al-ritorno-dei-bucks/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:09",
+      "ts": 1798096155
+    },
+    {
+      "titolo": "Memphis non sbaglia quasi nulla, Toronto sommersa dalle triple",
+      "riassunto": "Memphis domina Toronto 141-104, con Cedric Coward autore di 24 punti e Cam Spencer di 21 punti e 11 assist. Scotty Pippen Jr. aggiunge 20 punti, Jerami Grant ne segna 19. I Grizzlies prendono immediatamente il...",
+      "url": "https://sportando.basketball/memphis-non-sbaglia-quasi-nulla-toronto-sommersa-dalle-triple/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:08",
+      "ts": 1798096091
+    },
     {
       "titolo": "Sengun e Durant affondano Philadelphia, Houston torna a convincere",
       "riassunto": "Houston supera Philadelphia 124-97, guidata dai 27 punti, 11 rimbalzi e sette assist di Alperen Sengun. Kevin Durant aggiunge 26 punti, Amen Thompson ne segna 20 e Marcus Smart contribuisce con 16. I Sixers, senza...",
@@ -14,114 +113,15 @@
       "ts": 1798096049
     },
     {
-      "titolo": "Markkanen illumina il Garden, Utah prolunga la crisi dei Knicks",
-      "riassunto": "Utah batte New York 127-114 al Madison Square Garden e interrompe una serie di cinque sconfitte. Lauri Markkanen segna 30 punti con sette triple, mentre Ace Bailey ne aggiunge 22. Keyonte George orchestra l’attacco...",
-      "url": "https://sportando.basketball/markkanen-illumina-il-garden-utah-prolunga-la-crisi-dei-knicks/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:06",
-      "ts": 1798095988
-    },
-    {
-      "titolo": "Hield scatena la panchina dei Bulls, cade il fortino di Miami",
-      "riassunto": "Chicago travolge Miami 143-110 e interrompe la serie di tredici vittorie casalinghe consecutive degli Heat. Buddy Hield segna 25 punti con sette triple, guidando una panchina capace di produrre complessivamente 93...",
-      "url": "https://sportando.basketball/hield-scatena-la-panchina-dei-bulls-cade-il-fortino-di-miami/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798095943
-    },
-    {
-      "titolo": "Wembanyama si risveglia, Harper accompagna gli Spurs fuori dalla trappola",
-      "riassunto": "San Antonio espugna Brooklyn 94-90, con Victor Wembanyama autore di 25 punti e 16 rimbalzi. Dylan Harper aggiunge 21 punti e otto rimbalzi, mentre Stephon Castle contribuisce con 14 punti. Gli Spurs segnano appena...",
-      "url": "https://sportando.basketball/wembanyama-si-risveglia-harper-accompagna-gli-spurs-fuori-dalla-trappola/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:04",
-      "ts": 1798095880
-    },
-    {
-      "titolo": "Tatum salva ancora Boston, Portland si arrende al supplementare",
-      "riassunto": "Boston batte Portland 107-104 dopo un supplementare, conquistando la decima vittoria consecutiva in regular season. Jayson Tatum segna 26 punti, Paul George ne aggiunge 21 e Neemias Queta firma 17 punti e 16...",
-      "url": "https://sportando.basketball/tatum-salva-ancora-boston-portland-si-arrende-al-supplementare/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:03",
-      "ts": 1798095836
-    },
-    {
-      "titolo": "Harden chiude i conti, Cleveland ritrova la terza consecutiva",
-      "riassunto": "Cleveland supera Washington 125-112, con James Harden autore di 26 punti e 11 assist. Donovan Mitchell aggiunge 21 punti, Jarrett Allen firma 19 punti e 11 rimbalzi nella terza vittoria consecutiva dei Cavaliers. I...",
-      "url": "https://sportando.basketball/harden-chiude-i-conti-cleveland-ritrova-la-terza-consecutiva/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:03",
-      "ts": 1798095787
-    },
-    {
-      "titolo": "Miller respinge Orlando, Charlotte continua a correre",
-      "riassunto": "Charlotte passa a Orlando 129-114, guidata dai 35 punti di Brandon Miller, 26 dei quali nella ripresa. Naz Reid aggiunge 23 punti e nove rimbalzi, realizzando sei triple, mentre Grant Williams ne segna 20. Gli...",
-      "url": "https://sportando.basketball/miller-respinge-orlando-charlotte-continua-a-correre/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:01",
-      "ts": 1798095716
-    },
-    {
-      "titolo": "Dort accende Atlanta, Detroit travolta dalla partenza degli Hawks",
-      "riassunto": "Atlanta batte Detroit 129-102, trascinata dai 27 punti e nove rimbalzi di Lu Dort. Onyeka Okongwu aggiunge 21 punti, mentre Nickeil Alexander-Walker e Kingston Flemings chiudono entrambi a quota 19. Gli Hawks...",
-      "url": "https://sportando.basketball/dort-accende-atlanta-detroit-travolta-dalla-partenza-degli-hawks/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "08:01",
-      "ts": 1798095671
-    },
-    {
       "titolo": "Basket, la classifica di Eurolega a fine girone d’andata: Virtus Bologna e Milano in piena lotta per la post-season",
       "riassunto": "Dopo un tour de force di tre mesi, va ufficialmente in archivio il girone d’andata di regular season dell’ Eurolega 2026-2027 di basket. A metà del guado il miglior record appartiene all’Olympiacos con 15 vittorie e...",
       "url": "https://www.oasport.it/2026/12/basket-la-classifica-generale-di-eurolega-a-fine-girone-dandata-virtus-bologna-e-milano-in-piena-lotta-per-la-post-season/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Basket",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "24/12/2026",
       "ora_str": "00:05",
       "ts": 1798067113
-    },
-    {
-      "titolo": "NBA LIVE | Quindici partite nella notte",
-      "riassunto": "Prosegue lo spettacolo della NBA: nella notte italiana in arrivo si disputeranno infatti ben quindici partite, quindi tutte le squadre saranno in campo. Di seguito vi riportiamo l’intero programma della notte NBA tra...",
-      "url": "https://sportando.basketball/nba-live-quindici-partite-nella-notte-3/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "23:47",
-      "ts": 1798066072
-    },
-    {
-      "titolo": "Luca Banchi: Abbiamo mostrato la migliore faccia nell’emergenza. Le preghiere vanno tutte a Bolmaro",
-      "riassunto": "Così coach Luca Banchi ha commentato la gara col Paris: “ Abbiamo fatto un grande sforzo per conquistare la vittoria contro una squadra che gioca in una maniera specifica, con talento. Abbiamo mostrato la migliore...",
-      "url": "https://sportando.basketball/luca-banchi-abbiamo-mostrato-la-migliore-faccia-nellemergenza-le-preghiere-vanno-tutte-a-bolmaro/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "23:33",
-      "ts": 1798065200
     },
     {
       "titolo": "Serie A2, calendario, risultati della 17° giornata e la classifica",
@@ -138,7 +138,7 @@
       "titolo": "Basket, Milano continua a vincere in Eurolega. Wright domina Parigi, ma che paura per Bolmaro",
       "riassunto": "L’Olimpia Milano si regala per Natale la sua ottava vittoria consecutiva in Eurolega. Continua la clamorosa striscia positiva della squadra di Luca Banchi, che supera al Forum il Paris Basketball per 103-94. Una...",
       "url": "https://www.oasport.it/2026/12/basket-milano-continua-a-vincere-in-eurolega-wright-domina-parigi-ma-che-paura-per-bolmaro/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Basket",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "23/12/2026",

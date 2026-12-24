@@ -25,10 +25,22 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "00:35",
+    "sport": "Atletica",
+    "competizione": "Atletica",
+    "evento": "Buffa&Tortu Ricordano Livio Berruti",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Atletica."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "01:00",
     "sport": "Basket",
     "competizione": "Basket League GBL (Grecia)",
-    "evento": "Fenerbachtse - Türk Telekom",
+    "evento": "Fenerbahçe - Türk Telekom",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
     "link": "https://www.magentatv.gr/",
@@ -88,7 +100,7 @@
     "ora": "03:00",
     "sport": "Basket",
     "competizione": "Liga Endesa",
-    "evento": "Valencia - Tenerifi",
+    "evento": "Valencia - Tenerife",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
     "link": "https://www.magentatv.gr/",
@@ -148,7 +160,7 @@
     "ora": "05:00",
     "sport": "Basket",
     "competizione": "Basket Champions League",
-    "evento": "Adverp tzaiads - AEK",
+    "evento": "Antwerp Giants - AEK",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
     "link": "https://www.magentatv.gr/",
@@ -160,24 +172,12 @@
     "ora": "07:05",
     "sport": "Basket",
     "competizione": "Liga Endesa",
-    "evento": "bilbao - Barcellona",
+    "evento": "Athletic Bilbao - Barcellona",
     "paese": "Grecia",
     "canale": "Magenta Sport 4",
     "link": "https://www.magentatv.gr/",
     "tipo": "pay",
     "descrizione": "Liga Endesa (ACB): considerata uno dei campionati nazionali di basket più competitivi d'Europa."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "07:34",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Superliga Graz - Panthers",
-    "paese": "Austria",
-    "canale": "ORF SPORT +",
-    "link": "https://on.orf.at/live",
-    "tipo": "free",
-    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-24",
@@ -310,18 +310,6 @@
     "link": "https://www.aspor.com.tr/webtv/canli-yayin",
     "tipo": "free",
     "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:00",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "ŽIVINICE - PRIMORJE",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-24",
@@ -625,6 +613,18 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "22:35",
+    "sport": "Nuoto",
+    "competizione": "Vide",
+    "evento": "Radio 2 Eregalerij",
+    "paese": "Belgio",
+    "canale": "VRT 1",
+    "link": "https://www.vrt.be/vrtmax/kanalen/vrt-1/",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Nuoto (Vide)."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "22:59",
     "sport": "Calcio",
     "competizione": "Coppa Libertadores",
@@ -721,15 +721,15 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "09:00",
+    "ora": "09:51",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sky Calcio Club - La Visione Di Orsato",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
+    "competizione": "LaLiga",
+    "evento": "Celta - Atlético Madrid",
+    "paese": "Spagna",
+    "canale": "M+ LaLiga",
+    "link": "https://www.movistarplus.es/",
     "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
+    "descrizione": "LaLiga EA Sports: massima divisione spagnola a 20 squadre, storica casa di Real Madrid e Barcellona."
   },
   {
     "data": "2026-12-25",
@@ -790,54 +790,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio • Finale in diretta."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "16:30",
-    "sport": "Basket",
-    "competizione": "ABA League",
-    "evento": "DUBAI - BOSNA",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (ABA League)."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "16:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Più di una promessa - Il viaggio Di Luigi Suigo",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "16:30",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "Più di una promessa - Il viaggio Di Luigi Suigo",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (NBA)."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "17:00",
-    "sport": "Basket",
-    "competizione": "NBA",
-    "evento": "NBA Tip - Off",
-    "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (NBA)."
   },
   {
     "data": "2026-12-25",
@@ -1153,6 +1105,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "01:37",
+    "sport": "Motorsport",
+    "competizione": "WEC • 24 Ore di Le Mans",
+    "evento": "WEC - Tappa (24 Ore di Le Mans)",
+    "paese": "Italia",
+    "canale": "ACI Sport TV",
+    "link": "https://www.acisport.it/",
+    "tipo": "pay",
+    "descrizione": "Evento motoristico internazionale (WEC • 24 Ore di Le Mans)."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "01:59",
     "sport": "NBA",
     "competizione": "NBA",
@@ -1378,18 +1342,6 @@
     "link": "https://www.max.com/",
     "tipo": "pay",
     "descrizione": "Discesa Libera di Coppa del Mondo FIS: prova regina della velocità su neve, oltre 130 km/h su manche unica."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "11:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sky Calcio Club - La Visione Di Orsato",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1837,30 +1789,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "13:45",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Trefelin BGC - Briton Ferry Llansawel",
-    "paese": "Inghilterra",
-    "canale": "BBC iPlayer",
-    "link": "https://www.bbc.co.uk/iplayer",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:45",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Trefelin BGC - Briton Ferry Llansawel",
-    "paese": "Inghilterra",
-    "canale": "S4C",
-    "link": "https://www.s4c.cymru/clic/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "14:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
@@ -1882,6 +1810,18 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Ciclocross X2O Badkamers Trofee (tappa di Azencross a Loenhout, Belgio): circuito tecnico di fango, sabbia e ostacoli a tempo."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "15:00",
+    "sport": "Atletica",
+    "competizione": "Atletica",
+    "evento": "Buffa&Tortu Ricordano Livio Berruti",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Atletica."
   },
   {
     "data": "2026-12-26",
@@ -2594,18 +2534,6 @@
   {
     "data": "2026-12-26",
     "ora": "18:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "CR Bélouizdad - Olympique Akbou",
-    "paese": "Algeria",
-    "canale": "ENTV",
-    "link": "https://www.entv.dz/",
-    "tipo": "free",
-    "descrizione": "Ligue 1 McDonald's: massima divisione francese a 18 squadre."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Northwestern Wildcats - Virginia Cavaliers",
@@ -2650,6 +2578,18 @@
     "link": "https://abc.com/",
     "tipo": "free",
     "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:20",
+    "sport": "Ginnastica",
+    "competizione": "Ginnastica",
+    "evento": "Zappsport: Aflevering 26",
+    "paese": "Olanda",
+    "canale": "NPO 2",
+    "link": "https://npo.nl/start/live/npo-2",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Ginnastica."
   },
   {
     "data": "2026-12-26",
@@ -2779,18 +2719,6 @@
     "evento": "Hull City - Liverpool",
     "paese": "Italia",
     "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Liverpool",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
@@ -2993,6 +2921,18 @@
     "sport": "Calcio",
     "competizione": "Scottish Premiership",
     "evento": "Kilmarnock - Rangers",
+    "paese": "Italia",
+    "canale": "Como TV",
+    "link": "https://tv.comofootball.com/",
+    "tipo": "pay",
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale. Record: Kilmarnock (5-3-11) vs Rangers (14-3-1) • Impianto: The BBSP Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Kilmarnock - Rangers",
     "paese": "Polonia",
     "canale": "Polsat Sport Premium 1",
     "link": "https://www.polsatsport.pl/",
@@ -3034,18 +2974,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale. Record: Kilmarnock (5-3-11) vs Rangers (14-3-1) • Impianto: The BBSP Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Kilmarnock - Rangers F.C",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/cbssn/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-26",
@@ -3649,6 +3577,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "02:15",
+    "sport": "Atletica",
+    "competizione": "Atletica",
+    "evento": "Buffa&Tortu Ricordano Livio Berruti",
+    "paese": "Italia",
+    "canale": "Sky Sport Mix",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Atletica."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "02:30",
     "sport": "Hockey su ghiaccio",
     "competizione": "Mondiali Hockey U20",
@@ -3685,22 +3625,10 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "12:30",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL: BBL Post Match",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
-  },
-  {
-    "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
+    "evento": "Hearts - Hibernian",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -3712,7 +3640,7 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
+    "evento": "Hearts - Hibernian",
     "paese": "Germania",
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
@@ -3724,7 +3652,7 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
+    "evento": "Hearts - Hibernian",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
@@ -3735,32 +3663,32 @@
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership",
+    "competizione": "Coppa di Turchia",
     "evento": "Hearts - Hibernian",
     "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
+    "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Hearts - Hibernian",
-    "paese": "Italia",
-    "canale": "Como TV",
-    "link": "https://tv.comofootball.com/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
+    "evento": "Hearts - Hibernian",
+    "paese": "Italia",
+    "canale": "Como TV",
+    "link": "https://tv.comofootball.com/",
+    "tipo": "pay",
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Coppa di Turchia",
+    "evento": "Hearts - Hibernian",
     "paese": "Portogallo",
     "canale": "Sport TV 3",
     "link": "https://www.sporttv.pt/",
@@ -3772,7 +3700,7 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
+    "evento": "Hearts - Hibernian",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
@@ -3784,24 +3712,12 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
-    "evento": "Heart of Midlothian - Hibernian",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/cbssn/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "USA",
     "canale": "CBS Sports Network",
     "link": "https://www.cbssports.com/cbssn/",
     "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
   },
   {
     "data": "2026-12-27",
@@ -4263,13 +4179,13 @@
     "data": "2026-12-27",
     "ora": "18:30",
     "sport": "Basket",
-    "competizione": "Ligue 1",
+    "competizione": "Basket",
     "evento": "Le Mans - Cholet",
     "paese": "Serbia",
     "canale": "Arena Sport 4 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (Ligue 1)."
+    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-27",
@@ -4774,18 +4690,6 @@
     "link": "https://www.peacocktv.com/sports",
     "tipo": "pay",
     "descrizione": "Discesa Libera di Coppa del Mondo FIS: prova regina della velocità su neve, oltre 130 km/h su manche unica."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "12:30",
-    "sport": "Cricket",
-    "competizione": "Big Bash League",
-    "evento": "BBL: BBL Post Match",
-    "paese": "Australia",
-    "canale": "7mate",
-    "link": "https://7plus.com.au/live-tv",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Cricket (Big Bash League)."
   },
   {
     "data": "2026-12-28",
@@ -6242,18 +6146,6 @@
   {
     "data": "2026-12-30",
     "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Ligue 1",
-    "evento": "CR Bélouizdad - CS Constantine",
-    "paese": "Algeria",
-    "canale": "ENTV",
-    "link": "https://www.entv.dz/",
-    "tipo": "free",
-    "descrizione": "Ligue 1 McDonald's: massima divisione francese a 18 squadre."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -6262,18 +6154,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "PDC World Darts Championship: il mondiale di freccette dall'iconica Alexandra Palace di Londra (eliminazione diretta)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:00",
-    "sport": "Nuoto",
-    "competizione": "Music",
-    "evento": "Tralala: Swimming Lessons",
-    "paese": "Nuova Zelanda",
-    "canale": "Sky Open",
-    "link": "https://www.skyopen.co.nz/",
-    "tipo": "free",
-    "descrizione": "Evento ufficiale di Nuoto (Music)."
   },
   {
     "data": "2026-12-30",
@@ -6682,6 +6562,18 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Rangers - Dundee FC",
+    "paese": "Germania",
+    "canale": "Sportdigital",
+    "link": "https://www.sportdigital.de/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-30",

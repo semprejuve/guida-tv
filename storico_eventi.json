@@ -34310,22 +34310,32 @@
     "comp": "NCAA Football"
   },
   {
-    "data": "2026-12-27",
-    "ora": "16:30",
+    "data": "2026-12-26",
+    "ora": "18:45",
     "sport": "Calcio",
     "pair": [
-      "estrela",
-      "santaclara"
+      "kilmarnock",
+      "rangers"
     ],
-    "comp": "Liga Portugal"
+    "comp": "Scottish Premiership"
   },
   {
-    "data": "2026-12-25",
-    "ora": "02:15",
+    "data": "2026-12-27",
+    "ora": "19:00",
     "sport": "Football Americano",
     "pair": [
-      "houstonrockets",
-      "philadelphia76ers"
+      "newengland",
+      "newyorkknicks"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "panthers",
+      "steelers"
     ],
     "comp": "NFL"
   },
@@ -34338,6 +34348,66 @@
       "newyorkknicks"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "pair": [
+      "estrela",
+      "santaclara"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "19:30",
+    "sport": "Basket",
+    "pair": [
+      "bosnabhtelecomsarajevo",
+      "romabasket"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "01:00",
+    "sport": "Basket",
+    "pair": [
+      "fenerbahce",
+      "turktelekom"
+    ],
+    "comp": "Basket League GBL (Grecia)"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "03:00",
+    "sport": "Basket",
+    "pair": [
+      "tenerife",
+      "valencia"
+    ],
+    "comp": "Liga Endesa"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "05:00",
+    "sport": "Basket",
+    "pair": [
+      "aek",
+      "antwerpgiants"
+    ],
+    "comp": "Basket Champions League"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "07:05",
+    "sport": "Basket",
+    "pair": [
+      "athleticbilbao",
+      "barcelona"
+    ],
+    "comp": "Liga Endesa"
   },
   {
     "data": "2026-12-24",
@@ -34368,6 +34438,16 @@
       "prorecco"
     ],
     "comp": "Coppa Italia • Finale"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "09:51",
+    "sport": "Calcio",
+    "pair": [
+      "atleticomadrid",
+      "celta"
+    ],
+    "comp": "LaLiga"
   },
   {
     "data": "2026-12-25",
@@ -34418,6 +34498,16 @@
       "philadelphia76ers"
     ],
     "comp": "NBA"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "01:37",
+    "sport": "Motorsport",
+    "pair": [
+      "tappa",
+      "wec"
+    ],
+    "comp": "WEC • 24 Ore di Le Mans"
   },
   {
     "data": "2026-12-26",
@@ -34541,13 +34631,13 @@
   },
   {
     "data": "2026-12-30",
-    "ora": "20:00",
+    "ora": "20:45",
     "sport": "Calcio",
     "pair": [
-      "belouizdad",
-      "csconstantine"
+      "dundee",
+      "rangers"
     ],
-    "comp": "Ligue 1"
+    "comp": "Calcio"
   },
   {
     "data": "2026-12-31",
