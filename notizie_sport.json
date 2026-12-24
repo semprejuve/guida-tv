@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 19:16",
+  "aggiornato": "24/12/2026 19:33",
   "totale": 75,
   "notizie": [
     {
@@ -105,7 +105,7 @@
       "titolo": "Scherma, il Presidente Mazzone commenta il 2026 dell’Italia: “Un anno da nove in pagella”",
       "riassunto": "Giudizio finale: nove in pagella. E’ questo il bilancio di Luigi Mazzone, Presidente della Federscherma intervenuto nelle scorse ore ai microfoni dell’ Agenzia di Stampa ItalPress per fare un sunto di quanto successo...",
       "url": "https://www.oasport.it/2026/12/scherma-il-presidente-mazzone-commenta-il-2026-dellitalia-un-anno-da-nove-in-pagella/",
-      "fonte": "OA Sport • Scherma",
+      "fonte": "OA Sport",
       "categoria": "🤺 Scherma",
       "italia": true,
       "data_str": "24/12/2026",
@@ -397,17 +397,6 @@
       "data_str": "24/12/2026",
       "ora_str": "15:40",
       "ts": 1798123225
-    },
-    {
-      "titolo": "Volandri rivela: “L’ultima telefonata a Bolelli mi è pesata. Ma la sua risposta…”",
-      "riassunto": "Dietro ogni vittoria, si sa, ci sono delle grandi decisioni. Lo sa bene Filippo Volandri, capitano della Nazionale azzurra che solo poche settimane fa ha regalato all’Italia il quarto trionfo consecutivo in Coppa...",
-      "url": "https://www.oasport.it/2026/12/volandri-rivela-lultima-telefonata-a-bolelli-mi-e-pesata-ma-la-sua-risposta/",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Italia Team & Altri",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "15:24",
-      "ts": 1798122270
     },
     {
       "titolo": "JP Macura incorona Cappelletti: “È un leader, mette sempre il gruppo al primo posto”",
@@ -826,6 +815,17 @@
       "data_str": "24/12/2026",
       "ora_str": "00:05",
       "ts": 1798067113
+    },
+    {
+      "titolo": "Santo Stefano di grande volley: al PalabancaSport arriva Itas Trentino. Prima della gara il Teddy Bear Toss. - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUx0azdOc20xOXZpZ1BnN2xlSTNvMHBzVGZ4Tktid2p0WlB2QnJOQmN5WmU2aU0xOHdncUpGeUhfTTZoM2c0UnhDdE9TSzZpaExqa05icWpiZ3NWQlFRUTFiX2FHbFhyenB5WWhuelUtUG92RVNEZE9STGE0VTY5Tkx5RHlXZVMzVHVlSzV3Mm04WlBFUmRIMndqLXhSTHk0elRR?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:03",
+      "ts": 1798066980
     }
   ]
 }
