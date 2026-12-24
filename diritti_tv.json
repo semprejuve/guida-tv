@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 15:21",
+  "aggiornato": "24/12/2026 18:48",
   "totale": 58,
   "notizie": [
     {
@@ -14,6 +14,22 @@
       "ora_str": "15:01",
       "ts": 1798120864,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV: OM, Rennes, Lens e Paris FC vogliono sospendere l'accordo con beIN Sports - Sport",
+      "titolo_orig": "Droits TV: L'OM, Rennes, Lens et le Paris FC veulent suspendre l'accord avec beIN Sports - Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbXhWTjlEZ2E5QzU0NVcwNzRZM0Z1cTVuQXNBMUp6TV9fQjFmcWZZVWhyNUFyb2tIN1FRTkUxUFhmb0EzOTVjT3RJQm82bVRaeHhxZ2NZUTNxUU9RZXRmci14dVBhTkhydUszZlNmQlhhalJ3djJ1SDhzbVBmNnpVVDRFNFBiRXJENGR4UjBOUzI0QzhjY0NOUjVkektRSk5WNkN5bmFEV0pBdHAxQTBrZGdmcldGMF9jM1REZzFUcHhqVEE5aHVmRHY2M25yckVoUDEzMWZZbThqbU9iel8tX280Q19TNTRBbUdNR0FIRzAyZW8?oc=5",
+      "fonte": "Orange",
+      "categoria": "MEDIA",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "13:49",
+      "ts": 1798116595,
+      "canali": [
+        "beIN Sports"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -41,8 +57,8 @@
       "categoria": "COPPE",
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "12:16",
-      "ts": 1798110995,
+      "ora_str": "13:16",
+      "ts": 1798114610,
       "canali": [
         "Disney+",
         "beIN Sports"
@@ -880,23 +896,6 @@
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV Ligue 1: beIN Sports vince contro Disney+ e regala una boccata d'aria fresca ai club francesi",
-      "titolo_orig": "Droits TV de la Ligue 1: beIN Sports rafle la mise face à Disney+ et offre un bol d’air aux clubs français",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnhYLWwxWEwtbk1vcFBXMVVUT1g5YmRuUmpoU1Y5WEFYb1VMMjlnWEc5a2xJaHFmemE4R1l3WHVDZVRmb1c0aXV2RGJUMUczTlFoVFFOaS1KZVlKQ1d5QTJvSUo5a2tpelBnSkxGeUo0akNpLTBQVGRZVnlLc3E1MkxyeTJIY2hoX3ZKLTk2UEhCMGtLYnlxcDVyTHREWHZYQ0ZuMzNuTXFyaEp6VTNBVG1TX0xDLU9LMEJya2lwSGJwT1JVZ0VpWnNybW4tTDZrRnYwb2E4Ny1tY21xRkF1aUcwQjFnaG42Ymc?oc=5",
-      "fonte": "Challenges",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
       "lingua": "Tradotta IT"
     },
     {
