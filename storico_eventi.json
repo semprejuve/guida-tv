@@ -6908,5 +6908,95 @@
       "edmonton"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:45",
+    "sport": "College Football",
+    "pair": [
+      "olemiss",
+      "usc"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:00",
+    "sport": "NBA",
+    "pair": [
+      "atlantahawks",
+      "milwaukeebucks"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:00",
+    "sport": "NBA",
+    "pair": [
+      "clevelandcavaliers",
+      "losangelesclippers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:00",
+    "sport": "NBA",
+    "pair": [
+      "indianapacers",
+      "orlandomagic"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "22:00",
+    "sport": "NBA",
+    "pair": [
+      "denvernuggets",
+      "minnesotatimberwolves"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "00:00",
+    "sport": "NBA",
+    "pair": [
+      "brooklynnets",
+      "sacramentokings"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "buffalosabres",
+      "floridapanthers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "blues",
+      "goldenknights"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "colorado",
+      "utahjazz"
+    ],
+    "comp": "NHL"
   }
 ]

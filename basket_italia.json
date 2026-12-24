@@ -1,7 +1,18 @@
 {
-  "aggiornato": "24/12/2026 21:12",
+  "aggiornato": "25/12/2026 00:17",
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "Verona, Tazé Moore in viaggio verso l'Italia: «Grato di avere un'altra opportunità»",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXdUUEtnOUplREhHU0JGYTdadmZidXloT3V5OG5Xc0NCQXRaM01MbHJHUm84MGxKTUI0TUdfUUN3b0JvcllwVjMyYl9KcDJVVlRqUm1IZmliVGQzSEtmbE9fcXFZeFRzSGs2SXBsR3JMN3FGSGdxYXVtZ3NnaUpEeHp4M0hjUVFuT0d3NGYyT0F6a2dXVlc3ZGYwR0g4X1hVdWtTLXJPMS1XM1V2MUpobmxwQTQtQQ?oc=5",
+      "fonte": "Pianeta Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "21:55",
+      "ts": 1798145700
+    },
     {
       "titolo": "Luca Bechi è il nuovo capo allenatore di A2A Leonessa Brescia",
       "riassunto": "A2A Leonessa Brescia dà il proprio benvenuto a Luca Bechi, chiamato a ricoprire il ruolo di capo allenatore della squadra. Bechi, coach di grande esperienza che nel corso della propria carriera ha ottenuto importanti...",
@@ -14,6 +25,17 @@
       "ts": 1798142685
     },
     {
+      "titolo": "Reggio Emilia sonda Jeremy Senglin: l’esterno in uscita da Treviso",
+      "riassunto": "Reggio Emilia avrebbe effettuato un sondaggio per Jeremy Senglin. Lo riferisce la Gazzetta di Reggio, segnalando l’interesse del club per un giocatore che conosce già bene l’ambiente, avendo vestito la maglia...",
+      "url": "https://backdoorpodcast.com/reggio-emilia-sonda-jeremy-senglin-treviso/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:54",
+      "ts": 1798142075
+    },
+    {
       "titolo": "Trabzonspor, ufficiale la separazione da Royce Hamm Jr",
       "riassunto": "Il Trabzonspor ha annunciato la separazione da Royce Hamm Jr. Il big man in Turchia ha fatto registrare medie di 6,2 punti e 3,8 rimbalzi, mentre in BCL ha prodotto 4,3 punti, 4,5 rimbalzi e 1,3 stoppate. Teşekkürler...",
       "url": "https://sportando.basketball/trabzonspor-ufficiale-la-separazione-da-royce-hamm-jr/",
@@ -23,6 +45,17 @@
       "data_str": "24/12/2026",
       "ora_str": "20:53",
       "ts": 1798142038
+    },
+    {
+      "titolo": "Tortona, caccia al play: sfuma Ivanovic e spunta Brandon Taylor",
+      "riassunto": "Tortona continua a sondare il mercato alla ricerca di un playmaker capace di cambiare gli equilibri della squadra. Come riportato da Stefano Summa su La Stampa, il lavoro dei dirigenti bianconeri non ha però prodotto...",
+      "url": "https://backdoorpodcast.com/tortona-caccia-play-ivanovic-brandon-taylor/",
+      "fonte": "Backdoor Podcast",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:35",
+      "ts": 1798140912
     },
     {
       "titolo": "Nancy, accordo con Lester Medford",
@@ -300,28 +333,6 @@
       "ts": 1798123225
     },
     {
-      "titolo": "JP Macura incorona Cappelletti: “È un leader, mette sempre il gruppo al primo posto”",
-      "riassunto": "Tornare in campo dopo un mese di assenza per la distorsione alla caviglia rimediata al 7′ a Roma su un’azione a rimbalzo non è stato semplice, ma JP Macura ha stretto i denti per rispondere presente nel derby contro...",
-      "url": "https://backdoorpodcast.com/jp-macura-treviso-alessandro-cappelletti/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "15:08",
-      "ts": 1798121329
-    },
-    {
-      "titolo": "Virtus e licenza EuroLeague 2030: la posizione di Bueno e il ruolo di Zanetti",
-      "riassunto": "Per la Virtus Bologna, la rincorsa a una franchigia stabile in EuroLeague passa inevitabilmente dalla definizione del proprio futuro societario. Secondo quanto riportato da Giuseppe Nigro sul La Gazzetta dello Sport,...",
-      "url": "https://backdoorpodcast.com/virtus-bologna-euroleague-2030-bueno-zanetti/",
-      "fonte": "Backdoor Podcast",
-      "categoria": "🏀 Basket Italiano",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "14:34",
-      "ts": 1798119267
-    },
-    {
       "titolo": "Scafati, ufficiale Mustapha Amzil: «Entusiasta di iniziare questo nuovo capitolo»",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUtFMEl0NmFnVUxHdFNJT0s2Qlp2YThlMm1neU5NV2tJbEJ2SkpNdldxanBUX3dldFZpdEQzWVNMbzdrQzJpUmpZcFdBNkMzR0l3eWVhMTlsOGVfZktjdFdnbkZEN05nS1lIQzJDUmhuaUNibEl6UlMwdTNnUVZpQTNMNkhKdk1leW10QldWWkc4a3EyTDdFUnhnWFJNU3FOU25WYU9pT25pNmZMMEJ2aWxkemlKUQ?oc=5",
@@ -375,17 +386,6 @@
       "data_str": "24/12/2026",
       "ora_str": "10:32",
       "ts": 1798104720
-    },
-    {
-      "titolo": "Mercato Cantù, niente innesti dopo gli infortuni di Moraschini e Moretti: più spazio a Ventura",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjhLN1hZaWtvZXU0MlBTMGtodmZLR0V0VEdwUUhGZ19qUG1QMDRiLWNZUzBsU3F1WHB3dGJ0dnFUbkRPQjNqRmhoLVFJTWFkM3BFUGU3cno3S0Z4UU5BQTRSM000TE9yeFhLY0Y0R2RuYzN2bkJzSXo2alR6Qm9wUXhLcDhjRVZPWXpJNVh1czNuczhkNzhxVkEtQ0JCckQzUWNwRUVVRTBmMEs4NExjZk9DUlhtckluamtCR0w4dGxTcGp5TlZBaGVR?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:20",
-      "ts": 1798104000
     }
   ]
 }
