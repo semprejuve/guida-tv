@@ -6408,5 +6408,275 @@
       "oilers"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "12:15",
+    "sport": "Calcio",
+    "pair": [
+      "adodenhaag",
+      "nec"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "22:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "newyorkknicks",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "ottawa",
+      "pittsburgh"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "hurricanes",
+      "redwings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "montreal",
+      "tampabay"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "washingtonwizards"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "bulls",
+      "detroitpistons"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "calgaryflames",
+      "dallasstars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-19",
+    "ora": "18:00",
+    "sport": "College Football",
+    "pair": [
+      "iowa",
+      "tennessee"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "02:00",
+    "sport": "College Football",
+    "pair": [
+      "montanastatebobcats",
+      "stephenfaustinlumberjacks"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "smumustangs",
+      "uclabruins"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:15",
+    "sport": "Calcio",
+    "pair": [
+      "ohleuven",
+      "westerlo"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "20:45",
+    "sport": "Calcio",
+    "pair": [
+      "lalouviere",
+      "waaslandbeveren"
+    ],
+    "comp": "Campionato Belga"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "13:30",
+    "sport": "Tennis",
+    "pair": [
+      "kucmova",
+      "lim"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "16:35",
+    "sport": "Tennis",
+    "pair": [
+      "ekaterinaalexandrova",
+      "miaristic"
+    ],
+    "comp": "Open BLS de Limoges"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "goldenknights",
+      "wild"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "edmontonoilers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotawild",
+      "winnipegjets"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "17:30",
+    "sport": "Basket",
+    "pair": [
+      "siauliaibasket",
+      "turktelekom"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "adelaidestrikers",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "08:05",
+    "sport": "Cricket",
+    "pair": [
+      "brisbaneheat",
+      "sydneysixers"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "11:15",
+    "sport": "Cricket",
+    "pair": [
+      "melbournestars",
+      "perthscorchers"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "melbournerenegades",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "adelaidestrikers",
+      "brisbaneheat"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-29",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "hobarthurricanes",
+      "melbournestars"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "perthscorchers",
+      "sydneythunder"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "adelaidestrikers",
+      "melbournestars"
+    ],
+    "comp": "Big Bash League"
   }
 ]

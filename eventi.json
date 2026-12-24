@@ -301,6 +301,18 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "10:59",
+    "sport": "Rugby",
+    "competizione": "Top 14",
+    "evento": "ASM Clermont - Montpellier",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Rugby (Top 14)."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "12:25",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
@@ -370,90 +382,6 @@
     "link": "https://www.premiersports.com/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby (United Rugby Championship)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Bosnia",
-    "canale": "Arena Sport 3 BA",
-    "link": "https://www.tvarenasport.ba/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Croazia",
-    "canale": "SportKlub 1 HR",
-    "link": "https://sportklub.n1info.hr/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Germania",
-    "canale": "Sportdigital1+",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
-    "evento": "Beşiktaş - Eskişehirspor",
-    "paese": "Turchia",
-    "canale": "A Spor",
-    "link": "https://www.aspor.com.tr/webtv/canli-yayin",
-    "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca."
   },
   {
     "data": "2026-12-24",
@@ -573,6 +501,18 @@
     "canale": "DAZN App Gratis (ES)",
     "link": "https://www.dazn.com/es-ES/home",
     "tipo": "free",
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 16",
+    "evento": "Philadelphia Eagles - Houston Texans",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 1 FR",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay",
     "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
   },
   {
@@ -709,13 +649,13 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "17:30",
+    "ora": "15:48",
     "sport": "Rugby",
     "competizione": "Top 14",
     "evento": "Bordeaux Bègles - Pau",
-    "paese": "Inghilterra",
-    "canale": "Premier Sports 2",
-    "link": "https://www.premiersports.com/",
+    "paese": "Francia",
+    "canale": "Canal+ Sport",
+    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby (Top 14)."
   },
@@ -1078,6 +1018,18 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: Boston Celtics (22-8) vs Miami Heat (20-10) • Impianto: TD Garden."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "22:00",
+    "sport": "Rugby",
+    "competizione": "Champions Cup",
+    "evento": "Chaban - Delmas",
+    "paese": "Francia",
+    "canale": "beIN SPORTS 3 FR",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay",
+    "descrizione": "Evento ufficiale di Rugby (Champions Cup)."
   },
   {
     "data": "2026-12-25",
@@ -1453,6 +1405,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "03:00",
+    "sport": "Boxe",
+    "competizione": "BKFC • Pesi Massimi",
+    "evento": "Perdomo - Adams",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Main event in diretta valida per BKFC • Pesi Massimi."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "04:00",
     "sport": "Curling",
     "competizione": "Curling",
@@ -1682,6 +1646,30 @@
   {
     "data": "2026-12-26",
     "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Leeds United",
+    "paese": "Francia",
+    "canale": "Canal+ Foot",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Aston Villa - Leeds United",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
     "sport": "Ciclismo",
     "competizione": "Coppa del Mondo di Ciclocross • Gavere",
     "evento": "Ciclocross - Gavere",
@@ -1809,18 +1797,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Aston Villa - Leeds United",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
   },
   {
@@ -1969,6 +1945,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "15:59",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Gol • Premier League",
+    "paese": "Francia",
+    "canale": "Canal+",
+    "link": "https://www.canalplus.com/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -2056,18 +2044,6 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Ipswich Town - Brentford",
-    "paese": "Cina",
-    "canale": "CCTV-5",
-    "link": "https://tv.cctv.com/live/cctv5/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
     "evento": "Tottenham - Bournemouth",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
@@ -2128,12 +2104,12 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Fulham - Brighton",
+    "evento": "Tottenham - Bournemouth",
     "paese": "Francia",
-    "canale": "Canal+ Live 2",
+    "canale": "Canal+ Live 1",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Fulham (2-7-7) vs Brighton & Hove Albion (9-3-4) • Impianto: Craven Cottage."
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Tottenham Hotspur (5-5-6) vs AFC Bournemouth (6-5-5) • Impianto: Tottenham Hotspur Stadium."
   },
   {
     "data": "2026-12-26",
@@ -2717,6 +2693,30 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Liverpool",
+    "paese": "Francia",
+    "canale": "Canal+ Foot",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Liverpool",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Liverpool",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -2829,18 +2829,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Liverpool",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
   },
   {
@@ -3269,6 +3257,30 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Newcastle - Manchester City",
+    "paese": "Francia",
+    "canale": "Canal+ Foot",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
+    "paese": "Francia",
+    "canale": "Canal+ Live 1",
+    "link": "https://www.canalplus.com/sport/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -3345,18 +3357,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Manchester City",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
   },
   {
@@ -4009,7 +4009,7 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "09:00",
+    "ora": "09:15",
     "sport": "Cricket",
     "competizione": "Big Bash League",
     "evento": "Sydney Thunder - Melbourne Renegades",
@@ -4217,18 +4217,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Coventry City - Chelsea",
-    "paese": "Cina",
-    "canale": "CCTV-5",
-    "link": "https://tv.cctv.com/live/cctv5/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Coventry City - Chelsea",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -4305,18 +4293,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -4605,18 +4581,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -4989,18 +4953,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -5530,18 +5482,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "SDS FC - Prime FC",
-    "paese": "India",
-    "canale": "YouTube IN",
-    "link": "https://www.youtube.com/",
-    "tipo": "free",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-28",
@@ -6089,30 +6029,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Leeds United",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Tottenham - Brighton",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Leeds United",
     "paese": "Polonia",
     "canale": "Canal+ Extra 2 PL",
     "link": "https://www.canalplus.com/pl/",
@@ -6233,18 +6149,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Everton - Manchester City",
-    "paese": "Cina",
-    "canale": "CCTV-5",
-    "link": "https://tv.cctv.com/live/cctv5/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Manchester City",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -6321,18 +6225,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Manchester City",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -6905,18 +6797,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Fulham - Arsenal",
-    "paese": "Cina",
-    "canale": "CCTV-5",
-    "link": "https://tv.cctv.com/live/cctv5/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Fulham - Arsenal",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
@@ -7480,30 +7360,6 @@
     "ora": "21:15",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Aston Villa - Liverpool",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Ipswich Town - Chelsea",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
     "evento": "Ipswich Town - Chelsea",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
@@ -7906,6 +7762,78 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Columbus Blue Jackets - Washington Capitals",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NHL: massima lega mondiale di hockey su ghiaccio (82 gare di Regular Season verso la Stanley Cup). Record: Columbus Blue Jackets (18-17-1) vs Washington Capitals (19-15-0) • Impianto: Nationwide Arena."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Tampa Bay Lightning - Montreal Canadiens",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NHL: massima lega mondiale di hockey su ghiaccio (82 gare di Regular Season verso la Stanley Cup). Record: Tampa Bay Lightning (20-12-5) vs Montreal Canadiens (18-12-8) • Impianto: Benchmark International Arena."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Detroit Red Wings - Carolina Hurricanes",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NHL: massima lega mondiale di hockey su ghiaccio (82 gare di Regular Season verso la Stanley Cup). Record: Detroit Red Wings (14-18-5) vs Carolina Hurricanes (27-6-3) • Impianto: Little Caesars Arena."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "competizione": "NHL",
+    "evento": "Ottawa Senators - Pittsburgh Penguins",
+    "paese": "Italia",
+    "canale": "Disney+ IT",
+    "link": "https://www.disneyplus.com/",
+    "tipo": "pay",
+    "descrizione": "NHL: massima lega mondiale di hockey su ghiaccio (82 gare di Regular Season verso la Stanley Cup). Record: Ottawa Senators (23-10-5) vs Pittsburgh Penguins (15-19-3) • Impianto: Canadian Tire Centre."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "College Football",
+    "competizione": "NCAA Football • Bowl / Playoff",
+    "evento": "UCLA Bruins - SMU Mustangs",
+    "paese": "USA",
+    "canale": "CBS",
+    "link": "https://www.cbssports.com/",
+    "tipo": "free",
+    "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: UCLA Bruins (10-3) vs SMU Mustangs (7-5) • Impianto: Sun Bowl."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Drexel - William & Mary",
+    "paese": "USA",
+    "canale": "CBS Sports Network",
+    "link": "https://www.cbssports.com/cbssn/",
+    "tipo": "pay",
+    "descrizione": "NCAA Division I Men's Basketball: basket universitario USA che porta alla celebre March Madness."
   },
   {
     "data": "2027-01-03",

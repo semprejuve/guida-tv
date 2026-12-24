@@ -1,7 +1,29 @@
 {
-  "aggiornato": "24/12/2026 19:51",
+  "aggiornato": "24/12/2026 20:21",
   "totale": 45,
   "notizie": [
+    {
+      "titolo": "Agostinelli: \"Napoli, Esposito sarebbe ok. De Bruyne via? Ne guadagna lo spogliatoio\"",
+      "riassunto": "Il Napoli si prepara ad una mini rivoluzione sul mercato di gennaio.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/agostinelli-napoli-esposito-ok-de-bruyne-via-guadagna-spogliatoio-2306862",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:15",
+      "ts": 1798139710
+    },
+    {
+      "titolo": "Bonucci in pole per la panchina del Lecce, quando disse: “Mi piacerebbe allenare la Nazionale”",
+      "riassunto": "Bonucci è il primo nome per la panchina del Lecce, si tratterebbe della prima esperienza come allenatore. In un’intervista del maggio 2025, Leonardo Bonucci strizzò l’occhio alla possibilità di diventare allenatore,...",
+      "url": "https://www.alfredopedulla.com/bonucci-in-pole-per-la-panchina-del-lecce-quando-disse-mi-piacerebbe-allenare-la-nazionale/",
+      "fonte": "Alfredo Pedullà",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:00",
+      "ts": 1798138834
+    },
     {
       "titolo": "Eranio: \"Milan, mi piacerebbe Ghilardi per presente e futuro. Con Gasp è cresciuto\"",
       "riassunto": "Il Milan aspetta i giorni del mercato per piazzare i colpi giusti per continuare ad essere competitivo.",
@@ -45,39 +67,6 @@
       "data_str": "24/12/2026",
       "ora_str": "18:31",
       "ts": 1798133461
-    },
-    {
-      "titolo": "Otto clean sheet e ora il riscatto. Il fattore Vica­rio ha risolto il problema portiere alla Juve",
-      "riassunto": "C'è stata anche la firma di Guglielmo Vica­rio sul netto successo della Juventus sulla Roma.",
-      "url": "https://www.tuttomercatoweb.com/serie-a/clean-sheet-riscatto-fattore-vica-rio-risolto-problema-portiere-juve-2306995",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "✅ Ufficiale",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "18:23",
-      "ts": 1798133031
-    },
-    {
-      "titolo": "Ipswich Town, non sarà Barry il nuovo allenatore. Pesa l'impegno con l'Inghilterra",
-      "riassunto": "L’Ipswich Town è ancora senza un allenatore dopo l’esonero di Gary O’Neil del 20 dicembre scorso.",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/ipswich-town-barry-allenatore-pesa-impegno-inghilterra-2306968",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "18:12",
-      "ts": 1798132370
-    },
-    {
-      "titolo": "La Roma apprezza Dorgu, ma ancora nessun contatto. La posizione dello United",
-      "riassunto": "In queste ore si sta parlando dell'idea Patrick Dorgu per il mercato di gennaio della Roma.",
-      "url": "https://www.tuttomercatoweb.com/serie-a/roma-apprezza-dorgu-contatto-posizione-united-2307073",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "18:08",
-      "ts": 1798132080
     },
     {
       "titolo": "Genoa, il Cagliari non molla Vitinha. Altri 4 giocatori potrebbero partire in prestito",
@@ -168,17 +157,6 @@
       "ts": 1798097972
     },
     {
-      "titolo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW9qVmZZb21CNmdzMFFMWHdISDRUZ2VCR1JzcGZlbUQzOFhLUDdLMGZZWlJBVUxYVHZuTTFNbmp3YUkzanB0Vl9na0ZkQ0dRTUhZV0x4bUVuVkNDcVBqUmQzeVlDSWlBOGg4QjlENWt1MHNHWEJwOUhmLVJVYlVvS1JiQ05tSDZqWk1hSDRYSHdEaDduMDNTdXl6bThxMzczNW9CUEM3dko?oc=5",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "07:08",
-      "ts": 1798092511
-    },
-    {
       "titolo": "Napoli, la trattativa col Besiktas per la cessione di Rrahmani è in stand-by: cosa succede e cosa cambia per Inter e Milan",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeEg4QjhRRGdidXNWN2p2TzB1V2gxUHowb0cxM2QzWGtINXpvZjRTNWNUX1RkNThhRUJBa3hueWM2M1hZdGdRVUZJNHBFNW81SUx3MlNIT0h1NWRfX1ZfN0IxaGZ1VnZycjZ2aTlKTU41bGUzLXRYNDgyblFUbDBTUksyaGFTMDVGUjBXR05mQkhIWmtVN1VMenAzcHNtclRaaEhjdDJDSGJ4TVVReTZMb3kwTmt1SnNzbjd3Rmkzb21NSTNfUkI0bU92TktKMldXZmRKNnI3LWpxRWI1RjlZUWEzWi1ka3ljU0dDN2s1c1labWN4d21yS2FtZUtHdVBqRWZNOW9fRVMwUQ?oc=5",
@@ -188,6 +166,17 @@
       "data_str": "23/12/2026",
       "ora_str": "19:40",
       "ts": 1798051217
+    },
+    {
+      "titolo": "Isaksen, adesso il rinnovo diventa una priorità. La Lazio ha 18 mesi per blindare il suo gioiello",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQm9iQzY4UlNKeXVnNFhxSWFVRFlFdlN3MWRZU1JGdmtuV3Z2N1ZXNUVYNDVxOUpPSEMwdjNsSTFsNWNhbjcxMVNldzNNM18zUzZlcnpXSmRqN21zUmlMSUlFNkRSaGxfakdBZVpBR2tlNHFObkpPT1Fsc1dMUEREYzhuVkpod3Q2MXZybGt4NS1KRlhNZk5VWkxYOVBpcXFS?oc=5",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "17:00",
+      "ts": 1798041600
     },
     {
       "titolo": "Il Liverpool fa muro per Leoni: niente prestito a gennaio, porte chiuse a due club italiani",
@@ -496,6 +485,17 @@
       "data_str": "21/12/2026",
       "ora_str": "15:18",
       "ts": 1797862712
+    },
+    {
+      "titolo": "Manchester United, via alla rivoluzione: in 4 verso la cessione, chi può sbarcare in Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEVaRXZuYnBMZVp0TXNEWks1b3ZpTWRCaUNLZWlDX3FmNmxscnNGN3lfQmwxTnJzck9rRGZLWWx2UlRGS05VNlAzeXl2OGNnTk9JOWFEVkFvTi1KcUF3Ti1uajZoMWh4TmtWd2J4bld0YXBuT2xVdnpuNVdsMXZZclpGcFJXUVdaYXpQSVloLUZFaklGb1BYdVdmWWhUWDdUYTRRQnAxVGRhY2VWdFNFVy1Cd2JMRF9sRkphRDVnRTdrajZ6X00wZEt1al90RFB3c0oxZEhaeWx0YWpUWDQ0Nw?oc=5",
+      "fonte": "Calciomercato",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "14:55",
+      "ts": 1797861321
     }
   ]
 }
