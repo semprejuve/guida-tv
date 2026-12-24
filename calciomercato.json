@@ -1,7 +1,18 @@
 {
-  "aggiornato": "24/12/2026 20:21",
+  "aggiornato": "24/12/2026 20:36",
   "totale": 45,
   "notizie": [
+    {
+      "titolo": "Liverpool, Elliott vuole interrompere il prestito al Valencia: solo 7 presenze da subentrato",
+      "riassunto": "Come riportato da The Athletic, il futuro di Elliott al Valencia è in bilico dopo che il giocatore avrebbe chiesto l’interruzione del prestito al club spagnolo. Il centrocampista ha chiesto di lasciare il Valencia a...",
+      "url": "https://www.alfredopedulla.com/liverpool-elliott-vuole-interrompere-il-prestito-al-valencia-solo-7-presenze-da-subentrato/",
+      "fonte": "Alfredo Pedullà",
+      "categoria": "🌍 Estero & Altri",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:35",
+      "ts": 1798140908
+    },
     {
       "titolo": "Agostinelli: \"Napoli, Esposito sarebbe ok. De Bruyne via? Ne guadagna lo spogliatoio\"",
       "riassunto": "Il Napoli si prepara ad una mini rivoluzione sul mercato di gennaio.",
@@ -311,17 +322,6 @@
       "ts": 1797968480
     },
     {
-      "titolo": "Inter-Roma, idea scambio Luis Henrique-Ghilardi: le cifre e cosa filtra",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2FwZGs5bk5Md2xYYWRPQ3BiY2F1VTQtN19FYXd2elFpWjZYWWVLNlJBaVhtbktfYTQ5alNubm5keXJoNklDdkhod0t1Y0FnVGRDaEtET0FJMk5UdkpwbFFiaTd5Y2ZhS1pVUHdPbWlHWnE1NXBmbWNLTlBfRnZfcjlYcURTQWN6ZFRJU2hVVDFQSUFuSFR0Rk9sLTB6T3NHZHEzUUpzblh3MjVtMHhTYWNSOWM1Yk9mZE1fc3NMdkVOMEpzWnc?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "18:52",
-      "ts": 1797961925
-    },
-    {
       "titolo": "Marca - L'Atletico Madrid mette sul mercato Robin Le Normand, sul difensore spagnolo in lista c'è anche l'Inter",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZmFrSUF0R1ZWcnQ4M1BpMlpoZUlxNk9oX3luNGJTNENJOC1RQVJXenlaSmdMVXlOczVPY0dvUGhzT1ZGWDFjdkZjYUdPYm1RNUY3NDd4Ty01aDdObkZWVUNrZE4zSU1oUXByZEVSYktNbmZYcVlvOFBfM0I1OGlweGt4OUREUWhXVFFIM3lQTUtFMjY5c0xrV09MUnZaWUxreXU1RUp2REp3SjlYY0h1Z0UxVGd1bS0tNWZmNGVyeGgtWlVWYVpFMXRHUThRZk8xMmlrME1sY3h2S3VmTW5pNUpWRHhoVk1BbEQtS3ZmR004LWlkUDZwR2VR?oc=5",
@@ -375,6 +375,17 @@
       "data_str": "22/12/2026",
       "ora_str": "13:40",
       "ts": 1797943246
+    },
+    {
+      "titolo": "Lecce, frenata nella trattativa con Cannavaro. La ricerca del tecnico va avanti",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdW1EQmhzLWt5RzZEU3NmUnNyTnJ0RV9OaHNaaVBWbWNiV0luRER1MlNQVUZkS0gzaFdVOUhGNVBQMHhBUS1kWnpFMEVzaFI5NUl1QTV4eVhHdjdEQmkzMXJmeVZwWFl3RnFtdm5oUkY3dzNST1pKSFJCdWxyVS14RW5vRTdDUFMwLTJlNGtEamtVRnZBZmFWTFdqbmF5NGx5cVhGTEVyZW9FYnc?oc=5",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "12:51",
+      "ts": 1797940260
     },
     {
       "titolo": "Mercato Napoli: Lucca vicino al Genoa, André in chiusura e torna Rao dal Pisa",
@@ -485,17 +496,6 @@
       "data_str": "21/12/2026",
       "ora_str": "15:18",
       "ts": 1797862712
-    },
-    {
-      "titolo": "Manchester United, via alla rivoluzione: in 4 verso la cessione, chi può sbarcare in Serie A",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEVaRXZuYnBMZVp0TXNEWks1b3ZpTWRCaUNLZWlDX3FmNmxscnNGN3lfQmwxTnJzck9rRGZLWWx2UlRGS05VNlAzeXl2OGNnTk9JOWFEVkFvTi1KcUF3Ti1uajZoMWh4TmtWd2J4bld0YXBuT2xVdnpuNVdsMXZZclpGcFJXUVdaYXpQSVloLUZFaklGb1BYdVdmWWhUWDdUYTRRQnAxVGRhY2VWdFNFVy1Cd2JMRF9sRkphRDVnRTdrajZ6X00wZEt1al90RFB3c0oxZEhaeWx0YWpUWDQ0Nw?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "14:55",
-      "ts": 1797861321
     }
   ]
 }

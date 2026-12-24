@@ -6678,5 +6678,125 @@
       "melbournestars"
     ],
     "comp": "Big Bash League"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "minnesotatimberwolves",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "03:40",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "philadelphiaflyers",
+      "seattlekraken"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "01:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonbruins",
+      "edmontonoilers"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "penguins",
+      "senators"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "montrealcanadiens",
+      "tampabaylightning"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bluejackets",
+      "capitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "23:30",
+    "sport": "College Football",
+    "pair": [
+      "airforcefalcons",
+      "utsaroadrunners"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "03:00",
+    "sport": "College Football",
+    "pair": [
+      "houstonrockets",
+      "oregon"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "College Football",
+    "pair": [
+      "smu",
+      "ucla"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "houstonrockets",
+      "philadelphia76ers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "chicagobears",
+      "greenbaypackers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "panthers",
+      "steelers"
+    ],
+    "comp": "NFL"
   }
 ]

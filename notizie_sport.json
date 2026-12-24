@@ -1,7 +1,18 @@
 {
-  "aggiornato": "24/12/2026 20:21",
+  "aggiornato": "24/12/2026 20:36",
   "totale": 75,
   "notizie": [
+    {
+      "titolo": "Nancy, accordo con Lester Medford",
+      "riassunto": "Nancy rinforza il backcourt con l’ingaggio di Lester Medford. Il 33enne playmaker arriva dall’ Hapoel Holon, dove in BCL ha prodotto medie di 16.8 punti e 5.4 assist con il 48% dalla lunga distanza. Medford ha...",
+      "url": "https://sportando.basketball/nancy-accordo-con-lester-medford/",
+      "fonte": "Sportando",
+      "categoria": "🏀 Basket Italiano",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:26",
+      "ts": 1798140402
+    },
     {
       "titolo": "Stella Rossa, esclusa la possibilità di nuove cessioni: “Non partirà nessuno fino al termine della stagione”",
       "riassunto": "Dopo la vittoria sul Baskonia, che ha regalato a Moneke e compagni il sesto posto nella classifica di Euroleague con due partite di vantaggio sulle inseguitrici, la Stella Rossa prova a spegnere sul nascere qualsiasi...",
@@ -138,7 +149,7 @@
       "titolo": "Basket, il 2026 a due facce dell’Italia: azzurre in crescita costante, uomini con mezzo piede fuori dai Mondiali",
       "riassunto": "Se si dovesse descrivere il 2026 della pallacanestro italiana, a uno spettatore neutro, estraneo alle vicende tricolori, sembrerebbe che sia accaduto di tutto e siano passati tre anni. Invece, tutto quello che stiamo...",
       "url": "https://www.oasport.it/2026/12/basket-il-2026-a-due-facce-dellitalia-azzurre-in-crescita-costante-uomini-con-mezzo-piede-fuori-dai-mondiali/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Basket",
       "categoria": "🏀 Basket Italiano",
       "italia": true,
       "data_str": "24/12/2026",
@@ -149,7 +160,7 @@
       "titolo": "Scherma, il Presidente Mazzone commenta il 2026 dell’Italia: “Un anno da nove in pagella”",
       "riassunto": "Giudizio finale: nove in pagella. E’ questo il bilancio di Luigi Mazzone, Presidente della Federscherma intervenuto nelle scorse ore ai microfoni dell’ Agenzia di Stampa ItalPress per fare un sunto di quanto successo...",
       "url": "https://www.oasport.it/2026/12/scherma-il-presidente-mazzone-commenta-il-2026-dellitalia-un-anno-da-nove-in-pagella/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Scherma",
       "categoria": "🤺 Scherma",
       "italia": true,
       "data_str": "24/12/2026",
@@ -171,7 +182,7 @@
       "titolo": "Vittoria Fontana: “L’obiettivo è il record di Libania Grenot. L’infortunio al tendine è stato paradossalmente una boccata d’aria”",
       "riassunto": "Vittoria Fontana si è rilanciata nel corso del 2026 conquistando la medaglia d’oro sui 200 metri ai Giochi del Mediterraneo, riemergendo dopo il brutto infortunio accusato ai Mondiali 2025, quando subì il distacco...",
       "url": "https://www.oasport.it/2026/12/vittoria-fontana-lobiettivo-e-il-record-di-libania-grenot-linfortunio-al-tendine-e-stato-paradossalmente-una-boccata-daria/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Atletica",
       "categoria": "🏅 Italia Team & Altri",
       "italia": false,
       "data_str": "24/12/2026",
@@ -226,7 +237,7 @@
       "titolo": "Salto con gli sci, è il momento della Tournèe dei 4 Trampolini. A chi l’Aquila d’Oro dell’edizione 75?",
       "riassunto": "La Tournée dei 4 Trampolini si appresta a vivere la sua edizione numero 75. Siamo oramai giunti a tre quarti di secolo di storia di un appuntamento fattosi sinonimo di vacanze natalizie. L’evento non è solo sportivo....",
       "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-e-il-momento-della-tournee-dei-4-trampolini-a-chi-laquila-doro-delledizione-75/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
       "italia": false,
       "data_str": "24/12/2026",
@@ -289,17 +300,6 @@
       "ts": 1798129801
     },
     {
-      "titolo": "Knicks in crisi, Josh Hart e Jalen Brunson chiedono una reazione: “Dobbiamo ritrovare la gioia di scendere in campo insieme”",
-      "riassunto": "Momento complicato per i New York Knicks, che non riescono a invertire la rotta dopo un avvio di stagione al di sotto delle aspettative. La sconfitta casalinga per 127-114 contro gli Utah Jazz ha portato la squadra...",
-      "url": "https://sportando.basketball/knicks-in-crisi-josh-hart-e-jalen-brunson-chiedono-una-reazione-dobbiamo-ritrovare-la-gioia-di-scendere-in-campo-insieme/",
-      "fonte": "Sportando",
-      "categoria": "🏀 Basket Italiano",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "17:21",
-      "ts": 1798129289
-    },
-    {
       "titolo": "Warriors: Jimmy Butler prosegue il recupero, esercizi in campo prima della sfida con i Clippers",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUDA4NDREbXN4MHJ1b0RFd21XSVZOb0kxX1ZCTTloX19SSEI4cEtnajFDeXJieU9NR0xvZVdFUGJpMWlHeGl4MnhoT0Y0VFYxX0VCUXdKSlpMeG9iWXdZdlMwRVVGdWVHMjdkamZJVEF6ZnB2RHRyZ2szUFZNM3k1LTVmS0tYWEVKMk1lSWdDSnA4NkFWVEFYZ3dwY2hSQ05CSVl1cFVRVkJ4b0FEeUx1UTV4cHRiRHRFYnhCck5tSUV6LW5yQXc?oc=5",
@@ -336,7 +336,7 @@
       "titolo": "Simone Deromedis lancia la sfida per la Coppa del Mondo! Vetta vicina, può sfatare il tabù: i prossimi scenari",
       "riassunto": "Simone Deromedis è in piena lotta per la conquista della Coppa del Mondo di skicross, quando si sono disputate quattro gare sulle diciotto in programma. Il Campione Olimpico di Milano Cortina 2026 occupa il secondo...",
       "url": "https://www.oasport.it/2026/12/simone-deromedis-lancia-la-sfida-per-la-coppa-del-mondo-vetta-vicina-puo-sfatare-il-tabu-i-prossimi-scenari/",
-      "fonte": "OA Sport",
+      "fonte": "OA Sport • Invernali",
       "categoria": "⛷️ Sport Invernali",
       "italia": true,
       "data_str": "24/12/2026",
@@ -454,17 +454,6 @@
       "ts": 1798120842
     },
     {
-      "titolo": "Sci alpino, le convocate dell’Italia per l’inedita tappa di Coppa del Mondo a Gosau",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmJzMEh5UnVwQk1Ra2t5dHF4YnVFWmNIZG9fZmtMZUVtaXloVnBmal8xNDBaOUpZME8zM216NU16WDhtV2haR2lYdXk2Q0FrOUV5VmFQTldoX0h1TFg1YzF5OE11WWN2eUdPalNGaENSb0FqeGZRYkFRQkJaTm0zSVpuSk5RdFloLTljYnc2UlA3cGY5XzRQMVBrcExmRWt0bWlJcjJNMGhiWl9YTTBRbWJhWjNqSm9feGg1WUdtZUwxdE0?oc=5",
-      "fonte": "Sportface.it",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "14:38",
-      "ts": 1798119519
-    },
-    {
       "titolo": "Virtus e licenza EuroLeague 2030: la posizione di Bueno e il ruolo di Zanetti",
       "riassunto": "Per la Virtus Bologna, la rincorsa a una franchigia stabile in EuroLeague passa inevitabilmente dalla definizione del proprio futuro societario. Secondo quanto riportato da Giuseppe Nigro sul La Gazzetta dello Sport,...",
       "url": "https://backdoorpodcast.com/virtus-bologna-euroleague-2030-bueno-zanetti/",
@@ -496,17 +485,6 @@
       "data_str": "24/12/2026",
       "ora_str": "14:00",
       "ts": 1798117239
-    },
-    {
-      "titolo": "Sci di fondo, al via la 21ª edizione del Tour de Ski tra Francia, Germania e Italia: i convocati azzurri",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUpoMjR2M2l0U08zaS10MXhjUGxzVFJrenpBQnMwSk9tRkJ5ZTI2eENlQzRWRGZpMjJ3c1R0QVFfNUptVWU4RVBDTVhsVTM1Y2daamVnbm9CMzhLbllLT0ozR1lCTUpCR2xjTlhOQk1zNmEyMFdYSmt1bVdnd1IwU2cxalNpNExjVlRiNjhMdUtIaUxuVVo3b29fcEFZQndtRnlhXzFqZjVzRkpSYjd4QzdhR2h6cmlyV1otRWd0VXQwbUlqYXJTN20tYWFzTFA2?oc=5",
-      "fonte": "Sportface.it",
-      "categoria": "⛷️ Sport Invernali",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "13:38",
-      "ts": 1798115910
     },
     {
       "titolo": "La pagella di Cozzi: SuperLega, un girone d’andata nel segno di Perugia (voto 10)",
@@ -826,6 +804,28 @@
       "data_str": "24/12/2026",
       "ora_str": "00:06",
       "ts": 1798067160
+    },
+    {
+      "titolo": "Basket, la classifica di Eurolega a fine girone d’andata: Virtus Bologna e Milano in piena lotta per la post-season",
+      "riassunto": "Dopo un tour de force di tre mesi, va ufficialmente in archivio il girone d’andata di regular season dell’ Eurolega 2026-2027 di basket. A metà del guado il miglior record appartiene all’Olympiacos con 15 vittorie e...",
+      "url": "https://www.oasport.it/2026/12/basket-la-classifica-generale-di-eurolega-a-fine-girone-dandata-virtus-bologna-e-milano-in-piena-lotta-per-la-post-season/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🏀 Basket Italiano",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:05",
+      "ts": 1798067113
+    },
+    {
+      "titolo": "Santo Stefano di grande volley: al PalabancaSport arriva Itas Trentino. Prima della gara il Teddy Bear Toss. - Lega Volley Serie A",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUx0azdOc20xOXZpZ1BnN2xlSTNvMHBzVGZ4Tktid2p0WlB2QnJOQmN5WmU2aU0xOHdncUpGeUhfTTZoM2c0UnhDdE9TSzZpaExqa05icWpiZ3NWQlFRUTFiX2FHbFhyenB5WWhuelUtUG92RVNEZE9STGE0VTY5Tkx5RHlXZVMzVHVlSzV3Mm04WlBFUmRIMndqLXhSTHk0elRR?oc=5",
+      "fonte": "Lega Volley Serie A",
+      "categoria": "🏐 Pallavolo",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "00:03",
+      "ts": 1798066980
     }
   ]
 }

@@ -301,18 +301,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "10:59",
-    "sport": "Rugby",
-    "competizione": "Top 14",
-    "evento": "ASM Clermont - Montpellier",
-    "paese": "Francia",
-    "canale": "Canal+ Sport",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Top 14)."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "12:25",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
@@ -509,18 +497,6 @@
     "sport": "Football Americano",
     "competizione": "NFL • Week 16",
     "evento": "Philadelphia Eagles - Houston Texans",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 1 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "competizione": "NFL • Week 16",
-    "evento": "Philadelphia Eagles - Houston Texans",
     "paese": "Germania",
     "canale": "RTL",
     "link": "https://www.rtl.de/",
@@ -649,13 +625,13 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "15:48",
+    "ora": "17:30",
     "sport": "Rugby",
     "competizione": "Top 14",
     "evento": "Bordeaux Bègles - Pau",
-    "paese": "Francia",
-    "canale": "Canal+ Sport",
-    "link": "https://www.canalplus.com/sport/",
+    "paese": "Inghilterra",
+    "canale": "Premier Sports 2",
+    "link": "https://www.premiersports.com/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Rugby (Top 14)."
   },
@@ -1018,18 +994,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: Boston Celtics (22-8) vs Miami Heat (20-10) • Impianto: TD Garden."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "22:00",
-    "sport": "Rugby",
-    "competizione": "Champions Cup",
-    "evento": "Chaban - Delmas",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 3 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Champions Cup)."
   },
   {
     "data": "2026-12-25",
@@ -1405,18 +1369,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "03:00",
-    "sport": "Boxe",
-    "competizione": "BKFC • Pesi Massimi",
-    "evento": "Perdomo - Adams",
-    "paese": "USA",
-    "canale": "Stadium",
-    "link": "https://watchstadium.com/",
-    "tipo": "free",
-    "descrizione": "Main event in diretta valida per BKFC • Pesi Massimi."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "04:00",
     "sport": "Curling",
     "competizione": "Curling",
@@ -1640,30 +1592,6 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Aston Villa - Leeds United",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Aston Villa - Leeds United",
-    "paese": "Francia",
-    "canale": "Canal+ Live 1",
-    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
   },
@@ -1945,18 +1873,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "15:59",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Gol • Premier League",
-    "paese": "Francia",
-    "canale": "Canal+",
-    "link": "https://www.canalplus.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
@@ -2104,12 +2020,12 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Tottenham - Bournemouth",
+    "evento": "Fulham - Brighton",
     "paese": "Francia",
-    "canale": "Canal+ Live 1",
+    "canale": "Canal+ Live 2",
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Tottenham Hotspur (5-5-6) vs AFC Bournemouth (6-5-5) • Impianto: Tottenham Hotspur Stadium."
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Fulham (2-7-7) vs Brighton & Hove Albion (9-3-4) • Impianto: Craven Cottage."
   },
   {
     "data": "2026-12-26",
@@ -2693,30 +2609,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Liverpool",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Liverpool",
-    "paese": "Francia",
-    "canale": "Canal+ Live 1",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Liverpool",
     "paese": "Germania",
     "canale": "Sky Sport Premier League",
     "link": "https://www.skysport.de/",
@@ -3248,30 +3140,6 @@
     "paese": "Francia",
     "canale": "Canal+",
     "link": "https://www.canalplus.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Manchester City",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Manchester City",
-    "paese": "Francia",
-    "canale": "Canal+ Live 1",
-    "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
   },
@@ -5835,25 +5703,13 @@
     "data": "2026-12-29",
     "ora": "18:45",
     "sport": "Basket",
-    "competizione": "Eurolega • 20ª Giornata",
-    "evento": "Fenerbahçe - Panathinaikos",
-    "paese": "Brasile",
-    "canale": "Xsports",
-    "link": "https://www.xsports.com.br/",
-    "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "18:45",
-    "sport": "Basket",
-    "competizione": "Eurolega • 20ª Giornata",
+    "competizione": "Eurolega",
     "evento": "Fenerbahçe - Panathinaikos",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket."
   },
   {
     "data": "2026-12-29",
@@ -6133,15 +5989,15 @@
   },
   {
     "data": "2026-12-29",
-    "ora": "21:00",
+    "ora": "20:45",
     "sport": "Basket",
-    "competizione": "Eurolega • 20ª Giornata",
-    "evento": "Real Madrid - Dubai Basket",
+    "competizione": "Basket",
+    "evento": "EUROLIGA DE Basket Real Madrid - Dubai",
     "paese": "Brasile",
     "canale": "Xsports",
     "link": "https://www.xsports.com.br/",
     "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
+    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-29",
@@ -7167,13 +7023,13 @@
     "data": "2026-12-30",
     "ora": "20:30",
     "sport": "Basket",
-    "competizione": "Eurolega • 20ª Giornata",
+    "competizione": "Eurolega",
     "evento": "Virtus Bologna - Olimpia Milano",
     "paese": "USA",
     "canale": "Yahoo Sports Network",
     "link": "https://www.yahoosports.tv/",
     "tipo": "free",
-    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket. Fase: 20ª Giornata."
+    "descrizione": "Turkish Airlines EuroLeague: massima competizione europea per club di basket."
   },
   {
     "data": "2026-12-30",
