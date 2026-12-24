@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 20:52",
+  "aggiornato": "24/12/2026 21:11",
   "totale": 58,
   "notizie": [
     {
@@ -681,6 +681,22 @@
       "lingua": "IT"
     },
     {
+      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
+      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "riassunto": "| Notizie sui tronchesi per cavi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
+      "fonte": "| Cord Cutters News",
+      "categoria": "EXTRA",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Pluto TV"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -707,22 +723,6 @@
       "ts": 1796803200,
       "canali": [],
       "lingua": "IT"
-    },
-    {
-      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
-      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
-      "riassunto": "| Notizie sui tronchesi per cavi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
-      "fonte": "| Cord Cutters News",
-      "categoria": "EXTRA",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",

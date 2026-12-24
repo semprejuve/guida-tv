@@ -6858,5 +6858,55 @@
       "newyorkknicks"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "ottawasenators",
+      "pittsburghpenguins"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolinahurricanes",
+      "detroitredwings"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbusbluejackets",
+      "washingtoncapitals"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "03:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "seattlekraken",
+      "vancouvercanucks"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-28",
+    "ora": "00:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "columbus",
+      "edmonton"
+    ],
+    "comp": "NHL"
   }
 ]
