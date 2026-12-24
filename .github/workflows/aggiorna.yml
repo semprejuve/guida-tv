@@ -41,18 +41,20 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Scarica i file del sito
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: Prepara Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Installa librerie
-        run: pip install --no-cache-dir requests beautifulsoup4 curl_cffi biathlonresults lxml
+        run: |
+          pip install requests beautifulsoup4 curl_cffi biathlonresults lxml
 
-      - name: Cache feed EPG XMLTV (riusa fino a 4 ore)
-        uses: actions/cache@v5
+      - name: Cache feed EPG XMLTV (riusa file recenti)
+        uses: actions/cache@v4
         with:
           path: /tmp/epg_cache
           key: epg-${{ runner.os }}-${{ github.run_id }}
