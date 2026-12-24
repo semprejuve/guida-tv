@@ -34278,5 +34278,45 @@
       "newyorkknicks"
     ],
     "comp": "NFL"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "chicagobulls",
+      "greenbay"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "panthers",
+      "steelers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundeeutd",
+      "falkirk"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "17:30",
+    "sport": "Basket",
+    "pair": [
+      "treviso",
+      "varese"
+    ],
+    "comp": "Serie A"
   }
 ]

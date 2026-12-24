@@ -349,6 +349,30 @@
   },
   {
     "data": "2026-12-24",
+    "ora": "17:30",
+    "sport": "Basket",
+    "competizione": "Serie A",
+    "evento": "Varese - Treviso",
+    "paese": "Italia",
+    "canale": "LBA TV",
+    "link": "https://www.lbatv.com/",
+    "tipo": "pay",
+    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "17:45",
+    "sport": "Ciclismo",
+    "competizione": "Coppa del Mondo di Ciclocross",
+    "evento": "Ciclocross",
+    "paese": "Italia",
+    "canale": "Rai Sport",
+    "link": "https://www.raiplay.it/dirette/raisport",
+    "tipo": "free",
+    "descrizione": "Ciclocross X2O Badkamers Trofee (tappa di Azencross a Loenhout, Belgio): circuito tecnico di fango, sabbia e ostacoli a tempo."
+  },
+  {
+    "data": "2026-12-24",
     "ora": "18:00",
     "sport": "MotoGP",
     "competizione": "MotoGP",
@@ -1473,18 +1497,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Aston Villa - Leeds United",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
   },
   {
@@ -2633,18 +2645,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Liverpool",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Liverpool",
     "paese": "Polonia",
     "canale": "Canal+ Extra 1 PL",
     "link": "https://www.canalplus.com/pl/",
@@ -3153,18 +3153,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Newcastle - Manchester City",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
   },
   {
@@ -3821,18 +3809,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Coventry City - Chelsea",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Coventry City - Chelsea",
     "paese": "Polonia",
     "canale": "Canal+ Extra 1 PL",
     "link": "https://www.canalplus.com/pl/",
@@ -4065,18 +4041,6 @@
     "canale": "Sky Sport Calcio",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -4365,18 +4329,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -4762,18 +4714,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "18:15",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "SDS FC - Prime FC",
-    "paese": "India",
-    "canale": "YouTube IN",
-    "link": "https://www.youtube.com/",
-    "tipo": "free",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-28",
@@ -5405,30 +5345,6 @@
     "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Hull City - Leeds United",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Tottenham - Brighton",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "20:30",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Hull City - Leeds United",
     "paese": "Polonia",
     "canale": "Canal+ Extra 2 PL",
     "link": "https://www.canalplus.com/pl/",
@@ -5685,18 +5601,6 @@
     "canale": "Sky Sport Uno",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Everton - Manchester City",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {
@@ -6645,30 +6549,6 @@
     "canale": "Sky Sport Arena",
     "link": "https://sport.sky.it/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Aston Villa - Liverpool",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "21:15",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Ipswich Town - Chelsea",
-    "paese": "Kazakistan",
-    "canale": "Qazaqstan",
-    "link": "https://qazaqstan.tv/live",
-    "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
   },
   {

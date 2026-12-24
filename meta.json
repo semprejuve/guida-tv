@@ -1,22 +1,22 @@
 {
-  "ultimo_aggiornamento": "24/12/2026 alle 14:26",
-  "totale_eventi": 573,
+  "ultimo_aggiornamento": "24/12/2026 alle 15:09",
+  "totale_eventi": 563,
   "salute_fonti": {
     "calendari_base": 472,
     "oa_sport": 36,
     "fisi": 0,
     "sportitalia": 0,
     "datasport": 0,
-    "digital_news_dazn": 27,
+    "digital_news_dazn": 28,
     "lba_cielo": 5,
     "eurovision": 0,
     "raiplay_html": 4,
-    "questaseratv": 0,
+    "questaseratv": 1,
     "winter_venues_today": 0,
     "volley_it_raw": 16,
     "alpine_it_raw": 0,
-    "epg": 1382,
-    "fotmob_livesoccer": 461,
+    "epg": 1380,
+    "fotmob_livesoccer": 440,
     "youtube": 2,
     "icc_tv": 0,
     "sport_invernali_finali": 34,
@@ -27,7 +27,7 @@
       "comp_senza_match_ora": 238,
       "replica_storico_60gg": 150,
       "match_sconosciuto_non_risolto": 134,
-      "match_sport_no_pair": 116,
+      "match_sport_no_pair": 115,
       "full_calendar_no_match": 100,
       "replay_heavy_no_fixture": 50,
       "motori_fuori_stagione": 42,
@@ -36,6 +36,6 @@
       "wrc_fuori_stagione": 23,
       "tennis_epg_no_live": 20
     },
-    "durata_sec": 729.7
+    "durata_sec": 727.9
   }
 }
