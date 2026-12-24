@@ -33720,14 +33720,24 @@
     "comp": "NCAA Football • Bowl / Playoff"
   },
   {
+    "data": "2026-12-31",
+    "ora": "12:00",
+    "sport": "Calcio",
+    "pair": [
+      "estrela",
+      "felgueiras"
+    ],
+    "comp": "Coppa di Portogallo"
+  },
+  {
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
     "pair": [
-      "dundeeutd",
-      "falkirk"
+      "cerclebruggeksv",
+      "kvkortrijk"
     ],
-    "comp": "Scottish Premiership"
+    "comp": "Campionato Belga"
   },
   {
     "data": "2026-12-26",
@@ -33741,11 +33751,41 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "19:00",
+    "ora": "16:30",
+    "sport": "Calcio",
+    "pair": [
+      "estrela",
+      "santaclara"
+    ],
+    "comp": "Liga Portugal"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "01:30",
+    "sport": "College Football",
+    "pair": [
+      "miamihurricanes",
+      "utahutes"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:15",
     "sport": "Football Americano",
     "pair": [
-      "panthers",
-      "pittsburghsteelers"
+      "houstonrockets",
+      "philadelphia76ers"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "losangeles",
+      "seattle"
     ],
     "comp": "NFL"
   },
@@ -33770,94 +33810,84 @@
     "comp": "Eurolega"
   },
   {
-    "data": "2026-12-24",
-    "ora": "01:00",
+    "data": "2026-12-30",
+    "ora": "19:30",
     "sport": "Basket",
     "pair": [
-      "fenerbachtse",
-      "turktelekom"
+      "bosnabhtelecomsarajevo",
+      "romabasket"
     ],
-    "comp": "Basket League GBL (Grecia)"
+    "comp": "Eurocup"
   },
   {
     "data": "2026-12-24",
-    "ora": "03:00",
-    "sport": "Basket",
-    "pair": [
-      "tenerifi",
-      "valencia"
-    ],
-    "comp": "Liga Endesa"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "05:00",
-    "sport": "Basket",
-    "pair": [
-      "adverptzaiads",
-      "aek"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "07:05",
-    "sport": "Basket",
-    "pair": [
-      "barcelona",
-      "bilbao"
-    ],
-    "comp": "Liga Endesa"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "09:25",
-    "sport": "Calcio",
-    "pair": [
-      "chibernian",
-      "reidzers"
-    ],
-    "comp": "Coppa di Turchia"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "pair": [
-      "aek",
-      "sachtardonetsk"
-    ],
-    "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "15:00",
+    "ora": "14:10",
     "sport": "Pallavolo",
     "pair": [
-      "neptunesdenantes",
-      "virtuslecannet"
+      "calendario",
+      "legavolleyserieavaialcontenuto"
     ],
-    "comp": "Volley-ball"
+    "comp": "SuperLega"
   },
   {
     "data": "2026-12-24",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "benfica",
-      "milan"
-    ],
-    "comp": "Europa League"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "15:30",
+    "ora": "17:00",
     "sport": "Basket",
     "pair": [
-      "dallasmavericks",
-      "goldensteitouoriors"
+      "trento",
+      "trieste"
     ],
-    "comp": "NBA"
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "16:00",
+    "sport": "Basket",
+    "pair": [
+      "ilbigmatcholimpiamilano",
+      "maximaroma"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Basket",
+    "pair": [
+      "apuoldwildwestudine",
+      "napoli"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Basket",
+    "pair": [
+      "cantu",
+      "roma"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "tezenisverona",
+      "venezia"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "16:00",
+    "sport": "Basket",
+    "pair": [
+      "maximaroma",
+      "olimpiamilano"
+    ],
+    "comp": "Serie A"
   },
   {
     "data": "2026-12-24",
@@ -33871,543 +33901,13 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "pair": [
-      "rasingsadader",
-      "sevili"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "20:55",
-    "sport": "Calcio",
-    "pair": [
-      "deportivolakorounia",
-      "realmadrid"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "00:50",
-    "sport": "Basket",
-    "pair": [
-      "galatasaray",
-      "tsibona"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "03:00",
-    "sport": "Basket",
-    "pair": [
-      "barcelona",
-      "bilbao"
-    ],
-    "comp": "Liga Endesa"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "07:00",
-    "sport": "Basket",
-    "pair": [
-      "anadoluefes",
-      "bachtsesechir"
-    ],
-    "comp": "Basket League GBL (Grecia)"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "09:50",
-    "sport": "Calcio",
-    "pair": [
-      "germany",
-      "vrazilia"
-    ],
-    "comp": "Coppa del Mondo"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "11:20",
-    "sport": "Basket",
-    "pair": [
-      "baberg",
-      "peristeri"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "11:25",
-    "sport": "Calcio",
-    "pair": [
-      "chibernian",
-      "reidzers"
-    ],
-    "comp": "Coppa di Turchia"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "pair": [
-      "estoril",
-      "sportinglisbonalisavonas"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "pair": [
-      "mancity",
-      "psg"
-    ],
-    "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "pair": [
-      "marseille",
-      "olympiacos"
-    ],
-    "comp": "Europa League"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "15:30",
-    "sport": "Basket",
-    "pair": [
-      "adverptzaiads",
-      "aek"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "16:30",
-    "sport": "Basket",
-    "pair": [
-      "bosna",
-      "dubaibasketball"
-    ],
-    "comp": "ABA League"
-  },
-  {
-    "data": "2026-12-25",
     "ora": "18:00",
-    "sport": "Calcio",
+    "sport": "NBA",
     "pair": [
-      "akademikodeviseou",
-      "braga"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "18:00",
-    "sport": "Basket",
-    "pair": [
-      "niougiorkniks",
-      "sanadoniospers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "18:00",
-    "sport": "Basket",
-    "pair": [
-      "newyorkknicks",
+      "nbanewyorkknicks",
       "sanantoniospurs"
     ],
     "comp": "NBA"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "bostonceltics",
-      "maiamichit"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "atleticomadrid",
-      "realmadrid"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "23:00",
-    "sport": "Basket",
-    "pair": [
-      "losadzelesleikers",
-      "philadelphia76ers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "detroitredwings",
-      "torontomapleleafs"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:00",
-    "sport": "Basket",
-    "pair": [
-      "minesotatibergoulvs",
-      "oklachomasitithader"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "04:30",
-    "sport": "Basket",
-    "pair": [
-      "denvernagets",
-      "goldensteitouoriors"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "05:00",
-    "sport": "Basket",
-    "pair": [
-      "galatasaray",
-      "tsibona"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "10:15",
-    "sport": "Calcio",
-    "pair": [
-      "germany",
-      "vrazilia"
-    ],
-    "comp": "Coppa del Mondo"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "11:00",
-    "sport": "Basket",
-    "pair": [
-      "denizli",
-      "fenerbachtse"
-    ],
-    "comp": "Basket League GBL (Grecia)"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "11:50",
-    "sport": "Calcio",
-    "pair": [
-      "aberdin",
-      "reidzers"
-    ],
-    "comp": "Coppa di Turchia"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:50",
-    "sport": "Calcio",
-    "pair": [
-      "charts",
-      "chibernian"
-    ],
-    "comp": "Coppa di Turchia"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "15:45",
-    "sport": "Pallavolo",
-    "pair": [
-      "macerata",
-      "sangiovanni"
-    ],
-    "comp": "Serie A1 Femminile"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "15:50",
-    "sport": "Calcio",
-    "pair": [
-      "chibernian",
-      "reidzers"
-    ],
-    "comp": "Coppa di Turchia"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "15:50",
-    "sport": "Pallavolo",
-    "pair": [
-      "consolini",
-      "macerata"
-    ],
-    "comp": "Serie A1 Femminile • 16ª Giornata"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "15:55",
-    "sport": "Calcio",
-    "pair": [
-      "porto",
-      "sportinglissabon"
-    ],
-    "comp": "Liga Portugal • 12ª Giornata"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:00",
-    "sport": "Calcio",
-    "pair": [
-      "estoril",
-      "sportinglisbonalisavonas"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:35",
-    "sport": "Basket",
-    "pair": [
-      "bostonceltics",
-      "maiamichit"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "19:00",
-    "sport": "Basket",
-    "pair": [
-      "portladtreilbleizers",
-      "washingtonwizards"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "betissiviglia",
-      "realmadrid"
-    ],
-    "comp": "LaLiga"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:25",
-    "sport": "Basket",
-    "pair": [
-      "atlantahawks",
-      "charlottehornets"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:30",
-    "sport": "Calcio",
-    "pair": [
-      "rpool",
-      "villarreal"
-    ],
-    "comp": "Champions League"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:30",
-    "sport": "Basket",
-    "pair": [
-      "atladachoks",
-      "sarlotchornets"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "22:40",
-    "sport": "Calcio",
-    "pair": [
-      "kansascitycurrent",
-      "washingtonspirit"
-    ],
-    "comp": "Calcio • Finale"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "23:30",
-    "sport": "Calcio",
-    "pair": [
-      "juventus",
-      "thelta"
-    ],
-    "comp": "Europa League"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "00:00",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "floridapanthers",
-      "tampabaylightning"
-    ],
-    "comp": "NHL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:30",
-    "sport": "Basket",
-    "pair": [
-      "cholet",
-      "lemans"
-    ],
-    "comp": "Ligue 1"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "23:30",
-    "sport": "Hockey su ghiaccio",
-    "pair": [
-      "germaniau20",
-      "slovacchiau20"
-    ],
-    "comp": "Mondiali Hockey U20"
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "01:30",
-    "sport": "College Football",
-    "pair": [
-      "miamihurricanes",
-      "utahutes"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "18:45",
-    "sport": "Calcio",
-    "pair": [
-      "kilmarnock",
-      "rangers"
-    ],
-    "comp": "Scottish Premiership"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "newengland",
-      "newyorkknicks"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "panthers",
-      "steelers"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "detroitpistons",
-      "newyorkknicks"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "16:30",
-    "sport": "Calcio",
-    "pair": [
-      "estrela",
-      "santaclara"
-    ],
-    "comp": "Liga Portugal"
-  },
-  {
-    "data": "2026-12-30",
-    "ora": "19:30",
-    "sport": "Basket",
-    "pair": [
-      "bosnabhtelecomsarajevo",
-      "romabasket"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "01:00",
-    "sport": "Basket",
-    "pair": [
-      "fenerbahce",
-      "turktelekom"
-    ],
-    "comp": "Basket League GBL (Grecia)"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "03:00",
-    "sport": "Basket",
-    "pair": [
-      "tenerife",
-      "valencia"
-    ],
-    "comp": "Liga Endesa"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "05:00",
-    "sport": "Basket",
-    "pair": [
-      "aek",
-      "antwerpgiants"
-    ],
-    "comp": "Basket Champions League"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "07:05",
-    "sport": "Basket",
-    "pair": [
-      "athleticbilbao",
-      "barcelona"
-    ],
-    "comp": "Liga Endesa"
   },
   {
     "data": "2026-12-24",
@@ -34440,14 +33940,44 @@
     "comp": "Coppa Italia • Finale"
   },
   {
-    "data": "2026-12-25",
-    "ora": "09:51",
-    "sport": "Calcio",
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "NBA",
     "pair": [
-      "atleticomadrid",
-      "celta"
+      "miamiheat",
+      "nbabostonceltics"
     ],
-    "comp": "LaLiga"
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "23:00",
+    "sport": "NBA",
+    "pair": [
+      "nbalosangeleslakers",
+      "philadelphia76ers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "nbaminnesotatimberwolves",
+      "oklahomacitythunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "04:30",
+    "sport": "NBA",
+    "pair": [
+      "denvernuggets",
+      "nbagoldenstatewarriors"
+    ],
+    "comp": "NBA"
   },
   {
     "data": "2026-12-25",
@@ -34461,13 +33991,13 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "18:00",
-    "sport": "NBA",
+    "ora": "16:30",
+    "sport": "Basket",
     "pair": [
-      "nbanewyorkknicks",
-      "sanantoniospurs"
+      "bosna",
+      "dubaibasketball"
     ],
-    "comp": "NBA"
+    "comp": "ABA League"
   },
   {
     "data": "2026-12-25",
@@ -34478,46 +34008,6 @@
       "prorecco"
     ],
     "comp": "Coppa Italia • Finale"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "20:30",
-    "sport": "NBA",
-    "pair": [
-      "miamiheat",
-      "nbabostonceltics"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "23:00",
-    "sport": "NBA",
-    "pair": [
-      "nbalosangeleslakers",
-      "philadelphia76ers"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "01:37",
-    "sport": "Motorsport",
-    "pair": [
-      "tappa",
-      "wec"
-    ],
-    "comp": "WEC • 24 Ore di Le Mans"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:00",
-    "sport": "NBA",
-    "pair": [
-      "nbaminnesotatimberwolves",
-      "oklahomacitythunder"
-    ],
-    "comp": "NBA"
   },
   {
     "data": "2026-12-26",
@@ -34532,12 +34022,32 @@
   {
     "data": "2026-12-26",
     "ora": "04:30",
-    "sport": "NBA",
+    "sport": "Basket",
     "pair": [
       "denvernuggets",
-      "nbagoldenstatewarriors"
+      "goldenstatewarriors"
     ],
-    "comp": "NBA"
+    "comp": "Basket"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "15:45",
+    "sport": "Pallavolo",
+    "pair": [
+      "macerata",
+      "sangiovanni"
+    ],
+    "comp": "Serie A1 Femminile"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "15:50",
+    "sport": "Pallavolo",
+    "pair": [
+      "consolini",
+      "macerata"
+    ],
+    "comp": "Serie A1 Femminile • 16ª Giornata"
   },
   {
     "data": "2026-12-26",
@@ -34591,6 +34101,26 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "18:30",
+    "sport": "Basket",
+    "pair": [
+      "cholet",
+      "lemans"
+    ],
+    "comp": "Ligue 1"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "panthers",
+      "pittsburghsteelers"
+    ],
+    "comp": "NFL • Week 16"
+  },
+  {
+    "data": "2026-12-27",
     "ora": "19:00",
     "sport": "Rugby",
     "pair": [
@@ -34631,13 +34161,43 @@
   },
   {
     "data": "2026-12-30",
-    "ora": "20:45",
+    "ora": "02:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "michiganstate",
+      "pennsylvania"
+    ],
+    "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:00",
     "sport": "Calcio",
     "pair": [
-      "dundee",
-      "rangers"
+      "belouizdad",
+      "csconstantine"
     ],
-    "comp": "Calcio"
+    "comp": "Ligue 1"
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "23:30",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "germaniau20",
+      "slovacchiau20"
+    ],
+    "comp": "Mondiali Hockey U20"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "pair": [
+      "providence",
+      "stjohns"
+    ],
+    "comp": "NCAA Basket"
   },
   {
     "data": "2026-12-31",
@@ -34688,75 +34248,5 @@
       "westernoregon"
     ],
     "comp": "NCAA Basket"
-  },
-  {
-    "data": "2026-12-31",
-    "ora": "12:00",
-    "sport": "Calcio",
-    "pair": [
-      "estrela",
-      "felgueiras"
-    ],
-    "comp": "Coppa di Portogallo"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:15",
-    "sport": "Football Americano",
-    "pair": [
-      "losangeles",
-      "seattle"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "13:43",
-    "sport": "Pallavolo",
-    "pair": [
-      "calendario",
-      "legavolleyserieavaialcontenuto"
-    ],
-    "comp": "SuperLega"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "16:00",
-    "sport": "Basket",
-    "pair": [
-      "ilbigmatcholimpiamilano",
-      "maximaroma"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "12:00",
-    "sport": "Basket",
-    "pair": [
-      "apuoldwildwestudine",
-      "napoli"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "12:00",
-    "sport": "Basket",
-    "pair": [
-      "cantu",
-      "roma"
-    ],
-    "comp": "Serie A"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "tezenisverona",
-      "venezia"
-    ],
-    "comp": "Serie A"
   }
 ]
