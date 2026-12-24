@@ -34688,5 +34688,75 @@
       "westernoregon"
     ],
     "comp": "NCAA Basket"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "12:00",
+    "sport": "Calcio",
+    "pair": [
+      "estrela",
+      "felgueiras"
+    ],
+    "comp": "Coppa di Portogallo"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "pair": [
+      "losangeles",
+      "seattle"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "13:43",
+    "sport": "Pallavolo",
+    "pair": [
+      "calendario",
+      "legavolleyserieavaialcontenuto"
+    ],
+    "comp": "SuperLega"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "16:00",
+    "sport": "Basket",
+    "pair": [
+      "ilbigmatcholimpiamilano",
+      "maximaroma"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Basket",
+    "pair": [
+      "apuoldwildwestudine",
+      "napoli"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "12:00",
+    "sport": "Basket",
+    "pair": [
+      "cantu",
+      "roma"
+    ],
+    "comp": "Serie A"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "tezenisverona",
+      "venezia"
+    ],
+    "comp": "Serie A"
   }
 ]

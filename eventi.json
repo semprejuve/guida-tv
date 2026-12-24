@@ -2,18 +2,6 @@
   {
     "data": "2026-12-24",
     "ora": "00:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "NHL",
-    "evento": "Toronto Maple Leafs - Detroit Red Wings",
-    "paese": "Germania",
-    "canale": "Sky Sport Mix DE",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "NHL: massima lega mondiale di hockey su ghiaccio (82 gare di Regular Season prima della corsa alla Stanley Cup)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "00:00",
     "sport": "College Basket (NCAA)",
     "competizione": "NCAA Basket",
     "evento": "Oregon State - Santa Clara",
@@ -34,18 +22,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "01:00",
-    "sport": "Basket",
-    "competizione": "Basket League GBL (Grecia)",
-    "evento": "Fenerbahçe - Türk Telekom",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (Basket League GBL (Grecia))."
   },
   {
     "data": "2026-12-24",
@@ -98,18 +74,6 @@
   {
     "data": "2026-12-24",
     "ora": "03:00",
-    "sport": "Basket",
-    "competizione": "Liga Endesa",
-    "evento": "Valencia - Tenerife",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Liga Endesa (ACB): considerata uno dei campionati nazionali di basket più competitivi d'Europa."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "03:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "New Mexico Lobos - Liberty Flames",
@@ -157,30 +121,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "05:00",
-    "sport": "Basket",
-    "competizione": "Basket Champions League",
-    "evento": "Antwerp Giants - AEK",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Basketball Champions League (BCL): massima coppa europea organizzata dalla FIBA, con gironi seguiti da Play-In e Top 16."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "07:05",
-    "sport": "Basket",
-    "competizione": "Liga Endesa",
-    "evento": "Athletic Bilbao - Barcellona",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 4",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Liga Endesa (ACB): considerata uno dei campionati nazionali di basket più competitivi d'Europa."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "11:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -193,15 +133,15 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "12:40",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Irlanda - Scozia",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
+    "ora": "12:00",
+    "sport": "Basket",
+    "competizione": "Serie A",
+    "evento": "APU Old Wild West Udine - Napoli",
+    "paese": "Italia",
+    "canale": "LBA TV",
+    "link": "https://www.lbatv.com/",
     "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby."
+    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-24",
@@ -217,15 +157,15 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "14:50",
-    "sport": "Rugby",
-    "competizione": "Rugby",
-    "evento": "Francia - Inghilterra",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
+    "ora": "16:00",
+    "sport": "Basket",
+    "competizione": "Serie A",
+    "evento": "Il big match Armani Olimpia Milano - Maxima Roma",
+    "paese": "Italia",
+    "canale": "LBA TV",
+    "link": "https://www.lbatv.com/",
     "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby."
+    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-24",
@@ -238,6 +178,18 @@
     "link": "https://www.nowtv.it/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "16:00",
+    "sport": "Basket",
+    "competizione": "Serie A",
+    "evento": "Il big match Armani Olimpia Milano - Maxima Roma",
+    "paese": "Italia",
+    "canale": "Sky Sport Basket",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-24",
@@ -261,7 +213,7 @@
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -273,7 +225,7 @@
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -285,7 +237,7 @@
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -297,7 +249,7 @@
     "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -309,7 +261,7 @@
     "canale": "A Spor",
     "link": "https://www.aspor.com.tr/webtv/canli-yayin",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -337,18 +289,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "competizione": "Mondiali",
-    "evento": "Italia - Arabia Saudita",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free",
-    "descrizione": "Incontro ufficiale EHF di pallamano (Mondiali)."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Coppa di Turchia",
@@ -357,7 +297,7 @@
     "canale": "Arena Sport 3 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -369,7 +309,7 @@
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -381,7 +321,7 @@
     "canale": "SportKlub 1 HR",
     "link": "https://sportklub.n1info.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -393,7 +333,7 @@
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -405,7 +345,7 @@
     "canale": "Sportdigital1+",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -417,7 +357,7 @@
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -429,7 +369,7 @@
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -441,7 +381,7 @@
     "canale": "A Spor",
     "link": "https://www.aspor.com.tr/webtv/canli-yayin",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca (turni preliminari a eliminazione diretta, poi fase a gironi e turni finali)."
   },
   {
     "data": "2026-12-24",
@@ -493,18 +433,6 @@
   },
   {
     "data": "2026-12-24",
-    "ora": "20:20",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
-  },
-  {
-    "data": "2026-12-24",
     "ora": "20:30",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
@@ -530,6 +458,18 @@
   {
     "data": "2026-12-24",
     "ora": "20:30",
+    "sport": "Basket",
+    "competizione": "Serie A",
+    "evento": "Tezenis Verona - Venezia",
+    "paese": "Italia",
+    "canale": "LBA TV",
+    "link": "https://www.lbatv.com/",
+    "tipo": "pay",
+    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "20:30",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
     "evento": "Tulane Green Wave - Wyoming Cowboys",
@@ -550,18 +490,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Tulane Green Wave (6-6) vs Wyoming Cowboys (7-5) • Impianto: University Stadium (NM)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "20:35",
-    "sport": "Calcio",
-    "competizione": "Coppa Sudamericana • Finale",
-    "evento": "Atletico Mineiro - Boca Juniors",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Copa Sudamericana: seconda coppa CONMEBOL per club sudamericani. Fase: Finale."
   },
   {
     "data": "2026-12-24",
@@ -622,18 +550,6 @@
     "link": "https://www.vrt.be/vrtmax/kanalen/vrt-1/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Nuoto (Vide)."
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "22:59",
-    "sport": "Calcio",
-    "competizione": "Coppa Libertadores",
-    "evento": "Palmeiras - Estudiantes",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Copa Libertadores: la 'Champions League' del Sudamerica, il trofeo per club più prestigioso del continente."
   },
   {
     "data": "2026-12-24",
@@ -721,27 +637,15 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "09:51",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Celta - Atlético Madrid",
-    "paese": "Spagna",
-    "canale": "M+ LaLiga",
-    "link": "https://www.movistarplus.es/",
+    "ora": "02:15",
+    "sport": "Football Americano",
+    "competizione": "NFL • Week 16",
+    "evento": "Philadelphia Eagles - Houston Texans",
+    "paese": "Serbia",
+    "canale": "Arena Premium 1 RS",
+    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "LaLiga EA Sports: massima divisione spagnola a 20 squadre, storica casa di Real Madrid e Barcellona."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "12:40",
-    "sport": "Rugby",
-    "competizione": "Rugby • Finale",
-    "evento": "Geórgia - Portogallo",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Evento ufficiale di Rugby (Rugby • Finale)."
+    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa tantissimo nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Philadelphia Eagles (4-10) vs Houston Texans (5-9) • Impianto: Lincoln Financial Field."
   },
   {
     "data": "2026-12-25",
@@ -757,18 +661,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "13:05",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "14:05",
     "sport": "Programmi & Magazine",
     "competizione": "Serie A Enilive",
@@ -781,21 +673,9 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "15:06",
-    "sport": "Calcio",
-    "competizione": "Calcio • Finale",
-    "evento": "Supertaça De Itália - Inter",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio • Finale in diretta."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "17:59",
     "sport": "NBA",
-    "competizione": "NBA",
+    "competizione": "Animated Family Special Basket",
     "evento": "New York Knicks - San Antonio Spurs",
     "paese": "Portogallo",
     "canale": "Sport TV 1",
@@ -831,7 +711,7 @@
     "data": "2026-12-25",
     "ora": "18:00",
     "sport": "NBA",
-    "competizione": "NBA",
+    "competizione": "Animated Family Special Basket",
     "evento": "San Antonio Spurs - New York Knicks",
     "paese": "USA",
     "canale": "ABC",
@@ -843,7 +723,7 @@
     "data": "2026-12-25",
     "ora": "18:00",
     "sport": "NBA",
-    "competizione": "NBA",
+    "competizione": "Animated Family Special Basket",
     "evento": "San Antonio Spurs - New York Knicks",
     "paese": "USA",
     "canale": "ESPN",
@@ -855,7 +735,7 @@
     "data": "2026-12-25",
     "ora": "18:00",
     "sport": "NBA",
-    "competizione": "NBA",
+    "competizione": "Animated Family Special Basket",
     "evento": "San Antonio Spurs - New York Knicks",
     "paese": "USA",
     "canale": "ESPN Deportes",
@@ -867,7 +747,7 @@
     "data": "2026-12-25",
     "ora": "18:00",
     "sport": "NBA",
-    "competizione": "NBA",
+    "competizione": "Animated Family Special Basket",
     "evento": "San Antonio Spurs - New York Knicks",
     "paese": "USA",
     "canale": "ESPN2",
@@ -910,54 +790,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Programmi & Magazine (Serie A Enilive)."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "LaLiga",
-    "evento": "Barcellona - Atlético Madrid",
-    "paese": "Spagna",
-    "canale": "DAZN LaLiga",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "LaLiga EA Sports: massima divisione spagnola a 20 squadre, storica casa di Real Madrid e Barcellona."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "competizione": "Champions League • Finale",
-    "evento": "PSG - Arsenal",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "UEFA Champions League: massima competizione europea per club (format a girone unico da 36 squadre, poi fase a eliminazione diretta). Fase: Finale."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "19:40",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "20:25",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Arena",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
   },
   {
     "data": "2026-12-25",
@@ -1237,18 +1069,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "04:29",
-    "sport": "NBA",
-    "competizione": "NBA",
-    "evento": "Golden State Warriors - Denver Nuggets",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In)."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "04:30",
     "sport": "NBA",
     "competizione": "NBA",
@@ -1346,14 +1166,14 @@
   {
     "data": "2026-12-26",
     "ora": "12:00",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
+    "sport": "Cricket",
+    "competizione": "Kin. Schedion",
+    "evento": "Garfield: I Tainia",
+    "paese": "Grecia",
+    "canale": "STAR",
+    "link": "https://www.star.gr/tv/live-stream",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Cricket (Kin. Schedion)."
   },
   {
     "data": "2026-12-26",
@@ -1371,13 +1191,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Albania",
     "canale": "SuperSport 3",
     "link": "https://www.digitalb.al/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1395,25 +1215,25 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Bosnia",
     "canale": "Arena Sport 1 BA",
     "link": "https://www.tvarenasport.ba/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Croazia",
     "canale": "Arena Sport 2 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1443,13 +1263,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1479,25 +1299,25 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Inghilterra",
     "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1515,13 +1335,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1587,13 +1407,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Norvegia",
     "canale": "TV 2 Direkte",
     "link": "https://play.tv2.no/",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1623,13 +1443,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Polonia",
     "canale": "TVP Sport",
     "link": "https://sport.tvp.pl/",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1647,13 +1467,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1671,37 +1491,37 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Serbia",
     "canale": "Arena Premium 3 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Aldershot Town - Woking",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Eastleigh - Worthing",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1719,13 +1539,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1743,13 +1563,13 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Sheffield United - Middlesbrough",
     "paese": "USA",
     "canale": "CBS Sports Golazo",
     "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1791,13 +1611,13 @@
     "data": "2026-12-26",
     "ora": "14:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Ebbsfleet United - Dagenham & Redbridge",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -1995,13 +1815,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Croazia",
     "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2067,13 +1887,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Francia",
     "canale": "beIN SPORTS MAX 4",
     "link": "https://www.beinsports.com/fr-fr",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2091,13 +1911,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2247,13 +2067,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Polonia",
     "canale": "TVP Sport",
     "link": "https://sport.tvp.pl/",
     "tipo": "free",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2307,13 +2127,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Portogallo",
     "canale": "Sport TV 1",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2427,13 +2247,13 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Blackburn Rovers - Birmingham City",
     "paese": "Turchia",
     "canale": "S Sport",
     "link": "https://www.ssportplus.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2909,6 +2729,18 @@
     "sport": "Calcio",
     "competizione": "Scottish Premiership",
     "evento": "Kilmarnock - Rangers",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 1",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale. Record: Kilmarnock (5-3-11) vs Rangers (14-3-1) • Impianto: The BBSP Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:45",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
+    "evento": "Kilmarnock - Rangers",
     "paese": "Inghilterra",
     "canale": "Premier Sports 1",
     "link": "https://www.premiersports.com/",
@@ -3026,14 +2858,14 @@
   {
     "data": "2026-12-26",
     "ora": "19:00",
-    "sport": "Basket",
+    "sport": "NBA",
     "competizione": "NBA",
     "evento": "Portland Trail Blazers - Washington Wizards",
     "paese": "Lettonia",
     "canale": "TV6 LV",
     "link": "https://play.tv3.lv/",
     "tipo": "free",
-    "descrizione": "Incontro ufficiale di pallacanestro (NBA)."
+    "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In)."
   },
   {
     "data": "2026-12-26",
@@ -3046,18 +2878,6 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "19:50",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Virtus Bologna - Derthona Basket",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-26",
@@ -3106,18 +2926,6 @@
     "link": "https://www.disneyplus.com/",
     "tipo": "pay",
     "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
-    "sport": "Basket",
-    "competizione": "Serie A",
-    "evento": "Virtus Bologna - Derthona Basket",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "LBA Serie A Unipol: massimo campionato italiano di pallacanestro a 16 squadre."
   },
   {
     "data": "2026-12-26",
@@ -3433,18 +3241,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "22:15",
-    "sport": "Motorsport",
-    "competizione": "Dakar • Dakar",
-    "evento": "Dakar",
-    "paese": "Italia",
-    "canale": "Sky Sport Max",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Rally Dakar: la maratona motoristica più estrema del mondo tra deserto, dune e navigazione a roadbook."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "22:30",
     "sport": "Football Americano",
     "competizione": "NFL • Week 16",
@@ -3502,18 +3298,6 @@
     "link": "https://www.espn.com/watch/",
     "tipo": "pay",
     "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "23:58",
-    "sport": "NBA",
-    "competizione": "NBA",
-    "evento": "Brooklyn Nets - New Orleans Pelicans",
-    "paese": "Portogallo",
-    "canale": "Sport TV 1",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In)."
   },
   {
     "data": "2026-12-27",
@@ -3625,99 +3409,147 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Bormio",
+    "evento": "Discesa Libera Uomini - Bormio",
+    "paese": "Italia",
+    "canale": "Discovery+",
+    "link": "https://www.discoveryplus.com/it/sport",
+    "tipo": "pay",
+    "descrizione": "Discesa Libera di Coppa del Mondo FIS: prova regina della velocità su neve, oltre 130 km/h su manche unica."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Bormio",
+    "evento": "Discesa Libera Uomini - Bormio",
+    "paese": "Italia",
+    "canale": "HBO Max IT",
+    "link": "https://www.max.com/",
+    "tipo": "pay",
+    "descrizione": "Discesa Libera di Coppa del Mondo FIS: prova regina della velocità su neve, oltre 130 km/h su manche unica."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Germania",
     "canale": "Sportdigital",
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
+    "evento": "Hearts - Hibernian",
+    "paese": "Grecia",
+    "canale": "Magenta Sport 1",
+    "link": "https://www.magentatv.gr/",
+    "tipo": "pay",
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Inghilterra",
     "canale": "Sky Sports Football",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Inghilterra",
     "canale": "Sky Sports Main Event",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Portogallo",
     "canale": "Sport TV 3",
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "Serbia",
     "canale": "Arena Premium 2 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
   },
   {
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Scottish Premiership",
     "evento": "Hearts - Hibernian",
     "paese": "USA",
     "canale": "CBS Sports Network",
     "link": "https://www.cbssports.com/cbssn/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e successivo split finale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:20",
+    "sport": "Ginnastica",
+    "competizione": "Ginnastica",
+    "evento": "Zappsport: Aflevering 26",
+    "paese": "Olanda",
+    "canale": "NPO 2",
+    "link": "https://npo.nl/start/live/npo-2",
+    "tipo": "free",
+    "descrizione": "Evento ufficiale di Ginnastica."
   },
   {
     "data": "2026-12-27",
@@ -4777,90 +4609,6 @@
   },
   {
     "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 1 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Francia",
-    "canale": "beIN SPORTS MAX 4",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Polonia",
-    "canale": "Eleven Sports 1 PL",
-    "link": "https://www.elevensports.pl/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Portogallo",
-    "canale": "Sport TV 2",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:00",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Marítimo - Braga",
-    "paese": "Svezia",
-    "canale": "TV4 SE",
-    "link": "https://www.tv4play.se/",
-    "tipo": "free",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
-    "ora": "19:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Gil Vicente - Arouca",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-28",
     "ora": "20:00",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
@@ -5295,13 +5043,13 @@
     "data": "2026-12-29",
     "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Forest Green Rovers - Solihull Moors",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-29",
@@ -5343,13 +5091,13 @@
     "data": "2026-12-29",
     "ora": "20:00",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Forest Green Rovers - Solihull Moors",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-29",
@@ -5595,37 +5343,37 @@
     "data": "2026-12-29",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Wealdstone - Eastleigh",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-29",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Boston United - Harrogate Town",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-29",
     "ora": "20:45",
     "sport": "Calcio",
-    "competizione": "Coppa di Turchia",
+    "competizione": "Calcio",
     "evento": "Boston United - Harrogate Town",
     "paese": "Serbia",
     "canale": "Arena Sport 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Ziraat Türkiye Kupası: coppa nazionale turca con gironi seguiti dalla fase ad eliminazione diretta."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-29",
@@ -5821,78 +5569,6 @@
   },
   {
     "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Francia",
-    "canale": "beIN SPORTS 1 FR",
-    "link": "https://www.beinsports.com/fr-fr",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Germania",
-    "canale": "Sportdigital",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Polonia",
-    "canale": "Eleven Sports 1 PL",
-    "link": "https://www.elevensports.pl/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Serbia",
-    "canale": "Arena Premium 2 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
-    "ora": "21:45",
-    "sport": "Calcio",
-    "competizione": "Liga Portugal",
-    "evento": "Benfica - Sporting Lisbona",
-    "paese": "Svezia",
-    "canale": "TV4 SE",
-    "link": "https://www.tv4play.se/",
-    "tipo": "free",
-    "descrizione": "Liga Portugal Betclic: massima divisione portoghese dominata storicamente da Benfica, Porto e Sporting."
-  },
-  {
-    "data": "2026-12-29",
     "ora": "23:30",
     "sport": "College Football",
     "competizione": "NCAA Football • Bowl / Playoff",
@@ -5972,6 +5648,18 @@
     "paese": "USA",
     "canale": "ESPN2",
     "link": "https://www.espn.com/watch/",
+    "tipo": "pay",
+    "descrizione": "NCAA Division I Men's Basketball: basket universitario USA che porta alla celebre March Madness di marzo."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "02:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "Pennsylvania - Michigan State",
+    "paese": "USA",
+    "canale": "FOX Deportes",
+    "link": "https://www.foxdeportes.com/",
     "tipo": "pay",
     "descrizione": "NCAA Division I Men's Basketball: basket universitario USA che porta alla celebre March Madness di marzo."
   },
@@ -6199,6 +5887,18 @@
     "evento": "Newcastle - Nottingham Forest",
     "paese": "Croazia",
     "canale": "Arena Sport 3 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
+  },
+  {
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Manchester Utd - Sunderland",
+    "paese": "Croazia",
+    "canale": "Arena Sport 5 HR",
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale)."
@@ -6826,6 +6526,18 @@
     "link": "https://www.nhl.com/info/nhl-network",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "00:00",
+    "sport": "College Basket (NCAA)",
+    "competizione": "NCAA Basket",
+    "evento": "St. John's - Providence",
+    "paese": "USA",
+    "canale": "FOX Deportes",
+    "link": "https://www.foxdeportes.com/",
+    "tipo": "pay",
+    "descrizione": "NCAA Division I Men's Basketball: basket universitario USA che porta alla celebre March Madness di marzo."
   },
   {
     "data": "2026-12-31",
