@@ -1,5 +1,5 @@
 {
-  "aggiornato": "24/12/2026 00:29",
+  "aggiornato": "24/12/2026 08:07",
   "totale": 58,
   "notizie": [
     {
@@ -322,22 +322,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
-      "fonte": "DAZN",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "19/12/2026",
-      "ora_str": "14:50",
-      "ts": 1797688200,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Europa League, Euro 2028, Mondiali 2030… beIN Sports lancia 15 nuovi canali da gennaio per trasmettere le sue nuove competizioni",
       "titolo_orig": "Ligue Europa, Euro 2028, Coupe du monde 2030… beIN Sports lance 15 nouvelles chaînes dès janvier pour diffuser ses nouvelles compétitions",
       "riassunto": "",
@@ -386,6 +370,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Milan-Como in chiaro e in esclusiva: Dazn prepara un altro weekend di grande calcio",
+      "titolo_orig": "",
+      "riassunto": "La Gazzetta dello Sport",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd19LODZlbkxLczJSX1d0cGcxUVppOU5MWHpFa002YkI5YlY4Z1dZU3hzSG5TZlF4blhaYTRsaVAzSWRGdkI1RDhRd0RVaDUtOUJwSnJTU0FVUC1xXzZ1dnc3aTRaVFYwUnhYVXFuTFN1ZFNidzJucm0wZVZCNFNlWXljOWJQelpTMHdfbXR5eXNvVkNxN1VQS2NxeWJOdE42czd1b0V1bUUwMkxIbEZrblczemVsbTZoZzBVWkhOS1BqajRXRDc0a3dHUUl3Xzd1VVhXWE9YaEZwSTVM0gHiAUFVX3lxTE1oVWoxVldtZEVuYlV0eWFPVWN6MVJCT0VFNVNoSERwNVpWU2tqb29IcEFkQmtVc2FZc21JdExDV2xNRHhlYjdsQlJKbmF2VXViX2JuSEl3ZWlDcEpHSXdUcHB5c0RuemZUNEUwbThHcndMWDFVM1gyNGNzS3dFUmdoeFhQNS0zVFFUMHFRTGRkRjBwZHQyWmNGUVVNSGFldWxFQ1NWUTF0WERzRWZrSUhnb2tNQ05GVHNRaEtrMFlaWUw3Z2JmUERpZWxBYkxGazd0eXNqQUpmNFhtQTBJbU91VlE?oc=5",
+      "fonte": "La Gazzetta dello Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "18/12/2026",
+      "ora_str": "17:18",
+      "ts": 1797610703,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
       "titolo_orig": "Coupe de France: France Télévisions prolonge ses droits TV jusqu’en 2031",
       "riassunto": "",
@@ -426,20 +426,6 @@
       "data_str": "17/12/2026",
       "ora_str": "21:55",
       "ts": 1797540908,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Calcio. 260 milioni di euro a stagione... I diritti tv scozzesi valgono sempre di più e ormai sono vicini a quelli della Ligue 1",
-      "titolo_orig": "Football. 260 millions d’euros par saison… Les droits TV écossais valent de plus en plus cher et talonnent désormais ceux de la Ligue 1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQeXotejU5T2l5MTFIVmY0MEVNTGxWWVZkbGJuLWo3MU1PV3Z5dUNNRDlQQmwwaEZncTdRQmcyemtveFFVWF8zdTlBaDUxWUgtbWIwaEJXMHFYeklkQUduYmNGVWtBOFhDVFFuVW9hNU1iTDJybzFIR2ZPaXJUVlNNTzFraG0wejc5U203T1N1cXB5VFdva1ZESlF4TDBlM0c3SWNKVnpQa2VDT2V5cFpkQTFKVzBPYl9fbkdRNVRNLXlBUkhxLTQ1Z0xxbHRkcGR6R0ZVeVE2VHBNRl85Wk9Xb1Fub1pNRjRMTnoxblZ6Y3A3a3oxNVFLaUt0MEp4Q1daMHREc182UHZzbnZ3VTdPSGsxUVktN3dhLVcxa1NkV29NVmRMU1JKQnB2dGpFSzNDS09Ga0RZcVlYOFRwZkE4REFn?oc=5",
-      "fonte": "Ouest-France",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "19:05",
-      "ts": 1797530700,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -760,22 +746,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "DAZN raddoppia le partite di Serie A gratis: Lazio-Roma e Milan-Como in chiaro a dicembre",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRE1IWFh6R3V4WHRFVWQ3Y1JWb1Q0R2w4eDBLN0hmX2lCU3BQS1UyUHFMOWRjTkxxbzFlOXcxV0hob3BtUWxMSjB2NF93T2lxcE5mRENUMGduOE5DUWQtWUdranNOYjUzQnd4Mld3TmZNVWRwX0lpbHNld1d3Vk5hOWRmWmItOG9UcTI2SjdjWTVCbFdvaVhRWnBZcG8yYjRLbExDR3JhLWtEZXVwMFk2amplcE8tYmVfbEdVTFVoaWt1T2Yxb3ZQd09aM2g?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -838,23 +808,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
-      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
       "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
       "riassunto": "",
@@ -867,6 +820,23 @@
       "ts": 1796803200,
       "canali": [
         "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV: beIN Sports rivede al rialzo la propria offerta per strappare la Ligue 1 a Disney+",
+      "titolo_orig": "Droits TV: beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdTZkQmphNGw0Ym1uT05GWTZCVGE1dmZndW9SS01aSS1hNVN0cTBDeVFWbGwyc3Vtc3V2MnhQT1pIMzZfMGtibUFhbUJmczZ0cEpQQWcxMDg0Zktpb1lXdUd6d3FWYXdWWWZyV1VFZjAycnNlSFE2OTBzWkdHVy11U2JfYmlsZzdNQVd3SDNLbzhFX0RaX0xmUjd0YW85aGhkelN0cFFNVUZJUUNHSnZhdkxXMjduUWs3ZTMwMU9xUVg5aHkyNG1Hd05qSFpzQQ?oc=5",
+      "fonte": "Foot Mercato",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Disney+",
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
@@ -888,6 +858,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
+      "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
       "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "",
@@ -902,17 +886,34 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
-      "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
+      "titolo": "VIDEO. Diritti TV: quale impatto per i club di Ligue 1? - Fase 2 Ligue 1",
+      "titolo_orig": "VIDEO. Droits TV: quel impact pour les clubs de Ligue 1? - Stade 2 Ligue 1",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHFKNXQwVnhtSGl3UFkyNU4xMVdQQmxYMUVRamJtYmoyREJpX3R5QlFfTTFFQjJEd2tfMF9qaVpPV0RoQ3VSY1dvY3d3bXNOOG9nTFUtSmZTclIyU01VdUl0UnRDbnlxdnBjUW5obnV5VEFtbGtsNEtuWkxLeVkzbmtIZXdiWmRNVDlNWm1vNGJLbzdQVHB5WHAzOVFCbFB4NWRnaUtCMk9kcThnZzlTZHVDaGJqY3ZBelEyWERrUVJXekU4TVpFdW5hUVVwc2s5aUNOcEt3eTN4THRSQllEVGR3dUxYbVRWdmtfS3NTcXkzT0ZDY0hTc09R?oc=5",
-      "fonte": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1JvWGcyY2NaTHYwb0Nqa0EwZjBzSFlNX1p0RndrWmx6dmFfSjlJUkVia3Zzai1LMVFyNnEwejJJZnZub0FJaVVsZGJ6Q1VNYXlFRUMxT1Ywbl9mU2h0SlN6SHBhUVljWUNtUS1lV080dHFocGtjMWYwVml3cGUxT1ZGdkROZUFPQzVKLVRGSkZwWHUxNXVqOHNHOEUwRERzdWFEZGpYZm8zUQ?oc=5",
+      "fonte": "France TV",
       "categoria": "COPPE",
       "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
       "ts": 1796803200,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Cda in tempesta e occhi puntati su Canal+: dietro le quinte dell'assegnazione dei diritti tv L1 a beIN Sports",
+      "titolo_orig": "Conseil d'administration houleux et regards tournés vers Canal+: les coulisses de l'attribution des droits TV de la L1 à beIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRjdwaVBhaHZCcDBIX1lVYzB3bUpDNmM4STd3ZGRfY05od3VrVTlHYzZKbXl1c1FIZ3A2WGVQa25LY0Q0akxBY0YteTZnSFZ6ZEFyaUh5Mmk1UlJiTFBwMzJPU1VtM2M2YmtLSTVpVGRPMHhVenAtbDlGQzVKS2NiYmdTOExLc2pCdEtaaHItNlFDUGdMYVIwaVBkRUVDZTcwcXNYeEVaQUN0R05PeGl3b2tVRGpueGV6b3g4aEhNWWNLMHRyODhaTFE1S2QtWTNla3NhNlN2QnpRYzBpbXgwdzlsTnQwTmRudEh2VVk2UGpnVDZLb0MzVHMwWHA5cXZxYXRFV2tieW1NeWRKZ2pNQ0RPLUJFQXRF?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "canali": [
+        "Canal+",
+        "beIN Sports"
+      ],
       "lingua": "Tradotta IT"
     }
   ]

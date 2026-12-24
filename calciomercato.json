@@ -1,39 +1,94 @@
 {
-  "aggiornato": "24/12/2026 00:30",
-  "totale": 43,
+  "aggiornato": "24/12/2026 08:08",
+  "totale": 45,
   "notizie": [
     {
-      "titolo": "Dolomiti Bellunesi alla caccia di esperienza: Sampirisi vicino alla firma. Piace Finotto",
-      "riassunto": "La Dolomiti Bellunesi guarda in Serie B per rinforzarsi in vista del girone di ritorno e poter così abbandonare l’ultimo posto in classifica e andare alla caccia della salvezza.",
-      "url": "https://www.tuttomercatoweb.com/serie-c/dolomiti-bellunesi-caccia-esperienza-sampirisi-firma-piace-finotto-2306819",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "✅ Ufficiale",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "00:19",
-      "ts": 1798067988
-    },
-    {
-      "titolo": "Crystal Palace, Mateta si ferma per infortunio. E Frank esclude la cessione al Man United",
-      "riassunto": "Brutte notizie per il Crystal Palace in vista della sfida di Premier League contro l'Arsenal.",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/crystal-palace-mateta-ferma-infortunio-frank-esclude-cessione-man-united-2306787",
+      "titolo": "Serie C, 24 cambi in panchina nel girone d'andata. Un dato curioso accomuna i tre gironi",
+      "riassunto": "Anche l'ultima giornata del 2026 ha lasciato il segno sulle panchine della Serie C.",
+      "url": "https://www.tuttomercatoweb.com/serie-c/serie-c-24-cambi-panchina-girone-andata-dato-curioso-accomuna-gironi-2306127",
       "fonte": "TUTTOmercatoWEB",
       "categoria": "🌍 Estero & Altri",
       "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "23:56",
-      "ts": 1798066588
+      "data_str": "24/12/2026",
+      "ora_str": "07:49",
+      "ts": 1798094940
     },
     {
-      "titolo": "De Roon può rinnovare con la Roma: \"Vedremo a gennaio o febbraio, perché no?\"",
-      "riassunto": "La Roma valuta il possibile prolungamento di Marten De Roon, centrocampista olandese arrivato la scorsa estate dall'Atalanta.",
-      "url": "https://www.tuttomercatoweb.com/serie-a/de-roon-rinnovare-roma-vedremo-gennaio-febbraio-no-2306801",
+      "titolo": "Abraham-Frosinone, Raimondo-Bologna. E Dovbyk? C'è l'Udinese in pressing",
+      "riassunto": "A differenza degli anni passati, o della tradizione, quando il valzer dei centravanti risuonava sempre verso la mezzanotte della sessione del calciomercato, stavolta i numeri nove si stanno muovendo, o muoveranno,...",
+      "url": "https://www.tuttomercatoweb.com/serie-a/abraham-frosinone-raimondo-bologna-dovbyk-udinese-pressing-2306566",
       "fonte": "TUTTOmercatoWEB",
       "categoria": "🇮🇹 Serie A",
       "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "23:45",
-      "ts": 1798065941
+      "data_str": "24/12/2026",
+      "ora_str": "07:45",
+      "ts": 1798094700
+    },
+    {
+      "titolo": "Bernasconi-Atalanta, i nerazzurri fanno muro per gennaio. La situazione",
+      "riassunto": "Il mercato è sempre più vicino e le voci, abbastanza intense, si fanno sentire anche in casa Atalanta: ad oggi in piena valutazione sui reparti.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/bernasconi-atalanta-offerte-juve-calciomercato-serie-a-mercato-giuntoli-sarri-2306697",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:38",
+      "ts": 1798094280
+    },
+    {
+      "titolo": "Cardinale ha fatto una promessa sul mercato del Milan e Scaroni l'ha ribadita",
+      "riassunto": "“Mi pare l’abbia detto Gerry Cardinale e che non abbia dubbi su questo”.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/cardinale-scaroni-promessa-mercato-milan-gennaio-difensore-gila-ganiou-2306714",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:30",
+      "ts": 1798093839
+    },
+    {
+      "titolo": "Lazio, si guarda (comunque) al mercato. La priorità resta il riscatto di Frattesi",
+      "riassunto": "Intanto un primo posto in classifica.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-guarda-comunque-mercato-priorita-resta-riscatto-frattesi-2306825",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:20",
+      "ts": 1798093200
+    },
+    {
+      "titolo": "Creare capitale rinunciando al bomber (ma in prestito): Frosinone saluta Raimondo?",
+      "riassunto": "Sarebbe e sarà una mossa coraggiosa, quella del Frosinone.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/creare-capitale-rinunciando-bomber-ma-prestito-frosinone-saluta-raimondo-2306563",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🌍 Estero & Altri",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:15",
+      "ts": 1798092900
+    },
+    {
+      "titolo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
+      "riassunto": "Arrivato alla Juventus dal Lille nel settembre 2025 per una cifra di 14,3 milioni di euro più bonus fino a toccare quota 20 milioni, l'esterno offensivo kosovaro, Edon Zhegrova, non è mai riuscito a ritagliarsi uno...",
+      "url": "https://www.tuttomercatoweb.com/calciomercato/besiktas-pressing-zhegrova-juventus-valuta-cessione-2306826",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:08",
+      "ts": 1798092511
+    },
+    {
+      "titolo": "La Fiorentina e la strategia sul mercato: Mastantuono può tornare al Real, occhio a un esterno offensivo",
+      "riassunto": "Il momento in casa Fiorentina è molto delicato.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-strategia-mercato-possibili-colpi-servono-uscite-2306742",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "07:01",
+      "ts": 1798092071
     },
     {
       "titolo": "Esclusiva: panchina Vicenza, contatti con Liverani. E il Lecce…",
@@ -45,6 +100,17 @@
       "data_str": "23/12/2026",
       "ora_str": "23:15",
       "ts": 1798064132
+    },
+    {
+      "titolo": "Mastantuono-Fiorentina, possibile interruzione del prestito? Com'è andata fin qui la sua avventura viola",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWhsY0FaMEdPUDQyV1Q3dW9sRjRZNkhkMURrclJiTHBxb1Z0MjBJangxY1c5emMyN25HbFdGZUoyRlRTWEd4RUxpR3kwUU96TmRkcGlsUk16NERMTUh4QjVkSWlzeEM3alVPTU1SR1lpTTVqMWswQTVVbWdpN29LU2czeXBzVkZwS1VaMUw5RXYycmFaNElmdllCWmNpQWtQbVRvYWxPbVJYTEhnZVp2ZnlqcWRiR2J1Q1REU3U4OVdjbFN1VXRoMg?oc=5",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:00",
+      "ts": 1798063200
     },
     {
       "titolo": "Esclusiva: Scamacca può partire in assenza di rinnovo. Piace anche al Milan",
@@ -67,17 +133,6 @@
       "data_str": "23/12/2026",
       "ora_str": "21:45",
       "ts": 1798058701
-    },
-    {
-      "titolo": "Mastantuono-Fiorentina, possibile interruzione del prestito? Com'è andata fin qui la sua avventura viola",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWhsY0FaMEdPUDQyV1Q3dW9sRjRZNkhkMURrclJiTHBxb1Z0MjBJangxY1c5emMyN25HbFdGZUoyRlRTWEd4RUxpR3kwUU96TmRkcGlsUk16NERMTUh4QjVkSWlzeEM3alVPTU1SR1lpTTVqMWswQTVVbWdpN29LU2czeXBzVkZwS1VaMUw5RXYycmFaNElmdllCWmNpQWtQbVRvYWxPbVJYTEhnZVp2ZnlqcWRiR2J1Q1REU3U4OVdjbFN1VXRoMg?oc=5",
-      "fonte": "TUTTOmercatoWEB",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "21:45",
-      "ts": 1798058700
     },
     {
       "titolo": "Ufficiale: Prestianni rinnova con il Benfica",
@@ -124,6 +179,17 @@
       "ts": 1798038394
     },
     {
+      "titolo": "Da Coutinho a due obiettivi di Milan e Juve: la top 10 degli acquisti di sempre a gennaio all'estero",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVhNbHZhcmMzVU50bnJndS1BUmFtZ2Vta09RazNRRC1PZWxfdjNFeC1qUGx1MGhSR2hyUFRXWl9DTEt2RDNxSkVKVFFwUGRreTMyWnJKWFZZdV9PLW5FajdXVVJ0bWpaZVNwOWsxcEhXSEdaaTVIZ1FWNWtrT2tKNUszSVQxWGVfaXlaZVpqRHlOaC10WldLZk9ycDVscTNwVVFuT3ZaNzBRR080RkpMRGMxV3FkT3Y3OHd5bm1Nclctai1mM3B3eGJfbXpaT3JpTUttUUtHVUR2bjUyWlhaZ0tVeVU3TUpnYmJ3?oc=5",
+      "fonte": "Calciomercato",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "15:17",
+      "ts": 1798035420
+    },
+    {
       "titolo": "La Roma prepara il rinnovo di Malen: sarà il più pagato della rosa. Sullo sfondo lo United",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHM2LTdFMjFEdjRUSFZPVXVKLUZvRjg0REtOa0RHdWFnWWJuQnpxUm5XT0VLUVBuUUFKVVN1N3FfTkdLQk9LQUhvRTJSc3NBb2dkTjZzSDVJNlFKejhOM0xTTnNFdm5QS1RFcTZaa0lzTDlXcl9LRE9nZUZ2ZkIzdG94dlN1WnQ2eTgtNnA4cG0zN2tsR2F2QmN5MEFQRUVpM1E?oc=5",
@@ -133,6 +199,17 @@
       "data_str": "23/12/2026",
       "ora_str": "15:00",
       "ts": 1798034401
+    },
+    {
+      "titolo": "Lotito vuole blindare Gattuso alla Lazio: sul tavolo il rinnovo fino al 2029. Il tecnico prende tempo",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTdwZXRYckRVYjJybDV4dnI1OGItX3RaWFVwSXNINWJNTV85bWpZU1d4ZEV2dVRGMDlCNHVVSWFMRE1WOXVMclQzY1pfX2w4U0l0b1BVcWZ5Y0JlYmZCNGxRWWIydVNqcWNzOXdCc1p3NTNuY01fSVFLaGhsTlBNUEtfZlk0RkpYNlh5c2R5NFVkQmJGT1dFQWxyVFBFdWduRFctOHZOdzVzSGFKWmY4X2RwRlVzQ19oUmc?oc=5",
+      "fonte": "TUTTOmercatoWEB",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:23",
+      "ts": 1798032185
     },
     {
       "titolo": "Lazio, Lotito ora punta al rinnovo di Gattuso: durata e cifre",
@@ -232,17 +309,6 @@
       "data_str": "22/12/2026",
       "ora_str": "17:04",
       "ts": 1797955467
-    },
-    {
-      "titolo": "Edoardo Camporese - Calciomercato",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWE2S201cTR3UHZtU1RpTUlLelZ6MEttZm96enViZkVmNlhsTlNHOFpOOF9TeWxCOW5ZOGxaNEFsVE5lYmhyY0NHQS1DZVFGMzJSSmlDRmFsNDlLQXlIWXVMT09fLUc2SFpuYzVFZUI4MGVCVFV0VHgxaFZBeUdUcVVEWU5qT1pEVWlv?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "15:51",
-      "ts": 1797951060
     },
     {
       "titolo": "Ausilio vicino alla firma con il Tottenham",
@@ -430,50 +496,6 @@
       "data_str": "21/12/2026",
       "ora_str": "14:55",
       "ts": 1797861321
-    },
-    {
-      "titolo": "Milan, nuovo contatto con l'agente di Rabiot: Cardinale accelera sul rinnovo del centrocampista francese",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbnFqOU1fSThBMml4d3lzRElMV3A2QU5KeGNXSGR3b0FDSjVQMEc2djJOT1dPNW42Qk1WZ2I1bXpucGdLbVk5T054YmFVS3YydVUzQTdmSlRtUUU1NWliWUw1bVVLVFpxMmVkM2l2N0FTbndvSFZQZmRnYzhFTUZJWlp6WFY4TExnTUptYXVUQ2lyanZGQ0xIa1ljako2d1J0OExNZWx3MEFSN2QxMGd4NlBMQU9Xb09CZElvVlh3dHIxUDlRdXVzZlAxbzF2N25ZbHU0WDFUcTE4Nm1SUFdBSDdmLXhUY3J3S2dDdHJwMzEwQQ?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "21/12/2026",
-      "ora_str": "12:31",
-      "ts": 1797852688
-    },
-    {
-      "titolo": "Mercato Inter, chi può prendere in difesa: da Mosquera a Simakan",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3BfZlNSUEpfUVRaZUFCLXFBa1QxQVE2M3VQT0pSNnRyc3RqOEJmdFk1cjlBbHRCRGZOeWt4MHhPZXVNSGdzRHhveHp5bDJjWnZ1c2pjMERhVXpBaVNibF9TQzAyMHVNU1Q0RDZ3ZklRd3pqbE5seXRqNlJGUXgzRk1ZRVlKQkgxUUpWMVVWckctMHNacWRqSVJ4SVhWM2ZqSTBUdGUzZzZvVFNxcnpwekpYQmF1U0szbTZ2Vw?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "20:20",
-      "ts": 1797794446
-    },
-    {
-      "titolo": "Romano: \"Il Newcastle apre alla cessione di Woltemade a titolo definitivo dopo la fine del prestito alla Juventus\". Le cifre",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNb3RJaWRFQW1GOHFBSm81QUMxbmZEV29xR0hzXzJpTkZyZ1dNeGpGSUVUdHVaSzBqTTZCVTQzbEdPTEJoX3RlaTZ3Q0d4aUtsY3dsTlJmWGJCTHNRVHFEcEE1SHctdnloNlY5SWRhNmcxM1ZETXVYclMwc3NZMWhEYzAxbnNRSWp6dks4LWZCYnAyYTlLVmxFY1prVXFwNUV2bHl5d1Z4QXl5b0RrZmRJWURNaGt1aldmTDhhTGtNTTFXQkpKTC1KNWJtQVRYSVA4X2ZVa1Zsako2STRxcDNnRjExM2R6VnIzVlRWY3h4aDhLeVU0bGd0aC1JQ0tOTkYtSGg0ajJObXNCUQ?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "18:04",
-      "ts": 1797786275
-    },
-    {
-      "titolo": "Lecce, ora è ufficiale: risolto il contratto di Di Francesco",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3FtS3NHTmVjZHFITm52M1ZIUzJJRllBbFYwTzFDVUVKbnR5RE9IM0xPZmxXdGhsanNHV0Y2TVUwc2FqN1Nhd3hIWFRYckR3X1o4SHpHdDFTYVNzOHlEV0MwclRoQldCVm90cUg0ZVlvWUhkOFk2UGVhcnFLMG5nVWFfTVhSWmJvT0xDWFNuQk5pTzNpb2JrLTF6cnMzY09yT1NLRElkYmZSTlFWdmFRM3U4UkpmLWs?oc=5",
-      "fonte": "Calciomercato",
-      "categoria": "✅ Ufficiale",
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "15:03",
-      "ts": 1797775439
     }
   ]
 }
