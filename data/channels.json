@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:06:31.624759+00:00",
+  "generated_at_utc": "2026-12-25T21:09:38.062027+00:00",
   "channels": [
     {
       "id": "albania_art_sport_1",
@@ -730,6 +730,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.dazn.com/it-IT/home"
+    },
+    {
+      "id": "dazn_free_spagna_dazn_app_gratis_es",
+      "name": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dazn.com/es-ES/home"
     },
     {
       "id": "danimarca_dr_1",
@@ -5072,6 +5082,26 @@
       "link": "https://www.trutv.com/"
     },
     {
+      "id": "ucraina_setanta_qazaqstan_cis",
+      "name": "Setanta Qazaqstan [CIS]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_1_hd_eu",
+      "name": "Setanta Sports 1 HD [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
       "id": "ucraina_setanta_sports_1_ua",
       "name": "Setanta Sports 1 UA",
       "country": "Ucraina",
@@ -5082,8 +5112,78 @@
       "link": "https://app.setantasports.com/"
     },
     {
+      "id": "ucraina_setanta_sports_1_eu",
+      "name": "Setanta Sports 1 [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_2_hd_eu",
+      "name": "Setanta Sports 2 HD [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
       "id": "ucraina_setanta_sports_2_ua",
       "name": "Setanta Sports 2 UA",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_2_eu",
+      "name": "Setanta Sports 2 [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_premium_eu",
+      "name": "Setanta Sports Premium [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_ukraine_plus_eu",
+      "name": "Setanta Sports Ukraine + (на укр.) [EU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_ukraine_plus_ua_ru",
+      "name": "Setanta Sports Ukraine + [UA-RU]",
+      "country": "Ucraina",
+      "tz": "Europe/Kyiv",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "ucraina_setanta_sports_ukraine_eu",
+      "name": "Setanta Sports Ukraine [EU]",
       "country": "Ucraina",
       "tz": "Europe/Kyiv",
       "tier": "pay",
