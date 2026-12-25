@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T20:40:09.507080Z",
+  "updated_at_utc": "2026-12-25T20:43:07.831504Z",
   "retention_days": 30,
-  "count": 165,
+  "count": 170,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -32,8 +32,16 @@
       "start_utc": "2026-12-25T12:00:00Z"
     },
     {
+      "sig": "ciclismo|ciclocrossdonneliteheusdenzolder|w",
+      "start_utc": "2026-12-25T12:30:00Z"
+    },
+    {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
       "start_utc": "2026-12-25T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossuominiliteheusdenzolder|m",
+      "start_utc": "2026-12-25T14:00:00Z"
     },
     {
       "sig": "nba|newyorkknicks-sanantoniospurs|",
@@ -117,6 +125,10 @@
     },
     {
       "sig": "calcio|middlesbrough-sheffield|",
+      "start_utc": "2026-12-26T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossdonnelitegavere|w",
       "start_utc": "2026-12-26T12:30:00Z"
     },
     {
@@ -512,6 +524,10 @@
       "start_utc": "2026-12-27T12:30:00Z"
     },
     {
+      "sig": "ciclismo|ciclocrossdonnelitenamur|w",
+      "start_utc": "2026-12-27T12:30:00Z"
+    },
+    {
       "sig": "ciclismo|ciclocrossnamur|",
       "start_utc": "2026-12-27T12:30:00Z"
     },
@@ -533,6 +549,10 @@
     },
     {
       "sig": "calcio|chelsea-coventry|",
+      "start_utc": "2026-12-27T14:00:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossuominilitenamur|m",
       "start_utc": "2026-12-27T14:00:00Z"
     },
     {
