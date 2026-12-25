@@ -5538,5 +5538,35 @@
       "stlouisblues"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "bostonbruins",
+      "newyorkislanders"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "londonlions",
+      "ubtclujnapoca"
+    ],
+    "comp": "Eurocup"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "17:30",
+    "sport": "Basket",
+    "pair": [
+      "siauliai",
+      "turktelekomankara"
+    ],
+    "comp": "Eurocup"
   }
 ]
