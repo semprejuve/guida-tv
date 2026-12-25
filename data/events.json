@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-25T22:10:41.105979Z",
+  "generated_at_utc": "2026-12-25T22:14:07.559850Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 146,
+  "count": 147,
   "events": [
     {
-      "id": "football_americano:2026-12-25:sandiegost-unlv",
+      "id": "football_americano:2026-12-25:sandiegostateaztecs-unlvrebels",
       "start_utc": "2026-12-25T00:00:00Z",
       "end_utc_est": "2026-12-25T03:20:00Z",
       "date_rome": "2026-12-25",
@@ -445,7 +445,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-25:chicagobears-greenbaypackers",
+      "id": "football_americano:2026-12-25:bears-packers",
       "start_utc": "2026-12-25T18:00:00Z",
       "end_utc_est": "2026-12-25T21:20:00Z",
       "date_rome": "2026-12-25",
@@ -720,12 +720,6 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "australia_channel_7",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_premier_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -754,12 +748,6 @@
       "note": "",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "australia_channel_7",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
@@ -875,7 +863,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:rams-seahawks",
+      "id": "football_americano:2026-12-26:losangelesrams-seattleseahawks",
       "start_utc": "2026-12-26T01:15:00Z",
       "end_utc_est": "2026-12-26T04:35:00Z",
       "date_rome": "2026-12-26",
@@ -1191,7 +1179,7 @@
       ]
     },
     {
-      "id": "cricket:2026-12-26:ms-ps",
+      "id": "cricket:2026-12-26:melbournestars-perthscorchers",
       "start_utc": "2026-12-26T10:15:00Z",
       "end_utc_est": "2026-12-26T15:15:00Z",
       "date_rome": "2026-12-26",
@@ -1205,12 +1193,6 @@
       "note": "Impianto: Perth Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "australia_channel_7",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "inghilterra_sky_sports_mix",
           "tier": "pay",
@@ -2049,7 +2031,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:cerclebrugge-kvkortrijk",
+      "id": "calcio:2026-12-26:cerclebruggeksv-kvkortrijk",
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
@@ -2317,7 +2299,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:northwesternwildcats-virginiacavaliers",
+      "id": "football_americano:2026-12-26:northwestern-virginia",
       "start_utc": "2026-12-26T17:00:00Z",
       "end_utc_est": "2026-12-26T20:20:00Z",
       "date_rome": "2026-12-26",
@@ -2346,7 +2328,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:ohleuven-westerlo",
+      "id": "calcio:2026-12-26:kvcwesterlo-ohleuven",
       "start_utc": "2026-12-26T17:15:00Z",
       "end_utc_est": "2026-12-26T19:15:00Z",
       "date_rome": "2026-12-26",
@@ -2629,7 +2611,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-26:portlandtrailblazers-washingtonwizards",
+      "id": "nba:2026-12-26:trailblazers-wizards",
       "start_utc": "2026-12-26T18:00:00Z",
       "end_utc_est": "2026-12-26T20:35:00Z",
       "date_rome": "2026-12-26",
@@ -2791,7 +2773,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:standardliege-unionstgilloise",
+      "id": "calcio:2026-12-26:standardliege-unionsg",
       "start_utc": "2026-12-26T19:45:00Z",
       "end_utc_est": "2026-12-26T21:45:00Z",
       "date_rome": "2026-12-26",
@@ -2933,7 +2915,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:illinois-northcarolina",
+      "id": "football_americano:2026-12-26:illinoisfightingillini-northcarolinatarheels",
       "start_utc": "2026-12-26T20:30:00Z",
       "end_utc_est": "2026-12-26T23:50:00Z",
       "date_rome": "2026-12-26",
@@ -3026,7 +3008,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:cincinnatibengals-indianapoliscolts",
+      "id": "football_americano:2026-12-26:bengals-colts",
       "start_utc": "2026-12-26T21:30:00Z",
       "end_utc_est": "2026-12-27T00:50:00Z",
       "date_rome": "2026-12-26",
@@ -3102,7 +3084,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:centralmichiganchippewas-marshallthunderingherd",
+      "id": "football_americano:2026-12-26:cmichigan-marshall",
       "start_utc": "2026-12-26T22:30:00Z",
       "end_utc_est": "2026-12-27T01:50:00Z",
       "date_rome": "2026-12-26",
@@ -3131,7 +3113,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-26:floridapanthers-tampabaylightning",
+      "id": "hockey_su_ghiaccio:2026-12-26:lightning-panthers",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -3172,7 +3154,30 @@
       ]
     },
     {
-      "id": "nba:2026-12-26:nets-pelicans",
+      "id": "hockey_su_ghiaccio:2026-12-26:floridapanthers-tampabaylightning",
+      "start_utc": "2026-12-26T23:00:00Z",
+      "end_utc_est": "2026-12-27T01:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Florida Panthers - Tampa Bay Lightning",
+      "home": "Florida Panthers",
+      "away": "Tampa Bay Lightning",
+      "venue": "Amerant Bank Arena",
+      "note": "Impianto: Amerant Bank Arena",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2026-12-26:brooklynnets-neworleanspelicans",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -3366,29 +3371,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:devils-sabres",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Buffalo Sabres - New Jersey Devils",
-      "home": "Buffalo Sabres",
-      "away": "New Jersey Devils",
-      "venue": "KeyBank Center",
-      "note": "Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:buffalosabres-newjerseydevils",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
@@ -3400,7 +3382,7 @@
       "home": "Buffalo Sabres",
       "away": "New Jersey Devils",
       "venue": "KeyBank Center",
-      "note": "Impianto: KeyBank Center",
+      "note": "Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3435,7 +3417,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:minnesotawild-winnipegjets",
+      "id": "hockey_su_ghiaccio:2026-12-27:jets-wild",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -3447,6 +3429,29 @@
       "away": "Winnipeg Jets",
       "venue": "Grand Casino Arena",
       "note": "Record: Minnesota Wild (24-8-7) vs Winnipeg Jets (19-15-5) • Impianto: Grand Casino Arena",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:minnesotawild-winnipegjets",
+      "start_utc": "2026-12-27T00:00:00Z",
+      "end_utc_est": "2026-12-27T02:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Minnesota Wild - Winnipeg Jets",
+      "home": "Minnesota Wild",
+      "away": "Winnipeg Jets",
+      "venue": "Grand Casino Arena",
+      "note": "Impianto: Grand Casino Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3562,7 +3567,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:minnesotavikings-washingtoncommanders",
+      "id": "football_americano:2026-12-27:commanders-vikings",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T04:20:00Z",
       "date_rome": "2026-12-27",
@@ -3591,7 +3596,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:columbusbluejackets-washingtoncapitals",
+      "id": "hockey_su_ghiaccio:2026-12-27:bluejackets-capitals",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -3614,7 +3619,30 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:bulls-pistons",
+      "id": "hockey_su_ghiaccio:2026-12-27:columbusbluejackets-washingtoncapitals",
+      "start_utc": "2026-12-27T01:00:00Z",
+      "end_utc_est": "2026-12-27T03:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "02:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Washington Capitals - Columbus Blue Jackets",
+      "home": "Washington Capitals",
+      "away": "Columbus Blue Jackets",
+      "venue": "Capital One Arena",
+      "note": "Impianto: Capital One Arena",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2026-12-27:chicagobulls-detroitpistons",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -3643,7 +3671,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:dallasmavericks-phoenixsuns",
+      "id": "nba:2026-12-27:dallasmavericks-suns",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -3724,29 +3752,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:kings-mammoth",
-      "start_utc": "2026-12-27T03:00:00Z",
-      "end_utc_est": "2026-12-27T05:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "04:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Los Angeles Kings - Utah Mammoth",
-      "home": "Los Angeles Kings",
-      "away": "Utah Mammoth",
-      "venue": "crypto.com Arena",
-      "note": "Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: crypto.com Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:losangeleskings-utahmammoth",
       "start_utc": "2026-12-27T03:00:00Z",
       "end_utc_est": "2026-12-27T05:35:00Z",
@@ -3758,30 +3763,7 @@
       "home": "Los Angeles Kings",
       "away": "Utah Mammoth",
       "venue": "Crypto.com Arena",
-      "note": "Impianto: Crypto.com Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:goldenknights-sharks",
-      "start_utc": "2026-12-27T03:00:00Z",
-      "end_utc_est": "2026-12-27T05:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "04:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "San Jose Sharks - Vegas Golden Knights",
-      "home": "San Jose Sharks",
-      "away": "Vegas Golden Knights",
-      "venue": "SAP Center at San Jose",
-      "note": "Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
+      "note": "Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: Crypto.com Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3804,7 +3786,7 @@
       "home": "San Jose Sharks",
       "away": "Vegas Golden Knights",
       "venue": "SAP Center at San Jose",
-      "note": "Impianto: SAP Center at San Jose",
+      "note": "Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4282,12 +4264,6 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "australia_channel_9",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "germania_sport1",
           "tier": "free",
           "pre_game_min": 0,
@@ -4690,7 +4666,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:genk-lommel",
+      "id": "calcio:2026-12-27:lommel-racinggenk",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T17:00:00Z",
       "date_rome": "2026-12-27",
@@ -4900,7 +4876,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:manchesterutd-nottinghamforest",
+      "id": "calcio:2026-12-27:manchesterutd-nottmforest",
       "start_utc": "2026-12-27T16:30:00Z",
       "end_utc_est": "2026-12-27T18:30:00Z",
       "date_rome": "2026-12-27",
@@ -5909,7 +5885,7 @@
         {
           "channel_id": "australia_7mate",
           "tier": "free",
-          "pre_game_min": 4,
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -5986,7 +5962,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:newyorkrangers-stlouisblues",
+      "id": "hockey_su_ghiaccio:2026-12-27:blues-rangers",
       "start_utc": "2026-12-27T22:00:00Z",
       "end_utc_est": "2026-12-28T00:35:00Z",
       "date_rome": "2026-12-27",
@@ -5998,6 +5974,29 @@
       "away": "New York Rangers",
       "venue": "Enterprise Center",
       "note": "Record: St. Louis Blues (21-14-4) vs New York Rangers (19-16-3) • Impianto: Enterprise Center",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:newyorkrangers-stlouisblues",
+      "start_utc": "2026-12-27T22:00:00Z",
+      "end_utc_est": "2026-12-28T00:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "23:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "St. Louis Blues - New York Rangers",
+      "home": "St. Louis Blues",
+      "away": "New York Rangers",
+      "venue": "Enterprise Center",
+      "note": "Impianto: Enterprise Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
