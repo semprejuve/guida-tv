@@ -1,5 +1,5 @@
 {
-  "aggiornato": "25/12/2026 09:32",
+  "aggiornato": "25/12/2026 09:41",
   "totale": 56,
   "notizie": [
     {
@@ -727,20 +727,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
       "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
       "riassunto": "",
@@ -755,20 +741,17 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV Ligue 1: beIN Sports vince contro Disney+ e regala una boccata d'aria fresca ai club francesi",
-      "titolo_orig": "Droits TV de la Ligue 1: beIN Sports rafle la mise face à Disney+ et offre un bol d’air aux clubs français",
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnhYLWwxWEwtbk1vcFBXMVVUT1g5YmRuUmpoU1Y5WEFYb1VMMjlnWEc5a2xJaHFmemE4R1l3WHVDZVRmb1c0aXV2RGJUMUczTlFoVFFOaS1KZVlKQ1d5QTJvSUo5a2tpelBnSkxGeUo0akNpLTBQVGRZVnlLc3E1MkxyeTJIY2hoX3ZKLTk2UEhCMGtLYnlxcDVyTHREWHZYQ0ZuMzNuTXFyaEp6VTNBVG1TX0xDLU9LMEJya2lwSGJwT1JVZ0VpWnNybW4tTDZrRnYwb2E4Ny1tY21xRkF1aUcwQjFnaG42Ymc?oc=5",
-      "fonte": "Challenges",
-      "categoria": "COPPE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
       "italia": false,
-      "data_str": "08/12/2026",
+      "data_str": "09/12/2026",
       "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
+      "ts": 1796803200,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -784,6 +767,23 @@
       "ts": 1796716800,
       "canali": [
         "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV Ligue 1: beIN Sports vince contro Disney+ e regala una boccata d'aria fresca ai club francesi",
+      "titolo_orig": "Droits TV de la Ligue 1: beIN Sports rafle la mise face à Disney+ et offre un bol d’air aux clubs français",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnhYLWwxWEwtbk1vcFBXMVVUT1g5YmRuUmpoU1Y5WEFYb1VMMjlnWEc5a2xJaHFmemE4R1l3WHVDZVRmb1c0aXV2RGJUMUczTlFoVFFOaS1KZVlKQ1d5QTJvSUo5a2tpelBnSkxGeUo0akNpLTBQVGRZVnlLc3E1MkxyeTJIY2hoX3ZKLTk2UEhCMGtLYnlxcDVyTHREWHZYQ0ZuMzNuTXFyaEp6VTNBVG1TX0xDLU9LMEJya2lwSGJwT1JVZ0VpWnNybW4tTDZrRnYwb2E4Ny1tY21xRkF1aUcwQjFnaG42Ymc?oc=5",
+      "fonte": "Challenges",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "canali": [
+        "Disney+",
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
