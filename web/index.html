@@ -264,7 +264,7 @@
   <header>
     <h1>📺 <span class="title-gradient">Guida TV Sportiva</span></h1>
     <p class="hero-desc">
-      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, Europa, <strong>beIN MENA</strong>, <strong>Setanta</strong>, <strong>Eurosport EU</strong> e USA in ora italiana.
+      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, Europa, <strong>beIN MENA</strong>, <strong>Setanta</strong>, <strong>Eurosport EU</strong>, <strong>DAZN Free</strong> e USA in ora italiana.
     </p>
     <div class="hero-badges">
       <span id="heroStatsPill" class="hero-pill guide-badge" style="display:none;"></span>
@@ -287,7 +287,7 @@
 
     <section id="tabGuida" class="tab-section active">
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. beIN, Setanta, Eurosport) o nazione..." />
+        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. beIN, Setanta, Eurosport, DAZN Free) o nazione..." />
         <button type="button" id="searchClear" class="search-clear">✕</button>
       </div>
       <div class="filters-grid">
@@ -537,14 +537,15 @@
       "Boxe":"#dc2626","UFC & MMA":"#dc2626","Cricket":"#14b8a6","Snooker & Darts":"#14b8a6","Ciclismo":"#eab308","Hockey su ghiaccio":"#38bdf8"
     };
     const countryFlags = {
-      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","San Marino":"🇸🇲","MENA":"🇶🇦","Setanta Eurasia":"🌍",
-      "Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
+      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","DAZN Free Spagna":"🇪🇸⚡","DAZN Free Belgio":"🇧🇪⚡","DAZN Free Germania":"🇩🇪⚡","DAZN Free Portogallo":"🇵🇹⚡","San Marino":"🇸🇲",
+      "MENA":"🇶🇦","Setanta Eurasia":"🌍","Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
       "Spagna":"🇪🇸","Austria":"🇦🇹","Belgio":"🇧🇪","Olanda":"🇳🇱","Romania":"🇷🇴","Portogallo":"🇵🇹","Polonia":"🇵🇱",
       "Grecia":"🇬🇷","Bulgaria":"🇧🇬","Malta":"🇲🇹","Turchia":"🇹🇷","Rep. Ceca":"🇨🇿","Slovacchia":"🇸🇰","Ungheria":"🇭🇺",
       "Serbia":"🇷🇸","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱","Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰",
       "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿"
     };
     const ITALIA_COUNTRIES = ["Italia","DAZN Free Italia","San Marino"];
+    const DAZN_FREE_COUNTRIES = ["DAZN Free Italia","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo"];
     const MENA_EURASIA = ["MENA","Lettonia","Lituania","Ucraina","Setanta Eurasia"];
     const EU_COUNTRIES = ["Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia"];
 
@@ -579,7 +580,7 @@
     function formatShortDay(ds,ts){ if(ds===ts) return "Oggi"; const [y,m,d]=ds.split("-").map(Number); return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"}); }
     function timeToMinutes(o){ const m=/^(\d{1,2}):(\d{2})$/.exec((o||"").trim()); return m?parseInt(m[1],10)*60+parseInt(m[2],10):0; }
 
-    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p==="DAZN Free Italia"?2:(p==="MENA"?5:(EU_COUNTRIES.includes(p)?6:10)))); }
+    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="MENA"?5:(EU_COUNTRIES.includes(p)?6:10)))); }
     function hydrateEvent(ev){
       const chans = (ev.broadcasts||[]).map(b=>{
         const meta = channelsById[b.channel_id] || { id:b.channel_id, name:b.channel_id, country:"Europa", tier:b.tier||"pay", link:"#" };
@@ -596,7 +597,14 @@
     }
 
     function matchesSport(ev,sel){ return sel==="Tutti"||(SPORT_GROUPS[sel]?SPORT_GROUPS[sel].sports.includes(ev.sport):ev.sport===sel); }
-    function matchesCountryCh(c,sel){ return sel==="Tutti"||(sel==="ALL_ITALIA"?ITALIA_COUNTRIES.includes(c.country):(sel==="ALL_MENA_EURASIA"?MENA_EURASIA.includes(c.country):(sel==="ALL_EU"?EU_COUNTRIES.includes(c.country):c.country===sel))); }
+    function matchesCountryCh(c,sel){
+      if(sel==="Tutti") return true;
+      if(sel==="ALL_ITALIA") return ITALIA_COUNTRIES.includes(c.country);
+      if(sel==="ALL_DAZN_FREE") return DAZN_FREE_COUNTRIES.includes(c.country);
+      if(sel==="ALL_MENA_EURASIA") return MENA_EURASIA.includes(c.country);
+      if(sel==="ALL_EU") return EU_COUNTRIES.includes(c.country);
+      return c.country===sel;
+    }
     function matchesTimeSlot(ev,slot,nowMins){ if(slot==="tutti") return true; if(slot==="live") return ev.isLive; if(slot==="next2h") return ev.isLive||(ev.mins>=nowMins&&ev.mins-nowMins<=120); if(slot==="notte") return ev.mins<360; if(slot==="mattina") return ev.mins>=360&&ev.mins<780; if(slot==="pomeriggio") return ev.mins>=780&&ev.mins<1080; return ev.mins>=1080; }
     function filterEvChannels(ev){ return ev.channels.filter(c=>matchesCountryCh(c,selectedCountry)&&(selectedTipo==="tutti"||c.tier===selectedTipo)); }
     function isHiddenByManual(ev){ return manualHidden.some(h=>(!h.data||h.data===ev.date_rome)&&(!h.sport||h.sport.toLowerCase()===(ev.sport||"").toLowerCase())&&h.evento&&(ev.title||"").toLowerCase().includes(h.evento.toLowerCase())); }
@@ -614,9 +622,9 @@
       ss.value=(selectedSport==="Tutti"||SPORT_GROUPS[selectedSport]||uniq.includes(selectedSport))?selectedSport:(selectedSport="Tutti");
 
       const cs=document.getElementById("countrySelect"), uC=[...new Set(allEvents.flatMap(e=>e.channels.map(c=>c.country)))].sort();
-      cs.innerHTML=`<option value="Tutti">🌍 Tutte le nazioni</option><option value="ALL_ITALIA">🇮🇹 Tutto Italia</option><option value="ALL_MENA_EURASIA">🇶🇦🌍 beIN MENA &amp; Setanta</option><option value="ALL_EU">🇪🇺 Tutta Europa</option>`;
+      cs.innerHTML=`<option value="Tutti">🌍 Tutte le nazioni</option><option value="ALL_ITALIA">🇮🇹 Tutto Italia</option><option value="ALL_DAZN_FREE">⚡ Tutti i DAZN Free (IT/ES/BE/DE/PT)</option><option value="ALL_MENA_EURASIA">🇶🇦🌍 beIN MENA &amp; Setanta</option><option value="ALL_EU">🇪🇺 Tutta Europa</option>`;
       uC.forEach(c=>{ const o=document.createElement("option"); o.value=c; o.textContent=`${countryFlags[c]||"🌍"} ${c}`; cs.appendChild(o); });
-      cs.value=(["Tutti","ALL_ITALIA","ALL_MENA_EURASIA","ALL_EU"].includes(selectedCountry)||uC.includes(selectedCountry))?selectedCountry:(selectedCountry="Tutti");
+      cs.value=(["Tutti","ALL_ITALIA","ALL_DAZN_FREE","ALL_MENA_EURASIA","ALL_EU"].includes(selectedCountry)||uC.includes(selectedCountry))?selectedCountry:(selectedCountry="Tutti");
 
       const {dateStr:todayStr, ms:nowMs}=getRomeNow(), daysList=getDaysList(todayStr);
       if(!daysList.some(d=>d.dateStr===selectedDay)) selectedDay=todayStr;
