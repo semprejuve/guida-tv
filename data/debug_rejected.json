@@ -1,7 +1,597 @@
 {
-  "generated_at_utc": "2026-12-25T20:43:07.831504Z",
+  "generated_at_utc": "2026-12-25T20:46:20.716246Z",
   "sample_count": 600,
   "rejected": [
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Golf",
+      "title": "Jupiter Links Golf Club - Los Angeles Golf Club",
+      "channel": "ABC",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Golf",
+      "title": "Boston Common Golf - Motor City Golf Club",
+      "channel": "ESPN",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – New York Knicks-San Antonio Spurs",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – New York Knicks-San Antonio Spurs",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – Boston Celtics-Miami Heat",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – Boston Celtics-Miami Heat",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – Los Angeles Lakers-Philadelphia 76ers",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "sport": "NBA",
+      "title": "BASKET (NBA) – Los Angeles Lakers-Philadelphia 76ers",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "23:53",
+      "sport": "Sci Alpino",
+      "title": "Il GGG - Il Grande Gigante Gentile",
+      "channel": "Italia 1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:55",
+      "sport": "Ciclismo",
+      "title": "Pedalando contro vento: le pioniere del ciclismo",
+      "channel": "La7",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:10",
+      "sport": "Sci Alpino",
+      "title": "La Grande Vallata: L'Ombra Di Un Gigante Episodio 79",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:00",
+      "sport": "Bob & Skeleton",
+      "title": "Skeleton: Coppa Del Mondo 2026-2027 - Cortina: Mixed Team",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:55",
+      "sport": "Nuoto",
+      "title": "Nuoto: ISL All-Star Match 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:55",
+      "sport": "Ciclismo",
+      "title": "Radiocorsa",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:10",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom Maschile (1a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "11:00",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom Maschile (2a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "12:00",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Del Mondo 2026-2027 - Courchevel: Slalom (1a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:20",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Del Mondo 2026-2027 - Courchevel: Slalom (2a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:15",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Del Mondo 2026-2027 - m*****a Di Campiglio: Slalom Speciale (1a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:15",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa Del Mondo 2026-2027 - m*****a Di Campiglio: Slalom Speciale (2a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 1",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:45",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 2",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:15",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata Nordica: Coppa Del Mondo 2026-2027 - Ramsau: Mass Start",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:45",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata Nordica: Coppa Del Mondo 2026-2027 - Ramsau: Gundersen",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio Di Figura: Campionati Italiani 2026-2027 - Best Of Ice Skating",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:25",
+      "sport": "Bob & Skeleton",
+      "title": "Bob: Coppa Del Mondo 2026-2027 - Cortina: Bob A 4 Maschile (1a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:20",
+      "sport": "Bob & Skeleton",
+      "title": "Bob: Coppa Del Mondo 2026-2027 - Cortina: Bob A 4 Maschile (2a Manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:40",
+      "sport": "Snowboard",
+      "title": "Snowboard: Coppa Del Mondo 2026-2027 - Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "03:20",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio Di Figura: Campionati Italiani 2026-2027 - Best Of Ice Skating",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:10",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 1",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:30",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 2",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Coppa Del Mondo 2026-2027 - Antwerp: Elite Donne",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 1",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:50",
+      "sport": "Salto con gli Sci",
+      "title": "Salto Con Gli Sci: Coppa Del Mondo 2026-2027 - Engelberg: Gara 2",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:20",
+      "sport": "Snowboard",
+      "title": "Snowboard: Coppa Del Mondo 2026-2027 - Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "10:05",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio Di Figura: Campionati Italiani 2026-2027 - Best Of Ice Skating",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "12:00",
+      "sport": "Bob & Skeleton",
+      "title": "Skeleton: Coppa Del Mondo 2026-2027 - Cortina: Mixed Team",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:50",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio Di Figura: Campionati Italiani 2026-2027 - 3a Giornata: Programma Libero Uomini",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Coppa Del Mondo 2026-2027 - Gavere: Elite Uomini",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:30",
+      "sport": "Nuoto",
+      "title": "Nuoto: ISL All-Star Match 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:00",
+      "sport": "Pallavolo",
+      "title": "Pallavolo: SuperLega Credem Banca 2026-2027 - 12a Giornata: Cucine Lube Civitanova - Rana Verona",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Coppa Del Mondo 2026/27 - Ko",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:20",
+      "sport": "Snowboard",
+      "title": "Snowboard: Coppa Del Mondo 2026-2027 - Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:05",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio Di Figura: Campionati Italiani 2026-2027 - Best Of Ice Skating",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "09:00",
+      "sport": "Calcio",
+      "title": "Manchester City TV: Champions League: Barcellona Manchester City",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Manchester City TV: Premier League: Manchester City - Chelsea",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Numeri 10",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Solo calcio: con linea aperta",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Calcio today",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:00",
+      "sport": "Motorsport",
+      "title": "Rally Dreamer",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:30",
+      "sport": "Calcio",
+      "title": "Calcio tonight",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "02:00",
+      "sport": "Calcio",
+      "title": "Manchester City TV: Premier League: Manchester City - Chelsea",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Numeri 10",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:00",
+      "sport": "Calcio",
+      "title": "Manchester City TV: Champions League: Barcellona Manchester City",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "00:10",
+      "sport": "Tennis",
+      "title": "Tie Movie 2026 - Ep. 4 - Tie Movie - Julie ha un segreto",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "12:25",
+      "sport": "Tennis",
+      "title": "WTA Finals Indian Wells 2026 - Singolare - Ep. 3 - Aryna Sabalenka vs Karolina Muchova WTA Finals # 8",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:05",
+      "sport": "Tennis",
+      "title": "Supertennis Awards 2026",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:50",
+      "sport": "Tennis",
+      "title": "Supertennis Awards 2026",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:55",
+      "sport": "Tennis",
+      "title": "Tie Book - Stagione 2026 - Ep. 4 - Tie Book - Il rovescio della vita di Marta Nizzo",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
     {
       "date": "2026-12-25",
       "time": "04:20",
@@ -194,6 +784,26 @@
     },
     {
       "date": "2026-12-25",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS1_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:28",
+      "sport": "Calcio",
+      "title": "Al Ahly FC vs Raja CA: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS1_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
       "time": "01:00",
       "sport": "Football Americano",
       "title": "Houston Texans @ Philadelphia Eagles: NFL",
@@ -207,6 +817,16 @@
       "time": "04:00",
       "sport": "NBA",
       "title": "Oklahoma City vs Minnesota: NBA Season",
+      "channel": "beIN_SPORTS1_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
       "channel": "beIN_SPORTS1_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
@@ -230,6 +850,16 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "2026: 27 Best Of Ligue 1 Show Ep.1",
+      "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
       "reason": "strict_no_fixture"
     },
     {
@@ -240,7 +870,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -250,7 +880,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -260,7 +890,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -270,7 +900,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -320,7 +950,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -340,7 +970,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -370,7 +1000,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -390,7 +1020,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -410,7 +1040,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -420,7 +1050,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -490,7 +1120,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -500,7 +1130,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -530,7 +1160,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -560,7 +1190,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -580,7 +1210,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -600,7 +1230,7 @@
       "channel": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -610,7 +1240,7 @@
       "channel": "beIN_SPORTS2_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -620,7 +1250,7 @@
       "channel": "beIN_SPORTS2_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -660,7 +1290,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -670,7 +1300,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -770,7 +1400,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -780,7 +1410,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -810,7 +1440,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -820,7 +1450,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -840,7 +1470,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -850,7 +1480,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -860,7 +1490,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -970,7 +1600,7 @@
       "channel": "beIN_SPORTS3_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -978,6 +1608,36 @@
       "sport": "NBA",
       "title": "Miami vs Boston: NBA Season",
       "channel": "beIN_SPORTS3_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:45",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:15",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Show: 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
       "reason": "strict_no_fixture"
@@ -994,6 +1654,16 @@
     },
     {
       "date": "2026-12-26",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Troyes vs Le Mans: Week 9",
@@ -1003,24 +1673,394 @@
       "reason": "no_calendar_slot_today"
     },
     {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "Angers vs Marseille: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "02:45",
+      "sport": "Calcio",
+      "title": "Paris FC vs Rennes: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:45",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "05:15",
+      "sport": "Calcio",
+      "title": "Lorient vs Monaco: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "07:10",
+      "sport": "Calcio",
+      "title": "Havre AC vs Auxerre: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:55",
+      "sport": "Calcio",
+      "title": "Lyon vs Nice: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:45",
+      "sport": "Calcio",
+      "title": "Strasbourg vs PSG: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "11:15",
+      "sport": "Calcio",
+      "title": "Brest vs Nice: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:15",
+      "sport": "Calcio",
+      "title": "Lens vs Paris FC: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:15",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:45",
+      "sport": "Calcio",
+      "title": "Monaco vs Lille: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:32",
+      "sport": "Calcio",
+      "title": "Rennes vs Strasbourg: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Show: 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Marseille vs Havre AC: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-25",
       "time": "22:00",
-      "sport": "Motorsport",
+      "sport": "Calcio",
       "title": "Auxerre vs Le Mans: French Ligue 1 2026/2027",
       "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "no_calendar_slot_today"
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "PSG vs Lyon: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:30",
+      "sport": "Calcio",
+      "title": "PSG vs Lyon: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Nice vs Rennes: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "Havre AC vs PSG: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:45",
+      "sport": "Calcio",
+      "title": "PSG vs Lyon: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:15",
+      "sport": "Calcio",
+      "title": "Lille vs Lens: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
       "time": "16:00",
-      "sport": "Motorsport",
+      "sport": "Calcio",
       "title": "Troyes vs Le Mans: French Ligue 1 2026/2027",
       "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "no_calendar_slot_today"
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Strasbourg vs Auxerre: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:50",
+      "sport": "Calcio",
+      "title": "Paris FC vs Monaco: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Lyon vs Angers: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:45",
+      "sport": "Calcio",
+      "title": "Marseille vs Toulouse: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:30",
+      "sport": "Calcio",
+      "title": "Havre AC vs PSG: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:45",
+      "sport": "Calcio",
+      "title": "Lorient vs Brest: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Toulouse vs Strasbourg: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:45",
+      "sport": "Calcio",
+      "title": "Auxerre vs Paris FC: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Ligue 1 Mid: Season Review",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "PSG vs Troyes: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:45",
+      "sport": "Calcio",
+      "title": "Rennes vs Lille: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:30",
+      "sport": "Calcio",
+      "title": "Havre AC vs Lorient: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:30",
+      "sport": "Calcio",
+      "title": "PSG vs Troyes: French Ligue 1 2026/2027",
+      "channel": "beIN_SPORTS4_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1083,10 +2123,150 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-25",
+      "time": "00:10",
+      "sport": "Calcio",
+      "title": "Al Ahly FC vs Raja CA: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "02:00",
+      "sport": "Calcio",
+      "title": "CD Primeiro de Agosto vs ASKO de Kara: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "AS FAR vs Azam FC: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Durban City FC vs Al Ahli Tripoli: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:57",
+      "sport": "Calcio",
+      "title": "Al Ahly FC vs Raja CA: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:46",
+      "sport": "Calcio",
+      "title": "USM Alger vs CS Sfaxien: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "00:45",
+      "sport": "Calcio",
+      "title": "Al Ahly FC vs Raja CA: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-26",
       "time": "01:15",
-      "sport": "NBA",
+      "sport": "Calcio",
       "title": "AS Real de Bamako vs Lack Bulls: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "03:05",
+      "sport": "Calcio",
+      "title": "Belouizdad vs AS Maniema Union: CAF Confederations Cup 2026/27 MD3",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:30",
+      "sport": "Calcio",
+      "title": "Azam FC (TAN) vs Al Ahly Tripoli (LBY): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:25",
+      "sport": "Calcio",
+      "title": "Raja CA (MAR) vs Asko De Kara (TGO): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:15",
+      "sport": "Calcio",
+      "title": "Al Ahly FC (EGY) vs CD 1 Agosto (ANG): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "AS Maniema (RDC) vs Singida Black Stars (TAN): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "19:45",
+      "sport": "Calcio",
+      "title": "Al Ahly FC (EGY) vs CD 1 Agosto (ANG): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:45",
+      "sport": "Calcio",
+      "title": "Al Ahly FC (EGY) vs CD 1 Agosto (ANG): CAF Confederations Cup 2026/27 MD1",
       "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
       "country": "MENA",
       "source": "epg:MENA",
@@ -1095,8 +2275,68 @@
     {
       "date": "2026-12-27",
       "time": "02:15",
-      "sport": "NBA",
+      "sport": "Calcio",
       "title": "CS Sfaxien (TUN) vs Black Bulls (MOZ): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "Calcio",
+      "title": "AS FAR (MAR) vs Durban City FC (RSA): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "10:30",
+      "sport": "Calcio",
+      "title": "USMA (ALG) vs AS Real De Bamako (MLI): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:25",
+      "sport": "Calcio",
+      "title": "CR Belouizdad (ALG) vs Red Arrows FC (ZAM): CAF Confederations Cup 2026/27 MD1",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Durban City FC vs Azam FC: CAF Confederations Cup 2026/27 MD2",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "Singida Black Stars (TAN) vs CR Belouizdad (ALG): CAF Confederations Cup 2026/27 MD2",
+      "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:35",
+      "sport": "Calcio",
+      "title": "CD Primeiro de Agosto vs Raja CA: CAF Confederations Cup 2026/27 MD2",
       "channel": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
       "country": "MENA",
       "source": "epg:MENA",
@@ -1455,7 +2695,7 @@
     {
       "date": "2026-12-25",
       "time": "06:15",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
@@ -1515,7 +2755,7 @@
     {
       "date": "2026-12-26",
       "time": "12:00",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
@@ -1525,7 +2765,7 @@
     {
       "date": "2026-12-26",
       "time": "13:40",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
@@ -1535,7 +2775,7 @@
     {
       "date": "2026-12-26",
       "time": "14:35",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
@@ -1555,32 +2795,32 @@
     {
       "date": "2026-12-27",
       "time": "07:30",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "history_replay"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
       "time": "09:15",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "history_replay"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
       "time": "10:15",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "history_replay"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
@@ -1595,7 +2835,7 @@
     {
       "date": "2026-12-25",
       "time": "06:15",
-      "sport": "Motorsport",
+      "sport": "Nuoto",
       "title": "Swimming: 2026 Youth Olympic Games – Dakar",
       "channel": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
       "country": "MENA",
@@ -1654,6 +2894,36 @@
     },
     {
       "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Nuoto",
+      "title": "Swimming: 2026 Youth Olympic Games – Dakar",
+      "channel": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:40",
+      "sport": "Nuoto",
+      "title": "Swimming: 2026 Youth Olympic Games – Dakar",
+      "channel": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:35",
+      "sport": "Nuoto",
+      "title": "Swimming: 2026 Youth Olympic Games – Dakar",
+      "channel": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
       "time": "20:45",
       "sport": "NBA",
       "title": "NBA Action 2026/2027",
@@ -1670,7 +2940,7 @@
       "channel": "logos-_beINSPORTS8_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -1690,7 +2960,7 @@
       "channel": "logos-_beINSPORTS8_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -1730,7 +3000,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -1750,7 +3020,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -1760,7 +3030,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -1770,7 +3040,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-26",
@@ -1790,7 +3060,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -1800,7 +3070,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "strict_no_fixture"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-25",
@@ -2451,6 +3721,1366 @@
       "country": "Lettonia",
       "source": "epg:Lettonia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "02:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "02:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "03:15",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Cyclisme",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "07:30",
+      "sport": "Ciclismo",
+      "title": "Cyclisme",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:45",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "09:30",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "11:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : X2O Badkamers Trofee",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:35",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Superprestige",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:45",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : X2O Badkamers Trofee",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:05",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Superprestige",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:15",
+      "sport": "Ciclismo",
+      "title": "Tadej Pogacar : Anatomy of a Goat",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:15",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Superprestige",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "02:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "02:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "04:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:30",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:45",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "12:30",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:50",
+      "sport": "Ciclismo",
+      "title": "Cycling Show",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:30",
+      "sport": "Ciclismo",
+      "title": "Cyclisme",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "19:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Val Gardena",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Alta Badia",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:30",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "23:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:30",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:15",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "VTT : Coupe du monde de descente",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:00",
+      "sport": "Biathlon & Fondo",
+      "title": "VTT : Coupe du monde de cross-country",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:45",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:30",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Alta Badia",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:30",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:50",
+      "sport": "Ciclismo",
+      "title": "Cycling Show",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:30",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "03:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "05:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "11:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:00",
+      "sport": "Ciclismo",
+      "title": "Dans la roue de",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:30",
+      "sport": "Ciclismo",
+      "title": "Dans la roue de",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:00",
+      "sport": "Ciclismo",
+      "title": "Axel Clerget : Rêver, tomber, se relever",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Dans la roue de",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "sport": "Ciclismo",
+      "title": "Dans la roue de",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:54",
+      "sport": "Ciclismo",
+      "title": "Axel Clerget : Rêver, tomber, se relever",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:00",
+      "sport": "Ciclismo",
+      "title": "Best of Paul Seixas",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:30",
+      "sport": "Tennis",
+      "title": "Best of ATP Season",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat International",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "02:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "04:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Alta Badia",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Emilien Jacquelin course poursuite",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:00",
+      "sport": "Ciclismo",
+      "title": "Axel Clerget le 174e combat",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Saint-Moritz",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Val Gardena",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Tennis",
+      "title": "The Best of Arthur Fils",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "19:15",
+      "sport": "Biathlon & Fondo",
+      "title": "Emilien Jacquelin course poursuite",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:15",
+      "sport": "Ciclismo",
+      "title": "Best of Paul Seixas",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:45",
+      "sport": "Tennis",
+      "title": "Best of ATP Season",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:15",
+      "sport": "Tennis",
+      "title": "The Best of Arthur Fils",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:45",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:15",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "23:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Championnat du Royaume-Uni",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "Ciclismo",
+      "title": "VTT : Coupe du monde de descente",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "05:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Courchevel",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Sci Alpino",
+      "title": "Ski alpin : Coupe du monde à Madonna di Campiglio",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci : Coupe du monde à Engelberg",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo : Coupe du monde à Davos",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Tadej Pogacar : Anatomy of a Goat",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross : Coupe du monde",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker : Open d'Ecosse",
+      "channel": "Eurosport 2 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:40",
+      "sport": "Pattinaggio",
+      "title": "Patinage artistique : Les étoiles de la glace",
+      "channel": "France 3",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "05:00",
+      "sport": "UFC & MMA",
+      "title": "Les films RMC Sport",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:00",
+      "sport": "UFC & MMA",
+      "title": "Format UFC",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "06:30",
+      "sport": "UFC & MMA",
+      "title": "Hors cage",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "07:00",
+      "sport": "Boxe",
+      "title": "Format Boxe",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:00",
+      "sport": "Boxe",
+      "title": "Format Boxe",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "09:00",
+      "sport": "Boxe",
+      "title": "Format Boxe",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:00",
+      "sport": "UFC & MMA",
+      "title": "Jiu-jitsu brésilien : UFC BJJ",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "22:00",
+      "sport": "UFC & MMA",
+      "title": "MMA : Soirée spéciale",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:00",
+      "sport": "UFC & MMA",
+      "title": "MMA : UFC",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:30",
+      "sport": "UFC & MMA",
+      "title": "Format UFC",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:30",
+      "sport": "Hockey su ghiaccio",
+      "title": "Hors cage",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:00",
+      "sport": "Boxe",
+      "title": "Format Boxe",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "UFC & MMA",
+      "title": "Format ONE Championship",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:30",
+      "sport": "UFC & MMA",
+      "title": "ONE Championship",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:30",
+      "sport": "UFC & MMA",
+      "title": "Baba Versus",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:30",
+      "sport": "UFC & MMA",
+      "title": "Format MMA",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:00",
+      "sport": "UFC & MMA",
+      "title": "MMA : Soirée spéciale",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "UFC & MMA",
+      "title": "MMA : Soirée spéciale",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:00",
+      "sport": "UFC & MMA",
+      "title": "Les films RMC Sport",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "UFC & MMA",
+      "title": "MMA : Soirée spéciale",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:00",
+      "sport": "Boxe",
+      "title": "Format Boxe",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "sport": "UFC & MMA",
+      "title": "Format ONE Championship",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:15",
+      "sport": "UFC & MMA",
+      "title": "ONE Championship",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:15",
+      "sport": "UFC & MMA",
+      "title": "ONE Championship",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:15",
+      "sport": "UFC & MMA",
+      "title": "Baba Versus",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:30",
+      "sport": "UFC & MMA",
+      "title": "Format MMA",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-25",
@@ -3368,2636 +5998,6 @@
       "sport": "Cricket",
       "title": "WBBL Final Sydney.S v Perth.S Hlts",
       "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Cricket",
-      "title": "2nd Test Day2: SA v ENG Hlts",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:30",
-      "sport": "Cricket",
-      "title": "2nd Test Day2 SA v ENG Wraparound",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "22:00",
-      "sport": "Cricket",
-      "title": "2nd Test Day1: SA v ENG Hlts",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "23:00",
-      "sport": "Cricket",
-      "title": "2nd Test Day2: SA v ENG Hlts",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "19:00",
-      "sport": "Snooker & Darts",
-      "title": "The Power & The Glory",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "21:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: Everything to Play For",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "22:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: Where's Your Head At?",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: The Sharp End",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "00:00",
-      "sport": "Snooker & Darts",
-      "title": "A Little Bit of Fry and Waddell",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Snooker & Darts",
-      "title": "Black Arrows: The Next Generation",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Beyond The Oche",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:30",
-      "sport": "Snooker & Darts",
-      "title": "Luke vs Luke: A Date with Destiny",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Snooker & Darts",
-      "title": "The Luke Littler Effect",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Snooker & Darts",
-      "title": "WDC Final 2026: Littler v Van Veen",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "19:00",
-      "sport": "Snooker & Darts",
-      "title": "The Power & The Glory",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "21:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: Everything to Play For",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "22:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: Where's Your Head At?",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:00",
-      "sport": "Snooker & Darts",
-      "title": "Game Of Throws: Inside Darts: The Sharp End",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "00:00",
-      "sport": "Snooker & Darts",
-      "title": "A Little Bit of Fry and Waddell",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Snooker & Darts",
-      "title": "Black Arrows: The Next Generation",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Beyond The Oche",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:30",
-      "sport": "Snooker & Darts",
-      "title": "Luke vs Luke: A Date with Destiny",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Snooker & Darts",
-      "title": "The Luke Littler Effect",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Snooker & Darts",
-      "title": "WDC Final 2026: Littler v Van Veen",
-      "channel": "Sky Sports F1",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Scottish Premiership Round Up Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:15",
-      "sport": "Calcio",
-      "title": "SPFL 26/27: Aberdeen v Celtic",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "SPFL 26/27: Rangers v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:45",
-      "sport": "Calcio",
-      "title": "The Lost Lionesses",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 2 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 1 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: C'Ship 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Celtic v Rangers",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "05:00",
-      "sport": "Snooker & Darts",
-      "title": "EFL Cup 24/25: L'pool v Newcastle",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Anglian Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: Second City Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Midlands Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Jimmy Glass: The Great Escape",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "The End Of The Storm",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Busby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "The United Way",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "The Lost Lionesses",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Bobby Robson: More Than A Manager",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 2 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 1 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: C'Ship 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Rangers v Celtic",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:00",
-      "sport": "Calcio",
-      "title": "EFL Cup 25/26: Arsenal v Man City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "EFL Cup Best Goals: 2025/26",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:30",
-      "sport": "Calcio",
-      "title": "EFL Trophy Final 2025/26",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "Jimmy Glass: The Great Escape",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Anglian Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: Second City Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Midlands Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "SPFL: Dundee United - Champions 83",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:45",
-      "sport": "Calcio",
-      "title": "Live EFL: P'boro v Wycombe",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "WHOOP Soccer Saturday Reaction",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Match Centre",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Match Centre",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Baseball",
-      "title": "Sky Sports Catch-Up",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:00",
-      "sport": "Baseball",
-      "title": "Sky Sports Catch-Up",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:30",
-      "sport": "Calcio",
-      "title": "150 Years of the Edinburgh Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "SPFL: Edinburgh Derby Goals",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Bolton v Burnley",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Preston NE v Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: QPR v Bristol City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Stoke City v Wrexham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: West Ham v Norwich",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Wolves v Swansea City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:45",
-      "sport": "Boxe",
-      "title": "EFL 26/27: Sheff Utd v M'boro",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Peterborough v Wycombe",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:00",
-      "sport": "Boxe",
-      "title": "EFL 26/27: Sheff Utd v M'boro",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Bolton v Burnley",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:45",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:15",
-      "sport": "Calcio",
-      "title": "150 Years of the Edinburgh Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:15",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "SPFL 23/24: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:45",
-      "sport": "Boxe",
-      "title": "SPFL 24/25: Hearts v Hibernian",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:15",
-      "sport": "Calcio",
-      "title": "SPFL 25/26: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "SPFL: Edinburgh Derby Goals",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "Live SPFL: Hearts v Hibernian",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:30",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Preston NE v Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: QPR v Bristol City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Stoke City v Wrexham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: West Ham v Norwich",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Wolves v Swansea City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:30",
-      "sport": "Football Americano",
-      "title": "Live NFL RedZone",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Scottish Premiership Round Up Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:15",
-      "sport": "Calcio",
-      "title": "SPFL 26/27: Aberdeen v Celtic",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "SPFL 26/27: Rangers v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "00:45",
-      "sport": "Calcio",
-      "title": "The Lost Lionesses",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 2 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 1 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: C'Ship 12/13",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Celtic v Rangers",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "05:00",
-      "sport": "Snooker & Darts",
-      "title": "EFL Cup 24/25: L'pool v Newcastle",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Anglian Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: Second City Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Midlands Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Jimmy Glass: The Great Escape",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "The End Of The Storm",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Busby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "The United Way",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "The Lost Lionesses",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Bobby Robson: More Than A Manager",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 2 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: League 1 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL Play-Off Final: C'Ship 13/14",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Rangers v Celtic",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:00",
-      "sport": "Calcio",
-      "title": "EFL Cup 25/26: Arsenal v Man City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "EFL Cup Best Goals: 2025/26",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:30",
-      "sport": "Calcio",
-      "title": "EFL Trophy Final 2025/26",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "Jimmy Glass: The Great Escape",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Anglian Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: Second City Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL Rivalries: East Midlands Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "SPFL: Dundee United - Champions 83",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: C. Palace v Sunderland",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Liverpool v B'mouth",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:45",
-      "sport": "Calcio",
-      "title": "Live EFL: P'boro v Wycombe",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "WHOOP Soccer Saturday Reaction",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Match Centre",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Match Centre",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Baseball",
-      "title": "Sky Sports Catch-Up",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:00",
-      "sport": "Baseball",
-      "title": "Sky Sports Catch-Up",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:30",
-      "sport": "Calcio",
-      "title": "150 Years of the Edinburgh Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "SPFL: Edinburgh Derby Goals",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Bolton v Burnley",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Preston NE v Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: QPR v Bristol City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Stoke City v Wrexham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: West Ham v Norwich",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Wolves v Swansea City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:45",
-      "sport": "Boxe",
-      "title": "EFL 26/27: Sheff Utd v M'boro",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Peterborough v Wycombe",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:00",
-      "sport": "Boxe",
-      "title": "EFL 26/27: Sheff Utd v M'boro",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Bolton v Burnley",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:45",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:15",
-      "sport": "Calcio",
-      "title": "150 Years of the Edinburgh Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:15",
-      "sport": "Calcio",
-      "title": "SPFL 22/23: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "SPFL 23/24: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:45",
-      "sport": "Boxe",
-      "title": "SPFL 24/25: Hearts v Hibernian",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:15",
-      "sport": "Calcio",
-      "title": "SPFL 25/26: Hibernian v Hearts",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "SPFL: Edinburgh Derby Goals",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "Live SPFL: Hearts v Hibernian",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:30",
-      "sport": "Calcio",
-      "title": "John Robertson: The Hammer of Hibs",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Blackburn v Birmingham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Portsmouth v Watford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Preston NE v Derby",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: QPR v Bristol City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Stoke City v Wrexham",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "EFL 26/27: West Ham v Norwich",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Wolves v Swansea City",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:30",
-      "sport": "Football Americano",
-      "title": "Live NFL RedZone",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "03:30",
-      "sport": "Golf",
-      "title": "LPGA Tour Golf",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "14:00",
-      "sport": "Golf",
-      "title": "Masters Final Round",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:15",
-      "sport": "Golf",
-      "title": "PGA Championship Official Film2012",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:15",
-      "sport": "Golf",
-      "title": "PGA Championship Official Film2014",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:00",
-      "sport": "Golf",
-      "title": "Solheim Cup Day 3 Singles",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Irish Open 2026 Final Round",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:30",
-      "sport": "Golf",
-      "title": "Europe! Europe!",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:00",
-      "sport": "Golf",
-      "title": "Presidents Cup 2026 Day 4",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Golf",
-      "title": "TGL Finals 2026: Jupiter Links",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Golf",
-      "title": "TGL Finals 2026",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Golf",
-      "title": "Live TGL: Boston v Motor City",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Live TGL: Jupiter Links v LAGC",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "03:30",
-      "sport": "Golf",
-      "title": "LPGA Tour Golf",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:00",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "14:00",
-      "sport": "Golf",
-      "title": "Masters Final Round",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:15",
-      "sport": "Golf",
-      "title": "PGA Championship Official Film2012",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:15",
-      "sport": "Golf",
-      "title": "PGA Championship Official Film2014",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:15",
-      "sport": "Golf",
-      "title": "Best of Rory McIlroy",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:00",
-      "sport": "Golf",
-      "title": "Solheim Cup Day 3 Singles",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Irish Open 2026 Final Round",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:30",
-      "sport": "Golf",
-      "title": "Europe! Europe!",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:00",
-      "sport": "Golf",
-      "title": "Presidents Cup 2026 Day 4",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Golf",
-      "title": "TGL Finals 2026: Jupiter Links",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Golf",
-      "title": "TGL Finals 2026",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Golf",
-      "title": "Live TGL: Boston v Motor City",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Live TGL: Jupiter Links v LAGC",
-      "channel": "Sky Sports Golf",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "02:00",
-      "sport": "Motorsport",
-      "title": "Indycar Series",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "My Icon: Solomon Wilcots",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "06:45",
-      "sport": "Snooker & Darts",
-      "title": "Darts Gold: Anderson v Taylor",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "07:00",
-      "sport": "Snooker & Darts",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "08:00",
-      "sport": "Cricket",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "10:00",
-      "sport": "Tennis",
-      "title": "ATP Final: Indian Wells",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "11:00",
-      "sport": "Tennis",
-      "title": "ATP Final: Miami",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "12:00",
-      "sport": "Golf",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "14:00",
-      "sport": "Golf",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "C'Ship Playoff Final: 2025-26",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "League One Playoff Final: 2025-26",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "17:30",
-      "sport": "Cricket",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
       "reason": "no_calendar_slot_today"
