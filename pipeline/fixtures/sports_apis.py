@@ -18,11 +18,10 @@ from pipeline.text_utils import (
     translate_team_it,
 )
 
-# Percorsi ESPN: (api_path, sport, comp_label, extra_query)
 ESPN_DAILY_LEAGUES: list[tuple[str, str, str, str]] = [
-    # Calcio top + coppe
     ("soccer/ita.1", "Calcio", "Serie A", ""),
     ("soccer/ita.2", "Calcio", "Serie BKT", ""),
+    ("soccer/ita.3", "Calcio", "Serie C NOW", ""),
     ("soccer/ita.coppa_italia", "Calcio", "Coppa Italia", ""),
     ("soccer/eng.1", "Calcio", "Premier League", ""),
     ("soccer/eng.2", "Calcio", "EFL Championship", ""),
@@ -47,21 +46,19 @@ ESPN_DAILY_LEAGUES: list[tuple[str, str, str, str]] = [
     ("soccer/uefa.nations", "Calcio", "Nations League", ""),
     ("soccer/bra.1", "Calcio", "Brasileirão", ""),
     ("soccer/arg.1", "Calcio", "Campionato Argentino", ""),
-    # Sport USA
     ("basketball/nba", "NBA", "NBA", ""),
     ("basketball/mens-college-basketball", "Basket", "NCAA Basket", "&groups=50&limit=365"),
     ("football/nfl", "Football Americano", "NFL", ""),
     ("football/college-football", "Football Americano", "NCAA Football", "&groups=80&limit=200"),
     ("hockey/nhl", "Hockey su ghiaccio", "NHL", ""),
     ("baseball/mlb", "Baseball", "MLB", ""),
-    # Rugby (ID numerici verificati; sempre su /scoreboard!)
+    ("cricket/8044", "Cricket", "Big Bash League", ""),
     ("rugby/270557", "Rugby", "United Rugby Championship", ""),
     ("rugby/271937", "Rugby", "Champions Cup", ""),
     ("rugby/272073", "Rugby", "Challenge Cup", ""),
     ("rugby/270559", "Rugby", "Top 14", ""),
     ("rugby/267979", "Rugby", "Premiership Rugby", ""),
     ("rugby/180659", "Rugby", "Sei Nazioni", ""),
-    # Tennis, Golf, UFC (generano anche CalendarSlot!)
     ("tennis/atp", "Tennis", "ATP", ""),
     ("tennis/wta", "Tennis", "WTA", ""),
     ("golf/pga", "Golf", "PGA Tour", ""),
@@ -72,7 +69,7 @@ ESPN_DAILY_LEAGUES: list[tuple[str, str, str, str]] = [
 
 _EXCLUDED_SOCCER_DIV_RE = re.compile(
     r"\b(?:primavera|under\s*(?:23|21|20|19|18|17)|u-?(?:23|21|20|19|18|17)|youth\s*league|"
-    r"serie\s*[cd]|lega\s+pro|2\.?\s*bundesliga|3\.?\s*liga|regionalliga|ligue\s*[23]|"
+    r"serie\s*d|2\.?\s*bundesliga|3\.?\s*liga|regionalliga|ligue\s*[23]|"
     r"laliga\s*(?:2|hypermotion)|segunda\s+divisi[óo]n|league\s+one|league\s+two|national\s+league|"
     r"eerste\s+divisie|liga\s+portugal\s*2|challenger\s+pro\s+league)\b",
     re.I,
@@ -126,7 +123,6 @@ def _parse_espn_payload(
         ev_name = str(ev.get("name") or "").strip()
         dt_ev = _parse_iso_utc(str(ev.get("date") or ""))
 
-        # Tennis: eventi annidati dentro groupings -> competitions
         if sport == "Tennis":
             if ev_name and dt_ev and _in_buffer(cfg, dt_ev):
                 d_loc = dt_ev.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -174,7 +170,6 @@ def _parse_espn_payload(
                     added += 1
             continue
 
-        # Golf / UFC: generano CalendarSlot autorevoli (senza slot => 0 repliche ammesse)
         if sport in ("Golf", "UFC & MMA"):
             if dt_ev and _in_buffer(cfg, dt_ev) and ev_name:
                 d_loc = dt_ev.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -210,11 +205,27 @@ def _parse_espn_payload(
 
         s1_raw = str(ht.get("shortDisplayName") or t1_raw).strip()
         s2_raw = str(at.get("shortDisplayName") or t2_raw).strip()
-        t1_it = translate_team_it(t1_raw)
-        t2_it = translate_team_it(t2_raw)
+        is_crk = sport == "Cricket"
+        t1_it = translate_team_it(t1_raw, is_cricket=is_crk)
+        t2_it = translate_team_it(t2_raw, is_cricket=is_crk)
         keys = [k for k in {canon_pair(t1_raw, t2_raw), canon_pair(s1_raw, s2_raw), canon_pair(t1_it, t2_it)} if k is not None]
         if not keys:
             continue
+
+        if is_crk:
+            d_loc = dt_ev.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+            slots_out.append(
+                CalendarSlot(
+                    sport="Cricket",
+                    competition=comp_lbl,
+                    date_local=d_loc,
+                    source="espn_cricket_bbl",
+                    venues={norm_team(t1_it), norm_team(t2_it), comp_lbl.lower()},
+                    start_utc=dt_ev,
+                    title=f"{t1_it} - {t2_it}",
+                    raw=f"{comp_lbl} {t1_it} {t2_it}",
+                )
+            )
 
         wk_num = (ev.get("week") or {}).get("number")
         season_type = (ev.get("season") or {}).get("type")
@@ -281,7 +292,6 @@ async def fetch_espn_all(
     results = await asyncio.gather(*tasks, return_exceptions=True)
     raw_ok = sum(r for r in results if isinstance(r, int))
 
-    # ESPN Cricket scorepanel globale (copre Test, ODI, T20I, Women's, BBL, Super Smash)
     crk_data = await client.get_json(
         "https://site.web.api.espn.com/apis/site/v2/sports/cricket/scorepanel",
         timeout=10.0,
@@ -327,7 +337,6 @@ async def fetch_espn_all(
                     )
                     raw_ok += 1
 
-    # Deduplica rapida su Fixture per id
     uniq: dict[str, Fixture] = {}
     for fx in fixtures:
         prev = uniq.get(fx.id)
@@ -469,7 +478,6 @@ async def fetch_euroleague_api(
 async def fetch_fotmob_fixtures(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
-    """Carica le partite reali di calcio del giorno (copre Championship, Belgio, Scozia, ecc.)."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
@@ -484,9 +492,10 @@ async def fetch_fotmob_fixtures(
             lg_name = str(lg.get("name") or "Calcio").strip()
             ccode = str(lg.get("ccode") or "").upper()
             is_ita_b = ccode == "ITA" and bool(re.search(r"\bserie\s*b(?:kt)?\b", lg_name, re.I))
+            is_ita_c = ccode == "ITA" and bool(re.search(r"\bserie\s*c\b", lg_name, re.I))
             is_championship = ccode == "ENG" and bool(re.search(r"\bchampionship\b", lg_name, re.I))
-            is_excl = (not is_ita_b and not is_championship) and bool(_EXCLUDED_SOCCER_DIV_RE.search(lg_name))
-            comp_lbl = "Serie BKT" if is_ita_b else ("EFL Championship" if is_championship else lg_name)
+            is_excl = (not is_ita_b and not is_ita_c and not is_championship) and bool(_EXCLUDED_SOCCER_DIV_RE.search(lg_name))
+            comp_lbl = "Serie BKT" if is_ita_b else ("Serie C NOW" if is_ita_c else ("EFL Championship" if is_championship else lg_name))
             for mt in lg.get("matches") or []:
                 dt_m = _parse_iso_utc(str(((mt.get("status") or {}).get("utcTime")) or ""))
                 h = translate_team_it(str(((mt.get("home") or {}).get("name")) or ""))
@@ -520,7 +529,6 @@ async def fetch_fotmob_fixtures(
 async def fetch_jolpica_f1(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
-    """Calendario F1 ufficiale via Jolpica (successore Ergast): 0 slot in inverno => 0 repliche."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
     yr = cfg.now_local.year
@@ -542,7 +550,6 @@ async def fetch_jolpica_f1(
                 rd = datetime.strptime(r_date, "%Y-%m-%d").date()
             except ValueError:
                 continue
-            # Weekend F1 = ven-sab-dom (r_date - 2 .. r_date)
             for off in (-2, -1, 0):
                 d_s = (rd + timedelta(days=off)).strftime("%Y-%m-%d")
                 if win_start_s <= d_s <= win_end_s:
