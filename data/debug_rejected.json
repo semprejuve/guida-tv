@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:45:14.258365Z",
+  "generated_at_utc": "2026-12-25T21:51:03.928840Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -2974,6 +2974,16 @@
     },
     {
       "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Football: LIVE. EFL Championship: Sheffield United - Middlesbrough",
+      "channel": "Setanta Sports 2 LV",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Football: LaLiga: Malaga - Barcelona",
@@ -3070,7 +3080,7 @@
       "channel": "Setanta Sports 2 LV",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -3447,6 +3457,26 @@
       "time": "07:00",
       "sport": "Baseball",
       "title": "Sky Sports News",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Live EFL: Bolton v Burnley",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:45",
+      "sport": "Calcio",
+      "title": "Live EFL: Wolves v Swansea City",
       "channel": "Sky Sports+",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
@@ -4730,7 +4760,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4740,7 +4770,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4750,7 +4780,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4760,7 +4790,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4770,7 +4800,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4780,7 +4810,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4790,7 +4820,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4800,7 +4830,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4810,7 +4840,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4820,7 +4850,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4830,7 +4860,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4860,7 +4890,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4880,7 +4910,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4890,7 +4920,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4900,7 +4930,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4910,7 +4940,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4920,7 +4950,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4930,7 +4960,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5040,7 +5070,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5050,7 +5080,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5060,7 +5090,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5070,7 +5100,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5080,7 +5110,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5090,7 +5120,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5100,7 +5130,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5110,7 +5140,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5120,7 +5150,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5130,7 +5160,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-25",
@@ -5660,7 +5690,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5670,7 +5700,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5680,7 +5710,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5690,7 +5720,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5700,7 +5730,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5710,7 +5740,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5720,7 +5750,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5730,7 +5760,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5740,7 +5770,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5750,7 +5780,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5760,7 +5790,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5790,7 +5820,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5810,7 +5840,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5820,7 +5850,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5830,7 +5860,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5840,7 +5870,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5850,7 +5880,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5860,7 +5890,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -5970,37 +6000,7 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:15",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Cardiff City v Millwall",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Charlton v Southampton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:45",
-      "sport": "Calcio",
-      "title": "EFL 26/27: Lincoln v West Brom",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     }
   ]
 }
