@@ -16,13 +16,13 @@ from pipeline.models import (
     ValidatedEvent,
 )
 from pipeline.text_utils import (
-    extract_session_tag,
     extract_team_pair,
     fuzzy_find_pair,
     has_past_year,
+    infer_competition,
+    translate_event_title_it,
 )
 
-# Mapping reti USA restituite da ESPN/NHL/506sports -> (nome canale in channels.yaml, paese)
 _US_NET_MAP: list[tuple[str, str, str]] = [
     ("ABC", "ABC", "USA"),
     ("NBC", "NBC", "USA"),
@@ -41,6 +41,28 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("AMAZON", "Prime Video IT", "Italia"),
 ]
 _ESPN_DISNEY_IT_NETS = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
+_WINTER_SPORTS = {
+    "Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci",
+    "Snowboard", "Bob & Skeleton", "Pattinaggio",
+}
+_NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|park\s+city|whistler|calgary)\b", re.I)
+_ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
+_EXCLUDED_DIV_RE = re.compile(
+    r"\b(?:league\s+one|league\s+two|national\s+league|serie\s*d|primavera|"
+    r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2)\b",
+    re.I,
+)
+_CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "7mate", "TVNZ Duke", "TNT Sports 1"}
+
+
+def _winter_hour_ok(dt_utc: datetime, cfg: AppConfig, text: str) -> bool:
+    h = dt_utc.astimezone(cfg.display_tz).hour
+    low = text.lower()
+    if _ASIA_WINTER_RE.search(low):
+        return 1 <= h <= 12
+    if _NA_WINTER_RE.search(low):
+        return h >= 15 or h <= 3
+    return 8 <= h <= 22
 
 
 def _is_hidden(
@@ -81,8 +103,7 @@ def _is_in_history(
     if not seen_dts:
         return False
     for prev_dt in seen_dts:
-        diff_min = (start_utc - prev_dt).total_seconds() / 60.0
-        if diff_min > replay_after_min:
+        if (start_utc - prev_dt).total_seconds() / 60.0 > replay_after_min:
             return True
     return False
 
@@ -90,19 +111,15 @@ def _is_in_history(
 def _seed_events_from_fixtures(
     cfg: AppConfig, fixtures: list[Fixture]
 ) -> dict[str, ValidatedEvent]:
-    """Crea direttamente gli eventi reali di Livello A con i broadcaster ufficiali USA/IT."""
     events: dict[str, ValidatedEvent] = {}
     for fx in fixtures:
-        if fx.excluded:
-            continue
-        if not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
+        if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
         dt_loc = fx.start_utc.astimezone(cfg.display_tz)
-        ev_id = fx.id
         comp_lbl = f"{fx.competition} • {fx.round_label}" if fx.round_label else fx.competition
         note_parts = [p for p in (fx.extra_note, f"Impianto: {fx.venue}" if fx.venue else "") if p]
         ev = ValidatedEvent(
-            id=ev_id,
+            id=fx.id,
             start_utc=fx.start_utc,
             end_utc_est=fx.end_utc_est,
             date_rome=dt_loc.strftime("%Y-%m-%d"),
@@ -124,7 +141,6 @@ def _seed_events_from_fixtures(
                 if ch:
                     ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier=ch.tier, pre_game_min=0, source_kind="fixture_api"))
 
-        # Pass e diritti fissi Italia verificati
         if fx.competition == "NBA":
             ch = cfg.resolve_channel("NBA League Pass", country="Italia")
             if ch:
@@ -153,14 +169,12 @@ def match_and_validate(
     manual_hidden: list[dict[str, Any]],
     health: RunHealth,
 ) -> tuple[list[ValidatedEvent], list[dict[str, Any]]]:
-    """Valida e aggrega tutte le segnalazioni TV/EPG contro i calendari ufficiali."""
     fuzzy_thr = int(cfg.defaults.get("fuzzy_team_threshold", 84))
     replay_after_min = int(cfg.defaults.get("history_replay_after_min", 120))
     quorum_min_ch = int(cfg.defaults.get("quorum_min_channels", 2))
     quorum_min_countries = int(cfg.defaults.get("quorum_min_countries", 2))
     quorum_win_min = int(cfg.defaults.get("quorum_window_min", 20))
 
-    # Indici rapidi Livello A
     fx_by_sport_pair: dict[tuple[str, tuple[str, str]], list[Fixture]] = defaultdict(list)
     pair_list_by_sport: dict[str, list[tuple[str, str]]] = defaultdict(list)
     excluded_by_day_sport_pair: set[tuple[str, str, tuple[str, str]]] = set()
@@ -172,8 +186,7 @@ def match_and_validate(
                 excluded_by_day_sport_pair.add((d_s, fx.sport, pk))
             continue
         for pk in fx.pair_keys:
-            k = (fx.sport, pk)
-            fx_by_sport_pair[k].append(fx)
+            fx_by_sport_pair[(fx.sport, pk)].append(fx)
             pair_list_by_sport[fx.sport].append(pk)
 
     slots_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
@@ -209,7 +222,6 @@ def match_and_validate(
         win_b = int(sp_cfg.get("window_min_before", cfg.defaults.get("strict_window_min_before", 45)))
         win_a = int(sp_cfg.get("window_min_after", cfg.defaults.get("strict_window_min_after", 20)))
 
-        # Esclusioni esplicite (divisioni minori FotMob)
         if (s.date_local, s.sport, s.pair) in excluded_by_day_sport_pair:
             return None, 0, "excluded_division"
 
@@ -261,7 +273,6 @@ def match_and_validate(
         ev.add_broadcast(BroadcastRef(channel_id=s.channel_id, tier=s.tier, pre_game_min=pre_game_min, source_kind=src_kind_out))
         source_matched[s.source_key] += 1
 
-    # Buffer per la valutazione quorum (usato da quorum_only, sub-competenze U20/PWHL e leghe minori Calcio)
     quorum_buckets: dict[tuple[str, str, str, int], list[BroadcastSighting]] = defaultdict(list)
 
     for s in sightings:
@@ -269,7 +280,6 @@ def match_and_validate(
         policy = str(sp_cfg.get("policy") or "quorum_only")
         sp_block = cfg.sport_block_res.get(s.sport)
 
-        # Gate 0: controlli duri universali
         if s.xmltv_previously_shown:
             _reject(s, "xmltv_previously_shown")
             continue
@@ -279,6 +289,9 @@ def match_and_validate(
         if has_past_year(f"{s.competition} {s.title}", cfg.now_local):
             _reject(s, "past_year")
             continue
+        if s.sport == "Calcio" and _EXCLUDED_DIV_RE.search(f"{s.competition} {s.raw_text}"):
+            _reject(s, "excluded_division")
+            continue
         if _is_hidden(s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
             _reject(s, "manual_hidden")
             continue
@@ -286,7 +299,6 @@ def match_and_validate(
             _reject(s, "out_of_window")
             continue
 
-        # Gate 1: tentativo di match esatto con Fixture (priorità massima per ogni sport!)
         fx_hit, pre_min, fx_err = _find_fixture_match(s)
         if fx_hit is not None:
             _attach_to_fixture(fx_hit, s, pre_min)
@@ -299,10 +311,9 @@ def match_and_validate(
 
         # ── POLICY 1: STRICT ────────────────────────────────────────────────
         if policy == "strict":
-            # Special titles (es. NFL RedZone di domenica)
             allow_specials = [x.lower() for x in (sp_cfg.get("allow_special_titles") or [])]
-            if any(sp_t in low_all for sp_t in allow_specials) and cfg.now_local.weekday() == 6:
-                ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:special_{s.title.lower()[:16]}"
+            if any(sp_t in low_all for sp_t in allow_specials) and s.start_utc.astimezone(cfg.display_tz).weekday() == 6:
+                ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:special_{re.sub(r'[^a-z0-9]+', '_', s.title.lower())[:20]}"
                 ev = events_map.setdefault(
                     ev_id,
                     ValidatedEvent(
@@ -321,7 +332,6 @@ def match_and_validate(
                 source_matched[s.source_key] += 1
                 continue
 
-            # Sotto-competizioni ammesse via quorum (es. Mondiali Hockey U20 / PWHL)
             sub_quorum = [x.lower() for x in (sp_cfg.get("allow_sub_competitions_quorum") or [])]
             if sub_quorum and any(sq in low_all for sq in sub_quorum):
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
@@ -329,7 +339,6 @@ def match_and_validate(
                 quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
                 continue
 
-            # Aggregatori trusted (FotMob / LiveSoccerTV) per leghe calcio reali fuori ESPN
             trusted = set(sp_cfg.get("trusted_tv_sources") or [])
             if s.source_kind == "api_trusted" and s.source_key in ("fotmob_tv", "livesportsontv") and ("fotmob" in trusted or "livesportsontv" in trusted) and s.pair:
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
@@ -347,7 +356,7 @@ def match_and_validate(
                         time_rome=s.time_local,
                         sport=s.sport,
                         competition=s.competition,
-                        title=s.title,
+                        title=translate_event_title_it(s.title, s.sport),
                         validation="quorum_live",
                     ),
                 )
@@ -367,7 +376,11 @@ def match_and_validate(
 
             active_slots = slots_by_day_sport.get((s.date_local, s.sport), [])
             if not active_slots:
-                # Eccezione controllata solo per editorial curato (OA Sport IT) su sport non bloccati da rest day
+                if s.sport == "Cricket" and s.has_live_flag and s.channel_name in _CRICKET_LIVE_CHANS:
+                    sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
+                    bucket = int(s.start_utc.timestamp() // (quorum_win_min * 60))
+                    quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
+                    continue
                 if s.source_kind == "editorial" and not s.eurosport_strict:
                     sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
                     if _is_in_history(sig, s.start_utc, history_index, replay_after_min):
@@ -394,24 +407,33 @@ def match_and_validate(
                 _reject(s, "no_calendar_slot_today")
                 continue
 
-            # Controlla corrispondenza venue/torneo quando il sighting indica una sede nota
-            matched_slot: CalendarSlot | None = None
+            scored_slots: list[tuple[int, float, CalendarSlot]] = []
             for sl in active_slots:
                 venue_ok = (not s.venue_tokens) or bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
                 if not venue_ok:
                     continue
                 if sl.start_utc is not None:
                     delta_m = (s.start_utc - sl.start_utc).total_seconds() / 60.0
-                    if not (-60 <= delta_m <= 180):
+                    max_after = 55.0 if sl.subdisc == "cyclocross" else 180.0
+                    if not (-60.0 <= delta_m <= max_after):
                         continue
-                matched_slot = sl
-                break
+                    time_dist = abs(delta_m)
+                else:
+                    time_dist = 0.0
+                sess_penalty = 0 if (not sl.session_tag or not s.session_tag or sl.session_tag == s.session_tag) else 1
+                scored_slots.append((sess_penalty, time_dist, sl))
 
-            if matched_slot is None:
+            if not scored_slots:
                 _reject(s, "venue_or_session_mismatch")
                 continue
 
-            # Regola di ferro per Eurosport EU: niente titolo generico senza flag live né venue!
+            scored_slots.sort(key=lambda x: (x[0], x[1]))
+            matched_slot = scored_slots[0][2]
+
+            if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, low_all):
+                _reject(s, "winter_off_hours")
+                continue
+
             if s.eurosport_strict and not s.has_live_flag and not s.venue_tokens:
                 _reject(s, "eurosport_unverified")
                 continue
@@ -450,14 +472,18 @@ def match_and_validate(
         bucket = int(s.start_utc.timestamp() // (quorum_win_min * 60))
         quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
 
-    # Valutazione finale dei bucket quorum_only
     for (d_loc, sp, sig, _bucket), group in quorum_buckets.items():
         uniq_channels = {x.channel_id for x in group}
         uniq_countries = {x.country for x in group}
         has_trusted = any(x.source_kind in ("editorial", "api_trusted") for x in group)
         rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
 
-        if not has_trusted and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
+        known_domestic_live = (
+            rep.has_live_flag
+            and rep.sport_only
+            and sp in ("Basket", "Pallavolo", "Hockey su ghiaccio", "Pallamano", "Pallanuoto", "Cricket")
+        )
+        if not has_trusted and not known_domestic_live and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
             for x in group:
                 _reject(x, "low_quorum")
             continue
@@ -468,6 +494,10 @@ def match_and_validate(
 
         dur = int((cfg.sports.get(sp) or {}).get("default_duration_min", 120))
         ev_id = f"{sp.lower().replace(' ', '_')}:{d_loc}:{sig.split('|')[1]}"
+        clean_comp = infer_competition(sp, rep.title, f"{rep.competition} {rep.raw_text}")
+        if clean_comp == sp and rep.competition and rep.competition != sp:
+            clean_comp = rep.competition
+        clean_title = translate_event_title_it(rep.title, sp)
         ev = events_map.setdefault(
             ev_id,
             ValidatedEvent(
@@ -477,8 +507,8 @@ def match_and_validate(
                 date_rome=rep.date_local,
                 time_rome=rep.time_local,
                 sport=sp,
-                competition=rep.competition,
-                title=rep.title,
+                competition=clean_comp,
+                title=clean_title,
                 validation="editorial_live" if rep.source_kind == "editorial" else "quorum_live",
             ),
         )
@@ -486,7 +516,6 @@ def match_and_validate(
             ev.add_broadcast(BroadcastRef(channel_id=x.channel_id, tier=x.tier, source_kind="editorial" if x.source_kind == "editorial" else ("tv_agg" if x.source_kind == "api_trusted" else "epg_live")))
             source_matched[x.source_key] += 1
 
-    # Eventi manuali aggiunti da manual_events.json (sempre prioritari)
     for m in manual_added:
         try:
             d_s, o_s = str(m["data"]), str(m["ora"])
@@ -524,12 +553,10 @@ def match_and_validate(
         )
         ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier=ch.tier, source_kind="manual"))
 
-    # Aggiorna contatori matched_items nei report fonti
     for k, cnt in source_matched.items():
         if k in health.sources:
             health.sources[k].matched_items = cnt
 
-    # Filtra solo eventi con almeno 1 canale valido e ordina cronologicamente
     final_events = sorted(
         (ev for ev in events_map.values() if ev.broadcasts),
         key=lambda e: (e.start_utc, e.sport, e.title),
