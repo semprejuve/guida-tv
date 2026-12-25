@@ -1,38 +1,37 @@
 {
-  "generated_at_utc": "2026-12-25T20:55:59.264190Z",
-  "duration_sec": 114.23,
-  "fixtures_count": 161,
-  "calendar_slots_count": 27,
-  "events_count": 128,
-  "sources_ok": 35,
-  "sources_warn": 15,
+  "generated_at_utc": "2026-12-25T21:06:31.523301Z",
+  "duration_sec": 101.28,
+  "fixtures_count": 151,
+  "calendar_slots_count": 18,
+  "events_count": 129,
+  "sources_ok": 30,
+  "sources_warn": 20,
   "sources_dead": 1,
   "events_by_sport": {
-    "Calcio": 36,
-    "Football Americano": 20,
-    "Hockey su ghiaccio": 20,
-    "NBA": 16,
-    "Rugby": 11,
-    "Cricket": 10,
-    "Ciclismo": 5,
+    "Calcio": 35,
+    "Football Americano": 22,
+    "Hockey su ghiaccio": 22,
+    "NBA": 14,
+    "Basket": 11,
+    "Rugby": 10,
+    "Ciclismo": 6,
+    "Cricket": 5,
     "Snooker & Darts": 3,
-    "Tennis": 2,
-    "Pallavolo": 2,
-    "Bob & Skeleton": 1,
-    "Basket": 1,
     "Motorsport": 1
   },
   "rejected_by_reason": {
-    "strict_no_fixture": 2188,
-    "no_calendar_slot_today": 1235,
-    "low_quorum": 626,
-    "outside_fixture_window": 315,
-    "venue_or_session_mismatch": 200,
-    "calendar_rest_day": 179,
-    "eurosport_unverified": 125,
-    "history_replay": 59,
-    "missing_live_tag": 47,
-    "block_keyword": 15
+    "strict_no_fixture": 1936,
+    "no_calendar_slot_today": 691,
+    "low_quorum": 546,
+    "outside_fixture_window": 266,
+    "venue_or_session_mismatch": 146,
+    "calendar_rest_day": 130,
+    "eurosport_unverified": 64,
+    "missing_live_tag": 41,
+    "excluded_division": 40,
+    "history_replay": 30,
+    "block_keyword": 6,
+    "winter_off_hours": 1
   },
   "sources": {
     "506sports_nfl": {
@@ -40,7 +39,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 460,
+      "latency_ms": 723,
       "error": ""
     },
     "bbc_epcr": {
@@ -48,7 +47,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 88784,
+      "latency_ms": 37515,
       "error": ""
     },
     "epg:Albania": {
@@ -56,7 +55,7 @@
       "status": "ok",
       "raw_items": 4,
       "matched_items": 1,
-      "latency_ms": 11422,
+      "latency_ms": 9998,
       "error": ""
     },
     "epg:Australia": {
@@ -64,23 +63,23 @@
       "status": "ok",
       "raw_items": 20,
       "matched_items": 4,
-      "latency_ms": 105430,
+      "latency_ms": 95315,
       "error": ""
     },
     "epg:Austria": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 101,
-      "matched_items": 2,
-      "latency_ms": 57125,
+      "matched_items": 3,
+      "latency_ms": 47259,
       "error": ""
     },
     "epg:Belgio": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 21,
-      "matched_items": 8,
-      "latency_ms": 112873,
+      "matched_items": 6,
+      "latency_ms": 99369,
       "error": ""
     },
     "epg:Bosnia": {
@@ -88,7 +87,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 21455,
+      "latency_ms": 20485,
       "error": ""
     },
     "epg:Bulgaria": {
@@ -96,7 +95,7 @@
       "status": "ok",
       "raw_items": 18,
       "matched_items": 0,
-      "latency_ms": 66305,
+      "latency_ms": 71867,
       "error": ""
     },
     "epg:Canada": {
@@ -104,15 +103,15 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 113308,
+      "latency_ms": 100108,
       "error": ""
     },
     "epg:Croazia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 246,
-      "matched_items": 11,
-      "latency_ms": 81903,
+      "matched_items": 13,
+      "latency_ms": 86526,
       "error": ""
     },
     "epg:Danimarca": {
@@ -120,7 +119,7 @@
       "status": "ok",
       "raw_items": 15,
       "matched_items": 4,
-      "latency_ms": 51757,
+      "latency_ms": 51251,
       "error": ""
     },
     "epg:Finlandia": {
@@ -128,39 +127,39 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 63335,
+      "latency_ms": 53219,
       "error": ""
     },
     "epg:Francia": {
       "kind": "epg",
-      "status": "ok",
-      "raw_items": 138,
-      "matched_items": 2,
-      "latency_ms": 104922,
+      "status": "warn",
+      "raw_items": 0,
+      "matched_items": 0,
+      "latency_ms": 28979,
       "error": ""
     },
     "epg:Germania": {
       "kind": "epg",
-      "status": "ok",
-      "raw_items": 290,
-      "matched_items": 29,
-      "latency_ms": 43234,
+      "status": "warn",
+      "raw_items": 0,
+      "matched_items": 0,
+      "latency_ms": 28951,
       "error": ""
     },
     "epg:Grecia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 154,
-      "matched_items": 2,
-      "latency_ms": 86430,
+      "matched_items": 4,
+      "latency_ms": 75477,
       "error": ""
     },
     "epg:Inghilterra": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 731,
-      "matched_items": 92,
-      "latency_ms": 40387,
+      "matched_items": 77,
+      "latency_ms": 45107,
       "error": ""
     },
     "epg:Irlanda": {
@@ -168,15 +167,15 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 80851,
+      "latency_ms": 69744,
       "error": ""
     },
     "epg:Italia": {
       "kind": "epg",
-      "status": "ok",
-      "raw_items": 721,
-      "matched_items": 66,
-      "latency_ms": 23809,
+      "status": "warn",
+      "raw_items": 0,
+      "matched_items": 0,
+      "latency_ms": 28987,
       "error": ""
     },
     "epg:Lettonia": {
@@ -184,7 +183,7 @@
       "status": "ok",
       "raw_items": 66,
       "matched_items": 1,
-      "latency_ms": 10417,
+      "latency_ms": 9643,
       "error": ""
     },
     "epg:Lituania": {
@@ -192,7 +191,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 9690,
+      "latency_ms": 9085,
       "error": ""
     },
     "epg:MENA": {
@@ -200,7 +199,7 @@
       "status": "ok",
       "raw_items": 303,
       "matched_items": 1,
-      "latency_ms": 7330,
+      "latency_ms": 6324,
       "error": ""
     },
     "epg:Malta": {
@@ -208,7 +207,7 @@
       "status": "ok",
       "raw_items": 13,
       "matched_items": 0,
-      "latency_ms": 18585,
+      "latency_ms": 17855,
       "error": ""
     },
     "epg:Norvegia": {
@@ -216,15 +215,15 @@
       "status": "ok",
       "raw_items": 13,
       "matched_items": 9,
-      "latency_ms": 59976,
+      "latency_ms": 55460,
       "error": ""
     },
     "epg:Nuova Zelanda": {
       "kind": "epg",
-      "status": "warn",
-      "raw_items": 0,
-      "matched_items": 0,
-      "latency_ms": 16505,
+      "status": "ok",
+      "raw_items": 3,
+      "matched_items": 1,
+      "latency_ms": 27978,
       "error": ""
     },
     "epg:Olanda": {
@@ -232,31 +231,31 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 100069,
+      "latency_ms": 87065,
       "error": ""
     },
     "epg:Polonia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 649,
-      "matched_items": 22,
-      "latency_ms": 103683,
+      "matched_items": 18,
+      "latency_ms": 78134,
       "error": ""
     },
     "epg:Portogallo": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 296,
-      "matched_items": 39,
-      "latency_ms": 28696,
+      "matched_items": 37,
+      "latency_ms": 25668,
       "error": ""
     },
     "epg:Rep. Ceca": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 74,
-      "matched_items": 4,
-      "latency_ms": 93008,
+      "matched_items": 5,
+      "latency_ms": 75713,
       "error": ""
     },
     "epg:Romania": {
@@ -264,31 +263,31 @@
       "status": "ok",
       "raw_items": 35,
       "matched_items": 6,
-      "latency_ms": 33708,
+      "latency_ms": 19446,
       "error": ""
     },
     "epg:Serbia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 1002,
-      "matched_items": 27,
-      "latency_ms": 110239,
+      "matched_items": 26,
+      "latency_ms": 97851,
       "error": ""
     },
     "epg:Slovacchia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 92,
-      "matched_items": 17,
-      "latency_ms": 41758,
+      "matched_items": 21,
+      "latency_ms": 40651,
       "error": ""
     },
     "epg:Spagna": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 190,
-      "matched_items": 15,
-      "latency_ms": 45199,
+      "matched_items": 17,
+      "latency_ms": 31509,
       "error": ""
     },
     "epg:Svezia": {
@@ -296,7 +295,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 66818,
+      "latency_ms": 69254,
       "error": ""
     },
     "epg:Turchia": {
@@ -304,23 +303,23 @@
       "status": "ok",
       "raw_items": 54,
       "matched_items": 2,
-      "latency_ms": 62946,
+      "latency_ms": 72570,
       "error": ""
     },
     "epg:USA": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 19,
-      "matched_items": 0,
-      "latency_ms": 112986,
+      "matched_items": 1,
+      "latency_ms": 99789,
       "error": ""
     },
     "epg:Ucraina": {
       "kind": "epg",
-      "status": "ok",
-      "raw_items": 45,
+      "status": "warn",
+      "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 38920,
+      "latency_ms": 6041,
       "error": ""
     },
     "epg:Ungheria": {
@@ -328,15 +327,15 @@
       "status": "ok",
       "raw_items": 43,
       "matched_items": 8,
-      "latency_ms": 41012,
+      "latency_ms": 35944,
       "error": ""
     },
     "espn_api": {
       "kind": "fixture",
       "status": "ok",
-      "raw_items": 147,
+      "raw_items": 133,
       "matched_items": 0,
-      "latency_ms": 93178,
+      "latency_ms": 44497,
       "error": ""
     },
     "euroleague_api": {
@@ -344,7 +343,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 88660,
+      "latency_ms": 37459,
       "error": ""
     },
     "fisi_db": {
@@ -352,7 +351,7 @@
       "status": "ok",
       "raw_items": 2,
       "matched_items": 0,
-      "latency_ms": 2692,
+      "latency_ms": 4716,
       "error": ""
     },
     "fotmob_fixtures": {
@@ -360,7 +359,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 88806,
+      "latency_ms": 38996,
       "error": ""
     },
     "fotmob_tv": {
@@ -368,7 +367,7 @@
       "status": "ok",
       "raw_items": 262,
       "matched_items": 262,
-      "latency_ms": 5912,
+      "latency_ms": 7657,
       "error": ""
     },
     "ibu_biathlon": {
@@ -376,7 +375,7 @@
       "status": "dead",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 15003,
+      "latency_ms": 15000,
       "error": "TimeoutError: "
     },
     "jolpica_f1": {
@@ -384,15 +383,15 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 1167,
+      "latency_ms": 1715,
       "error": ""
     },
     "livesportsontv": {
       "kind": "tv_source",
-      "status": "ok",
-      "raw_items": 21,
-      "matched_items": 19,
-      "latency_ms": 89173,
+      "status": "warn",
+      "raw_items": 0,
+      "matched_items": 0,
+      "latency_ms": 67529,
       "error": ""
     },
     "mlb_statsapi": {
@@ -400,23 +399,23 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 611,
+      "latency_ms": 886,
       "error": ""
     },
     "nhl_api": {
       "kind": "fixture",
       "status": "ok",
-      "raw_items": 61,
+      "raw_items": 18,
       "matched_items": 0,
-      "latency_ms": 89601,
+      "latency_ms": 69018,
       "error": ""
     },
     "oasport_rss": {
       "kind": "tv_source",
-      "status": "ok",
-      "raw_items": 8,
-      "matched_items": 2,
-      "latency_ms": 88922,
+      "status": "warn",
+      "raw_items": 0,
+      "matched_items": 0,
+      "latency_ms": 33969,
       "error": ""
     },
     "superlega_ics": {
@@ -424,7 +423,7 @@
       "status": "ok",
       "raw_items": 6,
       "matched_items": 0,
-      "latency_ms": 2314,
+      "latency_ms": 3064,
       "error": ""
     },
     "tvprofil_xml": {
@@ -432,7 +431,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
-      "latency_ms": 441,
+      "latency_ms": 538,
       "error": ""
     },
     "verified_calendars": {
