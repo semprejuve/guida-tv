@@ -1,0 +1,137 @@
+# pipeline/main.py
+from __future__ import annotations
+
+import asyncio
+import time
+from datetime import datetime, timezone
+
+from pipeline.config import AppConfig
+from pipeline.epg.xmltv_stream import fetch_all_xmltv_feeds
+from pipeline.fixtures.calendars import enrich_nfl_tv_from_506sports, fetch_all_calendars
+from pipeline.fixtures.sports_apis import fetch_all_sport_apis
+from pipeline.http_client import AsyncHttpClient
+from pipeline.matcher import match_and_validate
+from pipeline.models import Fixture, RunHealth
+from pipeline.store import load_history, load_manual_events, save_history, save_outputs
+from pipeline.text_utils import load_extra_aliases
+from pipeline.tv_sources.aggregators import fetch_all_tv_aggregators
+
+_SOURCE_PRIORITY = {
+    "nhl_api": 0,
+    "mlb_statsapi": 0,
+    "espn_api": 1,
+    "espn_cricket": 1,
+    "espn_tennis": 1,
+    "euroleague_api": 1,
+    "superlega_ics": 1,
+    "bbc_epcr": 2,
+    "fotmob_fixtures": 3,
+}
+
+
+def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
+    merged: dict[str, Fixture] = {}
+    for fx in fixtures:
+        prev = merged.get(fx.id)
+        if prev is None:
+            merged[fx.id] = fx
+            continue
+        # Conserva il record con la fonte più autorevole e unisci broadcaster + alias
+        p_new = _SOURCE_PRIORITY.get(fx.source, 9)
+        p_prev = _SOURCE_PRIORITY.get(prev.source, 9)
+        if p_new < p_prev:
+            fx.us_broadcasts.update(prev.us_broadcasts)
+            for k in prev.pair_keys:
+                if k not in fx.pair_keys:
+                    fx.pair_keys.append(k)
+            if not fx.extra_note:
+                fx.extra_note = prev.extra_note
+            if not fx.venue:
+                fx.venue = prev.venue
+            merged[fx.id] = fx
+        else:
+            prev.us_broadcasts.update(fx.us_broadcasts)
+            for k in fx.pair_keys:
+                if k not in prev.pair_keys:
+                    prev.pair_keys.append(k)
+            if not prev.extra_note:
+                prev.extra_note = fx.extra_note
+            if not prev.venue:
+                prev.venue = fx.venue
+            if fx.excluded and p_prev >= 3:
+                prev.excluded = True
+    return list(merged.values())
+
+
+async def run_pipeline() -> int:
+    t0 = time.monotonic()
+    started_utc = datetime.now(timezone.utc)
+    cfg = AppConfig()
+    load_extra_aliases(cfg.aliases_raw)
+    health = RunHealth(started_at_utc=started_utc)
+
+    print(
+        f"🚀 Avvio pipeline v2 Event-First | finestra: "
+        f"{cfg.window_start_local.strftime('%Y-%m-%d')} → {cfg.window_end_local.strftime('%Y-%m-%d')} "
+        f"({len(cfg.channels)} canali, {len(cfg.epg_feeds)} feed XMLTV)"
+    )
+
+    history_index = load_history(cfg)
+    manual_added, manual_hidden = load_manual_events(cfg)
+
+    async with AsyncHttpClient() as client:
+        # Esecuzione parallela di Livello A (API + Calendari), Livello B (Aggregatori), Livello C (XMLTV streaming)
+        (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps), (epg_sightings, epg_reps) = await asyncio.gather(
+            fetch_all_sport_apis(client, cfg),
+            fetch_all_calendars(client, cfg),
+            fetch_all_tv_aggregators(client, cfg),
+            fetch_all_xmltv_feeds(client, cfg),
+        )
+
+        fixtures = _merge_fixtures(api_fx + cal_fx)
+        nfl_rep = await enrich_nfl_tv_from_506sports(client, fixtures)
+
+    for rep in api_reps + cal_reps + [nfl_rep] + agg_reps + epg_reps:
+        health.record_source(rep)
+
+    calendar_slots = api_slots + cal_slots
+    all_sightings = agg_sightings + epg_sightings
+
+    health.fixtures_count = sum(1 for f in fixtures if not f.excluded)
+    health.calendar_slots_count = len(calendar_slots)
+
+    print(
+        f"📦 Raccolti: {health.fixtures_count} fixtures | {health.calendar_slots_count} slot calendario | "
+        f"{len(agg_sightings)} aggregatori TV | {len(epg_sightings)} XMLTV"
+    )
+
+    validated_events, rejected_log = match_and_validate(
+        cfg=cfg,
+        fixtures=fixtures,
+        calendar_slots=calendar_slots,
+        sightings=all_sightings,
+        history_index=history_index,
+        manual_added=manual_added,
+        manual_hidden=manual_hidden,
+        health=health,
+    )
+
+    health.duration_sec = time.monotonic() - t0
+    save_history(cfg, history_index, validated_events)
+    save_outputs(cfg, validated_events, health, rejected_log)
+
+    print(
+        f"✅ Completato in {health.duration_sec:.1f}s | "
+        f"Eventi diretti verificati: {len(validated_events)} | "
+        f"Scarti anti-replica: {sum(health.rejected_by_reason.values())} "
+        f"({dict(health.rejected_by_reason.most_common(6))})"
+    )
+    return 0 if validated_events else 1
+
+
+def main() -> None:
+    raise SystemExit(asyncio.run(run_pipeline()))
+
+
+if __name__ == "__main__":
+    main()
