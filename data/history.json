@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T18:09:38.330182Z",
+  "updated_at_utc": "2026-12-25T18:15:53.252229Z",
   "retention_days": 30,
-  "count": 162,
+  "count": 165,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -364,6 +364,10 @@
       "start_utc": "2026-12-26T20:00:00Z"
     },
     {
+      "sig": "ciclismo|ciclocrossgavere|",
+      "start_utc": "2026-12-26T20:30:00Z"
+    },
+    {
       "sig": "football americano|illinoisfightingillini-northcarolinatarheels|",
       "start_utc": "2026-12-26T20:30:00Z"
     },
@@ -389,6 +393,10 @@
     },
     {
       "sig": "nba|brooklynnets-neworleanspelicans|",
+      "start_utc": "2026-12-26T23:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|britishseniorsopen|",
       "start_utc": "2026-12-26T23:00:00Z"
     },
     {
@@ -646,6 +654,10 @@
     {
       "sig": "football americano|kansaschiefs-sanfrancisco49ers|",
       "start_utc": "2026-12-27T21:25:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossnamur|",
+      "start_utc": "2026-12-27T22:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|newyorkrangers-stlouisblues|",
