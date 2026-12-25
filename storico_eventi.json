@@ -6998,5 +6998,125 @@
       "utahjazz"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "carolina",
+      "detroitpistons"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "20:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "canadiens",
+      "lightning"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2026-12-31",
+    "ora": "21:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "stlouisblues",
+      "vegasgoldenknights"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "02:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "calgary",
+      "winnipeg"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "03:00",
+    "sport": "Hockey su ghiaccio",
+    "pair": [
+      "rangers",
+      "stars"
+    ],
+    "comp": "NHL"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "01:30",
+    "sport": "College Football",
+    "pair": [
+      "baylor",
+      "missouri"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "atlantahawks",
+      "tampabay"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "losangeles",
+      "neworleanspelicans"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "miamiheat",
+      "oklahomacitythunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "03:00",
+    "sport": "NBA",
+    "pair": [
+      "newyorkknicks",
+      "phoenixsuns"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "06:00",
+    "sport": "Cricket",
+    "pair": [
+      "melbournerenegades",
+      "sydneysixers"
+    ],
+    "comp": "Big Bash League"
+  },
+  {
+    "data": "2027-01-01",
+    "ora": "09:15",
+    "sport": "Cricket",
+    "pair": [
+      "brisbaneheat",
+      "hobarthurricanes"
+    ],
+    "comp": "Big Bash League"
   }
 ]

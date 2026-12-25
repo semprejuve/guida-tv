@@ -1,23 +1,7 @@
 {
-  "aggiornato": "25/12/2026 00:16",
-  "totale": 58,
+  "aggiornato": "25/12/2026 09:32",
+  "totale": 56,
   "notizie": [
-    {
-      "titolo": "Droits TV: Lens, Rennes, l'OM et le PFC montent au créneau et contestent l'accord entre la LFP et Bein Sports – 24/12",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcU9EYS1CSGhsQUxrSFJJSFZtZ0hmTXFlX1dBeFRxOFVmRElBWDYtd21TUGRQc1Y2b0JTcGhOMWpwbThuSFYzZUlDRDR4MkpwcjVGUUNXeV9Lb1dVeWJaZVBlb3M0bWdpRGJIUUFQaXFKeVh1alRBamJTcVNnN2RSVDMxUVBMTHRGeEd2UDA4SVdVeVlYZ3ZKNlJsdUZWZmVSRVVfSmJtWnBkMnJwV0l4eXktSzI2dHhGSU01enRIM2lPaVByamxEUjlieWZTVzRkdDhkaGQ1MmxCQXZNSlVVaDFEWW85UklYeExyRlBrRVlncWtrNTRCa0swZWNWcFRNSFdGWENrWk0xMmxIS00yNFJ5VXY3WUE?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "22:12",
-      "ts": 1798146737,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
     {
       "titolo": "Mail, diritti tv e politica: la disputa infinita nella governance del calcio francese",
       "titolo_orig": "Courrier, droits TV et politique: la querelle sans fin dans la gouvernance du football français",
@@ -31,6 +15,22 @@
       "ts": 1798134656,
       "canali": [],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Scoppia il caso diritti tv in Ligue 1: quattro club contestano l’accordo con beIN Sports",
+      "titolo_orig": "",
+      "riassunto": "Marsiglia, Rennes, Paris FC e Lens chiedono alla LFP di rivalutare le offerte per il ciclo 2027-2032 e di sospendere la firma del contratto con l’emittente qatariota.",
+      "url": "https://www.calcioefinanza.it/2026/12/24/caso-diritti-tv-ligue-1-bein-sports/",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "13:20",
+      "ts": 1798114812,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "IT"
     },
     {
       "titolo": "Nuovo colpo di scena per i diritti televisivi della Ligue 1: quattro club leader chiedono una revisione delle offerte",
@@ -47,16 +47,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Droits TV de la Ligue 1: quatre clubs demandent de geler la signature avec beIN Sports",
-      "titolo_orig": "",
-      "riassunto": "Télé Satellite et Numérique",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjlDdDFRb1RQNXNSN1lQeVMxNExrN21BeUYxOVljSXJOajFEM3FRck1NUGxJejdaQi1KcHh5QnR6ai1JV3hSdGp0YVVMZlUyeGppb2xOZWpjSThmNzhLSF93UnMwUzQtT2JGU29vOE9kdXUtc0xRRnJwRkxZaTZfenlUeEg1LUROOHllZnhXUW0zbmd3Y0h6ZG5Uc0dBanNPWHp4QQ?oc=5",
-      "fonte": "Télé Satellite et Numérique",
-      "categoria": "COPPE",
-      "italia": false,
+      "titolo": "Diritti TV: perché OM, Rennes, Paris FC e Lens contestano l'accordo tra la LFP e beIN Sports",
+      "titolo_orig": "Droits TV: pourquoi l'OM, Rennes, le Paris FC et Lens contestent l'accord entre la LFP et beIN Sports",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd1RZRkZyUmE1b19FQm5ONGhqeFFXMHpvM3lTSm5Ha2tuUE9uRWZ2OXlFYkFqUy1WX3JqdzhJSlJzYkgxcXRmRU11NW1aSFhHTGN5QTRlZTZVOTZFWXNVNEJnUTl4Vk1JVHd3dENYLXBDNG5zVzNtWUk5Uk56cXZDR2ZRR1k2Smp4TlQxaTViZ2J0ZkJGUFpNdDBFcjNodDJlOGRlRFpidm1oNFFUR1hVeTBsN29WMnE5OXFEZXI5WlEyY0plY2dVUVJMVVo5bXdyNFNITy1YSUlKNFMwaGNEMVFGZ0pSYzdyTGw4T3Jn?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
+      "italia": true,
       "data_str": "24/12/2026",
-      "ora_str": "11:06",
-      "ts": 1798106760,
+      "ora_str": "08:28",
+      "ts": 1798097290,
       "canali": [
         "beIN Sports"
       ],
@@ -302,38 +302,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Milan-Como in streaming gratis su DAZN: il big match di Serie A in chiaro | DAZN News Italia",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEVMREhhSjJyV1FTLWZVN0pjUlk4dEl2WjJpdlhCWnVNTmN4VzJzU2plTTNESHhVa1BJa2o4YVVrSmF0VXl4NVJyckZzQWVNZzZRMlpBdlhrQk9nbVJUSzVBNHZFYkxWejRPUWNVWXVwb2dRSXNrTUpMRVlUZGhNNGRva2RGYXlibFZHSjZNQjJPODFvSmNIZDBEZXZfQU5jTEVURG1hVkNLUQ?oc=5",
-      "fonte": "DAZN",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "19/12/2026",
-      "ora_str": "14:50",
-      "ts": 1797688200,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Hockey su ghiaccio: SVT trasmette NHL - Ultime notizie: NHL",
-      "titolo_orig": "Ishockey: SVT sänder NHL – Senaste nytt: NHL",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3hheTEtTUlROHRGNVctSGJ5djJlMUw1NWdfaUZSZGdBWnVDaU8xb3Z2X05tS2lqTHFpNllSMEstZTVXX2RwNWZ0UERocVlKckF6dWEwbWFXdklPUlh2MV95MTFZZ2l3QkJtT2NZeXRTek9TcUM0azFib3laSDNmVGduN294b0Q1LWhKZlEyY2UtdURt?oc=5",
-      "fonte": "SVT Nyheter",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "19/12/2026",
-      "ora_str": "07:51",
-      "ts": 1797663112,
-      "canali": [
-        "SVT"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "beIN Sports annuncia il lancio di 15 nuovi canali da gennaio per trasmettere i suoi nuovi diritti sportivi",
       "titolo_orig": "beIN Sports annonce le lancement de 15 nouvelles chaînes dès janvier pour diffuser ses nouveaux droits sportifs",
       "riassunto": "",
@@ -364,6 +332,22 @@
         "Netflix"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Milan-Como in chiaro e in esclusiva: Dazn prepara un altro weekend di grande calcio",
+      "titolo_orig": "",
+      "riassunto": "La Gazzetta dello Sport",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd19LODZlbkxLczJSX1d0cGcxUVppOU5MWHpFa002YkI5YlY4Z1dZU3hzSG5TZlF4blhaYTRsaVAzSWRGdkI1RDhRd0RVaDUtOUJwSnJTU0FVUC1xXzZ1dnc3aTRaVFYwUnhYVXFuTFN1ZFNidzJucm0wZVZCNFNlWXljOWJQelpTMHdfbXR5eXNvVkNxN1VQS2NxeWJOdE42czd1b0V1bUUwMkxIbEZrblczemVsbTZoZzBVWkhOS1BqajRXRDc0a3dHUUl3Xzd1VVhXWE9YaEZwSTVM0gHiAUFVX3lxTE1oVWoxVldtZEVuYlV0eWFPVWN6MVJCT0VFNVNoSERwNVpWU2tqb29IcEFkQmtVc2FZc21JdExDV2xNRHhlYjdsQlJKbmF2VXViX2JuSEl3ZWlDcEpHSXdUcHB5c0RuemZUNEUwbThHcndMWDFVM1gyNGNzS3dFUmdoeFhQNS0zVFFUMHFRTGRkRjBwZHQyWmNGUVVNSGFldWxFQ1NWUTF0WERzRWZrSUhnb2tNQ05GVHNRaEtrMFlaWUw3Z2JmUERpZWxBYkxGazd0eXNqQUpmNFhtQTBJbU91VlE?oc=5",
+      "fonte": "La Gazzetta dello Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "18/12/2026",
+      "ora_str": "17:18",
+      "ts": 1797610703,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
     },
     {
       "titolo": "Coupe de France: France Télévisions estende i suoi diritti televisivi fino al 2031",
@@ -517,8 +501,8 @@
       "categoria": "COPPE",
       "italia": false,
       "data_str": "15/12/2026",
-      "ora_str": "20:40",
-      "ts": 1797363614,
+      "ora_str": "09:00",
+      "ts": 1797321600,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -635,8 +619,8 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Droits TV: \"C'est très positif\" Létang se confie après la récupération de BeIN Sports",
-      "titolo_orig": "",
+      "titolo": "Diritti TV: “È molto positivo” confida Létang dopo il recupero di BeIN Sports",
+      "titolo_orig": "Droits TV: \"C'est très positif\" Létang se confie après la récupération de BeIN Sports",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYjJ3dnIzSkJHXzByWXNoS2Rxc3RuWWxWR2dNZkpHRXhmNHlWbThWbS12eDJ1SFFpNVZzUFdlY0ZiUGdpbDVmSzBGZ2haUXNvaXpWaVk1QUI5QlRCam94TVBJTXhtVzBtR3JpQXN0ejdWRzE2Tm42bGdVMWJ3NUtlTTI0Y2ZtNVIzT2pNUjdEZEV6bVVhaG96MG5lQUhlUU1GdDlENVlRSGEtZzJWMF9LaFNPa3dGMUlEeG9ER3FiVHVfRGxQNDVYSk1pcktyeUpGWElpX1VDZVB4QlNvd0h6RjZreFNETG9tUEE?oc=5",
       "fonte": "RMC Sport",
@@ -679,22 +663,6 @@
       "ts": 1796820494,
       "canali": [],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN raddoppia le partite di Serie A gratis: Lazio-Roma e Milan-Como in chiaro a dicembre",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRE1IWFh6R3V4WHRFVWQ3Y1JWb1Q0R2w4eDBLN0hmX2lCU3BQS1UyUHFMOWRjTkxxbzFlOXcxV0hob3BtUWxMSjB2NF93T2lxcE5mRENUMGduOE5DUWQtWUdranNOYjUzQnd4Mld3TmZNVWRwX0lpbHNld1d3Vk5hOWRmWmItOG9UcTI2SjdjWTVCbFdvaVhRWnBZcG8yYjRLbExDR3JhLWtEZXVwMFk2amplcE8tYmVfbEdVTFVoaWt1T2Yxb3ZQd09aM2g?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
     },
     {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
@@ -759,6 +727,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
+      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
+      "fonte": "ESPN",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Ligue 1: questa la novità sui diritti tv internazionali che “aumenterà le risorse” dei club extraeuropei",
       "titolo_orig": "Ligue 1: cette nouveauté sur les droits TV internationaux qui va \"augmenter les moyens\" des clubs non-européens",
       "riassunto": "",
@@ -773,17 +755,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
-      "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
+      "titolo": "Diritti TV Ligue 1: beIN Sports vince contro Disney+ e regala una boccata d'aria fresca ai club francesi",
+      "titolo_orig": "Droits TV de la Ligue 1: beIN Sports rafle la mise face à Disney+ et offre un bol d’air aux clubs français",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFIQlZmTl9iRkFqbU1WNHR1ck40MGl4OXhyemxrbFk1YWdPQmJweGF0RXZrbDRvOUM2MWVhMW85cFJ3bHFBT2F6cFRlSlNNRnVMTnY4bC1OS0ZfYUl6VHZNYk5LYTJnLVB4dUZfSHhaSmVKYlRTM3NaSkZjOFVXVFhwNmxtZw?oc=5",
-      "fonte": "ESPN",
-      "categoria": "MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnhYLWwxWEwtbk1vcFBXMVVUT1g5YmRuUmpoU1Y5WEFYb1VMMjlnWEc5a2xJaHFmemE4R1l3WHVDZVRmb1c0aXV2RGJUMUczTlFoVFFOaS1KZVlKQ1d5QTJvSUo5a2tpelBnSkxGeUo0akNpLTBQVGRZVnlLc3E1MkxyeTJIY2hoX3ZKLTk2UEhCMGtLYnlxcDVyTHREWHZYQ0ZuMzNuTXFyaEp6VTNBVG1TX0xDLU9LMEJya2lwSGJwT1JVZ0VpWnNybW4tTDZrRnYwb2E4Ny1tY21xRkF1aUcwQjFnaG42Ymc?oc=5",
+      "fonte": "Challenges",
+      "categoria": "COPPE",
       "italia": false,
-      "data_str": "09/12/2026",
+      "data_str": "08/12/2026",
       "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [],
+      "ts": 1796716800,
+      "canali": [
+        "Disney+",
+        "beIN Sports"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -820,23 +805,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti tv, Ligue 1: svelati i dati delle offerte beIN SPORTS e Disney+",
-      "titolo_orig": "Droits TV, Ligue 1: les chiffres des offres de beIN SPORTS et Disney+ dévoilés",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlhZUWxqR1JmZmNEcXNlYmRVM0xZLXJmby0tTWp3RU9oQ3NjdGUxcGVReXQ1Z2V4S0thYkRoR3hRNlVQWHlkUDd0c0ZBdEJHa3lKRVVfN1JETTRTa2RCY3F5M2lEU3V1Z1R3MVVpOXlxLXE4NXJGRURPVTF1S3F4ZlY4QWZnejdpZ3lHLVlBQ3B2LXZXQU9VWEpMOUt0UkxJQjFIOHdBZEtIOERYeHRnMFVaVnE5WC0tb2hNRnVvN2xtZw?oc=5",
-      "fonte": "Foot Mercato",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "06/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796544000,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Si accende il duello tra beIN e Disney per i diritti tv della Ligue 1 in Francia",
       "titolo_orig": "",
       "riassunto": "",
@@ -863,23 +831,6 @@
       "ts": 1796318233,
       "canali": [
         "Disney+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "WCC rinnova gli accordi sui diritti mediatici con ESPN e CBS Sports",
-      "titolo_orig": "WCC renews media rights agreements with ESPN, CBS Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0poMk1kSFlUa2hMUE1Ucy13aW82LUZLajBtaEFGQ1RWVmNTQmdVY1d5a3JNd19MZ3B0Y2NmMzQwNWNaYUZWai16SzRYa3EwbTB4ZUNoVGxjTEt6ZExOcklrRW9kRVBmOEtEOUEyd0dnY0lxTEJGZmhJSzd5SVc5ZzZWek9WNFdQOUdHLS0wLWRkVGUwWTFpVnNSdw?oc=5",
-      "fonte": "Awful Announcing",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "03/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796284800,
-      "canali": [
-        "ESPN",
-        "CBS / Paramount+"
       ],
       "lingua": "Tradotta IT"
     },
@@ -912,6 +863,22 @@
       "ts": 1796112000,
       "canali": [],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Copertura calcistica internazionale in diretta per Scozia, Galles e Irlanda del Nord in chiaro fino al 2028 mentre la BBC estende l'accordo sui diritti con la UEFA",
+      "titolo_orig": "Live international football coverage for Scotland, Wales, and Northern Ireland free-to-air until 2028 as BBC extends rights deal with UEFA",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDNrOFUtdkhuS281anZ5Z3NCX0pacHpoc3JLUE1HQ3M3TDlFcjVzRm5GMHZKRERqZXlVQWtCalREOXFYSWh3b2R3Wnl6Y2ZDdlBZY1VCdnhjVGtob0I0SV9GRUg5WTF2ZGhqZ0tlY2NqUXF2Z2k5Tk1PXzlxX21RY01Fa3czZW5RR183cFU2M1hDV1ZfSHZ2UXkySQ?oc=5",
+      "fonte": "BBC",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "01/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796112000,
+      "canali": [
+        "BBC"
+      ],
+      "lingua": "Tradotta IT"
     }
   ]
 }
