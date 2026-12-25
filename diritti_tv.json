@@ -1,5 +1,5 @@
 {
-  "aggiornato": "25/12/2026 19:17",
+  "aggiornato": "25/12/2026 21:36",
   "totale": 60,
   "notizie": [
     {
@@ -250,8 +250,8 @@
       "categoria": "MEDIA",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "19:31",
-      "ts": 1798050664,
+      "ora_str": "19:26",
+      "ts": 1798050360,
       "canali": [
         "DAZN"
       ],
@@ -553,6 +553,22 @@
       "ts": 1797525335,
       "canali": [
         "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Serie B, la sfida Hellas Verona-Cremonese sarà visibile gratuitamente su DAZN",
+      "titolo_orig": "",
+      "riassunto": "Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTVYQ2ZWSUVpTXNXSWp6S0ZmUEo1QkdmSkxtaHh1NEU1NEZ1akdJY2c4amxDMkZQV29wMnFvSHhHa3NCTEZXc0VHLS1xTGZWemFITkJWNlU0RzZzQmUxczh0OGZGYlNaQjhnRWV6V1hwVFdKZGJEMF9vWXN2MzdFZjBCZ1pBcVhZ?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "17/12/2026",
+      "ora_str": "15:59",
+      "ts": 1797519547,
+      "canali": [
+        "DAZN"
       ],
       "lingua": "Tradotta IT"
     },
@@ -922,20 +938,6 @@
       "titolo_orig": "Bruno Genesio insatisfait du montant des droits TV de la Ligue 1: « On ne peut pas se réjouir d'avoir 300 millions alors qu'il y avait 600 millions d'euros il y a une dizaine d'années »",
       "riassunto": "L'Équipe",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNWDBnaFlDOWxJNUxBR2tzQXE5TlVmNzNBbWd3MGFhcWlIRERZeWI3Vmx4MXR2QlVEa3ROUWZvNnByTVZ2eVM0TW1hM21GTWpHckFIWXNMZG04YWFia3FEU25tWlh2RHFkaHdnRGFVTlhMbEZtMHlYYk9FSmhRcHh0djktbFk4dFZBSGxiVHlMbzVwVGYxR1BXYXZGZlBULVJkRFdMN0ZHMmQ2eHVKV2ptMzl3S3djem5xT2l0alNTTEt6Y1l3SVZXemc1M0ZTSGVRT3k1R3RlV3FhTTc4djU4QmhUTlhjM08yaktOVUJxVjFNbGE0a0EzLVU3TEZIeVRNS2dacFVTUGt3czg4UjJ2MF9LdXg2QzZuYlhRWFozVWsyYnNhODhsMDRFYUFRM1pTVnNMYWo2dDVtVGFjQ0lPWVV1THdwNFdSWDFVU1lsS2k?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Davvero i diritti TV della Ligue 1 equivalgono a quelli del Campionato turco?",
-      "titolo_orig": "Les droits TV de la Ligue 1 sont-ils vraiment équivalents à ceux du Championnat turc?",
-      "riassunto": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVpEUHhmRUlrQjFwc0QzVkppZTlUWFNZODJqYnZKN281SS03SHZUWlJ4OEJ5dTBHS3J1YTBmc3p6TUN6SWdQQ0ZCV1Uwd0NHQmdVQUR5MXFxMklvdW96SERPdmpaRFNQTnFaVGZkb1B4TlBsR2Z3SWNucjVQUTY2VmVZNzE4YkN2Q2ZMdFliYmxFcG1DdjRRWTZZN0JoY3p0TzFvNGJqTVhNQnVUUjJ3dEJrLVpxdkRPVm9zRFlGcHZsZ1U0RWt1YndVTkNXQQ?oc=5",
       "fonte": "L'Équipe",
       "categoria": "COPPE",
       "italia": false,
