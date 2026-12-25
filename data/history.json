@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T21:51:03.928840Z",
+  "updated_at_utc": "2026-12-25T21:54:01.397618Z",
   "retention_days": 30,
-  "count": 197,
+  "count": 198,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -373,6 +373,10 @@
     },
     {
       "sig": "calcio|hull-liverpool|",
+      "start_utc": "2026-12-26T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|civitanova-ranaverona|",
       "start_utc": "2026-12-26T17:30:00Z"
     },
     {
