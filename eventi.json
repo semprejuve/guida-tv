@@ -266,14 +266,14 @@
   {
     "data": "2026-12-25",
     "ora": "01:00",
-    "sport": "Match Sconosciuto",
-    "competizione": "Match Sconosciuto",
-    "evento": "UNLV - San Diego State",
+    "sport": "Calcio",
+    "competizione": "Campionato Turco",
+    "evento": "Turkish Süper Lig 2026/27 - Matchday #16",
     "paese": "USA",
-    "canale": "ESPN",
-    "link": "https://www.espn.com/watch/",
-    "tipo": "pay",
-    "descrizione": "Diretta Match Sconosciuto."
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Campionato Turco."
   },
   {
     "data": "2026-12-25",
@@ -514,6 +514,30 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis • Semifinale."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Bare Knuckle Boxing",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "02:00",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "Paris-ATP 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
   },
   {
     "data": "2026-12-25",
@@ -841,6 +865,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "04:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "SFT Combat",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "04:30",
     "sport": "Pattinaggio",
     "competizione": "Grand Prix",
@@ -850,6 +886,18 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Grand Prix."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "04:30",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "ATP Vienna 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
   },
   {
     "data": "2026-12-25",
@@ -878,6 +926,18 @@
   {
     "data": "2026-12-25",
     "ora": "05:00",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Paris Finals - Day 7",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "05:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
@@ -898,6 +958,18 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Diretta Mondiali • Semifinale."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "05:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Kasimpasa - Fenerbahçe",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Calcio."
   },
   {
     "data": "2026-12-25",
@@ -1029,6 +1101,18 @@
     "canale": "Sport 2 CZ",
     "link": "https://www.sport1tv.cz/",
     "tipo": "pay",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "06:30",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "ATP Tokyo 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
     "descrizione": "Diretta Tennis."
   },
   {
@@ -1174,6 +1258,18 @@
     "link": "https://sport.tvp.pl/",
     "tipo": "free",
     "descrizione": "Salto con gli Sci FIS: punteggio combinato tra lunghezza e stile."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "07:54",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-25",
@@ -1454,6 +1550,18 @@
   {
     "data": "2026-12-25",
     "ora": "10:10",
+    "sport": "Canottaggio",
+    "competizione": "Canottaggio",
+    "evento": "Amsterdam Finals B and Finals A - Day 7",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Canottaggio."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "10:10",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo",
     "evento": "Slalom (1ª Manche)",
@@ -1681,6 +1789,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "12:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "CAF Confederation Cup - Final (2nd Leg)",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Calcio • Finale."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "12:30",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -1810,6 +1930,18 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Diretta Coppa del Mondo • Courchevel."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "13:30",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Beijing Finals Day 1",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
   },
   {
     "data": "2026-12-25",
@@ -2281,6 +2413,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "17:30",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "The Return of Holger Rune",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "17:45",
     "sport": "Ciclismo",
     "competizione": "Ciclismo",
@@ -2384,18 +2528,6 @@
     "paese": "Italia",
     "canale": "NBA League Pass",
     "link": "https://www.nba.com/watch/league-pass-stream",
-    "tipo": "pay",
-    "descrizione": "NBA Regular Season: diretta TV/streaming. Record: New York Knicks (15-15) vs San Antonio Spurs (26-6) • Impianto: Madison Square Garden."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "18:00",
-    "sport": "NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "New York Knicks - San Antonio Spurs",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: diretta TV/streaming. Record: New York Knicks (15-15) vs San Antonio Spurs (26-6) • Impianto: Madison Square Garden."
   },
@@ -2533,6 +2665,30 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "18:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Nguyen - Straus",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "18:00",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "WTA Beijing 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "18:15",
     "sport": "Calcio",
     "competizione": "Calcio • Finale",
@@ -2566,6 +2722,18 @@
     "link": "https://www.digisport.ro/live/digisport-2",
     "tipo": "free",
     "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "18:31",
+    "sport": "Sci Freestyle",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Freestyle",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-25",
@@ -2858,18 +3026,6 @@
   {
     "data": "2026-12-25",
     "ora": "20:30",
-    "sport": "NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "Boston Celtics - Miami Heat",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "NBA Regular Season: diretta TV/streaming. Record: Boston Celtics (22-8) vs Miami Heat (20-10) • Impianto: TD Garden."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "20:30",
     "sport": "Pallavolo",
     "competizione": "Pallavolo",
     "evento": "Francia - Polonia",
@@ -3145,6 +3301,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "22:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Bare Knuckle Fighting Championship",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "22:25",
     "sport": "Bob & Skeleton",
     "competizione": "Coppa del Mondo • Cortina",
@@ -3190,6 +3358,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "22:30",
+    "sport": "Tennis",
+    "competizione": "US Open",
+    "evento": "US Open 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta US Open."
   },
   {
     "data": "2026-12-25",
@@ -3272,18 +3452,6 @@
     "paese": "Italia",
     "canale": "NBA League Pass",
     "link": "https://www.nba.com/watch/league-pass-stream",
-    "tipo": "pay",
-    "descrizione": "NBA Regular Season: diretta TV/streaming. Record: Los Angeles Lakers (23-7) vs Philadelphia 76ers (19-11) • Impianto: crypto.com Arena."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "23:00",
-    "sport": "NBA",
-    "competizione": "NBA • Regular Season",
-    "evento": "Los Angeles Lakers - Philadelphia 76ers",
-    "paese": "Italia",
-    "canale": "Sky Sport Basket",
-    "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: diretta TV/streaming. Record: Los Angeles Lakers (23-7) vs Philadelphia 76ers (19-11) • Impianto: crypto.com Arena."
   },
@@ -3433,6 +3601,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "23:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Nguyen - Straus",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "23:10",
     "sport": "Boxe",
     "competizione": "Boxe Internazionale",
@@ -3577,6 +3757,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "00:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Bare Knuckle Fighting Championship",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "00:05",
     "sport": "Pattinaggio",
     "competizione": "Coppa del Mondo",
@@ -3627,13 +3819,13 @@
     "data": "2026-12-26",
     "ora": "00:30",
     "sport": "Cricket",
-    "competizione": "Test Series",
+    "competizione": "New Zealand tour of Australia 2026/27",
     "evento": "Australia - Nuova Zelanda",
     "paese": "Inghilterra",
     "canale": "TNT Sports 1",
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay",
-    "descrizione": "Diretta Test Series."
+    "descrizione": "Diretta New Zealand tour of Australia 2026/27."
   },
   {
     "data": "2026-12-26",
@@ -3771,6 +3963,18 @@
     "data": "2026-12-26",
     "ora": "01:00",
     "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "Tenis",
+    "paese": "Rep. Ceca",
+    "canale": "Sport 1 CZ",
+    "link": "https://www.sport1tv.cz/",
+    "tipo": "pay",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "01:00",
+    "sport": "Tennis",
     "competizione": "Tennis • Quarti di finale",
     "evento": "Quarti di finale 1 - donne",
     "paese": "Serbia",
@@ -3790,6 +3994,18 @@
     "link": "https://www.eurosport.es/",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Davos."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "01:15",
+    "sport": "Nuoto",
+    "competizione": "Coppa del Mondo",
+    "evento": "Baku Finals - Day 3",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-26",
@@ -3814,6 +4030,18 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Davos."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "01:30",
+    "sport": "Tennis",
+    "competizione": "US Open",
+    "evento": "US Open 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta US Open."
   },
   {
     "data": "2026-12-26",
@@ -4225,6 +4453,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "03:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Perdomo - Adams",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "03:05",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -4354,6 +4594,18 @@
     "link": "https://www.eurosport.es/",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "04:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Dodson - Ridge",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-26",
@@ -4546,6 +4798,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis • Semifinale."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "05:00",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "ATP Tokyo 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
   },
   {
     "data": "2026-12-26",
@@ -4774,6 +5038,54 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "07:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Slaveski - Lindsey",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "07:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "BKFC 52",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "07:30",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "WTA Beijing 2026",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "07:53",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-26",
@@ -5026,6 +5338,18 @@
     "link": "https://www.eurosport.pt/",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "09:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Mundell - Coltrane",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-26",
@@ -5446,6 +5770,18 @@
     "link": "https://www.canalplus.com/sport/",
     "tipo": "pay",
     "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "12:20",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Beijing Finals Day 2",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
   },
   {
     "data": "2026-12-26",
@@ -6002,6 +6338,18 @@
   {
     "data": "2026-12-26",
     "ora": "13:30",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "ATP Finals",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
     "sport": "Match Sconosciuto",
     "competizione": "Match Sconosciuto",
     "evento": "Aston Villa - Leeds United",
@@ -6034,6 +6382,30 @@
     "link": "https://www.eurosport.es/",
     "tipo": "pay",
     "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "14:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Vegas - Étoile du Congo",
+    "paese": "Belgio",
+    "canale": "DAZN Belgium",
+    "link": "https://www.dazn.com/fr-BE/home",
+    "tipo": "pay",
+    "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "14:25",
+    "sport": "Sci Freestyle",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Freestyle",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-26",
@@ -6106,6 +6478,18 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Basket."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "15:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Ponténégrine - Léopards de Dolisié",
+    "paese": "Belgio",
+    "canale": "DAZN Belgium",
+    "link": "https://www.dazn.com/fr-BE/home",
+    "tipo": "pay",
+    "descrizione": "Diretta Calcio."
   },
   {
     "data": "2026-12-26",
@@ -6424,18 +6808,6 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Scunthorpe United - Altrincham",
-    "paese": "Belgio",
-    "canale": "DAZN Belgium",
-    "link": "https://www.dazn.com/fr-BE/home",
-    "tipo": "pay",
-    "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
     "evento": "Dorking - Horsham",
     "paese": "Belgio",
     "canale": "DAZN Belgium",
@@ -6697,6 +7069,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Pallavolo",
+    "competizione": "Pallavolo • Finale",
+    "evento": "2026 Queen and King of the Court - Hamburg",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Pallavolo • Finale."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "16:15",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -6706,6 +7090,18 @@
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:20",
+    "sport": "Ciclismo",
+    "competizione": "Ciclismo",
+    "evento": "Slaying the Badger",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Ciclismo."
   },
   {
     "data": "2026-12-26",
@@ -6766,6 +7162,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Pallamano • Finale."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "17:00",
+    "sport": "Vela",
+    "competizione": "Formula 1",
+    "evento": "Dubai - Day 1",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Formula 1."
   },
   {
     "data": "2026-12-26",
@@ -6862,6 +7270,18 @@
     "link": "https://abc.com/",
     "tipo": "free",
     "descrizione": "Diretta Match Sconosciuto."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Professional Fighters League",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
   },
   {
     "data": "2026-12-26",
@@ -7189,6 +7609,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "20:00",
+    "sport": "Canottaggio",
+    "competizione": "Canottaggio",
+    "evento": "Shanghai Sprints - Part 1",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Canottaggio."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "20:10",
     "sport": "Vela",
     "competizione": "Vela",
@@ -7477,6 +7909,18 @@
   },
   {
     "data": "2026-12-26",
+    "ora": "21:55",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Sofia Finals - Day 8 (PM)",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-26",
     "ora": "22:00",
     "sport": "Pattinaggio",
     "competizione": "Grand Prix",
@@ -7666,6 +8110,18 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "23:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "BKFC 80",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-26",
@@ -7957,18 +8413,6 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "00:30",
-    "sport": "Cricket",
-    "competizione": "Test Series",
-    "evento": "Australia - Nuova Zelanda",
-    "paese": "Inghilterra",
-    "canale": "TNT Sports 1",
-    "link": "https://www.tntsports.co.uk/",
-    "tipo": "pay",
-    "descrizione": "Diretta Test Series."
-  },
-  {
-    "data": "2026-12-27",
     "ora": "01:00",
     "sport": "Match Sconosciuto",
     "competizione": "Match Sconosciuto",
@@ -8182,6 +8626,30 @@
     "link": "https://www.eurosport.es/",
     "tipo": "pay",
     "descrizione": "Diretta Snooker & Darts."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Nurmagomedov - Henderson",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "01:00",
+    "sport": "Calcio",
+    "competizione": "Calcio • Finale",
+    "evento": "CAF Confederation Cup - Final (2nd Leg)",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Calcio • Finale."
   },
   {
     "data": "2026-12-27",
@@ -8401,6 +8869,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "Tennis",
+    "competizione": "Tennis",
+    "evento": "ATP Finals",
+    "paese": "USA",
+    "canale": "Tennis Channel 2",
+    "link": "https://www.tennischannel.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Tennis."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "02:15",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Davos",
@@ -8434,6 +8914,30 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:30",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Golm - James",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:55",
+    "sport": "Ciclismo",
+    "competizione": "Ciclismo",
+    "evento": "Slaying the Badger",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Ciclismo."
   },
   {
     "data": "2026-12-27",
@@ -8578,6 +9082,18 @@
     "link": "https://www.eurosport.es/",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Davos."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "03:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Henry - Stewart",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-27",
@@ -8749,6 +9265,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "04:00",
+    "sport": "Canottaggio",
+    "competizione": "Canottaggio",
+    "evento": "Shanghai Sprints - Part 1",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Canottaggio."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "04:05",
     "sport": "Cricket",
     "competizione": "Super Smash (NZ)",
@@ -8782,6 +9310,18 @@
     "link": "https://www.nba.com/watch/league-pass-stream",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: diretta TV/streaming. Record: LA Clippers (6-23) vs Memphis Grizzlies (21-11) • Impianto: Intuit Dome."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "04:30",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Carmouche - Bennett 2",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
   },
   {
     "data": "2026-12-27",
@@ -8914,6 +9454,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "06:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Rodriguez - Cavender",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-27",
@@ -9133,6 +9685,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "08:26",
+    "sport": "Snowboard",
+    "competizione": "Coppa del Mondo",
+    "evento": "Snowboard",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "08:30",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Finale",
@@ -9349,6 +9913,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "09:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "BKFC 54",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "09:05",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -9394,6 +9970,18 @@
     "link": "https://www.skysports.com/",
     "tipo": "pay",
     "descrizione": "Diretta Big Bash League."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "09:30",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Storley - Ward",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
   },
   {
     "data": "2026-12-27",
@@ -9490,6 +10078,18 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Pallavolo."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "10:35",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Beijing Finals Day 3",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
   },
   {
     "data": "2026-12-27",
@@ -9793,6 +10393,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "12:37",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo",
+    "evento": "Sci Alpino",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Coppa del Mondo."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -10054,6 +10666,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis • Finale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Heart of Midlothian - Hibernian",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Diretta Calcio."
   },
   {
     "data": "2026-12-27",
@@ -10838,6 +11462,18 @@
   {
     "data": "2026-12-27",
     "ora": "16:33",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Neymar Jr. Full Access - sa collection privée",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Calcio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "16:33",
     "sport": "Ciclismo",
     "competizione": "Ciclismo",
     "evento": "Maillot Verde. Otra forma de ganar",
@@ -10858,6 +11494,18 @@
     "link": "https://sport.ceskatelevize.cz/",
     "tipo": "free",
     "descrizione": "Diretta Basket."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "16:46",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Neymar Jr. Full Access - 48h en déplacement",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Calcio."
   },
   {
     "data": "2026-12-27",
@@ -10966,6 +11614,30 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis • Finale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "17:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Legacy Fighting Alliance",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "17:00",
+    "sport": "Vela",
+    "competizione": "Formula 1",
+    "evento": "Dubai - Day 2",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Formula 1."
   },
   {
     "data": "2026-12-27",
@@ -11125,6 +11797,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "18:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Mousasi - Edwards",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "18:15",
     "sport": "Rugby",
     "competizione": "Rugby",
@@ -11245,6 +11929,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "18:50",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "Cancun Men's 10km",
+    "paese": "Europa",
+    "canale": "Eurovision Sport",
+    "link": "https://eurovisionsport.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "19:00",
     "sport": "Calcio",
     "competizione": "Calcio",
@@ -11338,6 +12034,30 @@
     "link": "https://www.foxsports.com/",
     "tipo": "free",
     "descrizione": "Diretta Match Sconosciuto."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Alexander - Smith",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:04",
+    "sport": "Ciclismo",
+    "competizione": "Ciclismo",
+    "evento": "CYCLISME : Andorra Cycling Masters",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Ciclismo."
   },
   {
     "data": "2026-12-27",
@@ -11534,6 +12254,18 @@
   {
     "data": "2026-12-27",
     "ora": "20:00",
+    "sport": "Canottaggio",
+    "competizione": "Canottaggio",
+    "evento": "Shanghai Sprints - Part 2",
+    "paese": "USA",
+    "canale": "beIN SPORTS XTRA",
+    "link": "https://www.beinsports.com/en-us/bein-sports-xtra",
+    "tipo": "free",
+    "descrizione": "Diretta Canottaggio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -11677,6 +12409,18 @@
   },
   {
     "data": "2026-12-27",
+    "ora": "21:00",
+    "sport": "UFC & MMA",
+    "competizione": "UFC & MMA",
+    "evento": "Nemkov - Romero",
+    "paese": "USA",
+    "canale": "Fubo Sports Network",
+    "link": "https://www.fubosportsnetwork.com/",
+    "tipo": "free",
+    "descrizione": "Diretta UFC & MMA."
+  },
+  {
+    "data": "2026-12-27",
     "ora": "21:07",
     "sport": "Motorsport",
     "competizione": "WRC Rally",
@@ -11794,6 +12538,18 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Pallavolo."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "22:00",
+    "sport": "Boxe",
+    "competizione": "Boxe Internazionale",
+    "evento": "Mundell - Richman",
+    "paese": "USA",
+    "canale": "Stadium",
+    "link": "https://watchstadium.com/",
+    "tipo": "free",
+    "descrizione": "Diretta Boxe Internazionale."
   },
   {
     "data": "2026-12-27",
@@ -11974,5 +12730,17 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Basket."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "23:54",
+    "sport": "Nuoto",
+    "competizione": "Nuoto",
+    "evento": "ACTION: ABC of… Cliff Diving",
+    "paese": "Europa",
+    "canale": "Red Bull TV",
+    "link": "https://www.redbull.com/int-en/channels",
+    "tipo": "free",
+    "descrizione": "Diretta Nuoto."
   }
 ]

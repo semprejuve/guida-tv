@@ -1,31 +1,31 @@
 {
-  "ultimo_aggiornamento": "25/12/2026 alle 10:34",
-  "totale_eventi": 998,
+  "ultimo_aggiornamento": "25/12/2026 alle 15:06",
+  "totale_eventi": 1062,
   "salute_fonti": {
-    "calendari_base": 60,
-    "oa_sport": 19,
+    "calendari_base": 53,
+    "oa_sport": 14,
     "fisi": 0,
     "sportitalia": 0,
     "digital_news_dazn": 5,
     "lba_cielo": 0,
     "raiplay_html": 0,
     "questaseratv": 0,
-    "epg": 4152,
-    "fotmob_livesoccer": 271,
+    "epg": 4320,
+    "fotmob_livesoccer": 284,
     "youtube": 0,
     "icc_tv": 0,
-    "sport_invernali_finali": 133,
+    "sport_invernali_finali": 139,
     "nba_unici_3gg": 14,
     "nfl_unici_3gg": 1,
     "scarti_top": {
-      "strict_no_fixture": 1104,
-      "match_sport_no_pair": 948,
-      "top_calcio_no_fixture": 412,
-      "motori_fuori_stagione": 224,
+      "strict_no_fixture": 1126,
+      "match_sport_no_pair": 1004,
+      "top_calcio_no_fixture": 416,
+      "motori_fuori_stagione": 226,
       "replay_heavy_no_fixture": 157,
-      "replica_fuori_finestra_fixture": 94,
+      "replica_fuori_finestra_fixture": 95,
       "ciclocross_replica": 7
     },
-    "durata_sec": 270.0
+    "durata_sec": 201.4
   }
 }
