@@ -505,18 +505,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "17:30",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Serbia - Uruguai",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto1",
-    "tipo": "free",
-    "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano)."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "18:00",
     "sport": "NBA",
     "competizione": "NBA • Regular Season",
@@ -622,18 +610,6 @@
     "link": "https://sport.sky.it/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: New York Knicks (15-15) vs San Antonio Spurs (26-6) • Impianto: Madison Square Garden."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "18:00",
-    "sport": "Pallamano",
-    "competizione": "Pallamano",
-    "evento": "Italia - Arábia Saudita",
-    "paese": "Portogallo",
-    "canale": "RTP Play",
-    "link": "https://www.rtp.pt/play/direto/rtpdesporto2",
-    "tipo": "free",
-    "descrizione": "Incontro ufficiale EHF di pallamano (Pallamano)."
   },
   {
     "data": "2026-12-25",
@@ -1934,6 +1910,18 @@
   {
     "data": "2026-12-26",
     "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Albania",
+    "canale": "SuperSport 3",
+    "link": "https://www.digitalb.al/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
     "sport": "Ciclismo",
     "competizione": "Coppa del Mondo di Ciclocross • Gavere",
     "evento": "Ciclocross - Gavere",
@@ -1947,6 +1935,18 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Bosnia",
+    "canale": "Arena Sport 1 BA",
+    "link": "https://www.tvarenasport.ba/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Croazia",
@@ -1954,18 +1954,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "13:30",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Sheffield Utd - Middlesbrough",
-    "paese": "Croazia",
-    "canale": "Arena Sport 2 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2019,6 +2007,18 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 4",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Germania",
@@ -2043,6 +2043,30 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Football",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Inghilterra",
@@ -2062,6 +2086,18 @@
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay",
     "descrizione": "Coppa del Mondo UCI di Ciclocross (tappa di Gavere, Belgio): circuito collinare fangoso molto selettivo."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Italia",
+    "canale": "Como TV",
+    "link": "https://tv.comofootball.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2115,6 +2151,30 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Norvegia",
+    "canale": "TV 2 Direkte",
+    "link": "https://play.tv2.no/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Burnley",
+    "paese": "Norvegia",
+    "canale": "TV 2 Direkte",
+    "link": "https://play.tv2.no/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Polonia",
@@ -2127,6 +2187,18 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Portogallo",
@@ -2134,6 +2206,18 @@
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2158,6 +2242,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Serbia",
+    "canale": "Arena Premium 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2187,6 +2283,18 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Turchia",
@@ -2194,6 +2302,30 @@
     "link": "https://www.beinsports.com/tr-tr",
     "tipo": "free",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Sheffield United - Middlesbrough",
+    "paese": "USA",
+    "canale": "CBS Sports Golazo",
+    "link": "https://www.cbssports.com/watch/cbs-sports-golazo-network/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Burnley",
+    "paese": "USA",
+    "canale": "CBS Sports Network",
+    "link": "https://www.cbssports.com/cbssn/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2571,6 +2703,18 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Croazia",
+    "canale": "Arena Sport 5 HR",
+    "link": "https://www.tvarenasport.hr/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Tottenham - Bournemouth",
     "paese": "Francia",
@@ -2631,6 +2775,18 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Francia",
+    "canale": "beIN SPORTS MAX 4",
+    "link": "https://www.beinsports.com/fr-fr",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Fulham - Brighton",
     "paese": "Germania",
@@ -2662,6 +2818,18 @@
     "link": "https://www.s4c.cymru/clic/",
     "tipo": "free",
     "descrizione": "Evento ufficiale di Rugby (United Rugby Championship). Record: Dragons (LWLWL) vs Cardiff Blues (WLLWL) • Impianto: Rodney Parade."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Italia",
+    "canale": "Como TV",
+    "link": "https://tv.comofootball.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2739,30 +2907,6 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Lincoln City - West Bromwich Albion",
-    "paese": "Norvegia",
-    "canale": "TV 2 Direkte",
-    "link": "https://play.tv2.no/",
-    "tipo": "free",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Calcio",
-    "evento": "Wolverhampton - Swansea City",
-    "paese": "Norvegia",
-    "canale": "TV 2 Direkte",
-    "link": "https://play.tv2.no/",
-    "tipo": "free",
-    "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Tottenham - Bournemouth",
     "paese": "Polonia",
@@ -2823,6 +2967,18 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Polonia",
+    "canale": "TVP Sport",
+    "link": "https://sport.tvp.pl/",
+    "tipo": "free",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Tottenham - Bournemouth",
     "paese": "Portogallo",
@@ -2866,6 +3022,18 @@
     "link": "https://www.dazn.com/pt-PT/home",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Portogallo",
+    "canale": "Sport TV 1",
+    "link": "https://www.sporttv.pt/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -2926,6 +3094,18 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Serbia",
+    "canale": "Arena Sport 1 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -3003,6 +3183,18 @@
     "data": "2026-12-26",
     "ora": "16:00",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Blackburn Rovers - Birmingham City",
+    "paese": "Turchia",
+    "canale": "S Sport",
+    "link": "https://www.ssportplus.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Ipswich Town - Brentford",
     "paese": "USA",
@@ -3058,6 +3250,18 @@
     "link": "https://www.nbcuniverso.com/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Everton (4-6-6) vs Sunderland (3-5-8) • Impianto: Hill Dickinson Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "17:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Peterborough - Wycombe",
+    "paese": "Serbia",
+    "canale": "Arena Sport 3 RS",
+    "link": "https://www.tvarenasport.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-26",
@@ -4875,30 +5079,6 @@
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Hearts - Hibernian",
-    "paese": "Grecia",
-    "canale": "Magenta Sport 1",
-    "link": "https://www.magentatv.gr/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Hearts - Hibernian",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Football",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Heart of Midlothian - Hibernian",
     "paese": "Inghilterra",
@@ -4911,13 +5091,25 @@
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership",
+    "competizione": "Calcio",
+    "evento": "Heart of Midlothian - Hibernian",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports Main Event",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
     "evento": "Hearts - Hibernian",
     "paese": "Italia",
     "canale": "Como TV",
     "link": "https://tv.comofootball.com/",
     "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-27",
@@ -4935,25 +5127,13 @@
     "data": "2026-12-27",
     "ora": "13:00",
     "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Hearts - Hibernian",
-    "paese": "Portogallo",
-    "canale": "Sport TV 3",
-    "link": "https://www.sporttv.pt/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
+    "competizione": "Calcio",
     "evento": "Hearts - Hibernian",
     "paese": "Serbia",
     "canale": "Arena Premium 1 RS",
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
+    "descrizione": "Incontro di Calcio in diretta."
   },
   {
     "data": "2026-12-27",
@@ -4978,18 +5158,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Calcio",
-    "competizione": "Scottish Premiership",
-    "evento": "Hearts - Hibernian",
-    "paese": "USA",
-    "canale": "CBS Sports Network",
-    "link": "https://www.cbssports.com/cbssn/",
-    "tipo": "pay",
-    "descrizione": "Scottish Premiership: massima serie scozzese con prima fase a 33 giornate e split finale."
   },
   {
     "data": "2026-12-27",
@@ -5032,7 +5200,7 @@
     "ora": "13:30",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Anderlecht - Sint-Truidense VV",
+    "evento": "Anderlecht - Sint Truiden",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -5086,18 +5254,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Ciclocross internazionale: gara su circuito tecnico di fango, sabbia e ostacoli a tempo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:30",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali PDC Darts",
-    "evento": "Mondiali PDC • Sessione Pomeridiana",
-    "paese": "Serbia",
-    "canale": "Arena Sport 5 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "PDC World Darts Championship: il mondiale di freccette dall'Alexandra Palace di Londra."
   },
   {
     "data": "2026-12-27",
@@ -5246,54 +5402,6 @@
   {
     "data": "2026-12-27",
     "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Francia",
-    "canale": "Canal+ Live 6",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
     "sport": "Ciclismo",
     "competizione": "Coppa del Mondo di Ciclocross • Namur",
     "evento": "Ciclocross - Namur",
@@ -5302,30 +5410,6 @@
     "link": "https://www.eurosport.de/",
     "tipo": "pay",
     "descrizione": "Ciclocross internazionale: gara su circuito tecnico di fango, sabbia e ostacoli a tempo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Germania",
-    "canale": "Sky Sport Premier League",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -5342,78 +5426,6 @@
   {
     "data": "2026-12-27",
     "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Premier League",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Polonia",
-    "canale": "Canal+ Extra 1 PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
     "sport": "Ciclismo",
     "competizione": "Coppa del Mondo di Ciclocross • Namur",
     "evento": "Ciclocross - Namur",
@@ -5422,30 +5434,6 @@
     "link": "https://sport.ceskatelevize.cz/",
     "tipo": "free",
     "descrizione": "Ciclocross internazionale: gara su circuito tecnico di fango, sabbia e ostacoli a tempo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "Spagna",
-    "canale": "DAZN 1 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -5470,30 +5458,6 @@
     "link": "https://www.nba.com/watch/nbatv",
     "tipo": "pay",
     "descrizione": "easyCredit BBL: massima serie tedesca di pallacanestro."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundo.com/deportes",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Coventry City - Chelsea",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -5762,30 +5726,6 @@
   {
     "data": "2026-12-27",
     "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • 3ª Giornata",
-    "evento": "Al Nassr - Al Wasl",
-    "paese": "Germania",
-    "canale": "Sportdigital1+",
-    "link": "https://www.sportdigital.de/",
-    "tipo": "pay",
-    "descrizione": "UEFA Champions League: massima competizione europea per club. Fase: 3ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
-    "sport": "Calcio",
-    "competizione": "Champions League • 3ª Giornata",
-    "evento": "Al Nassr - Al Wasl",
-    "paese": "Portogallo",
-    "canale": "CMTV",
-    "link": "https://www.cmjornal.pt/cmtv",
-    "tipo": "free",
-    "descrizione": "UEFA Champions League: massima competizione europea per club. Fase: 3ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:00",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "UNICS - CSKA",
@@ -5823,126 +5763,6 @@
     "data": "2026-12-27",
     "ora": "17:30",
     "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Germania",
-    "canale": "Sky Sport Premier League",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Germania",
-    "canale": "Sky Sport Top Event",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Premier League",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Polonia",
-    "canale": "Canal+ Extra 1 PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Lech Poznań - podsumowanie",
     "paese": "Polonia",
@@ -5950,18 +5770,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -5978,18 +5786,6 @@
   {
     "data": "2026-12-27",
     "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "Coruna - Unicaja",
@@ -5998,42 +5794,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "Spagna",
-    "canale": "DAZN 1 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundo.com/deportes",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "17:30",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Manchester Utd - Nottingham Forest",
-    "paese": "USA",
-    "canale": "USA Network",
-    "link": "https://www.usanetwork.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -6184,7 +5944,7 @@
     "ora": "18:30",
     "sport": "Calcio",
     "competizione": "Calcio",
-    "evento": "Gent - Antwerp",
+    "evento": "Gent - Royal Antwerp",
     "paese": "Francia",
     "canale": "DAZN 1 FR",
     "link": "https://www.dazn.com/fr-FR/home",
@@ -6214,18 +5974,6 @@
     "link": "https://www.skysports.com/",
     "tipo": "pay",
     "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "18:30",
-    "sport": "Basket",
-    "competizione": "Basket",
-    "evento": "Le Mans - Cholet",
-    "paese": "Serbia",
-    "canale": "Arena Sport 4 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-27",
@@ -6274,18 +6022,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "competizione": "NFL",
-    "evento": "RedZone",
-    "paese": "DAZN Free Spagna",
-    "canale": "DAZN App Gratis (ES)",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "free",
-    "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl."
   },
   {
     "data": "2026-12-27",
@@ -6517,15 +6253,15 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Albania",
-    "canale": "SuperSport 2",
-    "link": "https://www.digitalb.al/",
+    "ora": "19:30",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Le Mans - Cholet",
+    "paese": "Serbia",
+    "canale": "Arena Sport 4 RS",
+    "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
+    "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
   },
   {
     "data": "2026-12-27",
@@ -6542,30 +6278,6 @@
   {
     "data": "2026-12-27",
     "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Brasile YouTube",
-    "canale": "CazéTV (YouTube)",
-    "link": "https://www.youtube.com/@CazeTV",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Croazia",
-    "canale": "Arena Sport 1 HR",
-    "link": "https://www.tvarenasport.hr/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Mondiali PDC Darts",
     "evento": "Mondiali PDC • Sessione Serale",
@@ -6574,54 +6286,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "PDC World Darts Championship: il mondiale di freccette dall'Alexandra Palace di Londra."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Francia",
-    "canale": "Canal+ Foot",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Francia",
-    "canale": "Canal+ Live 6",
-    "link": "https://www.canalplus.com/sport/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Germania",
-    "canale": "RTL+",
-    "link": "https://plus.rtl.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Germania",
-    "canale": "Sky Sport Premier League",
-    "link": "https://www.skysport.de/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -6638,30 +6302,6 @@
   {
     "data": "2026-12-27",
     "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Main Event",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Inghilterra",
-    "canale": "Sky Sports Premier League",
-    "link": "https://www.skysports.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts",
     "evento": "Ultimate Pool Taom Pro Cup",
@@ -6670,54 +6310,6 @@
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Snooker & Darts."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Italia",
-    "canale": "NOW",
-    "link": "https://www.nowtv.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Italia",
-    "canale": "Sky Sport Calcio",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Italia",
-    "canale": "Sky Sport Uno",
-    "link": "https://sport.sky.it/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Polonia",
-    "canale": "Canal+ Extra 1 PL",
-    "link": "https://www.canalplus.com/pl/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
@@ -6734,30 +6326,6 @@
   {
     "data": "2026-12-27",
     "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Portogallo",
-    "canale": "DAZN 1 PT",
-    "link": "https://www.dazn.com/pt-PT/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Serbia",
-    "canale": "Arena Premium 1 RS",
-    "link": "https://www.tvarenasport.com/",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "Girona - Valencia",
@@ -6766,54 +6334,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Incontro ufficiale di pallacanestro (Basket)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "Spagna",
-    "canale": "DAZN 1 ES",
-    "link": "https://www.dazn.com/es-ES/home",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "USA",
-    "canale": "NBC",
-    "link": "https://www.nbcsports.com/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "USA",
-    "canale": "Peacock",
-    "link": "https://www.peacocktv.com/sports",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "20:00",
-    "sport": "Calcio",
-    "competizione": "Premier League • 17ª Giornata",
-    "evento": "Crystal Palace - Arsenal",
-    "paese": "USA",
-    "canale": "Telemundo",
-    "link": "https://www.telemundo.com/deportes",
-    "tipo": "pay",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Fase: 17ª Giornata."
   },
   {
     "data": "2026-12-27",
