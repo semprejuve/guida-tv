@@ -1,0 +1,262 @@
+# pipeline/http_client.py
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import json
+import os
+import time
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+import httpx
+
+from pipeline.config import CACHE_DIR
+
+try:
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
+
+DEFAULT_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
+}
+
+META_FILE = CACHE_DIR / "http_meta.json"
+BLOBS_DIR = CACHE_DIR / "blobs"
+BLOBS_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def _url_hash(url: str) -> str:
+    return hashlib.sha256(url.encode("utf-8")).hexdigest()[:24]
+
+
+def _is_cf_block(text: str) -> bool:
+    low = (text or "")[:3000].lower()
+    return (
+        "just a moment" in low
+        or "attention required" in low
+        or "cf-browser-verification" in low
+        or "enable javascript and cookies to continue" in low
+    )
+
+
+class AsyncHttpClient:
+    """Client HTTP asincrono condiviso con limiti per host, timeout rigidi e cache leggera ETag."""
+
+    def __init__(self, max_connections: int = 24, max_epgshare: int = 4) -> None:
+        self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
+        self._client: httpx.AsyncClient | None = None
+        self._global_sem = asyncio.Semaphore(max_connections)
+        self._host_sems: dict[str, asyncio.Semaphore] = {
+            "epgshare01.online": asyncio.Semaphore(max_epgshare),
+            "www.open-epg.com": asyncio.Semaphore(2),
+            "www.fotmob.com": asyncio.Semaphore(4),
+            "www.livesportsontv.com": asyncio.Semaphore(4),
+        }
+        self._meta: dict[str, dict[str, Any]] = self._load_meta()
+
+    def _load_meta(self) -> dict[str, dict[str, Any]]:
+        if not META_FILE.exists():
+            return {}
+        try:
+            data = json.loads(META_FILE.read_text(encoding="utf-8"))
+            return data if isinstance(data, dict) else {}
+        except Exception:
+            return {}
+
+    def save_meta_and_prune(self, max_age_hours: int = 18) -> None:
+        """Elimina i blob vecchi così la cache su GitHub Actions resta sempre leggera (< 10 MB)."""
+        cutoff = time.time() - max_age_hours * 3600
+        alive_keys: set[str] = set()
+        for blob in BLOBS_DIR.glob("*"):
+            try:
+                if blob.stat().st_mtime < cutoff:
+                    blob.unlink(missing_ok=True)
+                else:
+                    alive_keys.add(blob.name)
+            except OSError:
+                pass
+        self._meta = {k: v for k, v in self._meta.items() if v.get("blob") in alive_keys}
+        try:
+            META_FILE.write_text(json.dumps(self._meta, ensure_ascii=False), encoding="utf-8")
+        except OSError:
+            pass
+
+    async def __aenter__(self) -> AsyncHttpClient:
+        self._client = httpx.AsyncClient(
+            headers=DEFAULT_HEADERS,
+            follow_redirects=True,
+            http2=False,
+            limits=httpx.Limits(max_connections=32, max_keepalive_connections=16),
+        )
+        return self
+
+    async def __aexit__(self, *_: Any) -> None:
+        self.save_meta_and_prune()
+        if self._client is not None:
+            await self._client.aclose()
+            self._client = None
+
+    def _sem_for(self, url: str) -> asyncio.Semaphore:
+        host = (urlparse(url).hostname or "").lower()
+        if host not in self._host_sems:
+            self._host_sems[host] = asyncio.Semaphore(6)
+        return self._host_sems[host]
+
+    async def get_text(
+        self,
+        url: str,
+        *,
+        timeout: float = 12.0,
+        headers: dict[str, str] | None = None,
+        impersonate: bool = False,
+        retries: int = 1,
+    ) -> str | None:
+        """Scarica testo HTML/JSON/XML. Se impersonate=True prova prima curl_cffi per siti anti-bot."""
+        if impersonate and cffi_requests is not None:
+            txt = await self._cffi_get_text(url, timeout=timeout, headers=headers)
+            if txt is not None:
+                return txt
+
+        assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
+        host_sem = self._sem_for(url)
+        for attempt in range(retries + 1):
+            try:
+                async with self._global_sem, host_sem:
+                    resp = await asyncio.wait_for(
+                        self._client.get(
+                            url,
+                            headers=headers,
+                            timeout=httpx.Timeout(connect=5.0, read=timeout, write=5.0, pool=5.0),
+                        ),
+                        timeout=timeout + 4.0,
+                    )
+                if resp.status_code == 200 and not _is_cf_block(resp.text):
+                    return resp.text
+                if resp.status_code in (429, 500, 502, 503, 504) and attempt < retries:
+                    await asyncio.sleep(0.8 * (attempt + 1))
+                    continue
+                return None
+            except Exception:
+                if attempt < retries:
+                    await asyncio.sleep(0.5)
+                    continue
+                return None
+        return None
+
+    async def get_json(
+        self,
+        url: str,
+        *,
+        timeout: float = 10.0,
+        headers: dict[str, str] | None = None,
+        impersonate: bool = False,
+    ) -> Any | None:
+        hdrs = {"Accept": "application/json"}
+        if headers:
+            hdrs.update(headers)
+        raw = await self.get_text(url, timeout=timeout, headers=hdrs, impersonate=impersonate)
+        if not raw or not raw.lstrip().startswith(("{", "[")):
+            return None
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            return None
+
+    async def get_bytes_cached(
+        self,
+        url: str,
+        *,
+        timeout: float = 20.0,
+        max_age_sec: int = 14400,
+        max_bytes: int = 25_000_000,
+        persist_blob: bool = False,
+    ) -> bytes | None:
+        """Scarica binari (.xml.gz) rispettando ETag/Last-Modified e un tetto massimo in byte."""
+        key = _url_hash(url)
+        blob_path = BLOBS_DIR / f"{key}.bin"
+        meta = self._meta.get(key) or {}
+
+        if (
+            not self.force_refresh
+            and persist_blob
+            and blob_path.exists()
+            and (time.time() - blob_path.stat().st_mtime) < max_age_sec
+        ):
+            try:
+                return blob_path.read_bytes()
+            except OSError:
+                pass
+
+        req_headers: dict[str, str] = {}
+        if not self.force_refresh and persist_blob and blob_path.exists():
+            if meta.get("etag"):
+                req_headers["If-None-Match"] = meta["etag"]
+            if meta.get("last_modified"):
+                req_headers["If-Modified-Since"] = meta["last_modified"]
+
+        assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
+        host_sem = self._sem_for(url)
+        try:
+            async with self._global_sem, host_sem:
+                async with asyncio.timeout(timeout + 6.0):
+                    async with self._client.stream(
+                        "GET",
+                        url,
+                        headers=req_headers,
+                        timeout=httpx.Timeout(connect=6.0, read=timeout, write=5.0, pool=6.0),
+                    ) as resp:
+                        if resp.status_code == 304 and blob_path.exists():
+                            blob_path.touch(exist_ok=True)
+                            return blob_path.read_bytes()
+                        if resp.status_code != 200:
+                            return None
+                        buf = bytearray()
+                        async for chunk in resp.aiter_bytes(chunk_size=131072):
+                            buf.extend(chunk)
+                            if len(buf) > max_bytes:
+                                return None
+                        data = bytes(buf)
+                        if persist_blob and data:
+                            blob_path.write_bytes(data)
+                            self._meta[key] = {
+                                "url": url,
+                                "blob": blob_path.name,
+                                "etag": resp.headers.get("etag", ""),
+                                "last_modified": resp.headers.get("last-modified", ""),
+                                "ts": int(time.time()),
+                            }
+                        return data
+        except Exception:
+            if persist_blob and blob_path.exists():
+                try:
+                    return blob_path.read_bytes()
+                except OSError:
+                    pass
+            return None
+
+    async def _cffi_get_text(
+        self, url: str, *, timeout: float, headers: dict[str, str] | None
+    ) -> str | None:
+        def _run() -> str | None:
+            try:
+                hdrs = {k: v for k, v in (headers or {}).items() if k.lower() != "user-agent"}
+                if "accept-language" not in {k.lower() for k in hdrs}:
+                    hdrs["Accept-Language"] = DEFAULT_HEADERS["Accept-Language"]
+                r = cffi_requests.get(url, headers=hdrs, timeout=timeout, impersonate="chrome")
+                if r.status_code == 200 and not _is_cf_block(r.text):
+                    return r.text
+            except Exception:
+                return None
+            return None
+
+        try:
+            return await asyncio.wait_for(asyncio.to_thread(_run), timeout=timeout + 3.0)
+        except Exception:
+            return None
