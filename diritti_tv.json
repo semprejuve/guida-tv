@@ -1,5 +1,5 @@
 {
-  "aggiornato": "25/12/2026 09:50",
+  "aggiornato": "25/12/2026 10:05",
   "totale": 56,
   "notizie": [
     {
@@ -17,22 +17,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Scoppia il caso diritti tv in Ligue 1: quattro club contestano l’accordo con beIN Sports",
-      "titolo_orig": "",
-      "riassunto": "Marsiglia, Rennes, Paris FC e Lens chiedono alla LFP di rivalutare le offerte per il ciclo 2027-2032 e di sospendere la firma del contratto con l’emittente qatariota.",
-      "url": "https://www.calcioefinanza.it/2026/12/24/caso-diritti-tv-ligue-1-bein-sports/",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "13:20",
-      "ts": 1798114812,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Nuovo colpo di scena per i diritti televisivi della Ligue 1: quattro club leader chiedono una revisione delle offerte",
       "titolo_orig": "Nouveau rebondissement pour les droits TV de la Ligue 1: quatre clubs de premier plan réclament un réexamen des offres",
       "riassunto": "",
@@ -44,6 +28,22 @@
       "ora_str": "11:43",
       "ts": 1798108998,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV Ligue 1: quattro club chiedono di congelare gli acquisti con beIN Sports",
+      "titolo_orig": "Droits TV de la Ligue 1: quatre clubs demandent de geler la signature avec beIN Sports",
+      "riassunto": "TV satellitare e digitale",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjlDdDFRb1RQNXNSN1lQeVMxNExrN21BeUYxOVljSXJOajFEM3FRck1NUGxJejdaQi1KcHh5QnR6ai1JV3hSdGp0YVVMZlUyeGppb2xOZWpjSThmNzhLSF93UnMwUzQtT2JGU29vOE9kdXUtc0xRRnJwRkxZaTZfenlUeEg1LUROOHllZnhXUW0zbmd3Y0h6ZG5Uc0dBanNPWHp4QQ?oc=5",
+      "fonte": "Télé Satellite et Numérique",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "11:06",
+      "ts": 1798106760,
+      "canali": [
+        "beIN Sports"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -665,6 +665,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
+      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
+      "riassunto": "| Notizie sui tronchesi per cavi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
+      "fonte": "| Cord Cutters News",
+      "categoria": "EXTRA",
+      "italia": true,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [
+        "Pluto TV"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
       "titolo_orig": "",
       "riassunto": "",
@@ -691,22 +707,6 @@
       "ts": 1796803200,
       "canali": [],
       "lingua": "IT"
-    },
-    {
-      "titolo": "Il canale Roku, Pluto TV e altro potrebbero presto perdere molti canali gratuiti",
-      "titolo_orig": "The Roku Channel, Pluto TV, & More Could Soon Lose a Lot Of Free Channels",
-      "riassunto": "| Notizie sui tronchesi per cavi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjE0X016QXNkck9LUjBDQVNibHNtbUFvRXkyLTRiLVMyRXB0RThzdHgzRGdRdHc0b0E3SmhqOXQxTDYxWkMtSWU5OFRUQk1nUlBfeW5KT0ozWGtCLVJKci1HcUN3aVdpQVFqcVRWTkRiOFhETTFwZURobndocUl6M3hSaUtkWFUwWlJ3bmN6T2xyNVZ2WkI2d2ZWZ2RJaFXSAacBQVVfeXFMTmVPS2JEQ0RQY2VvaDR1OXRMTWlSTFFfMWFEa1RPQjNFOXRGb0xHczhNZjJ4X1U0M0dWbE5rV1dZbmNhb2VPZmcwZ3ZzdXZtSXFMZGdIM1RQTzQ3R2xXQWhJcnRBWDYxTm1yV0p6ZUxFc3BXaWN5a2c1dVJWcUZuYkRhX2hiZl9sTUhvZkRGZUZlNHVKeERzRTUyVlM3cWJFY2t1VXdERlk?oc=5",
-      "fonte": "| Cord Cutters News",
-      "categoria": "EXTRA",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Diritti TV: perché l'accordo con beIN Sports potrebbe impattare sulle immagini della Ligue 1 su TF1 e France 2?",

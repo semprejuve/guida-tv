@@ -2067,6 +2067,18 @@
     "data": "2026-12-26",
     "ora": "13:30",
     "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Bolton Wanderers - Burnley",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "13:30",
+    "sport": "Calcio",
     "competizione": "Premier League",
     "evento": "Aston Villa - Leeds United",
     "paese": "Inghilterra",
@@ -2644,18 +2656,6 @@
     "ora": "16:00",
     "sport": "Calcio",
     "competizione": "Premier League",
-    "evento": "Ipswich Town - Brentford",
-    "paese": "Bulgaria",
-    "canale": "NOVA BG",
-    "link": "https://nova.bg/live",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
     "evento": "Tottenham - Bournemouth",
     "paese": "Croazia",
     "canale": "Arena Sport 1 HR",
@@ -3034,18 +3034,6 @@
     "link": "https://www.sporttv.pt/",
     "tipo": "pay",
     "descrizione": "Incontro di Calcio in diretta."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "16:00",
-    "sport": "Calcio",
-    "competizione": "Premier League",
-    "evento": "Fulham - Brighton",
-    "paese": "Senegal",
-    "canale": "RTS 1 SN",
-    "link": "https://www.rts.sn/",
-    "tipo": "free",
-    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Fulham (2-7-7) vs Brighton & Hove Albion (9-3-4) • Impianto: Craven Cottage."
   },
   {
     "data": "2026-12-26",
@@ -3482,6 +3470,18 @@
   {
     "data": "2026-12-26",
     "ora": "18:30",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Hull City - Liverpool",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "18:30",
     "sport": "Rugby",
     "competizione": "Premiership Rugby",
     "evento": "Sale Sharks - Gloucester Rugby",
@@ -3853,18 +3853,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Norvegia U20 - Rep. Ceca U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "19:10",
     "sport": "Pallavolo",
     "competizione": "SuperLega",
@@ -4075,6 +4063,18 @@
     "evento": "Newcastle - Manchester City",
     "paese": "Inghilterra",
     "canale": "Sky Sports Premier League",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "competizione": "Premier League",
+    "evento": "Newcastle - Manchester City",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
     "link": "https://www.skysports.com/",
     "tipo": "pay",
     "descrizione": "Premier League: massima serie inglese, il campionato più seguito al mondo (38 giornate senza pausa invernale). Record: Newcastle United (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park."
@@ -4306,18 +4306,6 @@
     "link": "https://abc.com/",
     "tipo": "free",
     "descrizione": "NCAA College Football: Bowl/Playoff di fine stagione tra i migliori programmi universitari americani. Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Finlandia U20 - Svezia U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
   },
   {
     "data": "2026-12-26",
@@ -4633,18 +4621,6 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "00:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Svizzera U20 - Canada U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-27",
     "ora": "01:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "NHL",
@@ -4846,18 +4822,6 @@
     "link": "https://www.nfl.com/network/",
     "tipo": "pay",
     "descrizione": "NFL: massima lega USA di football americano; ogni partita di Regular Season pesa nella corsa ai Playoff verso il Super Bowl. Fase: Week 16. Record: Minnesota Vikings (10-4) vs Washington Commanders (6-7-1) • Impianto: U.S. Bank Stadium."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "02:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Germania U20 - Stati Uniti U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
   },
   {
     "data": "2026-12-27",
@@ -5104,6 +5068,18 @@
     "ora": "13:00",
     "sport": "Calcio",
     "competizione": "Calcio",
+    "evento": "Heart of Midlothian - Hibernian",
+    "paese": "Inghilterra",
+    "canale": "Sky Sports+",
+    "link": "https://www.skysports.com/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
     "evento": "Hearts - Hibernian",
     "paese": "Italia",
     "canale": "Como TV",
@@ -5165,6 +5141,18 @@
     "sport": "Calcio",
     "competizione": "Calcio",
     "evento": "Heart of Midlothian - Hibernian",
+    "paese": "USA",
+    "canale": "CBS Sports Network",
+    "link": "https://www.cbssports.com/cbssn/",
+    "tipo": "pay",
+    "descrizione": "Incontro di Calcio in diretta."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "13:00",
+    "sport": "Calcio",
+    "competizione": "Calcio",
+    "evento": "Hearts - Hibernian",
     "paese": "USA",
     "canale": "CBS Sports Network",
     "link": "https://www.cbssports.com/cbssn/",
@@ -5446,18 +5434,6 @@
     "link": "https://www.movistarplus.es/",
     "tipo": "pay",
     "descrizione": "Evento ufficiale di Atletica."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:00",
-    "sport": "Basket",
-    "competizione": "BBL Bundesliga (Basket)",
-    "evento": "ALBA Berlino - Veolia Towers Hamburg",
-    "paese": "USA",
-    "canale": "NBA TV",
-    "link": "https://www.nba.com/watch/nbatv",
-    "tipo": "pay",
-    "descrizione": "easyCredit BBL: massima serie tedesca di pallacanestro."
   },
   {
     "data": "2026-12-27",
@@ -6205,18 +6181,6 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Rep. Ceca U20 - Lettonia U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
-  },
-  {
-    "data": "2026-12-27",
     "ora": "19:15",
     "sport": "Cricket",
     "competizione": "Cricket",
@@ -6514,18 +6478,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: 82 partite a squadra per conquistare i Playoff (top 6 dirette, 7ª–10ª al Play-In). Record: Houston Rockets (22-8) vs Oklahoma City Thunder (16-14) • Impianto: Toyota Center (Houston)."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "21:30",
-    "sport": "Hockey su ghiaccio",
-    "competizione": "Mondiali Hockey U20",
-    "evento": "Svezia U20 - Slovacchia U20",
-    "paese": "USA",
-    "canale": "NHL Network",
-    "link": "https://www.nhl.com/info/nhl-network",
-    "tipo": "pay",
-    "descrizione": "Incontro ufficiale di hockey su ghiaccio (Mondiali Hockey U20)."
   },
   {
     "data": "2026-12-27",
