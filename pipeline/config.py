@@ -115,7 +115,6 @@ class AppConfig:
         self.window_start_utc = self.window_start_local.astimezone(timezone.utc)
         self.window_end_utc = self.window_end_local.astimezone(timezone.utc)
 
-        # Regex globali da competitions.yaml
         block_kws = self.competitions_raw.get("global_block_keywords", [])
         live_kws = self.competitions_raw.get("global_live_keywords", [])
         self.global_block_re = self._compile_keywords(block_kws)
@@ -128,7 +127,6 @@ class AppConfig:
             for sp, cfg in self.sports.items()
         }
 
-        # Regole blocco canali da channels.yaml
         self.blocked_countries: set[str] = set(self.channels_raw.get("blocked_countries", []))
         self.blocked_patterns: list[re.Pattern[str]] = [
             re.compile(p, re.I) for p in self.channels_raw.get("blocked_patterns", [])
@@ -140,7 +138,6 @@ class AppConfig:
             for home, pat in (self.channels_raw.get("cross_border_domestic") or {}).items()
         }
 
-        # Costruzione canali e feed EPG
         self.channels: dict[str, ChannelConfig] = {}
         self.epg_feeds: list[EpgFeedConfig] = []
         self.by_country_alias: dict[tuple[str, str], ChannelConfig] = {}
@@ -291,8 +288,8 @@ class AppConfig:
             if hit:
                 return hit
         key = _norm_key(name)
-        if country and (country, key) in self.by_country_alias:
-            return self.by_country_alias[(country, key)]
+        if country:
+            return self.by_country_alias.get((country, key))
         return self.by_global_alias.get(key)
 
     def infer_tier(self, name: str, country: str = "") -> str:
