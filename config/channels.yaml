@@ -6,17 +6,14 @@ defaults:
   epg_max_age_hours: 6
   keep_only_configured_channels: true
 
-# Canali bloccati ovunque (esclusi Eurosport EU ora sbloccati con policy strict).
 blocked_patterns:
   - "^(?:espnu|espn\\s*u|cbs\\s*sports?\\s*hq|nfl\\s*channel|f1\\s*channel|pga\\s*tour|uefa\\s*champions\\s+league|mlb(?:\\s*channel)?|nba(?:\\s*fast)?(?:\\s*channel)?|nhl(?:\\s*channel)?|fox\\s*sports?(?:\\s*now)?|si\\s*tv|tennis\\+|pfl(?:\\s+mma)?|team\\s+usa\\s+tv|azteca\\s+deportes\\s+network|canela(?:\\.tv)?\\s*deportes?|estrella(?:\\s*tv)?\\s*deportes?|fuel\\s*tv|ryz\\b.*|hbcugo\\b.*|acc\\s*(?:digital|network)\\b.*|big\\s*12\\b.*|speed\\s*sport\\b.*|racing\\s*america\\b.*|floracing\\b.*|scripps\\s*sports?\\b.*|one\\s+championship\\s+tv|vix\\s+premium|fast\\s*sports?|outside(?:\\s*(?:tv|\\+))?|canal\\s*5\\s*mx|masl\\+?|ketnet|rsi\\s*la\\s*1(?:\\s*hd)?|srf\\s*(?:1|2|zwei|info)(?:\\s*hd)?|rts\\s*(?:un|deux)(?:\\s*hd)?|band(?:\\s*tv|\\s*sp)?|rptv|tv5\\s*ph|ptv\\s*4)$"
   - "\\b(?:viaplay\\s*tv|a\\s*bola\\s*tv|tudn|ayozat\\w*|claro\\s*sports?|v[ôo]lei\\s*brasil|arena\\s*fight(?:\\s+(?:rs|hr|ba))?|lmc(?:\\s*\\d+)?|movies?\\s*action|action\\s*movies?|bbc\\s*(?:r\\d+\\w*|radio)|radiocronaca|inter\\s*tv|mutv|lfctv|gallop\\s*tv|btv\\d*|sporting\\s*tv|porto\\s*canal|one\\s*soccer|fox\\s*(?:cricket|soccer)|monumental\\s*sports|gulf\\s*coast|nhl\\s*cent(?:re|er)\\s*ice|rds\\d*|msg\\w*|chsn|willow\\w*|altitude|nesn|yes\\s*network|masn|marquee|bally\\s*sports|fanduel\\s*sports\\s*network|spectrum\\s*sports|espn\\s*(?:mx|\\+)|espn\\s*brasil(?!\\s*\\(youtube\\))|cnbc|nbc\\s*sports\\s*now|cosmote|magenta\\s*sports?\\s*[6-9]|novasports?|nova\\s*sport|sportsgrid|qello|unbeaten|on\\s*patrol|sports\\s+illustrated|paramount|diema\\s*sport|cytavision|cablenet|primetel|rik\\s*[12]|tsn\\d*|sportsnet(?!\\s*\\(youtube\\))|sport\\s*tv\\s*\\+|m\\+\\s*golf|movistar\\s+golf|match!\\s*(?:football|premier|arena|game|strana)|spotv\\w*|one\\s*sports\\+?|esporte\\s+na\\s+band|n\\s*sports|vtv\\s*(?:[12356]|c[aầ]n\\s*th[oơ])|tyc\\s*sports?\\s*play|unite8\\w*|jio\\s*hotstar|hotstar|sony\\s*liv|fancode|tabii\\s*spor)\\b"
 
 blocked_countries: ["Armenia", "Cipro", "Filippine", "Vietnam"]
 
-# Regex per riconoscere canali pay automaticamente (fallback per fonti TV B-level).
 pay_network_regex: "\\b(?:sky\\s*sp\\w*(?!\\s*open)|dazn\\d*|nba\\s+league\\s+pass|espn\\w*|eurosport\\w*|bein(?!\\s*sports?\\s*(?:xtra|news|haber))|setanta\\w*|tnt\\s*sports?|premier\\s*sports?|arena\\s*(?:sport|premium|tenis|adrenalin)|sport\\s*klub|sportklub|supersport\\w*|tring\\s*sport|art\\s*sport|art\\s*motion|magentasport|magenta\\s*sport|como\\s*tv|lba\\s*tv|fei\\s*\\.?\\s*tv|clipmyhorse|netflix|apple\\s*tv|hbo\\s*max|prime\\s*video|movistar|(?<!aci\\s)(?<!al\\s)(?<!libya\\s)sport\\s*tv(?:\\s*[1-7]|\\s+nba)?|eleven\\s*sports?|polsat\\s*sport|ring\\s*bg|tv\\s*2\\s*(?:dk|sport)|usa\\s*network|cbs\\s*sports?\\s*(?:network|net)|cbssn|peacock|tnt|trutv|univision|universo|unim[áa]s|telemundo(?!\\s+deportes\\s+ahora)|fox\\s*(?:deportes|sports)|fs[12]|nfl\\s*network|nba\\s*tv|nhl\\s*network|mlb\\s*network|tennis\\s*channel(?!\\s*2)|dyn|s\\s*sport|ziggo(?!\\s*sport\\s*free)|viaplay|v\\s*sport|sportdigital\\w*|motowizja|fightklub|max\\s*sport|canal\\+|rtl\\+|discovery\\s*\\+|disney\\s*\\+|m\\+\\s*\\w+|now\\s*tv)\\b"
 
-# Impedisce che un canale domestico venga attribuito a un paese estero.
 cross_border_domestic:
   Germania: "^(?:rtl(?!\\s*(?:t[ée]l[ée]|zwee|club|tvi))|nitro|sat\\.?1|prosieben|das\\s*erste|zdf|sport1|df1|ran\\.de|ard\\s*mediathek|zdf\\s*mediathek|magentasport\\s*de|dyn)\\b"
   Inghilterra: "^(?:bbc\\s*(?:one|two|three|four|scotland|alba|iplayer|red\\s*button)|itv(?:x|\\s*[1-4])?|channel\\s*4(?!\\s*sport\\b)|e4|4seven|channel\\s*5(?!\\s*(?:sg|mx))|5action|s4c)\\b"
@@ -31,6 +28,7 @@ countries:
     tz: "Europe/Rome"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
     epg_fallback_url: "https://www.open-epg.com/files/italy.xml.gz"
+    timeout_sec: 35
     channels:
       "Rai 1": {tier: free, link: "https://www.raiplay.it/dirette/rai1", aliases: ["rai1", "rai 1 hd"], ids: ["rai1.it", "rai.1.hd..101.it", "rai.1.it"]}
       "Rai 2": {tier: free, link: "https://www.raiplay.it/dirette/rai2", aliases: ["rai2", "rai 2 hd"], ids: ["rai2.it", "rai.2.hd..102.it", "rai.2.it"]}
@@ -81,7 +79,6 @@ countries:
     tz: "Asia/Qatar"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz"
     timeout_sec: 15
-    # epg_ripper_BEIN1.xml.gz (~53 KB) contiene beIN SPORTS MENA AR/EN/FR + Alkass
     auto_match_xmltv:
       - {regex: "(?i)bein.*(?:sport|max|xtra|afc|4k)", sport_only: true, tier: pay, link: "https://www.beinsports.com/en-mena/tv-guide"}
       - {regex: "(?i)alkass[_\\s-]*\\d", sport_only: true, tier: free, link: "https://www.alkass.net/"}
@@ -121,7 +118,6 @@ countries:
 
   Setanta Eurasia:
     tz: "Asia/Tbilisi"
-    # Inserisci qui il tuo URL custom generato gratis su open-epg.com (Georgia/Kazakistan/Eurasia).
     epg_url: ""
     enabled: false
     channels:
@@ -133,6 +129,7 @@ countries:
     tz: "Europe/Berlin"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"
     epg_fallback_url: "https://www.open-epg.com/files/germany.xml.gz"
+    timeout_sec: 35
     channels:
       "Das Erste": {tier: free, link: "https://www.ardmediathek.de/live", aliases: ["ard", "das erste hd"]}
       "ZDF": {tier: free, link: "https://www.zdf.de/live-tv", aliases: ["zdf hd"]}
@@ -145,6 +142,7 @@ countries:
       "Sport1": {tier: free, sport_only: true, link: "https://www.sport1.de/tv-programm", aliases: ["sport 1", "sport1 hd"]}
       "DF1": {tier: free, link: "https://df1.de/", aliases: ["df1 hd"]}
       "DFB Play": {tier: free, sport_only: true, link: "https://www.dfbplay.tv/", aliases: ["dfb.tv", "dfb tv"]}
+      "DAZN App Gratis (DE)": {tier: free, sport_only: true, country_override: "DAZN Free Germania", link: "https://www.dazn.com/de-DE/home", aliases: ["dazn app gratis", "dazn free", "dazn gratis"]}
       "Eurosport 1 DE": {tier: free, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.de/", aliases: ["eurosport 1", "eurosport1"], ids: ["eurosport.1.de", "eurosport.1.deutschland.lu"]}
       "Eurosport 2 DE": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.de/", aliases: ["eurosport 2", "eurosport2"], ids: ["eurosport.2.de", "eurosport.2.deutschland.lu"]}
       "DAZN 1 DE": {tier: pay, sport_only: true, link: "https://www.dazn.com/de-DE/home", aliases: ["dazn 1", "dazn 1 bar", "dazn1"], ids: ["dazn.1.de", "dazn.1.hd.de"]}
@@ -166,6 +164,7 @@ countries:
     tz: "Europe/Paris"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"
     epg_fallback_url: "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz"
+    timeout_sec: 35
     channels:
       "TF1": {tier: free, link: "https://www.tf1.fr/tf1/direct", ids: ["tf1.fr"]}
       "TMC": {tier: free, link: "https://www.tf1.fr/tmc/direct", ids: ["tmc.fr"]}
@@ -232,6 +231,7 @@ countries:
       "Teledeporte": {tier: free, sport_only: true, link: "https://www.rtve.es/play/videos/directo/teledeporte/", aliases: ["tdp"], ids: ["teledeporte.es"]}
       "GOL PLAY": {tier: free, sport_only: true, link: "https://www.golplay.com/", aliases: ["gol"], ids: ["gol.play.es"]}
       "Esport3": {tier: free, sport_only: true, link: "https://www.ccma.cat/3cat/directes/esport3/", aliases: ["esport 3"], ids: ["esport.3.es"]}
+      "DAZN App Gratis (ES)": {tier: free, sport_only: true, country_override: "DAZN Free Spagna", link: "https://www.dazn.com/es-ES/home", aliases: ["dazn app gratis", "dazn gratis", "dazn free es"]}
       "Eurosport 1 ES": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.es/", aliases: ["eurosport 1", "eurosport 1 es"], ids: ["eurosport.1.es"]}
       "Eurosport 2 ES": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.es/", aliases: ["eurosport 2", "eurosport 2 es"], ids: ["eurosport.2.es"]}
       "M+ Vamos": {tier: pay, sport_only: true, link: "https://www.movistarplus.es/", aliases: ["vamos", "#vamos", "vamos por m+"], ids: ["vamos.por.m+.es", "m+.vamos.es"]}
@@ -254,6 +254,7 @@ countries:
       "RTP 1": {tier: free, link: "https://www.rtp.pt/play/direto/rtp1", ids: ["rtp.1.pt", "rtp.1.hd.pt"]}
       "RTP 2": {tier: free, link: "https://www.rtp.pt/play/direto/rtp2", ids: ["rtp.2.pt", "rtp.2.hd.pt"]}
       "Canal 11": {tier: free, sport_only: true, link: "https://www.canal11.pt/", ids: ["canal.11.pt"]}
+      "DAZN App Gratis (PT)": {tier: free, sport_only: true, country_override: "DAZN Free Portogallo", link: "https://www.dazn.com/pt-PT/home", aliases: ["dazn free", "dazn free pt", "dazn app gratis"]}
       "Eurosport 1 PT": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.pt/", aliases: ["eurosport 1"], ids: ["eurosport.1.pt", "eurosport.1.hd.pt", "eurosport.1.portugal.lu"]}
       "Eurosport 2 PT": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.pt/", aliases: ["eurosport 2"], ids: ["eurosport.2.pt", "eurosport.2.hd.pt", "eurosport.2.portugal.lu"]}
       "Sport TV NBA": {tier: pay, sport_only: true, link: "https://www.sporttv.pt/", ids: ["sport.tv.nba.pt"]}
@@ -375,6 +376,7 @@ countries:
       "VRT Canvas": {tier: free, link: "https://www.vrt.be/vrtmax/kanalen/vrt-canvas/", aliases: ["canvas"], ids: ["VRT.Canvas.HD.be", "canvas.be"]}
       "VTM 2": {tier: free, link: "https://vtm.be/vtmgo/live-kijken/vtm2", ids: ["VTM.2.be", "VTM2.be"]}
       "Tipik": {tier: free, link: "https://auvio.rtbf.be/", ids: ["tipik.be", "tipik.hd.be"]}
+      "DAZN App Gratis (BE)": {tier: free, sport_only: true, country_override: "DAZN Free Belgio", link: "https://www.dazn.com/en-BE/home", aliases: ["dazn app gratis", "dazn free be", "dazn gratis"]}
       "DAZN Belgium": {tier: pay, sport_only: true, link: "https://www.dazn.com/fr-BE/home", aliases: ["dazn be", "dazn pro league"], ids: ["dazn.be", "dazn.pro.league.be"]}
     series:
       - {name: "DAZN Pro League {i}", start: 1, end: 3, tier: pay, sport_only: true, link: "https://www.dazn.com/fr-BE/home", ids: ["dazn.pro.league.{i}.be", "eleven.pro.league.{i}.be"]}
