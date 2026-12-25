@@ -15,6 +15,7 @@ from pipeline.models import Fixture, RunHealth
 from pipeline.store import load_history, load_manual_events, save_history, save_outputs
 from pipeline.text_utils import load_extra_aliases
 from pipeline.tv_sources.aggregators import fetch_all_tv_aggregators
+from pipeline.tv_sources.free_promos import fetch_free_promos
 
 _SOURCE_PRIORITY = {
     "nhl_api": 0,
@@ -36,7 +37,6 @@ def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
         if prev is None:
             merged[fx.id] = fx
             continue
-        # Conserva il record con la fonte più autorevole e unisci broadcaster + alias
         p_new = _SOURCE_PRIORITY.get(fx.source, 9)
         p_prev = _SOURCE_PRIORITY.get(prev.source, 9)
         if p_new < p_prev:
@@ -80,7 +80,6 @@ async def run_pipeline() -> int:
     manual_added, manual_hidden = load_manual_events(cfg)
 
     async with AsyncHttpClient() as client:
-        # Esecuzione parallela di Livello A (API + Calendari), Livello B (Aggregatori), Livello C (XMLTV streaming)
         (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps), (epg_sightings, epg_reps) = await asyncio.gather(
             fetch_all_sport_apis(client, cfg),
             fetch_all_calendars(client, cfg),
@@ -89,20 +88,23 @@ async def run_pipeline() -> int:
         )
 
         fixtures = _merge_fixtures(api_fx + cal_fx)
-        nfl_rep = await enrich_nfl_tv_from_506sports(client, fixtures)
+        nfl_rep, (free_sightings, free_rep) = await asyncio.gather(
+            enrich_nfl_tv_from_506sports(client, fixtures),
+            fetch_free_promos(client, cfg, fixtures),
+        )
 
-    for rep in api_reps + cal_reps + [nfl_rep] + agg_reps + epg_reps:
+    for rep in api_reps + cal_reps + [nfl_rep, free_rep] + agg_reps + epg_reps:
         health.record_source(rep)
 
     calendar_slots = api_slots + cal_slots
-    all_sightings = agg_sightings + epg_sightings
+    all_sightings = agg_sightings + epg_sightings + free_sightings
 
     health.fixtures_count = sum(1 for f in fixtures if not f.excluded)
     health.calendar_slots_count = len(calendar_slots)
 
     print(
         f"📦 Raccolti: {health.fixtures_count} fixtures | {health.calendar_slots_count} slot calendario | "
-        f"{len(agg_sightings)} aggregatori TV | {len(epg_sightings)} XMLTV"
+        f"{len(agg_sightings)} aggregatori TV | {len(epg_sightings)} XMLTV | {len(free_sightings)} DAZN Free"
     )
 
     validated_events, rejected_log = match_and_validate(
