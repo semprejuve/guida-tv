@@ -34,9 +34,6 @@ MESI_EN = {
     "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
 }
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Finestre ufficiali verificate 2026/27 (usate per bloccare subito repliche fuori data)
-# ─────────────────────────────────────────────────────────────────────────────
 PDC_WORLD_CH_START = date(2026, 12, 11)
 PDC_WORLD_CH_END = date(2027, 1, 3)
 PDC_WORLD_CH_REST_DAYS = {
@@ -46,20 +43,15 @@ PDC_WORLD_CH_REST_DAYS = {
     date(2026, 12, 31),
 }
 
-# (start, end, sport, competition, venue_tokens)
 VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str]]] = [
-    # Snooker
     (date(2026, 12, 27), date(2026, 12, 28), "Snooker & Darts", "British Seniors Open", {"british seniors", "derby", "snooker"}),
-    # Motorsport (Dakar 2027 parte il 9 gennaio; prima = solo speciali/repliche!)
     (date(2027, 1, 9), date(2027, 1, 23), "Motorsport", "Dakar 2027", {"dakar", "portimao", "marrakech"}),
-    # FIM X-Trial 2027 (round ufficiali)
     (date(2026, 12, 27), date(2026, 12, 27), "Motorsport", "FIM X-Trial • Pamplona", {"x-trial", "xtrial", "pamplona"}),
     (date(2027, 1, 23), date(2027, 1, 23), "Motorsport", "FIM X-Trial • Leeds", {"x-trial", "xtrial", "leeds"}),
     (date(2027, 1, 30), date(2027, 1, 30), "Motorsport", "FIM X-Trial • Chambéry", {"x-trial", "xtrial", "chambery"}),
     (date(2027, 2, 7), date(2027, 2, 7), "Motorsport", "FIM X-Trial • Barcelona", {"x-trial", "xtrial", "barcelona"}),
     (date(2027, 2, 19), date(2027, 2, 19), "Motorsport", "FIM X-Trial • Marseille", {"x-trial", "xtrial", "marseille"}),
     (date(2027, 3, 5), date(2027, 3, 5), "Motorsport", "FIM X-Trial • Clermont-Ferrand", {"x-trial", "xtrial", "clermont"}),
-    # WRC 2027
     (date(2027, 1, 20), date(2027, 1, 25), "Motorsport", "WRC • Rallye Monte-Carlo", {"wrc", "rally", "monte-carlo", "monte carlo"}),
     (date(2027, 2, 17), date(2027, 2, 22), "Motorsport", "WRC • Rally Sweden", {"wrc", "rally", "sweden", "svezia"}),
     (date(2027, 3, 17), date(2027, 3, 22), "Motorsport", "WRC • Safari Rally Kenya", {"wrc", "rally", "safari", "kenya"}),
@@ -86,29 +78,30 @@ def _active_dates(cfg: AppConfig) -> list[date]:
 
 
 def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
-    """Produce slot verificati per ciclocross 26/27, PDC Darts (con pause), Snooker e Motorsport."""
     slots: list[CalendarSlot] = []
     for d in _active_dates(cfg):
         d_s = d.strftime("%Y-%m-%d")
 
-        # Ciclocross 2026/27
         if d_s in CX_CALENDAR_26_27:
             city, comp_cx = CX_CALENDAR_26_27[d_s]
             v_tokens = extract_venue_tokens(city, "Ciclismo") | {city.lower()}
-            slots.append(
-                CalendarSlot(
-                    sport="Ciclismo",
-                    competition=f"{comp_cx} • {city}",
-                    date_local=d_s,
-                    source="cx_calendar",
-                    venues=v_tokens,
-                    subdisc="cyclocross",
-                    title=f"Ciclocross - {city}",
-                    raw=f"{comp_cx} {city}",
+            for sess_tag, h_cx, m_cx, gen_lbl in (("w", 13, 30, "Donne Élite"), ("m", 15, 0, "Uomini Élite")):
+                dt_cx = datetime(d.year, d.month, d.day, h_cx, m_cx, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+                slots.append(
+                    CalendarSlot(
+                        sport="Ciclismo",
+                        competition=f"{comp_cx} • {city}",
+                        date_local=d_s,
+                        source="cx_calendar",
+                        venues=v_tokens,
+                        subdisc="cyclocross",
+                        session_tag=sess_tag,
+                        start_utc=dt_cx,
+                        title=f"Ciclocross {gen_lbl} - {city}",
+                        raw=f"{comp_cx} {city} {gen_lbl}",
+                    )
                 )
-            )
 
-        # PDC World Darts Championship 2026/27 (pause esplicite 24-26 dic e 31 dic!)
         if PDC_WORLD_CH_START <= d <= PDC_WORLD_CH_END:
             if d in PDC_WORLD_CH_REST_DAYS:
                 slots.append(
@@ -146,11 +139,10 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
                         )
                     )
 
-        # Finestre stagionali verificate (British Seniors Open, Dakar 2027, X-Trial, WRC)
         for d_ini, d_fin, sp, comp, v_toks in VERIFIED_SEASONAL_WINDOWS:
             if d_ini <= d <= d_fin:
                 if sp == "Motorsport" and "dakar" in v_toks and d == date(2027, 1, 17):
-                    continue  # rest day Dakar 2027
+                    continue
                 slots.append(
                     CalendarSlot(
                         sport=sp,
@@ -224,7 +216,6 @@ async def fetch_ibu_biathlon(cfg: AppConfig) -> tuple[list[CalendarSlot], Source
 async def fetch_fisi_db(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
-    """Tabella strutturata FISI (Coppa del Mondo / Tour de Ski / 4 Trampolini) per validare gli invernali."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
     html = await client.get_text("https://onlinepubblico.fisi.org/calendario.aspx?vista=tabella", timeout=14.0)
@@ -377,7 +368,6 @@ async def fetch_epcr_rugby_bbc(
 async def enrich_nfl_tv_from_506sports(
     client: AsyncHttpClient, fixtures: list[Fixture]
 ) -> SourceReport:
-    """Backup gratuito per aggiungere le reti USA (CBS/FOX/NBC/ABC/ESPN/Netflix/Prime) alle partite NFL."""
     t0 = time.monotonic()
     nfl_fx = [fx for fx in fixtures if fx.sport == "Football Americano" and fx.competition == "NFL"]
     if not nfl_fx:
