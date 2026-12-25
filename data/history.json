@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T18:04:15.931653Z",
+  "updated_at_utc": "2026-12-25T18:09:38.330182Z",
   "retention_days": 30,
-  "count": 157,
+  "count": 162,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -30,6 +30,10 @@
     {
       "sig": "cricket|bluestar-walton|",
       "start_utc": "2026-12-25T12:00:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossheusdenzolder|",
+      "start_utc": "2026-12-25T12:30:00Z"
     },
     {
       "sig": "nba|newyorkknicks-sanantoniospurs|",
@@ -113,6 +117,10 @@
     },
     {
       "sig": "calcio|middlesbrough-sheffield|",
+      "start_utc": "2026-12-26T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossgavere|",
       "start_utc": "2026-12-26T12:30:00Z"
     },
     {
@@ -412,6 +420,10 @@
       "start_utc": "2026-12-27T00:00:00Z"
     },
     {
+      "sig": "motorsport|fimxtrialpamplona|",
+      "start_utc": "2026-12-27T00:00:00Z"
+    },
+    {
       "sig": "nba|orlandomagic-torontoraptors|",
       "start_utc": "2026-12-27T00:00:00Z"
     },
@@ -456,6 +468,10 @@
       "start_utc": "2026-12-27T04:15:00Z"
     },
     {
+      "sig": "snooker & darts|britishseniorsopen|",
+      "start_utc": "2026-12-27T06:00:00Z"
+    },
+    {
       "sig": "calcio|auckland-melbourne|",
       "start_utc": "2026-12-27T07:00:00Z"
     },
@@ -485,6 +501,10 @@
     },
     {
       "sig": "calcio|anderlecht-sinttruiden|",
+      "start_utc": "2026-12-27T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossnamur|",
       "start_utc": "2026-12-27T12:30:00Z"
     },
     {
