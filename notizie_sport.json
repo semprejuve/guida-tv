@@ -1,7 +1,31 @@
 {
-  "aggiornato": "25/12/2026 10:17",
+  "aggiornato": "25/12/2026 10:22",
   "totale": 90,
   "notizie": [
+    {
+      "titolo": "LIVE Paolini-Swiatek, Six Queens Slam 2026 in DIRETTA: dieci minuti all’inizio della partita",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 10.20 Il torneo di esibizione coreano vede, come nel Six Kings Slam, la partecipazione di sei tra le giocatrici più forti del mondo: Jasmine Paolini, Iga Swiatek, Elena...",
+      "url": "https://www.oasport.it/2026/12/live-paolini-swiatek-the-six-2026-in-diretta-esibizione-di-lusso-a-natale/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "25/12/2026",
+      "ora_str": "10:19",
+      "ts": 1798190373
+    },
+    {
+      "titolo": "Allarme per João Fonseca: salta Brisbane, dubbi sugli Australian Open 2027",
+      "riassunto": "Nuovo stop per João Fonseca, costretto a rinunciare all’ATP 250 di Brisbane (4-10 gennaio 2027) a causa di un problema al ginocchio sinistro. Una decisione prudenziale che getta inevitabili ombre sulla presenza del...",
+      "url": "https://www.oasport.it/2026/12/allarme-per-joao-fonseca-salta-brisbane-dubbi-sugli-australian-open-2027/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "10:18",
+      "ts": 1798190338
+    },
     {
       "titolo": "Stella Rossa, Navarro: «Non deve ruotare tutto attorno ai risultati»",
       "riassunto": "Ibon Navarro promuove la Stella Rossa dopo il successo sul Baskonia, che lascia i serbi al sesto posto in EuroLeague: «Complimenti alla squadra. È stata una partita difficile: il Baskonia sta giocando un ottimo...",
@@ -13,18 +37,6 @@
       "data_str": "25/12/2026",
       "ora_str": "10:15",
       "ts": 1798190100
-    },
-    {
-      "titolo": "LIVE Paolini-Swiatek, Six Queens Slam 2026 in DIRETTA: venti minuti all’inizio della partita",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 10.14 Swiatek invece occupa la posizione numero 9 del ranking WTA. La polacca ha dominato per anni il circuito femminile, andando anche in vetta alla classifica globale....",
-      "url": "https://www.oasport.it/2026/12/live-paolini-swiatek-the-six-2026-in-diretta-esibizione-di-lusso-a-natale/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "10:11",
-      "ts": 1798189893
     },
     {
       "titolo": "Sci alpino, la novità Dachstein West/Gosau: dove si trova e l’addio definitivo di Lienz",
@@ -762,9 +774,9 @@
       "titolo": "Oscar 2026, la miglior squadra dell’anno è la 4×400 dell’Italia: tutta la classifica e i piazzamenti",
       "riassunto": "L’Italia si è resa protagonista di una stagione di assoluto rilievo dal punto di vista sportivo e i risultati di pregevole caratura non sono mancati nel corso di un 2026 caratterizzato da prestazioni impattanti. Il...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-la-miglior-squadra-dellanno-e-la-4x400-dellitalia-tutta-la-classifica-e-i-piazzamenti/",
-      "fonte": "OA Sport • Atletica",
+      "fonte": "OA Sport • Tennis",
       "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Atletica",
+      "sotto_categoria": "Tennis",
       "italia": true,
       "data_str": "24/12/2026",
       "ora_str": "13:00",
@@ -1069,18 +1081,6 @@
       "data_str": "24/12/2026",
       "ora_str": "00:05",
       "ts": 1798067113
-    },
-    {
-      "titolo": "Coppa Italia, Scandicci va in Final Four: Vallefoglia ci prova, ma cede al tie-break",
-      "riassunto": "Alle Final Four di Coppa Italia a Torino ci va la Savino Del Bene di Scandicci, che fa valere nei momenti clou un pizzico di cinismo in più, ma la partita con la Megabox Vallefoglia è stata un vero e proprio...",
-      "url": "https://www.volleynews.it/coppa-italia-scandicci-va-in-final-four-vallefoglia-ci-prova-ma-cede-al-tie-break/",
-      "fonte": "VolleyNews.it",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallavolo",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "23:49",
-      "ts": 1798066168
     }
   ]
 }
