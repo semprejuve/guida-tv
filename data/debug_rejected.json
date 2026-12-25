@@ -1,27 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T21:40:11.269498Z",
+  "generated_at_utc": "2026-12-25T21:42:19.521080Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Jupiter Links Golf Club - Los Angeles Golf Club",
-      "channel": "ABC",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Golf",
-      "title": "Boston Common Golf - Motor City Golf Club",
-      "channel": "ESPN",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
     {
       "date": "2026-12-25",
       "time": "04:20",
@@ -5997,6 +5977,26 @@
       "time": "16:15",
       "sport": "Calcio",
       "title": "EFL 26/27: Cardiff City v Millwall",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "EFL 26/27: Charlton v Southampton",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:45",
+      "sport": "Calcio",
+      "title": "EFL 26/27: Lincoln v West Brom",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
