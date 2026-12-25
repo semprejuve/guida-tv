@@ -4,18 +4,54 @@ import html as html_lib
 import json
 import os
 import re
+import threading
 import time
 import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
-from urllib.parse import quote_plus, urljoin, urlparse
+from urllib.parse import quote_plus, urlparse
 from zoneinfo import ZoneInfo
 
+import requests
 from bs4 import BeautifulSoup
-from dati_tv import http_get
+
+try:
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
 
 TZ_ROMA = ZoneInfo("Europe/Rome")
 TZ_UTC = ZoneInfo("UTC")
+
+DEFAULT_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
+}
+_THREAD_LOCAL = threading.local()
+
+
+def http_get(url, headers=None, timeout=12, impersonate=False):
+    hdrs = dict(DEFAULT_HEADERS)
+    if headers:
+        hdrs.update(headers)
+    if impersonate and cffi_requests is not None:
+        sess = getattr(_THREAD_LOCAL, "cffi_sess", None)
+        if sess is None:
+            sess = cffi_requests.Session(impersonate="chrome")
+            _THREAD_LOCAL.cffi_sess = sess
+        try:
+            cffi_hdrs = {k: v for k, v in hdrs.items() if k.lower() != "user-agent"}
+            r = sess.get(url, headers=cffi_hdrs, timeout=timeout)
+            if r.status_code not in (403, 500, 502, 503, 504):
+                return r
+        except Exception:
+            pass
+    sess = getattr(_THREAD_LOCAL, "req_sess", None)
+    if sess is None:
+        sess = requests.Session()
+        _THREAD_LOCAL.req_sess = sess
+    return sess.get(url, headers=hdrs, timeout=timeout)
+
 
 OUTPUT_DIRITTI = "diritti_tv.json"
 OUTPUT_NOTIZIE = "notizie_sport.json"
@@ -24,17 +60,6 @@ OUTPUT_BASKET_IT = "basket_italia.json"
 OUTPUT_CALCIOMERCATO = "calciomercato.json"
 OUTPUT_FANTASY_USA = "fantasy_usa.json"
 CACHE_TRANSL_FILE = "cache_traduzioni.json"
-
-MONTHS_EN_IT = {
-    "january": 1, "jan": 1, "february": 2, "feb": 2, "march": 3, "mar": 3,
-    "april": 4, "apr": 4, "may": 5, "june": 6, "jun": 6, "july": 7, "jul": 7,
-    "august": 8, "aug": 8, "september": 9, "sep": 9, "sept": 9,
-    "october": 10, "oct": 10, "november": 11, "nov": 11, "december": 12, "dec": 12,
-    "gennaio": 1, "gen": 1, "febbraio": 2, "feb": 2, "marzo": 3, "mar": 3,
-    "aprile": 4, "apr": 4, "maggio": 5, "mag": 5, "giugno": 6, "giu": 6,
-    "luglio": 7, "lug": 7, "agosto": 8, "ago": 8, "settembre": 9, "set": 9, "sett": 9,
-    "ottobre": 10, "ott": 10, "novembre": 11, "nov": 11, "dicembre": 12, "dic": 12,
-}
 
 _ITALIA_HIGHLIGHT_RE = re.compile(
     r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|figc|fipav|fin\b|fir\b|figh\b|fibs\b|fih\b|"
@@ -280,7 +305,7 @@ def _clean_rights_desc(desc, title, src_lbl):
 
 
 # ==============================================================================
-# SEZIONE 1: DIRITTI SPORTIVI (+ sportintv.eu, DAZN ES Dakar, Corriere dello Sport)
+# SEZIONE 1: DIRITTI SPORTIVI
 # ==============================================================================
 
 RIGHTS_KW_RE = re.compile(
@@ -312,7 +337,6 @@ TRUSTED_GN_DOMAINS = {
     "sportsmediawatch.com", "frontofficesports.com", "awfulannouncing.com", "sportico.com", "reuters.com",
     "bbc.com", "bbc.co.uk", "theguardian.com", "skysports.com", "espn.com", "variety.com",
     "lequipe.fr", "mediasportif.fr", "rmcsport.bfmtv.com", "dwdl.de", "digitalfernsehen.de", "quotenmeter.de",
-    # Fonti spagnole valide per futuri diritti TV (es. DAZN Spagna Dakar!)
     "larazon.es", "mundoplus.tv", "2playbook.com", "palco23.com", "dazn.com", "dazngroup.com",
     "marca.com", "as.com", "mundodeportivo.com", "sport.es", "elpais.com", "elmundo.es",
     "mktesportivo.com", "globo.com", "indiantelevision.com", "sportsmintmedia.com", "rogerssportsandmedia.com",
@@ -349,7 +373,7 @@ def _categorizza_diritti_news(full_txt, fonte):
 
 def aggiorna_diritti_tv():
     now = _now_roma()
-    print("📰 Aggiorno sezione Diritti Sportivi (inclusi SportInTV.eu, DAZN ES Dakar, Corriere dello Sport)...")
+    print("📰 Aggiorno sezione Diritti Sportivi...")
     guide_patterns = _build_guide_channel_patterns()
     transl_cache = _load_transl_cache()
 
@@ -461,10 +485,7 @@ def aggiorna_diritti_tv():
 
 
 # ==============================================================================
-# SEZIONE 2: NOTIZIE SPORTIVE -> 3 macro-sezioni richieste dall'utente:
-#   1) 🏅 Sport Individuali
-#   2) 🏎️ Motori
-#   3) 🤝 Sport di Squadra (perimetro stretto: NO NBA/MLB/NFL/NHL/NCAA!)
+# SEZIONE 2: NOTIZIE SPORTIVE
 # ==============================================================================
 
 TRUSTED_SPORT_NEWS_DOMAINS = {
@@ -523,7 +544,6 @@ SQUADRA_SUBS = [
 
 
 def _classify_sport_news(txt):
-    """Priorità: escludi pure USA -> Motori -> Sport di Squadra (perimetro stretto!) -> Sport Individuali."""
     low = _ascii_fold(txt)
     if US_LEAGUES_ONLY_RE.search(low) and not re.search(r"\b(?:eurolega|lba|italbasket|serie\s*a\s+baseball|fibs)\b", low):
         return None, None
@@ -541,7 +561,7 @@ def _classify_sport_news(txt):
 
 def aggiorna_notizie_sport():
     now = _now_roma()
-    print("🏆 Aggiorno Notizie Sportive (Sport Individuali • Motori • Sport di Squadra)...")
+    print("🏆 Aggiorno Notizie Sportive...")
     rss_sport = [
         ("VolleyNews.it", "https://www.volleynews.it/feed/"),
         ("Sportando", "https://sportando.basketball/feed/"),
@@ -638,7 +658,7 @@ def aggiorna_notizie_sport():
 
 
 # ==============================================================================
-# SEZIONE 3: CALCIOMERCATO -> SOLO Nicolò Schira, Gianluca Di Marzio e Fabrizio Romano!
+# SEZIONE 3: CALCIOMERCATO (SOLO Di Marzio, Nicolò Schira, Fabrizio Romano)
 # ==============================================================================
 
 MERCATO_KEEP_RE = re.compile(r"\b(?:calciomercato|mercato|trattativ\w*|accord[oi]|acquist\w*|cession[ei]|prestit[oi]|rinnov[oi]|ufficial[ei]|firma\w*|contratto|offerta|clausola|rescission\w*|svincolat[oa]|here\s+we\s+go|esclusiv\w*|affare\s+fatto|visite\s+mediche|done\s+deal|transfer|signing)\b", re.I)
@@ -662,10 +682,10 @@ def aggiorna_calciomercato():
     sources = [
         ("Gianluca Di Marzio", "https://gianlucadimarzio.com/it/feed", False),
         ("GN Di Marzio", "https://news.google.com/rss/search?q=" + quote_plus('site:gianlucadimarzio.com when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
-        ("GN Schira", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira" OR site:nicoloschira.com) (calciomercato OR esclusiva OR ufficiale OR accordo OR contratto OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it"),
-        ("GN Schira EN", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira") (deal OR contract OR done OR signing OR transfer) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR trattativa OR prestito) when:7d') + "&hl=it&gl=IT&ceid=IT:it"),
-        ("GN Fabrizio Romano EN", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" ("here we go" OR "done deal" OR exclusive OR signing OR transfer OR contract) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+        ("GN Schira", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira" OR site:nicoloschira.com) (calciomercato OR esclusiva OR ufficiale OR accordo OR contratto OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
+        ("GN Schira EN", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira") (deal OR contract OR done OR signing OR transfer) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True),
+        ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR trattativa OR prestito) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
+        ("GN Fabrizio Romano EN", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" ("here we go" OR "done deal" OR exclusive OR signing OR transfer OR contract) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True),
     ]
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
@@ -690,7 +710,6 @@ def aggiorna_calciomercato():
             continue
         title, _ = _strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
         insider = _match_mercato_insider(url, it.get("source", "") or it.get("_orig_src", ""), title, desc)
-        # Whitelist RIGIDA: se non è Di Marzio, Schira o Fabrizio Romano, SCARTA!
         if not insider:
             continue
         dt = _parse_pubdate(it.get("pub"))
@@ -732,11 +751,11 @@ def aggiorna_calciomercato():
     _save_transl_cache(transl_cache)
     with open(OUTPUT_CALCIOMERCATO, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
-    print(f"🔁 Salvate {len(results)} notizie Calciomercato (Di Marzio/Schira/Romano) in {OUTPUT_CALCIOMERCATO}")
+    print(f"🔁 Salvate {len(results)} notizie Calciomercato in {OUTPUT_CALCIOMERCATO}")
 
 
 # ==============================================================================
-# SEZIONE 4 & 5: SPORT USA e FANTASY USA (NFL, NBA, NHL, MLB, NCAA)
+# SEZIONE 4 & 5: SPORT USA e FANTASY USA
 # ==============================================================================
 
 TRUSTED_USA_DOMAINS = {"espn.com", "cbssports.com", "nbcsports.com", "foxsports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com", "si.com", "oasport.it"}
