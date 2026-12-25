@@ -27,7 +27,6 @@ from pipeline.text_utils import (
 
 ET_TZ = ZoneInfo("America/New_York")
 
-# cc FotMob -> paese in config/channels.yaml
 FOTMOB_COUNTRIES: list[tuple[str, str]] = [
     ("it", "Italia"), ("de", "Germania"), ("fr", "Francia"), ("gb", "Inghilterra"),
     ("es", "Spagna"), ("pt", "Portogallo"), ("be", "Belgio"), ("pl", "Polonia"),
@@ -35,10 +34,17 @@ FOTMOB_COUNTRIES: list[tuple[str, str]] = [
     ("hr", "Croazia"), ("ba", "Bosnia"), ("al", "Albania"), ("us", "USA"),
     ("at", "Austria"), ("nl", "Olanda"), ("no", "Norvegia"), ("dk", "Danimarca"),
     ("cz", "Rep. Ceca"),
-    # Nuovi: beIN SPORTS MENA & Setanta Sports (Baltico/Ucraina)
     ("qa", "MENA"), ("sa", "MENA"), ("ae", "MENA"), ("eg", "MENA"),
     ("ua", "Ucraina"), ("lv", "Lettonia"), ("lt", "Lituania"),
 ]
+
+_FOTMOB_EXCL_DIV_RE = re.compile(
+    r"\b(?:league\s+one|league\s+two|national\s+league|serie\s*d|primavera|youth\s+league|"
+    r"u-?(?:17|18|19|21|23)|under\s*(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|regionalliga|"
+    r"ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*(?:2|hypermotion)|challenger\s+pro|eerste\s+divisie|"
+    r"liga\s+portugal\s*2|wsl|nwsl)\b",
+    re.I,
+)
 
 LSOTV_TARGETS: list[tuple[str, str, str]] = [
     ("cbs-sports-golazo-network", "CBS Sports Golazo", "USA"),
@@ -159,7 +165,6 @@ def _make_sighting(
 
 
 def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> ChannelConfig | None:
-    """Risolve alias da FotMob / TvProfil pulendo suffissi HD/FHD/4K e prefissi regionali."""
     cleaned = re.sub(r"\b(?:hd|fhd|uhd|4k|sd|live|mena|en|ar|fr|es|pt|pl|ro|rs|hr|ba|al)\b", " ", raw_name or "", flags=re.I)
     cleaned = re.sub(r"\s+", " ", cleaned).strip(" -|/:")
     ch = cfg.resolve_channel(raw_name, country=country) or cfg.resolve_channel(cleaned, country=country)
@@ -238,7 +243,7 @@ async def fetch_fotmob_tv_guide(
                 continue
             for lg in leagues:
                 comp_name = str(lg.get("leagueName") or "Calcio").strip()
-                if cfg.global_block_re.search(comp_name):
+                if cfg.global_block_re.search(comp_name) or _FOTMOB_EXCL_DIV_RE.search(comp_name):
                     continue
                 for mt in lg.get("matches") or []:
                     utc_s = str(mt.get("utcTime") or "").strip()
@@ -294,7 +299,7 @@ async def fetch_livesportsontv(
             return local
         html = await client.get_text(
             f"https://www.livesportsontv.com/channel/{slug}",
-            timeout=9.0,
+            timeout=7.0,
             headers={"Accept-Language": "en-US,en;q=0.9"},
         )
         if not html:
@@ -367,21 +372,24 @@ async def fetch_oasport_rss(
 ) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
-    seen_urls: set[str] = set()
     ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
 
-    for rss_url in (
-        "https://www.oasport.it/tag/sport-in-tv-oggi/feed/",
-        "https://www.oasport.it/tag/sport-in-tv/feed/",
-    ):
-        xml_txt = await client.get_text(rss_url, timeout=10.0)
-        if not xml_txt or "<item>" not in xml_txt:
+    rss_xmls = await asyncio.gather(
+        client.get_text("https://www.oasport.it/tag/sport-in-tv-oggi/feed/", timeout=8.0),
+        client.get_text("https://www.oasport.it/tag/sport-in-tv/feed/", timeout=8.0),
+        return_exceptions=True,
+    )
+
+    articles: list[tuple[str, str, date, str]] = []
+    seen_urls: set[str] = set()
+    for xml_txt in rss_xmls:
+        if not isinstance(xml_txt, str) or "<item>" not in xml_txt:
             continue
         try:
             root = ET.fromstring(xml_txt.encode("utf-8", errors="ignore"))
         except ET.ParseError:
             continue
-        for it in root.findall("./channel/item")[:12]:
+        for it in root.findall("./channel/item")[:8]:
             link = (it.findtext("link") or "").strip().split("#")[0]
             tit = html_lib.unescape(it.findtext("title") or "")
             if not link or link in seen_urls or not _OA_TITLE_RE.search(tit) or _OA_SKIP_RE.search(tit):
@@ -403,55 +411,67 @@ async def fetch_oasport_rss(
                 except ValueError:
                     pass
             body = it.findtext("c:encoded", namespaces=ns) or ""
-            if len(body) < 300:
-                body = (await client.get_text(link, timeout=9.0)) or body
-            if len(body) < 180:
+            articles.append((link, tit, art_date, body))
+
+    async def _fill_body(item: tuple[str, str, date, str]) -> tuple[date, str]:
+        link, _tit, art_date, body = item
+        if len(body) >= 300:
+            return art_date, body
+        fetched = (await client.get_text(link, timeout=7.0)) or body
+        return art_date, fetched
+
+    filled = await asyncio.gather(*(_fill_body(a) for a in articles[:6]), return_exceptions=True)
+    for res in filled:
+        if not isinstance(res, tuple):
+            continue
+        art_date, body = res
+        if len(body) < 180:
+            continue
+        sp = BeautifulSoup(body, "html.parser")
+        art = sp.find("article") or sp
+        for br in art.find_all("br"):
+            br.replace_with("\n")
+        cur_date = art_date
+        for el in art.find_all(["p", "li", "h2", "h3"]):
+            if el.find(["p", "li"]):
                 continue
-            sp = BeautifulSoup(body, "html.parser")
-            art = sp.find("article") or sp
-            for br in art.find_all("br"):
-                br.replace_with("\n")
-            cur_date = art_date
-            for el in art.find_all(["p", "li", "h2", "h3"]):
-                if el.find(["p", "li"]):
+            for raw_ln in el.get_text(" ").splitlines():
+                ln = re.sub(r"\s+", " ", raw_ln).strip()
+                md_ln = _IT_DATE_RE.match(ln.lower())
+                if md_ln and len(ln) <= 45:
+                    m_num = MESI_IT[md_ln.group(2).lower()]
+                    yr = int(md_ln.group(3)) if md_ln.group(3) else (cur_date.year + (1 if cur_date.month == 12 and m_num == 1 else 0))
+                    try:
+                        cur_date = date(yr, m_num, int(md_ln.group(1)))
+                    except ValueError:
+                        pass
                     continue
-                for raw_ln in el.get_text(" ").splitlines():
-                    ln = re.sub(r"\s+", " ", raw_ln).strip()
-                    md_ln = _IT_DATE_RE.match(ln.lower())
-                    if md_ln and len(ln) <= 45:
-                        m_num = MESI_IT[md_ln.group(2).lower()]
-                        yr = int(md_ln.group(3)) if md_ln.group(3) else (cur_date.year + (1 if cur_date.month == 12 and m_num == 1 else 0))
-                        try:
-                            cur_date = date(yr, m_num, int(md_ln.group(1)))
-                        except ValueError:
-                            pass
-                        continue
-                    mt = re.match(r"^(?:ore\s+|dalle\s+|circa\s+)?(\d{1,2})[.:](\d{2})\s*[,:\-–—]?\s+(.+)$", ln, re.I)
-                    if not mt:
-                        continue
-                    hh, mm, rest = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
-                    if not (0 <= hh <= 23 and 0 <= mm <= 59):
-                        continue
-                    m_par = re.search(r"\(([^)]+)\)\s*\.?$", rest)
-                    if not m_par:
-                        continue
-                    ev_desc, ch_txt = rest[:m_par.start()].strip(), m_par.group(1).strip()
-                    ch_low = ch_txt.lower()
-                    if "differita" in ch_low and "diretta" not in ch_low:
-                        continue
-                    if cfg.global_block_re.search(ev_desc):
-                        continue
-                    sport = classify_sport(ev_desc, ev_desc, False, cfg.sports)
-                    if not sport:
-                        continue
-                    dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
-                    if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                        continue
-                    for ch_name, ch_country, pat in _OA_CHANNEL_HINTS:
-                        if re.search(pat, ch_low):
-                            ch = cfg.resolve_channel(ch_name, country=ch_country)
-                            if ch:
-                                out.append(_make_sighting(cfg, ch, dt_utc, sport, sport, ev_desc, "oasport_rss", "editorial", ln, True))
+                mt = re.match(r"^(?:ore\s+|dalle\s+|circa\s+)?(\d{1,2})[.:](\d{2})\s*[,:\-–—]?\s+(.+)$", ln, re.I)
+                if not mt:
+                    continue
+                hh, mm, rest = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
+                if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                    continue
+                m_par = re.search(r"\(([^)]+)\)\s*\.?$", rest)
+                if not m_par:
+                    continue
+                ev_desc, ch_txt = rest[:m_par.start()].strip(), m_par.group(1).strip()
+                ch_low = ch_txt.lower()
+                if "differita" in ch_low and "diretta" not in ch_low:
+                    continue
+                if cfg.global_block_re.search(ev_desc):
+                    continue
+                sport = classify_sport(ev_desc, ev_desc, False, cfg.sports)
+                if not sport:
+                    continue
+                dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+                if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+                    continue
+                for ch_name, ch_country, pat in _OA_CHANNEL_HINTS:
+                    if re.search(pat, ch_low):
+                        ch = cfg.resolve_channel(ch_name, country=ch_country)
+                        if ch:
+                            out.append(_make_sighting(cfg, ch, dt_utc, sport, sport, ev_desc, "oasport_rss", "editorial", ln, True))
 
     return out, SourceReport(key="oasport_rss", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
@@ -459,7 +479,6 @@ async def fetch_oasport_rss(
 async def fetch_tvprofil_xml(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    """TvProfil Live Sport XML (~0.5s): ottimo per Balcani (Arena Sport, SportKlub) e Albania."""
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     xml_txt = await client.get_text(
