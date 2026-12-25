@@ -14,18 +14,6 @@
   {
     "data": "2026-12-25",
     "ora": "00:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Annecy",
-    "evento": "Biathlon - Annecy",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Annecy."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "00:00",
     "sport": "UFC & MMA",
     "competizione": "UFC",
     "evento": "MMA : UFC",
@@ -190,18 +178,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "01:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci di Fondo",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-25",
@@ -374,18 +350,6 @@
   {
     "data": "2026-12-25",
     "ora": "02:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "02:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Finale",
     "evento": "Kyren Wilson - John Higgins",
@@ -470,18 +434,6 @@
   {
     "data": "2026-12-25",
     "ora": "02:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "02:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Finale",
     "evento": "International Championship - Final Sessão 2",
@@ -550,18 +502,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Diretta Coppa del Mondo."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "03:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Championnat International",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
   },
   {
     "data": "2026-12-25",
@@ -637,18 +577,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "03:15",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "03:20",
     "sport": "Basket",
     "competizione": "Basket",
@@ -710,30 +638,6 @@
   {
     "data": "2026-12-25",
     "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Championnat International",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "04:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Courchevel",
-    "evento": "Sci Alpino - Courchevel",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Courchevel."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "04:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
@@ -766,18 +670,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Pallavolo."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Mondiali",
-    "evento": "Snooker: International Championship",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Mondiali."
   },
   {
     "data": "2026-12-25",
@@ -841,6 +733,18 @@
   },
   {
     "data": "2026-12-25",
+    "ora": "04:05",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Olimpia Milano - Paris",
+    "paese": "Italia",
+    "canale": "Sky Sport Uno",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Diretta Basket."
+  },
+  {
+    "data": "2026-12-25",
     "ora": "04:30",
     "sport": "Pattinaggio",
     "competizione": "Grand Prix",
@@ -874,18 +778,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "05:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-25",
@@ -1178,18 +1070,6 @@
   {
     "data": "2026-12-25",
     "ora": "08:00",
-    "sport": "Motorsport",
-    "competizione": "Motorsport",
-    "evento": "Motorsport",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Motorsport."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "08:00",
     "sport": "Pallamano",
     "competizione": "Pallamano • Semifinale",
     "evento": "Germania - Mađarska, Semifinale 1",
@@ -1465,18 +1345,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "10:15",
-    "sport": "Salto con gli Sci",
-    "competizione": "FIS Continental Cup • Engelberg",
-    "evento": "Salto con gli Sci - Engelberg",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "FIS Continental Cup: gara di salto con gli sci."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "11:00",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -1669,18 +1537,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "12:00",
-    "sport": "Tennis",
-    "competizione": "Tennis",
-    "evento": "Ténis: Torneio Grand Slam Open da Austrália",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Tennis."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "12:30",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -1822,18 +1678,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Pallavolo."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "14:00",
-    "sport": "Ciclismo",
-    "competizione": "Ciclocross • Superprestige • Heusden-Zolder",
-    "evento": "Ciclocross - Heusden Zolder",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
   },
   {
     "data": "2026-12-25",
@@ -2077,18 +1921,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "15:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "15:35",
     "sport": "Tennis",
     "competizione": "Tennis",
@@ -2125,18 +1957,6 @@
   },
   {
     "data": "2026-12-25",
-    "ora": "16:05",
-    "sport": "Ciclismo",
-    "competizione": "Ciclocross • Superprestige • Heusden-Zolder",
-    "evento": "Ciclocross - Heusden Zolder",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
-  },
-  {
-    "data": "2026-12-25",
     "ora": "16:15",
     "sport": "Ciclismo",
     "competizione": "Ciclismo",
@@ -2158,6 +1978,18 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "FIS Continental Cup: gara di salto con gli sci."
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "16:25",
+    "sport": "Basket",
+    "competizione": "Basket",
+    "evento": "Olimpia Milano - Paris",
+    "paese": "Italia",
+    "canale": "Sky Sport Arena",
+    "link": "https://sport.sky.it/",
+    "tipo": "pay",
+    "descrizione": "Diretta Basket."
   },
   {
     "data": "2026-12-25",
@@ -2254,18 +2086,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Diretta Coppa del Mondo."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "17:15",
-    "sport": "Ciclismo",
-    "competizione": "Ciclismo",
-    "evento": "Ciclismo: Tadej Pogačar: Anatomia de um GOAT",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Ciclismo."
   },
   {
     "data": "2026-12-25",
@@ -2698,18 +2518,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Basket."
-  },
-  {
-    "data": "2026-12-25",
-    "ora": "20:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Courchevel",
-    "evento": "Sci Alpino - Courchevel",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Courchevel."
   },
   {
     "data": "2026-12-25",
@@ -3674,18 +3482,6 @@
   {
     "data": "2026-12-26",
     "ora": "01:00",
-    "sport": "Salto con gli Sci",
-    "competizione": "FIS Continental Cup • Engelberg",
-    "evento": "Salto con gli Sci - Engelberg",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "FIS Continental Cup: gara di salto con gli sci."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "01:00",
     "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Sölden",
     "evento": "Slalom Donne (2ª Manche) - Sölden",
@@ -3838,30 +3634,6 @@
     "link": "https://www.raiplay.it/dirette/raisport",
     "tipo": "free",
     "descrizione": "Diretta Coppa del Mondo • Copper Mountain."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Courchevel",
-    "evento": "Sci Alpino - Courchevel",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Courchevel."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Championnat du Royaume-Uni",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
   },
   {
     "data": "2026-12-26",
@@ -4082,18 +3854,6 @@
   {
     "data": "2026-12-26",
     "ora": "02:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:30",
     "sport": "Vela",
     "competizione": "Vela",
     "evento": "SailGP - Racing on the Edge",
@@ -4102,18 +3862,6 @@
     "link": "https://www.tntsports.co.uk/",
     "tipo": "pay",
     "descrizione": "Diretta Vela."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "02:30",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo • Tour de Ski - Davos",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
   },
   {
     "data": "2026-12-26",
@@ -4286,30 +4034,6 @@
   {
     "data": "2026-12-26",
     "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Championnat du Royaume-Uni",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "04:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "04:00",
     "sport": "Tennis",
     "competizione": "Tennis",
     "evento": "Tenis - podsumowanie sezonu",
@@ -4318,18 +4042,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker: Campeonato de Reino Unido",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
   },
   {
     "data": "2026-12-26",
@@ -4574,18 +4286,6 @@
   {
     "data": "2026-12-26",
     "ora": "06:00",
-    "sport": "Motorsport",
-    "competizione": "Motorsport",
-    "evento": "Motorsport",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Motorsport."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "06:00",
     "sport": "Vela",
     "competizione": "Vela • 3ª Giornata",
     "evento": "Preliminari Napoli: 3a Giornata",
@@ -4618,18 +4318,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Grand Prix."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "06:00",
-    "sport": "Motorsport",
-    "competizione": "WEC • 24 Ore di Le Mans",
-    "evento": "WEC (24 Ore di Le Mans)",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta WEC • 24 Ore di Le Mans."
   },
   {
     "data": "2026-12-26",
@@ -4774,18 +4462,6 @@
     "link": "https://www.tvarenasport.com/",
     "tipo": "pay",
     "descrizione": "Diretta Tennis."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "08:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Sci Alpino - Alta Badia",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Alta Badia."
   },
   {
     "data": "2026-12-26",
@@ -4959,18 +4635,6 @@
     "data": "2026-12-26",
     "ora": "09:00",
     "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Courchevel",
-    "evento": "Sci Alpino - Courchevel",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Courchevel."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "09:00",
-    "sport": "Sci Alpino",
     "competizione": "Coppa del Mondo • Madonna di Campiglio",
     "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
     "paese": "Italia",
@@ -5050,18 +4714,6 @@
     "link": "https://www.telemadrid.es/emision-en-directo-laotra/",
     "tipo": "free",
     "descrizione": "Diretta Tennis."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "10:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-26",
@@ -6049,30 +5701,6 @@
   },
   {
     "data": "2026-12-26",
-    "ora": "14:30",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Gavere",
-    "evento": "Ciclocross - Gavere",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "14:30",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Gavere",
-    "evento": "Ciclocross - Gavere",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
-  },
-  {
-    "data": "2026-12-26",
     "ora": "14:45",
     "sport": "Pallavolo",
     "competizione": "Pallavolo",
@@ -6746,18 +6374,6 @@
   {
     "data": "2026-12-26",
     "ora": "17:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Val Gardena",
-    "evento": "Sci Alpino - Val Gardena",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Val Gardena."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "17:00",
     "sport": "Cricket",
     "competizione": "T20 • 1° Match",
     "evento": "Women's 1st T20 - SA v IND",
@@ -6974,18 +6590,6 @@
   {
     "data": "2026-12-26",
     "ora": "19:00",
-    "sport": "Pallavolo",
-    "competizione": "SuperLega",
-    "evento": "Piacenza - Trento",
-    "paese": "Albania",
-    "canale": "SuperSport 4",
-    "link": "https://www.digitalb.al/",
-    "tipo": "pay",
-    "descrizione": "Diretta SuperLega."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "19:00",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "Polonia - Croazia",
@@ -6994,18 +6598,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Basket."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "19:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Val Gardena",
-    "evento": "Sci Alpino - Val Gardena",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Val Gardena."
   },
   {
     "data": "2026-12-26",
@@ -7042,18 +6634,6 @@
     "link": "https://www.nba.com/watch/league-pass-stream",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: diretta TV/streaming. Record: Washington Wizards (11-20) vs Portland Trail Blazers (17-13) • Impianto: Capital One Arena."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "19:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Val Gardena",
-    "evento": "Sci Alpino - Val Gardena",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Val Gardena."
   },
   {
     "data": "2026-12-26",
@@ -7162,18 +6742,6 @@
     "link": "https://www.dazn.com/it-IT/home",
     "tipo": "free",
     "descrizione": "Diretta Pallavolo."
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "20:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Sci Alpino - Alta Badia",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Alta Badia."
   },
   {
     "data": "2026-12-26",
@@ -8006,30 +7574,6 @@
   {
     "data": "2026-12-27",
     "ora": "01:00",
-    "sport": "Salto con gli Sci",
-    "competizione": "FIS Continental Cup • Engelberg",
-    "evento": "Salto con gli Sci - Engelberg",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "FIS Continental Cup: gara di salto con gli sci."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "01:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci Alpino",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "01:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts • Finale",
     "evento": "Snooker: Scottish Open",
@@ -8258,18 +7802,6 @@
   {
     "data": "2026-12-27",
     "ora": "02:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Open d'Ecosse",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "02:00",
     "sport": "Tennis",
     "competizione": "Tennis",
     "evento": "ATP/WTA Tour Classic Matches",
@@ -8326,18 +7858,6 @@
     "link": "https://www.nba.com/watch/league-pass-stream",
     "tipo": "pay",
     "descrizione": "NBA Regular Season: diretta TV/streaming. Record: Dallas Mavericks (18-11) vs Phoenix Suns (15-15) • Impianto: American Airlines Center."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "02:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-27",
@@ -8422,18 +7942,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "02:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-27",
@@ -8593,30 +8101,6 @@
   },
   {
     "data": "2026-12-27",
-    "ora": "03:15",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "03:15",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-27",
     "ora": "04:00",
     "sport": "Hockey su ghiaccio",
     "competizione": "Hockey su ghiaccio",
@@ -8638,30 +8122,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Atletica."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker : Open d'Ecosse",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "04:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-27",
@@ -8722,18 +8182,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Salto con gli Sci FIS: punteggio combinato tra lunghezza e stile."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "04:00",
-    "sport": "Snooker & Darts",
-    "competizione": "Snooker & Darts",
-    "evento": "Snooker: Open da Escócia",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Snooker & Darts."
   },
   {
     "data": "2026-12-27",
@@ -8810,18 +8258,6 @@
   {
     "data": "2026-12-27",
     "ora": "05:00",
-    "sport": "Salto con gli Sci",
-    "competizione": "FIS Continental Cup • Engelberg",
-    "evento": "Salto con gli Sci - Engelberg",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "FIS Continental Cup: gara di salto con gli sci."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "05:00",
     "sport": "Tennis",
     "competizione": "Tennis",
     "evento": "WTA Final: Rome",
@@ -8858,18 +8294,6 @@
   {
     "data": "2026-12-27",
     "ora": "06:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci Alpino",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "06:00",
     "sport": "Tennis",
     "competizione": "Tennis",
     "evento": "WTA Final: Toronto",
@@ -8890,18 +8314,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Pallavolo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "06:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo",
-    "evento": "Discesa Libera",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-27",
@@ -8938,18 +8350,6 @@
     "link": "https://www.sportdigital.de/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio • Quarti di finale."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "07:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci di Fondo",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-27",
@@ -9022,18 +8422,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Basket."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "07:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo",
-    "evento": "Sci di Fondo",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo."
   },
   {
     "data": "2026-12-27",
@@ -9118,18 +8506,6 @@
     "link": "https://www.tvarenasport.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "08:00",
-    "sport": "Motorsport",
-    "competizione": "Motorsport",
-    "evento": "Motorsport",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Motorsport."
   },
   {
     "data": "2026-12-27",
@@ -9638,18 +9014,6 @@
   {
     "data": "2026-12-27",
     "ora": "12:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Sci Alpino - Alta Badia",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Alta Badia."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "12:00",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Val di Fiemme",
     "evento": "Sci di Fondo Uomini - Val di Fiemme",
@@ -9682,18 +9046,6 @@
     "link": "https://www.discoveryplus.com/it/sport",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo • Davos."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "12:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Alta Badia",
-    "evento": "Sci Alpino - Alta Badia",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Alta Badia."
   },
   {
     "data": "2026-12-27",
@@ -9838,18 +9190,6 @@
     "link": "https://sportklub.n1info.hr/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "13:00",
-    "sport": "Biathlon & Fondo",
-    "competizione": "Coppa del Mondo • Davos",
-    "evento": "Sci di Fondo - Davos",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Davos."
   },
   {
     "data": "2026-12-27",
@@ -10322,30 +9662,6 @@
   {
     "data": "2026-12-27",
     "ora": "14:00",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Namur",
-    "evento": "Ciclocross - Namur",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "14:00",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Courchevel",
-    "evento": "Sci Alpino - Courchevel",
-    "paese": "Francia",
-    "canale": "Eurosport 2 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Courchevel."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "14:00",
     "sport": "Snooker & Darts",
     "competizione": "Snooker & Darts",
     "evento": "Snooker: British Seniors Open",
@@ -10450,18 +9766,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Calcio."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "14:30",
-    "sport": "Ciclismo",
-    "competizione": "Coppa del Mondo di Ciclocross • Namur",
-    "evento": "Ciclocross - Namur",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Ciclocross internazionale: gara ufficiale su circuito tecnico di fango, sabbia e ostacoli."
   },
   {
     "data": "2026-12-27",
@@ -11234,6 +10538,18 @@
   {
     "data": "2026-12-27",
     "ora": "18:30",
+    "sport": "Sci Alpino",
+    "competizione": "Coppa del Mondo • Madonna di Campiglio",
+    "evento": "Slalom Uomini (1ª Manche) - Madonna di Campiglio",
+    "paese": "Portogallo",
+    "canale": "Eurosport 1 PT",
+    "link": "https://www.eurosport.pt/",
+    "tipo": "pay",
+    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "18:30",
     "sport": "Basket",
     "competizione": "Basket",
     "evento": "Le Mans - Cholet",
@@ -11390,18 +10706,6 @@
   {
     "data": "2026-12-27",
     "ora": "19:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
-    "paese": "Francia",
-    "canale": "Eurosport 1 FR",
-    "link": "https://www.eurosport.fr/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:30",
     "sport": "Biathlon & Fondo",
     "competizione": "Coppa del Mondo • Val di Fiemme",
     "evento": "Sci di Fondo Donne - Val di Fiemme",
@@ -11434,18 +10738,6 @@
     "link": "https://www.polsatsport.pl/",
     "tipo": "pay",
     "descrizione": "Diretta Coppa del Mondo."
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:30",
-    "sport": "Sci Alpino",
-    "competizione": "Coppa del Mondo • Madonna di Campiglio",
-    "evento": "Slalom Uomini (2ª Manche) - Madonna di Campiglio",
-    "paese": "Portogallo",
-    "canale": "Eurosport 1 PT",
-    "link": "https://www.eurosport.pt/",
-    "tipo": "pay",
-    "descrizione": "Diretta Coppa del Mondo • Madonna di Campiglio."
   },
   {
     "data": "2026-12-27",
