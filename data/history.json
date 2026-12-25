@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T20:49:58.282699Z",
+  "updated_at_utc": "2026-12-25T20:52:42.406906Z",
   "retention_days": 30,
-  "count": 171,
+  "count": 174,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -62,6 +62,10 @@
     {
       "sig": "nba|losangeleslakers-philadelphia76ers|",
       "start_utc": "2026-12-25T22:00:00Z"
+    },
+    {
+      "sig": "bob & skeleton|slittinoobdachwinterleitenautaustria|",
+      "start_utc": "2026-12-25T23:30:00Z"
     },
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -344,6 +348,10 @@
       "start_utc": "2026-12-26T17:30:00Z"
     },
     {
+      "sig": "pallavolo|civitanova-ranaverona|",
+      "start_utc": "2026-12-26T17:30:00Z"
+    },
+    {
       "sig": "rugby|gloucesterrugby-salesharks|",
       "start_utc": "2026-12-26T17:30:00Z"
     },
@@ -502,6 +510,10 @@
     {
       "sig": "ciclismo|ciclocrossnamur|",
       "start_utc": "2026-12-27T07:45:00Z"
+    },
+    {
+      "sig": "cricket|melbournerenegades-sydneythunder|",
+      "start_utc": "2026-12-27T08:15:00Z"
     },
     {
       "sig": "calcio|adelaidestrikers-centralcoastmariners|",
