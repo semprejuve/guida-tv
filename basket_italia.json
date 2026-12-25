@@ -1,7 +1,19 @@
 {
-  "aggiornato": "25/12/2026 22:56",
+  "aggiornato": "25/12/2026 23:13",
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "Jayson Tatum illumina il Natale, Boston travolge Miami e manda un messaggio all’Est",
+      "riassunto": "I Boston Celtics travolgono i Miami Heat 131-85 al TD Garden e conquistano l’undicesima vittoria consecutiva in regular season. Una dimostrazione di forza guidata da Jayson Tatum, autore di 30 punti, nove assist,...",
+      "url": "https://sportando.basketball/celtics-heat-natale-tatum-vittoria-dominio/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "23:11",
+      "ts": 1798236688
+    },
     {
       "titolo": "LeBron James in quintetto contro i Lakers nel Christmas Day",
       "riassunto": "LeBron James partirà in quintetto nella sfida di Natale tra Los Angeles Lakers e Philadelphia 76ers. Il veterano aveva saltato la gara di mercoledì contro gli Houston Rockets per la gestione di un problema alla zona...",
@@ -97,18 +109,6 @@
       "data_str": "25/12/2026",
       "ora_str": "20:54",
       "ts": 1798228482
-    },
-    {
-      "titolo": "Los Angeles Lakers, Luka Doncic ha anche l’influenza: non sarà in panchina contro i Sixers",
-      "riassunto": "Luka Doncic non assisterà nemmeno dalla panchina alla partita di Natale tra Lakers e Philadelphia. Secondo The Athletic, lo sloveno è risultato positivo all’influenza e i medici gli hanno indicato di restare a casa...",
-      "url": "https://sportando.basketball/los-angeles-lakers-luka-doncic-ha-anche-linfluenza-non-sara-in-panchina-contro-i-sixers/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "20:21",
-      "ts": 1798226464
     },
     {
       "titolo": "Basket: 13a giornata di Serie A dai mille intrecci. Milano riceve la Maxima Roma, per la Virtus Bologna c’è Tortona",
@@ -243,18 +243,6 @@
       "ts": 1798059561
     },
     {
-      "titolo": "Su LBATV una nuova puntata di \"Podcastelli\", il vodcast condotto da Mario Castelli",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBka3dVTnA2dUcxZkl4YmN2SkZTRlpSN0NfaWxSWUcwa3pRZWpNTl8xQmdJSnJib0FYcXE3ODA3RE9iNzZ3Q2haWVQ2WWdzTEdNQ2Z4el83WC04djUxVlE?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "11:00",
-      "ts": 1798020000
-    },
-    {
       "titolo": "FantaLBA Presented by Doctor Glass: i consigli per la 13ª giornata della Serie A SisalClub 2026/27",
       "riassunto": "Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Y0xWdUI2VVVNeHV2ZEhFa0xyaXFpY3IyVS1FVWtWeXVlMWZFRGo2MUZpZzY2ZmxuWkJ3RHE0UTN4TWVMcVJrUmhoTnFQeHdIZ3Z0dnRvX2ZWT3NLYjBnc3NrSzRpbldXYnc?oc=5",
@@ -375,6 +363,18 @@
       "ts": 1797911439
     },
     {
+      "titolo": "dettagli gare - LBA",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdUJrQXo4RjVrMjc0S2dWWnFVc3JWWVZSMzlQaU10SF9sVGVqTkd5RlpOOEtLY29fY1o5eEI5TDlIc2ctRVBYWllpTHJjbzdFMlRaMkxsUlo1M1RwQTdpMVh2U2FYT1FVQ0ZfdzBzTFRwbXpKdTZRY0xSQi1UcmlBQndIc29mbjY5bTV4ZA?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket",
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "04:29",
+      "ts": 1797910194
+    },
+    {
       "titolo": "Octavio Maretto è lo Spotlight ITA of the Week by Fastweb della LBA Serie A SisalClub 2026/27",
       "riassunto": "Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UajQxaERubkQyUjBmN19MOFBzekYwQWx2cngtQXNZLXo1MXowLVpiZHV3V0NYbklPcm5OcmZ4WFBqdkIyY21JajV4c09TUFhjWmNZa2ZwUExPeUZSanZoXzkwbHVhdHZCM2RmdjMtc0FyR3REMWc?oc=5",
@@ -411,16 +411,16 @@
       "ts": 1797793861
     },
     {
-      "titolo": "Il Napoli Basketball è la terza squadra aritmeticamente qualificata alla Frecciarossa Final Eight 2027",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6QkNNbWRPVHZCVUNPeFVyN1d4MkY0d0tTWXZzZ1g4eGt0YlZULWVQLTlHZ1JSUmVOazRhaGxuRE5ueXB4dTdhdDExbU4wLWFfMGJFRXNfTi1ZSHNSX2Y2RXgyNGpVOUs2TV9KWGpB?oc=5",
+      "titolo": "Video - 3qvir - Lega Basket Serie A",
+      "riassunto": "Video - 3qvir Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSEhkVVIwS1FWMVRlUEJSNFRYNHdPWHBwOFo4dUhtVkh6Z1NWSW5QQVJWUmtGdzhwVVV0Q0dGNGtPZjViblRGd3BYLW5OY0lZVGhER3I0Ri1sZ2dJejNV?oc=5",
       "fonte": "Lega Basket Serie A",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket",
       "italia": true,
       "data_str": "20/12/2026",
-      "ora_str": "20:05",
-      "ts": 1797793500
+      "ora_str": "18:55",
+      "ts": 1797789300
     }
   ]
 }
