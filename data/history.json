@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T22:14:07.559850Z",
+  "updated_at_utc": "2026-12-25T23:04:53.450870Z",
   "retention_days": 30,
-  "count": 198,
+  "count": 227,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -794,6 +794,122 @@
     {
       "sig": "hockey su ghiaccio|newyorkrangers-stlouisblues|",
       "start_utc": "2026-12-27T22:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|columbusbluejackets-edmontonoilers|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "nba|brooklynnets-newyorkknicks|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "nba|charlottehornets-miamiheat|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "nba|clevelandcavaliers-washingtonwizards|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "nba|milwaukeebucks-orlandomagic|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "nba|sacramentokings-utahjazz|men",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|bostonbruins-newjerseydevils|",
+      "start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|dallasstars-montrealcanadiens|",
+      "start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|newyorkislanders-ottawasenators|",
+      "start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "sig": "nba|atlantahawks-sanantoniospurs|",
+      "start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "sig": "nba|detroitpistons-portlandtrailblazers|",
+      "start_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "sig": "calcio|empirestrykers-sandiegosockers|",
+      "start_utc": "2026-12-28T00:35:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|anaheimducks-coloradoavalanche|",
+      "start_utc": "2026-12-28T01:00:00Z"
+    },
+    {
+      "sig": "nba|denvernuggets-indianapacers|",
+      "start_utc": "2026-12-28T01:00:00Z"
+    },
+    {
+      "sig": "football americano|dallascowboys-jacksonvillejaguars|",
+      "start_utc": "2026-12-28T01:20:00Z"
+    },
+    {
+      "sig": "nba|goldenstatewarriors-minnesotatimberwolves|",
+      "start_utc": "2026-12-28T01:30:00Z"
+    },
+    {
+      "sig": "nba|losangelesclippers-philadelphia76ers|",
+      "start_utc": "2026-12-28T02:00:00Z"
+    },
+    {
+      "sig": "nba|losangeleslakers-memphisgrizzlies|",
+      "start_utc": "2026-12-28T02:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|britishseniorsopen|",
+      "start_utc": "2026-12-28T02:00:00Z"
+    },
+    {
+      "sig": "calcio|canberra-westernsydney|w",
+      "start_utc": "2026-12-28T06:00:00Z"
+    },
+    {
+      "sig": "calcio|macarthur-sydney|",
+      "start_utc": "2026-12-28T08:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
+      "start_utc": "2026-12-28T12:30:00Z"
+    },
+    {
+      "sig": "calcio|braga-maritimo|",
+      "start_utc": "2026-12-28T18:00:00Z"
+    },
+    {
+      "sig": "calcio|arouca-gilvicente|",
+      "start_utc": "2026-12-28T18:45:00Z"
+    },
+    {
+      "sig": "football americano|armyblackknights-virginiatechhokies|",
+      "start_utc": "2026-12-28T19:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|minnesotawild-vegasgoldenknights|",
+      "start_utc": "2026-12-28T19:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|mondialipdcsessioneserale|eve",
+      "start_utc": "2026-12-28T19:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|slovacchia-statiuniti|",
+      "start_utc": "2026-12-28T20:00:00Z"
+    },
+    {
+      "sig": "calcio|cdnacional-porto|",
+      "start_utc": "2026-12-28T20:45:00Z"
     }
   ]
 }
