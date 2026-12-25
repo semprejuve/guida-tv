@@ -1,7 +1,19 @@
 {
-  "aggiornato": "25/12/2026 21:36",
+  "aggiornato": "25/12/2026 21:42",
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "JJ Redick su LeBron James: Ha riportato i Lakers al centro della scena",
+      "riassunto": "JJ Redick ha commentato l’addio estivo di LeBron James ai Los Angeles Lakers, descrivendo la separazione come la conclusione di un ciclo: «Tutte le cose belle finiscono». Il tecnico ha escluso che la rottura sia...",
+      "url": "https://sportando.basketball/jj-redick-lebron-james-addio-lakers-nessun-rancore/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "21:37",
+      "ts": 1798231076
+    },
     {
       "titolo": "Mitch Johnson su Victor Wembanyama: Non si è mai tirato indietro",
       "riassunto": "Mitch Johnson ha elogiato Victor Wembanyama per aver cercato un gioco da quattro punti contro Karl-Anthony Towns nel finale contro i Knicks, nonostante i ripetuti problemi alla caviglia accusati su situazioni simili...",
@@ -97,18 +109,6 @@
       "data_str": "25/12/2026",
       "ora_str": "17:54",
       "ts": 1798217640
-    },
-    {
-      "titolo": "Doxa Lefkadas Elabet: ufficiale la firma di Noah Thomasson",
-      "riassunto": "La Doxa Lefkadas Elabet ha annunciato l’ingaggio di Noah Thomasson, che vestirà la maglia della squadra greca fino al termine dell’attuale stagione. Nato nel 2001 in Texas, negli Stati Uniti, Thomasson si è laureato...",
-      "url": "https://sportando.basketball/doxa-lefkadas-elabet-ufficiale-la-firma-di-noah-thomasson/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "17:30",
-      "ts": 1798216200
     },
     {
       "titolo": "Tezenis Verona - Umana Reyer Venezia sabato alle 20.30 (live su LBATV), Candi a -2 rimbalzi dai 500 in Serie A",
@@ -399,18 +399,6 @@
       "ts": 1797793861
     },
     {
-      "titolo": "Il Napoli Basketball è la terza squadra aritmeticamente qualificata alla Frecciarossa Final Eight 2027",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6QkNNbWRPVHZCVUNPeFVyN1d4MkY0d0tTWXZzZ1g4eGt0YlZULWVQLTlHZ1JSUmVOazRhaGxuRE5ueXB4dTdhdDExbU4wLWFfMGJFRXNfTi1ZSHNSX2Y2RXgyNGpVOUs2TV9KWGpB?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": true,
-      "data_str": "20/12/2026",
-      "ora_str": "20:05",
-      "ts": 1797793500
-    },
-    {
       "titolo": "Video - 3qvir - Lega Basket Serie A",
       "riassunto": "Video - 3qvir Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSEhkVVIwS1FWMVRlUEJSNFRYNHdPWHBwOFo4dUhtVkh6Z1NWSW5QQVJWUmtGdzhwVVV0Q0dGNGtPZjViblRGd3BYLW5OY0lZVGhER3I0Ri1sZ2dJejNV?oc=5",
@@ -421,6 +409,18 @@
       "data_str": "20/12/2026",
       "ora_str": "18:55",
       "ts": 1797789300
+    },
+    {
+      "titolo": "L'Umana Reyer Venezia vince contro l'Armani Olimpia Milano per 90-85 guidata da Watson e Parks",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwaklKbGV2UmNvRFZsRGRITUJmNUhHRjZGaktoQTNtcFNENVMzcWdONnAzMlpUcG5YRUJMaDFnVkNORWlYOFNhUnQ4SGpjUWhWTnBwVS10WG9scFVwMXJfOHlBSU1RMjNIQ0VYOV90OHg?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket",
+      "italia": true,
+      "data_str": "20/12/2026",
+      "ora_str": "18:10",
+      "ts": 1797786600
     }
   ]
 }
