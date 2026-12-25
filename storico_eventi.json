@@ -4920,76 +4920,6 @@
     "comp": "NFL"
   },
   {
-    "data": "2026-12-26",
-    "ora": "22:30",
-    "sport": "Football Americano",
-    "pair": [
-      "cincinnati",
-      "indianapolis"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "19:00",
-    "sport": "Football Americano",
-    "pair": [
-      "baltimore",
-      "cleveland"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "22:05",
-    "sport": "Football Americano",
-    "pair": [
-      "lasvegasraiders",
-      "tennesseetitans"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "22:25",
-    "sport": "Football Americano",
-    "pair": [
-      "kansas",
-      "sanfrancisco"
-    ],
-    "comp": "NFL"
-  },
-  {
-    "data": "2026-12-19",
-    "ora": "02:00",
-    "sport": "College Football",
-    "pair": [
-      "byu",
-      "indiana"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "02:40",
-    "sport": "College Football",
-    "pair": [
-      "arizonast",
-      "washington"
-    ],
-    "comp": "NCAA Football"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "everton",
-      "fleetwood"
-    ],
-    "comp": "Coppa di Lega Inglese"
-  },
-  {
     "data": "2026-12-27",
     "ora": "16:00",
     "sport": "Rugby",
@@ -5020,84 +4950,14 @@
     "comp": "Premiership Rugby"
   },
   {
-    "data": "2026-12-24",
+    "data": "2026-12-27",
     "ora": "01:00",
-    "sport": "NBA",
+    "sport": "Hockey su ghiaccio",
     "pair": [
-      "charlottehornets",
-      "magic"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "01:00",
-    "sport": "NBA",
-    "pair": [
-      "cavaliers",
-      "wizards"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "01:30",
-    "sport": "NBA",
-    "pair": [
-      "brooklyn",
-      "sanantoniospurs"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "02:00",
-    "sport": "NBA",
-    "pair": [
-      "memphis",
+      "montreal",
       "toronto"
     ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "02:00",
-    "sport": "NBA",
-    "pair": [
-      "milwaukee",
-      "minnesotatimberwolves"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "02:00",
-    "sport": "NBA",
-    "pair": [
-      "neworleans",
-      "oklahomacitythunder"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "03:00",
-    "sport": "NBA",
-    "pair": [
-      "pacers",
-      "suns"
-    ],
-    "comp": "NBA"
-  },
-  {
-    "data": "2026-12-24",
-    "ora": "04:00",
-    "sport": "NBA",
-    "pair": [
-      "dallas",
-      "sacramento"
-    ],
-    "comp": "NBA"
+    "comp": "NHL"
   },
   {
     "data": "2026-12-27",
@@ -5124,20 +4984,450 @@
     "ora": "23:00",
     "sport": "Hockey su ghiaccio",
     "pair": [
-      "newyorkrangers",
-      "stlouisblues"
+      "newyorkknicks",
+      "stlouis"
     ],
     "comp": "NHL"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "19:30",
+    "sport": "Calcio",
+    "pair": [
+      "borussiamonchengladbach",
+      "schalke04"
+    ],
+    "comp": "Bundesliga"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "manunited",
+      "newcastle"
+    ],
+    "comp": "Premier League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "16:00",
+    "sport": "Calcio",
+    "pair": [
+      "dundee",
+      "falkirk"
+    ],
+    "comp": "Scottish Premiership"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "01:00",
+    "sport": "NBA",
+    "pair": [
+      "atlantahawks",
+      "detroit"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "01:00",
+    "sport": "NBA",
+    "pair": [
+      "charlottehornets",
+      "magic"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "01:30",
+    "sport": "NBA",
+    "pair": [
+      "brooklyn",
+      "sanantoniospurs"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "01:30",
+    "sport": "NBA",
+    "pair": [
+      "newyorkknicks",
+      "utah"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "grizzlies",
+      "raptors"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "bucks",
+      "minnesotatimberwolves"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "neworleanspelicans",
+      "oklahomathunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-24",
+    "ora": "03:00",
+    "sport": "NBA",
+    "pair": [
+      "pacers",
+      "suns"
+    ],
+    "comp": "NBA"
   },
   {
     "data": "2026-12-16",
     "ora": "21:00",
     "sport": "Calcio",
     "pair": [
-      "austriavienna",
-      "manunited"
+      "manunited",
+      "vienna"
     ],
     "comp": "Champions League Femminile"
+  },
+  {
+    "data": "2026-12-25",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "chicago",
+      "greenbay"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "Football Americano",
+    "pair": [
+      "minnesotatimberwolves",
+      "washington"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "arizona",
+      "neworleans"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "19:00",
+    "sport": "Football Americano",
+    "pair": [
+      "baltimore",
+      "cleveland"
+    ],
+    "comp": "NFL"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "minnesotatimberwolves",
+      "oklahomathunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "fckobenhavn",
+      "universitateacraiova"
+    ],
+    "comp": "Conference League"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "23:00",
+    "sport": "NBA",
+    "pair": [
+      "jazz",
+      "pacers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "00:00",
+    "sport": "NBA",
+    "pair": [
+      "brooklyn",
+      "neworleans"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "02:00",
+    "sport": "NBA",
+    "pair": [
+      "dallas",
+      "phoenix"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "04:30",
+    "sport": "NBA",
+    "pair": [
+      "grizzlies",
+      "losangelesclippers"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "02:40",
+    "sport": "College Football",
+    "pair": [
+      "arizonast",
+      "washington"
+    ],
+    "comp": "NCAA Football"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "21:00",
+    "sport": "Calcio",
+    "pair": [
+      "everton",
+      "fleetwood"
+    ],
+    "comp": "Coppa di Lega Inglese"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "21:30",
+    "sport": "NBA",
+    "pair": [
+      "houstonrockets",
+      "oklahomathunder"
+    ],
+    "comp": "NBA"
+  },
+  {
+    "data": "2026-12-20",
+    "ora": "14:30",
+    "sport": "Calcio",
+    "pair": [
+      "feyenoordrotterdam",
+      "twente"
+    ],
+    "comp": "Eredivisie"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "baskoniavitoriagasteiz",
+      "crvenazvezdabelgrade"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-23",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "valenciabasket",
+      "zalgiriskaunas"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "asvelvilleurbanne",
+      "barcelona"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-22",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "besiktasistanbul",
+      "fenerbahce"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "baskoniavitoriagasteiz",
+      "paris"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-18",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "besiktasistanbul",
+      "crvenazvezdabelgrade"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:45",
+    "sport": "Basket",
+    "pair": [
+      "realmadrid",
+      "valenciabasket"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "20:00",
+    "sport": "Basket",
+    "pair": [
+      "asvelvilleurbanne",
+      "dubai"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-17",
+    "ora": "19:00",
+    "sport": "Basket",
+    "pair": [
+      "hapoeltelaviv",
+      "zalgiriskaunas"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "barcelona",
+      "baskoniavitoriagasteiz"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "20:15",
+    "sport": "Basket",
+    "pair": [
+      "crvenazvezdabelgrade",
+      "panathinaikos"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-16",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "besiktasistanbul",
+      "olimpiamilano"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "asvelvilleurbanne",
+      "virtusbologna"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "20:30",
+    "sport": "Basket",
+    "pair": [
+      "dubai",
+      "valenciabasket"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-15",
+    "ora": "18:00",
+    "sport": "Basket",
+    "pair": [
+      "maccabitelaviv",
+      "zalgiriskaunas"
+    ],
+    "comp": "Eurolega"
+  },
+  {
+    "data": "2026-12-26",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "pair": [
+      "1aprovadhmaschilebormio",
+      "ore1130"
+    ],
+    "comp": "Coppa del Mondo • Bormio"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "11:30",
+    "sport": "Sci Alpino",
+    "pair": [
+      "2aprovadhmaschilebormio",
+      "ore1130"
+    ],
+    "comp": "Coppa del Mondo • Bormio"
+  },
+  {
+    "data": "2026-12-27",
+    "ora": "15:45",
+    "sport": "Salto con gli Sci",
+    "pair": [
+      "lhmaschileengelberg",
+      "ore1545"
+    ],
+    "comp": "FIS Continental Cup • Engelberg"
   },
   {
     "data": "2026-12-26",
@@ -5150,22 +5440,12 @@
     "comp": "NBA"
   },
   {
-    "data": "2026-12-26",
-    "ora": "23:00",
-    "sport": "NBA",
-    "pair": [
-      "indiana",
-      "utah"
-    ],
-    "comp": "NBA"
-  },
-  {
     "data": "2026-12-27",
     "ora": "00:00",
     "sport": "NBA",
     "pair": [
-      "brooklyn",
-      "neworleans"
+      "nets",
+      "pelicans"
     ],
     "comp": "NBA"
   },
@@ -5185,153 +5465,13 @@
     "sport": "NBA",
     "pair": [
       "dallas",
-      "phoenix"
+      "suns"
     ],
     "comp": "NBA"
   },
   {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "pair": [
-      "gladbach",
-      "schalke"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "heartofmidlothian",
-      "pafos"
-    ],
-    "comp": "Conference League"
-  },
-  {
-    "data": "2026-12-17",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "fckobenhavn",
-      "universitateacraiova"
-    ],
-    "comp": "Conference League"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "21:00",
-    "sport": "Calcio",
-    "pair": [
-      "manunited",
-      "newcastle"
-    ],
-    "comp": "Premier League"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "14:30",
-    "sport": "Calcio",
-    "pair": [
-      "feyenoordrotterdam",
-      "twente"
-    ],
-    "comp": "Eredivisie"
-  },
-  {
-    "data": "2026-12-20",
-    "ora": "19:30",
-    "sport": "Calcio",
-    "pair": [
-      "borussiamonchengladbach",
-      "schalke04"
-    ],
-    "comp": "Bundesliga"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "londonlions",
-      "ubtclujnapoca"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-23",
-    "ora": "17:30",
-    "sport": "Basket",
-    "pair": [
-      "siauliai",
-      "turktelekomankara"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "18:00",
-    "sport": "Basket",
-    "pair": [
-      "balkanbotevgrad",
-      "lietkabelispanevezys"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-22",
-    "ora": "17:00",
-    "sport": "Basket",
-    "pair": [
-      "bahcesehircollegeistanbul",
-      "bosnabhtelecomsarajevo"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "19:00",
-    "sport": "Basket",
-    "pair": [
-      "lietkabelispanevezys",
-      "paokthessaloniki"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "18:00",
-    "sport": "Basket",
-    "pair": [
-      "siauliai",
-      "ubtclujnapoca"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-16",
-    "ora": "17:30",
-    "sport": "Basket",
-    "pair": [
-      "turktelekomankara",
-      "venice"
-    ],
-    "comp": "Eurocup"
-  },
-  {
-    "data": "2026-12-15",
-    "ora": "20:30",
-    "sport": "Basket",
-    "pair": [
-      "bahcesehircollegeistanbul",
-      "kidsmanresa"
-    ],
-    "comp": "Eurocup"
-  },
-  {
     "data": "2026-12-25",
-    "ora": "10:01",
+    "ora": "10:07",
     "sport": "Pallavolo",
     "pair": [
       "calendario",
@@ -5378,35 +5518,5 @@
       "walton"
     ],
     "comp": "BCB D3 Trophy T20 2026/27"
-  },
-  {
-    "data": "2026-12-26",
-    "ora": "11:30",
-    "sport": "Sci Alpino",
-    "pair": [
-      "1aprovadhmaschilebormio",
-      "ore1130"
-    ],
-    "comp": "Coppa del Mondo • Bormio"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "11:30",
-    "sport": "Sci Alpino",
-    "pair": [
-      "2aprovadhmaschilebormio",
-      "ore1130"
-    ],
-    "comp": "Coppa del Mondo • Bormio"
-  },
-  {
-    "data": "2026-12-27",
-    "ora": "15:45",
-    "sport": "Salto con gli Sci",
-    "pair": [
-      "lhmaschileengelberg",
-      "ore1545"
-    ],
-    "comp": "FIS Continental Cup • Engelberg"
   }
 ]
