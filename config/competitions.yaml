@@ -1,0 +1,365 @@
+# config/competitions.yaml
+# Single source of truth per sport, policy anti-replica e fonti ufficiali (Livello A).
+
+defaults:
+  display_timezone: "Europe/Rome"
+  fetch_days_ahead: 3           # oggi + 3 giorni (finestra rolling)
+  history_days: 30              # retention di data/history.json
+  strict_window_min_before: 45  # pre-partita ammesso rispetto a start_utc
+  strict_window_min_after: 20   # tolleranza ritardo inizio rispetto a start_utc
+  quorum_min_channels: 2        # minimo canali indipendenti per quorum_only
+  quorum_min_countries: 2       # minimo paesi distinti
+  quorum_window_min: 20         # tolleranza allineamento orario per quorum
+  history_replay_after_min: 120 # stessa firma vista > 2h dopo = replica
+  fuzzy_team_threshold: 84      # soglia rapidfuzz (token_sort_ratio)
+  eurosport_require_fixture_or_venue: true
+
+# Parole chiave universali che indicano SEMPRE replica, sintesi, magazine o non-diretta.
+global_block_keywords:
+  - "replica"
+  - "differita"
+  - "replay"
+  - "highlights"
+  - "sintesi"
+  - "magazine"
+  - "classic match"
+  - "classic matches"
+  - "greatest"
+  - "moments to savour"
+  - "memorable"
+  - "podsumowanie"
+  - "powtórka"
+  - "powtorka"
+  - "retrospectiva"
+  - "sumář"
+  - "sumar"
+  - "záznam"
+  - "zaznam"
+  - "snimka"
+  - "repriza"
+  - "reprise"
+  - "rediff"
+  - "rediffusion"
+  - "en différé"
+  - "diferido"
+  - "resumen"
+  - "wiederholung"
+  - "zusammenfassung"
+  - "look back"
+  - "best action"
+  - "year in review"
+  - "l'année"
+  - "l'annee"
+  - "tales from the year"
+  - "the match that changed"
+  - "rivalry between"
+  - "a venir"
+  - "terminé"
+  - "termine :"
+  - "specijal"
+  - "drugi deo"
+  - "preview"
+  - "podcast"
+  - "talk"
+  - "studio"
+  - "social - live"
+  - "documentary"
+  - "yo soy"
+  - "racing on the edge"
+  - "pl 100"
+  - "murray's moments"
+  - "c.s.i"
+  - "willy fog"
+
+# Segnali positivi di diretta nel titolo o tag nativo EPG.
+global_live_keywords:
+  - "diretta"
+  - "live"
+  - "direct"
+  - "en direct"
+  - "en directo"
+  - "directo"
+  - "direto"
+  - "in direto"
+  - "na żywo"
+  - "na zywo"
+  - "uživo"
+  - "uzivo"
+  - "canlı"
+  - "canli"
+  - "přímý přenos"
+  - "primy prenos"
+  - "élő"
+  - "ζωντανά"
+
+# Token che distinguono sessioni diverse dello stesso evento/torneo nello storico anti-replica.
+multi_session_tokens:
+  - "day 1"
+  - "day 2"
+  - "day 3"
+  - "day 4"
+  - "day 5"
+  - "giorno 1"
+  - "giorno 2"
+  - "giorno 3"
+  - "giorno 4"
+  - "1a manche"
+  - "1ª manche"
+  - "2a manche"
+  - "2ª manche"
+  - "run 1"
+  - "run 2"
+  - "sessione pomeridiana"
+  - "sessione serale"
+  - "afternoon session"
+  - "evening session"
+  - "qualifica"
+  - "qualifying"
+  - "sprint"
+  - "fp1"
+  - "fp2"
+  - "fp3"
+  - "donne"
+  - "uomini"
+  - "women"
+  - "men"
+  - "masculino"
+  - "feminino"
+
+# Policy:
+#   strict:         match (home, away) in Livello A + finestra oraria stretta
+#   calendar_venue: match (data_oggi, torneo/località, disciplina) in calendario ufficiale
+#   quorum_only:    quorum >= 2 canali/paesi indipendenti (o fonte editoriale) + non in storico
+
+sports:
+  Calcio:
+    policy: "strict"
+    default_duration_min: 120
+    window_min_before: 45
+    window_min_after: 15
+    espn_leagues:
+      - "soccer/all"
+      - "soccer/ita.1"
+      - "soccer/eng.1"
+      - "soccer/eng.2"
+      - "soccer/esp.1"
+      - "soccer/ger.1"
+      - "soccer/fra.1"
+      - "soccer/ned.1"
+      - "soccer/por.1"
+      - "soccer/usa.1"
+      - "soccer/bra.1"
+      - "soccer/uefa.champions"
+      - "soccer/uefa.europa"
+      - "soccer/uefa.europa.conf"
+    trusted_tv_sources: ["fotmob", "livesoccertv"]
+    extra_block_keywords:
+      - "mistrzostwa świata 2026"
+      - "mistrzostwa swiata 2026"
+      - "gol premier league"
+    epg_keywords: ["calcio", "football", "soccer", "fútbol", "futbol", "futebol", "piłka nożna", "fudbal", "nogomet", "fotbal"]
+
+  NBA:
+    policy: "strict"
+    default_duration_min: 155
+    window_min_before: 30
+    window_min_after: 20
+    espn_leagues: ["basketball/nba"]
+    trusted_tv_sources: ["livesportsontv"]
+    epg_keywords: ["nba"]
+
+  Basket:
+    policy: "quorum_only"
+    default_duration_min: 125
+    window_min_before: 30
+    window_min_after: 20
+    espn_leagues:
+      - "basketball/mens-college-basketball"
+      - "basketball/womens-college-basketball"
+      - "basketball/wnba"
+    trusted_tv_sources: ["livesportsontv", "oasport"]
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "acb", "bsl"]
+
+  Football Americano:
+    policy: "strict"
+    default_duration_min: 200
+    window_min_before: 35
+    window_min_after: 20
+    espn_leagues: ["football/nfl", "football/college-football"]
+    trusted_tv_sources: ["livesportsontv"]
+    allow_special_titles: ["redzone"]
+    epg_keywords: ["nfl", "ncaa football", "american football", "bowl"]
+
+  Hockey su ghiaccio:
+    policy: "strict"
+    default_duration_min: 155
+    window_min_before: 30
+    window_min_after: 20
+    espn_leagues: ["hockey/nhl"]
+    official_feeds: ["nhl_api"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl"]
+    trusted_tv_sources: ["livesportsontv", "oasport"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl"]
+
+  Baseball:
+    policy: "strict"
+    default_duration_min: 185
+    window_min_before: 25
+    window_min_after: 20
+    espn_leagues: ["baseball/mlb"]
+    official_feeds: ["mlb_statsapi"]
+    trusted_tv_sources: ["livesportsontv"]
+    epg_keywords: ["mlb", "baseball"]
+
+  Cricket:
+    policy: "calendar_venue"
+    default_duration_min: 300
+    official_feeds: ["espn_cricket_scorepanel"]
+    trusted_tv_sources: ["livesportsontv"]
+    epg_keywords: ["cricket", "test match", "test series", "big bash", "bbl", "ipl", "t20", "odi", "super smash"]
+
+  Rugby:
+    policy: "calendar_venue"
+    default_duration_min: 115
+    espn_leagues:
+      - "rugby-league/3"
+      - "rugby/267979"
+      - "rugby/271937"
+      - "rugby/270559"
+      - "rugby/180659"
+      - "rugby/244293"
+      - "rugby/242041"
+    trusted_tv_sources: ["livesportsontv", "oasport"]
+    epg_keywords: ["rugby", "six nations", "urc", "top 14", "premiership rugby", "nrl"]
+
+  Tennis:
+    policy: "calendar_venue"
+    default_duration_min: 180
+    espn_leagues: ["tennis/atp", "tennis/wta"]
+    official_feeds: ["atp_wta_calendar"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["tennis", "tenis", "atp", "wta", "grand slam", "australian open", "roland garros", "wimbledon", "us open", "davis cup", "cupa davis"]
+
+  Golf:
+    policy: "calendar_venue"
+    default_duration_min: 240
+    espn_leagues: ["golf/pga", "golf/lpga", "golf/eur"]
+    trusted_tv_sources: ["livesportsontv", "oasport"]
+    epg_keywords: ["golf", "pga", "lpga", "dp world", "masters", "ryder cup", "solheim cup", "presidents cup"]
+
+  UFC & MMA:
+    policy: "calendar_venue"
+    default_duration_min: 180
+    espn_leagues: ["mma/ufc"]
+    trusted_tv_sources: ["livesportsontv"]
+    epg_keywords: ["ufc", "mma", "bellator", "pfl", "oktagon", "ares", "ksw"]
+
+  Boxe:
+    policy: "quorum_only"
+    default_duration_min: 180
+    require_live_tag_on_xmltv: true
+    extra_block_keywords: ["ali", "frazier", "tyson", "bruno", "bonavena", "usyk - fury 2", "pacquiao - barrios"]
+    epg_keywords: ["boxe", "boxing", "boks", "boxeo", "bkfc"]
+
+  Motorsport:
+    policy: "calendar_venue"
+    default_duration_min: 120
+    official_feeds: ["jolpica_f1", "openf1", "motogp_pulselive", "motorsport_calendar"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["formula 1", "f1", "formula 2", "f2", "formula 3", "motogp", "moto2", "moto3", "wsbk", "superbike", "wec", "le mans", "wrc", "rally", "dakar", "indycar", "nascar", "formula e", "x-trial"]
+
+  Sci Alpino:
+    policy: "calendar_venue"
+    default_duration_min: 90
+    official_feeds: ["fis_alpine"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["sci alpino", "alpine ski", "ski alpin", "ski-alpin", "esquí alpino", "slalom", "discesa libera", "downhill", "super-g", "super g", "gigante"]
+
+  Biathlon & Fondo:
+    policy: "calendar_venue"
+    default_duration_min: 90
+    official_feeds: ["ibu_biathlon", "fis_cross_country", "fis_nordic_combined"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["biathlon", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski"]
+
+  Salto con gli Sci:
+    policy: "calendar_venue"
+    default_duration_min: 100
+    official_feeds: ["fis_ski_jumping"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["salto con gli sci", "ski jumping", "skoki narciarskie", "skispringen", "saut à ski", "4 trampolini", "four hills"]
+
+  Snowboard:
+    policy: "calendar_venue"
+    default_duration_min: 90
+    official_feeds: ["fis_snowboard"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["snowboard", "halfpipe", "slopestyle", "big air", "snowboard cross"]
+
+  Bob & Skeleton:
+    policy: "calendar_venue"
+    default_duration_min: 90
+    official_feeds: ["ibsf_bobsled_skeleton"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["bob", "bobsleigh", "bobsled", "skeleton", "slittino", "luge"]
+
+  Pattinaggio:
+    policy: "calendar_venue"
+    default_duration_min: 150
+    official_feeds: ["isu_skating"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["pattinaggio", "figure skating", "speed skating", "short track", "eiskunstlauf", "patinage"]
+
+  Ciclismo:
+    policy: "calendar_venue"
+    default_duration_min: 150
+    official_feeds: ["uci_calendar"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["ciclismo", "cycling", "cyclisme", "radsport", "ciclocross", "cyclocross", "veldrijden", "tour de france", "giro d'italia", "vuelta", "superprestige"]
+
+  Snooker & Darts:
+    policy: "calendar_venue"
+    default_duration_min: 210
+    official_feeds: ["wst_snooker", "pdc_darts"]
+    trusted_tv_sources: ["livesportsontv", "oasport"]
+    epg_keywords: ["snooker", "darts", "freccette", "pdc", "world snooker", "pool"]
+
+  Pallavolo:
+    policy: "quorum_only"
+    default_duration_min: 120
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga"]
+
+  Pallamano:
+    policy: "quorum_only"
+    default_duration_min: 90
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["pallamano", "handball", "rukomet", "piłka ręczna", "balonmano"]
+
+  Pallanuoto:
+    policy: "quorum_only"
+    default_duration_min: 80
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["pallanuoto", "water polo", "vaterpolo", "waterpolo"]
+
+  Atletica:
+    policy: "calendar_venue"
+    default_duration_min: 150
+    official_feeds: ["world_athletics"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["atletica", "athletics", "diamond league", "dijamantna liga", "leichtathletik"]
+
+  Nuoto:
+    policy: "calendar_venue"
+    default_duration_min: 120
+    official_feeds: ["world_aquatics"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["nuoto", "swimming", "natation", "schwimmen"]
+
+  Vela:
+    policy: "calendar_venue"
+    default_duration_min: 120
+    official_feeds: ["sailgp_calendar"]
+    trusted_tv_sources: ["oasport"]
+    extra_block_keywords: ["mascalzone latino"]
+    epg_keywords: ["vela", "sailing", "sailgp", "sail gp", "america's cup"]
