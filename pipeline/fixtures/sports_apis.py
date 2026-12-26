@@ -35,7 +35,7 @@ ESPN_DAILY_LEAGUES: list[tuple[str, str, str, str]] = [
     ("soccer/fra.coupe_de_france", "Calcio", "Coppa di Francia", ""),
     ("soccer/por.1", "Calcio", "Liga Portugal", ""),
     ("soccer/ned.1", "Calcio", "Eredivisie", ""),
-    ("soccer/bel.1", "Calcio", "Campionato Belga", ""),
+    ("soccer/bel.1", "Calcio", "Jupiler Pro League", ""),
     ("soccer/sco.1", "Calcio", "Scottish Premiership", ""),
     ("soccer/tur.1", "Calcio", "Campionato Turco", ""),
     ("soccer/tur.cup", "Calcio", "Coppa di Turchia", ""),
