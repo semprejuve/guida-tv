@@ -46,18 +46,17 @@ PDC_WORLD_CH_REST_DAYS = {
 
 # Calendario ufficiale NHL.com — Mondiali Hockey U20 2027 (Edmonton & Red Deer, orari ET)
 WORLD_JUNIORS_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
-    # (year, month, day, hour_et, min_et, home, away, venue, group_label)
-    (2026, 12, 26, 13, 0, "Rep. Ceca", "Norvegia", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 26, 13, 0, "Repubblica Ceca", "Norvegia", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 26, 15, 30, "Svezia", "Finlandia", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 26, 18, 0, "Canada", "Svizzera", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 26, 20, 30, "Stati Uniti", "Germania", "Marchant Crane Centrium, Red Deer", "Girone A"),
-    (2026, 12, 27, 13, 0, "Lettonia", "Rep. Ceca", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 27, 13, 0, "Lettonia", "Repubblica Ceca", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 27, 15, 30, "Slovacchia", "Svezia", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 27, 18, 0, "Svizzera", "Norvegia", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 27, 20, 30, "Germania", "Finlandia", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 28, 15, 30, "Slovacchia", "Stati Uniti", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 28, 18, 0, "Canada", "Lettonia", "Rogers Place, Edmonton", "Girone B"),
-    (2026, 12, 29, 13, 0, "Svizzera", "Rep. Ceca", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 29, 13, 0, "Svizzera", "Repubblica Ceca", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 29, 15, 30, "Finlandia", "Stati Uniti", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 29, 18, 0, "Norvegia", "Canada", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 29, 20, 30, "Svezia", "Germania", "Marchant Crane Centrium, Red Deer", "Girone A"),
@@ -65,7 +64,7 @@ WORLD_JUNIORS_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
     (2026, 12, 30, 17, 30, "Germania", "Slovacchia", "Marchant Crane Centrium, Red Deer", "Girone A"),
     (2026, 12, 31, 13, 0, "Lettonia", "Svizzera", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 31, 15, 30, "Finlandia", "Slovacchia", "Marchant Crane Centrium, Red Deer", "Girone A"),
-    (2026, 12, 31, 18, 0, "Rep. Ceca", "Canada", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 31, 18, 0, "Repubblica Ceca", "Canada", "Rogers Place, Edmonton", "Girone B"),
     (2026, 12, 31, 20, 30, "Stati Uniti", "Svezia", "Marchant Crane Centrium, Red Deer", "Girone A"),
 ]
 
@@ -115,9 +114,8 @@ def build_world_juniors_fixtures(cfg: AppConfig) -> list[Fixture]:
             continue
         d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
         note = (
-            f"Mondiali IIHF Under 20 2027 ({grp}): i migliori prospetti mondiali verso il Draft NHL. "
-            f"Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • "
-            f"Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: {venue}"
+            f"Mondiali IIHF Under 20 2027 ({grp}): sfida tra i migliori prospetti mondiali verso il Draft NHL. "
+            f"Impianto: {venue}"
         )
         out.append(
             Fixture(
