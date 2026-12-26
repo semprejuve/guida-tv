@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
 =======
   "aggiornato": "26/12/2026 18:51",
@@ -16,8 +17,24 @@
 =======
   "aggiornato": "26/12/2026 19:03",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "26/12/2026 19:07",
+>>>>>>> Stashed changes
   "totale": 45,
   "notizie": [
+    {
+      "titolo": "👀‼️ Non è detta ancora l’ultima su #SebastianoEsposito! 💥 ⚫🟢 Stando a ciò che fa sapere il giornalista ed esperto di #calciomercato, Nicolò Schira, non è certo che Seba Esposito resti al #Sassuolo. E il #Napoli risulterebbe ancora interessato alla situazione",
+      "titolo_orig": "",
+      "riassunto": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BU2JnY2EzTC14dXhkSHZUTDRDOFhUQmMtUnpRZkVhWDZRTGlGM2lybjNHUXM1aklHUUJReDQwUFloVHM1V1RjancxQmg0LXBnOEE?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
+      "categoria": "🇮🇹 Serie A",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "18:56",
+      "ts": 1798307761
+    },
     {
       "titolo": "Simeone e l'Atletico: 15 anni di \"Cholismo\" che hanno riscritto la storia del club",
       "titolo_orig": "",
@@ -59,6 +76,22 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+      "titolo": "Futuro incerto per Lobotka! 😲 il Napoli non avrebbe ancora deciso il futuro di #Lobotka. Il contratto del centrocampista azzurro scade a giugno 2027, ma la società non ha ancora sciolto i dubbi sul rinnovo. La decisione finale verrà presa in primavera… Cosa ne pensate? Font: Nicolò Schira #StanislavLobotka #ForzaNapoliSempre",
+      "titolo_orig": "",
+      "riassunto": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVmlBdDV6THhnUUpKdW54WllkODgyemY5bmZvQkE2ekVSMWo5ZXNIQWhWZzJ6c3JyRTJEc3B1azZMajB0SU45RXhLV19nekVfdDRRclc0ODBsb0NNNGprc0RlOVVGN3MxUEhYZXJzbExpM3JiNE9SYXBsWG1pM3JjV0VicFhRelg5OTZnXy1pS3NRYzFwbzk2bWlQalhHNlJyWjl6WDEtaTAwRTVib2E4Rlo0RUF1NExHaWVhWWRVaTc3X1FNYmlQMEk4RTJzSndyUWE2Rw?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "17:58",
+      "ts": 1798304332
+    },
+    {
+>>>>>>> Stashed changes
       "titolo": "Fabrizio Romano rilascia un aggiornamento “fiducioso” sulla presunta situazione dell’obiettivo di trasferimento del Chelsea a gennaio",
 =======
       "titolo": "Fabrizio Romano rilascia un aggiornamento “fiducioso” sulla presunta situazione di gennaio dell’obiettivo di trasferimento del Chelsea",
@@ -231,19 +264,6 @@
       "ts": 1798282800
     },
     {
-      "titolo": "FUTURO INCERTO! 😲 Secondo quanto riportato da Nicolò Schira, il Napoli non avrebbe ancora deciso il futuro di #Lobotka! Il contratto del centrocampista azzurro scade a giugno 2027, ma la società non ha ancora sciolto i dubbi sul rinnovo. La decisione finale verrà presa in primavera… Voi cosa fareste con Lobotka? #ForzaNapoliSempre",
-      "titolo_orig": "",
-      "riassunto": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTnBRTllDaE1WdGRYcFphV3RYLVZ6aDhPUUQ0Yy1pbFl0M091by11MUE5ZDZZZjA0eEdaRGVTUXkyU0d1UFdDVXJnbE9LeGxuX1JTTVdVa3RVN2tBQTZJYmxjQ3RiTlpsR0lxWFZaM245WEZRWWJXRVc2eEVTRnJiTnpzQnFFc2FnVUY5clhrYnN4aFdMRkx4SXZpNFByTlZOYk0tMTh2WUlSOVlGR2w1ZGQyeWhaZHE2ZXlwdGVITmVHUE45WW5xWFpXZW9qVF9IMy1NMHpreE0wM1FLR0ZucE81WUlMUXlUSlozYQ?oc=5",
-      "fonte": "Nicolò Schira",
-      "insider": "Nicolò Schira",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "11:49",
-      "ts": 1798282186
-    },
-    {
       "titolo": "Walter Mazzarri non è più l'allenatore dell'Iraklis",
       "titolo_orig": "",
       "riassunto": "Gianluca Di Marzio",
@@ -335,7 +355,7 @@
       "ts": 1798276808
     },
     {
-      "titolo": "Fabrizio Romano Notizie: rivelata la cronologia del trasferimento di Paz mentre il Man Utd fa chiamare Fernandez",
+      "titolo": "Fabrizio Romano Notizie: La cronologia del trasferimento di Paz è stata rivelata mentre il Man Utd ha chiamato Fernandez",
       "titolo_orig": "Fabrizio Romano News: Paz transfer timeline revealed as Man Utd make Fernandez call",
       "riassunto": "FootballTransfers.com",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTFNTVXVYaEhiSEVTU3VydzFOQlRnTDdkYy1rSm10bi1iTzRNWVRQNHNKeFVxWWFGc2p3bE5HRVlocVB2ZUtTSnNRTGpvZl9iN2w4VTduVEJDRVE5Y18zWUJOWFEtOHItSzFwQi1EeGNGZktFcHdDR3Q1V2cyVS04U3U5aGRKRW9Oc25pS1NfdDN1VHNXZnJWbkcwSkpTNF9zMTBkRVRnYXZaTUV1dG9lcDVzLTRTWXNQVDZCeVlaRDAyNUhtWmpINlNVR25VZEo1WFU3aHd0aERZQnRLcW1mYm1kRVdKUFJxMTJCc0I5LXg?oc=5",
@@ -593,19 +613,6 @@
       "data_str": "25/12/2026",
       "ora_str": "09:50",
       "ts": 1798188612
-    },
-    {
-      "titolo": "Varela-Napoli, doppio incontro prima di Natale. Fabrizio Romano: \"Il Monza apre alla cessione, è sfida alla Juve\"",
-      "titolo_orig": "",
-      "riassunto": "CalcioNapoli24",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOWJPYVFxRFZTYTNLTllWaFVpbDJhS0dLTlE5MU5Wa3JEb1k4N2k4UnU1cWoxM2VnV1VJaVBEei1rcWptYjcyS21IQ2U2d1hkN0RndFhTOTlnYkw3ZHRiMXZFTlZXUnRaZV9uOEVCZTBpeFQ5Mm1OaEoxdUJXdTdnZlVjRzVkZ0p3aVZfR25hTENfdHVXSlpfWE5Kc3lrelZveTBpR0F0TWRlTWRBSTBJWkw5TUE3TmR4TGFNWDRmYW1HQk1mQzJxOVVidVg3Zw?oc=5",
-      "fonte": "Fabrizio Romano",
-      "insider": "Fabrizio Romano",
-      "categoria": "🇮🇹 Serie A",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "08:40",
-      "ts": 1798184401
     }
   ]
 }

@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.524635Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
@@ -30,6 +31,12 @@
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 143,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-26T18:06:33.533258Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 153,
 >>>>>>> Stashed changes
   "events": [
     {
@@ -349,6 +356,7 @@
       "end_utc_est": "2026-12-26T15:15:00Z",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
       "date_rome": "2026-12-26",
@@ -381,6 +389,8 @@
       "id": "boxe:2026-12-26:sat26thdecember2026championshipchampionshi",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T15:30:00Z",
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "date_rome": "2026-12-26",
@@ -650,6 +660,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -743,6 +759,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "ungheria_m4_sport",
@@ -1037,6 +1059,7 @@
       "id": "calcio:2026-12-26:swansea-wolverhampton",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
       "start_utc": "2026-12-26T15:00:00Z",
@@ -1092,6 +1115,8 @@
     },
     {
       "id": "tennis:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin_",
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "start_utc": "2026-12-26T15:00:00Z",
@@ -2741,6 +2766,52 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:ligaendesaligaregularbaskoniabaskoniarobre",
+      "start_utc": "2026-12-27T11:00:00Z",
+      "end_utc_est": "2026-12-27T13:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "12:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Baskonia Baskonia Río Breogán Río Breogán )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularjoventutbadalonajoven",
+      "start_utc": "2026-12-27T11:00:00Z",
+      "end_utc_est": "2026-12-27T13:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "12:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Joventut Badalona Joventut Badalona Kids&Us Manresa Kids&Us Manresa )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:modena-palermo",
       "start_utc": "2026-12-27T11:30:00Z",
       "end_utc_est": "2026-12-27T13:30:00Z",
@@ -2772,6 +2843,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularlalagunatenerifelalag",
+      "start_utc": "2026-12-27T12:00:00Z",
+      "end_utc_est": "2026-12-27T14:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "13:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular La Laguna Tenerife La Laguna Tenerife Bilbao Basket Bilbao Basket )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3002,6 +3096,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "ungheria_m4_sport",
@@ -3346,6 +3446,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -3429,6 +3535,52 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:ligaendesaligaregularbsquetcoruabsquetcoru",
+      "start_utc": "2026-12-27T15:30:00Z",
+      "end_utc_est": "2026-12-27T17:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:30",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Básquet Coruña Básquet Coruña Unicaja Málaga Unicaja Málaga )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularsanpabloburgossanpabl",
+      "start_utc": "2026-12-27T15:30:00Z",
+      "end_utc_est": "2026-12-27T17:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:30",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular San Pablo Burgos San Pablo Burgos Casademont Zaragoza Casademont Zaragoza )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:estreladaamadora-santaclara",
       "start_utc": "2026-12-27T15:30:00Z",
       "end_utc_est": "2026-12-27T17:30:00Z",
@@ -3454,6 +3606,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularmorabancandorramoraba",
+      "start_utc": "2026-12-27T16:00:00Z",
+      "end_utc_est": "2026-12-27T18:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "17:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular MoraBanc Andorra MoraBanc Andorra iLERNA Lleida iLERNA Lleida )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3816,6 +3991,52 @@
           "tier": "pay",
           "pre_game_min": 30,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularbasquetgironabasquetg",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc_est": "2026-12-27T20:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "19:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Basquet Girona Basquet Girona Valencia Basket Valencia Basket )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularmonbusobradoiromonbus",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc_est": "2026-12-27T20:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "19:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Monbus Obradoiro Monbus Obradoiro UCAM Murcia CB UCAM Murcia CB )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -4450,6 +4671,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularbarabasketbarabasketr",
+      "start_utc": "2026-12-27T20:00:00Z",
+      "end_utc_est": "2026-12-27T22:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "21:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa Liga Regular Barça Basket Barça Basket Real Madrid Basket Real Madrid Basket )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -5095,6 +5339,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
+      "start_utc": "2026-12-28T00:35:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:35",
+      "sport": "Calcio",
+      "competition": "Major Arena Soccer League",
+      "title": "San Diego Sockers - Empire Strykers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_cbs_sports_golazo",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-28:juventus-krepsiniocempionulygaunicaja",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:05:00Z",
@@ -5530,6 +5797,29 @@
           "tier": "pay",
           "pre_game_min": 11,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-28:supercopadeespaacvguaguascvguaguascvmanaco",
+      "start_utc": "2026-12-28T18:00:00Z",
+      "end_utc_est": "2026-12-28T20:00:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Supercopa de España CV Guaguas CV Guaguas CV Manacor CV Manacor",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida di pallavolo di alto livello: potenza in battuta, muro e difese acrobatiche.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },

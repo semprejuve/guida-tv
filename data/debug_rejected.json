@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.524635Z",
 =======
   "generated_at_utc": "2026-12-26T17:51:31.981512Z",
@@ -15,6 +16,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-26T18:02:48.932623Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-26T18:06:33.533258Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -509,6 +513,26 @@
       "reason": "venue_or_session_mismatch"
     },
     {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Sat 26th December 2026 Scottish Premiership Scottish Premiership Boxing Day Football Kilmarnock v Rangers Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Sat 26th December 2026 NHL NHL Florida Panthers v Tampa Bay Lightning Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-27",
       "time": "00:30",
       "sport": "Cricket",
@@ -521,6 +545,7 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
       "date": "2026-12-27",
       "time": "06:00",
@@ -529,49 +554,401 @@
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
+=======
+      "date": "2026-12-26",
+      "time": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Sun 27th December 2026 NHL NHL Montreal Canadiens v Toronto Maple Leafs Broadcast on",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:40",
+      "sport": "NBA",
+      "title": "✨",
+      "channel": "beIN SPORTS 1 FR",
+      "country": "Francia",
+      "source": "tvsports_fr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "02:00",
+      "sport": "NBA",
+      "title": "NBA Liga Regular Minnesota Timberwolves Minnesota Timberwolves Oklahoma C. Thunder Oklahoma C. Thunder NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "04:30",
+      "sport": "NBA",
+      "title": "NBA Liga Regular Golden State Warriors Golden State Warriors Denver Nuggets Denver Nuggets NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:00",
+      "sport": "Basket",
+      "title": "Süper Ligi Liga Regular Denizli Basket Denizli Basket Fenerbahce Istanbul Fenerbahce Istanbul )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Basket",
+      "title": "Süper Ligi Liga Regular Galatasaray Istanbul Galatasaray Istanbul Türk Telekom Ankara Türk Telekom Ankara )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Aston Villa Aston Villa Leeds Utd Leeds Utd )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Fútbol Jupiler Pro League Club Brugge Club Brugge Charleroi Charleroi )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Basket",
+      "title": "Süper Ligi Liga Regular Besiktas JK Istanbul Besiktas JK Istanbul Manisa BBSK Manisa BBSK )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Tottenham Tottenham Bournemouth Bournemouth )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Everton Everton Sunderland Sunderland )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Fulham Fulham Brighton Brighton )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Ipswich Town Ipswich Town Brentford Brentford )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Hull City Hull City Liverpool Liverpool )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "19:00",
+      "sport": "NBA",
+      "title": "NBA Liga Regular Washington Wizards Washington Wizards Portland Trail Blazers Portland Trail Blazers NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Newcastle Newcastle Manchester City Manchester City )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+>>>>>>> Stashed changes
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Los Angeles Chargers @ Miami Dolphins",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Fútbol Jupiler Pro League Anderlecht Anderlecht Sint-Truiden VV Sint-Truiden VV )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "09:01",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Coventry City Coventry City Chelsea Chelsea )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Manchester Utd. Manchester Utd. Nottingham Forest Nottingham Forest )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Fútbol Sala Liga Prime Torneo Apertura Barça FS Barça FS Movistar Inter Movistar Inter )",
+      "channel": "Teledeporte",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Fútbol Sala Liga Prime Torneo Apertura Barça FS Barça FS Movistar Inter Movistar Inter )",
+      "channel": "Esport3",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Fútbol Jupiler Pro League Gent Gent Antwerp Antwerp )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
       "sport": "Football Americano",
-      "title": "New England Patriots @ New York Jets",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
+      "title": "Fútbol Americano NFL Liga Regular Atlanta Falcons Atlanta Falcons Tampa Bay Buccaneers Tampa Bay Buccaneers )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Live & Upcoming Cricket",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Crystal Palace Crystal Palace Arsenal Arsenal )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Auckland Hearts v Northern Brave (W)",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "NBA",
+      "title": "NBA Liga Regular Miami Heat Miami Heat Charlotte Hornets Charlotte Hornets NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-28",
+      "time": "02:20",
+      "sport": "Football Americano",
+      "title": "Fútbol Americano NFL Liga Regular Dallas Cowboys Dallas Cowboys Jacksonville Jaguars Jacksonville Jaguars",
+      "channel": "Cuatro",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Villarreal Academy Villarreal Academy Getafe Academy Getafe Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Juventus Academy Juventus Academy Inter Milan Academy Inter Milan Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos B. Dortmund Academy B. Dortmund Academy Tenerife Academy Tenerife Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Las Palmas Academy Las Palmas Academy PSG Academy PSG Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Sevilla FC Academy Sevilla FC Academy Real Betis Academy Real Betis Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Bayer Leverkusen Academy Bayer Leverkusen Academy Elche Academy Elche Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos Real Madrid Academy Real Madrid Academy At. Madrid Academy At. Madrid Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Fase de grupos FC Barcelona Academy FC Barcelona Academy Espanyol Academy Espanyol Academy",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Fútbol Dubai Globe Soccer Awards 2026 Edition Atlantis The Palm (Dubai) )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -5663,416 +6040,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "14:15",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "15:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "17:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "17:30",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: HS137 uomini: Qualificazioni",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "18:50",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "19:30",
-      "sport": "Vela",
-      "title": "Vela",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: English Open - Finale",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "22:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "22:30",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "23:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "00:00",
-      "sport": "Motorsport",
-      "title": "Mondiale Endurance: 24 ore di Le Mans",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Slalom Uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Tennis",
-      "title": "Roland Garros 2026",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: St Moritz, Donne: Super G",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Val Gardena: Discesa uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:00",
-      "sport": "Tennis",
-      "title": "Roland Garros 2026",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Gavere: Donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Gavere: Uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "05:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:00",
-      "sport": "Motorsport",
-      "title": "Mondiale Endurance: 24 Ore di Le Mans : Gara (1a parte)",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: 5km Freestyle uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:30",
-      "sport": "NBA",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Heat-Massenstart: donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Ciclismo",
-      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
     }
   ]
 }

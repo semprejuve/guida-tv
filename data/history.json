@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "updated_at_utc": "2026-12-26T17:47:58.524635Z",
 =======
   "updated_at_utc": "2026-12-26T17:51:31.981512Z",
@@ -16,8 +17,11 @@
 =======
   "updated_at_utc": "2026-12-26T18:02:48.932623Z",
 >>>>>>> Stashed changes
+=======
+  "updated_at_utc": "2026-12-26T18:06:33.533258Z",
+>>>>>>> Stashed changes
   "retention_days": 30,
-  "count": 143,
+  "count": 153,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -288,11 +292,23 @@
       "start_utc": "2026-12-27T08:15:00Z"
     },
     {
+      "sig": "basket|ligaendesaligaregularbaskoniabaskoniarobre|",
+      "start_utc": "2026-12-27T11:00:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularjoventutbadalonajoven|",
+      "start_utc": "2026-12-27T11:00:00Z"
+    },
+    {
       "sig": "calcio|modena-palermo|",
       "start_utc": "2026-12-27T11:30:00Z"
     },
     {
       "sig": "basket|bilbao-tenerife|",
+      "start_utc": "2026-12-27T12:00:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularlalagunatenerifelalag|",
       "start_utc": "2026-12-27T12:00:00Z"
     },
     {
@@ -344,8 +360,20 @@
       "start_utc": "2026-12-27T15:00:00Z"
     },
     {
+      "sig": "basket|ligaendesaligaregularbsquetcoruabsquetcoru|",
+      "start_utc": "2026-12-27T15:30:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularsanpabloburgossanpabl|",
+      "start_utc": "2026-12-27T15:30:00Z"
+    },
+    {
       "sig": "calcio|estreladaamadora-santaclara|",
       "start_utc": "2026-12-27T15:30:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularmorabancandorramoraba|",
+      "start_utc": "2026-12-27T16:00:00Z"
     },
     {
       "sig": "calcio|alnassr-alwasl|",
@@ -386,6 +414,14 @@
     {
       "sig": "rugby|connacht-ulster|",
       "start_utc": "2026-12-27T17:30:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularbasquetgironabasquetg|",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularmonbusobradoiromonbus|",
+      "start_utc": "2026-12-27T18:00:00Z"
     },
     {
       "sig": "football americano|americkicalcio-redzone|",
@@ -442,6 +478,10 @@
     {
       "sig": "basket|barcellona-realmadrid|",
       "start_utc": "2026-12-27T19:55:00Z"
+    },
+    {
+      "sig": "basket|ligaendesaligaregularbarabasketbarabasketr|",
+      "start_utc": "2026-12-27T20:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|chicagoblackhawks-philadelphiaflyers|",
@@ -565,6 +605,10 @@
     },
     {
       "sig": "calcio|braga-maritimo|",
+      "start_utc": "2026-12-28T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|supercopadeespaacvguaguascvguaguascvmanaco|",
       "start_utc": "2026-12-28T18:00:00Z"
     },
     {

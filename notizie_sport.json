@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
 =======
   "aggiornato": "26/12/2026 18:51",
@@ -16,8 +17,35 @@
 =======
   "aggiornato": "26/12/2026 19:03",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "26/12/2026 19:07",
+>>>>>>> Stashed changes
   "totale": 90,
   "notizie": [
+    {
+      "titolo": "BC Roma ospita Cantù, Magro: “Servirà una partita fisica e di sacrificio”",
+      "riassunto": "Santo Stefano di lavoro per BC Roma alla vigilia dell’ultima gara casalinga del 2026: il match contro l’ Acqua S.Bernardo Cantù, valevole per la tredicesima giornata di Serie A SisalClub e in programma alle 12:00 di domenica 27 dicembre. Al Palazzetto dello Sport di Viale Tiziano, la squadra di Alessandro Magro proverà a dare...",
+      "url": "https://sportando.basketball/bc-roma-ospita-cantu-magro-servira-una-partita-fisica-e-di-sacrificio/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "19:04",
+      "ts": 1798308240
+    },
+    {
+      "titolo": "Nadia Battocletti favorita alla BOclassic, quali saranno le avversarie a Bolzano? C’è una tripla insidia",
+      "riassunto": "Nadia Battocletti sarà la grande stella della BOclassic, la tradizionale Corsa di San Silvestro che andrà in scena giovedì 31 dicembre lungo le vie del centro di Bolzano. La fuoriclasse trentina andrà a caccia della quarta vittoria consecutiva in questa manifestazione, che a livello femminile celebrerà i suoi 50 anni: sarebbe un...",
+      "url": "https://www.oasport.it/2026/12/nadia-battocletti-favorita-alla-boclassic-quali-saranno-le-avversarie-a-bolzano-ce-una-tripla-insidia/",
+      "fonte": "OA Sport • Atletica",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Atletica",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "19:00",
+      "ts": 1798308044
+    },
     {
       "titolo": "Superlega: pochi palloni fanno felice Prata, Padova perde 3-0 e resta ultima",
       "riassunto": "Nel Boxing Day, prima giornata di ritorno di Superlega, la Tinet Prata di Pordenone scarta tre punti d’oro nello scontro diretto contro Pallavolo Padova (25-23, 25-23, 25-20). Primi due set tiratissimi, decisi entrambi per due palloni, poi nel terzo i padroni di casa completano l’opera comandando il set dall’inizio alla fine. Una...",
@@ -259,18 +287,6 @@
       "ts": 1798297041
     },
     {
-      "titolo": "Olimpia Milano, Ramondino: “La Maxima Roma squadra dal grande potenziale offensivo”",
-      "riassunto": "Il 2026 che ha portato tre trofei per quanto riguarda le partite di Milano si chiude con la sfida con la Maxima Roma, un avversario inedito. Nella storia del basket le avversarie provenienti da Roma sono state tantissime, la Ginnastica Roma all’inizio, poi le squadre espresse durante gli anni del fascismo, infine la tre più ricche di...",
-      "url": "https://sportando.basketball/olimpia-milano-ramondino-la-maxima-roma-squadra-dal-grande-potenziale-offensivo/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "15:45",
-      "ts": 1798296300
-    },
-    {
       "titolo": "Tennis sport da milionari? Quasi 100 giocatori con il portafoglio a sei zeri nel 2026: la classifica e quanti soldi guadagnano",
       "riassunto": "Quasi cento tennisti hanno guadagnato più di un milione di dollari statunitensi nel corso dell’ ultima stagione, prendendo in considerazione esclusivamente i montepremi elargiti per i risultati conseguiti in campo e dunque escludendo sponsor e altri fonti di ricavo. Ben 97 giocatori sono riusciti a garantirsi un assegno complessivo a...",
       "url": "https://www.oasport.it/2026/12/tennis-sport-da-milionari-quasi-100-giocatori-con-il-portafoglio-a-sei-zeri-nel-2026-la-classifica-e-quanti-soldi-guadagnano/",
@@ -478,7 +494,7 @@
       "titolo": "Oscar 2026, il flop dell’anno è l’Italia del calcio. Ma gli azzurri del volley…",
       "riassunto": "L’Italia archivia un 2026 caratterizzato da risultati brillanti dal punto di vista sportivo, come testimoniano le eccellenti Olimpiadi Invernali, l’apoteosi di Kimi Antonelli nel Mondiale F1, le tante medaglie conquistate nelle varie rassegne iridate, i trionfi in Coppa Davis e di Jannik Sinner a Wimbledon, i vari successi in Coppa...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-il-flop-dellanno-e-litalia-del-calcio-ma-gli-azzurri-del-volley/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -910,7 +926,7 @@
       "titolo": "Agostini cambia approccio: “Rossi e Marquez si arrangino…”. E risponde con signorilità a Cassano",
       "riassunto": "Continua a tenere banco a distanza di undici anni dai fatti del 2015 la diatriba tra Valentino Rossi e Marc Marquez, con Giacomo Agostini che è finito nell’occhio del ciclone proprio in queste ultime settimane dopo essersi proposto nel ruolo di paciere tra i due storici rivali. L’approccio del quindici volte campione mondiale non è...",
       "url": "https://www.oasport.it/2026/12/agostini-cambia-approccio-rossi-e-marquez-si-arrangino-e-risponde-con-signorilita-a-cassano/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": false,
@@ -934,7 +950,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e gesta memorabili, capaci di scaldare il cuore di tutti gli appassionati. La redazione di OA Sport conferisce i premi e gli...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Scherma",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -1085,18 +1101,6 @@
       "data_str": "25/12/2026",
       "ora_str": "12:00",
       "ts": 1798196403
-    },
-    {
-      "titolo": "Australian Open 2027, la beffa di Natale per Zhizhen Zhang: il cinese non giocherà a Melbourne per un motivo ‘incredibile’",
-      "riassunto": "Nel tennis contemporaneo, dove ogni dettaglio viene sezionato al microscopio e gli staff sembrano piccole multinazionali, c’è ancora spazio per l’ingenuità più banale. Zhizhen Zhang non giocherà l’Australian Open 2027. Non per un guaio fisico, non per una scelta tecnica e nemmeno per una squalifica, bensì perché il suo agente ha...",
-      "url": "https://www.oasport.it/2026/12/australian-open-2027-la-beffa-di-natale-per-zhizhen-zhang-il-cinese-non-giochera-a-melbourne-per-un-motivo-incredibile/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "11:39",
-      "ts": 1798195143
     }
   ]
 }
