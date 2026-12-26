@@ -1,43 +1,8 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-26T17:47:58.524635Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 126,
-=======
-  "generated_at_utc": "2026-12-26T17:51:31.981512Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 140,
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T17:54:56.767441Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 140,
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T17:58:58.747255Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 143,
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T18:02:48.932623Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 143,
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T18:06:33.533258Z",
+  "generated_at_utc": "2026-12-26T18:11:38.658863Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 153,
->>>>>>> Stashed changes
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -354,11 +319,6 @@
       "id": "cricket:2026-12-26:melbournestars-perthscorchers",
       "start_utc": "2026-12-26T10:15:00Z",
       "end_utc_est": "2026-12-26T15:15:00Z",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
       "date_rome": "2026-12-26",
       "time_rome": "11:15",
       "sport": "Cricket",
@@ -381,42 +341,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-<<<<<<< Updated upstream
-        }
-      ]
-    },
-    {
-      "id": "boxe:2026-12-26:sat26thdecember2026championshipchampionshi",
-      "start_utc": "2026-12-26T12:30:00Z",
-      "end_utc_est": "2026-12-26T15:30:00Z",
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-      "date_rome": "2026-12-26",
-      "time_rome": "11:15",
-      "sport": "Cricket",
-      "competition": "Big Bash League",
-      "title": "Perth Scorchers - Melbourne Stars",
-      "home": "Perth Scorchers",
-      "away": "Melbourne Stars",
-      "venue": "Perth Stadium",
-      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Perth Stadium",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-=======
->>>>>>> Stashed changes
         }
       ]
     },
@@ -1057,11 +981,6 @@
     },
     {
       "id": "calcio:2026-12-26:swansea-wolverhampton",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
@@ -1109,65 +1028,6 @@
           "tier": "free",
           "pre_game_min": 15,
           "source_kind": "epg_live"
-<<<<<<< Updated upstream
-        }
-      ]
-    },
-    {
-      "id": "tennis:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin_",
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T17:00:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Wolverhampton - Swansea City",
-      "home": "Wolverhampton",
-      "away": "Swansea City",
-      "venue": "Molineux Stadium",
-      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Wolverhampton (12-7-4) vs Swansea City (10-6-7) • Impianto: Molineux Stadium (Wolverhampton)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-26:cardiffrugby-dragons",
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T16:55:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "United Rugby Championship",
-      "title": "Dragons - Cardiff Rugby",
-      "home": "Dragons",
-      "away": "Cardiff Rugby",
-      "venue": "Rodney Parade",
-      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Dragons (LWLWL) vs Cardiff Rugby (WLLWL) • Impianto: Rodney Parade (Newport)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_s4c",
-          "tier": "free",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-=======
->>>>>>> Stashed changes
         }
       ]
     },

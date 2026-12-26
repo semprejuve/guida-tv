@@ -1,25 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-26T17:47:58.524635Z",
-=======
-  "generated_at_utc": "2026-12-26T17:51:31.981512Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T17:54:56.767441Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T17:58:58.747255Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T18:02:48.932623Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-26T18:06:33.533258Z",
->>>>>>> Stashed changes
+  "generated_at_utc": "2026-12-26T18:11:38.658863Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -543,18 +523,6 @@
       "reason": "venue_or_session_mismatch"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Denver Broncos @ Las Vegas Raiders",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-=======
       "date": "2026-12-26",
       "time": "01:00",
       "sport": "Hockey su ghiaccio",
@@ -712,7 +680,6 @@
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
->>>>>>> Stashed changes
       "reason": "strict_no_fixture"
     },
     {
@@ -946,12 +913,6 @@
       "reason": "strict_no_fixture"
     },
     {
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "date": "2026-12-26",
       "time": "01:30",
       "sport": "NBA",
