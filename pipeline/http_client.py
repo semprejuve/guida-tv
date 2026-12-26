@@ -117,7 +117,7 @@ class AsyncHttpClient:
         timeout: float = 12.0,
         headers: dict[str, str] | None = None,
         impersonate: bool = False,
-        retries: int = 1,
+        retries: int = 2,
     ) -> str | None:
         """Scarica testo HTML/JSON/XML. Se impersonate=True prova prima curl_cffi per siti anti-bot."""
         if impersonate and cffi_requests is not None:
@@ -216,7 +216,7 @@ class AsyncHttpClient:
                             "GET",
                             url,
                             headers=req_headers,
-                            timeout=httpx.Timeout(connect=8.0, read=timeout, write=5.0, pool=20.0),
+                            timeout=httpx.Timeout(connect=15.0, read=timeout, write=5.0, pool=20.0),
                         ) as resp:
                             if resp.status_code == 304 and blob_path.exists():
                                 blob_path.touch(exist_ok=True)
