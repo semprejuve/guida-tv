@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T16:31:23.616656Z",
+  "generated_at_utc": "2026-12-26T16:33:54.278630Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -84,86 +84,6 @@
     },
     {
       "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Aston Villa-Leeds",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Aston Villa-Leeds",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Championship inglese) – Sheffield United-Middlesbrough",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Tottenham-Bournemouth",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Championship inglese) – Blackburn-Birmingham",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Hull-Liverpool",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "CALCIO (Premiership scozzese) – Kilmarnock-Glasgow Rangers",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Newcastle-Manchester City",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
       "time": "01:30",
       "sport": "NBA",
       "title": "Nba Christmas Day",
@@ -217,6 +137,16 @@
       "time": "12:55",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:25",
+      "sport": "Calcio",
+      "title": "Aston Villa - Leeds United",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
@@ -394,6 +324,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "19:55",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
       "time": "23:00",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
@@ -440,7 +380,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -674,9 +614,39 @@
     },
     {
       "date": "2026-12-26",
+      "time": "13:25",
+      "sport": "Calcio",
+      "title": "Aston Villa - Leeds United",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
       "time": "15:30",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:55",
+      "sport": "Calcio",
+      "title": "Tottenham - Bournemouth",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:25",
+      "sport": "Calcio",
+      "title": "Hull City - Liverpool",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -694,13 +664,23 @@
     },
     {
       "date": "2026-12-26",
+      "time": "20:55",
+      "sport": "Calcio",
+      "title": "Newcastle - Manchester City",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
       "time": "23:55",
       "sport": "Calcio",
       "title": "Hull City - Liverpool",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -740,7 +720,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -770,7 +750,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -800,7 +780,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -810,13 +790,23 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
       "time": "13:30",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:55",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -834,9 +824,29 @@
     },
     {
       "date": "2026-12-27",
+      "time": "17:25",
+      "sport": "Calcio",
+      "title": "Manchester United - Nottingham Forest",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
       "time": "19:30",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:55",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -870,7 +880,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -890,7 +900,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -940,7 +950,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -980,7 +990,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -990,7 +1000,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -1030,7 +1040,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -2980,7 +2990,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -3170,7 +3180,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -4140,7 +4150,7 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-26",
@@ -4290,7 +4300,7 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -4430,7 +4440,7 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-26",
@@ -4570,7 +4580,7 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -5985,16 +5995,6 @@
     {
       "date": "2026-12-28",
       "time": "07:00",
-      "sport": "Calcio",
-      "title": "Che domenica",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "12:10",
       "sport": "Calcio",
       "title": "Che domenica",
       "channel": "Sportitalia",

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 17:32",
+  "aggiornato": "26/12/2026 17:36",
   "totale": 60,
   "notizie": [
     {
@@ -173,6 +173,20 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
+      "titolo_orig": "",
+      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
+      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
+      "fonte": "Sporteconomy",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "14:09",
+      "ts": 1798117740,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -929,22 +943,6 @@
       "ora_str": "09:00",
       "ts": 1797408000,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "INFORMAZIONI SULLO SPORT RMC. beIN Sports ha scritto ai membri del Senato per difendersi sull'assegnazione dei diritti televisivi della Ligue 1",
-      "titolo_orig": "INFO RMC SPORT. beIN Sports a écrit aux membres du Sénat pour se défendre sur l'attribution des droits TV de la Ligue 1",
-      "riassunto": "RMC Sport",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcnlsbzhVeTNWMDJSaEg4eGJGYWE2b1Q3aDV1SmV2MGVfWEd6UGVXOFhRRlFyckJ5TGpaUE5sQkNNVVZCY19oV0Jla21FbWx6MmpyRmFvNHJ4dk50dkpUZmpPeGpHcldjZkR6X0hST2Y5TmdmQlBRYlF1SDM1OWdEOWZvWS1mcFVITnNQXzZRN2RWUUhqWlBWM1NCYzRVaTBWQUJrZGFYTXdXeUo4X2k4VmJiVXdKTk50WXlUbmFyZ2VaaTIxVFpwNTRrbXl3ako1bUVqeVUtN2g0b01wQmloTjFRUnJQejVTV3F0WXBCVzlZNXF3a0htVm50X013YjJfZExmbkVjaGc?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "16/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797408000,
-      "canali": [
-        "beIN Sports"
-      ],
       "lingua": "Tradotta IT"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T16:31:23.616656Z",
+  "updated_at_utc": "2026-12-26T16:33:54.278630Z",
   "retention_days": 30,
-  "count": 268,
+  "count": 274,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -444,12 +444,20 @@
       "start_utc": "2026-12-26T18:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|norvegia-repceca|",
+      "start_utc": "2026-12-26T18:00:00Z"
+    },
+    {
       "sig": "nba|portlandtrailblazers-washingtonwizards|",
       "start_utc": "2026-12-26T18:00:00Z"
     },
     {
       "sig": "pallavolo|piacenza-trento|",
       "start_utc": "2026-12-26T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|piacenza-trento|",
+      "start_utc": "2026-12-26T18:14:00Z"
     },
     {
       "sig": "basket|prepartita|",
@@ -530,6 +538,10 @@
     {
       "sig": "football americano|centralmichiganchippewas-marshallthunderingherd|",
       "start_utc": "2026-12-26T22:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|canada-svizzera|",
+      "start_utc": "2026-12-26T23:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|floridapanthers-tampabaylightning|",
@@ -856,6 +868,10 @@
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|lettonia-repceca|",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
       "sig": "calcio|kvmechelen-zultewaregem|",
       "start_utc": "2026-12-27T18:15:00Z"
     },
@@ -905,6 +921,10 @@
     },
     {
       "sig": "calcio|farense-portimonense|",
+      "start_utc": "2026-12-27T20:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|slovacchia-svezia|",
       "start_utc": "2026-12-27T20:30:00Z"
     },
     {
@@ -1070,6 +1090,10 @@
     {
       "sig": "hockey su ghiaccio|slovacchia-statiuniti|",
       "start_utc": "2026-12-28T20:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|slovacchia-statiuniti|",
+      "start_utc": "2026-12-28T20:30:00Z"
     },
     {
       "sig": "calcio|cdnacional-porto|",
