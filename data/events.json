@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T18:11:38.658863Z",
+  "generated_at_utc": "2026-12-26T18:53:31.857945Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 153,
+  "count": 152,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -345,29 +345,6 @@
       ]
     },
     {
-      "id": "boxe:2026-12-26:sat26thdecember2026championshipchampionshi",
-      "start_utc": "2026-12-26T12:30:00Z",
-      "end_utc_est": "2026-12-26T15:30:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "13:30",
-      "sport": "Boxe",
-      "competition": "Boxe",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Bolton Wanderers v Burnley Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-26:astonvilla-leeds",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
@@ -527,7 +504,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_eurosport_1_it",
