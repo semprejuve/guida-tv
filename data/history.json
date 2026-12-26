@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T17:14:45.493427Z",
+  "updated_at_utc": "2026-12-26T17:18:23.311423Z",
   "retention_days": 30,
-  "count": 274,
+  "count": 276,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -448,6 +448,10 @@
       "start_utc": "2026-12-26T18:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|norvegia-repubblicaceca|",
+      "start_utc": "2026-12-26T18:00:00Z"
+    },
+    {
       "sig": "nba|portlandtrailblazers-washingtonwizards|",
       "start_utc": "2026-12-26T18:00:00Z"
     },
@@ -869,6 +873,10 @@
     },
     {
       "sig": "hockey su ghiaccio|lettonia-repceca|",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|lettonia-repubblicaceca|",
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 18:17",
+  "aggiornato": "26/12/2026 18:20",
   "totale": 65,
   "notizie": [
     {
@@ -332,6 +332,20 @@
       "lingua": "IT"
     },
     {
+      "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
+      "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDUwbGlRNVl3Zk50cjZSOHJkZ05tNFp5YVNwUzhnOHpDY2ZDV2R4UTZxcjhwdGR0MjZybVpHU2tJeHNSdURLV3czZUg0RVZXa093YmVKeGxmYzd3b05CcDFha19maFFHRmtMU0hGaUJVc09EeUhMRDRUcXBHNmpDTC1vb2xSYjVLQmdDQ21YZVRiUnRRZTljLVNPNHVXVUIwcjRkUHBxY0k5QzhOQW9SempGNA?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "09:50",
+      "ts": 1798102246,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Diritti TV: perché OM, Rennes, Paris FC e Lens contestano l'accordo tra la LFP e beIN Sports",
       "titolo_orig": "Droits TV: pourquoi l'OM, Rennes, le Paris FC et Lens contestent l'accord entre la LFP et beIN Sports",
       "riassunto": "RMC Sport",
@@ -437,6 +451,22 @@
       "ora_str": "15:00",
       "ts": 1798034400,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "FOX e NBC mettono due partite dell'ex ESPN al centro dei colloqui sui diritti dei media della NFL",
+      "titolo_orig": "FOX, NBC, get two of ex-ESPN games at center of NFL media rights talks",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEtMWjJzNmlTbmpGZVdMejBxVmFnZWhhUzVmc1RURHlyZ3VRYTI3eXNGbkhjTGQ2ZUFVVHo0T25RQnYwdzRtRVlMZHdYSEczVlM5QmFLOWhXNkxxcWlSc0JfTi1FeWpDbWhXLTdFOW1VZVFCa2l1eUJmU0UzWmxBdlpwamdyWHo2S2loRGQxOEtxQW0y?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "13:11",
+      "ts": 1798027897,
+      "canali": [
+        "ESPN"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -996,36 +1026,6 @@
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
-      "titolo_orig": "Selon le directeur général de LFP Media, «il n'y a pas eu de précipitation» dans l'attribution des droits TV de la Ligue 1 à beIN Sports",
-      "riassunto": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdzlLSUl3ZUZjdjhqaXFrcGRfNEl4T3k0SzNIcjlMXzFwckVoTnIwRlJpdE90YnJIRGhjbUl5V01CblpkYjBBaExsTTI0cW8yaFpkdnc1Z2ZlLTYzLTF2YVRfazJVYUppTnZ6cUhfZlE5SlJqZ01sRHVVcWdHaG1rZ0duOUtmNzNwN0tOLXBQX0RmajgzaTJjRHZlMXJiTm5aZEhHZmNNQ19tQWlmRGZDQmJCY1l4eld0QUFZNDR3X20tNUc5NW5RSEJZSDhtRVFrTXNqOXVYWmtKTHNYVzQtcmJqekZlRExBVGlOY3VZS1dWemk1NXhLcXZRU0xnOWVXb0p0V09mdnBKMnhUMUFj?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dalla Liga 1,3 miliardi ai club per i diritti tv 25/26: Real e Barça al top. Il confronto con la Serie A",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkVPd2QyZUltUW5kZjhSVWlRZGhFOWNTRG1UNGIzY2ZOV1piQnFRV2JGMlotcEcwakxQQmQ2SU1iZkozYUdwa01zMGV3TVpqcHBiNE9ZektYMzAxV3RTSGVqSTNLcldOcUZKc3pDZkRIVTctMjBnbjhkZUU2TjRwR1pkak9VM0dwd0lMLVZ4MlJ5dw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "16/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797408000,
-      "canali": [],
-      "lingua": "IT"
     }
   ]
 }
