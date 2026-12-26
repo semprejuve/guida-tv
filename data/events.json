@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T12:20:56.627994Z",
+  "generated_at_utc": "2026-12-26T12:23:39.927985Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 128,
+  "count": 131,
   "events": [
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
@@ -43,6 +43,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
           "pre_game_min": 0,
@@ -75,6 +81,35 @@
         {
           "channel_id": "usa_espn",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-26:losangelesrams-seattleseahawks",
+      "start_utc": "2026-12-26T01:15:00Z",
+      "end_utc_est": "2026-12-26T04:35:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "02:15",
+      "sport": "Football Americano",
+      "competition": "NFL • Week 16",
+      "title": "Seattle Seahawks - Los Angeles Rams",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "venue": "Lumen Field",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Seattle Seahawks (10-5) vs Los Angeles Rams (8-7) • Impianto: Lumen Field (Seattle) • Impianto: Lumen Field",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_nfl_game_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_fox",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -118,6 +153,12 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Denver Nuggets (17-12) • Impianto: Chase Center (San Francisco) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
@@ -279,6 +320,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -427,6 +480,18 @@
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -702,6 +767,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_s_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -729,6 +800,12 @@
         {
           "channel_id": "bosnia_arena_sport_1_ba",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_espn_brasil_youtube",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -782,6 +859,24 @@
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -888,6 +983,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -978,6 +1085,18 @@
         },
         {
           "channel_id": "serbia_arena_premium_5_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1102,6 +1221,18 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1335,6 +1466,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1400,6 +1543,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "polonia_polsat_sport_premium_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1431,6 +1580,18 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1734,6 +1895,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1834,6 +2007,35 @@
         },
         {
           "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-26:cincinnatibengals-indianapoliscolts",
+      "start_utc": "2026-12-26T21:30:00Z",
+      "end_utc_est": "2026-12-27T00:50:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "22:30",
+      "sport": "Football Americano",
+      "competition": "NFL • Week 16",
+      "title": "Indianapolis Colts - Cincinnati Bengals",
+      "home": "Indianapolis Colts",
+      "away": "Cincinnati Bengals",
+      "venue": "Lucas Oil Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Indianapolis Colts (4-10) vs Cincinnati Bengals (9-5) • Impianto: Lucas Oil Stadium (Indianapolis) • Impianto: Lucas Oil Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_nfl_game_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nfl_network",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -2187,6 +2389,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -2224,6 +2432,35 @@
         {
           "channel_id": "usa_abc",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-27:minnesotavikings-washingtoncommanders",
+      "start_utc": "2026-12-27T01:00:00Z",
+      "end_utc_est": "2026-12-27T04:20:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "02:00",
+      "sport": "Football Americano",
+      "competition": "NFL • Week 16",
+      "title": "Minnesota Vikings - Washington Commanders",
+      "home": "Minnesota Vikings",
+      "away": "Washington Commanders",
+      "venue": "U.S. Bank Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Minnesota Vikings (10-4) vs Washington Commanders (6-7-1) • Impianto: U.S. Bank Stadium (Minneapolis) • Impianto: U.S. Bank Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_nfl_game_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nfl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -2641,6 +2878,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2678,6 +2921,12 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2972,6 +3221,18 @@
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3354,6 +3615,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3731,6 +4004,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "brasile_cazetv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3798,6 +4077,18 @@
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4035,6 +4326,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -4261,6 +4558,12 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: New York Knicks (15-16) vs Brooklyn Nets (11-19) • Impianto: Madison Square Garden (New York) • Impianto: Madison Square Garden",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
@@ -4650,6 +4953,12 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Minnesota Timberwolves (21-11) • Impianto: Chase Center (San Francisco) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",

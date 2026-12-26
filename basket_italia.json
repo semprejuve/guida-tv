@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:22",
+  "aggiornato": "26/12/2026 13:25",
   "totale": 35,
   "notizie": [
     {
@@ -109,18 +109,6 @@
       "data_str": "26/12/2026",
       "ora_str": "10:16",
       "ts": 1798276560
-    },
-    {
-      "titolo": "dettagli gare - LBA",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3pBSjhKUW0zUGoxdThSV0JGTnRKZ3RlbktwTUxoXzN3NkVvelFBbk1yN0VJYmFyVTk3a0kyM3Fhc1dYalFlU2VQSnBQVlNKX2FyZGtfcHA5ODdnQmI2UEJyWW5aOTZhQ0JwcDBWSUxycnl6VlVmVGRuNkU1YmdvdFAtV2JaRko2S2c4Qy1JbkNXa1pz?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "04:18",
-      "ts": 1798255111
     },
     {
       "titolo": "Basket: 13a giornata di Serie A dai mille intrecci. Milano riceve la Maxima Roma, per la Virtus Bologna c’è Tortona",
@@ -373,6 +361,18 @@
       "data_str": "21/12/2026",
       "ora_str": "18:00",
       "ts": 1797872400
+    },
+    {
+      "titolo": "dettagli gare - LBA",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGd1Xy1pQ3hKb1hzaVRoTVNtWl9wVXdBVThxaTJLcjVobUt2eXd2MjB1R3F3VzNnTi11b2R4MXRMeVBRU3N1a2dyaFFscjJZY01kelRlTWZKeEJDa0RHSUtnQ3R1RUctSTJtOVcydGlKdkdieC1GS2E2Q1F6RF9xdHZjM05tTUdXeGc?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "11:19",
+      "ts": 1797848388
     },
     {
       "titolo": "La Nutribullet Treviso Basket piega la Tezenis Verona per 101-94 grazie a un super Cappelletti",
