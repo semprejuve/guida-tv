@@ -22,6 +22,27 @@ CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 _QUALITY_SFX_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 
+_FREE_SUBSTRINGS = (
+    "aci sport tv", "corriere dello sport", "sportface", "pallamanotv",
+    "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv",
+    "ge tv", "cazétv", "cazetv", "tvnz+", "bbc iplayer", "sportytv",
+    "čt sport plus", "ct sport plus", "ivysílání", "ivysilani", "tubi",
+    "raiplay", "rtp play", "rtve play", "ertflix", "france.tv",
+    "ard mediathek", "zdf mediathek", "joyn", "itvx", "vrt max",
+    "rtbf auvio", "npo start", "orf on", "nrk tv", "svt play", "drtv",
+    "yle areena", "rté player", "rte player", "tg4 player", "médiaklikk",
+    "hrti", "tvr+", "prima tv", "play rsi", "play srf", "play rts",
+    "rsi la", "srf ", "rts un", "rts deux", "suspilne", "tv slo",
+    "rtv 365", "etv", "ltv7", "lrt", "rtl zwee", "rúv", "tvcg",
+    "mrt ", "moldova 1", "rtk 1", "1tv georgia", "ictimai", "qazsport",
+    "match tv", "pervyj", "rossiya", "rik 1", "rik 2", "ziggo sport free",
+    "crtv sports", "la nouvelle chaine", "la nouvelle chaîne", "ortb benin",
+    "btv benin", "rts 1 senegal", "rts 2 senegal", "tv miramar", "ytv botswana",
+    "ortm mali", "k24 kenya", "rtg guinea", "gtv sports", "grts gambia",
+    "gabon 1", "télé congo", "tele congo", "rtnc congo", "rtb burkina",
+    "tpa angola", "irib varzesh", "solh tv",
+)
+
 
 def slugify(text: str) -> str:
     norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
@@ -96,7 +117,7 @@ class EpgFeedConfig:
     tz: str
     epg_url: str
     epg_fallback_url: str = ""
-    timeout_sec: int = 18
+    timeout_sec: int = 25
     channels: list[ChannelConfig] = field(default_factory=list)
     auto_match_rules: list[AutoMatchRule] = field(default_factory=list)
 
@@ -195,7 +216,7 @@ class AppConfig:
         )
 
     def _build_channels(self) -> None:
-        default_timeout = int(self.ch_defaults.get("http_timeout_sec", 18))
+        default_timeout = int(self.ch_defaults.get("http_timeout_sec", 25))
         countries = self.channels_raw.get("countries") or {}
 
         for country_key, c_cfg in countries.items():
@@ -286,9 +307,10 @@ class AppConfig:
             return True
         if low in ("nba league pass", "dazn nfl game pass"):
             return False
-        # Setanta: ammessa esclusivamente la versione Eurasia
-        if "setanta" in low and country != "Setanta Eurasia":
-            return True
+        # Setanta: ammessa esclusivamente la versione Eurasia (NO KZ, NO UA/LV/LT)
+        if "setanta" in low:
+            if country != "Setanta Eurasia" or re.search(r"\b(?:kz|kazakh\w*)\b", low):
+                return True
         if any(rx.search(low) for rx in self.blocked_patterns):
             return True
         for home, rx in self.cross_border_res.items():
@@ -312,12 +334,7 @@ class AppConfig:
 
     def infer_tier(self, name: str, country: str = "") -> str:
         low = _norm_key(name)
-        if any(k in low for k in (
-            "aci sport tv", "corriere dello sport", "sportface", "pallamanotv",
-            "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv",
-            "ge tv", "cazétv", "cazetv", "tvnz+", "bbc iplayer", "sportytv",
-            "čt sport plus", "ct sport plus", "ivysílání", "ivysilani", "tubi",
-        )):
+        if any(k in low for k in _FREE_SUBSTRINGS):
             return "free"
         if "dazn free" in (country or "").lower() or "(youtube)" in low:
             return "free"
