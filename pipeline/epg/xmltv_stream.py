@@ -30,16 +30,19 @@ except ImportError:
 _NON_SPORT_CATS_RE = re.compile(
     r"\b(?:film|movie|cinema|comedy|drama|thriller|horror|serial|series|sitcom|telenovela|"
     r"kids|children|cartoon|animation|bambini|ragazzi|jeunesse|kinder|music|muziek|"
-    r"docu\w*|reality|cooking|food|travel|shopping|news|weather|meteo|talk\s*show|show|vari[ée]t[ée])\b",
+    r"docu\w*|reality|cooking|food|travel|shopping|news|weather|meteo|talk\s*show|vari[ée]t[ée])\b",
     re.I,
 )
 _HARD_ARCHIVE_RE = re.compile(
-    r"\b(?:replic[ah]e?|differita|replay|re-?run|reruns?|re-?live|re-?air|zeitversetzt|"
-    r"highlights?|sintesi|recap|rediff\w*|reprise|wiederholung|powt[óo]rka|herhaling\w*|"
-    r"ism[ée]tl[ée]s|tekrar\w*|reluare|repetici[óo]n|diferido|repeti[çc][ãa]o|z[áa]znam\w*|repr[íi]za|"
-    r"επαν[άα]ληψη|μαγνητοσκ[όο]πηση|snimka|repriza|إعادة|ملخص)\b",
+    r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:replic[ah]e?|differita|replay|re-?run|reruns?|re-?live|re-?air|"
+    r"as-?live|delayed|encore|zeitversetzt|highlights?|sintesi|recap|rediff\w*|reprise|wiederholung|wdh\.?|wh\.|"
+    r"powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|tekrar\w*|reluare|rezumat|repetici[óo]n|diferido|repeti[çc][ãa]o|"
+    r"compacto|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|snimka|repriza|повтор|обзор|"
+    r"eurofighters|dunk\s+the\s+halls|pre-?partita|post-?partita|pre-?game|post-?game|pre-?match|post-?match|"
+    r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص)\b)",
     re.I,
 )
+_QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 
 
 def _norm_alias(text: str) -> str:
@@ -59,7 +62,6 @@ def _parse_xmltv_start(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
             return datetime.strptime(f"{digits} {m_off.group(1)}", "%Y%m%d%H%M%S %z").astimezone(timezone.utc)
         if s.endswith("Z"):
             return datetime.strptime(digits, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-        # Se il feed non specifica l'offset, usa il fuso IANA reale del canale (es. Asia/Qatar, Asia/Tbilisi, Asia/Almaty)
         return datetime.strptime(digits, "%Y%m%d%H%M%S").replace(tzinfo=fallback_tz).astimezone(timezone.utc)
     except ValueError:
         return None
@@ -87,9 +89,12 @@ def _parse_feed_bytes(
     for ch in feed.channels:
         for xid in ch.ids:
             ids_map[xid.strip().lower()] = ch
-        alias_map[_norm_alias(ch.name)] = ch
-        for al in ch.aliases:
-            alias_map[_norm_alias(al)] = ch
+        for raw_n in (ch.name, *ch.aliases):
+            na = _norm_alias(raw_n)
+            alias_map[na] = ch
+            nq = _QUALITY_TAIL_RE.sub("", na).strip()
+            if nq:
+                alias_map[nq] = ch
 
     stream_obj: io.BufferedIOBase | io.BytesIO = io.BytesIO(raw_bytes)
     if raw_bytes[:2] == b"\x1f\x8b":
@@ -125,16 +130,19 @@ def _parse_feed_bytes(
 
                 if ch_found is None:
                     for dn in dns:
-                        ch_found = alias_map.get(_norm_alias(dn))
+                        na = _norm_alias(dn)
+                        ch_found = alias_map.get(na) or alias_map.get(_QUALITY_TAIL_RE.sub("", na).strip())
                         if ch_found:
                             break
 
-                # Auto-discovery (es. beIN SPORTS MENA AR/EN/FR + Alkass in BEIN1.xml.gz, Setanta in UA1.xml.gz)
+                # Auto-discovery (solo per regole esplicite e mai canali bloccati)
                 if ch_found is None and feed.auto_match_rules:
                     joined = f"{cid} {' '.join(dns)}"
                     for rule in feed.auto_match_rules:
                         if rule.regex.search(joined):
                             disp = dns[0] if dns else cid
+                            if cfg.is_channel_blocked(disp, rule.country) or cfg.is_channel_blocked(cid, rule.country):
+                                break
                             ch_found = cfg.register_dynamic_channel(
                                 name=disp,
                                 country=rule.country,
@@ -183,7 +191,8 @@ def _parse_feed_bytes(
 
                 full_txt = f"{title} {sub} {cats} {desc}".strip() if ch.sport_only else f"{title} {sub} {cats}".strip()
                 if (
-                    _HARD_ARCHIVE_RE.search(full_txt)
+                    _HARD_ARCHIVE_RE.search(f"{title} {sub} {cats}")
+                    or _HARD_ARCHIVE_RE.search(full_txt)
                     or cfg.global_block_re.search(f"{title} {sub}")
                     or has_past_year(f"{title} {sub}", cfg.now_local)
                 ):
@@ -195,7 +204,6 @@ def _parse_feed_bytes(
                     _clear_elem(elem, root)
                     continue
 
-                # Segnale positivo di diretta: tag XMLTV <new/> / <premiere/>, categoria Live o parole chiave locali
                 has_live_tag = (
                     elem.find("new") is not None
                     or elem.find("premiere") is not None
@@ -246,7 +254,6 @@ async def _fetch_one_feed(
     urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
     last_err = ""
     for url in urls:
-        # Persistiamo su disco solo feed piccoli/medi (ETag) per evitare blob enormi in cache
         raw_bytes = await client.get_bytes_cached(
             url,
             timeout=float(feed.timeout_sec),
@@ -255,7 +262,7 @@ async def _fetch_one_feed(
             persist_blob=("BEIN1" in url or "LV1" in url or "LT1" in url or "MT1" in url or "AL1" in url or "BA1" in url),
         )
         if not raw_bytes:
-            last_err = "download vuoto o timeout"
+            last_err = f"download vuoto/timeout ({url.split('/')[-1]})"
             continue
         try:
             sightings, matched_cnt, _ = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
@@ -266,6 +273,7 @@ async def _fetch_one_feed(
                     raw_items=matched_cnt,
                     latency_ms=int((time.monotonic() - t0) * 1000),
                 )
+            last_err = f"0 programmi sportivi abbinati ({url.split('/')[-1]})"
         except Exception as e:
             last_err = f"{type(e).__name__}: {e}"
 
@@ -274,7 +282,7 @@ async def _fetch_one_feed(
         kind="epg",
         raw_items=0,
         latency_ms=int((time.monotonic() - t0) * 1000),
-        error=last_err if not feed.channels else "",
+        error=last_err if "download vuoto" in last_err else "",
     )
 
 
