@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T13:59:25.052206Z",
+  "updated_at_utc": "2026-12-26T14:03:04.082119Z",
   "retention_days": 30,
-  "count": 265,
+  "count": 267,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -470,6 +470,14 @@
     {
       "sig": "football americano|jamesmadisondukes-pittsburghpanthers|",
       "start_utc": "2026-12-26T19:00:00Z"
+    },
+    {
+      "sig": "pallavolo|bergamobustoarsizio-femminile|w",
+      "start_utc": "2026-12-26T19:00:00Z"
+    },
+    {
+      "sig": "basket|serieaveronavenezia|",
+      "start_utc": "2026-12-26T19:30:00Z"
     },
     {
       "sig": "calcio|beveren-raallalouviere|",
