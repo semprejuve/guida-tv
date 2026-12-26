@@ -43,6 +43,7 @@ _HARD_ARCHIVE_RE = re.compile(
     re.I,
 )
 _QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
+_REGION_TAIL_RE = re.compile(r"\s+(?:london|meridian|yorkshire|granada|central|scotland|wales|west|anglia|tyne\s*tees)\b.*$", re.I)
 
 
 def _norm_alias(text: str) -> str:
@@ -131,7 +132,9 @@ def _parse_feed_bytes(
                 if ch_found is None:
                     for dn in dns:
                         na = _norm_alias(dn)
-                        ch_found = alias_map.get(na) or alias_map.get(_QUALITY_TAIL_RE.sub("", na).strip())
+                        nq = _QUALITY_TAIL_RE.sub("", na).strip()
+                        nr = _REGION_TAIL_RE.sub("", nq).strip()
+                        ch_found = alias_map.get(na) or alias_map.get(nq) or alias_map.get(nr)
                         if ch_found:
                             break
 
