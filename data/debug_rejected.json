@@ -1,7 +1,47 @@
 {
-  "generated_at_utc": "2026-12-26T12:32:56.615952Z",
+  "generated_at_utc": "2026-12-26T12:36:10.035761Z",
   "sample_count": 600,
   "rejected": [
+    {
+      "date": "2026-12-28",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Giant Slalom (Women) - Race 1",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "sport": "Sci Alpino",
+      "title": "Downhill (Men)",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Giant Slalom (Women) - Race 2",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Golf",
+      "title": "Boston Common Golf - Motor City Golf Club",
+      "channel": "ESPN",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
     {
       "date": "2026-12-28",
       "time": "10:00",
@@ -5958,46 +5998,6 @@
       "sport": "Calcio",
       "title": "Calcio: Liga Europy UEFA - mecz: Jagiellonia Białystok - FC Ararat-Armenia",
       "channel": "Polsat Sport 3",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "19:30",
-      "sport": "Calcio",
-      "title": "Calcio: Liga Europy UEFA - mecz: Royale Union Saint-Gilloise - Lech Poznań",
-      "channel": "Polsat Sport 3",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:30",
-      "sport": "Calcio",
-      "title": "Cafe Calcio",
-      "channel": "Polsat Sport 3",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Calcio: Liga Mistrzów - skróty",
-      "channel": "TVP Sport",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:45",
-      "sport": "NBA",
-      "title": "Basket mężczyzn: NBA - mecz: New York Knicks - San Antonio Spurs",
-      "channel": "TVP Sport",
       "country": "Polonia",
       "source": "epg:Polonia",
       "reason": "strict_no_fixture"

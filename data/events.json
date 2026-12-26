@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T12:32:56.615952Z",
+  "generated_at_utc": "2026-12-26T12:36:10.035761Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 124,
+  "count": 125,
   "events": [
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
@@ -2892,6 +2892,29 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:albaberlin-veoliatowershamburg",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Basket",
+      "competition": "Alba Berlin",
+      "title": "Alba Berlin - Veolia Towers Hamburg",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_nba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
