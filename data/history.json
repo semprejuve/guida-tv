@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T12:11:14.285039Z",
+  "updated_at_utc": "2026-12-26T12:15:02.101835Z",
   "retention_days": 30,
-  "count": 259,
+  "count": 260,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -706,6 +706,10 @@
     {
       "sig": "basket|bckomarno-bcprievidza|",
       "start_utc": "2026-12-27T13:55:00Z"
+    },
+    {
+      "sig": "basket|albaberlin-veoliatowershamburg|",
+      "start_utc": "2026-12-27T14:00:00Z"
     },
     {
       "sig": "calcio|avsfutebolsad-portob|",

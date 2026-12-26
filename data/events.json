@@ -1,9 +1,61 @@
 {
-  "generated_at_utc": "2026-12-26T12:11:14.285039Z",
+  "generated_at_utc": "2026-12-26T12:15:02.101835Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 139,
+  "count": 164,
   "events": [
+    {
+      "id": "cricket:2026-12-26:new_zealand_tour_of_australia_2026_27",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:australia-nuovazelanda",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "Australia",
+      "away": "Nuova Zelanda",
+      "venue": "Melbourne Cricket Ground",
+      "note": "Impianto: Melbourne Cricket Ground • Impianto: Melbourne Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
       "start_utc": "2026-12-26T01:00:00Z",
@@ -39,7 +91,7 @@
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
       "venue": "Target Center",
-      "note": "Record: Minnesota Timberwolves (21-11) vs Oklahoma City Thunder (17-14) • Impianto: Target Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Minnesota Timberwolves (21-11) vs Oklahoma City Thunder (17-14) • Impianto: Target Center (Minneapolis) • Impianto: Target Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -49,10 +101,34 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
@@ -75,7 +151,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:rams-seahawks",
+      "id": "football_americano:2026-12-26:losangelesrams-seattleseahawks",
       "start_utc": "2026-12-26T01:15:00Z",
       "end_utc_est": "2026-12-26T04:35:00Z",
       "date_rome": "2026-12-26",
@@ -86,9 +162,27 @@
       "home": "Seattle Seahawks",
       "away": "Los Angeles Rams",
       "venue": "Lumen Field",
-      "note": "Record: Seattle Seahawks (10-5) vs Los Angeles Rams (8-7) • Impianto: Lumen Field",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Seattle Seahawks (10-5) vs Los Angeles Rams (8-7) • Impianto: Lumen Field (Seattle) • Impianto: Lumen Field",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -138,7 +232,7 @@
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
       "venue": "Chase Center",
-      "note": "Record: Golden State Warriors (15-16) vs Denver Nuggets (17-12) • Impianto: Chase Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Denver Nuggets (17-12) • Impianto: Chase Center (San Francisco) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -148,10 +242,34 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
@@ -170,6 +288,104 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-26:tennis-thesixsemifinalerybakinasabalenka_",
+      "start_utc": "2026-12-26T05:00:00Z",
+      "end_utc_est": "2026-12-26T08:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "06:00",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "TENNIS – The Six, semifinale Rybakina-Sabalenka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:national_t20_cup_silver_league_2026_27",
+      "start_utc": "2026-12-26T06:30:00Z",
+      "end_utc_est": "2026-12-26T11:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "07:30",
+      "sport": "Cricket",
+      "competition": "National T20 Cup Silver League 2026/27",
+      "title": "Peshawar Panthers - Peshawar Markhors",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:brisbaneheat-sydneysixers",
+      "start_utc": "2026-12-26T07:05:00Z",
+      "end_utc_est": "2026-12-26T12:05:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "08:05",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Sixers - Brisbane Heat",
+      "home": "Sydney Sixers",
+      "away": "Brisbane Heat",
+      "venue": "Sydney Cricket Ground",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Sydney Cricket Ground • Impianto: Sydney Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-26:tennis-thesixsemifinaleandreevaswiatek_",
+      "start_utc": "2026-12-26T09:30:00Z",
+      "end_utc_est": "2026-12-26T12:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "10:30",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "TENNIS – The Six, semifinale Andreeva-Swiatek",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -209,6 +425,58 @@
       ]
     },
     {
+      "id": "cricket:2026-12-26:melbournestars-perthscorchers",
+      "start_utc": "2026-12-26T10:15:00Z",
+      "end_utc_est": "2026-12-26T15:15:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "11:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Perth Scorchers - Melbourne Stars",
+      "home": "Perth Scorchers",
+      "away": "Melbourne Stars",
+      "venue": "Perth Stadium",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Perth Stadium • Impianto: Perth Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:bcb_d3_trophy_t20_2026_27",
+      "start_utc": "2026-12-26T12:00:00Z",
+      "end_utc_est": "2026-12-26T17:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "13:00",
+      "sport": "Cricket",
+      "competition": "BCB D3 Trophy T20 2026/27",
+      "title": "Blue Star - Fortune",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-26:astonvilla-leeds",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
@@ -220,7 +488,7 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "venue": "Villa Park",
-      "note": "Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park (Birmingham) • Impianto: Villa Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -321,7 +589,7 @@
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "venue": "Toughsheet Community Stadium",
-      "note": "Record: Bolton Wanderers (9-3-10) vs Burnley (2-11-9) • Impianto: Toughsheet Community Stadium",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Bolton Wanderers (9-3-10) vs Burnley (2-11-9) • Impianto: Toughsheet Community Stadium (Bolton) • Impianto: Toughsheet Community Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -350,7 +618,7 @@
       "home": "Club Brugge",
       "away": "Charleroi",
       "venue": "Jan Breydel Stadium",
-      "note": "Record: Club Brugge (11-2-2) vs Charleroi (9-2-4) • Impianto: Jan Breydel Stadium",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: Club Brugge (11-2-2) vs Charleroi (9-2-4) • Impianto: Jan Breydel Stadium (Brugge) • Impianto: Jan Breydel Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -368,7 +636,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:boro-sheffieldutd",
+      "id": "calcio:2026-12-26:middlesbrough-sheffieldutd",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
       "date_rome": "2026-12-26",
@@ -379,7 +647,7 @@
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "venue": "Bramall Lane",
-      "note": "Record: Sheffield United (8-8-6) vs Middlesbrough (13-6-3) • Impianto: Bramall Lane",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Sheffield United (8-8-6) vs Middlesbrough (13-6-3) • Impianto: Bramall Lane (Sheffield) • Impianto: Bramall Lane",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -496,6 +764,36 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "norvegia_eurosport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
@@ -602,6 +900,30 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "norvegia_eurosport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
@@ -663,7 +985,7 @@
       "home": "Blackburn Rovers",
       "away": "Birmingham City",
       "venue": "Ewood Park",
-      "note": "Record: Blackburn Rovers (8-5-9) vs Birmingham City (10-6-6) • Impianto: Ewood Park",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Blackburn Rovers (8-5-9) vs Birmingham City (10-6-6) • Impianto: Ewood Park (Blackburn) • Impianto: Ewood Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -722,7 +1044,7 @@
       "home": "Everton",
       "away": "Sunderland",
       "venue": "Hill Dickinson Stadium",
-      "note": "Record: Everton (4-6-6) vs Sunderland (3-5-8) • Impianto: Hill Dickinson Stadium",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Everton (4-6-6) vs Sunderland (3-5-8) • Impianto: Hill Dickinson Stadium (Liverpool) • Impianto: Hill Dickinson Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -817,7 +1139,7 @@
       "home": "Fulham",
       "away": "Brighton",
       "venue": "Craven Cottage",
-      "note": "Record: Fulham (2-7-7) vs Brighton (9-3-4) • Impianto: Craven Cottage",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Fulham (2-7-7) vs Brighton (9-3-4) • Impianto: Craven Cottage (London) • Impianto: Craven Cottage",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -918,7 +1240,7 @@
       "home": "Ipswich Town",
       "away": "Brentford",
       "venue": "Portman Road",
-      "note": "Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Ipswich Town (3-3-10) vs Brentford (6-7-3) • Impianto: Portman Road (Ipswich) • Impianto: Portman Road",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1013,7 +1335,7 @@
       "home": "KV Kortrijk",
       "away": "Cercle Brugge KSV",
       "venue": "Guldensporenstadion",
-      "note": "Record: KV Kortrijk (1-3-11) vs Cercle Brugge KSV (4-4-7) • Impianto: Guldensporenstadion",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: KV Kortrijk (1-3-11) vs Cercle Brugge KSV (4-4-7) • Impianto: Guldensporenstadion (Kortrijk) • Impianto: Guldensporenstadion",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1031,7 +1353,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:bournemouth-sanantoniospurs",
+      "id": "calcio:2026-12-26:bournemouth-tottenham",
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
@@ -1042,7 +1364,7 @@
       "home": "Tottenham",
       "away": "Bournemouth",
       "venue": "Tottenham Hotspur Stadium",
-      "note": "Record: Tottenham (5-5-6) vs Bournemouth (6-5-5) • Impianto: Tottenham Hotspur Stadium",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Tottenham (5-5-6) vs Bournemouth (6-5-5) • Impianto: Tottenham Hotspur Stadium (London) • Impianto: Tottenham Hotspur Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1137,7 +1459,7 @@
       "home": "West Ham United",
       "away": "Norwich City",
       "venue": "London Stadium",
-      "note": "Record: West Ham United (9-7-6) vs Norwich City (9-5-8) • Impianto: London Stadium",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: West Ham United (9-7-6) vs Norwich City (9-5-8) • Impianto: London Stadium • Impianto: London Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1160,7 +1482,7 @@
       "home": "Wolverhampton",
       "away": "Swansea City",
       "venue": "Molineux Stadium",
-      "note": "Record: Wolverhampton (12-6-4) vs Swansea City (10-5-7) • Impianto: Molineux Stadium",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Wolverhampton (12-6-4) vs Swansea City (10-5-7) • Impianto: Molineux Stadium (Wolverhampton) • Impianto: Molineux Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1168,6 +1490,81 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-26:femminile-macerataconsolini",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T17:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "FEMMINILE (Serie A1) - Macerata-Consolini",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:cardiffrugby-dragons",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T16:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Dragons - Cardiff Rugby",
+      "home": "Dragons",
+      "away": "Cardiff Rugby",
+      "venue": "Rodney Parade",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Dragons (LWLWL) vs Cardiff Rugby (WLLWL) • Impianto: Rodney Parade (Newport) • Impianto: Rodney Parade",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_s4c",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-26:conegliano-talmassons",
+      "start_utc": "2026-12-26T15:50:00Z",
+      "end_utc_est": "2026-12-26T17:50:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:50",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Conegliano - Talmassons",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1195,7 +1592,59 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:northwestern-virginia",
+      "id": "cricket:2026-12-26:india_women_tour_of_south_africa_2026_27_w",
+      "start_utc": "2026-12-26T16:00:00Z",
+      "end_utc_est": "2026-12-26T21:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "17:00",
+      "sport": "Cricket",
+      "competition": "India Women tour of South Africa 2026/27",
+      "title": "South Africa Women - India Women",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-26:avellino-juvestabia",
+      "start_utc": "2026-12-26T16:15:00Z",
+      "end_utc_est": "2026-12-26T18:15:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "17:15",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "US Avellino - Juve Stabia",
+      "home": "US Avellino",
+      "away": "Juve Stabia",
+      "venue": "Partenio",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: US Avellino (7-6-5) vs Juve Stabia (6-5-7) • Impianto: Partenio (Avellino) • Impianto: Partenio",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-26:northwesternwildcats-virginiacavaliers",
       "start_utc": "2026-12-26T17:00:00Z",
       "end_utc_est": "2026-12-26T20:20:00Z",
       "date_rome": "2026-12-26",
@@ -1206,7 +1655,7 @@
       "home": "Northwestern Wildcats",
       "away": "Virginia Cavaliers",
       "venue": "Yankee Stadium",
-      "note": "Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium",
+      "note": "NCAA College Football (Bad Boy Mowers Pinstripe Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: Northwestern Wildcats (7-5) vs Virginia Cavaliers (7-5) • Impianto: Yankee Stadium (Bronx) • Impianto: Yankee Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1235,7 +1684,7 @@
       "home": "OH Leuven",
       "away": "KVC Westerlo",
       "venue": "King Power at Den Dreef Stadion",
-      "note": "Record: OH Leuven (4-4-7) vs KVC Westerlo (5-2-8) • Impianto: King Power at Den Dreef Stadion",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: OH Leuven (4-4-7) vs KVC Westerlo (5-2-8) • Impianto: King Power at Den Dreef Stadion (Leuven) • Impianto: King Power at Den Dreef Stadion",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1264,7 +1713,7 @@
       "home": "Hull City",
       "away": "Liverpool",
       "venue": "The MKM Stadium",
-      "note": "Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Hull City (6-6-4) vs Liverpool (8-5-3) • Impianto: The MKM Stadium (Hull) • Impianto: The MKM Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1360,6 +1809,81 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-26:volleysuperlegacivitanovaverona",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc_est": "2026-12-26T19:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "(Superlega) - Civitanova-Verona",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:ospreys-scarlets",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc_est": "2026-12-26T19:25:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Ospreys - Scarlets",
+      "home": "Ospreys",
+      "away": "Scarlets",
+      "venue": "St Helen's Rugby and Cricket Ground",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ospreys (LWLLW) vs Scarlets (LLLLL) • Impianto: St Helen's Rugby and Cricket Ground (Swansea) • Impianto: St Helen's Rugby and Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_s4c",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:gloucesterrugby-salesharks",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc_est": "2026-12-26T19:25:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "title": "Sale Sharks - Gloucester Rugby",
+      "home": "Sale Sharks",
+      "away": "Gloucester Rugby",
+      "venue": "CorpAcq Stadium",
+      "note": "Il massimo campionato inglese di rugby a 15. • Record: Sale Sharks (WWTWW) vs Gloucester Rugby (LLWLW) • Impianto: CorpAcq Stadium (Salford) • Impianto: CorpAcq Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-26:kilmarnock-rangers",
       "start_utc": "2026-12-26T17:45:00Z",
       "end_utc_est": "2026-12-26T19:45:00Z",
@@ -1371,7 +1895,7 @@
       "home": "Kilmarnock",
       "away": "Rangers",
       "venue": "The BBSP Stadium",
-      "note": "Record: Kilmarnock (5-3-11) vs Rangers (14-3-1) • Impianto: The BBSP Stadium",
+      "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Kilmarnock (5-3-11) vs Rangers (14-3-1) • Impianto: The BBSP Stadium (Kilmarnock) • Impianto: The BBSP Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1397,6 +1921,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -1483,7 +2013,7 @@
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
       "venue": "Capital One Arena",
-      "note": "Record: Washington Wizards (11-20) vs Portland Trail Blazers (17-13) • Impianto: Capital One Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Washington Wizards (11-20) vs Portland Trail Blazers (17-13) • Impianto: Capital One Arena (Washington) • Impianto: Capital One Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1497,6 +2027,87 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-26:piacenza-trento",
+      "start_utc": "2026-12-26T18:00:00Z",
+      "end_utc_est": "2026-12-26T20:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Piacenza - Trento",
+      "home": "Piacenza",
+      "away": "Trento",
+      "venue": "",
+      "note": "",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-26:virtusbolognaderthonabasket",
+      "start_utc": "2026-12-26T18:50:00Z",
+      "end_utc_est": "2026-12-26T20:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "19:50",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Virtus Bologna - Derthona Basket",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-26:basketserieavirtusbolognatortona",
+      "start_utc": "2026-12-26T19:00:00Z",
+      "end_utc_est": "2026-12-26T21:05:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "(Serie A) - Virtus Bologna-Tortona",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1535,7 +2146,7 @@
       "home": "Pittsburgh Panthers",
       "away": "James Madison Dukes",
       "venue": "Fenway Park",
-      "note": "Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park",
+      "note": "NCAA College Football (Wasabi Fenway Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: Pittsburgh Panthers (6-6) vs James Madison Dukes (9-3) • Impianto: Fenway Park (Boston) • Impianto: Fenway Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1576,7 +2187,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:standardliege-unionsg",
+      "id": "calcio:2026-12-26:standardliege-unionstgilloise",
       "start_utc": "2026-12-26T19:45:00Z",
       "end_utc_est": "2026-12-26T21:45:00Z",
       "date_rome": "2026-12-26",
@@ -1587,7 +2198,7 @@
       "home": "Standard Liege",
       "away": "Union St.-Gilloise",
       "venue": "Stade Maurice Dufrasne",
-      "note": "Record: Standard Liege (6-3-6) vs Union St.-Gilloise (12-3-0) • Impianto: Stade Maurice Dufrasne",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: Standard Liege (6-3-6) vs Union St.-Gilloise (12-3-0) • Impianto: Stade Maurice Dufrasne (Liege) • Impianto: Stade Maurice Dufrasne",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1610,7 +2221,7 @@
       "home": "Newcastle",
       "away": "Manchester City",
       "venue": "St. James' Park",
-      "note": "Record: Newcastle (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Newcastle (7-4-5) vs Manchester City (9-4-3) • Impianto: St. James' Park (Newcastle-upon-Tyne) • Impianto: St. James' Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1752,7 +2363,7 @@
       "home": "North Carolina Tar Heels",
       "away": "Illinois Fighting Illini",
       "venue": "Bank of America Stadium",
-      "note": "Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium",
+      "note": "NCAA College Football (Duke's Mayo Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: North Carolina Tar Heels (6-6) vs Illinois Fighting Illini (6-6) • Impianto: Bank of America Stadium (Charlotte) • Impianto: Bank of America Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1822,7 +2433,7 @@
       "home": "Atlanta Hawks",
       "away": "Charlotte Hornets",
       "venue": "State Farm Arena",
-      "note": "Record: Atlanta Hawks (18-11) vs Charlotte Hornets (11-18) • Impianto: State Farm Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Atlanta Hawks (18-11) vs Charlotte Hornets (11-18) • Impianto: State Farm Arena (Atlanta) • Impianto: State Farm Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1830,6 +2441,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_nba_league_pass",
@@ -1851,9 +2468,27 @@
       "home": "Indianapolis Colts",
       "away": "Cincinnati Bengals",
       "venue": "Lucas Oil Stadium",
-      "note": "Record: Indianapolis Colts (4-10) vs Cincinnati Bengals (9-5) • Impianto: Lucas Oil Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Indianapolis Colts (4-10) vs Cincinnati Bengals (9-5) • Impianto: Lucas Oil Stadium (Indianapolis) • Impianto: Lucas Oil Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -1880,7 +2515,7 @@
       "home": "Utah Jazz",
       "away": "Indiana Pacers",
       "venue": "Delta Center",
-      "note": "Record: Utah Jazz (8-23) vs Indiana Pacers (13-17) • Impianto: Delta Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Utah Jazz (8-23) vs Indiana Pacers (13-17) • Impianto: Delta Center (Salt Lake City) • Impianto: Delta Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1898,7 +2533,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:cmichigan-marshall",
+      "id": "football_americano:2026-12-26:centralmichiganchippewas-marshallthunderingherd",
       "start_utc": "2026-12-26T22:30:00Z",
       "end_utc_est": "2026-12-27T01:50:00Z",
       "date_rome": "2026-12-26",
@@ -1909,7 +2544,7 @@
       "home": "Central Michigan Chippewas",
       "away": "Marshall Thundering Herd",
       "venue": "Hancock Whitney Stadium",
-      "note": "Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium",
+      "note": "NCAA College Football (68 Ventures Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: Central Michigan Chippewas (6-6) vs Marshall Thundering Herd (7-5) • Impianto: Hancock Whitney Stadium (Mobile) • Impianto: Hancock Whitney Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1927,7 +2562,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-26:lightning-panthers",
+      "id": "hockey_su_ghiaccio:2026-12-27:floridapanthers-tampabaylightning",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -1938,9 +2573,21 @@
       "home": "Florida Panthers",
       "away": "Tampa Bay Lightning",
       "venue": "Amerant Bank Arena",
-      "note": "Record: Florida Panthers (21-11-5) vs Tampa Bay Lightning (20-12-5) • Impianto: Amerant Bank Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Amerant Bank Arena • Impianto: Amerant Bank Arena",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_disney_plus_it",
           "tier": "pay",
@@ -1956,30 +2603,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-26:floridapanthers-tampabaylightning",
-      "start_utc": "2026-12-26T23:00:00Z",
-      "end_utc_est": "2026-12-27T01:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Florida Panthers - Tampa Bay Lightning",
-      "home": "Florida Panthers",
-      "away": "Tampa Bay Lightning",
-      "venue": "Amerant Bank Arena",
-      "note": "Impianto: Amerant Bank Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2026-12-26:nets-pelicans",
+      "id": "nba:2026-12-27:brooklynnets-neworleanspelicans",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -1990,7 +2614,7 @@
       "home": "Brooklyn Nets",
       "away": "New Orleans Pelicans",
       "venue": "Barclays Center",
-      "note": "Record: Brooklyn Nets (11-19) vs New Orleans Pelicans (8-24) • Impianto: Barclays Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Brooklyn Nets (11-19) vs New Orleans Pelicans (8-24) • Impianto: Barclays Center (Brooklyn) • Impianto: Barclays Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2014,11 +2638,34 @@
       ]
     },
     {
-      "id": "motorsport:2026-12-27:fim_x_trial_pamplona",
-      "start_utc": "2026-12-26T23:14:00Z",
-      "end_utc_est": "2026-12-27T01:14:00Z",
+      "id": "cricket:2026-12-27:new_zealand_cricket_women_s_twenty20_w",
+      "start_utc": "2026-12-26T23:30:00Z",
+      "end_utc_est": "2026-12-27T04:30:00Z",
       "date_rome": "2026-12-27",
-      "time_rome": "00:14",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand Cricket Women's Twenty20",
+      "title": "Auckland Women - Northern Districts Women",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "motorsport:2026-12-27:fim_x_trial_pamplona",
+      "start_utc": "2026-12-26T23:55:00Z",
+      "end_utc_est": "2026-12-27T01:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "00:55",
       "sport": "Motorsport",
       "competition": "FIM X-Trial • Pamplona",
       "title": "FIM X-Trial • Pamplona",
@@ -2041,7 +2688,55 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "francia_canal_plus_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_canal_plus_sport_360",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_f1_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "grecia_magenta_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_aci_sport_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_max",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_motogp",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -2090,7 +2785,7 @@
       "home": "Boston Bruins",
       "away": "New York Islanders",
       "venue": "TD Garden",
-      "note": "Record: Boston Bruins (19-17-1) vs New York Islanders (18-12-7) • Impianto: TD Garden",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: TD Garden • Impianto: TD Garden",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2113,30 +2808,7 @@
       "home": "Buffalo Sabres",
       "away": "New Jersey Devils",
       "venue": "KeyBank Center",
-      "note": "Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:hurricanes-penguins",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Carolina Hurricanes - Pittsburgh Penguins",
-      "home": "Carolina Hurricanes",
-      "away": "Pittsburgh Penguins",
-      "venue": "Lenovo Center",
-      "note": "Record: Carolina Hurricanes (27-6-3) vs Pittsburgh Penguins (15-19-3) • Impianto: Lenovo Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: KeyBank Center • Impianto: KeyBank Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2159,30 +2831,7 @@
       "home": "Carolina Hurricanes",
       "away": "Pittsburgh Penguins",
       "venue": "Lenovo Center",
-      "note": "Impianto: Lenovo Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:jets-wild",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Minnesota Wild - Winnipeg Jets",
-      "home": "Minnesota Wild",
-      "away": "Winnipeg Jets",
-      "venue": "Grand Casino Arena",
-      "note": "Record: Minnesota Wild (24-8-7) vs Winnipeg Jets (19-15-5) • Impianto: Grand Casino Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Lenovo Center • Impianto: Lenovo Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2205,30 +2854,7 @@
       "home": "Minnesota Wild",
       "away": "Winnipeg Jets",
       "venue": "Grand Casino Arena",
-      "note": "Impianto: Grand Casino Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:canadiens-mapleleafs",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Montreal Canadiens - Toronto Maple Leafs",
-      "home": "Montreal Canadiens",
-      "away": "Toronto Maple Leafs",
-      "venue": "Bell Centre",
-      "note": "Record: Montreal Canadiens (18-12-8) vs Toronto Maple Leafs (12-21-6) • Impianto: Bell Centre",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Grand Casino Arena • Impianto: Grand Casino Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2251,30 +2877,7 @@
       "home": "Montréal Canadiens",
       "away": "Toronto Maple Leafs",
       "venue": "Centre Bell",
-      "note": "Impianto: Centre Bell",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:predators-redwings",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Nashville Predators - Detroit Red Wings",
-      "home": "Nashville Predators",
-      "away": "Detroit Red Wings",
-      "venue": "Bridgestone Arena",
-      "note": "Record: Nashville Predators (19-10-8) vs Detroit Red Wings (14-18-5) • Impianto: Bridgestone Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Centre Bell • Impianto: Centre Bell",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2297,7 +2900,7 @@
       "home": "Nashville Predators",
       "away": "Detroit Red Wings",
       "venue": "Bridgestone Arena",
-      "note": "Impianto: Bridgestone Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Bridgestone Arena • Impianto: Bridgestone Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2309,7 +2912,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:magic-raptors",
+      "id": "nba:2026-12-27:orlandomagic-torontoraptors",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -2320,7 +2923,7 @@
       "home": "Orlando Magic",
       "away": "Toronto Raptors",
       "venue": "Kia Center",
-      "note": "Record: Orlando Magic (15-14) vs Toronto Raptors (12-18) • Impianto: Kia Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Orlando Magic (15-14) vs Toronto Raptors (12-18) • Impianto: Kia Center (Orlando) • Impianto: Kia Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2349,7 +2952,7 @@
       "home": "UCF Knights",
       "away": "Minnesota Golden Gophers",
       "venue": "Mountain America Stadium",
-      "note": "Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium",
+      "note": "NCAA College Football (Cactus Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: UCF Knights (6-6) vs Minnesota Golden Gophers (6-6) • Impianto: Mountain America Stadium (Tempe) • Impianto: Mountain America Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2378,7 +2981,7 @@
       "home": "Minnesota Vikings",
       "away": "Washington Commanders",
       "venue": "U.S. Bank Stadium",
-      "note": "Record: Minnesota Vikings (10-4) vs Washington Commanders (6-7-1) • Impianto: U.S. Bank Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Minnesota Vikings (10-4) vs Washington Commanders (6-7-1) • Impianto: U.S. Bank Stadium (Minneapolis) • Impianto: U.S. Bank Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2389,29 +2992,6 @@
         },
         {
           "channel_id": "usa_nfl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:bluejackets-capitals",
-      "start_utc": "2026-12-27T01:00:00Z",
-      "end_utc_est": "2026-12-27T03:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "02:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Washington Capitals - Columbus Blue Jackets",
-      "home": "Washington Capitals",
-      "away": "Columbus Blue Jackets",
-      "venue": "Capital One Arena",
-      "note": "Record: Washington Capitals (19-15-0) vs Columbus Blue Jackets (18-17-1) • Impianto: Capital One Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -2430,7 +3010,7 @@
       "home": "Washington Capitals",
       "away": "Columbus Blue Jackets",
       "venue": "Capital One Arena",
-      "note": "Impianto: Capital One Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Capital One Arena • Impianto: Capital One Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2442,7 +3022,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:bulls-pistons",
+      "id": "nba:2026-12-27:chicagobulls-detroitpistons",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -2453,7 +3033,7 @@
       "home": "Chicago Bulls",
       "away": "Detroit Pistons",
       "venue": "United Center",
-      "note": "Record: Chicago Bulls (13-17) vs Detroit Pistons (17-13) • Impianto: United Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Chicago Bulls (13-17) vs Detroit Pistons (17-13) • Impianto: United Center (Chicago) • Impianto: United Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2471,7 +3051,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:dallasmavericks-suns",
+      "id": "nba:2026-12-27:dallasmavericks-phoenixsuns",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -2482,7 +3062,7 @@
       "home": "Dallas Mavericks",
       "away": "Phoenix Suns",
       "venue": "American Airlines Center",
-      "note": "Record: Dallas Mavericks (18-11) vs Phoenix Suns (15-15) • Impianto: American Airlines Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Dallas Mavericks (18-11) vs Phoenix Suns (15-15) • Impianto: American Airlines Center (Dallas) • Impianto: American Airlines Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2547,58 +3127,6 @@
       ]
     },
     {
-      "id": "snooker_&_darts:2026-12-27:british_seniors_open",
-      "start_utc": "2026-12-27T02:00:00Z",
-      "end_utc_est": "2026-12-27T05:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "03:00",
-      "sport": "Snooker & Darts",
-      "competition": "British Seniors Open",
-      "title": "British Seniors Open",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-27:canucks-flames",
-      "start_utc": "2026-12-27T03:00:00Z",
-      "end_utc_est": "2026-12-27T05:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "04:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Calgary Flames - Vancouver Canucks",
-      "home": "Calgary Flames",
-      "away": "Vancouver Canucks",
-      "venue": "Scotiabank Saddledome",
-      "note": "Record: Calgary Flames (14-20-4) vs Vancouver Canucks (8-29-2) • Impianto: Scotiabank Saddledome",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:calgaryflames-vancouvercanucks",
       "start_utc": "2026-12-27T03:00:00Z",
       "end_utc_est": "2026-12-27T05:35:00Z",
@@ -2610,7 +3138,7 @@
       "home": "Calgary Flames",
       "away": "Vancouver Canucks",
       "venue": "Scotiabank Saddledome",
-      "note": "Impianto: Scotiabank Saddledome",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Scotiabank Saddledome • Impianto: Scotiabank Saddledome",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2633,7 +3161,7 @@
       "home": "Los Angeles Kings",
       "away": "Utah Mammoth",
       "venue": "Crypto.com Arena",
-      "note": "Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: Crypto.com Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Crypto.com Arena • Impianto: Crypto.com Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2656,7 +3184,7 @@
       "home": "San Jose Sharks",
       "away": "Vegas Golden Knights",
       "venue": "SAP Center at San Jose",
-      "note": "Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: SAP Center at San Jose • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2664,6 +3192,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
+      "start_utc": "2026-12-27T03:20:00Z",
+      "end_utc_est": "2026-12-27T08:20:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:20",
+      "sport": "Cricket",
+      "competition": "New Zealand Domestic Twenty20",
+      "title": "Otago - Canterbury",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2679,7 +3230,7 @@
       "home": "Los Angeles Clippers",
       "away": "Memphis Grizzlies",
       "venue": "Intuit Dome",
-      "note": "Record: Los Angeles Clippers (6-23) vs Memphis Grizzlies (21-11) • Impianto: Intuit Dome",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Los Angeles Clippers (6-23) vs Memphis Grizzlies (21-11) • Impianto: Intuit Dome (Inglewood) • Impianto: Intuit Dome",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2693,6 +3244,52 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:melbournerenegades-sydneythunder",
+      "start_utc": "2026-12-27T08:15:00Z",
+      "end_utc_est": "2026-12-27T13:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Thunder - Melbourne Renegades",
+      "home": "Sydney Thunder",
+      "away": "Melbourne Renegades",
+      "venue": "Sydney Showground Stadium",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Sydney Showground Stadium • Impianto: Sydney Showground Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:big_bash_league",
+      "start_utc": "2026-12-27T08:15:00Z",
+      "end_utc_est": "2026-12-27T13:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Thunder - Melbourne Renegades",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2731,7 +3328,7 @@
       "home": "Modena",
       "away": "Palermo",
       "venue": "Alberto Braglia",
-      "note": "Record: Modena (12-3-3) vs Palermo (12-5-1) • Impianto: Alberto Braglia",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Modena (12-3-3) vs Palermo (12-5-1) • Impianto: Alberto Braglia (Modena) • Impianto: Alberto Braglia",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2739,6 +3336,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -2789,7 +3392,7 @@
       "home": "Hearts",
       "away": "Hibernian",
       "venue": "Tynecastle Park",
-      "note": "Record: Hearts (11-2-5) vs Hibernian (5-3-10) • Impianto: Tynecastle Park",
+      "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (11-2-5) vs Hibernian (5-3-10) • Impianto: Tynecastle Park (Edinburgh) • Impianto: Tynecastle Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2902,7 +3505,7 @@
       "home": "Anderlecht",
       "away": "Sint-Truiden",
       "venue": "Lotto Park",
-      "note": "Record: Anderlecht (10-2-3) vs Sint-Truiden (4-5-6) • Impianto: Lotto Park",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: Anderlecht (10-2-3) vs Sint-Truiden (4-5-6) • Impianto: Lotto Park (Brussels) • Impianto: Lotto Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2942,6 +3545,30 @@
         },
         {
           "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_max",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -2997,6 +3624,59 @@
       ]
     },
     {
+      "id": "snooker_&_darts:2026-12-27:british_seniors_open",
+      "start_utc": "2026-12-27T12:30:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "13:30",
+      "sport": "Snooker & Darts",
+      "competition": "British Seniors Open",
+      "title": "British Seniors Open",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "snooker_&_darts:2026-12-27:mondiali_pdc_darts_aft",
       "start_utc": "2026-12-27T12:30:00Z",
       "end_utc_est": "2026-12-27T16:00:00Z",
@@ -3018,6 +3698,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3027,6 +3719,52 @@
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:clermont-pau",
+      "start_utc": "2026-12-27T13:00:00Z",
+      "end_utc_est": "2026-12-27T14:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:00",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Pau - Clermont",
+      "home": "Pau",
+      "away": "Clermont",
+      "venue": "Stade du Hameau",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Pau (WLWLW) vs Clermont (WLWWL) • Impianto: Stade du Hameau (Pau) • Impianto: Stade du Hameau",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:benettontreviso-zebre",
+      "start_utc": "2026-12-27T13:30:00Z",
+      "end_utc_est": "2026-12-27T15:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Benetton Treviso - Zebre",
+      "home": "Benetton Treviso",
+      "away": "Zebre",
+      "venue": "Stadio Comunale di Monigo",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Benetton Treviso (WWTWL) vs Zebre (LLLLL) • Impianto: Stadio Comunale di Monigo (Treviso) • Impianto: Stadio Comunale di Monigo",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -3055,6 +3793,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:albaberlin-veoliatowershamburg",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Basket",
+      "competition": "Alba Berlin",
+      "title": "Alba Berlin - Veolia Towers Hamburg",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_nba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:chelsea-coventry",
       "start_utc": "2026-12-27T14:00:00Z",
       "end_utc_est": "2026-12-27T16:00:00Z",
@@ -3066,7 +3827,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "venue": "Coventry Building Society Arena",
-      "note": "Record: Coventry City (5-1-10) vs Chelsea (7-2-7) • Impianto: Coventry Building Society Arena",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-10) vs Chelsea (7-2-7) • Impianto: Coventry Building Society Arena • Impianto: Coventry Building Society Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3195,6 +3956,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "norvegia_eurosport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3251,6 +4024,35 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:olimpiamilano-roma",
+      "start_utc": "2026-12-27T14:50:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:50",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Olimpia Milano - Maxima Roma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:lommel-racinggenk",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T17:00:00Z",
@@ -3262,7 +4064,7 @@
       "home": "Racing Genk",
       "away": "Lommel SK",
       "venue": "Cegeka Arena",
-      "note": "Record: Racing Genk (6-4-5) vs Lommel SK (4-6-5) • Impianto: Cegeka Arena",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: Racing Genk (6-4-5) vs Lommel SK (4-6-5) • Impianto: Cegeka Arena (Genk) • Impianto: Cegeka Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3270,6 +4072,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:larochelle-vannes",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Vannes - La Rochelle",
+      "home": "Vannes",
+      "away": "La Rochelle",
+      "venue": "Stade de la Rabine",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Vannes (LWWTW) vs La Rochelle (LWLWW) • Impianto: Stade de la Rabine (Vannes) • Impianto: Stade de la Rabine",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3414,7 +4239,7 @@
       "home": "Cesena",
       "away": "Pisa",
       "venue": "Estadio Dino Manuzzi",
-      "note": "Record: Cesena (5-7-6) vs Pisa (6-6-6) • Impianto: Estadio Dino Manuzzi",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Cesena (5-7-6) vs Pisa (6-6-6) • Impianto: Estadio Dino Manuzzi (Cesena) • Impianto: Estadio Dino Manuzzi",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3422,6 +4247,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -3443,7 +4274,7 @@
       "home": "Manchester Utd",
       "away": "Nottingham Forest",
       "venue": "Old Trafford",
-      "note": "Record: Manchester Utd (2-5-9) vs Nottingham Forest (4-6-6) • Impianto: Old Trafford",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Manchester Utd (2-5-9) vs Nottingham Forest (4-6-6) • Impianto: Old Trafford (Manchester) • Impianto: Old Trafford",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3556,6 +4387,29 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-27:milano-monza",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Allianz Milano - Vero Volley Monza",
+      "home": "Allianz Milano",
+      "away": "Vero Volley Monza",
+      "venue": "",
+      "note": "",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-27:racing92-stadefrancais",
       "start_utc": "2026-12-27T17:05:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -3567,7 +4421,7 @@
       "home": "Racing 92",
       "away": "Stade Français",
       "venue": "Paris La Defense Arena",
-      "note": "Record: Racing 92 (WWLWW) vs Stade Français (WLLTL) • Impianto: Paris La Defense Arena",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Racing 92 (WWLWW) vs Stade Français (WLLTL) • Impianto: Paris La Defense Arena (Nanterre) • Impianto: Paris La Defense Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3602,6 +4456,81 @@
       ]
     },
     {
+      "id": "football_americano:2026-12-27:special_live_nfl_redzone",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T20:50:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Football Americano",
+      "competition": "Football Americano",
+      "title": "Live NFL RedZone",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:bathrugby-leicestertigers",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "title": "Bath Rugby - Leicester Tigers",
+      "home": "Bath Rugby",
+      "away": "Leicester Tigers",
+      "venue": "Recreation Ground",
+      "note": "Il massimo campionato inglese di rugby a 15. • Record: Bath Rugby (WWLWL) vs Leicester Tigers (LWWLL) • Impianto: Recreation Ground (Bath) • Impianto: Recreation Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:connacht-ulster",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Ulster - Connacht",
+      "home": "Ulster",
+      "away": "Connacht",
+      "venue": "Affidea Stadium",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ulster (WWWLL) vs Connacht (WWWLW) • Impianto: Affidea Stadium (Belfast) • Impianto: Affidea Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
@@ -3625,7 +4554,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:buccaneers-falcons",
+      "id": "football_americano:2026-12-27:atlantafalcons-tampabaybuccaneers",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -3636,7 +4565,7 @@
       "home": "Atlanta Falcons",
       "away": "Tampa Bay Buccaneers",
       "venue": "Mercedes-Benz Stadium",
-      "note": "Record: Atlanta Falcons (4-10) vs Tampa Bay Buccaneers (5-9) • Impianto: Mercedes-Benz Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Atlanta Falcons (4-10) vs Tampa Bay Buccaneers (5-9) • Impianto: Mercedes-Benz Stadium (Atlanta) • Impianto: Mercedes-Benz Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3665,7 +4594,7 @@
       "home": "Baltimore Ravens",
       "away": "Cleveland Browns",
       "venue": "M&T Bank Stadium",
-      "note": "Record: Baltimore Ravens (4-9-1) vs Cleveland Browns (8-6) • Impianto: M&T Bank Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Baltimore Ravens (4-9-1) vs Cleveland Browns (8-6) • Impianto: M&T Bank Stadium (Baltimore) • Impianto: M&T Bank Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3694,7 +4623,7 @@
       "home": "Miami Dolphins",
       "away": "Los Angeles Chargers",
       "venue": "Hard Rock Stadium",
-      "note": "Record: Miami Dolphins (1-13) vs Los Angeles Chargers (2-12) • Impianto: Hard Rock Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Miami Dolphins (1-13) vs Los Angeles Chargers (2-12) • Impianto: Hard Rock Stadium (Miami Gardens) • Impianto: Hard Rock Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3712,7 +4641,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:cardinals-saints",
+      "id": "football_americano:2026-12-27:arizonacardinals-neworleanssaints",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -3723,7 +4652,7 @@
       "home": "New Orleans Saints",
       "away": "Arizona Cardinals",
       "venue": "Caesars Superdome",
-      "note": "Record: New Orleans Saints (4-10) vs Arizona Cardinals (4-10) • Impianto: Caesars Superdome",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: New Orleans Saints (4-10) vs Arizona Cardinals (4-10) • Impianto: Caesars Superdome (New Orleans) • Impianto: Caesars Superdome",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3741,7 +4670,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:jets-patriots",
+      "id": "football_americano:2026-12-27:newenglandpatriots-newyorkjets",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -3752,13 +4681,19 @@
       "home": "New York Jets",
       "away": "New England Patriots",
       "venue": "MetLife Stadium",
-      "note": "Record: New York Jets (5-9) vs New England Patriots (8-6) • Impianto: MetLife Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: New York Jets (5-9) vs New England Patriots (8-6) • Impianto: MetLife Stadium (East Rutherford) • Impianto: MetLife Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "australia_7mate",
           "tier": "free",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -3793,9 +4728,27 @@
       "home": "Pittsburgh Steelers",
       "away": "Carolina Panthers",
       "venue": "Acrisure Stadium",
-      "note": "Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh) • Impianto: Acrisure Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -3822,7 +4775,7 @@
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
       "venue": "AFAS Stadion",
-      "note": "Record: KV Mechelen (3-4-8) vs Zulte-Waregem (5-4-6) • Impianto: AFAS Stadion",
+      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: KV Mechelen (3-4-8) vs Zulte-Waregem (5-4-6) • Impianto: AFAS Stadion (Mechelen) • Impianto: AFAS Stadion",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3845,7 +4798,7 @@
       "home": "Sampdoria",
       "away": "Hellas Verona",
       "venue": "Stadio Luigi Ferraris",
-      "note": "Record: Sampdoria (7-2-9) vs Hellas Verona (5-7-6) • Impianto: Stadio Luigi Ferraris",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Sampdoria (7-2-9) vs Hellas Verona (5-7-6) • Impianto: Stadio Luigi Ferraris (Genova) • Impianto: Stadio Luigi Ferraris",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3853,6 +4806,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -3874,7 +4833,7 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "venue": "Selhurst Park",
-      "note": "Record: Crystal Palace (3-3-10) vs Arsenal (11-4-1) • Impianto: Selhurst Park",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Crystal Palace (3-3-10) vs Arsenal (11-4-1) • Impianto: Selhurst Park (London) • Impianto: Selhurst Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4003,6 +4962,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4018,6 +4995,35 @@
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:leinster-munster",
+      "start_utc": "2026-12-27T19:45:00Z",
+      "end_utc_est": "2026-12-27T21:40:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "20:45",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Munster - Leinster",
+      "home": "Munster",
+      "away": "Leinster",
+      "venue": "Thomond Park",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Munster (WWWLL) vs Leinster (WLWWW) • Impianto: Thomond Park (Limerick) • Impianto: Thomond Park",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -4069,7 +5075,7 @@
       "home": "Chicago Blackhawks",
       "away": "Philadelphia Flyers",
       "venue": "United Center",
-      "note": "Record: Chicago Blackhawks (13-21-2) vs Philadelphia Flyers (15-17-7) • Impianto: United Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: United Center • Impianto: United Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4115,7 +5121,7 @@
       "home": "Stade Toulousain",
       "away": "Toulon",
       "venue": "Stadium de Toulouse",
-      "note": "Record: Stade Toulousain (LWWLW) vs Toulon (LWWLW) • Impianto: Stadium de Toulouse",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Stade Toulousain (LWWLW) vs Toulon (LWWLW) • Impianto: Stadium de Toulouse • Impianto: Stadium de Toulouse",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4161,7 +5167,7 @@
       "home": "Houston Rockets",
       "away": "Oklahoma City Thunder",
       "venue": "Toyota Center (Houston)",
-      "note": "Record: Houston Rockets (22-8) vs Oklahoma City Thunder (17-14) • Impianto: Toyota Center (Houston)",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Houston Rockets (22-8) vs Oklahoma City Thunder (17-14) • Impianto: Toyota Center (Houston) • Impianto: Toyota Center (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4191,7 +5197,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:raiders-titans",
+      "id": "football_americano:2026-12-27:lasvegasraiders-tennesseetitans",
       "start_utc": "2026-12-27T21:05:00Z",
       "end_utc_est": "2026-12-28T00:25:00Z",
       "date_rome": "2026-12-27",
@@ -4202,12 +5208,18 @@
       "home": "Las Vegas Raiders",
       "away": "Tennessee Titans",
       "venue": "Allegiant Stadium",
-      "note": "Record: Las Vegas Raiders (5-9) vs Tennessee Titans (3-11) • Impianto: Allegiant Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Las Vegas Raiders (5-9) vs Tennessee Titans (3-11) • Impianto: Allegiant Stadium (Las Vegas) • Impianto: Allegiant Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "australia_7mate",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -4243,9 +5255,27 @@
       "home": "Kansas City Chiefs",
       "away": "San Francisco 49ers",
       "venue": "Arrowhead Stadium",
-      "note": "Record: Kansas City Chiefs (9-5) vs San Francisco 49ers (13-1) • Impianto: Arrowhead Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Kansas City Chiefs (9-5) vs San Francisco 49ers (13-1) • Impianto: Arrowhead Stadium (Kansas City) • Impianto: Arrowhead Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -4267,29 +5297,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:blues-rangers",
-      "start_utc": "2026-12-27T22:00:00Z",
-      "end_utc_est": "2026-12-28T00:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "23:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "St. Louis Blues - New York Rangers",
-      "home": "St. Louis Blues",
-      "away": "New York Rangers",
-      "venue": "Enterprise Center",
-      "note": "Record: St. Louis Blues (21-14-4) vs New York Rangers (19-16-3) • Impianto: Enterprise Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:newyorkrangers-stlouisblues",
       "start_utc": "2026-12-27T22:00:00Z",
       "end_utc_est": "2026-12-28T00:35:00Z",
@@ -4301,7 +5308,7 @@
       "home": "St. Louis Blues",
       "away": "New York Rangers",
       "venue": "Enterprise Center",
-      "note": "Impianto: Enterprise Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Enterprise Center • Impianto: Enterprise Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4313,7 +5320,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:bluejackets-oilers",
+      "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4324,7 +5331,7 @@
       "home": "Columbus Blue Jackets",
       "away": "Edmonton Oilers",
       "venue": "Nationwide Arena",
-      "note": "Record: Columbus Blue Jackets (18-17-1) vs Edmonton Oilers (27-8-4) • Impianto: Nationwide Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Nationwide Arena • Impianto: Nationwide Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4336,30 +5343,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:columbusbluejackets-edmontonoilers",
-      "start_utc": "2026-12-27T23:00:00Z",
-      "end_utc_est": "2026-12-28T01:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Columbus Blue Jackets - Edmonton Oilers",
-      "home": "Columbus Blue Jackets",
-      "away": "Edmonton Oilers",
-      "venue": "Nationwide Arena",
-      "note": "Impianto: Nationwide Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2026-12-27:cavaliers-wizards",
+      "id": "nba:2026-12-28:clevelandcavaliers-washingtonwizards",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4370,7 +5354,7 @@
       "home": "Cleveland Cavaliers",
       "away": "Washington Wizards",
       "venue": "Rocket Arena",
-      "note": "Record: Cleveland Cavaliers (14-17) vs Washington Wizards (11-20) • Impianto: Rocket Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Cleveland Cavaliers (14-17) vs Washington Wizards (11-20) • Impianto: Rocket Arena (Cleveland) • Impianto: Rocket Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4388,7 +5372,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:charlottehornets-miamiheat",
+      "id": "nba:2026-12-28:charlottehornets-miamiheat",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4399,7 +5383,7 @@
       "home": "Miami Heat",
       "away": "Charlotte Hornets",
       "venue": "Kaseya Center",
-      "note": "Record: Miami Heat (20-11) vs Charlotte Hornets (11-18) • Impianto: Kaseya Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Miami Heat (20-11) vs Charlotte Hornets (11-18) • Impianto: Kaseya Center (Miami) • Impianto: Kaseya Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4417,7 +5401,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:brooklynnets-newyorkknicks",
+      "id": "nba:2026-12-28:brooklynnets-newyorkknicks",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4428,7 +5412,7 @@
       "home": "New York Knicks",
       "away": "Brooklyn Nets",
       "venue": "Madison Square Garden",
-      "note": "Record: New York Knicks (15-16) vs Brooklyn Nets (11-19) • Impianto: Madison Square Garden",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: New York Knicks (15-16) vs Brooklyn Nets (11-19) • Impianto: Madison Square Garden (New York) • Impianto: Madison Square Garden",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4446,7 +5430,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:bucks-magic",
+      "id": "nba:2026-12-28:milwaukeebucks-orlandomagic",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4457,7 +5441,7 @@
       "home": "Orlando Magic",
       "away": "Milwaukee Bucks",
       "venue": "Kia Center",
-      "note": "Record: Orlando Magic (15-14) vs Milwaukee Bucks (5-27) • Impianto: Kia Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Orlando Magic (15-14) vs Milwaukee Bucks (5-27) • Impianto: Kia Center (Orlando) • Impianto: Kia Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4475,7 +5459,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:jazz-kings",
+      "id": "nba:2026-12-28:sacramentokings-utahjazz",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4486,7 +5470,7 @@
       "home": "Sacramento Kings",
       "away": "Utah Jazz",
       "venue": "Golden 1 Center",
-      "note": "Record: Sacramento Kings (4-25) vs Utah Jazz (8-23) • Impianto: Golden 1 Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Sacramento Kings (4-25) vs Utah Jazz (8-23) • Impianto: Golden 1 Center (Sacramento) • Impianto: Golden 1 Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4515,7 +5499,7 @@
       "home": "Montréal Canadiens",
       "away": "Dallas Stars",
       "venue": "Centre Bell",
-      "note": "Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Centre Bell",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Centre Bell • Impianto: Centre Bell",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4533,7 +5517,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:bruins-devils",
+      "id": "hockey_su_ghiaccio:2026-12-28:bostonbruins-newjerseydevils",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -4544,7 +5528,7 @@
       "home": "New Jersey Devils",
       "away": "Boston Bruins",
       "venue": "Prudential Center",
-      "note": "Record: New Jersey Devils (27-11-0) vs Boston Bruins (19-17-1) • Impianto: Prudential Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Prudential Center • Impianto: Prudential Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4562,52 +5546,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:bostonbruins-newjerseydevils",
-      "start_utc": "2026-12-28T00:00:00Z",
-      "end_utc_est": "2026-12-28T02:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "New Jersey Devils - Boston Bruins",
-      "home": "New Jersey Devils",
-      "away": "Boston Bruins",
-      "venue": "Prudential Center",
-      "note": "Impianto: Prudential Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-28:islanders-senators",
-      "start_utc": "2026-12-28T00:00:00Z",
-      "end_utc_est": "2026-12-28T02:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "New York Islanders - Ottawa Senators",
-      "home": "New York Islanders",
-      "away": "Ottawa Senators",
-      "venue": "UBS Arena",
-      "note": "Record: New York Islanders (18-12-7) vs Ottawa Senators (23-10-5) • Impianto: UBS Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-28:newyorkislanders-ottawasenators",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
@@ -4619,7 +5557,7 @@
       "home": "New York Islanders",
       "away": "Ottawa Senators",
       "venue": "UBS Arena",
-      "note": "Impianto: UBS Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: UBS Arena • Impianto: UBS Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4631,7 +5569,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-28:pistons-trailblazers",
+      "id": "nba:2026-12-28:detroitpistons-portlandtrailblazers",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -4642,7 +5580,7 @@
       "home": "Detroit Pistons",
       "away": "Portland Trail Blazers",
       "venue": "Little Caesars Arena",
-      "note": "Record: Detroit Pistons (17-13) vs Portland Trail Blazers (17-13) • Impianto: Little Caesars Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Detroit Pistons (17-13) vs Portland Trail Blazers (17-13) • Impianto: Little Caesars Arena (Detroit) • Impianto: Little Caesars Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4671,7 +5609,7 @@
       "home": "San Antonio Spurs",
       "away": "Atlanta Hawks",
       "venue": "Frost Bank Center",
-      "note": "Record: San Antonio Spurs (27-6) vs Atlanta Hawks (18-11) • Impianto: Frost Bank Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: San Antonio Spurs (27-6) vs Atlanta Hawks (18-11) • Impianto: Frost Bank Center (San Antonio) • Impianto: Frost Bank Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4685,6 +5623,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
+      "start_utc": "2026-12-28T00:35:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:35",
+      "sport": "Calcio",
+      "competition": "Major Arena Soccer League",
+      "title": "San Diego Sockers - Empire Strykers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_cbs_sports_golazo",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -4723,7 +5684,7 @@
       "home": "Anaheim Ducks",
       "away": "Colorado Avalanche",
       "venue": "Honda Center",
-      "note": "Record: Anaheim Ducks (18-18-3) vs Colorado Avalanche (22-9-5) • Impianto: Honda Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Honda Center • Impianto: Honda Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4752,7 +5713,7 @@
       "home": "Denver Nuggets",
       "away": "Indiana Pacers",
       "venue": "Ball Arena",
-      "note": "Record: Denver Nuggets (17-12) vs Indiana Pacers (13-17) • Impianto: Ball Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Denver Nuggets (17-12) vs Indiana Pacers (13-17) • Impianto: Ball Arena (Denver) • Impianto: Ball Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4770,7 +5731,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-28:cowboys-jaguars",
+      "id": "football_americano:2026-12-28:dallascowboys-jacksonvillejaguars",
       "start_utc": "2026-12-28T01:20:00Z",
       "end_utc_est": "2026-12-28T04:40:00Z",
       "date_rome": "2026-12-28",
@@ -4781,9 +5742,33 @@
       "home": "Dallas Cowboys",
       "away": "Jacksonville Jaguars",
       "venue": "AT&T Stadium",
-      "note": "Record: Dallas Cowboys (5-9) vs Jacksonville Jaguars (10-4) • Impianto: AT&T Stadium",
+      "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Dallas Cowboys (5-9) vs Jacksonville Jaguars (10-4) • Impianto: AT&T Stadium (Arlington) • Impianto: AT&T Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -4857,7 +5842,7 @@
       "home": "Golden State Warriors",
       "away": "Minnesota Timberwolves",
       "venue": "Chase Center",
-      "note": "Record: Golden State Warriors (15-16) vs Minnesota Timberwolves (21-11) • Impianto: Chase Center",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Minnesota Timberwolves (21-11) • Impianto: Chase Center (San Francisco) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4886,7 +5871,7 @@
       "home": "Los Angeles Clippers",
       "away": "Philadelphia 76ers",
       "venue": "Intuit Dome",
-      "note": "Record: Los Angeles Clippers (6-23) vs Philadelphia 76ers (20-11) • Impianto: Intuit Dome",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Los Angeles Clippers (6-23) vs Philadelphia 76ers (20-11) • Impianto: Intuit Dome (Inglewood) • Impianto: Intuit Dome",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4904,7 +5889,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-28:grizzlies-losangeleslakers",
+      "id": "nba:2026-12-28:losangeleslakers-memphisgrizzlies",
       "start_utc": "2026-12-28T02:00:00Z",
       "end_utc_est": "2026-12-28T04:35:00Z",
       "date_rome": "2026-12-28",
@@ -4915,7 +5900,7 @@
       "home": "Los Angeles Lakers",
       "away": "Memphis Grizzlies",
       "venue": "crypto.com Arena",
-      "note": "Record: Los Angeles Lakers (23-8) vs Memphis Grizzlies (21-11) • Impianto: crypto.com Arena",
+      "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Los Angeles Lakers (23-8) vs Memphis Grizzlies (21-11) • Impianto: crypto.com Arena (Los Angeles) • Impianto: crypto.com Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4939,30 +5924,24 @@
       ]
     },
     {
-      "id": "snooker_&_darts:2026-12-28:british_seniors_open",
-      "start_utc": "2026-12-28T02:00:00Z",
-      "end_utc_est": "2026-12-28T05:30:00Z",
+      "id": "cricket:2026-12-28:adelaidestrikers-brisbaneheat",
+      "start_utc": "2026-12-28T08:15:00Z",
+      "end_utc_est": "2026-12-28T13:15:00Z",
       "date_rome": "2026-12-28",
-      "time_rome": "03:00",
-      "sport": "Snooker & Darts",
-      "competition": "British Seniors Open",
-      "title": "British Seniors Open",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Brisbane Heat - Adelaide Strikers",
+      "home": "Brisbane Heat",
+      "away": "Adelaide Strikers",
+      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "slovacchia_eurosport_1_sk",
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -4989,6 +5968,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4997,6 +5982,94 @@
         {
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "snooker_&_darts:2026-12-28:british_seniors_open",
+      "start_utc": "2026-12-28T12:50:00Z",
+      "end_utc_est": "2026-12-28T16:20:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "13:50",
+      "sport": "Snooker & Darts",
+      "competition": "British Seniors Open",
+      "title": "British Seniors Open",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "bob_&_skeleton:2026-12-28:coppa_del_mondo_obdach_winterleiten_aut_austria",
+      "start_utc": "2026-12-28T14:55:00Z",
+      "end_utc_est": "2026-12-28T16:25:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "15:55",
+      "sport": "Bob & Skeleton",
+      "competition": "Coppa del Mondo • Obdach-Winterleiten (AUT) (Austria)",
+      "title": "Slittino - Obdach-Winterleiten (AUT) (Austria)",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -5014,7 +6087,7 @@
       "home": "Maritimo",
       "away": "Braga",
       "venue": "Estádio do Marítimo",
-      "note": "Record: Maritimo (2-3-9) vs Braga (7-3-5) • Impianto: Estádio do Marítimo",
+      "note": "Massimo campionato portoghese, tecnica e scouting di livello mondiale. • Record: Maritimo (2-3-9) vs Braga (7-3-5) • Impianto: Estádio do Marítimo (Funchal) • Impianto: Estádio do Marítimo",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5049,7 +6122,7 @@
       "home": "Gil Vicente",
       "away": "Arouca",
       "venue": "Estádio Cidade de Barcelos",
-      "note": "Record: Gil Vicente (7-3-5) vs Arouca (6-5-4) • Impianto: Estádio Cidade de Barcelos",
+      "note": "Massimo campionato portoghese, tecnica e scouting di livello mondiale. • Record: Gil Vicente (7-3-5) vs Arouca (6-5-4) • Impianto: Estádio Cidade de Barcelos • Impianto: Estádio Cidade de Barcelos",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5061,7 +6134,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-28:army-virginiatech",
+      "id": "football_americano:2026-12-28:armyblackknights-virginiatechhokies",
       "start_utc": "2026-12-28T19:00:00Z",
       "end_utc_est": "2026-12-28T22:20:00Z",
       "date_rome": "2026-12-28",
@@ -5072,7 +6145,7 @@
       "home": "Virginia Tech Hokies",
       "away": "Army Black Knights",
       "venue": "Navy-Marine Corps Memorial Stadium",
-      "note": "Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium",
+      "note": "NCAA College Football (Freedom Mortgage Military Bowl — Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori. • Record: Virginia Tech Hokies (6-6) vs Army Black Knights (7-5) • Impianto: Navy-Marine Corps Memorial Stadium (Annapolis) • Impianto: Navy-Marine Corps Memorial Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5101,9 +6174,27 @@
       "home": "Minnesota Wild",
       "away": "Vegas Golden Knights",
       "venue": "Grand Casino Arena",
-      "note": "Record: Minnesota Wild (24-8-7) vs Vegas Golden Knights (20-9-9) • Impianto: Grand Casino Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Grand Casino Arena • Impianto: Grand Casino Arena",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_nitro",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_disney_plus_it",
           "tier": "pay",
@@ -5136,6 +6227,12 @@
         {
           "channel_id": "belgio_vtm_2",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -5194,7 +6291,7 @@
       "home": "Porto",
       "away": "C.D. Nacional",
       "venue": "Estádio do Dragão",
-      "note": "Record: Porto (14-1-0) vs C.D. Nacional (5-2-8) • Impianto: Estádio do Dragão",
+      "note": "Massimo campionato portoghese, tecnica e scouting di livello mondiale. • Record: Porto (14-1-0) vs C.D. Nacional (5-2-8) • Impianto: Estádio do Dragão (Porto) • Impianto: Estádio do Dragão",
       "validation": "fixture_exact",
       "broadcasts": [
         {
