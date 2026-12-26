@@ -25,6 +25,7 @@ from pipeline.text_utils import (
     has_past_year,
     translate_team_it,
 )
+from pipeline.tv_sources.eu_guides import fetch_all_eu_guides
 
 ET_TZ = ZoneInfo("America/New_York")
 UK_TZ = ZoneInfo("Europe/London")
@@ -45,7 +46,6 @@ FOTMOB_COUNTRIES: list[tuple[str, str]] = [
     ("qa", "MENA"), ("sa", "MENA"), ("ae", "MENA"), ("eg", "MENA"),
     ("ge", "Setanta Eurasia"),
     ("lv", "Lettonia"), ("lt", "Lituania"),
-    # Africa & Asia (canali free-to-air)
     ("ci", "Africa"), ("cm", "Africa"), ("sn", "Africa"), ("gh", "Africa"),
     ("ke", "Africa"), ("ng", "Africa"), ("za", "Africa"), ("bj", "Africa"),
     ("ml", "Africa"), ("bw", "Africa"), ("mz", "Africa"), ("ao", "Africa"),
@@ -798,7 +798,7 @@ async def fetch_it_extra_guides(
 async def fetch_liveonsat(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    """Scraper opzionale LiveOnSat per catturare canali africani/asiatici/OTT (NCI, CRTV, ORTB, Como TV, Nova CZ, beIN MAX 4)."""
+    """Scraper opzionale LiveOnSat per catturare canali africani/asiatici/OTT."""
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     html = await client.get_text(
@@ -851,11 +851,12 @@ async def fetch_liveonsat(
 async def fetch_all_tv_aggregators(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
-    (fm, fm_rep), (ls, ls_rep), (oa, oa_rep), (ex, ex_rep), (los, los_rep) = await asyncio.gather(
+    (fm, fm_rep), (ls, ls_rep), (oa, oa_rep), (ex, ex_rep), (los, los_rep), (eu_s, eu_reps) = await asyncio.gather(
         fetch_fotmob_tv_guide(client, cfg),
         fetch_livesportsontv(client, cfg),
         fetch_oasport_rss(client, cfg),
         fetch_it_extra_guides(client, cfg),
         fetch_liveonsat(client, cfg),
+        fetch_all_eu_guides(client, cfg),
     )
-    return fm + ls + oa + ex + los, [fm_rep, ls_rep, oa_rep, ex_rep, los_rep]
+    return fm + ls + oa + ex + los + eu_s, [fm_rep, ls_rep, oa_rep, ex_rep, los_rep, *eu_reps]
