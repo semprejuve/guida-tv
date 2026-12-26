@@ -1,15 +1,27 @@
 {
-  "aggiornato": "26/12/2026 12:57",
+  "aggiornato": "26/12/2026 13:02",
   "totale": 90,
   "notizie": [
     {
+      "titolo": "MotoGP | Pirelli spiega il suo approccio semplificato: tre mescole slick per coprire tutte le condizioni",
+      "riassunto": "La Pirelli ha spiegato perché ha optato per sole tre mescole da asciutto per il suo ingresso in MotoGP, insistendo sul fatto che non sia necessaria una gamma più ampia per coprire tutti i circuiti e le condizioni....",
+      "url": "https://it.motorsport.com/motogp/news/motogp-pirelli-spiega-il-suo-approccio-semplificato-tre-mescole-slick-per-coprire-tutte-le-condizio/10884996/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
+      "fonte": "Motorsport IT",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "MotoGP",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "12:55",
+      "ts": 1798286100
+    },
+    {
       "titolo": "LIVE Sci alpino, Prova discesa Bormio 2026 in DIRETTA: Franzoni spazza via i dubbi ed é terzo. Guida Von Allmen!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 12.52: Dopo i primi 40 pettorali Franjo Von Allmen è al comando della prima prova della discesa di Bormio con 9 centesimi di vantaggio sul...",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 12.56: Discreto il tratto centrale di Max Perathoner, 15mo tempo, dopo aver lasciato 76 centesimi nella parte alta. L’azzurro perde tre posizioni nel...",
       "url": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-bormio-2026-in-diretta-paris-assaggia-la-stelvio/",
       "fonte": "OA Sport • Invernali",
       "categoria": "🏅 Sport Individuali",
       "sotto_categoria": "Sport Invernali",
-      "italia": false,
+      "italia": true,
       "data_str": "26/12/2026",
       "ora_str": "12:40",
       "ts": 1798285249
@@ -690,7 +702,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Atletica",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -702,7 +714,7 @@
       "titolo": "Biagio Maglienti: “Un colosso cinese potrebbe entrare in F1. Antonelli ha avvicinato i ragazzini”",
       "riassunto": "Il Mondiale di F1 2026 è ormai alle spalle. Una stagione che ha rivoluzionato il concetto stesso di prestazione, visto il complicato connubio tra motore endotermico ed elettrico. L’ultima puntata di Motor News,...",
       "url": "https://www.oasport.it/2026/12/biagio-maglienti-un-colosso-cinese-potrebbe-entrare-in-f1-antonelli-ha-avvicinato-i-ragazzini/",
-      "fonte": "OA Sport • Formula 1",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -714,7 +726,7 @@
       "titolo": "Giorgio Piola: “Nel 2027 vedo Red Bull e Mercedes davanti, Ferrari dietro la McLaren”",
       "riassunto": "Un campionato di F1 che ha rivoluzionato le gare, modificato gli equilibri e messo alla prova le aspettative della vigilia. Ma quanto di quello che immaginavamo all’inizio della stagione si è realmente verificato? E...",
       "url": "https://www.oasport.it/2026/12/giorgio-piola-nel-2027-vedo-red-bull-e-mercedes-davanti-ferrari-dietro-la-mclaren/",
-      "fonte": "OA Sport • Formula 1",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -1069,18 +1081,6 @@
       "data_str": "25/12/2026",
       "ora_str": "07:24",
       "ts": 1798179888
-    },
-    {
-      "titolo": "Quando inizia il World Team Challenge di biathlon 2026? Orario, tv, programma, streaming",
-      "riassunto": "Il grande spettacolo del Biathlon World Team Challenge 2026 torna a illuminare le festività natalizie degli appassionati degli sport invernali. La celebre kermesse spettacolo, conosciuta anche come Biathlon auf...",
-      "url": "https://www.oasport.it/2026/12/quando-si-svolge-il-world-team-challenge-di-biathlon-2026-orario-tv-programma-streaming/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "07:23",
-      "ts": 1798179822
     }
   ]
 }

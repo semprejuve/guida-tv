@@ -1,6 +1,16 @@
 {
-  "generated_at_utc": "2026-12-26T11:55:53.463017+00:00",
+  "generated_at_utc": "2026-12-26T12:00:26.238665+00:00",
   "channels": [
+    {
+      "id": "africa_sportytv_africa",
+      "name": "SportyTV (Africa)",
+      "country": "Africa",
+      "tz": "Africa/Lagos",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.sportytv.com/"
+    },
     {
       "id": "albania_art_sport_1",
       "name": "Art Sport 1",
@@ -482,6 +492,76 @@
       "link": "https://www.bhrt.ba/"
     },
     {
+      "id": "brasile_cazetv_youtube",
+      "name": "CazéTV (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@CazeTV"
+    },
+    {
+      "id": "brasile_espn_brasil_youtube",
+      "name": "ESPN Brasil (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@espnbrasil"
+    },
+    {
+      "id": "brasile_ge_tv_youtube",
+      "name": "GE TV (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@getv"
+    },
+    {
+      "id": "brasile_jovem_pan_esportes_youtube",
+      "name": "Jovem Pan Esportes (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@jovempanesportes"
+    },
+    {
+      "id": "brasile_romario_tv_youtube",
+      "name": "Romário TV (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@RomarioTV"
+    },
+    {
+      "id": "brasile_sportynet_youtube",
+      "name": "SportyNet (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@sportynetbrasil"
+    },
+    {
+      "id": "brasile_tnt_sports_brasil_youtube",
+      "name": "TNT Sports Brasil (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@TNTSportsBR"
+    },
+    {
       "id": "bulgaria_bnt_3",
       "name": "BNT 3",
       "country": "Bulgaria",
@@ -560,6 +640,126 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://gem.cbc.ca/live"
+    },
+    {
+      "id": "canada_sportsnet_youtube",
+      "name": "Sportsnet (YouTube)",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@SPORTSNET"
+    },
+    {
+      "id": "canada_sportsnet_360",
+      "name": "Sportsnet 360",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_sportsnet_east",
+      "name": "Sportsnet East",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_sportsnet_one",
+      "name": "Sportsnet One",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_sportsnet_ontario",
+      "name": "Sportsnet Ontario",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_sportsnet_pacific",
+      "name": "Sportsnet Pacific",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_sportsnet_west",
+      "name": "Sportsnet West",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://watch.sportsnet.ca/"
+    },
+    {
+      "id": "canada_tsn_1",
+      "name": "TSN 1",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/live"
+    },
+    {
+      "id": "canada_tsn_2",
+      "name": "TSN 2",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/live"
+    },
+    {
+      "id": "canada_tsn_3",
+      "name": "TSN 3",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/live"
+    },
+    {
+      "id": "canada_tsn_4",
+      "name": "TSN 4",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/live"
+    },
+    {
+      "id": "canada_tsn_5",
+      "name": "TSN 5",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/live"
     },
     {
       "id": "croazia_arena_sport_1_hr",
@@ -730,6 +930,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.dazn.com/en-BE/home"
+    },
+    {
+      "id": "dazn_free_canada_dazn_app_gratis_ca",
+      "name": "DAZN App Gratis (CA)",
+      "country": "DAZN Free Canada",
+      "tz": "America/Toronto",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dazn.com/en-CA/home"
     },
     {
       "id": "dazn_free_germania_dazn_app_gratis_de",
@@ -1622,6 +1832,96 @@
       "link": "https://www.magentatv.gr/"
     },
     {
+      "id": "grecia_nova_sports_1",
+      "name": "Nova Sports 1",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_2",
+      "name": "Nova Sports 2",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_3",
+      "name": "Nova Sports 3",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_4",
+      "name": "Nova Sports 4",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_5",
+      "name": "Nova Sports 5",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_6",
+      "name": "Nova Sports 6",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_news",
+      "name": "Nova Sports News",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_prime",
+      "name": "Nova Sports Prime",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
+      "id": "grecia_nova_sports_start",
+      "name": "Nova Sports Start",
+      "country": "Grecia",
+      "tz": "Europe/Athens",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.novasports.gr/"
+    },
+    {
       "id": "inghilterra_bbc_one",
       "name": "BBC One",
       "country": "Inghilterra",
@@ -1660,6 +1960,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.bbc.co.uk/iplayer/live/bbctwo"
+    },
+    {
+      "id": "inghilterra_bbc_iplayer",
+      "name": "BBC iPlayer",
+      "country": "Inghilterra",
+      "tz": "Europe/London",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.bbc.co.uk/iplayer/categories/sport/featured"
     },
     {
       "id": "inghilterra_channel_4",
@@ -1972,6 +2282,16 @@
       "link": "https://tv.comofootball.com/"
     },
     {
+      "id": "italia_corriere_dello_sport_tv_youtube",
+      "name": "Corriere dello Sport TV (YouTube)",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@corrieredellosport"
+    },
+    {
       "id": "italia_dazn_1_it",
       "name": "DAZN 1 IT",
       "country": "Italia",
@@ -2140,6 +2460,26 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.la7.it/dirette-tv"
+    },
+    {
+      "id": "italia_lega_volley_femminile_youtube_it",
+      "name": "Lega Volley Femminile (YouTube IT)",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@legavolleyfemminile"
+    },
+    {
+      "id": "italia_lega_volley_femminile_youtube_mondo",
+      "name": "Lega Volley Femminile (YouTube Mondo)",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@legavolleyfemminile"
     },
     {
       "id": "italia_mediaset_infinity",
@@ -2462,74 +2802,44 @@
       "link": "https://tv8.it/streaming"
     },
     {
-      "id": "lettonia_setanta_sports_1_lv",
-      "name": "Setanta Sports 1 LV",
+      "id": "lettonia_go3_sport_1",
+      "name": "Go3 Sport 1",
       "country": "Lettonia",
       "tz": "Europe/Riga",
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
+      "link": "https://go3.lv/sport"
     },
     {
-      "id": "lettonia_setanta_sports_2_lv",
-      "name": "Setanta Sports 2 LV",
+      "id": "lettonia_go3_sport_2",
+      "name": "Go3 Sport 2",
       "country": "Lettonia",
       "tz": "Europe/Riga",
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
+      "link": "https://go3.lv/sport"
     },
     {
-      "id": "lituania_setanta_sports_lt",
-      "name": "Setanta Sports LT",
+      "id": "lettonia_go3_sport_3",
+      "name": "Go3 Sport 3",
+      "country": "Lettonia",
+      "tz": "Europe/Riga",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://go3.lv/sport"
+    },
+    {
+      "id": "lituania_go3_sport_1_lt",
+      "name": "Go3 Sport 1 LT",
       "country": "Lituania",
       "tz": "Europe/Vilnius",
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "mena_4k_hdr_200x200_1_ar",
-      "name": "4K-HDR-200x200-1_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_4k_hdr_200x200_1_en",
-      "name": "4K-HDR-200x200-1_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_4k_digital_mono_ar",
-      "name": "4k_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_4k_digital_mono_en",
-      "name": "4k_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
+      "link": "https://go3.lt/sport"
     },
     {
       "id": "mena_alkass_1_ar",
@@ -3612,6 +3922,16 @@
       "link": "https://www.tvnz.co.nz/livetv"
     },
     {
+      "id": "nuova_zelanda_tvnz_plus",
+      "name": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "tz": "Pacific/Auckland",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tvnz.co.nz/livetv"
+    },
+    {
       "id": "olanda_nos_nl",
       "name": "NOS.nl",
       "country": "Olanda",
@@ -4102,6 +4422,16 @@
       "link": "https://sport.ceskatelevize.cz/"
     },
     {
+      "id": "rep_ceca_ct_sport_plus_ivysilani",
+      "name": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ceskatelevize.cz/ivysilani/"
+    },
+    {
       "id": "romania_digi_sport_1",
       "name": "Digi Sport 1",
       "country": "Romania",
@@ -4422,6 +4752,36 @@
       "link": "https://www.tvarenasport.com/"
     },
     {
+      "id": "setanta_eurasia_setanta_sports_1_eurasia",
+      "name": "Setanta Sports 1 Eurasia",
+      "country": "Setanta Eurasia",
+      "tz": "Asia/Tbilisi",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "setanta_eurasia_setanta_sports_2_eurasia",
+      "name": "Setanta Sports 2 Eurasia",
+      "country": "Setanta Eurasia",
+      "tz": "Asia/Tbilisi",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
+      "id": "setanta_eurasia_setanta_sports_kz",
+      "name": "Setanta Sports KZ",
+      "country": "Setanta Eurasia",
+      "tz": "Asia/Almaty",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://app.setantasports.com/"
+    },
+    {
       "id": "slovacchia_eurosport_1_sk",
       "name": "Eurosport 1 SK",
       "country": "Slovacchia",
@@ -4460,6 +4820,36 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.stvr.sk/televizia/sport"
+    },
+    {
+      "id": "spagna_be_mad",
+      "name": "Be Mad",
+      "country": "Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.mitele.es/directo/bemad/"
+    },
+    {
+      "id": "spagna_cayotv_youtube",
+      "name": "CayoTV (YouTube)",
+      "country": "Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@CayoTV"
+    },
+    {
+      "id": "spagna_cuatro",
+      "name": "Cuatro",
+      "country": "Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.mitele.es/directo/cuatro/"
     },
     {
       "id": "spagna_dazn_1_es",
@@ -4792,6 +5182,16 @@
       "link": "https://www.movistarplus.es/"
     },
     {
+      "id": "spagna_mediaset_infinity_es",
+      "name": "Mediaset Infinity ES",
+      "country": "Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.mitele.es/"
+    },
+    {
       "id": "spagna_teledeporte",
       "name": "Teledeporte",
       "country": "Spagna",
@@ -4800,6 +5200,26 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.rtve.es/play/videos/directo/teledeporte/"
+    },
+    {
+      "id": "svezia_eurosport_1_se",
+      "name": "Eurosport 1 SE",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.se/"
+    },
+    {
+      "id": "svezia_eurosport_2_se",
+      "name": "Eurosport 2 SE",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.se/"
     },
     {
       "id": "svezia_svt_1",
@@ -5082,6 +5502,16 @@
       "link": "https://www.cwtv.com/"
     },
     {
+      "id": "usa_tubi_fox_fast",
+      "name": "Tubi (FOX FAST)",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tubitv.com/live"
+    },
+    {
       "id": "usa_usa_network",
       "name": "USA Network",
       "country": "USA",
@@ -5110,116 +5540,6 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.trutv.com/"
-    },
-    {
-      "id": "ucraina_setanta_qazaqstan_cis",
-      "name": "Setanta Qazaqstan [CIS]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_1_hd_eu",
-      "name": "Setanta Sports 1 HD [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_1_ua",
-      "name": "Setanta Sports 1 UA",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_1_eu",
-      "name": "Setanta Sports 1 [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_2_hd_eu",
-      "name": "Setanta Sports 2 HD [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_2_ua",
-      "name": "Setanta Sports 2 UA",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_2_eu",
-      "name": "Setanta Sports 2 [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_premium_eu",
-      "name": "Setanta Sports Premium (на укр.) [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_ukraine_plus_eu",
-      "name": "Setanta Sports Ukraine + (на укр.) [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_ukraine_plus_ua_ru",
-      "name": "Setanta Sports Ukraine + [UA-RU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "ucraina_setanta_sports_ukraine_eu",
-      "name": "Setanta Sports Ukraine [EU]",
-      "country": "Ucraina",
-      "tz": "Europe/Kyiv",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
     },
     {
       "id": "ungheria_eurosport_1_hu",
