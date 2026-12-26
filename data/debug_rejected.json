@@ -1,37 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T12:26:38.428793Z",
+  "generated_at_utc": "2026-12-26T12:29:43.593358Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-28",
-      "time": "10:00",
-      "sport": "Sci Alpino",
-      "title": "Giant Slalom (Women) - Race 1",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:30",
-      "sport": "Sci Alpino",
-      "title": "Downhill (Men)",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Giant Slalom (Women) - Race 2",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
     {
       "date": "2026-12-26",
       "time": "21:30",
@@ -1960,7 +1930,7 @@
       "channel": "Go3 Sport 1",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -1970,7 +1940,7 @@
       "channel": "Go3 Sport 1",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2080,7 +2050,7 @@
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2090,7 +2060,7 @@
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2160,7 +2130,7 @@
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2170,7 +2140,7 @@
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "winter_off_hours"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2220,7 +2190,7 @@
       "channel": "Go3 Sport 3",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "history_replay"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-26",
@@ -2230,7 +2200,7 @@
       "channel": "Go3 Sport 3",
       "country": "Lettonia",
       "source": "epg:Lettonia",
-      "reason": "history_replay"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-26",
@@ -2654,6 +2624,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "00:14",
+      "sport": "Motorsport",
+      "title": "Código MotoGP",
+      "channel": "DAZN 1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "16:56",
       "sport": "Calcio",
       "title": "Premier Corner by Guinness 0.0: Pedro Rodríguez, la grandeza no entiende de escenarios",
@@ -2764,13 +2744,103 @@
     },
     {
       "date": "2026-12-27",
+      "time": "00:40",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Mónaco: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:40",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Canadá: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:35",
+      "sport": "Motorsport",
+      "title": "F1 - GP de los Países Bajos: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:30",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Italia: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "13:35",
       "sport": "Motorsport",
       "title": "Código F1",
       "channel": "DAZN F1 ES",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "history_replay"
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:55",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Hungría: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "sport": "Motorsport",
+      "title": "F1 - GP de España: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Miami: F1 | GP de Miami",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:50",
+      "sport": "Motorsport",
+      "title": "F1 - GP de Arabia Saudí: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:45",
+      "sport": "Motorsport",
+      "title": "F1 - GP de España: Carrera",
+      "channel": "DAZN F1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -3020,7 +3090,7 @@
       "channel": "Eurosport 1 ES",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "venue_or_session_mismatch"
+      "reason": "eurosport_unverified"
     },
     {
       "date": "2026-12-26",
@@ -3030,7 +3100,7 @@
       "channel": "Eurosport 1 ES",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "venue_or_session_mismatch"
+      "reason": "eurosport_unverified"
     },
     {
       "date": "2026-12-26",
@@ -4440,7 +4510,7 @@
       "channel": "Eurosport 1 PT",
       "country": "Portogallo",
       "source": "epg:Portogallo",
-      "reason": "venue_or_session_mismatch"
+      "reason": "eurosport_unverified"
     },
     {
       "date": "2026-12-26",
@@ -4490,7 +4560,7 @@
       "channel": "Eurosport 1 PT",
       "country": "Portogallo",
       "source": "epg:Portogallo",
-      "reason": "venue_or_session_mismatch"
+      "reason": "eurosport_unverified"
     },
     {
       "date": "2026-12-27",
@@ -5194,6 +5264,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "14:20",
+      "sport": "Ciclismo",
+      "title": "Campeonato do Mundo de BTT - Madrid - Qualificação 1",
+      "channel": "Sport TV 4",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "16:20",
       "sport": "Ciclismo",
       "title": "Campeonato do Mundo de BTT - Madrid - Qualificação 2 + Final",
@@ -5564,6 +5644,46 @@
     },
     {
       "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Motorsport",
+      "title": "F1 Academy 2026 - Las Vegas, Reverse Grid Race",
+      "channel": "DAZN 5 PT",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:55",
+      "sport": "Motorsport",
+      "title": "F1 Academy 2026 - Las Vegas, Feature Race",
+      "channel": "DAZN 5 PT",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:50",
+      "sport": "Motorsport",
+      "title": "Fórmula 1 2026 - Etihad Airways Abu Dhabi GP - Qualificação: Fia F1 World Championship 2026",
+      "channel": "DAZN 5 PT",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:15",
+      "sport": "Motorsport",
+      "title": "Fórmula 1 2026 - Etihad Airways Abu Dhabi GP - Corrida: Fia F1 World Championship 2026",
+      "channel": "DAZN 5 PT",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "21:05",
       "sport": "Golf",
       "title": "Deutsche Tourenwagen Masters 2026 - Hockenheimring - Race 2",
@@ -5571,6 +5691,16 @@
       "country": "Portogallo",
       "source": "epg:Portogallo",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:45",
+      "sport": "Motorsport",
+      "title": "F1: Best Race Starts 2026 - Best Race Starts - Fórmula 1 Etihad Airways Abu Dhabi GP 2026",
+      "channel": "DAZN 5 PT",
+      "country": "Portogallo",
+      "source": "epg:Portogallo",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -5871,136 +6001,6 @@
       "country": "Portogallo",
       "source": "epg:Portogallo",
       "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "09:55",
-      "sport": "Calcio",
-      "title": "Premier League The Big Interview 26/27 - Ep18",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "10:25",
-      "sport": "Calcio",
-      "title": "La Liga Futures 2026-2027: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "Premier League 26/27 - Ipswich Town x Brentford: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "La Liga EA Sports 2026-27 - Deportivo de La Coruña x Real Madrid: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "18:25",
-      "sport": "Calcio",
-      "title": "La Liga Futures 2026-2027: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "20:40",
-      "sport": "Calcio",
-      "title": "Rico Momento",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Premier League 26/27 - Aston Villa x Leeds United: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "23:00",
-      "sport": "Calcio",
-      "title": "UEFA Champions League 26/27 - Roma x Sporting: 2627",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "Premier League 26/27 - Brentford x Newcastle United: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "UEFA Conference League 26/27 - Pafos x Hearts: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:00",
-      "sport": "Calcio",
-      "title": "Bundesliga 26/27 - Mainz 05 x Colónia: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "La Liga EA Sports 2026-27 - Ath. Bilbao x Bétis: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "UEFA Champions League 26/27 - B. Munique x Slavia Praga: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
     }
   ]
 }
