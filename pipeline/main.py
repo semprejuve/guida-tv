@@ -20,6 +20,7 @@ from pipeline.tv_sources.free_promos import fetch_free_promos
 _SOURCE_PRIORITY = {
     "nhl_api": 0,
     "mlb_statsapi": 0,
+    "iihf_u20": 0,
     "espn_api": 1,
     "espn_cricket": 1,
     "espn_tennis": 1,
@@ -46,7 +47,6 @@ def _absorb_fixture(winner: Fixture, other: Fixture) -> None:
 
 
 def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
-    # Ordina per priorità sorgente e ricchezza nota così il record migliore vince sempre
     ordered = sorted(
         fixtures,
         key=lambda fx: (_SOURCE_PRIORITY.get(fx.source, 9), -len(fx.extra_note), -len(fx.venue)),
@@ -86,7 +86,7 @@ async def run_pipeline() -> int:
     history_index = load_history(cfg)
     manual_added, manual_hidden = load_manual_events(cfg)
 
-    async with AsyncHttpClient(max_connections=32, max_epgshare=6) as client:
+    async with AsyncHttpClient(max_connections=24, max_epgshare=2) as client:
         (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps), (epg_sightings, epg_reps) = await asyncio.gather(
             fetch_all_sport_apis(client, cfg),
             fetch_all_calendars(client, cfg),
