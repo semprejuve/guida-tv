@@ -152,7 +152,6 @@ jobs:
   extra_news:
     runs-on: ubuntu-latest
     timeout-minutes: 6
-    if: hashFiles('sezioni_extra.py') != ''
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -169,8 +168,10 @@ jobs:
 
       - name: Esegui sezioni extra
         run: |
-          if ! python -u sezioni_extra.py; then
-            echo "⚠️ Errore parziale in sezioni_extra.py (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f sezioni_extra.py ]; then
+            if ! python -u sezioni_extra.py; then
+              echo "⚠️ Errore parziale in sezioni_extra.py (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+            fi
           fi
 
       - name: Filtra JSON validi
