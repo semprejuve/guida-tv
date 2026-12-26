@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T17:21:11.839810Z",
+  "generated_at_utc": "2026-12-26T17:23:57.791287Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -685,12 +685,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "mena_bein_sports_5_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "polonia_tvp_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -811,12 +805,6 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_3_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -947,12 +935,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -1061,12 +1043,6 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_4_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1203,12 +1179,6 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

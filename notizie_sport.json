@@ -1,7 +1,19 @@
 {
-  "aggiornato": "26/12/2026 18:22",
+  "aggiornato": "26/12/2026 18:25",
   "totale": 90,
   "notizie": [
+    {
+      "titolo": "Video | Come è nata la Ferrari 296 GT Modificata: ecco il dietro le quinte",
+      "riassunto": "Ogni Ferrari nasconde una storia dietro il proprio sviluppo. La 296 GT Modificata non fa eccezione. Dalle prime fasi di sviluppo ai test in pista, scopri il lavoro dietro le quinte dell’ultima creazione di Maranello attraverso le testimonianze e le esperienze delle persone che hanno contribuito a darle vita. Tra ingegneri e...",
+      "url": "https://it.motorsport.com/gt/news/video-come-e-nata-la-ferrari-296-gt-modificata-ecco-il-dietro-le-quinte/10882258/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
+      "fonte": "Motorsport IT",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Formula 1",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "18:23",
+      "ts": 1798305804
+    },
     {
       "titolo": "Andy Murray propone la rivoluzione: “Nuovo sistema per il ranking. Si lamentano dei calendari, poi fanno le esibizioni…”",
       "riassunto": "Andy Murray ha rilasciato una lunga intervista a The Tennis Podcast, soffermandosi su alcuni aspetti che il tennis deve affrontare e correggere per compiere un importante salto in avanti. L’ex giocatore britannico si è inizialmente soffermato sulle sempre frequenti polemiche sul calendario: “ Molti giocatori si limitano a seguire il...",
@@ -1069,18 +1081,6 @@
       "data_str": "25/12/2026",
       "ora_str": "11:00",
       "ts": 1798192840
-    },
-    {
-      "titolo": "World Team Challenge biathlon 2026: chi parteciperà? Le coppie confermate per Gelsenkirchen",
-      "riassunto": "C’è un appuntamento che, per collocazione temporale e impatto mediatico, rappresenta da quasi un quarto di secolo uno spartiacque imprescindibile nel calendario degli sport invernali: la World Team Challenge alla Veltins-Arena di Gelsenkirchen. Giunta alla sua ventiquattresima edizione, la kermesse della Ruhr – in programma mercoledì...",
-      "url": "https://www.oasport.it/2026/12/world-team-challenge-biathlon-2026-chi-partecipera-le-coppie-confermate-per-gelsenkirchen/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "11:00",
-      "ts": 1798192809
     }
   ]
 }
