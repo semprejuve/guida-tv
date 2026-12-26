@@ -578,3 +578,9 @@ countries:
     channels:
       "TVNZ Duke": {tier: free, link: "https://www.tvnz.co.nz/livetv", aliases: ["duke"]}
       "TVNZ+": {tier: free, sport_only: true, link: "https://www.tvnz.co.nz/livetv", aliases: ["tvnz plus", "tvnz+"]}
+
+  Giappone:
+    tz: "Asia/Tokyo"
+    epg_url: ""
+    channels:
+      "ABEMA": {tier: free, sport_only: true, link: "https://abema.tv/video/genre/sports", aliases: ["abema tv", "abema sports"]}    
