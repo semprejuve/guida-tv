@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T19:03:54.869162Z",
+  "updated_at_utc": "2026-12-26T19:10:05.093841Z",
   "retention_days": 30,
-  "count": 144,
+  "count": 149,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -28,12 +28,28 @@
       "start_utc": "2026-12-26T07:05:00Z"
     },
     {
+      "sig": "sci alpino|coppadelmondo-scialpino|w",
+      "start_utc": "2026-12-26T09:30:00Z"
+    },
+    {
       "sig": "tennis|tennis-thesixsemifinaleandreevaswiatek|",
       "start_utc": "2026-12-26T09:30:00Z"
     },
     {
       "sig": "cricket|melbournestars-perthscorchers|",
       "start_utc": "2026-12-26T10:15:00Z"
+    },
+    {
+      "sig": "sci alpino|coppadelmondo-scialpino|m",
+      "start_utc": "2026-12-26T11:00:00Z"
+    },
+    {
+      "sig": "golf|judo-worldjudomastersfinalblock|",
+      "start_utc": "2026-12-26T12:00:00Z"
+    },
+    {
+      "sig": "salto con gli sci|saltocongliscicoppadelmondohs140femminilea|w",
+      "start_utc": "2026-12-26T12:15:00Z"
     },
     {
       "sig": "calcio|astonvilla-leeds|",
@@ -89,6 +105,10 @@
     },
     {
       "sig": "football americano|northwesternwildcats-virginiacavaliers|",
+      "start_utc": "2026-12-26T17:00:00Z"
+    },
+    {
+      "sig": "nuoto|islallstarmatchalondra-nuoto|",
       "start_utc": "2026-12-26T17:00:00Z"
     },
     {

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T19:03:54.869162Z",
+  "generated_at_utc": "2026-12-26T19:10:05.093841Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 143,
+  "count": 148,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -281,6 +281,29 @@
       ]
     },
     {
+      "id": "sci_alpino:2026-12-26:coppadelmondo-scialpino_w",
+      "start_utc": "2026-12-26T09:30:00Z",
+      "end_utc_est": "2026-12-26T11:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "10:30",
+      "sport": "Sci Alpino",
+      "competition": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: SuperG femminile a St. Moritz",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "tennis:2026-12-26:tennis-thesixsemifinaleandreevaswiatek_",
       "start_utc": "2026-12-26T09:30:00Z",
       "end_utc_est": "2026-12-26T12:30:00Z",
@@ -329,6 +352,75 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2026-12-26:coppadelmondo-scialpino_m",
+      "start_utc": "2026-12-26T11:00:00Z",
+      "end_utc_est": "2026-12-26T12:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "12:00",
+      "sport": "Sci Alpino",
+      "competition": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "golf:2026-12-26:judo-worldjudomastersfinalblock_",
+      "start_utc": "2026-12-26T12:00:00Z",
+      "end_utc_est": "2026-12-26T16:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "13:00",
+      "sport": "Golf",
+      "competition": "Golf",
+      "title": "Judo – World Judo Masters, Final Block",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Torneo internazionale di golf: quattro giri decisivi su percorsi tecnici tra birdie, fairway stretti e green velocissimi.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_max",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci:2026-12-26:saltocongliscicoppadelmondohs140femminilea_w",
+      "start_utc": "2026-12-26T12:15:00Z",
+      "end_utc_est": "2026-12-26T13:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "13:15",
+      "sport": "Salto con gli Sci",
+      "competition": "Salto con gli Sci",
+      "title": "Salto con gli sci – Coppa del Mondo: HS140 femminile a Engelberg. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Salto con gli Sci: sfide su trampolini storici dove contano stacco, volo e telemark; grande tradizione austro-tedesca, norvegese e polacca.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1003,6 +1095,29 @@
       ]
     },
     {
+      "id": "nuoto:2026-12-26:islallstarmatchalondra-nuoto_",
+      "start_utc": "2026-12-26T17:00:00Z",
+      "end_utc_est": "2026-12-26T19:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:00",
+      "sport": "Nuoto",
+      "competition": "Nuoto",
+      "title": "Nuoto – ISL All Star Match a Londra",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Grande evento internazionale di nuoto: gare ad alta velocità tra primati mondiali e protagonisti azzurri (Ceccon, Paltrinieri, Martinenghi, Quadarella, Pilato).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-26:kvcwesterlo-ohleuven",
       "start_utc": "2026-12-26T17:15:00Z",
       "end_utc_est": "2026-12-26T19:15:00Z",
@@ -1014,7 +1129,7 @@
       "home": "OH Leuven",
       "away": "KVC Westerlo",
       "venue": "King Power at Den Dreef Stadion",
-      "note": "Record: OH Leuven (4-4-7) vs KVC Westerlo (5-2-8) • Impianto: King Power at Den Dreef Stadion (Leuven)",
+      "note": "Record: OH Leuven (4-5-7) vs KVC Westerlo (5-3-8) • Impianto: King Power at Den Dreef Stadion (Leuven)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

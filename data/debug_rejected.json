@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T19:03:54.869162Z",
+  "generated_at_utc": "2026-12-26T19:10:05.093841Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -694,40 +694,220 @@
     },
     {
       "date": "2026-12-26",
-      "time": "10:00",
+      "time": "06:01",
       "sport": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara maschile a Cortina d’Ampezzo. Diretta tv su RaiSport HD; diretta streaming su RaiPlay - Discovery+",
-      "channel": "HBO Max IT",
+      "title": "Slittino – Coppa del Mondo: Doppio femminile a Yanqing. Diretta streaming",
+      "channel": "Discovery+",
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-26",
-      "time": "13:40",
-      "sport": "Ciclismo",
-      "title": "Ciclocross – Coppa del Mondo: Gara élite femminile ad Anversa. Diretta streaming su RaiPlay Sport 1 - Discovery+",
-      "channel": "HBO Max IT",
+      "time": "07:44",
+      "sport": "Bob & Skeleton",
+      "title": "Slittino – Coppa del Mondo: Doppio maschile a Yanqing. Diretta streaming",
+      "channel": "Discovery+",
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, prova di salto. Diretta streaming",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "09:32",
+      "sport": "Bob & Skeleton",
+      "title": "Slittino – Coppa del Mondo: Singolo femminile a Yanqing. Diretta streaming",
+      "channel": "Discovery+",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "10:00",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, prova di salto. Diretta streaming",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "10:00",
+      "sport": "Bob & Skeleton",
+      "title": "Skeleton – Coppa del Mondo: Gara maschile a Cortina d’Ampezzo",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "12:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Calcio – 2. Bundesliga: St. Pauli-Hertha Berlino",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Bob & Skeleton",
+      "title": "Bob – Coppa del Mondo: Bob a 2 maschile a Cortina d’Ampezzo",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Calcio – Premier League: Brentford-Newcastle",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Calcio – Championship: Birmingham-West Ham. Diretta streaming",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
       "time": "14:00",
       "sport": "Snooker & Darts",
-      "title": "Snooker – Scottish Open - semifinali. Diretta streaming su Eurosport 2 - Discovery+",
-      "channel": "HBO Max IT",
+      "title": "Snooker – Scottish Open, semifinali. Diretta streaming",
+      "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "calendar_rest_day"
     },
     {
       "date": "2026-12-26",
-      "time": "15:10",
-      "sport": "Ciclismo",
-      "title": "Ciclocross – Coppa del Mondo: Gara élite maschile ad Anversa. Diretta streaming su RaiPlay Sport 1 - Discovery+",
-      "channel": "HBO Max IT",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Calcio – Serie C: Sorrento-Potenza",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Rugby – United Rugby Championship: Zebre-Benetton",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:45",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, 10 km. Diretta streaming",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:30",
+      "sport": "Biathlon & Fondo",
+      "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, 5 km. Diretta streaming",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:30",
+      "sport": "Calcio",
+      "title": "Calcio – Bundesliga: Bayer Leverkusen-Eintracht Francoforte",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci – Coppa del Mondo: HS140 maschile a Engelberg. Diretta streaming",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Calcio – Premier League: Bournemouth-Coventry",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Calcio – Premier League: Manchester City-Hull City",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Calcio – Campionato inglese: Southampton-Blackburn. Diretta streaming",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Bob & Skeleton",
+      "title": "Skeleton – Coppa del Mondo: Gara a coppie miste a Cortina d’Ampezzo",
+      "channel": "Rai 2",
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "venue_or_session_mismatch"
@@ -735,12 +915,92 @@
     {
       "date": "2026-12-26",
       "time": "17:00",
-      "sport": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara a coppie miste a Cortina d’Ampezzo. Diretta tv su Rai 2; diretta streaming su RaiPlay - Discovery+",
-      "channel": "HBO Max IT",
+      "sport": "Calcio",
+      "title": "Basket – Serie A: Napoli-Varese. Diretta streaming",
+      "channel": "LBA TV",
       "country": "Italia",
       "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Calcio – Supercoppa araba: Al Qadsiah-Al Ahli. Diretta streaming",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Calcio – Serie C: Audace Cerignola-Bari",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Calcio – Premier League: Liverpool-Tottenham",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Calcio – Bundesliga: Lipsia-Borussia Dortmund",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Basket – Serie A: Tortona-Scafati. Diretta streaming",
+      "channel": "LBA TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Basket – Serie A: Udine-BC Roma. Diretta streaming",
+      "channel": "LBA TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Basket – Serie A: Cantù-Trento. Diretta streaming",
+      "channel": "LBA TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "Calcio – Serie A: Roma-Juventus",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -5738,266 +5998,6 @@
       "sport": "Calcio",
       "title": "FREC - IMOLA - G3",
       "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:20",
-      "sport": "Motorsport",
-      "title": "Speciale Rally-Dentro la Direzione Gara",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:40",
-      "sport": "Motorsport",
-      "title": "MLMC - Silverstone",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "05:39",
-      "sport": "Motorsport",
-      "title": "SPECIALE Rally - MIstero Set Up",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "07:50",
-      "sport": "Motorsport",
-      "title": "ALMS Cup - Le Castellet - G1",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:52",
-      "sport": "Sci Alpino",
-      "title": "Il Ggg Il Grande Gigante Gentile",
-      "channel": "Italia 1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:40",
-      "sport": "Snowboard",
-      "title": "Stag. 2026 - Snowboard",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:10",
-      "sport": "Salto con gli Sci",
-      "title": "Stag. 2026 - Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:15",
-      "sport": "Salto con gli Sci",
-      "title": "Stag. 2026 - Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:20",
-      "sport": "Snowboard",
-      "title": "Stag. 2026 - Snowboard",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Bob & Skeleton",
-      "title": "Stag. 2026 - Skeleton",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:50",
-      "sport": "Pattinaggio",
-      "title": "Stag. 2026 - Pattinaggio di Figura",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Nuoto",
-      "title": "Stag. 2026 - Nuoto",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:30",
-      "sport": "Snowboard",
-      "title": "Stag. 2026 - Snowboard",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:50",
-      "sport": "Vela",
-      "title": "Stag. 2026 - Tender",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:55",
-      "sport": "Calcio",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:30",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "00:45",
-      "sport": "Calcio",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "03:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "04:20",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Femminile",
-      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
