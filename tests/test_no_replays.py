@@ -9,7 +9,7 @@ import pytest
 from pipeline.config import AppConfig
 from pipeline.matcher import match_and_validate
 from pipeline.models import BroadcastSighting, CalendarSlot, Fixture, RunHealth
-from pipeline.text_utils import canon_pair
+from pipeline.text_utils import canon_pair, classify_sport, norm_team
 
 ROME = ZoneInfo("Europe/Rome")
 
@@ -153,3 +153,108 @@ def test_blocks_replays_and_accepts_live(cfg_christmas: AppConfig) -> None:
     assert rej_map["Ciclocross"] == "eurosport_unverified"
     assert rej_map["Muhammad Ali - Oscar Bonavena"] in ("block_keyword", "missing_live_tag")
     assert any(r["reason"] == "calendar_rest_day" for r in rejected)
+
+
+def test_user_reported_regressions(cfg_christmas: AppConfig) -> None:
+    el_utc = datetime(2026, 12, 26, 18, 45, tzinfo=ROME).astimezone(timezone.utc)
+    fixtures = [
+        Fixture(
+            id="basket:2026-12-26:fenerbahce-olimpiamilano",
+            sport="Basket",
+            competition="Eurolega",
+            start_utc=el_utc,
+            home="Fenerbahçe",
+            away="Olimpia Milano",
+            source="euroleague_api",
+            pair_keys=[canon_pair("Fenerbahçe", "Olimpia Milano")],  # type: ignore[list-item]
+        )
+    ]
+    sightings = [
+        _sighting(dt_rome=datetime(2026, 12, 26, 6, 0, tzinfo=ROME), sport="Basket", title="Eurofighters", channel_id="spagna_m_plus_deportes_1", channel_name="M+ Deportes 1", country="Spagna", has_live_flag=True),
+        _sighting(dt_rome=datetime(2026, 12, 26, 19, 30, tzinfo=ROME), sport="Basket", title="Prepartita", channel_id="italia_sky_sport_basket", channel_name="Sky Sport Basket", has_live_flag=True),
+        _sighting(dt_rome=datetime(2026, 12, 26, 22, 0, tzinfo=ROME), sport="Basket", title="Postpartita", channel_id="italia_sky_sport_uno", channel_name="Sky Sport Uno", has_live_flag=True),
+        _sighting(dt_rome=datetime(2026, 12, 25, 18, 0, tzinfo=ROME), sport="Basket", title="Dunk the Halls", channel_id="usa_espn2", channel_name="ESPN2", country="USA", has_live_flag=True),
+        _sighting(dt_rome=datetime(2026, 12, 26, 11, 0, tzinfo=ROME), sport="Basket", title="Denizli - Fenerbahçe", comp="BSL Turchia (Basket)", channel_id="serbia_arena_premium_2_rs", channel_name="Arena Premium 2 RS", country="Serbia", has_live_flag=True, pair=canon_pair("Denizli", "Fenerbahçe")),
+        _sighting(dt_rome=datetime(2026, 12, 26, 9, 40, tzinfo=ROME), sport="Calcio", title="Western Sydney Wanderers FC - Newcastle Jets", comp="A-League", channel_id="germania_sportdigital", channel_name="Sportdigital", country="Germania", source_kind="api_trusted", has_live_flag=True, pair=canon_pair("Western Sydney Wanderers FC", "Newcastle Jets")),
+        _sighting(dt_rome=datetime(2026, 12, 26, 15, 30, tzinfo=ROME), sport="Cricket", title="Bengaluru Strikers - Srinagar Ke Veer", comp="Indian Street Premier League", channel_id="inghilterra_sky_sports_cricket", channel_name="Sky Sports Cricket", country="Inghilterra", has_live_flag=True),
+        # Eurolega Fenerbahçe DEVE passare!
+        _sighting(dt_rome=datetime(2026, 12, 26, 18, 45, tzinfo=ROME), sport="Basket", title="Fenerbahçe - Olimpia Milano", comp="Eurolega", channel_id="italia_sky_sport_basket", channel_name="Sky Sport Basket", has_live_flag=True, pair=canon_pair("Fenerbahçe", "Olimpia Milano")),
+    ]
+    health = RunHealth(started_at_utc=cfg_christmas.now_utc)
+    events, rejected = match_and_validate(
+        cfg=cfg_christmas, fixtures=fixtures, calendar_slots=[], sightings=sightings,
+        history_index={}, manual_added=[], manual_hidden=[], health=health,
+    )
+    titles = {e.title for e in events}
+    assert titles == {"Fenerbahçe - Olimpia Milano"}
+    rej_titles = {r["title"] for r in rejected}
+    for bad in ("Eurofighters", "Prepartita", "Postpartita", "Dunk the Halls", "Denizli - Fenerbahçe", "Western Sydney Wanderers FC - Newcastle Jets", "Bengaluru Strikers - Srinagar Ke Veer"):
+        assert bad in rej_titles
+
+    # NBA TV non deve forzare NBL/BBL in NBA
+    assert classify_sport("South East Melbourne - Tasmania JackJumpers", "NBL", True, cfg_christmas.sports, "NBA TV") == "Basket"
+    assert classify_sport("Alba Berlin - Veolia Towers Hamburg", "BBL", True, cfg_christmas.sports, "NBA TV") == "Basket"
+
+
+def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
+    assert cfg_christmas.is_channel_blocked("Setanta Sports 1 UA", "Ucraina") is True
+    assert cfg_christmas.is_channel_blocked("Setanta Sports 1 Eurasia", "Setanta Eurasia") is False
+    assert cfg_christmas.is_channel_blocked("TSN 1", "Canada") is False
+    assert cfg_christmas.is_channel_blocked("Sportsnet One", "Canada") is False
+    assert cfg_christmas.is_channel_blocked("Nova Sports Prime", "Grecia") is False
+    assert cfg_christmas.is_channel_blocked("CCTV 5", "Cina") is True
+    assert cfg_christmas.is_channel_blocked("4K Digital Mono AR", "MENA") is True
+
+    assert canon_pair("Newcastle", "Manchester City") != canon_pair("Newcastle", "Manchester United")
+    assert norm_team("Adelaide United") != norm_team("Adelaide Strikers")
+    assert norm_team("Minnesota Golden Gophers") != norm_team("Minnesota Timberwolves")
+
+
+def test_calendar_subdisc_and_cricket_dedup(cfg_christmas: AppConfig) -> None:
+    crk_dt = datetime(2026, 12, 26, 0, 30, tzinfo=ROME).astimezone(timezone.utc)
+    fixtures = [
+        Fixture(
+            id="cricket:2026-12-26:australia-nuovazelanda",
+            sport="Cricket",
+            competition="New Zealand tour of Australia 2026/27",
+            start_utc=crk_dt,
+            home="Australia",
+            away="Nuova Zelanda",
+            source="espn_cricket",
+            pair_keys=[canon_pair("Australia", "Nuova Zelanda")],  # type: ignore[list-item]
+        )
+    ]
+    slots = [
+        CalendarSlot(
+            sport="Cricket",
+            competition="New Zealand tour of Australia 2026/27",
+            date_local="2026-12-26",
+            source="espn_cricket",
+            venues={"australia", "nuova zelanda", "new zealand tour of australia 2026/27"},
+            start_utc=crk_dt,
+            title="Australia - Nuova Zelanda",
+        ),
+        CalendarSlot(
+            sport="Motorsport",
+            competition="FIM X-Trial • Pamplona",
+            date_local="2026-12-27",
+            source="verified_calendar",
+            venues={"x-trial", "xtrial", "pamplona"},
+            subdisc="xtrial",
+            title="FIM X-Trial • Pamplona",
+        ),
+    ]
+    sightings = [
+        _sighting(dt_rome=datetime(2026, 12, 26, 0, 30, tzinfo=ROME), sport="Cricket", title="Australia - Nuova Zelanda", channel_id="inghilterra_sky_sports_cricket", channel_name="Sky Sports Cricket", country="Inghilterra", has_live_flag=True, pair=canon_pair("Australia", "Nuova Zelanda")),
+        _sighting(dt_rome=datetime(2026, 12, 26, 0, 30, tzinfo=ROME), sport="Cricket", title="New Zealand tour of Australia 2026/27", channel_id="inghilterra_tnt_sports_1", channel_name="TNT Sports 1", country="Inghilterra", has_live_flag=True),
+        _sighting(dt_rome=datetime(2026, 12, 27, 1, 0, tzinfo=ROME), sport="Motorsport", title="Formula 1: Gran Premio", channel_id="italia_sky_sport_f1", channel_name="Sky Sport F1", has_live_flag=True),
+    ]
+    health = RunHealth(started_at_utc=cfg_christmas.now_utc)
+    events, rejected = match_and_validate(
+        cfg=cfg_christmas, fixtures=fixtures, calendar_slots=slots, sightings=sightings,
+        history_index={}, manual_added=[], manual_hidden=[], health=health,
+    )
+    assert len(events) == 1
+    assert events[0].title == "Australia - Nuova Zelanda"
+    assert len(events[0].broadcasts) == 2
+    assert any(r["title"] == "Formula 1: Gran Premio" and r["reason"] == "venue_or_session_mismatch" for r in rejected)
