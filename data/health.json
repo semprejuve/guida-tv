@@ -1,11 +1,17 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.351702Z",
   "duration_sec": 162.7,
+=======
+  "generated_at_utc": "2026-12-26T17:54:56.626634Z",
+  "duration_sec": 182.67,
+>>>>>>> Stashed changes
   "fixtures_count": 205,
   "calendar_slots_count": 20,
-  "events_count": 126,
+  "events_count": 140,
   "sources_ok": 43,
+<<<<<<< Updated upstream
   "sources_warn": 14,
   "sources_dead": 2,
 =======
@@ -18,25 +24,35 @@
   "sources_warn": 14,
   "sources_dead": 1,
 >>>>>>> Stashed changes
+=======
+  "sources_warn": 15,
+  "sources_dead": 1,
+>>>>>>> Stashed changes
   "events_by_sport": {
-    "Calcio": 30,
+    "Calcio": 31,
     "Hockey su ghiaccio": 28,
     "NBA": 22,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     "Football Americano": 19,
 =======
     "Football Americano": 21,
     "Rugby": 10,
 >>>>>>> Stashed changes
+=======
+    "Football Americano": 21,
+    "Rugby": 11,
+>>>>>>> Stashed changes
     "Basket": 6,
+    "Cricket": 4,
     "Ciclismo": 4,
-    "Rugby": 4,
     "Snooker & Darts": 4,
     "Tennis": 3,
     "Boxe": 3,
     "Pallavolo": 3
   },
   "rejected_by_reason": {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     "strict_no_fixture": 2005,
     "no_calendar_slot_today": 1019,
@@ -60,7 +76,20 @@
     "excluded_division": 72,
     "block_keyword": 31,
 >>>>>>> Stashed changes
+=======
+    "strict_no_fixture": 2280,
+    "no_calendar_slot_today": 1252,
+    "low_quorum": 661,
+    "outside_fixture_window": 464,
+    "venue_or_session_mismatch": 323,
+    "eurosport_unverified": 148,
+    "missing_live_tag": 85,
+    "calendar_rest_day": 81,
+    "excluded_division": 72,
+    "block_keyword": 33,
+>>>>>>> Stashed changes
     "epg_conflict": 26,
+    "history_replay": 10,
     "studio_show_channel": 4
   },
   "sources": {
@@ -70,9 +99,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 723,
 =======
       "latency_ms": 780,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 776,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -82,9 +115,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 94424,
 =======
       "latency_ms": 84344,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 72678,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -94,9 +131,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 90718,
 =======
       "latency_ms": 80900,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 67498,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -106,9 +147,13 @@
       "raw_items": 45,
       "matched_items": 45,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 1653,
 =======
       "latency_ms": 1606,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 1582,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -118,9 +163,13 @@
       "raw_items": 5,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 41877,
 =======
       "latency_ms": 39299,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 45100,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -130,9 +179,13 @@
       "raw_items": 18,
       "matched_items": 4,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 136658,
 =======
       "latency_ms": 122151,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 133116,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -142,9 +195,13 @@
       "raw_items": 102,
       "matched_items": 1,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 84665,
 =======
       "latency_ms": 76210,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 98695,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -154,9 +211,13 @@
       "raw_items": 26,
       "matched_items": 4,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 159022,
 =======
       "latency_ms": 148214,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 176711,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -166,9 +227,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 57487,
 =======
       "latency_ms": 52539,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 60672,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -178,9 +243,13 @@
       "raw_items": 7,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 34429,
 =======
       "latency_ms": 31352,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 36460,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -190,9 +259,13 @@
       "raw_items": 132,
       "matched_items": 36,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 159888,
 =======
       "latency_ms": 148741,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 179412,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -202,9 +275,13 @@
       "raw_items": 241,
       "matched_items": 13,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 56066,
 =======
       "latency_ms": 51765,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 58458,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -214,9 +291,13 @@
       "raw_items": 83,
       "matched_items": 8,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 31012,
 =======
       "latency_ms": 28152,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 34491,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -226,9 +307,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 34777,
 =======
       "latency_ms": 31356,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 36590,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -238,9 +323,13 @@
       "raw_items": 314,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 144393,
 =======
       "latency_ms": 130199,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 129280,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -250,9 +339,13 @@
       "raw_items": 248,
       "matched_items": 22,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 154890,
 =======
       "latency_ms": 144053,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 136740,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -262,14 +355,19 @@
       "raw_items": 283,
       "matched_items": 7,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 57026,
 =======
       "latency_ms": 51448,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 60426,
 >>>>>>> Stashed changes
       "error": ""
     },
     "epg:Inghilterra": {
       "kind": "epg",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "status": "dead",
       "raw_items": 0,
@@ -283,6 +381,13 @@
       "latency_ms": 143038,
       "error": ""
 >>>>>>> Stashed changes
+=======
+      "status": "ok",
+      "raw_items": 818,
+      "matched_items": 74,
+      "latency_ms": 156831,
+      "error": ""
+>>>>>>> Stashed changes
     },
     "epg:Irlanda": {
       "kind": "epg",
@@ -290,9 +395,13 @@
       "raw_items": 2,
       "matched_items": 1,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 52101,
 =======
       "latency_ms": 47086,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 55884,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -302,9 +411,13 @@
       "raw_items": 687,
       "matched_items": 33,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 25669,
 =======
       "latency_ms": 23113,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 26946,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -314,9 +427,13 @@
       "raw_items": 57,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 11821,
 =======
       "latency_ms": 10822,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 12282,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -326,9 +443,13 @@
       "raw_items": 23,
       "matched_items": 2,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 10870,
 =======
       "latency_ms": 9842,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 11197,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -350,9 +471,13 @@
       "raw_items": 12,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 56269,
 =======
       "latency_ms": 50857,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 60965,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -362,9 +487,13 @@
       "raw_items": 13,
       "matched_items": 1,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 36234,
 =======
       "latency_ms": 32714,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 39581,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -374,9 +503,13 @@
       "raw_items": 3,
       "matched_items": 1,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 72788,
 =======
       "latency_ms": 66211,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 87745,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -386,9 +519,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 52310,
 =======
       "latency_ms": 47511,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 55906,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -398,9 +535,13 @@
       "raw_items": 704,
       "matched_items": 22,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 151800,
 =======
       "latency_ms": 139198,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 179147,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -410,9 +551,13 @@
       "raw_items": 332,
       "matched_items": 32,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 27270,
 =======
       "latency_ms": 24814,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 28960,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -422,9 +567,13 @@
       "raw_items": 65,
       "matched_items": 8,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 127852,
 =======
       "latency_ms": 114582,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 135232,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -434,9 +583,13 @@
       "raw_items": 44,
       "matched_items": 4,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 17887,
 =======
       "latency_ms": 16478,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 18592,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -446,9 +599,13 @@
       "raw_items": 781,
       "matched_items": 18,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 130394,
 =======
       "latency_ms": 115749,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 139322,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -458,21 +615,31 @@
       "raw_items": 90,
       "matched_items": 11,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 26681,
 =======
       "latency_ms": 24094,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 27739,
 >>>>>>> Stashed changes
       "error": ""
     },
     "epg:Spagna": {
       "kind": "epg",
       "status": "ok",
+<<<<<<< Updated upstream
       "raw_items": 22,
       "matched_items": 0,
 <<<<<<< Updated upstream
       "latency_ms": 146960,
 =======
       "latency_ms": 132732,
+>>>>>>> Stashed changes
+=======
+      "raw_items": 188,
+      "matched_items": 8,
+      "latency_ms": 139015,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -482,9 +649,13 @@
       "raw_items": 4,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 59505,
 =======
       "latency_ms": 53303,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 61594,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -494,9 +665,13 @@
       "raw_items": 67,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 33684,
 =======
       "latency_ms": 32262,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 33538,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -506,9 +681,13 @@
       "raw_items": 83,
       "matched_items": 9,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 160092,
 =======
       "latency_ms": 148933,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 180106,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -518,9 +697,13 @@
       "raw_items": 36,
       "matched_items": 8,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 26139,
 =======
       "latency_ms": 24077,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 28218,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -530,9 +713,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 90825,
 =======
       "latency_ms": 81745,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 67528,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -542,9 +729,13 @@
       "raw_items": 190,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 115551,
 =======
       "latency_ms": 105514,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 105007,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -554,9 +745,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 115529,
 =======
       "latency_ms": 105493,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 95277,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -566,9 +761,13 @@
       "raw_items": 3,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 87687,
 =======
       "latency_ms": 78767,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 65473,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -578,9 +777,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 94927,
 =======
       "latency_ms": 105483,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 134866,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -590,9 +793,13 @@
       "raw_items": 181,
       "matched_items": 155,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 96271,
 =======
       "latency_ms": 85797,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 124819,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -602,9 +809,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 90529,
 =======
       "latency_ms": 96545,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 65760,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -614,9 +825,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 6005,
 =======
       "latency_ms": 6001,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 6017,
 >>>>>>> Stashed changes
       "error": "TimeoutError:"
     },
@@ -634,9 +849,13 @@
       "raw_items": 5,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 91250,
 =======
       "latency_ms": 81652,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 68460,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -646,9 +865,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 86157,
 =======
       "latency_ms": 77677,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 63531,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -658,21 +881,31 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 956,
 =======
       "latency_ms": 1118,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 890,
 >>>>>>> Stashed changes
       "error": ""
     },
     "livesportsontv": {
       "kind": "tv_source",
       "status": "ok",
+<<<<<<< Updated upstream
       "raw_items": 16,
       "matched_items": 8,
 <<<<<<< Updated upstream
       "latency_ms": 96073,
 =======
       "latency_ms": 85793,
+>>>>>>> Stashed changes
+=======
+      "raw_items": 15,
+      "matched_items": 7,
+      "latency_ms": 84619,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -682,21 +915,29 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 86018,
 =======
       "latency_ms": 77474,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 63556,
 >>>>>>> Stashed changes
       "error": ""
     },
     "nhl_api": {
       "kind": "fixture",
       "status": "ok",
-      "raw_items": 71,
+      "raw_items": 25,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "latency_ms": 96120,
 =======
       "latency_ms": 122522,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 136910,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -706,9 +947,13 @@
       "raw_items": 15,
       "matched_items": 7,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 95288,
 =======
       "latency_ms": 85317,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 73330,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -718,21 +963,29 @@
       "raw_items": 6,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 87283,
 =======
       "latency_ms": 78954,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 65019,
 >>>>>>> Stashed changes
       "error": ""
     },
     "tvnz_nz": {
       "kind": "tv_source",
-      "status": "ok",
-      "raw_items": 5,
+      "status": "warn",
+      "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "latency_ms": 92911,
 =======
       "latency_ms": 78862,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 70161,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -742,9 +995,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 89677,
 =======
       "latency_ms": 80740,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 66706,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -760,11 +1017,16 @@
       "kind": "tv_source",
       "status": "ok",
       "raw_items": 38,
+<<<<<<< Updated upstream
       "matched_items": 35,
 <<<<<<< Updated upstream
       "latency_ms": 89308,
 =======
       "latency_ms": 80370,
+>>>>>>> Stashed changes
+=======
+      "matched_items": 25,
+      "latency_ms": 67435,
 >>>>>>> Stashed changes
       "error": ""
     }

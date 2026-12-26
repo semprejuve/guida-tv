@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:47",
 =======
   "aggiornato": "26/12/2026 18:51",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "26/12/2026 18:54",
 >>>>>>> Stashed changes
   "totale": 65,
   "notizie": [
@@ -129,6 +133,20 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
+      "titolo_orig": "",
+      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
+      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
+      "fonte": "Sporteconomy",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "14:09",
+      "ts": 1798117740,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -873,6 +891,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Netflix si aggiudica i diritti di trasmissione della Coppa del Mondo con un mega accordo da 4 miliardi di dollari - The Mirror US - Notizie, sport, celebrità e spettacolo",
+      "titolo_orig": "Netflix wins World Cup broadcast rights in mega $4 billion deal - The Mirror US - News, Sports, Celebrities and Showbiz",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmZBMkRtQlpCbzRYME9lcTRQSVl2SG5ESkJFSm1ablB4TmVvUE1tNzh1VFA5ZFc0dmNaSjNPOV9zcjBuUENpMTJobXZQdzVXMUE1UFN2eWRvcVVwLXJtTTREOWVMckJ0VWNnQXVudm05UmRGUUpEcWtPVl9mREc4MnhwUdIBiAFBVV95cUxPQWVFbHR0T2NQT0dqbjhvUl8tRmVacWRHM2d2cDBYWk1PZ3hwbFVDdFNHNjlnLTAwUERxeG9NRjhXTVlCSk9ZdHdwZ1lPSlNUSXc1X0NnaXpmMFIxd256UFM5d0xmQzhuN3laTkplbFRVSGJXZGQtS2tCRUNnRTRjcF9tNVVqb0ZR?oc=5",
+      "fonte": "The Mirror US - News, Sports, Celebrities and Showbiz",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "23:36",
+      "ts": 1797546960,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Il 2026 in rassegna: l’anno del business sportivo in affari",
       "titolo_orig": "2026 in review: The sports business year in deals",
       "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
@@ -936,6 +970,7 @@
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
     },
     {
       "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
@@ -998,6 +1033,8 @@
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     }
   ]
