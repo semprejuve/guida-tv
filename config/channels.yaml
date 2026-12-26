@@ -575,6 +575,7 @@ countries:
   Nuova Zelanda:
     tz: "Pacific/Auckland"
     epg_url: "https://i.mjh.nz/nz/epg.xml.gz"
+    epg_fallback_url: "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz"
     channels:
       "TVNZ Duke": {tier: free, link: "https://www.tvnz.co.nz/livetv", aliases: ["duke"]}
       "TVNZ+": {tier: free, sport_only: true, link: "https://www.tvnz.co.nz/livetv", aliases: ["tvnz plus", "tvnz+"]}
