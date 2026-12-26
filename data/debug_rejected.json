@@ -1,7 +1,37 @@
 {
-  "generated_at_utc": "2026-12-26T12:23:39.927985Z",
+  "generated_at_utc": "2026-12-26T12:26:38.428793Z",
   "sample_count": 600,
   "rejected": [
+    {
+      "date": "2026-12-28",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Giant Slalom (Women) - Race 1",
+      "channel": "CBC Gem",
+      "country": "Canada",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "sport": "Sci Alpino",
+      "title": "Downhill (Men)",
+      "channel": "CBC Gem",
+      "country": "Canada",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Giant Slalom (Women) - Race 2",
+      "channel": "CBC Gem",
+      "country": "Canada",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
     {
       "date": "2026-12-26",
       "time": "21:30",
@@ -5967,36 +5997,6 @@
       "time": "09:00",
       "sport": "Calcio",
       "title": "UEFA Champions League 26/27 - B. Munique x Slavia Praga: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:50",
-      "sport": "Calcio",
-      "title": "Top Ou Nem Por Isso 2026/27: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:40",
-      "sport": "Calcio",
-      "title": "La Liga EA Sports 2026-27 - Valência x Espanyol: 2627",
-      "channel": "DAZN 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "UEFA Conference League 26/27 - Sporting Braga x Egnatia Rrogozhinë: 2627",
       "channel": "DAZN 2 PT",
       "country": "Portogallo",
       "source": "epg:Portogallo",

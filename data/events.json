@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T12:23:39.927985Z",
+  "generated_at_utc": "2026-12-26T12:26:38.428793Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 131,
+  "count": 133,
   "events": [
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
@@ -42,12 +42,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Minnesota Timberwolves (21-11) vs Oklahoma City Thunder (17-14) • Impianto: Target Center (Minneapolis) • Impianto: Target Center",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
@@ -102,6 +96,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "brasile_ge_tv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -153,12 +153,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Denver Nuggets (17-12) • Impianto: Chase Center (San Francisco) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
@@ -262,6 +256,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -816,6 +816,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -929,6 +935,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -1038,6 +1050,12 @@
         {
           "channel_id": "croazia_arena_sport_3_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -1174,6 +1192,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -1412,6 +1436,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -1494,6 +1524,35 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:ospreys-scarlets",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc_est": "2026-12-26T19:25:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Ospreys - Scarlets",
+      "home": "Ospreys",
+      "away": "Scarlets",
+      "venue": "St Helen's Rugby and Cricket Ground",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ospreys (LWLLW) vs Scarlets (LLLLL) • Impianto: St Helen's Rugby and Cricket Ground (Swansea) • Impianto: St Helen's Rugby and Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_bbc_iplayer",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_s4c",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1831,6 +1890,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -2763,13 +2828,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "12:30",
       "sport": "Calcio",
-      "competition": "Serie BKT",
+      "competition": "Serie B",
       "title": "Modena - Palermo",
-      "home": "Modena",
-      "away": "Palermo",
-      "venue": "Alberto Braglia",
-      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Modena (12-3-3) vs Palermo (12-5-1) • Impianto: Alberto Braglia (Modena) • Impianto: Alberto Braglia",
-      "validation": "fixture_exact",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -2782,12 +2847,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -3110,6 +3169,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:albaberlin-veoliatowershamburg",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Basket",
+      "competition": "Alba Berlin",
+      "title": "Alba Berlin - Veolia Towers Hamburg",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_nba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-27:bundesligabasketball",
       "start_utc": "2026-12-27T14:00:00Z",
       "end_utc_est": "2026-12-27T16:05:00Z",
@@ -3162,6 +3244,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3505,13 +3593,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "17:15",
       "sport": "Calcio",
-      "competition": "Serie BKT",
+      "competition": "Serie B",
       "title": "Cesena - Pisa",
-      "home": "Cesena",
-      "away": "Pisa",
-      "venue": "Estadio Dino Manuzzi",
-      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Cesena (5-7-6) vs Pisa (6-6-6) • Impianto: Estadio Dino Manuzzi (Cesena) • Impianto: Estadio Dino Manuzzi",
-      "validation": "fixture_exact",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -3557,6 +3645,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3876,12 +3970,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "nuova_zelanda_tvnz_duke",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
           "pre_game_min": 4,
@@ -3954,13 +4042,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "19:30",
       "sport": "Calcio",
-      "competition": "Serie BKT",
+      "competition": "Serie B",
       "title": "Sampdoria - Hellas Verona",
-      "home": "Sampdoria",
-      "away": "Hellas Verona",
-      "venue": "Stadio Luigi Ferraris",
-      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Sampdoria (7-2-9) vs Hellas Verona (5-7-6) • Impianto: Stadio Luigi Ferraris (Genova) • Impianto: Stadio Luigi Ferraris",
-      "validation": "fixture_exact",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -4012,6 +4100,12 @@
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
