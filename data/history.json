@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T13:03:01.323107Z",
+  "updated_at_utc": "2026-12-26T13:48:38.523677Z",
   "retention_days": 30,
-  "count": 264,
+  "count": 265,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -793,6 +793,10 @@
     },
     {
       "sig": "calcio|gent-royalantwerp|",
+      "start_utc": "2026-12-27T17:30:00Z"
+    },
+    {
+      "sig": "football americano|livenflredzonecoverageofthenflnetworkshowt|",
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
