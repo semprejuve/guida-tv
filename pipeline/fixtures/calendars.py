@@ -43,18 +43,19 @@ PDC_WORLD_CH_REST_DAYS = {
     date(2026, 12, 31),
 }
 
-VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str]]] = [
-    (date(2026, 12, 27), date(2026, 12, 28), "Snooker & Darts", "British Seniors Open", {"british seniors", "derby", "snooker"}),
-    (date(2027, 1, 9), date(2027, 1, 23), "Motorsport", "Dakar 2027", {"dakar", "portimao", "marrakech"}),
-    (date(2026, 12, 27), date(2026, 12, 27), "Motorsport", "FIM X-Trial • Pamplona", {"x-trial", "xtrial", "pamplona"}),
-    (date(2027, 1, 23), date(2027, 1, 23), "Motorsport", "FIM X-Trial • Leeds", {"x-trial", "xtrial", "leeds"}),
-    (date(2027, 1, 30), date(2027, 1, 30), "Motorsport", "FIM X-Trial • Chambéry", {"x-trial", "xtrial", "chambery"}),
-    (date(2027, 2, 7), date(2027, 2, 7), "Motorsport", "FIM X-Trial • Barcelona", {"x-trial", "xtrial", "barcelona"}),
-    (date(2027, 2, 19), date(2027, 2, 19), "Motorsport", "FIM X-Trial • Marseille", {"x-trial", "xtrial", "marseille"}),
-    (date(2027, 3, 5), date(2027, 3, 5), "Motorsport", "FIM X-Trial • Clermont-Ferrand", {"x-trial", "xtrial", "clermont"}),
-    (date(2027, 1, 20), date(2027, 1, 25), "Motorsport", "WRC • Rallye Monte-Carlo", {"wrc", "rally", "monte-carlo", "monte carlo"}),
-    (date(2027, 2, 17), date(2027, 2, 22), "Motorsport", "WRC • Rally Sweden", {"wrc", "rally", "sweden", "svezia"}),
-    (date(2027, 3, 17), date(2027, 3, 22), "Motorsport", "WRC • Safari Rally Kenya", {"wrc", "rally", "safari", "kenya"}),
+# (start, end, sport, competition, venues, subdisc)
+VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str], str]] = [
+    (date(2026, 12, 27), date(2026, 12, 28), "Snooker & Darts", "British Seniors Open", {"british seniors", "british seniors open", "derby snooker"}, "snooker"),
+    (date(2027, 1, 9), date(2027, 1, 23), "Motorsport", "Dakar 2027", {"dakar", "rally raid"}, "dakar"),
+    (date(2026, 12, 27), date(2026, 12, 27), "Motorsport", "FIM X-Trial • Pamplona", {"x-trial", "xtrial", "pamplona"}, "xtrial"),
+    (date(2027, 1, 23), date(2027, 1, 23), "Motorsport", "FIM X-Trial • Leeds", {"x-trial", "xtrial", "leeds"}, "xtrial"),
+    (date(2027, 1, 30), date(2027, 1, 30), "Motorsport", "FIM X-Trial • Chambéry", {"x-trial", "xtrial", "chambery"}, "xtrial"),
+    (date(2027, 2, 7), date(2027, 2, 7), "Motorsport", "FIM X-Trial • Barcelona", {"x-trial", "xtrial", "barcelona"}, "xtrial"),
+    (date(2027, 2, 19), date(2027, 2, 19), "Motorsport", "FIM X-Trial • Marseille", {"x-trial", "xtrial", "marseille"}, "xtrial"),
+    (date(2027, 3, 5), date(2027, 3, 5), "Motorsport", "FIM X-Trial • Clermont-Ferrand", {"x-trial", "xtrial", "clermont"}, "xtrial"),
+    (date(2027, 1, 20), date(2027, 1, 25), "Motorsport", "WRC • Rallye Monte-Carlo", {"wrc", "monte-carlo", "monte carlo"}, "wrc"),
+    (date(2027, 2, 17), date(2027, 2, 22), "Motorsport", "WRC • Rally Sweden", {"wrc", "rally sweden", "svezia"}, "wrc"),
+    (date(2027, 3, 17), date(2027, 3, 22), "Motorsport", "WRC • Safari Rally Kenya", {"wrc", "safari", "kenya"}, "wrc"),
 ]
 
 _FISI_SECTOR_MAP = {
@@ -139,9 +140,9 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
                         )
                     )
 
-        for d_ini, d_fin, sp, comp, v_toks in VERIFIED_SEASONAL_WINDOWS:
+        for d_ini, d_fin, sp, comp, v_toks, sdisc in VERIFIED_SEASONAL_WINDOWS:
             if d_ini <= d <= d_fin:
-                if sp == "Motorsport" and "dakar" in v_toks and d == date(2027, 1, 17):
+                if sp == "Motorsport" and sdisc == "dakar" and d == date(2027, 1, 17):
                     continue
                 slots.append(
                     CalendarSlot(
@@ -150,7 +151,7 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
                         date_local=d_s,
                         source="verified_calendar",
                         venues=set(v_toks),
-                        subdisc="snooker" if "snooker" in v_toks else "",
+                        subdisc=sdisc,
                         title=comp,
                         raw=comp,
                     )
@@ -207,9 +208,9 @@ async def fetch_ibu_biathlon(cfg: AppConfig) -> tuple[list[CalendarSlot], Source
 
     err = ""
     try:
-        slots = await asyncio.wait_for(asyncio.to_thread(_run), timeout=15.0)
+        slots = await asyncio.wait_for(asyncio.to_thread(_run), timeout=8.0)
     except Exception as e:
-        err = f"{type(e).__name__}: {e}"
+        err = f"{type(e).__name__}: {e}".strip()
     return slots, SourceReport(key="ibu_biathlon", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000), error=err)
 
 
@@ -218,7 +219,7 @@ async def fetch_fisi_db(
 ) -> tuple[list[CalendarSlot], SourceReport]:
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
-    html = await client.get_text("https://onlinepubblico.fisi.org/calendario.aspx?vista=tabella", timeout=14.0)
+    html = await client.get_text("https://onlinepubblico.fisi.org/calendario.aspx?vista=tabella", timeout=10.0)
     if not html:
         return slots, SourceReport(key="fisi_db", kind="fixture", error="nessuna risposta")
 
@@ -245,6 +246,11 @@ async def fetch_fisi_db(
             sport_f = _FISI_SECTOR_MAP.get(sett) or _FISI_SECTOR_MAP.get(spec.lower())
             if not sport_f:
                 continue
+            sdisc = (
+                "biathlon" if "biathlon" in sett
+                else ("nordic_combined" if "combinata" in sett
+                      else ("cross_country" if "fondo" in sett else spec.lower()))
+            )
             v_toks = extract_venue_tokens(loc, sport_f) | ({loc.lower()} if len(loc) >= 3 else set())
             cur_d = max(d_ini, win_ini)
             while cur_d <= min(d_fin, win_fin):
@@ -255,7 +261,7 @@ async def fetch_fisi_db(
                         date_local=cur_d.strftime("%Y-%m-%d"),
                         source="fisi_db",
                         venues=v_toks,
-                        subdisc=spec.lower(),
+                        subdisc=sdisc,
                         title=f"{spec} - {loc}".strip(" -"),
                         raw=f"{spec} {denom} {loc}".strip(),
                     )
@@ -304,9 +310,10 @@ async def fetch_superlega_ics(
         t1, t2 = translate_team_it(parts[0].strip()), translate_team_it(parts[1].strip())
         pair = canon_pair(t1, t2)
         if pair:
+            d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
             out.append(
                 Fixture(
-                    id=f"pallavolo:{dt_utc.strftime('%Y-%m-%d')}:{pair[0]}-{pair[1]}",
+                    id=f"pallavolo:{d_rome}:{pair[0]}-{pair[1]}",
                     sport="Pallavolo",
                     competition="SuperLega",
                     start_utc=dt_utc,
@@ -315,6 +322,7 @@ async def fetch_superlega_ics(
                     away=t2,
                     source="superlega_ics",
                     pair_keys=[pair],
+                    extra_note="SuperLega Credem Banca: massimo campionato italiano di pallavolo maschile, il torneo più competitivo al mondo.",
                 )
             )
     return out, SourceReport(key="superlega_ics", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
@@ -329,7 +337,7 @@ async def fetch_epcr_rugby_bbc(
         ("https://www.bbc.com/sport/rugby-union/european-champions-cup/scores-fixtures", "Champions Cup"),
         ("https://www.bbc.com/sport/rugby-union/european-challenge-cup/scores-fixtures", "Challenge Cup"),
     ):
-        html = await client.get_text(url, timeout=10.0, headers={"Accept-Language": "en-GB,en;q=0.9"})
+        html = await client.get_text(url, timeout=10.0, headers={"Accept-Language": "en-GB,en;q=0.9"}, impersonate=True)
         if not html:
             continue
         lines = [re.sub(r"\s+", " ", ln).strip() for ln in BeautifulSoup(html, "html.parser").get_text("\n").splitlines() if ln.strip()]
@@ -349,9 +357,10 @@ async def fetch_epcr_rugby_bbc(
                     dt_utc = datetime(cur_d.year, cur_d.month, cur_d.day, int(mt.group(1)), int(mt.group(2)), tzinfo=LONDON_TZ).astimezone(timezone.utc)
                     pair = canon_pair(t1, t2)
                     if pair and cfg.window_start_utc <= dt_utc <= cfg.window_end_utc:
+                        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                         out.append(
                             Fixture(
-                                id=f"rugby:{dt_utc.strftime('%Y-%m-%d')}:{pair[0]}-{pair[1]}",
+                                id=f"rugby:{d_rome}:{pair[0]}-{pair[1]}",
                                 sport="Rugby",
                                 competition=comp_lbl,
                                 start_utc=dt_utc,
@@ -392,7 +401,7 @@ async def enrich_nfl_tv_from_506sports(
     )
     hits = 0
     for url in ("https://506sports.com/nfl.php", "https://www.sportsmediawatch.com/tv-schedules/nfl-tv-schedule/"):
-        html = await client.get_text(url, timeout=9.0, headers={"Accept-Language": "en-US,en;q=0.9"})
+        html = await client.get_text(url, timeout=9.0, headers={"Accept-Language": "en-US,en;q=0.9"}, impersonate=True)
         if not html:
             continue
         lines = [re.sub(r"\s+", " ", ln).strip() for ln in BeautifulSoup(html, "html.parser").get_text("\n").splitlines() if ln.strip()]
