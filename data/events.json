@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T12:00:26.238665Z",
+  "generated_at_utc": "2026-12-26T12:03:37.440397Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 136,
+  "count": 134,
   "events": [
     {
       "id": "nba:2026-12-26:minnesotatimberwolves-oklahomathunder",
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:rams-seahawks",
+      "id": "football_americano:2026-12-26:losangelesrams-seattleseahawks",
       "start_utc": "2026-12-26T01:15:00Z",
       "end_utc_est": "2026-12-26T04:35:00Z",
       "date_rome": "2026-12-26",
@@ -334,7 +334,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:boro-sheffieldutd",
+      "id": "calcio:2026-12-26:middlesbrough-sheffield",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
       "date_rome": "2026-12-26",
@@ -997,7 +997,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:bournemouth-sanantoniospurs",
+      "id": "calcio:2026-12-26:bournemouth-tottenham",
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
@@ -1161,7 +1161,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:northwesternwildcats-virginiacavaliers",
+      "id": "football_americano:2026-12-26:northwestern-virginia",
       "start_utc": "2026-12-26T17:00:00Z",
       "end_utc_est": "2026-12-26T20:20:00Z",
       "date_rome": "2026-12-26",
@@ -1519,7 +1519,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:standardliege-unionstgilloise",
+      "id": "calcio:2026-12-26:standardliege-unionsg",
       "start_utc": "2026-12-26T19:45:00Z",
       "end_utc_est": "2026-12-26T21:45:00Z",
       "date_rome": "2026-12-26",
@@ -1661,7 +1661,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:illinois-northcarolina",
+      "id": "football_americano:2026-12-26:illinoisfightingillini-northcarolinatarheels",
       "start_utc": "2026-12-26T20:30:00Z",
       "end_utc_est": "2026-12-26T23:50:00Z",
       "date_rome": "2026-12-26",
@@ -1847,7 +1847,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-26:lightning-panthers",
+      "id": "hockey_su_ghiaccio:2026-12-26:floridapanthers-tampabaylightning",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -1872,29 +1872,6 @@
           "tier": "pay",
           "pre_game_min": 1,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-26:floridapanthers-tampabaylightning",
-      "start_utc": "2026-12-26T23:00:00Z",
-      "end_utc_est": "2026-12-27T01:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Florida Panthers - Tampa Bay Lightning",
-      "home": "Florida Panthers",
-      "away": "Tampa Bay Lightning",
-      "venue": "Amerant Bank Arena",
-      "note": "Impianto: Amerant Bank Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -2045,7 +2022,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:carolinahurricanes-pittsburghpenguins",
+      "id": "hockey_su_ghiaccio:2026-12-27:hurricanes-penguins",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -2057,6 +2034,29 @@
       "away": "Pittsburgh Penguins",
       "venue": "Lenovo Center",
       "note": "Record: Carolina Hurricanes (27-6-3) vs Pittsburgh Penguins (15-19-3) • Impianto: Lenovo Center",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:carolinahurricanes-pittsburghpenguins",
+      "start_utc": "2026-12-27T00:00:00Z",
+      "end_utc_est": "2026-12-27T02:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Carolina Hurricanes - Pittsburgh Penguins",
+      "home": "Carolina Hurricanes",
+      "away": "Pittsburgh Penguins",
+      "venue": "Lenovo Center",
+      "note": "Impianto: Lenovo Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2183,7 +2183,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:magic-raptors",
+      "id": "nba:2026-12-27:orlandomagic-torontoraptors",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -2496,29 +2496,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:goldenknights-sharks",
-      "start_utc": "2026-12-27T03:00:00Z",
-      "end_utc_est": "2026-12-27T05:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "04:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "San Jose Sharks - Vegas Golden Knights",
-      "home": "San Jose Sharks",
-      "away": "Vegas Golden Knights",
-      "venue": "SAP Center at San Jose",
-      "note": "Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:sanjosesharks-vegasgoldenknights",
       "start_utc": "2026-12-27T03:00:00Z",
       "end_utc_est": "2026-12-27T05:35:00Z",
@@ -2530,7 +2507,7 @@
       "home": "San Jose Sharks",
       "away": "Vegas Golden Knights",
       "venue": "SAP Center at San Jose",
-      "note": "Impianto: SAP Center at San Jose",
+      "note": "Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3505,7 +3482,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:atlantafalcons-tampabaybuccaneers",
+      "id": "football_americano:2026-12-27:buccaneers-falcons",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -3720,7 +3697,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:hellasverona-sampdoria",
+      "id": "calcio:2026-12-27:sampdoria-verona",
       "start_utc": "2026-12-27T18:30:00Z",
       "end_utc_est": "2026-12-27T20:30:00Z",
       "date_rome": "2026-12-27",
@@ -3749,7 +3726,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:arsenal-cpalace",
+      "id": "calcio:2026-12-27:arsenal-crystalpalace",
       "start_utc": "2026-12-27T19:00:00Z",
       "end_utc_est": "2026-12-27T21:00:00Z",
       "date_rome": "2026-12-27",
@@ -4135,7 +4112,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:49ers-chiefs",
+      "id": "football_americano:2026-12-27:kansaschiefs-sanfrancisco49ers",
       "start_utc": "2026-12-27T21:25:00Z",
       "end_utc_est": "2026-12-28T00:45:00Z",
       "date_rome": "2026-12-27",
@@ -4251,7 +4228,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:bluejackets-oilers",
+      "id": "hockey_su_ghiaccio:2026-12-27:columbusbluejackets-edmontonoilers",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4274,30 +4251,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:columbusbluejackets-edmontonoilers",
-      "start_utc": "2026-12-27T23:00:00Z",
-      "end_utc_est": "2026-12-28T01:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Columbus Blue Jackets - Edmonton Oilers",
-      "home": "Columbus Blue Jackets",
-      "away": "Edmonton Oilers",
-      "venue": "Nationwide Arena",
-      "note": "Impianto: Nationwide Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2026-12-27:cavaliers-wizards",
+      "id": "nba:2026-12-27:clevelandcavaliers-washingtonwizards",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:35:00Z",
       "date_rome": "2026-12-28",
@@ -4442,6 +4396,35 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-28:canadiens-stars",
+      "start_utc": "2026-12-28T00:00:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Montreal Canadiens - Dallas Stars",
+      "home": "Montreal Canadiens",
+      "away": "Dallas Stars",
+      "venue": "Bell Centre",
+      "note": "Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Bell Centre",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_prime_video_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-28:dallasstars-montrealcanadiens",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
@@ -4453,7 +4436,7 @@
       "home": "Montréal Canadiens",
       "away": "Dallas Stars",
       "venue": "Centre Bell",
-      "note": "Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Centre Bell",
+      "note": "Impianto: Centre Bell",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4523,7 +4506,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:islanders-senators",
+      "id": "hockey_su_ghiaccio:2026-12-28:newyorkislanders-ottawasenators",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -4546,30 +4529,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:newyorkislanders-ottawasenators",
-      "start_utc": "2026-12-28T00:00:00Z",
-      "end_utc_est": "2026-12-28T02:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "New York Islanders - Ottawa Senators",
-      "home": "New York Islanders",
-      "away": "Ottawa Senators",
-      "venue": "UBS Arena",
-      "note": "Impianto: UBS Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2026-12-28:pistons-trailblazers",
+      "id": "nba:2026-12-28:detroitpistons-portlandtrailblazers",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -4737,7 +4697,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-28:dallascowboys-jacksonvillejaguars",
+      "id": "football_americano:2026-12-28:cowboys-jaguars",
       "start_utc": "2026-12-28T01:20:00Z",
       "end_utc_est": "2026-12-28T04:40:00Z",
       "date_rome": "2026-12-28",
@@ -5144,7 +5104,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-28:nacional-porto",
+      "id": "calcio:2026-12-28:cdnacional-porto",
       "start_utc": "2026-12-28T20:45:00Z",
       "end_utc_est": "2026-12-28T22:45:00Z",
       "date_rome": "2026-12-28",
