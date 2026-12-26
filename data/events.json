@@ -1,9 +1,32 @@
 {
-  "generated_at_utc": "2026-12-26T17:18:23.311423Z",
+  "generated_at_utc": "2026-12-26T17:21:11.839810Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 139,
+  "count": 141,
   "events": [
+    {
+      "id": "cricket:2026-12-26:australia-nuovazelanda",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "Australia",
+      "away": "Nuova Zelanda",
+      "venue": "Melbourne Cricket Ground",
+      "note": "Impianto: Melbourne Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
     {
       "id": "nba:2026-12-26:minnesotatimberwolves-oklahomathunder",
       "start_utc": "2026-12-26T01:00:00Z",
@@ -662,6 +685,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "mena_bein_sports_5_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "polonia_tvp_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -782,6 +811,12 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_3_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -912,6 +947,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "mena_bein_sports_2_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -1020,6 +1061,12 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_4_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1156,6 +1203,12 @@
         },
         {
           "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1734,11 +1787,11 @@
       "time_rome": "19:00",
       "sport": "Hockey su ghiaccio",
       "competition": "Mondiali Hockey U20 • Girone B",
-      "title": "Rep. Ceca - Norvegia",
-      "home": "Rep. Ceca",
+      "title": "Repubblica Ceca - Norvegia",
+      "home": "Repubblica Ceca",
       "away": "Norvegia",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): i migliori prospetti mondiali verso il Draft NHL. Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: Rogers Place, Edmonton",
+      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2235,7 +2288,7 @@
       "home": "Canada",
       "away": "Svizzera",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): i migliori prospetti mondiali verso il Draft NHL. Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: Rogers Place, Edmonton",
+      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2765,6 +2818,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
+      "start_utc": "2026-12-27T03:15:00Z",
+      "end_utc_est": "2026-12-27T08:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:15",
+      "sport": "Cricket",
+      "competition": "New Zealand Domestic Twenty20",
+      "title": "Auckland - Northern Districts",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Match di cricket internazionale: duelli tra lanciatori e battitori decisivi inning dopo inning.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "nuova_zelanda_tvnz_duke",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4230,11 +4306,11 @@
       "time_rome": "19:00",
       "sport": "Hockey su ghiaccio",
       "competition": "Mondiali Hockey U20 • Girone B",
-      "title": "Lettonia - Rep. Ceca",
+      "title": "Lettonia - Repubblica Ceca",
       "home": "Lettonia",
-      "away": "Rep. Ceca",
+      "away": "Repubblica Ceca",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): i migliori prospetti mondiali verso il Draft NHL. Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: Rogers Place, Edmonton",
+      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4663,7 +4739,7 @@
       "home": "Slovacchia",
       "away": "Svezia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): i migliori prospetti mondiali verso il Draft NHL. Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5825,7 +5901,7 @@
       "home": "Slovacchia",
       "away": "Stati Uniti",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): i migliori prospetti mondiali verso il Draft NHL. Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
