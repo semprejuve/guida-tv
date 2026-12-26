@@ -1,4 +1,4 @@
-# pipeline/tv_sources/aggregators.py
+# pipeline/tv_sources/aggregators.p
 from __future__ import annotations
 
 import asyncio
