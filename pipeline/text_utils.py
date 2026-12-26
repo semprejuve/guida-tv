@@ -42,6 +42,15 @@ SPONSOR_STRIP_RE = re.compile(
     re.I,
 )
 
+# Prefissi di competizione che alcuni EPG incollano davanti alla prima squadra
+_LEADING_COMP_PREFIX_RE = re.compile(
+    r"^(?:[\(\[]?\s*(?:femminile\s+serie\s*a1|serie\s*a1(?:\s+femminile)?(?:\s+tigot[àa])?|"
+    r"serie\s*a\s*(?:unipol|basket|volley)?|superlega(?:\s+credem\s+banca)?|"
+    r"basket(?:\s+serie\s*a)?|pallavolo(?:\s+serie\s*a1)?|volley(?:\s+femminile)?|"
+    r"lba|lega\s+basket(?:\s+serie\s*a)?|eurolega|eurocup|bcl)\s*[\)\]]?\s*[:\-–—]?\s*)+",
+    re.I,
+)
+
 _PROTECTED_COMPOUNDS: list[tuple[str, str]] = [
     (r"\bman(?:chester)?\.?\s*(?:utd|united)\b", "manutd"),
     (r"\bman(?:chester)?\.?\s*city\b", "mancity"),
@@ -86,7 +95,7 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Scozia": ["scotland", "schottland", "écosse", "escócia", "szkocja", "škotska", "sco"],
     "Galles": ["wales", "vels"],
     "Irlanda": ["ireland", "irland", "irlandia", "irska", "ire"],
-    "Rep. Ceca": ["czech republic", "czechia", "tschechien", "česko", "češka", "ceska", "cehia", "csehország"],
+    "Repubblica Ceca": ["rep. ceca", "czech republic", "czechia", "tschechien", "česko", "češka", "ceska", "cehia", "csehország"],
     "Ungheria": ["hungary", "ungarn", "magyarország", "hungria", "hungría", "maďarsko", "węgry", "ungaria", "mađarska", "madarska"],
     "Croazia": ["croatia", "kroatien", "croácia", "hrvatska", "chorvatsko", "chorwacja", "horvátország"],
     "Serbia": ["serbia", "serbien", "srbija", "sérvia", "srbsko", "szerbia"],
@@ -189,37 +198,37 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Trento": ["itas trentino", "trentino", "trentino itas"],
     "Piacenza": ["gas sales bluenergy piacenza", "gas sales piacenza"],
     "Modena": ["valsa group modena"],
-    # NBA (incluse traslitterazioni greche da Magenta Sport, senza nomi di città nudi!)
-    "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers"],
-    "Los Angeles Clippers": ["la clippers", "clippers", "klipers"],
+    # NBA (incluse traslitterazioni greche REALI dopo translit_greek: γκ->g, ντ->d, μπ->b!)
+    "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers", "los adzeles leikers"],
+    "Los Angeles Clippers": ["la clippers", "clippers", "klipers", "los adzeles klipers"],
     "New York Knicks": ["ny knicks", "knicks", "niou giork niks", "niks"],
-    "San Antonio Spurs": ["spurs", "san antonio spers", "spers"],
+    "San Antonio Spurs": ["spurs", "san adonio spers", "san antonio spers", "spers"],
     "Boston Celtics": ["celtics", "boston college celtics", "boston seltiks", "seltiks"],
     "Miami Heat": ["heat", "maiami chit"],
-    "Golden State Warriors": ["gsw", "warriors", "gouoriors", "gkolnten steit"],
-    "Oklahoma City Thunder": ["okc", "thunder", "thunders", "thanter"],
-    "Denver Nuggets": ["nuggets", "ntenver nagkets", "nagkets"],
-    "Minnesota Timberwolves": ["timberwolves", "minnesota lynx timberwolves", "timpergoulvs"],
-    "Philadelphia 76ers": ["76ers", "sixers", "philadelphie 76ers", "siksters"],
-    "Atlanta Hawks": ["hawks", "atlanta dream hawks", "atlada choks", "atlanta choks", "atlada"],
-    "Washington Wizards": ["wizards", "ouizards", "washington ouizards", "ouasington ouizards"],
-    "Charlotte Hornets": ["hornets", "chornets"],
-    "Dallas Mavericks": ["mavs", "mavericks", "maveriks"],
-    "Houston Rockets": ["rockets", "rokets"],
+    "Golden State Warriors": ["gsw", "warriors", "golden steit ouoriors", "golden steit", "ouoriors", "gkolnten steit", "gouoriors"],
+    "Oklahoma City Thunder": ["okc", "thunder", "thunders", "oklachoma siti thanter", "oklachoma", "thanter"],
+    "Denver Nuggets": ["nuggets", "dever nagets", "denver nagkets", "ntenver nagkets", "nagets", "nagkets"],
+    "Minnesota Timberwolves": ["timberwolves", "minnesota lynx timberwolves", "minesota tibergoulvs", "tibergoulvs", "timpergoulvs"],
+    "Philadelphia 76ers": ["76ers", "sixers", "philadelphie 76ers", "filadelfeia 76ers", "siksters"],
+    "Atlanta Hawks": ["hawks", "atlanta dream hawks", "atlada choks", "adlanda choks", "atlanta choks", "atlada"],
+    "Washington Wizards": ["wizards", "ouizards", "ouasigkton ouizards", "ouasington ouizards", "washington ouizards"],
+    "Charlotte Hornets": ["hornets", "sarlot chornets", "chornets"],
+    "Dallas Mavericks": ["mavs", "mavericks", "dalas maveriks", "maveriks"],
+    "Houston Rockets": ["rockets", "chiouston rokets", "rokets"],
     "Milwaukee Bucks": ["bucks", "baks", "milgouoki baks"],
-    "Chicago Bulls": ["bulls", "bouls", "mpouls"],
-    "Cleveland Cavaliers": ["cavaliers", "cavs", "kavaliers"],
-    "Phoenix Suns": ["suns", "finiks sans"],
-    "Indiana Pacers": ["pacers", "peisers"],
-    "Utah Jazz": ["jazz", "tzaz"],
-    "Orlando Magic": ["magic", "matzik"],
+    "Chicago Bulls": ["bulls", "bouls", "sikago bouls", "mpouls"],
+    "Cleveland Cavaliers": ["cavaliers", "cavs", "klivelad kavaliers", "kavaliers"],
+    "Phoenix Suns": ["suns", "foinix sans", "finiks sans"],
+    "Indiana Pacers": ["pacers", "idiana peisers", "peisers"],
+    "Utah Jazz": ["jazz", "giouta tzaz", "tzaz"],
+    "Orlando Magic": ["magic", "orlado matzik", "matzik"],
     "Brooklyn Nets": ["nets", "brouklin nets"],
-    "Toronto Raptors": ["raptors"],
-    "Memphis Grizzlies": ["grizzlies", "gkrizlis"],
-    "New Orleans Pelicans": ["pelicans", "pelikans"],
-    "Portland Trail Blazers": ["trail blazers", "blazers", "bleizers", "mpleizers"],
-    "Sacramento Kings": ["kings", "sakramento kings"],
-    "Detroit Pistons": ["pistons", "ntitroit pistons"],
+    "Toronto Raptors": ["raptors", "torodo raptors"],
+    "Memphis Grizzlies": ["grizzlies", "memfis grizlis", "grizlis", "gkrizlis"],
+    "New Orleans Pelicans": ["pelicans", "niou orleans pelikans", "pelikans"],
+    "Portland Trail Blazers": ["trail blazers", "blazers", "portlad treil bleizers", "treil bleizers", "bleizers", "mpleizers"],
+    "Sacramento Kings": ["kings", "sakramedo kings", "sakramento kings"],
+    "Detroit Pistons": ["pistons", "ditroit pistons", "ntitroit pistons"],
 }
 SQUADRE_IT: dict[str, str] = _exp_map(_SQUADRE_RAW)
 
@@ -265,7 +274,7 @@ _PHRASES_IT: list[tuple[str, str]] = [
     (r"\bsemifin[áa]le\b|\bhalbfinale\b|\bdemi-?finale\b|\bpolufinale\b", "Semifinale"),
     (r"\bp[řr][íi]m[ýy]\s+p[řr]enos\b|\bdirektan\s+prenos\b|\bizravni\s+prijenos\b|\bna\s+[żz]ywo\b|\bu[žz]ivo\b", ""),
     (r"\bms\s*(?:v\s+hokeji\s*)?u-?20\b|\bmsj\b", "Mondiali Hockey U20"),
-    (r"\b(?:česko|ceska|tschechien)\b", "Rep. Ceca"), (r"\bnorsko\b", "Norvegia"),
+    (r"\b(?:česko|ceska|tschechien|rep\.\s*ceca)\b", "Repubblica Ceca"), (r"\bnorsko\b", "Norvegia"),
     (r"\bšvédsko\b|\bsvedsko\b", "Svezia"), (r"\bfinsko\b", "Finlandia"),
     (r"\bkanada\b", "Canada"), (r"\bšvýcarsko\b", "Svizzera"), (r"\blotyšsko\b", "Lettonia"),
 ]
@@ -375,12 +384,14 @@ def translate_text_it(text: str) -> str:
         s = translit_cyrillic(s)
     if re.search(r"[α-ωΑ-ΩάέήίόύώΆΈΉΊΌΎΏ]", s):
         s = translit_greek(s)
+    s = _LEADING_COMP_PREFIX_RE.sub("", s).strip()
     s = re.sub(r"\s+", " ", s).strip(" .,-–—:")
     return s
 
 
 def norm_team(raw: str) -> str:
     s = translit_greek(translit_cyrillic(re.sub(r"\([^)]*\)", " ", _norm_apos(raw).lower())))
+    s = _LEADING_COMP_PREFIX_RE.sub(" ", s)
     s = re.sub(r"^(?:kfc\s+)?(?:bbl|wbbl|live:?|diretta:?|nba|nfl|nhl|calcio|football|basket|volley|rugby|handball)\s+", "", s).strip()
     s = SPONSOR_STRIP_RE.sub(" ", s)
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
@@ -424,6 +435,7 @@ for _it_name, _variants in _SQUADRE_RAW.items():
 def translate_team_it(name: str, is_cricket: bool = False) -> str:
     n = re.sub(r"\s*\(\s*(?:[lL\u0396\u03b6\u0395\u03b5]|ž|z|m|w)\s*\)\s*$", "", name or "", flags=re.I).strip()
     n = re.sub(r"^(?:kfc\s+)?(?:bbl|wbbl)\s+", "", n, flags=re.I).strip()
+    n = _LEADING_COMP_PREFIX_RE.sub("", n).strip()
     n = translate_text_it(strip_scores(n))
     if not n:
         return ""
@@ -440,6 +452,7 @@ def _split_raw_pair(text: str) -> tuple[str, str] | None:
     s = strip_scores(re.sub(r"\s+", " ", _TRAILING_LIVE_TAG_RE.sub("", _norm_apos(text))).strip())
     if not s:
         return None
+    s = _LEADING_COMP_PREFIX_RE.sub("", s).strip()
     s = re.sub(r"^(?:live:?|diretta:?|kfc\s+bbl|bbl|wbbl|nba|nfl|nhl|calcio|football|basket|volley|rugby|handball|cricket)\s*:?\s*", "", s, flags=re.I).strip()
     s = _PROTECT_HYPHEN_RE.sub(lambda m: re.sub(r"\s*[-–—]\s*", " ", m.group(0)), s)
     sep_patterns = (
@@ -451,7 +464,8 @@ def _split_raw_pair(text: str) -> tuple[str, str] | None:
             parts = re.split(pat, chunk, flags=re.I)
             if len(parts) < 2:
                 continue
-            a, b = parts[-2].strip(" -–—.,"), parts[-1].strip(" -–—.,")
+            a = _LEADING_COMP_PREFIX_RE.sub("", parts[-2]).strip(" -–—.,")
+            b = parts[-1].strip(" -–—.,")
             if not (2 <= len(a) <= 46 and 2 <= len(b) <= 46) or len(a.split()) > 6 or len(b.split()) > 6:
                 continue
             if _NON_MATCH_SIDE_RE.search(a) or _NON_MATCH_SIDE_RE.search(b):
@@ -648,9 +662,12 @@ def has_past_year(text: str, now_local: datetime) -> bool:
 
 
 _NBA_TEAM_HINT_RE = re.compile(
-    r"\b(?:hawks|choks|celtics|seltiks|nets|hornets|bulls|bouls|cavaliers|cavs|mavericks|mavs|nuggets|pistons|warriors|"
-    r"rockets|pacers|clippers|lakers|grizzlies|heat|bucks|timberwolves|pelicans|knicks|thunder|"
-    r"magic|76ers|sixers|suns|trail\s*blazers|blazers|kings|spurs|raptors|jazz|wizards|ouizards)\b",
+    r"\b(?:hawks|choks|celtics|seltiks|nets|hornets|chornets|bulls|bouls|cavaliers|cavs|kavaliers|"
+    r"mavericks|mavs|maveriks|nuggets|nagets|nagkets|pistons|warriors|ouoriors|golden\s+steit|"
+    r"rockets|rokets|pacers|peisers|clippers|klipers|lakers|leikers|grizzlies|grizlis|gkrizlis|"
+    r"heat|bucks|baks|timberwolves|tibergoulvs|timpergoulvs|pelicans|pelikans|knicks|thunder|thanter|"
+    r"magic|matzik|76ers|sixers|siksters|suns|trail\s*blazers|blazers|bleizers|mpleizers|"
+    r"kings|spurs|spers|raptors|jazz|tzaz|wizards|ouizards)\b",
     re.I,
 )
 _BASKET_BBL_NBL_RE = re.compile(
