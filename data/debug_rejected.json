@@ -1,17 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T17:23:57.791287Z",
+  "generated_at_utc": "2026-12-26T17:26:40.405607Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Jupiter Links Golf Club - Los Angeles Golf Club",
-      "channel": "ABC",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "no_calendar_slot_today"
-    },
     {
       "date": "2026-12-28",
       "time": "10:00",
@@ -5944,6 +5934,16 @@
     },
     {
       "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Serie B: Avellino - Juve Stabia",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
       "time": "21:00",
       "sport": "Calcio",
       "title": "Calciomercato Live Weekend",
@@ -5984,19 +5984,19 @@
     },
     {
       "date": "2026-12-27",
-      "time": "15:00",
+      "time": "12:30",
       "sport": "Calcio",
-      "title": "Serie B: Avellino - Juve Stabia",
+      "title": "Serie B: Modena - Palermo",
       "channel": "Sportitalia",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "22:00",
+      "time": "15:00",
       "sport": "Calcio",
-      "title": "Numeri 10",
+      "title": "Serie B: Avellino - Juve Stabia",
       "channel": "Sportitalia",
       "country": "Italia",
       "source": "epg:Italia",
