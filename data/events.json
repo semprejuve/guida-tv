@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T13:51:41.603268Z",
+  "generated_at_utc": "2026-12-26T13:59:25.052206Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 138,
@@ -47,12 +47,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_mix",
@@ -107,12 +101,6 @@
       "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Seattle Seahawks (10-5) vs Los Angeles Rams (8-7) • Impianto: Lumen Field (Seattle)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "brasile_ge_tv_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
         {
           "channel_id": "inghilterra_sky_sports_action",
           "tier": "pay",
@@ -188,12 +176,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_mix",
@@ -326,12 +308,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -869,12 +845,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
           "pre_game_min": 0,
@@ -988,12 +958,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_canal_plus_live_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1102,12 +1066,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1244,12 +1202,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1518,12 +1470,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_canal_plus",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1713,6 +1659,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "lituania_go3_sport_1_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "polonia_polsat_sport_premium_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1854,12 +1806,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2000,12 +1946,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2170,12 +2110,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2245,12 +2179,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Utah Jazz (8-23) vs Indiana Pacers (13-17) • Impianto: Delta Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -2332,12 +2260,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Brooklyn Nets (11-19) vs New Orleans Pelicans (8-24) • Impianto: Barclays Center (Brooklyn)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -2512,12 +2434,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2622,12 +2538,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2650,12 +2560,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Dallas Mavericks (18-11) vs Phoenix Suns (15-15) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -2807,12 +2711,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Los Angeles Clippers (6-23) vs Memphis Grizzlies (21-11) • Impianto: Intuit Dome (Inglewood)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -2984,6 +2882,12 @@
         },
         {
           "channel_id": "lettonia_go3_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3278,12 +3182,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3684,12 +3582,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4108,12 +4000,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "nuova_zelanda_tvnz_duke",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
           "pre_game_min": 4,
@@ -4261,12 +4147,6 @@
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4600,12 +4480,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4793,12 +4667,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4821,12 +4689,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Miami Heat (20-11) vs Charlotte Hornets (11-18) • Impianto: Kaseya Center (Miami)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -4851,12 +4713,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4880,12 +4736,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4908,12 +4758,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Sacramento Kings (4-25) vs Utah Jazz (8-23) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -5019,12 +4863,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5047,12 +4885,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: San Antonio Spurs (27-6) vs Atlanta Hawks (18-11) • Impianto: Frost Bank Center (San Antonio)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -5128,12 +4960,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Denver Nuggets (17-12) vs Indiana Pacers (13-17) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -5258,12 +5084,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5287,12 +5107,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5315,12 +5129,6 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Los Angeles Lakers (23-8) vs Memphis Grizzlies (21-11) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
