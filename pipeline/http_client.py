@@ -47,7 +47,7 @@ def _is_cf_block(text: str) -> bool:
 
 
 class AsyncHttpClient:
-    """Client HTTP asincrono condiviso con limiti per host, retry, timeout e cache leggera ETag."""
+    """Client HTTP asincrono condiviso con limiti per host, IPv4 forzato, retry e cache ETag."""
 
     def __init__(self, max_connections: int = 24, max_epgshare: int = 2) -> None:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
@@ -90,10 +90,13 @@ class AsyncHttpClient:
             pass
 
     async def __aenter__(self) -> AsyncHttpClient:
+        # local_address="0.0.0.0" forza IPv4 ed evita ConnectTimeout IPv6 su GitHub Runners
+        transport = httpx.AsyncHTTPTransport(local_address="0.0.0.0", retries=2)
         self._client = httpx.AsyncClient(
             headers=DEFAULT_HEADERS,
             follow_redirects=True,
             http2=False,
+            transport=transport,
             limits=httpx.Limits(max_connections=32, max_keepalive_connections=16),
         )
         return self
