@@ -259,6 +259,7 @@ sports:
       - "basketball/womens-college-basketball"
       - "basketball/wnba"
     trusted_tv_sources: ["livesportsontv", "oasport"]
+    # Basketball Champions League (BCL) resta ATTIVA — bloccate solo leghe/club esclusi dall'utente
     extra_block_keywords:
       - "eurofighters"
       - "dunk the halls"
@@ -269,6 +270,12 @@ sports:
       - "basketbol süper ligi"
       - "basketbol super ligi"
       - "turkish bsl"
+      - "win2day"
+      - "flyers wels"
+      - "swans gmunden"
+      - "oberwart gunners"
+      - "kapfenberg bulls"
+      - "arkadia traiskirchen"
       - "nbl"
       - "south east melbourne"
       - "tasmania jackjumpers"
@@ -281,7 +288,7 @@ sports:
       - "illawarra hawks"
       - "new zealand breakers"
       - "nz breakers"
-    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "acb"]
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "basketball champions league", "acb"]
 
   Football Americano:
     policy: "strict"
@@ -299,7 +306,7 @@ sports:
     window_min_before: 30
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
-    official_feeds: ["nhl_api"]
+    official_feeds: ["nhl_api", "iihf_u20"]
     allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
     epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors"]
