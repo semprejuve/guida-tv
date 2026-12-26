@@ -1,32 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T16:21:13.113802Z",
+  "generated_at_utc": "2026-12-26T16:23:43.188696Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 150,
+  "count": 148,
   "events": [
-    {
-      "id": "cricket:2026-12-26:australia-nuovazelanda",
-      "start_utc": "2026-12-25T23:30:00Z",
-      "end_utc_est": "2026-12-26T04:30:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "00:30",
-      "sport": "Cricket",
-      "competition": "New Zealand tour of Australia 2026/27",
-      "title": "Australia - Nuova Zelanda",
-      "home": "Australia",
-      "away": "Nuova Zelanda",
-      "venue": "Melbourne Cricket Ground",
-      "note": "Impianto: Melbourne Cricket Ground",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
       "start_utc": "2026-12-26T01:00:00Z",
@@ -2861,29 +2838,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
-      "start_utc": "2026-12-27T03:15:00Z",
-      "end_utc_est": "2026-12-27T08:15:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "04:15",
-      "sport": "Cricket",
-      "competition": "New Zealand Domestic Twenty20",
-      "title": "Auckland - Northern Districts",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Match di cricket internazionale: duelli tra lanciatori e battitori decisivi inning dopo inning.",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "nuova_zelanda_tvnz_duke",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
