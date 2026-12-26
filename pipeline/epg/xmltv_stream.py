@@ -135,7 +135,6 @@ def _parse_feed_bytes(
                         if ch_found:
                             break
 
-                # Auto-discovery (solo per regole esplicite e mai canali bloccati)
                 if ch_found is None and feed.auto_match_rules:
                     joined = f"{cid} {' '.join(dns)}"
                     for rule in feed.auto_match_rules:
@@ -252,17 +251,19 @@ async def _fetch_one_feed(
 ) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
-    last_err = ""
+    errs: list[str] = []
     for url in urls:
+        fname = url.split("/")[-1]
         raw_bytes = await client.get_bytes_cached(
             url,
-            timeout=float(feed.timeout_sec),
+            timeout=max(float(feed.timeout_sec), 45.0),
             max_age_sec=14400,
-            max_bytes=20_000_000,
-            persist_blob=("BEIN1" in url or "LV1" in url or "LT1" in url or "MT1" in url or "AL1" in url or "BA1" in url),
+            max_bytes=40_000_000,
+            persist_blob=True,
         )
         if not raw_bytes:
-            last_err = f"download vuoto/timeout ({url.split('/')[-1]})"
+            why = client.last_errors.get(url, "vuoto/timeout")
+            errs.append(f"{fname}: {why}")
             continue
         try:
             sightings, matched_cnt, _ = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
@@ -273,16 +274,17 @@ async def _fetch_one_feed(
                     raw_items=matched_cnt,
                     latency_ms=int((time.monotonic() - t0) * 1000),
                 )
-            last_err = f"0 programmi sportivi abbinati ({url.split('/')[-1]})"
+            errs.append(f"{fname}: 0 match")
         except Exception as e:
-            last_err = f"{type(e).__name__}: {e}"
+            errs.append(f"{fname}: {type(e).__name__}: {e}")
 
+    summary_err = "; ".join(errs)
     return [], SourceReport(
         key=f"epg:{feed.key}",
         kind="epg",
         raw_items=0,
         latency_ms=int((time.monotonic() - t0) * 1000),
-        error=last_err if "download vuoto" in last_err else "",
+        error=summary_err if not all("0 match" in x for x in errs) else "",
     )
 
 
