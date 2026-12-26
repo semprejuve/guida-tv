@@ -55,8 +55,9 @@ _EXCLUDED_DIV_RE = re.compile(
     re.I,
 )
 _CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "7mate", "TVNZ Duke", "TVNZ+", "TNT Sports 1"}
+_IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
+_WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
 
-# Note ricche per sport individuali, a calendario e tornei non coperti da API boxscore
 _SPORT_RICH_NOTES: dict[str, str] = {
     "Sci Alpino": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
     "Biathlon & Fondo": "Coppa del Mondo tra sci di fondo e poligono di tiro (oppure tappa di fondo/Tour de Ski): per l'Italia riflettori su Giacomel, Vittozzi, Wierer e Pellegrino.",
@@ -136,6 +137,12 @@ def _is_in_history(
     return False
 
 
+def _clean_comp_label(comp: str) -> str:
+    if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga)\b", comp or "", re.I):
+        return "Jupiler Pro League"
+    return comp
+
+
 def _compose_fixture_note(fx: Fixture) -> str:
     parts: list[str] = []
     if fx.extra_note:
@@ -169,7 +176,7 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
         ev.note = "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia)."
         return
     if ev.sport == "Hockey su ghiaccio" and ("u20" in low or "world juniors" in low):
-        ev.note = "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri fenomeni NHL tra Canada, USA, Svezia, Finlandia, Rep. Ceca e Slovacchia."
+        ev.note = "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri prospetti NHL."
         return
     base = _SPORT_RICH_NOTES.get(ev.sport, "")
     if base:
@@ -184,7 +191,8 @@ def _seed_events_from_fixtures(
         if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
         dt_loc = fx.start_utc.astimezone(cfg.display_tz)
-        comp_lbl = f"{fx.competition} • {fx.round_label}" if fx.round_label else fx.competition
+        comp_base = _clean_comp_label(fx.competition)
+        comp_lbl = f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base
         ev = ValidatedEvent(
             id=fx.id,
             start_utc=fx.start_utc,
@@ -220,6 +228,11 @@ def _seed_events_from_fixtures(
             ch = cfg.resolve_channel("Disney+ IT", country="Italia")
             if ch:
                 ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", pre_game_min=0, source_kind="fixture_api"))
+        elif fx.source == "iihf_u20":
+            for ch_n, ch_c in (("ČT sport Plus (iVysílání)", "Rep. Ceca"), ("TSN 1", "Canada")):
+                ch = cfg.resolve_channel(ch_n, country=ch_c)
+                if ch:
+                    ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier=ch.tier, pre_game_min=0, source_kind="fixture_api"))
 
         if ev.broadcasts:
             events[ev.id] = ev
@@ -227,7 +240,6 @@ def _seed_events_from_fixtures(
 
 
 def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
-    """Unisce duplicati dello stesso match (es. Cricket calendar_venue + fixture_exact, NHL, Basket greco/portoghese)."""
     val_prio = {"manual": 0, "fixture_exact": 1, "editorial_live": 2, "calendar_venue": 3, "quorum_live": 4}
     ordered = sorted(
         events,
@@ -286,6 +298,7 @@ def match_and_validate(
     fx_by_sport_pair: dict[tuple[str, tuple[str, str]], list[Fixture]] = defaultdict(list)
     pair_list_by_sport: dict[str, list[tuple[str, str]]] = defaultdict(list)
     excluded_by_day_sport_pair: set[tuple[str, str, tuple[str, str]]] = set()
+    wjc_fixtures: list[Fixture] = []
 
     for fx in fixtures:
         d_s = fx.start_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -293,9 +306,18 @@ def match_and_validate(
             for pk in fx.pair_keys:
                 excluded_by_day_sport_pair.add((d_s, fx.sport, pk))
             continue
+        if fx.source == "iihf_u20":
+            wjc_fixtures.append(fx)
         for pk in fx.pair_keys:
             fx_by_sport_pair[(fx.sport, pk)].append(fx)
             pair_list_by_sport[fx.sport].append(pk)
+
+    # Indice occupazione EPG ufficiale: se l'XMLTV mostra un altro evento LIVE su un canale,
+    # non accettiamo proposte conflittuali di fotmob_tv sullo stesso canale/ora (es. Arena Premium 2 RS!)
+    epg_live_busy: dict[str, list[tuple[datetime, str, tuple[str, str] | None]]] = defaultdict(list)
+    for s in sightings:
+        if s.source_kind == "epg_xmltv" and (s.has_live_flag or s.pair is not None) and not cfg.global_block_re.search(f"{s.competition} {s.title}"):
+            epg_live_busy[s.channel_id].append((s.start_utc, s.sport, s.pair))
 
     slots_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
     rest_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
@@ -323,12 +345,35 @@ def match_and_validate(
                 "reason": reason,
             })
 
+    def _has_epg_conflict(s: BroadcastSighting, target_sport: str, target_pairs: list[tuple[str, str]]) -> bool:
+        if s.source_key != "fotmob_tv":
+            return False
+        t_set = set(target_pairs)
+        for b_dt, b_sp, b_pair in epg_live_busy.get(s.channel_id, []):
+            if abs((s.start_utc - b_dt).total_seconds()) <= 50 * 60:
+                if b_sp != target_sport:
+                    return True
+                if b_pair and t_set and b_pair not in t_set:
+                    return True
+        return False
+
     def _find_fixture_match(s: BroadcastSighting) -> tuple[Fixture | None, int, str]:
-        if not s.pair:
-            return None, 0, ""
         sp_cfg = cfg.sports.get(s.sport) or {}
         win_b = int(sp_cfg.get("window_min_before", cfg.defaults.get("strict_window_min_before", 45)))
         win_a = int(sp_cfg.get("window_min_after", cfg.defaults.get("strict_window_min_after", 20)))
+
+        # Aggancio diretto per Mondiali Hockey U20 anche se TSN/NHL Network non scrivono i nomi squadre
+        if not s.pair:
+            if s.sport == "Hockey su ghiaccio" and wjc_fixtures and _WJC_TITLE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+                hits = []
+                for fx in wjc_fixtures:
+                    delta = int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0))
+                    if -win_b <= delta <= win_a:
+                        hits.append((delta, fx))
+                if hits:
+                    delta_best, fx_best = min(hits, key=lambda x: abs(x[0]))
+                    return fx_best, max(0, -delta_best), ""
+            return None, 0, ""
 
         if (s.date_local, s.sport, s.pair) in excluded_by_day_sport_pair:
             return None, 0, "excluded_division"
@@ -355,7 +400,8 @@ def match_and_validate(
         ev = events_map.get(fx.id)
         if ev is None:
             dt_loc = fx.start_utc.astimezone(cfg.display_tz)
-            comp_lbl = f"{fx.competition} • {fx.round_label}" if fx.round_label else fx.competition
+            comp_base = _clean_comp_label(fx.competition)
+            comp_lbl = f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base
             ev = ValidatedEvent(
                 id=fx.id,
                 start_utc=fx.start_utc,
@@ -412,6 +458,13 @@ def match_and_validate(
 
         fx_hit, pre_min, fx_err = _find_fixture_match(s)
         if fx_hit is not None:
+            # Sportitalia / SoloCalcio non trasmettono Serie A/B/C in diretta (solo talk/live match in studio!)
+            if s.channel_name in ("Sportitalia", "SoloCalcio") and fx_hit.competition in _IT_PRO_SOCCER_COMPS:
+                _reject(s, "studio_show_channel")
+                continue
+            if _has_epg_conflict(s, fx_hit.sport, fx_hit.pair_keys):
+                _reject(s, "epg_conflict")
+                continue
             _attach_to_fixture(fx_hit, s, pre_min)
             continue
         if fx_err in ("excluded_division", "outside_fixture_window"):
@@ -420,7 +473,6 @@ def match_and_validate(
 
         low_all = f"{s.competition} {s.title} {s.raw_text}".lower()
 
-        # Escludi campionato turco basket SOLO se non è già stato abbinato a Eurolega/Eurocup!
         if s.sport == "Basket" and infer_competition("Basket", s.title, f"{s.competition} {s.raw_text}") == "BSL Turchia (Basket)":
             _reject(s, "excluded_division")
             continue
@@ -451,13 +503,19 @@ def match_and_validate(
 
             sub_quorum = [x.lower() for x in (sp_cfg.get("allow_sub_competitions_quorum") or [])]
             if sub_quorum and any(sq in low_all for sq in sub_quorum):
+                if s.pair is None:
+                    _reject(s, "strict_no_fixture")
+                    continue
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
                 bucket = int(s.start_utc.timestamp() // (quorum_win_min * 60))
                 quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
                 continue
 
             trusted = set(sp_cfg.get("trusted_tv_sources") or [])
-            if s.source_kind == "api_trusted" and s.source_key in ("fotmob_tv", "livesportsontv") and ("fotmob" in trusted or "livesportsontv" in trusted) and s.pair:
+            if s.source_kind == "api_trusted" and s.source_key in ("fotmob_tv", "livesportsontv", "liveonsat") and ("fotmob" in trusted or "livesportsontv" in trusted) and s.pair:
+                if _has_epg_conflict(s, s.sport, [s.pair]):
+                    _reject(s, "epg_conflict")
+                    continue
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
                 if _is_in_history(sig, s.start_utc, history_index, replay_after_min):
                     _reject(s, "history_replay")
@@ -472,7 +530,7 @@ def match_and_validate(
                         date_rome=s.date_local,
                         time_rome=s.time_local,
                         sport=s.sport,
-                        competition=s.competition,
+                        competition=_clean_comp_label(s.competition),
                         title=translate_event_title_it(s.title, s.sport),
                         validation="quorum_live",
                     ),
@@ -513,7 +571,7 @@ def match_and_validate(
                             date_rome=s.date_local,
                             time_rome=s.time_local,
                             sport=s.sport,
-                            competition=s.competition,
+                            competition=_clean_comp_label(s.competition),
                             title=s.title,
                             validation="editorial_live",
                         ),
@@ -601,7 +659,6 @@ def match_and_validate(
         has_trusted = any(x.source_kind in ("editorial", "api_trusted") for x in group)
         rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
 
-        # Solo un vero match (con 2 squadre/avversari: rep.pair is not None) può saltare il quorum!
         known_domestic_live = (
             rep.has_live_flag
             and rep.sport_only
@@ -621,7 +678,7 @@ def match_and_validate(
         ev_id = f"{sp.lower().replace(' ', '_')}:{d_loc}:{sig.split('|')[1]}"
         clean_comp = infer_competition(sp, rep.title, f"{rep.competition} {rep.raw_text}")
         if clean_comp == sp and rep.competition and rep.competition != sp:
-            clean_comp = rep.competition
+            clean_comp = _clean_comp_label(rep.competition)
         clean_title = translate_event_title_it(rep.title, sp)
         ev = events_map.setdefault(
             ev_id,
@@ -670,7 +727,7 @@ def match_and_validate(
                 date_rome=d_s,
                 time_rome=o_s,
                 sport=sp,
-                competition=str(m.get("competizione") or sp),
+                competition=_clean_comp_label(str(m.get("competizione") or sp)),
                 title=tit,
                 note=str(m.get("descrizione") or ""),
                 validation="manual",
