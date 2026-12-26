@@ -675,14 +675,23 @@ def _parse_italian_guide_html(cfg: AppConfig, art_date: date, body: str, source_
             hh, mm, rest = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
             if not (0 <= hh <= 23 and 0 <= mm <= 59):
                 continue
+            
+            # Supporto sia per parentesi (...) sia per diciture con "su RaiSport", "su DAZN", ecc.
+            ev_desc = rest
+            ch_txt = rest
             m_par = re.search(r"\(([^)]+)\)\s*\.?$", rest)
             if m_par:
                 ev_desc, ch_txt = rest[:m_par.start()].strip(), m_par.group(1).strip()
             else:
-                parts = [p.strip(" .") for p in rest.split(",")]
-                if len(parts) < 3:
-                    continue
-                ev_desc, ch_txt = " - ".join(parts[:-1]), parts[-1]
+                m_su = re.search(r"\b(?:su|in streaming su|diretta tv su|canale)\s+([^,;.]+)", rest, re.I)
+                if m_su:
+                    ch_txt = m_su.group(1).strip()
+                    ev_desc = rest[:m_su.start()].strip(" -–—.,")
+                else:
+                    parts = [p.strip(" .") for p in rest.split(",")]
+                    if len(parts) >= 2:
+                        ev_desc, ch_txt = " - ".join(parts[:-1]), parts[-1]
+
             ch_low = ch_txt.lower()
             if _ARCHIVE_RE.search(ev_desc) or cfg.global_block_re.search(ev_desc) or has_past_year(ev_desc, cfg.now_local):
                 continue
