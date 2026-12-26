@@ -21,6 +21,7 @@ from pipeline.text_utils import (
     extract_session_tag,
     extract_team_pair,
     extract_venue_tokens,
+    has_past_year,
     translate_team_it,
     translate_text_it,
 )
@@ -32,17 +33,29 @@ FOTMOB_COUNTRIES: list[tuple[str, str]] = [
     ("es", "Spagna"), ("pt", "Portogallo"), ("be", "Belgio"), ("pl", "Polonia"),
     ("tr", "Turchia"), ("gr", "Grecia"), ("ro", "Romania"), ("rs", "Serbia"),
     ("hr", "Croazia"), ("ba", "Bosnia"), ("al", "Albania"), ("us", "USA"),
+    ("ca", "Canada"), ("br", "Brasile"), ("au", "Australia"), ("nz", "Nuova Zelanda"),
     ("at", "Austria"), ("nl", "Olanda"), ("no", "Norvegia"), ("dk", "Danimarca"),
-    ("cz", "Rep. Ceca"),
+    ("se", "Svezia"), ("fi", "Finlandia"), ("ie", "Irlanda"), ("cz", "Rep. Ceca"),
+    ("hu", "Ungheria"), ("sk", "Slovacchia"), ("bg", "Bulgaria"),
     ("qa", "MENA"), ("sa", "MENA"), ("ae", "MENA"), ("eg", "MENA"),
-    ("ua", "Ucraina"), ("lv", "Lettonia"), ("lt", "Lituania"),
+    ("ge", "Setanta Eurasia"), ("kz", "Setanta Eurasia"),
+    ("lv", "Lettonia"), ("lt", "Lituania"),
 ]
 
 _FOTMOB_EXCL_DIV_RE = re.compile(
     r"\b(?:league\s+one|league\s+two|national\s+league|serie\s*d|primavera|youth\s+league|"
     r"u-?(?:17|18|19|21|23)|under\s*(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|regionalliga|"
     r"ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*(?:2|hypermotion)|challenger\s+pro|eerste\s+divisie|"
-    r"liga\s+portugal\s*2|wsl|nwsl)\b",
+    r"liga\s+portugal\s*2|wsl|nwsl|a-?league(?:\s+(?:men|women))?)\b",
+    re.I,
+)
+
+_ARCHIVE_RE = re.compile(
+    r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:replic[ah]e?|differita|replay|re-?run|re-?air|as-?live|"
+    r"delayed|encore|highlights?|sintesi|recap|rediff\w*|reprise|wiederholung|wdh\.?|wh\.|"
+    r"powt[óo]rka|reluare|rezumat|diferido|repetici[óo]n|repeti[çc][ãa]o|z[áa]znam\w*|snimka|repriza|"
+    r"eurofighters|dunk\s+the\s+halls|pre-?partita|post-?partita|pre-?game|post-?game|pre-?match|post-?match|"
+    r"studio|najava|uvod|pregled|analiza|emisija|classic\s+match\w*|best\s+of)\b)",
     re.I,
 )
 
@@ -53,19 +66,34 @@ LSOTV_TARGETS: list[tuple[str, str, str]] = [
     ("cbs", "CBS", "USA"),
     ("nbc", "NBC", "USA"),
     ("abc", "ABC", "USA"),
+    ("the-cw", "The CW", "USA"),
     ("usa-network", "USA Network", "USA"),
     ("cbs-sports-network", "CBS Sports Network", "USA"),
     ("tnt", "TNT", "USA"),
+    ("trutv", "truTV", "USA"),
     ("peacock", "Peacock", "USA"),
     ("espn", "ESPN", "USA"),
     ("espn2", "ESPN2", "USA"),
     ("espn-deportes", "ESPN Deportes", "USA"),
+    ("fs1", "FS1", "USA"),
+    ("fs2", "FS2", "USA"),
     ("fox-deportes", "FOX Deportes", "USA"),
     ("nba-tv", "NBA TV", "USA"),
     ("nfl-network", "NFL Network", "USA"),
     ("nhl-network", "NHL Network", "USA"),
     ("mlb-network", "MLB Network", "USA"),
     ("cbc-gem", "CBC Gem", "Canada"),
+    ("tsn1", "TSN 1", "Canada"),
+    ("tsn2", "TSN 2", "Canada"),
+    ("tsn3", "TSN 3", "Canada"),
+    ("tsn4", "TSN 4", "Canada"),
+    ("tsn5", "TSN 5", "Canada"),
+    ("sportsnet-one", "Sportsnet One", "Canada"),
+    ("sportsnet-360", "Sportsnet 360", "Canada"),
+    ("sportsnet-ontario", "Sportsnet Ontario", "Canada"),
+    ("sportsnet-east", "Sportsnet East", "Canada"),
+    ("sportsnet-west", "Sportsnet West", "Canada"),
+    ("sportsnet-pacific", "Sportsnet Pacific", "Canada"),
 ]
 
 MESI_IT = {
@@ -82,7 +110,7 @@ MESI_EN = {
 }
 
 _OA_TITLE_RE = re.compile(
-    r"sport in tv|sport invernali|oggi|domani|dove vedere|orari|programma|ciclocross|sci|slalom|salto|biathlon|volley|basket|rugby|cricket|hockey",
+    r"sport in tv|sport invernali|oggi|domani|dove vedere|orari|programma|ciclocross|sci|slalom|salto|biathlon|volley|basket|rugby|cricket|hockey|supercoppa",
     re.I,
 )
 _OA_SKIP_RE = re.compile(
@@ -93,16 +121,23 @@ _MESI_IT_PAT = r"gennaio|gen|febbraio|feb|marzo|mar|aprile|apr|maggio|mag|giugno
 _IT_DATE_RE = re.compile(rf"\b(\d{{1,2}})[°º]?\s+({_MESI_IT_PAT})(?:\s+(202\d))?\b", re.I)
 
 _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
-    ("RaiPlay Sport 1", "Italia", r"rai\s*play\s*sport\s*1"),
-    ("RaiPlay Sport 2", "Italia", r"rai\s*play\s*sport\s*2"),
     ("Rai Sport", "Italia", r"rai\s*sport"),
     ("Rai 1", "Italia", r"\brai\s*(?:1|uno)\b"),
     ("Rai 2", "Italia", r"\brai\s*(?:2|due)\b"),
+    ("Canale 5", "Italia", r"canale\s*5"),
+    ("Italia 1", "Italia", r"italia\s*1"),
+    ("La7", "Italia", r"\bla\s*7\b"),
     ("TV8", "Italia", r"\btv8\b"),
     ("Cielo", "Italia", r"\bcielo\b"),
     ("Nove", "Italia", r"\bnove\b"),
     ("SuperTennis", "Italia", r"\bsupertennis\b"),
     ("Sportitalia", "Italia", r"\bsportitalia\b"),
+    ("SoloCalcio", "Italia", r"\bsolocalcio\b"),
+    ("ACI Sport TV", "Italia", r"aci\s*sport"),
+    ("Como TV", "Italia", r"como\s*tv"),
+    ("LBA TV", "Italia", r"lba\s*tv"),
+    ("Corriere dello Sport TV (YouTube)", "Italia", r"corriere\s+dello\s+sport"),
+    ("Lega Volley Femminile (YouTube IT)", "Italia", r"(?:lega\s+volley\s+femminile|lvf)[^.,;]{0,25}youtube|youtube[^.,;]{0,25}(?:lega\s+volley|serie\s*a1)"),
     ("Sky Sport Uno", "Italia", r"sky\s*sport\s*(?:uno|1)\b"),
     ("Sky Sport Calcio", "Italia", r"sky\s*sport\s*calcio"),
     ("Sky Sport Arena", "Italia", r"sky\s*sport\s*arena"),
@@ -117,6 +152,7 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("Eurosport 2 IT", "Italia", r"eurosport\s*2\b"),
     ("DAZN 1 IT", "Italia", r"dazn\s*1\b|zona\s+dazn\b"),
     ("DAZN 2 IT", "Italia", r"dazn\s*2\b"),
+    ("DAZN 3 IT", "Italia", r"dazn\s*3\b"),
     ("DAZN App Gratis (IT)", "DAZN Free Italia", r"dazn[^.,;]{0,20}(?:gratis|free|chiaro)"),
     ("Prime Video IT", "Italia", r"prime\s*video|amazon\s+prime"),
     ("Disney+ IT", "Italia", r"disney\s*\+"),
@@ -169,23 +205,60 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     cleaned = re.sub(r"\s+", " ", cleaned).strip(" -|/:")
     ch = cfg.resolve_channel(raw_name, country=country) or cfg.resolve_channel(cleaned, country=country)
     if ch:
-        return ch
+        return None if cfg.is_channel_blocked(ch.name, ch.country) else ch
+
     low = (raw_name or "").lower()
+
+    if "setanta" in low:
+        if country != "Setanta Eurasia":
+            return None
+        if "kz" in low or "kazakh" in low:
+            return cfg.resolve_channel("Setanta Sports KZ", country="Setanta Eurasia")
+        m_st = re.search(r"setanta\s*(?:sports?)?\s*([12])?", low)
+        num = m_st.group(1) if (m_st and m_st.group(1)) else "1"
+        return cfg.resolve_channel(f"Setanta Sports {num} Eurasia", country="Setanta Eurasia")
+
     if country == "MENA" and "bein" in low:
         m = re.search(r"bein\s*sports?\s*(max|xtra)?\s*(\d+)", low)
         if m:
             sub = f"{m.group(1).upper()} " if m.group(1) else ""
             return cfg.resolve_channel(f"beIN SPORTS {sub}{m.group(2)} MENA", country="MENA")
+
+    if country == "Grecia":
+        if "novasports prime" in low or "nova sports prime" in low:
+            return cfg.resolve_channel("Nova Sports Prime", country="Grecia")
+        if "novasports start" in low or "nova sports start" in low:
+            return cfg.resolve_channel("Nova Sports Start", country="Grecia")
+        if "novasports news" in low or "nova sports news" in low:
+            return cfg.resolve_channel("Nova Sports News", country="Grecia")
+        m_ns = re.search(r"nova\s*sports?\s*([1-6])\b", low)
+        if m_ns:
+            return cfg.resolve_channel(f"Nova Sports {m_ns.group(1)}", country="Grecia")
+
+    if country == "Turchia":
+        if re.search(r"\bs\s*sport\s*2\b", low):
+            return cfg.resolve_channel("S Sport 2", country="Turchia")
+        if re.search(r"\bs\s*sport(?:\s*1)?\b", low):
+            return cfg.resolve_channel("S Sport", country="Turchia")
+
+    if country in ("Lettonia", "Lituania"):
+        m_go = re.search(r"(?:go3\s*sport|tv3\s*sport)\s*([1-3])?", low)
+        if m_go:
+            n = m_go.group(1) or "1"
+            nm = f"Go3 Sport {n}" if country == "Lettonia" else "Go3 Sport 1 LT"
+            return cfg.resolve_channel(nm, country=country)
+
     if country == "Albania":
-        m_a = re.search(r"(?:art\s*sport|artmotion\s*sport)\s*([1-6])|sport\s*([1-6])\s*ks", low)
+        m_a = re.search(r"(?:art\s*sport|artmotion(?:\s*sport)?)\s*([1-6])|sport\s*([1-6])\s*ks", low)
         if m_a:
             return cfg.resolve_channel(f"Art Sport {m_a.group(1) or m_a.group(2)}", country="Albania")
         m_s = re.search(r"super\s*sport\s*([1-7])", low)
         if m_s:
             return cfg.resolve_channel(f"SuperSport {m_s.group(1)}", country="Albania")
-        m_t = re.search(r"tring\s*sport\s*([1-7])", low)
+        m_t = re.search(r"tring\s*(?:sport\s*)?([1-7])", low)
         if m_t:
             return cfg.resolve_channel(f"Tring Sport {m_t.group(1)}", country="Albania")
+
     if country in ("Serbia", "Croazia", "Bosnia"):
         sfx = "RS" if country == "Serbia" else ("HR" if country == "Croazia" else "BA")
         m_p = re.search(r"arena\s*(?:sport\s*)?(?:premium\s*([1-5])|([1-5])\s*premium)", low)
@@ -198,15 +271,55 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             m_sk = re.search(r"(?:sport\s*klub|\bsk)\s*([1-6])\b", low)
             if m_sk:
                 return cfg.resolve_channel(f"SportKlub {m_sk.group(1)} HR", country="Croazia")
-    if "setanta" in low:
-        m_st = re.search(r"setanta\s*(?:sports?)?\s*([12])?", low)
-        num = m_st.group(1) if (m_st and m_st.group(1)) else ""
-        if country == "Lettonia":
-            return cfg.resolve_channel(f"Setanta Sports {num or '1'} LV", country="Lettonia")
-        if country == "Lituania":
-            return cfg.resolve_channel("Setanta Sports LT", country="Lituania")
-        if country == "Ucraina":
-            return cfg.resolve_channel(f"Setanta Sports {num or '1'} UA", country="Ucraina")
+
+    if country == "Canada":
+        m_tsn = re.search(r"\btsn\s*([1-5])\b", low)
+        if m_tsn:
+            return cfg.resolve_channel(f"TSN {m_tsn.group(1)}", country="Canada")
+        if "sportsnet one" in low or "sn one" in low:
+            return cfg.resolve_channel("Sportsnet One", country="Canada")
+        if "sportsnet 360" in low or "sn 360" in low:
+            return cfg.resolve_channel("Sportsnet 360", country="Canada")
+        if "sportsnet" in low and "youtube" in low:
+            return cfg.resolve_channel("Sportsnet (YouTube)", country="Canada")
+        if "sportsnet" in low:
+            return cfg.resolve_channel("Sportsnet Ontario", country="Canada")
+
+    if country == "Brasile":
+        if "caze" in low or "cazé" in low:
+            return cfg.resolve_channel("CazéTV (YouTube)", country="Brasile")
+        if "ge tv" in low or "getv" in low:
+            return cfg.resolve_channel("GE TV (YouTube)", country="Brasile")
+        if "jovem pan" in low:
+            return cfg.resolve_channel("Jovem Pan Esportes (YouTube)", country="Brasile")
+        if "romario" in low or "romário" in low:
+            return cfg.resolve_channel("Romário TV (YouTube)", country="Brasile")
+        if "sportynet" in low or "sporty net" in low:
+            return cfg.resolve_channel("SportyNet (YouTube)", country="Brasile")
+
+    if country == "Svezia":
+        if "eurosport 1" in low:
+            return cfg.resolve_channel("Eurosport 1 SE", country="Svezia")
+        if "eurosport 2" in low:
+            return cfg.resolve_channel("Eurosport 2 SE", country="Svezia")
+
+    if country == "Inghilterra" and "iplayer" in low:
+        return cfg.resolve_channel("BBC iPlayer", country="Inghilterra")
+
+    if country == "Nuova Zelanda" and "tvnz" in low:
+        return cfg.resolve_channel("TVNZ+", country="Nuova Zelanda")
+
+    if country == "Spagna":
+        if "cayo" in low:
+            return cfg.resolve_channel("CayoTV (YouTube)", country="Spagna")
+        if "be mad" in low or "bemad" in low:
+            return cfg.resolve_channel("Be Mad", country="Spagna")
+        if "cuatro" in low:
+            return cfg.resolve_channel("Cuatro", country="Spagna")
+
+    if country == "Rep. Ceca" and ("ivysilani" in low or "ivysílání" in low or "ct sport plus" in low or "čt sport plus" in low):
+        return cfg.resolve_channel("ČT sport Plus (iVysílání)", country="Rep. Ceca")
+
     return None
 
 
@@ -267,7 +380,7 @@ async def fetch_fotmob_tv_guide(
                     seen_ch: set[str] = set()
                     for raw_ch in raw_chans:
                         ch = _resolve_loose_channel(cfg, raw_ch, country)
-                        if not ch or ch.id in seen_ch:
+                        if not ch or ch.id in seen_ch or cfg.is_channel_blocked(ch.name, ch.country):
                             continue
                         seen_ch.add(ch.id)
                         local.append(
@@ -295,7 +408,7 @@ async def fetch_livesportsontv(
     async def _one(slug: str, ch_name: str, country: str) -> list[BroadcastSighting]:
         local: list[BroadcastSighting] = []
         ch = cfg.resolve_channel(ch_name, country=country)
-        if not ch:
+        if not ch or cfg.is_channel_blocked(ch.name, ch.country):
             return local
         html = await client.get_text(
             f"https://www.livesportsontv.com/channel/{slug}",
@@ -348,7 +461,12 @@ async def fetch_livesportsontv(
                 ev_title = next((c for c in chunk if re.search(r"\bvs\.?\b|\s-\s|\s@\s", c.lower()) or len(c) >= 5), "")
             comp_hint = next((c for c in chunk if c != ev_title and len(c) < 45), "")
             full = f"{ev_title} {comp_hint}".strip()
-            if not ev_title or cfg.global_block_re.search(full):
+            if (
+                not ev_title
+                or _ARCHIVE_RE.search(full)
+                or cfg.global_block_re.search(full)
+                or has_past_year(full, cfg.now_local)
+            ):
                 continue
             sport = classify_sport(full, full, True, cfg.sports, ch.name)
             if not sport:
@@ -459,7 +577,7 @@ async def fetch_oasport_rss(
                 ch_low = ch_txt.lower()
                 if "differita" in ch_low and "diretta" not in ch_low:
                     continue
-                if cfg.global_block_re.search(ev_desc):
+                if _ARCHIVE_RE.search(ev_desc) or cfg.global_block_re.search(ev_desc) or has_past_year(ev_desc, cfg.now_local):
                     continue
                 sport = classify_sport(ev_desc, ev_desc, False, cfg.sports)
                 if not sport:
@@ -470,7 +588,7 @@ async def fetch_oasport_rss(
                 for ch_name, ch_country, pat in _OA_CHANNEL_HINTS:
                     if re.search(pat, ch_low):
                         ch = cfg.resolve_channel(ch_name, country=ch_country)
-                        if ch:
+                        if ch and not cfg.is_channel_blocked(ch.name, ch.country):
                             out.append(_make_sighting(cfg, ch, dt_utc, sport, sport, ev_desc, "oasport_rss", "editorial", ln, True))
 
     return out, SourceReport(key="oasport_rss", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
@@ -507,7 +625,7 @@ async def fetch_tvprofil_xml(
         )
         for cand in [cid, *dns]:
             resolved = _resolve_loose_channel(cfg, cand, country)
-            if resolved:
+            if resolved and not cfg.is_channel_blocked(resolved.name, resolved.country):
                 ch_map[cid] = resolved
                 break
 
@@ -517,7 +635,9 @@ async def fetch_tvprofil_xml(
         if not ch or pr.find("previously-shown") is not None:
             continue
         s = (pr.attrib.get("start") or "").strip()
-        if s and " " not in s:
+        if s and " " not in s and not s.endswith("Z"):
+            s = s[:14] + " +0000"
+        elif s.endswith("Z"):
             s = s[:14] + " +0000"
         try:
             dt_utc = datetime.strptime(s, "%Y%m%d%H%M%S %z").astimezone(timezone.utc)
@@ -530,7 +650,12 @@ async def fetch_tvprofil_xml(
         desc = (pr.findtext("desc") or "").strip()
         cats = " ".join((c.text or "") for c in pr.findall("category"))
         full = f"{title} {sub} {cats} {desc}".strip()
-        if not title or cfg.global_block_re.search(full):
+        if (
+            not title
+            or _ARCHIVE_RE.search(f"{title} {sub} {cats}")
+            or cfg.global_block_re.search(full)
+            or has_past_year(f"{title} {sub}", cfg.now_local)
+        ):
             continue
         sport = classify_sport(f"{title} {sub}", full, ch.sport_only, cfg.sports, ch.name)
         if not sport:
