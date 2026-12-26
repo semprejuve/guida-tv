@@ -117,7 +117,7 @@ class AsyncHttpClient:
         timeout: float = 12.0,
         headers: dict[str, str] | None = None,
         impersonate: bool = False,
-        retries: int = 2,
+        retries: int = 1,
     ) -> str | None:
         """Scarica testo HTML/JSON/XML. Se impersonate=True prova prima curl_cffi per siti anti-bot."""
         if impersonate and cffi_requests is not None:
@@ -134,9 +134,9 @@ class AsyncHttpClient:
                         self._client.get(
                             url,
                             headers=headers,
-                            timeout=httpx.Timeout(connect=6.0, read=timeout, write=5.0, pool=10.0),
+                            timeout=httpx.Timeout(connect=10.0, read=timeout, write=5.0, pool=12.0),
                         ),
-                        timeout=timeout + 4.0,
+                        timeout=timeout + 8.0,
                     )
                 if resp.status_code == 200 and not _is_cf_block(resp.text):
                     return resp.text
@@ -178,7 +178,7 @@ class AsyncHttpClient:
         max_age_sec: int = 14400,
         max_bytes: int = 40_000_000,
         persist_blob: bool = False,
-        retries: int = 1,
+        retries: int = 2,
     ) -> bytes | None:
         """Scarica binari (.xml.gz) con retry, ETag/Last-Modified e tracking errore esatto."""
         key = _url_hash(url)
@@ -211,12 +211,12 @@ class AsyncHttpClient:
         for attempt in range(retries + 1):
             try:
                 async with self._global_sem, host_sem:
-                    async with asyncio.timeout(timeout + 8.0):
+                    async with asyncio.timeout(timeout + 15.0):
                         async with self._client.stream(
                             "GET",
                             url,
                             headers=req_headers,
-                            timeout=httpx.Timeout(connect=15.0, read=timeout, write=5.0, pool=20.0),
+                            timeout=httpx.Timeout(connect=15.0, read=timeout, write=5.0, pool=25.0),
                         ) as resp:
                             if resp.status_code == 304 and blob_path.exists():
                                 blob_path.touch(exist_ok=True)
@@ -241,7 +241,6 @@ class AsyncHttpClient:
                                 last_reason = f">{max_bytes // 1_000_000}MB"
                                 break
                             data = bytes(buf)
-                            # Salva su disco solo blob <= 2.5 MB così la cache resta sempre leggera
                             if persist_blob and data and len(data) <= 2_500_000:
                                 blob_path.write_bytes(data)
                                 self._meta[key] = {
@@ -255,7 +254,7 @@ class AsyncHttpClient:
             except Exception as e:
                 last_reason = type(e).__name__
                 if attempt < retries:
-                    await asyncio.sleep(1.2 * (attempt + 1))
+                    await asyncio.sleep(1.5 * (attempt + 1))
                     continue
 
         if persist_blob and blob_path.exists():
