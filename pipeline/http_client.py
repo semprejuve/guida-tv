@@ -47,9 +47,9 @@ def _is_cf_block(text: str) -> bool:
 
 
 class AsyncHttpClient:
-    """Client HTTP asincrono condiviso con limiti per host, timeout rigidi e cache leggera ETag."""
+    """Client HTTP asincrono condiviso con limiti per host, retry, timeout e cache leggera ETag."""
 
-    def __init__(self, max_connections: int = 24, max_epgshare: int = 4) -> None:
+    def __init__(self, max_connections: int = 24, max_epgshare: int = 2) -> None:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
         self._client: httpx.AsyncClient | None = None
         self._global_sem = asyncio.Semaphore(max_connections)
@@ -60,6 +60,7 @@ class AsyncHttpClient:
             "www.livesportsontv.com": asyncio.Semaphore(4),
         }
         self._meta: dict[str, dict[str, Any]] = self._load_meta()
+        self.last_errors: dict[str, str] = {}
 
     def _load_meta(self) -> dict[str, dict[str, Any]]:
         if not META_FILE.exists():
@@ -71,7 +72,7 @@ class AsyncHttpClient:
             return {}
 
     def save_meta_and_prune(self, max_age_hours: int = 18) -> None:
-        """Elimina i blob vecchi così la cache su GitHub Actions resta sempre leggera (< 10 MB)."""
+        """Elimina i blob vecchi così la cache su GitHub Actions resta sempre leggera."""
         cutoff = time.time() - max_age_hours * 3600
         alive_keys: set[str] = set()
         for blob in BLOBS_DIR.glob("*"):
@@ -133,19 +134,19 @@ class AsyncHttpClient:
                         self._client.get(
                             url,
                             headers=headers,
-                            timeout=httpx.Timeout(connect=5.0, read=timeout, write=5.0, pool=5.0),
+                            timeout=httpx.Timeout(connect=6.0, read=timeout, write=5.0, pool=10.0),
                         ),
                         timeout=timeout + 4.0,
                     )
                 if resp.status_code == 200 and not _is_cf_block(resp.text):
                     return resp.text
                 if resp.status_code in (429, 500, 502, 503, 504) and attempt < retries:
-                    await asyncio.sleep(0.8 * (attempt + 1))
+                    await asyncio.sleep(0.9 * (attempt + 1))
                     continue
                 return None
             except Exception:
                 if attempt < retries:
-                    await asyncio.sleep(0.5)
+                    await asyncio.sleep(0.6)
                     continue
                 return None
         return None
@@ -173,15 +174,17 @@ class AsyncHttpClient:
         self,
         url: str,
         *,
-        timeout: float = 20.0,
+        timeout: float = 45.0,
         max_age_sec: int = 14400,
-        max_bytes: int = 25_000_000,
+        max_bytes: int = 40_000_000,
         persist_blob: bool = False,
+        retries: int = 1,
     ) -> bytes | None:
-        """Scarica binari (.xml.gz) rispettando ETag/Last-Modified e un tetto massimo in byte."""
+        """Scarica binari (.xml.gz) con retry, ETag/Last-Modified e tracking errore esatto."""
         key = _url_hash(url)
         blob_path = BLOBS_DIR / f"{key}.bin"
         meta = self._meta.get(key) or {}
+        self.last_errors.pop(url, None)
 
         if (
             not self.force_refresh
@@ -203,43 +206,65 @@ class AsyncHttpClient:
 
         assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
         host_sem = self._sem_for(url)
-        try:
-            async with self._global_sem, host_sem:
-                async with asyncio.timeout(timeout + 6.0):
-                    async with self._client.stream(
-                        "GET",
-                        url,
-                        headers=req_headers,
-                        timeout=httpx.Timeout(connect=6.0, read=timeout, write=5.0, pool=6.0),
-                    ) as resp:
-                        if resp.status_code == 304 and blob_path.exists():
-                            blob_path.touch(exist_ok=True)
-                            return blob_path.read_bytes()
-                        if resp.status_code != 200:
-                            return None
-                        buf = bytearray()
-                        async for chunk in resp.aiter_bytes(chunk_size=131072):
-                            buf.extend(chunk)
-                            if len(buf) > max_bytes:
-                                return None
-                        data = bytes(buf)
-                        if persist_blob and data:
-                            blob_path.write_bytes(data)
-                            self._meta[key] = {
-                                "url": url,
-                                "blob": blob_path.name,
-                                "etag": resp.headers.get("etag", ""),
-                                "last_modified": resp.headers.get("last-modified", ""),
-                                "ts": int(time.time()),
-                            }
-                        return data
-        except Exception:
-            if persist_blob and blob_path.exists():
-                try:
-                    return blob_path.read_bytes()
-                except OSError:
-                    pass
-            return None
+        last_reason = "errore sconosciuto"
+
+        for attempt in range(retries + 1):
+            try:
+                async with self._global_sem, host_sem:
+                    async with asyncio.timeout(timeout + 8.0):
+                        async with self._client.stream(
+                            "GET",
+                            url,
+                            headers=req_headers,
+                            timeout=httpx.Timeout(connect=8.0, read=timeout, write=5.0, pool=20.0),
+                        ) as resp:
+                            if resp.status_code == 304 and blob_path.exists():
+                                blob_path.touch(exist_ok=True)
+                                return blob_path.read_bytes()
+                            if resp.status_code in (429, 500, 502, 503, 504):
+                                last_reason = f"HTTP {resp.status_code}"
+                                if attempt < retries:
+                                    await asyncio.sleep(1.5 * (attempt + 1))
+                                    continue
+                                break
+                            if resp.status_code != 200:
+                                last_reason = f"HTTP {resp.status_code}"
+                                break
+                            buf = bytearray()
+                            too_big = False
+                            async for chunk in resp.aiter_bytes(chunk_size=131072):
+                                buf.extend(chunk)
+                                if len(buf) > max_bytes:
+                                    too_big = True
+                                    break
+                            if too_big:
+                                last_reason = f">{max_bytes // 1_000_000}MB"
+                                break
+                            data = bytes(buf)
+                            # Salva su disco solo blob <= 2.5 MB così la cache resta sempre leggera
+                            if persist_blob and data and len(data) <= 2_500_000:
+                                blob_path.write_bytes(data)
+                                self._meta[key] = {
+                                    "url": url,
+                                    "blob": blob_path.name,
+                                    "etag": resp.headers.get("etag", ""),
+                                    "last_modified": resp.headers.get("last-modified", ""),
+                                    "ts": int(time.time()),
+                                }
+                            return data
+            except Exception as e:
+                last_reason = type(e).__name__
+                if attempt < retries:
+                    await asyncio.sleep(1.2 * (attempt + 1))
+                    continue
+
+        if persist_blob and blob_path.exists():
+            try:
+                return blob_path.read_bytes()
+            except OSError:
+                pass
+        self.last_errors[url] = last_reason
+        return None
 
     async def _cffi_get_text(
         self, url: str, *, timeout: float, headers: dict[str, str] | None
