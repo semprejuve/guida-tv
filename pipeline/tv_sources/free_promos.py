@@ -53,19 +53,61 @@ DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
         "link": "https://www.dazn.com/pt-PT/home",
         "explore_url": "https://www.dazn.com/pt-PT/home",
     },
+    "CA": {
+        "country": "DAZN Free Canada",
+        "channel": "DAZN App Gratis (CA)",
+        "tz": "America/Toronto",
+        "link": "https://www.dazn.com/en-CA/home",
+        "explore_url": "https://www.dazn.com/en-CA/home",
+    },
+    "FR": {
+        "country": "DAZN Free Francia",
+        "channel": "DAZN App Gratis (FR)",
+        "tz": "Europe/Paris",
+        "link": "https://www.dazn.com/fr-FR/home",
+        "explore_url": "https://www.dazn.com/fr-FR/home",
+    },
+    "GB": {
+        "country": "DAZN Free UK",
+        "channel": "DAZN App Gratis (UK)",
+        "tz": "Europe/London",
+        "link": "https://www.dazn.com/en-GB/home",
+        "explore_url": "https://www.dazn.com/en-GB/home",
+    },
 }
 
 _FREE_RSS_SOURCES: list[tuple[str, str]] = [
-    ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR freemium) when:4d') + "&hl=it&gl=IT&ceid=IT:it"),
+    ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR freemium) when:5d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://www.digital-news.it/rss/"),
     ("IT", "https://www.sportintv.eu/feed/"),
-    ("ES", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "en abierto" OR "App Gratis") (NBA OR "Premier League" OR "Liga Endesa" OR LaLiga OR NFL) when:4d') + "&hl=es&gl=ES&ceid=ES:es"),
+    ("ES", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "en abierto" OR "App Gratis") (NBA OR "Premier League" OR "Liga Endesa" OR LaLiga OR NFL) when:5d') + "&hl=es&gl=ES&ceid=ES:es"),
     ("BE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR gratis OR free) ("FA Cup" OR "Coppa Italia" OR "DFB-Pokal" OR "Pro League") when:7d') + "&hl=fr&gl=BE&ceid=BE:fr"),
-    ("DE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR kostenlos OR "free-to-air") (Bundesliga OR NBA OR NFL OR "Champions League") when:4d') + "&hl=de&gl=DE&ceid=DE:de"),
+    ("DE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR kostenlos OR "free-to-air") (Bundesliga OR NBA OR NFL OR "Champions League") when:5d') + "&hl=de&gl=DE&ceid=DE:de"),
+    ("PT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR grátis OR aberto) ("Premier League" OR LaLiga OR NBA OR NFL) when:5d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150"),
+    ("CA", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR gratis) (NCAA OR "college football" OR bowl OR NFL) when:7d') + "&hl=en-CA&gl=CA&ceid=CA:en"),
+    ("FR", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR "en clair" OR free) (Ligue OR NFL OR NBA OR Serie) when:5d') + "&hl=fr&gl=FR&ceid=FR:fr"),
+    ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:5d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+]
+
+# RSS aggiuntivi per canali gratuiti non-DAZN (YouTube / OTT pubblici)
+_SPECIAL_FREE_CHANNELS_RSS: list[tuple[str, str, str, str]] = [
+    ("Italia", "Lega Volley Femminile (YouTube IT)", "https://news.google.com/rss/search?q=" + quote_plus('("Serie A1" OR "Lega Volley Femminile") (YouTube OR gratis OR "in chiaro") when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|gratis|in\s+chiaro"),
+    ("Italia", "Corriere dello Sport TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('"Corriere dello Sport" (YouTube OR diretta OR Supercoppa) when:14d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|diretta|supercoppa"),
+    ("Spagna", "CayoTV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('(CayoTV OR "Cayo TV") NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cayo\s*tv|nfl"),
+    ("Spagna", "Cuatro", "https://news.google.com/rss/search?q=" + quote_plus('(Cuatro OR "Be Mad" OR Mediaset) NFL "en abierto" when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cuatro|be\s*mad|nfl"),
+    ("Spagna", "Be Mad", "https://news.google.com/rss/search?q=" + quote_plus('"Be Mad" NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"be\s*mad|nfl"),
+    ("Brasile", "GE TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GE TV" OR CazéTV OR CazeTV) NFL when:7d') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419", r"ge\s*tv|nfl"),
+    ("Nuova Zelanda", "TVNZ+", "https://news.google.com/rss/search?q=" + quote_plus('("TVNZ+" OR TVNZ) NFL free when:10d') + "&hl=en-NZ&gl=NZ&ceid=NZ:en", r"tvnz|nfl"),
+    ("Inghilterra", "BBC iPlayer", "https://news.google.com/rss/search?q=" + quote_plus('"BBC iPlayer" URC rugby when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"iplayer|urc|rugby"),
+    ("Inghilterra", "S4C", "https://news.google.com/rss/search?q=" + quote_plus('S4C URC rugby live when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"s4c|urc|rugby"),
+    ("Grecia", "ERT 2", "https://news.google.com/rss/search?q=" + quote_plus('(ERT2 OR ERT) NFL when:10d') + "&hl=en&gl=GR&ceid=GR:en", r"ert|nfl"),
+    ("Francia", "L'Équipe", "https://news.google.com/rss/search?q=" + quote_plus('"L\'Équipe" NFL direct gratuit when:10d') + "&hl=fr&gl=FR&ceid=FR:fr", r"equipe|nfl"),
+    ("Rep. Ceca", "ČT sport Plus (iVysílání)", "https://news.google.com/rss/search?q=" + quote_plus('("iVysílání" OR "ČT sport Plus") (MS U20 OR hokej) when:10d') + "&hl=cs&gl=CZ&ceid=CZ:cs", r"ivys|čt\s*sport|u20|hokej"),
 ]
 
 _FREE_KW_RE = re.compile(
-    r"\b(?:gratis|gratuit\w*|in\s+chiaro|en\s+abierto|app\s+gratis|free\s+on\s+dazn|freemium|kostenlos|sin\s+coste|senza\s+abbonamento|solo\s+registr\w*)\b",
+    r"\b(?:gratis|gr[áa]tis|gratuit\w*|in\s+chiaro|en\s+abierto|aberto|app\s+gratis|free\s+on\s+dazn|"
+    r"free-to-air|freemium|kostenlos|sin\s+coste|senza\s+abbonamento|solo\s+registr\w*|\bfree\b)\b",
     re.I,
 )
 _WHOLE_SLATE_RE = re.compile(
@@ -83,7 +125,6 @@ _COMP_KEYWORDS_FOR_SLATE: list[tuple[str, str, str]] = [
     ("Calcio", "Serie BKT", r"\bserie\s*b\b"),
     ("Calcio", "Coppa Italia", r"\bcoppa\s+italia\b"),
     ("Basket", "Liga Endesa", r"\bliga\s+endesa\b|\bacb\b"),
-    ("Football Americano", "NFL", r"\bnfl\b"),
 ]
 
 # Regole strutturali DAZN Freemium verificate (es. Belgio: tutte le coppe nazionali gratis su DAZN)
@@ -155,21 +196,28 @@ async def fetch_free_promos(
     out: list[BroadcastSighting] = []
     seen_keys: set[tuple[str, str, str]] = set()
 
-    def _emit(region_code: str, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
-        ch = _ensure_free_channel(cfg, region_code)
+    def _emit_ch(ch: ChannelConfig, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
         k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), title.lower())
         if k not in seen_keys:
             seen_keys.add(k)
             out.append(_to_sighting(cfg, ch, dt_utc, sport, comp, title, raw, kind))
 
-    # 1) Regole DAZN Freemium strutturali verificate (es. Coppe nazionali gratis su DAZN Belgio)
+    def _emit(region_code: str, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
+        _emit_ch(_ensure_free_channel(cfg, region_code), dt_utc, sport, comp, title, raw, kind)
+
+    # 1) Regole strutturali verificate
     for fx in active_fx:
         for reg_code, sp_req, comps_req in _STRUCTURAL_FREEMIUM:
             if fx.sport == sp_req and fx.competition in comps_req:
                 _emit(reg_code, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", "DAZN Freemium Cup")
+        # Serie A1 Femminile Volley: TUTTE le gare gratis su YouTube Lega Volley nel mondo
+        if fx.sport == "Pallavolo" and fx.competition == "Serie A1 Femminile":
+            ch_mondo = cfg.resolve_channel("Lega Volley Femminile (YouTube Mondo)", country="Italia")
+            if ch_mondo:
+                _emit_ch(ch_mondo, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", "LVF YouTube Mondo (free)")
 
-    # 2) Scan parallelo dei feed RSS + pagine pubbliche DAZN
-    async def _fetch_rss(region: str, url: str) -> tuple[str, list[str]]:
+    # 2) Scan parallelo RSS DAZN Free + canali gratuiti speciali + home DAZN
+    async def _fetch_rss(region: str, url: str, require_dazn: bool = True, kw_re: re.Pattern[str] = _FREE_KW_RE) -> tuple[str, list[str]]:
         xml_txt = await client.get_text(url, timeout=8.0)
         texts: list[str] = []
         if xml_txt and ("<item>" in xml_txt or "<entry>" in xml_txt):
@@ -182,7 +230,9 @@ async def fetch_free_promos(
                     tit = html_lib.unescape(it.findtext("title") or "")
                     desc = html_lib.unescape(it.findtext("description") or it.findtext("summary") or "")
                     clean = BeautifulSoup(f"{tit} {desc}", "html.parser").get_text(" ", strip=True)
-                    if "dazn" in clean.lower() and _FREE_KW_RE.search(clean):
+                    if require_dazn and "dazn" not in clean.lower():
+                        continue
+                    if kw_re.search(clean):
                         texts.append(clean)
             except ET.ParseError:
                 pass
@@ -192,16 +242,19 @@ async def fetch_free_promos(
         html = await client.get_text(url, timeout=8.0, impersonate=True)
         if not html:
             return region, []
-        # Estrae blocchi attorno a "Free on DAZN" / "Gratis en DAZN" / "Gratis"
         snippets: list[str] = []
-        for m in re.finditer(r"(?:free\s+on\s+dazn|gratis\s+en\s+dazn|gratis\s+su\s+dazn|gratuit\s+sur\s+dazn|freemium)", html, re.I):
+        for m in re.finditer(r"(?:free\s+on\s+dazn|gratis\s+en\s+dazn|gratis\s+su\s+dazn|gratuit\s+sur\s+dazn|gr[áa]tis\s+na\s+dazn|freemium)", html, re.I):
             chunk = html[max(0, m.start() - 200):min(len(html), m.end() + 4000)]
             snippets.append(BeautifulSoup(chunk, "html.parser").get_text(" ", strip=True))
         return region, snippets
 
-    rss_res, home_res = await asyncio.gather(
+    rss_res, home_res, spec_res = await asyncio.gather(
         asyncio.gather(*(_fetch_rss(r, u) for r, u in _FREE_RSS_SOURCES), return_exceptions=True),
         asyncio.gather(*(_fetch_dazn_home(r, meta["explore_url"]) for r, meta in DAZN_FREE_REGIONS.items()), return_exceptions=True),
+        asyncio.gather(*(
+            _fetch_rss(f"{country}|{ch_name}", u, require_dazn=False, kw_re=re.compile(pat, re.I))
+            for country, ch_name, u, pat in _SPECIAL_FREE_CHANNELS_RSS
+        ), return_exceptions=True),
     )
 
     by_region_texts: dict[str, list[str]] = {}
@@ -210,29 +263,42 @@ async def fetch_free_promos(
             reg, txts = res
             by_region_texts.setdefault(reg, []).extend(txts)
 
-    # 3) Matching intelligente contro le Fixture reali dei prossimi 3 giorni
+    # 3) Matching DAZN Free per regione contro le fixture reali
     for reg, texts in by_region_texts.items():
         for txt in texts:
             txt_fold = norm_team(txt)
-            low = txt.lower()
-
-            # A) Match puntuale squadra A + squadra B dentro lo stesso articolo/sezione
+            # Match puntuale squadra A + squadra B
             for fx in active_fx:
-                matched_fx = False
-                for k1, k2 in fx.pair_keys:
-                    if len(k1) >= 4 and len(k2) >= 4 and k1 in txt_fold and k2 in txt_fold:
-                        matched_fx = True
-                        break
-                if matched_fx:
+                if any(len(k1) >= 4 and len(k2) >= 4 and k1 in txt_fold and k2 in txt_fold for k1, k2 in fx.pair_keys):
                     _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
 
-            # B) Match su intera giornata/competizione (es. "10 partidos Premier League gratis", "NBA Christmas Day 5 partidos gratis")
-            if _WHOLE_SLATE_RE.search(low):
+            # Match su intera giornata / promo Christmas Day / Boxing Day (controllato per singola frase!)
+            for sent in re.split(r"[.!?\n]+", txt):
+                sent_low = sent.lower()
+                if not (_FREE_KW_RE.search(sent_low) or "dazn" in sent_low):
+                    continue
+                if not _WHOLE_SLATE_RE.search(sent_low):
+                    continue
                 for sp_name, comp_name, comp_re in _COMP_KEYWORDS_FOR_SLATE:
-                    if re.search(comp_re, low):
+                    if re.search(comp_re, sent_low):
                         for fx in active_fx:
                             if fx.sport == sp_name and fx.competition == comp_name:
-                                _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
+                                _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", sent)
+
+    # 4) Matching news canali gratuiti speciali (LVF YT IT, CdS YT, CayoTV, Cuatro, Be Mad, GE TV, TVNZ+, BBC iPlayer, S4C, ERT2, L'Équipe, ČT sport Plus)
+    for res in spec_res:
+        if not isinstance(res, tuple):
+            continue
+        key, txts = res
+        country, ch_name = key.split("|", 1)
+        ch = cfg.resolve_channel(ch_name, country=country)
+        if not ch:
+            continue
+        for txt in txts:
+            txt_fold = norm_team(txt)
+            for fx in active_fx:
+                if any(len(k1) >= 4 and len(k2) >= 4 and k1 in txt_fold and k2 in txt_fold for k1, k2 in fx.pair_keys):
+                    _emit_ch(ch, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt, kind="editorial")
 
     return out, SourceReport(
         key="dazn_free_promos",
