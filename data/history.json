@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T12:03:37.440397Z",
+  "updated_at_utc": "2026-12-26T12:08:12.110183Z",
   "retention_days": 30,
-  "count": 249,
+  "count": 250,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -926,6 +926,10 @@
     {
       "sig": "football americano|dallascowboys-jacksonvillejaguars|",
       "start_utc": "2026-12-28T01:20:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|2027iihfworldjuniorchampionship|",
+      "start_utc": "2026-12-28T01:30:00Z"
     },
     {
       "sig": "nba|goldenstatewarriors-minnesotatimberwolves|",

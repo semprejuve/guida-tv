@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:05",
+  "aggiornato": "26/12/2026 13:09",
   "totale": 60,
   "notizie": [
     {
@@ -809,6 +809,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Calcio. Quali sviluppi per i diritti TV della Ligue 1?",
+      "titolo_orig": "Football. Quelle évolution pour les droits TV de la Ligue 1?",
+      "riassunto": "Circolo aziendale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2hoR1JXZDB6MndpU3Y0akNsVnkxN1V5NGVlWWRvSGZYTW9UbjVUM2s1ZllMSHlHNHdNc0FvM2hPSUJlXzNLLThva2VFZVNqRU5uRXhlRjMzZUNGVVBPNzh6RGFMaEs3RlFEQTVzSkxLSHExZTBnMlBrU0NmV1FsZGpUaDN2cG5XUE51TVQ4ODNqQkho?oc=5",
+      "fonte": "Sport Business Club",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "17:15",
+      "ts": 1796832901,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -918,32 +932,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "BeIN Sports si aggiudica i diritti TV della Ligue 1 per il periodo 2027-2032",
-      "titolo_orig": "BeIN Sports rafle les droits TV de la Ligue 1 pour la période 2027-2032",
-      "riassunto": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkphV2xaT2FRUkFnUlJXelFyeDR6Z0JrU0hUa2VnMndYWWl2WUFvQ0xHSmdUQVc4akpNbmNPbk5iUVcxUV9obzlKbmFCRmFoSUlnR1E3d0d5bWNYMjVFX19KYlk1UHBMXzFwMkpYbEQxb3V6ZUlib0tjR1c2bUxJOU13cmFMRlZpdDhWZE1XVDNSand3RmNfbUNXTHJHeWFUM01MZktpMXRmWWdEMVV3eXg0NzBBcGFHek1Cdg?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
+      "titolo": "Diritti tv: bisognerà pagare di più per seguire L1 su beIN SPORTS (e magari su Canal+)?",
+      "titolo_orig": "Droits TV: faudra-il payer plus cher pour suivre la L1 sur beIN SPORTS (et peut-être sur Canal+)?",
+      "riassunto": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWNmRldwbzBaLWNuVVhTbDFOTV82SHIxYjlNSGduWkF6eS1xVnAzNVY5d3VMWDNSZVQxSXRCWl9DUldLbWFpc0pHWE5Nck9EdEZkVkVqSmNGMXIxeHE3U0pKSEdBbTEzUDhDcC01eHYzREFEZ0tmTGRrSmQxUzRaTFJsQzZ3NXRUbnpMT2RmaW9MQ0gwalRuYkdEWjRYVjBRVzVXRzVqSW1lXzAxaGlzYzlOcVF4S2lhRURieHdXblhJOHdBYmlwdTFCWjlCZXpUUFhaal9MMFl0dUZnYXRLSTNnRU5rdkp1Vl9wbEZJM3haazYzQnc4?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "MEDIA",
       "italia": false,
-      "data_str": "08/12/2026",
+      "data_str": "09/12/2026",
       "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Con l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports, il manifesto della domenica sera potrebbe tornare su Canal+",
-      "titolo_orig": "Avec l'attribution des droits TV de la Ligue 1 à beIN Sports, l'affiche du dimanche soir pourrait revenir sur Canal+",
-      "riassunto": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQWJhVU1SZG43OTkyUGU1M1BpQnVWRWdDSzE5ZW9pc0NOSGgxU0NDMWRaNG5lUDRrM1R4Tnc1VXY1emxaek9nc3BpRHRpVFA0MUlsSEt0NEdKMlgtV0pRSEx6Y0RCQTFSMWd6V2F6aDVxSTJyVlUya2w0bUJkbnhqR0dTSnZjZC02WnFmc1JocmdRNGVvbzlJZG12VHRyYzZscUhWWllPM1F5TnRmbkdnVXlmOFV5c29Belpwb29ndE5ZT0ZIbDVrbVJIOFFEbG9RQnEtSVVsU291WnNGNmhDaF9rclFKWk5TOU1NQ0JGWjZOQQ?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
+      "ts": 1796803200,
       "canali": [
         "Canal+",
         "beIN Sports"
