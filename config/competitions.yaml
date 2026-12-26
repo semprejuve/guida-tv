@@ -14,19 +14,38 @@ defaults:
   fuzzy_team_threshold: 84      # soglia rapidfuzz (token_sort_ratio)
   eurosport_require_fixture_or_venue: true
 
-# Parole chiave universali che indicano SEMPRE replica, sintesi, magazine o non-diretta.
+# Parole chiave universali che indicano SEMPRE replica, sintesi, pre/post, magazine o non-diretta.
 global_block_keywords:
   - "replica"
   - "differita"
   - "replay"
+  - "re-air"
+  - "reair"
+  - "re-run"
+  - "rerun"
+  - "as-live"
+  - "as live"
+  - "delayed"
+  - "encore"
   - "highlights"
   - "sintesi"
+  - "recap"
+  - "review"
+  - "rewind"
+  - "wrap-up"
   - "magazine"
   - "classic match"
   - "classic matches"
   - "greatest"
   - "moments to savour"
   - "memorable"
+  - "throwback"
+  - "vault"
+  - "archive"
+  - "retro"
+  - "best of"
+  - "top 5"
+  - "top 10"
   - "podsumowanie"
   - "powtórka"
   - "powtorka"
@@ -43,11 +62,21 @@ global_block_keywords:
   - "en différé"
   - "diferido"
   - "resumen"
+  - "compacto"
+  - "repetição"
+  - "repeticao"
+  - "reluare"
+  - "rezumat"
   - "wiederholung"
+  - "wdh"
+  - "wh."
   - "zusammenfassung"
+  - "повтор"
+  - "обзор"
   - "look back"
   - "best action"
   - "year in review"
+  - "year-end"
   - "l'année"
   - "l'annee"
   - "tales from the year"
@@ -59,15 +88,48 @@ global_block_keywords:
   - "specijal"
   - "drugi deo"
   - "preview"
+  - "previa"
+  - "prepartita"
+  - "pre-partita"
+  - "postpartita"
+  - "post-partita"
+  - "pregame"
+  - "pre-game"
+  - "postgame"
+  - "post-game"
+  - "pre-match"
+  - "post-match"
+  - "post-partido"
+  - "avant-match"
+  - "après-match"
+  - "apres-match"
+  - "vorbericht"
+  - "nachbericht"
+  - "halftime show"
+  - "tip-off"
+  - "countdown"
+  - "all access"
+  - "inside the"
   - "podcast"
   - "talk"
   - "studio"
+  - "analiza"
+  - "emisija"
+  - "uvod"
+  - "pregled"
+  - "komentar"
   - "social - live"
   - "documentary"
+  - "dokumentation"
+  - "doku"
+  - "reportage"
   - "yo soy"
   - "racing on the edge"
   - "pl 100"
   - "murray's moments"
+  - "eurofighters"
+  - "en estado puro"
+  - "dunk the halls"
   - "c.s.i"
   - "willy fog"
 
@@ -138,8 +200,9 @@ sports:
     window_min_before: 45
     window_min_after: 15
     espn_leagues:
-      - "soccer/all"
       - "soccer/ita.1"
+      - "soccer/ita.2"
+      - "soccer/ita.3"
       - "soccer/eng.1"
       - "soccer/eng.2"
       - "soccer/esp.1"
@@ -157,6 +220,24 @@ sports:
       - "mistrzostwa świata 2026"
       - "mistrzostwa swiata 2026"
       - "gol premier league"
+      - "a-league"
+      - "aleague"
+      - "a-league men"
+      - "a-league women"
+      - "melbourne city"
+      - "melbourne victory"
+      - "western sydney"
+      - "western sydney wanderers"
+      - "newcastle jets"
+      - "auckland fc"
+      - "adelaide united"
+      - "central coast mariners"
+      - "sydney fc"
+      - "brisbane roar"
+      - "perth glory"
+      - "macarthur fc"
+      - "wellington phoenix"
+      - "western united"
     epg_keywords: ["calcio", "football", "soccer", "fútbol", "futbol", "futebol", "piłka nożna", "fudbal", "nogomet", "fotbal"]
 
   NBA:
@@ -178,7 +259,29 @@ sports:
       - "basketball/womens-college-basketball"
       - "basketball/wnba"
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "acb", "bsl"]
+    extra_block_keywords:
+      - "eurofighters"
+      - "dunk the halls"
+      - "bsl"
+      - "bsl turchia"
+      - "türkiye sigorta"
+      - "turkiye sigorta"
+      - "basketbol süper ligi"
+      - "basketbol super ligi"
+      - "turkish bsl"
+      - "nbl"
+      - "south east melbourne"
+      - "tasmania jackjumpers"
+      - "melbourne united"
+      - "sydney kings"
+      - "perth wildcats"
+      - "adelaide 36ers"
+      - "brisbane bullets"
+      - "cairns taipans"
+      - "illawarra hawks"
+      - "new zealand breakers"
+      - "nz breakers"
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "acb"]
 
   Football Americano:
     policy: "strict"
@@ -187,7 +290,7 @@ sports:
     window_min_after: 20
     espn_leagues: ["football/nfl", "football/college-football"]
     trusted_tv_sources: ["livesportsontv"]
-    allow_special_titles: ["redzone"]
+    allow_special_titles: ["redzone", "red zone"]
     epg_keywords: ["nfl", "ncaa football", "american football", "bowl"]
 
   Hockey su ghiaccio:
@@ -197,9 +300,9 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors"]
 
   Baseball:
     policy: "strict"
@@ -216,6 +319,12 @@ sports:
     default_duration_min: 300
     official_feeds: ["espn_cricket_scorepanel"]
     trusted_tv_sources: ["livesportsontv"]
+    extra_block_keywords:
+      - "indian street premier league"
+      - "ispl"
+      - "street premier"
+      - "bengaluru strikers"
+      - "srinagar ke veer"
     epg_keywords: ["cricket", "test match", "test series", "big bash", "bbl", "ipl", "t20", "odi", "super smash"]
 
   Rugby:
@@ -328,12 +437,17 @@ sports:
     policy: "quorum_only"
     default_duration_min: 120
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga"]
+    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1", "legavolley", "lvf"]
 
   Pallamano:
     policy: "quorum_only"
     default_duration_min: 90
     trusted_tv_sources: ["oasport"]
+    extra_block_keywords:
+      - "joko"
+      - "klaas"
+      - "dokumentation"
+      - "doku"
     epg_keywords: ["pallamano", "handball", "rukomet", "piłka ręczna", "balonmano"]
 
   Pallanuoto:
