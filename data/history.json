@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T17:26:40.405607Z",
+  "updated_at_utc": "2026-12-26T17:29:48.872016Z",
   "retention_days": 30,
-  "count": 276,
+  "count": 280,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -524,6 +524,10 @@
       "start_utc": "2026-12-26T20:30:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|finlandia-svezia|",
+      "start_utc": "2026-12-26T20:30:00Z"
+    },
+    {
       "sig": "nba|atlantahawks-charlottehornets|",
       "start_utc": "2026-12-26T20:30:00Z"
     },
@@ -625,6 +629,10 @@
     },
     {
       "sig": "hockey su ghiaccio|2027iihfworldjuniorchampionship|",
+      "start_utc": "2026-12-27T01:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|germania-statiuniti|",
       "start_utc": "2026-12-27T01:30:00Z"
     },
     {
@@ -964,6 +972,10 @@
       "start_utc": "2026-12-27T23:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|norvegia-svizzera|",
+      "start_utc": "2026-12-27T23:00:00Z"
+    },
+    {
       "sig": "nba|brooklynnets-newyorkknicks|",
       "start_utc": "2026-12-27T23:00:00Z"
     },
@@ -1025,6 +1037,10 @@
     },
     {
       "sig": "hockey su ghiaccio|2027iihfworldjuniorchampionship|",
+      "start_utc": "2026-12-28T01:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|finlandia-germania|",
       "start_utc": "2026-12-28T01:30:00Z"
     },
     {

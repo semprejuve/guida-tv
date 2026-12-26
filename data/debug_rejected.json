@@ -1,7 +1,277 @@
 {
-  "generated_at_utc": "2026-12-26T17:26:40.405607Z",
+  "generated_at_utc": "2026-12-26T17:29:48.872016Z",
   "sample_count": 600,
   "rejected": [
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Kilmarnock - Rangers",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Marítimo - Braga",
+      "channel": "Sport TV 2",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:45",
+      "sport": "Calcio",
+      "title": "Gil Vicente - Arouca",
+      "channel": "Sport TV 3",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "Porto - Nacional",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Kilmarnock - Rangers",
+      "channel": "Polsat Sport Premium 1",
+      "country": "Polonia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Newcastle - Manchester City",
+      "channel": "Nova Sports Prime",
+      "country": "Grecia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "Nova Sports Prime",
+      "country": "Grecia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Kilmarnock - Rangers",
+      "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Kilmarnock - Rangers",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 1 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 1 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "Porto - Nacional",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "Porto - Nacional",
+      "channel": "Arena Sport 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Manchester Utd - Nottingham Forest",
+      "channel": "Arena Sport 1 HR",
+      "country": "Croazia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 5 HR",
+      "country": "Croazia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 3 HR",
+      "country": "Croazia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "Porto - Nacional",
+      "channel": "Arena Sport 3 HR",
+      "country": "Croazia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "Porto - Nacional",
+      "channel": "Arena Sport 5 HR",
+      "country": "Croazia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Golf",
+      "title": "Jupiter Links Golf Club - Los Angeles Golf Club",
+      "channel": "ABC",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
     {
       "date": "2026-12-28",
       "time": "10:00",
@@ -5731,276 +6001,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "00:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "03:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "05:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "06:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "07:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:30",
-      "sport": "Ciclismo",
-      "title": "Tour de France: Episodio 62",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "12:30",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "13:25",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: Donne HS 137",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "14:30",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "17:45",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "19:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "20:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "Aspettando il weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "Manchester City TV: Premier League: Manchester City - Chelsea",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "Aspettando il weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Calcio",
-      "title": "Aspettando il weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "Calciomercato Live Weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Numeri 10",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Serie B: Avellino - Juve Stabia",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Calciomercato Live Weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Calcio",
-      "title": "Calciomercato Live Weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "Calciomercato Live Weekend",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "Manchester City TV: Champions League: Barcellona Manchester City",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Serie B: Modena - Palermo",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Serie B: Avellino - Juve Stabia",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
     }
   ]
 }

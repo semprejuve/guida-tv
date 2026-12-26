@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T17:26:40.405607Z",
+  "generated_at_utc": "2026-12-26T17:29:48.872016Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 137,
+  "count": 139,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -1254,12 +1254,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_premier_sports_1",
           "tier": "pay",
           "pre_game_min": 30,
@@ -1278,12 +1272,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "polonia_polsat_sport_premium_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1296,19 +1284,7 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1334,53 +1310,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-26:2027iihfworldjuniorchampionship",
-      "start_utc": "2026-12-26T18:00:00Z",
-      "end_utc_est": "2026-12-26T20:35:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "19:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "2027 IIHF World Junior Championship",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri fenomeni NHL tra Canada, USA, Svezia, Finlandia, Rep. Ceca e Slovacchia.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_tsn_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-26:norvegia-repubblicaceca",
       "start_utc": "2026-12-26T18:00:00Z",
       "end_utc_est": "2026-12-26T20:35:00Z",
@@ -1396,8 +1325,38 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -1617,12 +1576,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "grecia_nova_sports_prime",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1728,6 +1681,53 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-26:finlandia-svezia",
+      "start_utc": "2026-12-26T20:30:00Z",
+      "end_utc_est": "2026-12-26T23:05:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "21:30",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Mondiali Hockey U20 • Girone A",
+      "title": "Svezia - Finlandia",
+      "home": "Svezia",
+      "away": "Finlandia",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1893,8 +1893,32 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -2301,25 +2325,25 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:2027iihfworldjuniorchampionship",
+      "id": "hockey_su_ghiaccio:2026-12-27:germania-statiuniti",
       "start_utc": "2026-12-27T01:30:00Z",
       "end_utc_est": "2026-12-27T04:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "02:30",
       "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "2027 IIHF World Junior Championship",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri fenomeni NHL tra Canada, USA, Svezia, Finlandia, Rep. Ceca e Slovacchia.",
-      "validation": "quorum_live",
+      "competition": "Mondiali Hockey U20 • Girone A",
+      "title": "Stati Uniti - Germania",
+      "home": "Stati Uniti",
+      "away": "Germania",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "canada_tsn_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "canada_tsn_3",
@@ -2334,10 +2358,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "usa_nhl_network",
@@ -2504,13 +2528,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "12:30",
       "sport": "Calcio",
-      "competition": "Serie B",
+      "competition": "Serie BKT",
       "title": "Modena - Palermo",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Modena",
+      "away": "Palermo",
+      "venue": "Alberto Braglia",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Modena (12-3-3) vs Palermo (12-5-1) • Impianto: Alberto Braglia (Modena)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -2523,6 +2547,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_sport_3_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2632,30 +2662,6 @@
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2984,12 +2990,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "grecia_nova_sports_prime",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3009,12 +3009,6 @@
         },
         {
           "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3231,18 +3225,6 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_5_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_bein_sports_max_4",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3250,36 +3232,6 @@
         },
         {
           "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3340,13 +3292,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "17:15",
       "sport": "Calcio",
-      "competition": "Serie B",
+      "competition": "Serie BKT",
       "title": "Cesena - Pisa",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Cesena",
+      "away": "Pisa",
+      "venue": "Estadio Dino Manuzzi",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Cesena (5-7-6) vs Pisa (6-6-6) • Impianto: Estadio Dino Manuzzi (Cesena)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -3385,12 +3337,6 @@
         },
         {
           "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3909,8 +3855,32 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -3946,13 +3916,13 @@
       "date_rome": "2026-12-27",
       "time_rome": "19:30",
       "sport": "Calcio",
-      "competition": "Serie B",
+      "competition": "Serie BKT",
       "title": "Sampdoria - Hellas Verona",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Sampdoria",
+      "away": "Hellas Verona",
+      "venue": "Stadio Luigi Ferraris",
+      "note": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff. • Record: Sampdoria (7-2-9) vs Hellas Verona (5-7-6) • Impianto: Stadio Luigi Ferraris (Genova)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "bosnia_arena_premium_2_ba",
@@ -4332,15 +4302,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -4547,6 +4541,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-28:norvegia-svizzera",
+      "start_utc": "2026-12-27T23:00:00Z",
+      "end_utc_est": "2026-12-28T01:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Mondiali Hockey U20 • Girone B",
+      "title": "Svizzera - Norvegia",
+      "home": "Svizzera",
+      "away": "Norvegia",
+      "venue": "Rogers Place, Edmonton",
+      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4841,6 +4876,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
+      "start_utc": "2026-12-28T00:35:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:35",
+      "sport": "Calcio",
+      "competition": "Major Arena Soccer League",
+      "title": "San Diego Sockers - Empire Strykers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_cbs_sports_golazo",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-28:juventus-krepsiniocempionulygaunicaja",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:05:00Z",
@@ -4987,25 +5045,25 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:2027iihfworldjuniorchampionship",
+      "id": "hockey_su_ghiaccio:2026-12-28:finlandia-germania",
       "start_utc": "2026-12-28T01:30:00Z",
       "end_utc_est": "2026-12-28T04:05:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "02:30",
       "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "2027 IIHF World Junior Championship",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri fenomeni NHL tra Canada, USA, Svezia, Finlandia, Rep. Ceca e Slovacchia.",
-      "validation": "quorum_live",
+      "competition": "Mondiali Hockey U20 • Girone A",
+      "title": "Germania - Finlandia",
+      "home": "Germania",
+      "away": "Finlandia",
+      "venue": "Marchant Crane Centrium, Red Deer",
+      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "canada_tsn_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "canada_tsn_4",
@@ -5014,10 +5072,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "usa_nhl_network",
@@ -5274,8 +5332,8 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 11,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5297,8 +5355,8 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 12,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5483,9 +5541,33 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -5518,18 +5600,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_5_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_bein_sports_1_fr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5550,8 +5620,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 13,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -5566,19 +5636,7 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
