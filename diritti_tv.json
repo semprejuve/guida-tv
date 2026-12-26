@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:48",
+  "aggiornato": "26/12/2026 14:05",
   "totale": 60,
   "notizie": [
     {
@@ -779,20 +779,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "12:01",
-      "ts": 1797591676,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
       "titolo": "FC Bayern-Werder Brema è in TV gratuita oggi?",
       "titolo_orig": "Läuft FC Bayern vs. Werder Bremen heute im Free-TV?",
       "riassunto": "DAZN",
@@ -949,6 +935,20 @@
       "canali": [
         "beIN Sports"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV Ligue 1: Shéhérazade Semsar-de Boisséson alla fine non sarà ascoltato dal Senato",
+      "titolo_orig": "Droits TV de la Ligue 1: Shéhérazade Semsar-de Boisséson ne sera finalement pas auditionnée par le Sénat",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFZJMXdCVVk3c1FnUG5CTnR6VWNDeWhtOHlodHlaTmx3WW80SWlIbzc5YVZtOXRxQUFTUl8tQzltdmFrTEpwbUJWSDFwWWtsZXpmdXZGTVBNQWczOWhaNmMwVTV4WVdmOTh3Q3FSdmZ2b0RDRWlqT2UwMHAxS213SDJmMjg0OXFyb3BQVEhPeWtIdGVFX2hMWXhpOTNWU0gwaEE3R0YxTE5xXzVRQzJKX3EzVWNLMFJoa3hDbWdtTXY2YjZWNGFOZW50YW81bVhwT292bTJxc0JrS3htbTh0a1dvU1o4TGM?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "15/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797321600,
+      "canali": [],
       "lingua": "Tradotta IT"
     }
   ]
