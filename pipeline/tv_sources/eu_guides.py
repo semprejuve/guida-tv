@@ -1,4 +1,4 @@
-# pipeline/tv_sources/eu_guides.p
+# pipeline/tv_sources/eu_guides.py
 from __future__ import annotations
 
 import asyncio
