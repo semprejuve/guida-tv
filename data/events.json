@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T16:17:55.845253Z",
+  "generated_at_utc": "2026-12-26T16:21:13.113802Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 152,
+  "count": 150,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -1759,29 +1759,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-26:ouasingtonouizards-portladtreilbleizers",
-      "start_utc": "2026-12-26T18:00:00Z",
-      "end_utc_est": "2026-12-26T20:05:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "19:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "ouasington ouizards - Portlad Treil bleizers",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_magenta_sport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-26:2027iihfworldjuniorchampionship",
       "start_utc": "2026-12-26T18:00:00Z",
       "end_utc_est": "2026-12-26T20:35:00Z",
@@ -1848,6 +1825,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "grecia_magenta_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_nba_league_pass",
@@ -2187,29 +2170,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-26:atladachoks-sarlotchornets",
-      "start_utc": "2026-12-26T20:30:00Z",
-      "end_utc_est": "2026-12-26T22:35:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "21:30",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Atlada Choks - Sarlot Chornets",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_magenta_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },

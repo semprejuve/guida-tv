@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 17:19",
+  "aggiornato": "26/12/2026 17:22",
   "totale": 90,
   "notizie": [
     {
@@ -13,6 +13,18 @@
       "data_str": "26/12/2026",
       "ora_str": "17:19",
       "ts": 1798301972
+    },
+    {
+      "titolo": "WRC | Da tifoso a titolare della Fiesta Rally1: la storia di Jürgenson, nuovo pilota di Ford M-Sport",
+      "riassunto": "Se cinque anni fa aveste detto a Romet Jürgenson, appassionato di WRC, che avrebbe smesso di seguire le gare da spettatore per competere direttamente contro il suo connazionale ed idolo Ott Tanak, semplicemente non vi avrebbe creduto. Ma la vita è proprio così, spesso imprevedibile. Tuttavia, l’incredibile storia dell'estone è la...",
+      "url": "https://it.motorsport.com/wrc/news/wrc-da-tifoso-a-titolare-della-fiesta-rally1-la-storia-di-jurgenson-nuovo-pilota-di-ford-m-sport/10884904/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
+      "fonte": "Motorsport IT",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Dakar & Rally",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "17:19",
+      "ts": 1798301959
     },
     {
       "titolo": "Virtus Bologna-Derthona Tortona | La diretta testuale",
@@ -366,7 +378,7 @@
       "titolo": "Oscar 2026, il flop dell’anno è l’Italia del calcio. Ma gli azzurri del volley…",
       "riassunto": "L’Italia archivia un 2026 caratterizzato da risultati brillanti dal punto di vista sportivo, come testimoniano le eccellenti Olimpiadi Invernali, l’apoteosi di Kimi Antonelli nel Mondiale F1, le tante medaglie conquistate nelle varie rassegne iridate, i trionfi in Coppa Davis e di Jannik Sinner a Wimbledon, i vari successi in Coppa...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-il-flop-dellanno-e-litalia-del-calcio-ma-gli-azzurri-del-volley/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -810,7 +822,7 @@
       "titolo": "Agostini cambia approccio: “Rossi e Marquez si arrangino…”. E risponde con signorilità a Cassano",
       "riassunto": "Continua a tenere banco a distanza di undici anni dai fatti del 2015 la diatriba tra Valentino Rossi e Marc Marquez, con Giacomo Agostini che è finito nell’occhio del ciclone proprio in queste ultime settimane dopo essersi proposto nel ruolo di paciere tra i due storici rivali. L’approccio del quindici volte campione mondiale non è...",
       "url": "https://www.oasport.it/2026/12/agostini-cambia-approccio-rossi-e-marquez-si-arrangino-e-risponde-con-signorilita-a-cassano/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": false,
@@ -1069,18 +1081,6 @@
       "data_str": "25/12/2026",
       "ora_str": "10:18",
       "ts": 1798190338
-    },
-    {
-      "titolo": "Sci alpino, la novità Dachstein West/Gosau: dove si trova e l’addio definitivo di Lienz",
-      "riassunto": "La Coppa del Mondo di sci alpino femminile si appresta a scoprire la novità Gosau, dove tra il 28 e il 29 dicembre andranno in scena un gigante e uno slalom. Si tratta della tradizionale tappa austriaca incastonata durante le vacanze natalizie, che ultimamente osservava un’alternanza fra Semmering e Lienz. Quest’ultima ha però...",
-      "url": "https://www.oasport.it/2026/12/sci-alpino-la-novita-dachstein-west-gosau-dove-si-trova-e-laddio-definitivo-di-lienz/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "10:00",
-      "ts": 1798189224
     }
   ]
 }
