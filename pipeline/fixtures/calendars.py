@@ -27,6 +27,7 @@ except ImportError:
     biathlonresults = None
 
 LONDON_TZ = ZoneInfo("Europe/London")
+ET_TZ = ZoneInfo("America/New_York")
 MESI_EN = {
     "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
     "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
@@ -42,6 +43,31 @@ PDC_WORLD_CH_REST_DAYS = {
     date(2026, 12, 26),
     date(2026, 12, 31),
 }
+
+# Calendario ufficiale NHL.com — Mondiali Hockey U20 2027 (Edmonton & Red Deer, orari ET)
+WORLD_JUNIORS_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
+    # (year, month, day, hour_et, min_et, home, away, venue, group_label)
+    (2026, 12, 26, 13, 0, "Rep. Ceca", "Norvegia", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 26, 15, 30, "Svezia", "Finlandia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 26, 18, 0, "Canada", "Svizzera", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 26, 20, 30, "Stati Uniti", "Germania", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 27, 13, 0, "Lettonia", "Rep. Ceca", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 27, 15, 30, "Slovacchia", "Svezia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 27, 18, 0, "Svizzera", "Norvegia", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 27, 20, 30, "Germania", "Finlandia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 28, 15, 30, "Slovacchia", "Stati Uniti", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 28, 18, 0, "Canada", "Lettonia", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 29, 13, 0, "Svizzera", "Rep. Ceca", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 29, 15, 30, "Finlandia", "Stati Uniti", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 29, 18, 0, "Norvegia", "Canada", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 29, 20, 30, "Svezia", "Germania", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 30, 14, 0, "Norvegia", "Lettonia", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 30, 17, 30, "Germania", "Slovacchia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 31, 13, 0, "Lettonia", "Svizzera", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 31, 15, 30, "Finlandia", "Slovacchia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+    (2026, 12, 31, 18, 0, "Rep. Ceca", "Canada", "Rogers Place, Edmonton", "Girone B"),
+    (2026, 12, 31, 20, 30, "Stati Uniti", "Svezia", "Marchant Crane Centrium, Red Deer", "Girone A"),
+]
 
 # (start, end, sport, competition, venues, subdisc)
 VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str], str]] = [
@@ -76,6 +102,41 @@ _FISI_SECTOR_MAP = {
 def _active_dates(cfg: AppConfig) -> list[date]:
     days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
     return [(cfg.window_start_local + timedelta(days=d)).date() for d in range(days_ahead)]
+
+
+def build_world_juniors_fixtures(cfg: AppConfig) -> list[Fixture]:
+    out: list[Fixture] = []
+    for yr, mo, dy, hh, mm, home, away, venue, grp in WORLD_JUNIORS_2027:
+        dt_utc = datetime(yr, mo, dy, hh, mm, tzinfo=ET_TZ).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+        pair = canon_pair(home, away)
+        if not pair:
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        note = (
+            f"Mondiali IIHF Under 20 2027 ({grp}): i migliori prospetti mondiali verso il Draft NHL. "
+            f"Svezia campione in carica (2026). TV principali: USA NHL Network • Canada TSN/RDS • "
+            f"Rep. Ceca ČT sport / iVysílání • Slovacchia JOJ Šport. • Impianto: {venue}"
+        )
+        out.append(
+            Fixture(
+                id=f"hockey_su_ghiaccio:{d_rome}:{pair[0]}-{pair[1]}",
+                sport="Hockey su ghiaccio",
+                competition="Mondiali Hockey U20",
+                start_utc=dt_utc,
+                duration_min=155,
+                home=home,
+                away=away,
+                venue=venue,
+                round_label=grp,
+                source="iihf_u20",
+                pair_keys=[pair],
+                us_broadcasts={"NHL NETWORK"},
+                extra_note=note,
+            )
+        )
+    return out
 
 
 def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
@@ -208,7 +269,7 @@ async def fetch_ibu_biathlon(cfg: AppConfig) -> tuple[list[CalendarSlot], Source
 
     err = ""
     try:
-        slots = await asyncio.wait_for(asyncio.to_thread(_run), timeout=8.0)
+        slots = await asyncio.wait_for(asyncio.to_thread(_run), timeout=6.0)
     except Exception as e:
         err = f"{type(e).__name__}: {e}".strip()
     return slots, SourceReport(key="ibu_biathlon", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000), error=err)
@@ -422,14 +483,16 @@ async def fetch_all_calendars(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], list[CalendarSlot], list[SourceReport]]:
     static_slots = build_verified_static_slots(cfg)
+    wjc_fx = build_world_juniors_fixtures(cfg)
     (ibu_slots, ibu_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
         fetch_ibu_biathlon(cfg),
         fetch_fisi_db(client, cfg),
         fetch_superlega_ics(client, cfg),
         fetch_epcr_rugby_bbc(client, cfg),
     )
-    return sl_fx + epcr_fx, static_slots + ibu_slots + fisi_slots, [
+    return wjc_fx + sl_fx + epcr_fx, static_slots + ibu_slots + fisi_slots, [
         SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots)),
+        SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
         ibu_rep,
         fisi_rep,
         sl_rep,
