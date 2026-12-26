@@ -30,37 +30,44 @@ _SOURCE_PRIORITY = {
 }
 
 
+def _absorb_fixture(winner: Fixture, other: Fixture) -> None:
+    winner.us_broadcasts.update(other.us_broadcasts)
+    for k in other.pair_keys:
+        if k not in winner.pair_keys:
+            winner.pair_keys.append(k)
+    if len(other.extra_note) > len(winner.extra_note):
+        winner.extra_note = other.extra_note
+    if not winner.venue and other.venue:
+        winner.venue = other.venue
+    if not winner.round_label and other.round_label:
+        winner.round_label = other.round_label
+    if other.excluded and _SOURCE_PRIORITY.get(winner.source, 9) >= 3:
+        winner.excluded = True
+
+
 def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
-    merged: dict[str, Fixture] = {}
-    for fx in fixtures:
-        prev = merged.get(fx.id)
+    # Ordina per priorità sorgente e ricchezza nota così il record migliore vince sempre
+    ordered = sorted(
+        fixtures,
+        key=lambda fx: (_SOURCE_PRIORITY.get(fx.source, 9), -len(fx.extra_note), -len(fx.venue)),
+    )
+    by_id: dict[str, Fixture] = {}
+    by_sport: dict[str, list[Fixture]] = {}
+
+    for fx in ordered:
+        prev = by_id.get(fx.id)
         if prev is None:
-            merged[fx.id] = fx
-            continue
-        p_new = _SOURCE_PRIORITY.get(fx.source, 9)
-        p_prev = _SOURCE_PRIORITY.get(prev.source, 9)
-        if p_new < p_prev:
-            fx.us_broadcasts.update(prev.us_broadcasts)
-            for k in prev.pair_keys:
-                if k not in fx.pair_keys:
-                    fx.pair_keys.append(k)
-            if not fx.extra_note:
-                fx.extra_note = prev.extra_note
-            if not fx.venue:
-                fx.venue = prev.venue
-            merged[fx.id] = fx
+            p_set = set(fx.pair_keys)
+            for cand in by_sport.get(fx.sport, []):
+                if abs((fx.start_utc - cand.start_utc).total_seconds()) <= 25 * 60 and (p_set & set(cand.pair_keys)):
+                    prev = cand
+                    break
+        if prev is not None:
+            _absorb_fixture(prev, fx)
         else:
-            prev.us_broadcasts.update(fx.us_broadcasts)
-            for k in fx.pair_keys:
-                if k not in prev.pair_keys:
-                    prev.pair_keys.append(k)
-            if not prev.extra_note:
-                prev.extra_note = fx.extra_note
-            if not prev.venue:
-                prev.venue = fx.venue
-            if fx.excluded and p_prev >= 3:
-                prev.excluded = True
-    return list(merged.values())
+            by_id[fx.id] = fx
+            by_sport.setdefault(fx.sport, []).append(fx)
+    return list(by_id.values())
 
 
 async def run_pipeline() -> int:
@@ -79,7 +86,7 @@ async def run_pipeline() -> int:
     history_index = load_history(cfg)
     manual_added, manual_hidden = load_manual_events(cfg)
 
-    async with AsyncHttpClient() as client:
+    async with AsyncHttpClient(max_connections=32, max_epgshare=6) as client:
         (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps), (epg_sightings, epg_reps) = await asyncio.gather(
             fetch_all_sport_apis(client, cfg),
             fetch_all_calendars(client, cfg),
