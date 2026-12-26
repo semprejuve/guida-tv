@@ -850,24 +850,61 @@
     window.addEventListener("scroll",()=>document.getElementById("scrollTopBtn").classList.toggle("visible",window.scrollY>450),{passive:true});
     document.getElementById("scrollTopBtn").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 
-    Promise.all([
-      fetch(`data/channels.json?v=${Date.now()}`).then(r=>r.ok?r.json():{channels:[]}),
-      fetch(`data/events.json?v=${Date.now()}`).then(r=>r.ok?r.json():{events:[]}),
-      fetch(`data/health.json?v=${Date.now()}`).then(r=>r.ok?r.json():null).catch(()=>null),
-      fetch(`manual_events.json?v=${Date.now()}`).then(r=>r.ok?r.json():{nascosti:[]}).catch(()=>({nascosti:[]})),
-    ]).then(([chD,evD,health,manD])=>{
-      channelsById = Object.fromEntries((chD.channels||[]).map(c=>[c.id,c]));
-      manualHidden = Array.isArray(manD?.nascosti)?manD.nascosti:[];
-      allEvents = (evD.events||[]).map(hydrateEvent);
-      updateUI();
-      if(health){
-        const dt=new Date(health.generated_at_utc).toLocaleString("it-IT",{timeZone:"Europe/Rome",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
-        const el=document.getElementById("botStatus"); el.textContent=`🤖 Aggiornato ${dt}`; el.style.display="inline-flex";
-        const rej=Object.entries(health.rejected_by_reason||{}).slice(0,6).map(([k,v])=>`${k}: ${v}`).join(" • ");
-        const h=document.getElementById("adminHealthSummary"); h.style.display="block";
-        h.innerHTML=`<strong>🩺 Pipeline v2 (${health.duration_sec}s):</strong> ${health.events_count} eventi • ${health.fixtures_count} fixture • ${health.calendar_slots_count} slot calendario • Fonti OK/Warn/Dead: ${health.sources_ok}/${health.sources_warn}/${health.sources_dead}${rej?`<br><strong>🛡️ Scarti anti-replica:</strong> ${escapeHtml(rej)}`:""}`;
+    async function loadDataWithRetry(attempt = 1) {
+      try {
+        if (window.location.protocol === "file:") {
+          throw new Error("Stai aprendo il file in locale (file://). I browser bloccano le fetch() per sicurezza CORS: avvia un server locale o visita il sito online su GitHub Pages.");
+        }
+
+        const [chRes, evRes, healthRes, manRes] = await Promise.all([
+          fetch(`data/channels.json?v=${Date.now()}`),
+          fetch(`data/events.json?v=${Date.now()}`),
+          fetch(`data/health.json?v=${Date.now()}`).catch(() => null),
+          fetch(`manual_events.json?v=${Date.now()}`).catch(() => null),
+        ]);
+
+        // Se GitHub Pages sta aggiornando i file in questo preciso secondo, ritenta silenziosamente
+        if ((!evRes.ok || !chRes.ok) && attempt < 3) {
+          await new Promise(res => setTimeout(res, 1800));
+          return loadDataWithRetry(attempt + 1);
+        }
+
+        if (!evRes.ok) throw new Error(`data/events.json non disponibile (HTTP ${evRes.status})`);
+        if (!chRes.ok) throw new Error(`data/channels.json non disponibile (HTTP ${chRes.status})`);
+
+        const chD = await chRes.json();
+        const evD = await evRes.json();
+        const health = healthRes && healthRes.ok ? await healthRes.json().catch(() => null) : null;
+        const manD = manRes && manRes.ok ? await manRes.json().catch(() => ({ nascosti: [] })) : { nascosti: [] };
+
+        channelsById = Object.fromEntries(((chD && chD.channels) || (Array.isArray(chD) ? chD : [])).map(c => [c.id, c]));
+        manualHidden = Array.isArray(manD?.nascosti) ? manD.nascosti : [];
+        allEvents = ((evD && evD.events) || (Array.isArray(evD) ? evD : [])).map(hydrateEvent);
+        updateUI();
+
+        if (health) {
+          const dt = new Date(health.generated_at_utc).toLocaleString("it-IT", { timeZone: "Europe/Rome", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+          const el = document.getElementById("botStatus");
+          if (el) { el.textContent = `🤖 Aggiornato ${dt}`; el.style.display = "inline-flex"; }
+          const rej = Object.entries(health.rejected_by_reason || {}).slice(0, 6).map(([k, v]) => `${k}: ${v}`).join(" • ");
+          const h = document.getElementById("adminHealthSummary");
+          if (h) {
+            h.style.display = "block";
+            h.innerHTML = `<strong>🩺 Pipeline v2 (${health.duration_sec}s):</strong> ${health.events_count} eventi • ${health.fixtures_count} fixture • Fonti OK/Warn/Dead: ${health.sources_ok}/${health.sources_warn}/${health.sources_dead}${rej ? `<br><strong>🛡️ Scarti anti-replica:</strong> ${escapeHtml(rej)}` : ""}`;
+          }
+        }
+      } catch (err) {
+        console.error("Errore caricamento Guida TV:", err);
+        const container = document.getElementById("eventsContainer");
+        if (container) {
+          container.innerHTML = `<div class="empty-msg" style="border-color:var(--live-border);color:var(--live);">⚠️ ${escapeHtml(err.message || String(err))}</div>`;
+        }
+        const rc = document.getElementById("resultsCount");
+        if (rc) rc.textContent = "Errore di caricamento";
       }
-    }).catch(()=>{ document.getElementById("eventsContainer").innerHTML=`<div class="empty-msg">⚠️ Impossibile caricare <code>data/events.json</code>. Esegui prima la pipeline v2.</div>`; });
+    }
+
+    loadDataWithRetry();
 
     function refreshAdminUI(){ const t=(localStorage.getItem(GH_PAT_KEY)||"").trim(); document.getElementById("adminAuthStatus").textContent=t?"🔓 Token attivo":"🔒 Token non impostato"; if(!document.getElementById("admData").value) document.getElementById("admData").value=getRomeNow().dateStr; }
     async function ghUpdateManualBox(fn){
