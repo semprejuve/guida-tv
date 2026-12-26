@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
+=======
+  "aggiornato": "26/12/2026 18:51",
+>>>>>>> Stashed changes
   "totale": 45,
   "notizie": [
     {
@@ -78,6 +82,19 @@
       "data_str": "26/12/2026",
       "ora_str": "17:27",
       "ts": 1798302464,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Classifiche di difesa della settimana 16 del Fantasy Football: quale D/ST iniziare e sedersi?",
+      "titolo_orig": "Fantasy Football Week 16 Defense Rankings: Which D/ST to Start and Sit?",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGRvR2JFZ3NpVEppRVBPNHNSaEFBSjZzN3pPOUVLaGJTOG9CZTNQSHFxbGhISjU0VE1XVVV3QWxSTmpLMDdmVlBXZUhYV09QUW13NUdNcFNlblhDZVhHZnpSZmZkYmMtV0lrbTlxdXBMUFlBa3BDT09zRndZR0tjUXJBcGRpMzhPNkpTekxXQnB0REE?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "17:24",
+      "ts": 1798302284,
       "lingua": "Tradotta IT"
     },
     {
@@ -263,19 +280,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche Fantasy Football Defense (D/ST): streamer per le settimane 16, 17 (2026)",
-      "titolo_orig": "Fantasy Football Defense (D/ST) Rankings: Streamers for Weeks 16, 17 (2026)",
-      "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUZJVWctd1dYLVZoV0l4ckNGZU56bFZybTFsRHFiSDRIbXliemMyTGM5S3RjUlgzSC0wS3g4OTdNWHFIZi16cGV2RFpESlhKRWxybmVqanRwY0FJbjd0Z0ZIQkV0WGFvVU9JTTc3alEzdjdscWgzUWJLSGRUMHlZVnR2LVQ5VTJ2bTgxOE45VjVYMGpJQlVpVkI1WEs0RWVrNTE1VVdVTQ?oc=5",
-      "fonte": "RotoBaller",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "15:33",
-      "ts": 1798295580,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Classifiche di difesa (D/ST) della settimana 16 per il Fantasy Football: aggiornamenti del fine settimana (2026)",
       "titolo_orig": "Week 16 Defense (D/ST) Rankings for Fantasy Football: Weekend Updates (2026)",
       "riassunto": "RotoBalls",
@@ -325,19 +329,6 @@
       "data_str": "26/12/2026",
       "ora_str": "13:31",
       "ts": 1798288282,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Classifiche di difesa della settimana 16 del Fantasy Football: quale D/ST iniziare e sedersi?",
-      "titolo_orig": "Fantasy Football Week 16 Defense Rankings: Which D/ST to Start and Sit?",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGRvR2JFZ3NpVEppRVBPNHNSaEFBSjZzN3pPOUVLaGJTOG9CZTNQSHFxbGhISjU0VE1XVVV3QWxSTmpLMDdmVlBXZUhYV09QUW13NUdNcFNlblhDZVhHZnpSZmZkYmMtV0lrbTlxdXBMUFlBa3BDT09zRndZR0tjUXJBcGRpMzhPNkpTekxXQnB0REE?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "09:23",
-      "ts": 1798273434,
       "lingua": "Tradotta IT"
     },
     {
@@ -549,19 +540,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Rapporto sugli infortuni della settimana 16 della NFL: scommesse incontro per incontro e anteprima del Fantasy Football",
-      "titolo_orig": "NFL Week 16 Injury Report: Matchup-by-Matchup Betting and Fantasy Football Preview",
-      "riassunto": "Centrale infortuni sportivi",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2I3eGVjYkgyLWJTZktNUXM2MTNMUWJPcDM3OW9JeFI3MkpnRFhLOFhRbFNnQ0g1TUN5bWtBeFFkU3FYclRxdXpaNXBJa2FUd1VtdG5QS3ZlYXczdGNZOG5WZHE4bUZ6QWR4cXNDY3QxMGRKNGZZZGZ5N0ttZ0NZNHdVZkRiSXNjOXhLY1pPd3FKczdxSXNlNk9iS0thZGkwdFlRRnNKdWl2U00?oc=5",
-      "fonte": "Sports Injury Central",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "11:14",
-      "ts": 1798107265,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Fantasy Basketball Waiver Wire: Donte DiVincenzo fa il suo ritorno",
       "titolo_orig": "Fantasy Basketball Waiver Wire: Donte DiVincenzo makes his return",
       "riassunto": "Yahoo Sport",
@@ -579,6 +557,32 @@
       "titolo_orig": "Fantasy Football Start/Sit: Anthony Richardson, Tyler Warren, Jordan Addison",
       "riassunto": "FantasyPro",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkxORUNENzR3eXV0VTZQMkZ4RnRGZVlCZFZrd09ieDNZUUJHUDctUS1qN3h1MThOQmY1Q0hSa29OLS1hS0dqTFVJa0x0ZGJROExoUFgxVkNfTlBSZ3NPZVZFRUJPTVhRbHZpRjVVaXlLdUhFNWFJUU1VSVpJN3BtVXlHaWVBR3NZNi1icERQZ3dQcmxBYzhJU2FsYkI2RXhQZ0JyN3g1Rk5NblpCV25HRlN5R1BlVnJ3cWNBX29EY1XSAcYBQVVfeXFMTXVLTlQ0SkpzQnJ1Q18tV3NkMk1qV0doVG9nYWZKMW10MEhyaU91OV9CYnF1MDJUQUVXZHRrNnJtQzdtaFRXbHY1RnFUbkdpQmlHX2RlZ3drRWM2UTROYzExTGVEaWRZWWNETEhDT0k5RGVKcV9GYko3d1ZRUVFRVXN3cEMxYzlwa2JBdDhLMm53ZUFfOWFFa2FCazNuVjlMcG4wY3BUSFF5MzRFbmdLTGl3ZDhVTFdMTWxzU3Y2aUdyNlAxUDR3?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "09:56",
+      "ts": 1798102592,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Inizio/Sedenza Fantasy Football: Kyle Monangai, Luther Burden, Bo Nix",
+      "titolo_orig": "Fantasy Football Start/Sit: Kyle Monangai, Luther Burden, Bo Nix",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJUZVM3MjJtOTQxdXNTNTZQRnJZNFFLY0tsVnBtZ3BuU01mb0xJRkE2alNud1EyWmRvaHdDSm5PQm5nUzExb3JQV0pfNzRvVThjSURZSEFfeUQ1MlpZbk9fMUl6Tm13UXpWUHFwSm9mQ3gxYjZxYUU4cVdqZC1PZEhRRjIxUXk2M2o2OG9LaWE3ZlU5VWROcERjUVEza05NYXc0MHpFTnJOVG1fbWJpQtIBtgFBVV95cUxOS0FicDFXVDZDa2RxaWtiNDVVRTd3dWlidlpTN01SNkNWOFg0TEhtU29DZVpXbmVLb05LLTFzOTd1bU1CWFFJMndBX3ZSc19LZEQ0UUxrYVdzSHNWdTZ0dURoX1pnUE1STTFEbzhPSkhLZjAtSllFOHhRZVdBRklNb2t1b3k0WkVGLU1tRGEya29OLTVjNS11bTB4ZDROTlZjT0hZc1pSTmVTMzFtZ05iZkd1bmhQZw?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "09:56",
+      "ts": 1798102592,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Inizio/Sedenza Fantasy Football: Dalton Kincaid, DJ Moore, Jaylen Waddle",
+      "titolo_orig": "Fantasy Football Start/Sit: Dalton Kincaid, DJ Moore, Jaylen Waddle",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDluaDJLQlE1aDB3NFVTMEhqT2xzY1dYbkJMQ1NCbjFRV0JfNEtRWEhoWGI4YnNPRHAwaXI0SkNkWXhyLUFSUjdjRjV4RG1HMG5KOXpIOWVDbFJJS1hiQngxN1JIZlBVSXozVzhkSkJpNW9XckZBdGlKVUtnamVhVUprVDFoVmJUMmI3d2lmeG9JVTdzc1FWRXJudXY0LTdVamNVVUJydHNhRUFFRm5hNlhpb07SAboBQVVfeXFMTWFOc3hiaF84bEQ0a21HNVNVaU10anVFbndnMTdYazV5Z1d6THpKdkRJWkNJaXAwb3V3QUQ5dGxxS1QtMW1UOUFJakQtQVdoTExKaHNhR19lRzBBQlJwWXB0VmlZVE9nc1pWRFh4TnZxWlBHSUVuVjU2NHFYdnFmRnN2VG1qZjNYWHREUnkyUU9GSFR4c05LQ3RRTFREbmRjZ3lvVS1USHRkVVhBY0dnTnAwME5QUlpjS3Fn?oc=5",
       "fonte": "FantasyPros",
       "categoria": "🏈 Fantasy NFL",
       "italia": false,

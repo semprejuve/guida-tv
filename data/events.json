@@ -1,8 +1,15 @@
 {
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.524635Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 126,
+=======
+  "generated_at_utc": "2026-12-26T17:51:31.981512Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 140,
+>>>>>>> Stashed changes
   "events": [
     {
       "id": "nba:2026-12-26:minnesotatimberwolves-oklahomathunder",
@@ -216,6 +223,29 @@
         {
           "channel_id": "italia_supertennis",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "boxe:2026-12-26:sat26thdecember2026championshipchampionshi",
+      "start_utc": "2026-12-26T12:30:00Z",
+      "end_utc_est": "2026-12-26T15:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "13:30",
+      "sport": "Boxe",
+      "competition": "Boxe",
+      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Bolton Wanderers v Burnley Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -806,6 +836,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin_",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T18:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "Sat 26th December 2026 League One League One Boxing Day Football Leicester City v AFC Wimbledon Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },

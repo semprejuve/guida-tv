@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:47",
+=======
+  "aggiornato": "26/12/2026 18:51",
+>>>>>>> Stashed changes
   "totale": 65,
   "notizie": [
     {
@@ -45,54 +49,6 @@
       "ts": 1798272019,
       "canali": [
         "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Helene Fischer vince davanti alla coppia ARD e Jauch",
-      "titolo_orig": "Helene Fischer siegt vor ARD-Zweiteiler und Jauch",
-      "riassunto": "Helene Fischer ha riportato la ZDF alla vittoria in prima serata il giorno di Natale dopo la pausa dell'anno scorso. Le due parti dell'ARD \"Un posto che si chiama casa\" e \"Chi vuol essere milionario?\" si sono sistemati dietro di esso.",
-      "url": "https://www.dwdl.de/zahlenzentrale/109083/helene_fischer_siegt_vor_ardzweiteiler_und_jauch_/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "08:56",
-      "ts": 1798271760,
-      "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "\"Santa Claus & Co. KG\" porta valutazioni a doppia cifra Super RTL",
-      "titolo_orig": "\"Weihnachtsmann & Co. KG\" beschert Super RTL zweistellige Werte",
-      "riassunto": "Super RTL non ha potuto fare nulla in prima serata, ma ha fatto meglio in alcune parti del giorno. La sera prima «Santa Claus & Co. KG» aveva assegnato alla stazione quote di mercato a due cifre. Bene anche la Disney TV.",
-      "url": "https://www.dwdl.de/zahlenzentrale/109082/weihnachtsmann__co_kg_beschert_super_rtl_zweistellige_werte/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "09:41",
-      "ts": 1798188060,
-      "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "I classici su ARD e ZDF sono forti, ma Horst Lichter è debole",
-      "titolo_orig": "Klassiker bei ARD und ZDF stark, aber Horst Lichter schwächelt",
-      "riassunto": "I classici di Natale hanno attirato ancora una volta ARD e ZDF, ma entrambi i canali hanno faticato in prima serata. Le cose sono andate male per il Magonza, che non ha potuto fare nulla con Horst Lichter e \"Bares für Rares\".",
-      "url": "https://www.dwdl.de/zahlenzentrale/109081/klassiker_bei_ard_und_zdf_stark_aber_horst_lichter_schwaechelt/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "09:23",
-      "ts": 1798186980,
-      "canali": [
-        "RTL / ARD / ZDF"
       ],
       "lingua": "Tradotta IT"
     },
@@ -218,22 +174,6 @@
       "data_str": "24/12/2026",
       "ora_str": "13:04",
       "ts": 1798113882,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Opzioni strategiche: DAZN sarebbe in trattativa con Disney",
-      "titolo_orig": "Strategische Optionen: DAZN spricht offenbar mit Disney",
-      "riassunto": "DAZN starebbe esaminando diverse opzioni strategiche per il futuro. Oltre ad una possibile vendita o IPO, sul tavolo ci sono anche delle partnership. Secondo un rapporto dovrebbero esserci discussioni anche con la Disney.",
-      "url": "https://www.dwdl.de/nachrichten/109077/strategische_optionen_dazn_spricht_offenbar_mit_disney/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "11:26",
-      "ts": 1798107960,
       "canali": [
         "DAZN"
       ],
@@ -1026,6 +966,39 @@
       "ts": 1797408000,
       "canali": [],
       "lingua": "IT"
+<<<<<<< Updated upstream
+=======
+    },
+    {
+      "titolo": "Diritti TV: perché diversi club di Ligue 1 sono contro Vincent Labrune?",
+      "titolo_orig": "Droits TV: pourquoi plusieurs clubs de Ligue 1 sont vent debout contre Vincent Labrune?",
+      "riassunto": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYVA1WU15dFQzZlJUaEJpcEFQOTlUMXRxQzdTekV3YlBmbV95OVdUekFoXzBTaC0wSGFXblRpcHdabXFGTTgtaXNfSjMzX1FjUmo3dFd0MUxYWG44bHFhbjVsWUlrTkhVaDVGQlg4Ujhzd3Bsd2g2NW9YakQzUDA0MWNLMFd6OFR0UTFsR0xoeTFxdEdSZFF5NGJ2ZDdYNW9GcXVWdGs2Qk9DV1ZSQ0ZfOG92akVEMWZzZ2ZfeW1tUzhGNktVRzB2UVd6UXY2ZEJhVDVpRzlVWXRTQmM?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "16/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797408000,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "INFORMAZIONI SULLO SPORT RMC. beIN Sports ha scritto ai membri del Senato per difendersi sull'assegnazione dei diritti televisivi della Ligue 1",
+      "titolo_orig": "INFO RMC SPORT. beIN Sports a écrit aux membres du Sénat pour se défendre sur l'attribution des droits TV de la Ligue 1",
+      "riassunto": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcnlsbzhVeTNWMDJSaEg4eGJGYWE2b1Q3aDV1SmV2MGVfWEd6UGVXOFhRRlFyckJ5TGpaUE5sQkNNVVZCY19oV0Jla21FbWx6MmpyRmFvNHJ4dk50dkpUZmpPeGpHcldjZkR6X0hST2Y5TmdmQlBRYlF1SDM1OWdEOWZvWS1mcFVITnNQXzZRN2RWUUhqWlBWM1NCYzRVaTBWQUJrZGFYTXdXeUo4X2k4VmJiVXdKTk50WXlUbmFyZ2VaaTIxVFpwNTRrbXl3ako1bUVqeVUtN2g0b01wQmloTjFRUnJQejVTV3F0WXBCVzlZNXF3a0htVm50X013YjJfZExmbkVjaGc?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "16/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797408000,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+>>>>>>> Stashed changes
     }
   ]
 }

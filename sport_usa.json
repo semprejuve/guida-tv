@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
+=======
+  "aggiornato": "26/12/2026 18:51",
+>>>>>>> Stashed changes
   "totale": 55,
   "notizie": [
     {
@@ -640,6 +644,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "\"Quella è una merda proprio lì\": Kyle Monangai dei Bears è stato eliminato dopo un contatto tardivo da parte dello Zaire Franklin dei Packers",
+      "titolo_orig": "'That's some dirty s*** right there': Bears' Kyle Monangai carted off after late contact by Packers' Zaire Franklin",
+      "riassunto": "Il running back dei Chicago Bears Kyle Monangai ha saltato gli ultimi tre minuti della partita del giorno di Natale contro i Green Bay Packers per un infortunio alla gamba sinistra dopo che il linebacker Zaire Franklin si è storto la gamba dopo il fischio del quarto quarto. Mentre Franklin difendeva il suo gioco, un Bear ha definito il placcaggio \"qualche stronzata sporca\". L'incidente è avvenuto alle 3:05...",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/thats-some-dirty-s-right-there-bears-kyle-monangai-carted-off-after-late-contact-by-packers-zaire-franklin-222204192.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "22:02",
+      "ts": 1798232554,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Pronostico Seahawks vs Rams: Los Angeles riuscirà a sopravvivere nella corsa ai playoff NFC?",
       "titolo_orig": "Seahawks vs. Rams prediction: Can Los Angeles stay alive in NFC playoff race?",
       "riassunto": "Seattle cerca di proteggere la sua presa sull'ultimo posto nei playoff della NFC mentre Los Angeles arriva il giorno di Natale con la possibilità di scuotere la gara post-stagionale",
@@ -703,6 +720,7 @@
       "ora_str": "16:26",
       "ts": 1798126009,
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
     },
     {
       "titolo": "Lista dei desideri di Natale dei College Football Playoff: ciò di cui tutte e otto le squadre hanno più bisogno per vincere un titolo nazionale",
@@ -716,6 +734,8 @@
       "ora_str": "15:23",
       "ts": 1798122181,
       "lingua": "Tradotta IT"
+=======
+>>>>>>> Stashed changes
     }
   ]
 }
