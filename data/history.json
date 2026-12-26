@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T12:18:44.996811Z",
+  "updated_at_utc": "2026-12-26T12:20:56.627994Z",
   "retention_days": 30,
-  "count": 260,
+  "count": 263,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -440,6 +440,10 @@
       "start_utc": "2026-12-26T18:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|2027iihfworldjuniorchampionship|",
+      "start_utc": "2026-12-26T18:00:00Z"
+    },
+    {
       "sig": "nba|portlandtrailblazers-washingtonwizards|",
       "start_utc": "2026-12-26T18:00:00Z"
     },
@@ -709,6 +713,10 @@
     },
     {
       "sig": "basket|albaberlin-veoliatowershamburg|",
+      "start_utc": "2026-12-27T14:00:00Z"
+    },
+    {
+      "sig": "basket|bundesligabasketball|",
       "start_utc": "2026-12-27T14:00:00Z"
     },
     {
@@ -1018,6 +1026,10 @@
     {
       "sig": "calcio|arouca-gilvicente|",
       "start_utc": "2026-12-28T18:45:00Z"
+    },
+    {
+      "sig": "basket|basketcast|",
+      "start_utc": "2026-12-28T19:00:00Z"
     },
     {
       "sig": "football americano|armyblackknights-virginiatechhokies|",
