@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 20:12",
+  "aggiornato": "26/12/2026 23:09",
   "totale": 65,
   "notizie": [
     {
@@ -173,20 +173,6 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
-      "titolo_orig": "",
-      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
-      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
-      "fonte": "Sporteconomy",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "14:09",
-      "ts": 1798117740,
-      "canali": [],
-      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -1023,6 +1009,22 @@
       "ts": 1797494400,
       "canali": [
         "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
+      "titolo_orig": "Selon le directeur général de LFP Media, «il n'y a pas eu de précipitation» dans l'attribution des droits TV de la Ligue 1 à beIN Sports",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdzlLSUl3ZUZjdjhqaXFrcGRfNEl4T3k0SzNIcjlMXzFwckVoTnIwRlJpdE90YnJIRGhjbUl5V01CblpkYjBBaExsTTI0cW8yaFpkdnc1Z2ZlLTYzLTF2YVRfazJVYUppTnZ6cUhfZlE5SlJqZ01sRHVVcWdHaG1rZ0duOUtmNzNwN0tOLXBQX0RmajgzaTJjRHZlMXJiTm5aZEhHZmNNQ19tQWlmRGZDQmJCY1l4eld0QUFZNDR3X20tNUc5NW5RSEJZSDhtRVFrTXNqOXVYWmtKTHNYVzQtcmJqekZlRExBVGlOY3VZS1dWemk1NXhLcXZRU0xnOWVXb0p0V09mdnBKMnhUMUFj?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797494400,
+      "canali": [
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"

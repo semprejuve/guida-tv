@@ -1,27 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T19:10:05.093841Z",
+  "generated_at_utc": "2026-12-26T22:07:59.414515Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Hull City - Liverpool",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Newcastle - Manchester City",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
     {
       "date": "2026-12-27",
       "time": "15:00",
@@ -63,26 +43,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Hull City - Liverpool",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Kilmarnock - Rangers",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
       "date": "2026-12-27",
       "time": "15:00",
       "sport": "Calcio",
@@ -119,46 +79,6 @@
       "title": "Hearts - Hibernian",
       "channel": "Sportdigital",
       "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Hull City - Liverpool",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Hull City - Liverpool",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Newcastle - Manchester City",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Newcastle - Manchester City",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
     },
@@ -209,16 +129,6 @@
       "title": "Hearts - Hibernian",
       "channel": "Sky Sports Main Event",
       "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Kilmarnock - Rangers",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
     },
@@ -283,52 +193,12 @@
       "reason": "epg_conflict"
     },
     {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Kilmarnock - Rangers",
-      "channel": "Polsat Sport Premium 1",
-      "country": "Polonia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Newcastle - Manchester City",
-      "channel": "Nova Sports Prime",
-      "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
       "date": "2026-12-27",
       "time": "15:00",
       "sport": "Calcio",
       "title": "Coventry City - Chelsea",
       "channel": "Nova Sports Prime",
       "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Kilmarnock - Rangers",
-      "channel": "Arena Sport 6 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Kilmarnock - Rangers",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -447,7 +317,7 @@
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 5 HR",
+      "channel": "Arena Sport 3 HR",
       "country": "Croazia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -457,7 +327,7 @@
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 3 HR",
+      "channel": "Arena Sport 5 HR",
       "country": "Croazia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -1004,346 +874,6 @@
     },
     {
       "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Cardiff City v Millwall Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Charlton Athletic v Southampton Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Lincoln City v West Bromwich Albion Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Portsmouth v Watford Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Preston North End v Derby County Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Queens Park Rangers v Bristol City Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Stoke City v Wrexham Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football West Ham United v Norwich City Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Wolves v Swansea City Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Blackburn Rovers v Birmingham City Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Bradford City v Stockport County Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Burton Albion v Sheffield Wednesday Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Doncaster v Wigan Athletic Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Huddersfield Town v Blackpool Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Leicester City v AFC Wimbledon Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Luton Town v Bromley Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Milton Keynes Dons v Leyton Orient Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Mansfield Town v Barnsley Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Notts County v Cambridge Utd Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Oxford Utd v Plymouth Argyle Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Stevenage v Reading Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Barnet v Colchester United Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Bristol Rovers v Walsall Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Cheltenham Town v Port Vale Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Chesterfield v Northampton Town Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Crawley Town v Gillingham Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Exeter City v Newport County Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Fleetwood Town v Crewe Alexandra Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Oldham Athletic v York City Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Salford City v Grimsby Town Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Shrewsbury Town v Swindon Town Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Tranmere Rovers v Accrington Stanley Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:00",
-      "sport": "Cricket",
-      "title": "South Africa Women v India Women TV Channels and Start Time South Africa Women v India Women Women's T20 16:00 Sat 26th December 2026 Women's T20 Women's T20 South Africa Women v India Women Broadcast on",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:00",
-      "sport": "Cricket",
-      "title": "South Africa Women v India Women TV Channels and Start Time South Africa Women v India Women Women's T20 16:00 Sat 26th December 2026 Women's T20 Women's T20 South Africa Women v India Women Broadcast on",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
       "time": "18:45",
       "sport": "Calcio",
       "title": "Sat 26th December 2026 Scottish Premiership Scottish Premiership Boxing Day Football Kilmarnock v Rangers Broadcast on",
@@ -1380,26 +910,6 @@
       "channel": "Premier Sports 2",
       "country": "Inghilterra",
       "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:55",
-      "sport": "Calcio",
-      "title": "⭐",
-      "channel": "Canal+",
-      "country": "Francia",
-      "source": "tvsports_fr",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:25",
-      "sport": "Calcio",
-      "title": "⭐",
-      "channel": "Canal+",
-      "country": "Francia",
-      "source": "tvsports_fr",
       "reason": "strict_no_fixture"
     },
     {
@@ -5998,6 +5508,496 @@
       "sport": "Calcio",
       "title": "FREC - IMOLA - G3",
       "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:20",
+      "sport": "Motorsport",
+      "title": "Speciale Rally-Dentro la Direzione Gara",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:40",
+      "sport": "Motorsport",
+      "title": "MLMC - Silverstone",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:39",
+      "sport": "Motorsport",
+      "title": "SPECIALE Rally - MIstero Set Up",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:50",
+      "sport": "Motorsport",
+      "title": "ALMS Cup - Le Castellet - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "23:52",
+      "sport": "Sci Alpino",
+      "title": "Il Ggg Il Grande Gigante Gentile",
+      "channel": "Italia 1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:15",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:40",
+      "sport": "Snowboard",
+      "title": "Stag. 2026 - Snowboard",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:10",
+      "sport": "Salto con gli Sci",
+      "title": "Stag. 2026 - Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:15",
+      "sport": "Salto con gli Sci",
+      "title": "Stag. 2026 - Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:20",
+      "sport": "Snowboard",
+      "title": "Stag. 2026 - Snowboard",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "12:00",
+      "sport": "Bob & Skeleton",
+      "title": "Stag. 2026 - Skeleton",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:50",
+      "sport": "Pattinaggio",
+      "title": "Stag. 2026 - Pattinaggio di Figura",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "22:30",
+      "sport": "Nuoto",
+      "title": "Stag. 2026 - Nuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:00",
+      "sport": "Calcio",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:30",
+      "sport": "Snowboard",
+      "title": "Stag. 2026 - Snowboard",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:50",
+      "sport": "Vela",
+      "title": "Stag. 2026 - Tender",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:55",
+      "sport": "Calcio",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:30",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:45",
+      "sport": "Calcio",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "04:20",
+      "sport": "Ciclismo",
+      "title": "Stag. 2026 - Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:35",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:50",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:10",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio di Figura",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:10",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:55",
+      "sport": "Bob & Skeleton",
+      "title": "Bob",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "16:25",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:30",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:55",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:30",
+      "sport": "Calcio",
+      "title": "Femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:10",
+      "sport": "Sci Alpino",
+      "title": "La Grande Vallata: L'ombra di un gigante",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:15",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo maschile: Bormio (ITA): Discesa maschile",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:40",
+      "sport": "Snowboard",
+      "title": "Snowboard: Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:10",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Engelberg: gara 1",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "05:30",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Engelberg: gara 2",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Antwerp: Elite Donne",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Engelberg: gara 1",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "07:50",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Engelberg: gara 2",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:20",
+      "sport": "Snowboard",
+      "title": "Snowboard: Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "12:00",
+      "sport": "Bob & Skeleton",
+      "title": "Skeleton: Cortina: Mixed Team",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:50",
+      "sport": "Pattinaggio",
+      "title": "Pattinaggio di Figura: 3a giornata: Programma libero uomini",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:50",
+      "sport": "Calcio",
+      "title": "Femminile: 16a giornata: Macerata - Consolini",
+      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"

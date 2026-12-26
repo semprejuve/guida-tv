@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T19:10:05.093841Z",
+  "updated_at_utc": "2026-12-26T22:07:59.414515Z",
   "retention_days": 30,
-  "count": 149,
+  "count": 150,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -314,6 +314,10 @@
     {
       "sig": "rugby|clermont-pau|",
       "start_utc": "2026-12-27T13:00:00Z"
+    },
+    {
+      "sig": "cricket|india-srilanka|",
+      "start_utc": "2026-12-27T13:30:00Z"
     },
     {
       "sig": "rugby|benettontreviso-zebre|",
