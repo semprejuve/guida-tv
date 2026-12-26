@@ -1,12 +1,8 @@
 {
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-26T18:53:31.857945Z",
-=======
-  "generated_at_utc": "2026-12-26T18:56:04.102711Z",
->>>>>>> Stashed changes
+  "generated_at_utc": "2026-12-26T19:01:11.099678Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 152,
+  "count": 144,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -128,18 +124,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_action",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_nfl",
@@ -452,6 +436,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
@@ -676,52 +666,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "boxe:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin",
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T18:00:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "16:00",
-      "sport": "Boxe",
-      "competition": "Boxe",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Bradford City v Stockport County Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "boxe:2026-12-26:sat26thdecember2026leaguetwoleaguetwoboxin",
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T18:00:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "16:00",
-      "sport": "Boxe",
-      "competition": "Boxe",
-      "title": "Sat 26th December 2026 League Two League Two Boxing Day Football Barnet v Colchester United Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -999,39 +943,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_s4c",
           "tier": "free",
           "pre_game_min": 15,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin_",
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T18:00:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "16:00",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Leicester City v AFC Wimbledon Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -1168,12 +1083,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1267,12 +1176,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_s4c",
@@ -1416,18 +1319,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -1438,12 +1329,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1791,28 +1676,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1873,19 +1740,7 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_sky_sports_action",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_nfl",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 15,
           "source_kind": "epg_live"
@@ -1984,12 +1839,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -2000,12 +1849,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2431,28 +2274,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2974,38 +2799,8 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "germania_dazn_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sport1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_channel_5",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_f1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -3139,12 +2934,6 @@
         },
         {
           "channel_id": "francia_canal_plus_foot",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3595,12 +3384,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3669,52 +3452,6 @@
       ]
     },
     {
-      "id": "pallavolo:2026-12-27:milano-monza",
-      "start_utc": "2026-12-27T17:00:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Allianz Milano - Vero Volley Monza",
-      "home": "Allianz Milano",
-      "away": "Vero Volley Monza",
-      "venue": "",
-      "note": "SuperLega Credem Banca: massimo campionato italiano di pallavolo maschile, il torneo più competitivo al mondo.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:racing92-stadefrancais",
-      "start_utc": "2026-12-27T17:05:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:05",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Racing 92 - Stade Français",
-      "home": "Racing 92",
-      "away": "Stade Français",
-      "venue": "Paris La Defense Arena",
-      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Racing 92 (WWLWW) vs Stade Français (WLLTL) • Impianto: Paris La Defense Arena (Nanterre)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-27:gent-royalantwerp",
       "start_utc": "2026-12-27T17:30:00Z",
       "end_utc_est": "2026-12-27T19:30:00Z",
@@ -3734,35 +3471,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2026-12-27:special_live_nfl_redzone",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T20:50:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Football Americano",
-      "competition": "Football Americano",
-      "title": "Live NFL RedZone",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -3813,29 +3521,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:connacht-ulster",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T19:25:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Rugby",
-      "competition": "United Rugby Championship",
-      "title": "Ulster - Connacht",
-      "home": "Ulster",
-      "away": "Connacht",
-      "venue": "Affidea Stadium",
-      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ulster (WWWLL) vs Connacht (WWWLW) • Impianto: Affidea Stadium (Belfast)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-27:ligaendesaligaregularbasquetgironabasquetg",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:05:00Z",
@@ -3878,29 +3563,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc_est": "2026-12-27T21:20:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "19:00",
-      "sport": "Football Americano",
-      "competition": "Football Americano",
-      "title": "Američki Calcio – Nfl Redzone",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -4042,12 +3704,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4088,18 +3744,6 @@
       "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "germania_rtl",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_action",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
@@ -4142,12 +3786,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -4158,12 +3796,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -4283,12 +3915,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4402,12 +4028,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_f1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4415,12 +4035,6 @@
         },
         {
           "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4460,18 +4074,6 @@
       "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Munster (WWWLL) vs Leinster (WLWWW) • Impianto: Thomond Park (Limerick)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "irlanda_tg4",
-          "tier": "free",
-          "pre_game_min": 35,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
@@ -4612,12 +4214,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -4633,12 +4229,6 @@
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -4712,12 +4302,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4753,21 +4337,9 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "germania_rtl",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_channel_5",
           "tier": "free",
           "pre_game_min": 25,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_action",
-          "tier": "pay",
-          "pre_game_min": 10,
           "source_kind": "epg_live"
         },
         {
@@ -4870,22 +4442,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -5299,24 +4859,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "germania_rtl",
-          "tier": "free",
-          "pre_game_min": 20,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_action",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
           "pre_game_min": 10,
@@ -5370,22 +4912,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -5551,37 +5081,7 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_f1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "italia_sky_sport_arena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_canal_plus_sport_5_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5791,26 +5291,8 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "germania_dazn_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "germania_sport1",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_f1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -5822,12 +5304,6 @@
         },
         {
           "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5874,12 +5350,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
@@ -5889,12 +5359,6 @@
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]

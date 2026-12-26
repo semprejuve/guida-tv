@@ -1,11 +1,7 @@
 {
-<<<<<<< Updated upstream
-  "updated_at_utc": "2026-12-26T18:53:31.857945Z",
-=======
-  "updated_at_utc": "2026-12-26T18:56:04.102711Z",
->>>>>>> Stashed changes
+  "updated_at_utc": "2026-12-26T19:01:11.099678Z",
   "retention_days": 30,
-  "count": 153,
+  "count": 144,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -40,10 +36,6 @@
       "start_utc": "2026-12-26T10:15:00Z"
     },
     {
-      "sig": "boxe|sat26thdecember2026championshipchampionshi|",
-      "start_utc": "2026-12-26T12:30:00Z"
-    },
-    {
       "sig": "calcio|astonvilla-leeds|",
       "start_utc": "2026-12-26T12:30:00Z"
     },
@@ -62,14 +54,6 @@
     {
       "sig": "ciclismo|ciclocrossuominilitegavere|m",
       "start_utc": "2026-12-26T14:00:00Z"
-    },
-    {
-      "sig": "boxe|sat26thdecember2026leagueoneleagueoneboxin|",
-      "start_utc": "2026-12-26T15:00:00Z"
-    },
-    {
-      "sig": "boxe|sat26thdecember2026leaguetwoleaguetwoboxin|",
-      "start_utc": "2026-12-26T15:00:00Z"
     },
     {
       "sig": "calcio|birmingham-blackburn|",
@@ -97,10 +81,6 @@
     },
     {
       "sig": "rugby|cardiffrugby-dragons|",
-      "start_utc": "2026-12-26T15:00:00Z"
-    },
-    {
-      "sig": "tennis|sat26thdecember2026leagueoneleagueoneboxin|",
       "start_utc": "2026-12-26T15:00:00Z"
     },
     {
@@ -372,14 +352,6 @@
       "start_utc": "2026-12-27T16:30:00Z"
     },
     {
-      "sig": "pallavolo|milano-monza|",
-      "start_utc": "2026-12-27T17:00:00Z"
-    },
-    {
-      "sig": "rugby|racing92-stadefrancais|",
-      "start_utc": "2026-12-27T17:05:00Z"
-    },
-    {
       "sig": "calcio|gent-royalantwerp|",
       "start_utc": "2026-12-27T17:30:00Z"
     },
@@ -388,15 +360,7 @@
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
-      "sig": "football americano|livenflredzone|",
-      "start_utc": "2026-12-27T17:30:00Z"
-    },
-    {
       "sig": "rugby|bathrugby-leicestertigers|",
-      "start_utc": "2026-12-27T17:30:00Z"
-    },
-    {
-      "sig": "rugby|connacht-ulster|",
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
@@ -405,10 +369,6 @@
     },
     {
       "sig": "basket|ligaendesaligaregularmonbusobradoiromonbus|",
-      "start_utc": "2026-12-27T18:00:00Z"
-    },
-    {
-      "sig": "football americano|americkicalcio-redzone|",
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {
