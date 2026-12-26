@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:17",
+  "aggiornato": "26/12/2026 13:20",
   "totale": 90,
   "notizie": [
     {
@@ -16,12 +16,12 @@
     },
     {
       "titolo": "LIVE Sci alpino, Prova discesa Bormio 2026 in DIRETTA: Franzoni spazza via i dubbi ed é terzo. Guida Von Allmen!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.14: L’austriaco Wieser lascia 71 centesimi in alto e risale fino al 24mo posto a 1”24, a pari merito con Schieder. Ora il canadese Read. 13.13: Il...",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.19: Perde 67 centesimi in alto e soprattutto 92 nel tratto centrale l’ultimo italiano al via, Guglielmo Bosca. L’azzurro limita i danni nel finale...",
       "url": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-bormio-2026-in-diretta-paris-assaggia-la-stelvio/",
       "fonte": "OA Sport • Invernali",
       "categoria": "🏅 Sport Individuali",
       "sotto_categoria": "Sport Invernali",
-      "italia": false,
+      "italia": true,
       "data_str": "26/12/2026",
       "ora_str": "12:40",
       "ts": 1798285249
@@ -615,6 +615,18 @@
       "ts": 1798220995
     },
     {
+      "titolo": "Formula 1 2027, tutti i piloti in griglia: niente numero 1 e un esordiente",
+      "riassunto": "Lottomatica.Sport",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUYzNUJFWlgxMjlOV0R4R2FTVzNFSXlkREczWWJtNHM0ZFF4dERMeWJhVVBOZGtEUk0yaVZpUnZ0cmFQb3FLYjdrY1pqTGlyQUlMU3BRWG1jZEc5Tm9LX3d6dzA0WkVfNDJaLS1WN2l5RWVjN1hRSWJYVmI4clNKV0dZNzVERlFRb0NJUFhidHZkUkt4dzBkQVR3cFZQMS1rcXVRTjVsRDZBVkNiaFZKaG45S1NhbE1mVFlpdXc1WVdPcDQ?oc=5",
+      "fonte": "Lottomatica.Sport",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Formula 1",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "18:17",
+      "ts": 1798219071
+    },
+    {
       "titolo": "Basket: 13a giornata di Serie A dai mille intrecci. Milano riceve la Maxima Roma, per la Virtus Bologna c’è Tortona",
       "riassunto": "Nemmeno il tempo di far passare il Natale, ed ecco che torna già in campo il basket con la Serie A. Tredicesima giornata, pochi passi ancora alla definizione delle Final Eight di Coppa Italia e una grande serie di...",
       "url": "https://www.oasport.it/2026/12/basket-13a-giornata-di-serie-a-dai-mille-intrecci-milano-riceve-la-maxima-roma-per-la-virtus-bologna-ce-tortona/",
@@ -690,7 +702,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Atletica",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -702,7 +714,7 @@
       "titolo": "Biagio Maglienti: “Un colosso cinese potrebbe entrare in F1. Antonelli ha avvicinato i ragazzini”",
       "riassunto": "Il Mondiale di F1 2026 è ormai alle spalle. Una stagione che ha rivoluzionato il concetto stesso di prestazione, visto il complicato connubio tra motore endotermico ed elettrico. L’ultima puntata di Motor News,...",
       "url": "https://www.oasport.it/2026/12/biagio-maglienti-un-colosso-cinese-potrebbe-entrare-in-f1-antonelli-ha-avvicinato-i-ragazzini/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -714,7 +726,7 @@
       "titolo": "Giorgio Piola: “Nel 2027 vedo Red Bull e Mercedes davanti, Ferrari dietro la McLaren”",
       "riassunto": "Un campionato di F1 che ha rivoluzionato le gare, modificato gli equilibri e messo alla prova le aspettative della vigilia. Ma quanto di quello che immaginavamo all’inizio della stagione si è realmente verificato? E...",
       "url": "https://www.oasport.it/2026/12/giorgio-piola-nel-2027-vedo-red-bull-e-mercedes-davanti-ferrari-dietro-la-mclaren/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -1069,18 +1081,6 @@
       "data_str": "25/12/2026",
       "ora_str": "07:24",
       "ts": 1798179888
-    },
-    {
-      "titolo": "Quando inizia il World Team Challenge di biathlon 2026? Orario, tv, programma, streaming",
-      "riassunto": "Il grande spettacolo del Biathlon World Team Challenge 2026 torna a illuminare le festività natalizie degli appassionati degli sport invernali. La celebre kermesse spettacolo, conosciuta anche come Biathlon auf...",
-      "url": "https://www.oasport.it/2026/12/quando-si-svolge-il-world-team-challenge-di-biathlon-2026-orario-tv-programma-streaming/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "07:23",
-      "ts": 1798179822
     }
   ]
 }
