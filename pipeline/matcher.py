@@ -16,6 +16,7 @@ from pipeline.models import (
     ValidatedEvent,
 )
 from pipeline.text_utils import (
+    detect_subdisc,
     extract_team_pair,
     fuzzy_find_pair,
     has_past_year,
@@ -49,10 +50,37 @@ _NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copp
 _ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
 _EXCLUDED_DIV_RE = re.compile(
     r"\b(?:league\s+one|league\s+two|national\s+league|serie\s*d|primavera|"
-    r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2)\b",
+    r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2|"
+    r"a-?league(?:\s+(?:men|women))?|indian\s+street\s+premier\s+league|ispl)\b",
     re.I,
 )
-_CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "7mate", "TVNZ Duke", "TNT Sports 1"}
+_CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "7mate", "TVNZ Duke", "TVNZ+", "TNT Sports 1"}
+
+# Note ricche per sport individuali, a calendario e tornei non coperti da API boxscore
+_SPORT_RICH_NOTES: dict[str, str] = {
+    "Sci Alpino": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+    "Biathlon & Fondo": "Coppa del Mondo tra sci di fondo e poligono di tiro (oppure tappa di fondo/Tour de Ski): per l'Italia riflettori su Giacomel, Vittozzi, Wierer e Pellegrino.",
+    "Salto con gli Sci": "Coppa del Mondo FIS di Salto con gli Sci: sfide su trampolini storici dove contano stacco, volo e telemark; grande tradizione austro-tedesca, norvegese e polacca.",
+    "Snowboard": "Coppa del Mondo FIS di Snowboard: disciplina spettacolare tra salti, sponde e duelli testa a testa con l'Italia spesso protagonista (Moioli, Fischnaller).",
+    "Bob & Skeleton": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+    "Pattinaggio": "Evento internazionale ISU di pattinaggio su ghiaccio tra tecnica, eleganza e velocità pura sul ghiaccio.",
+    "Ciclismo": "Gara UCI di ciclismo/ciclocross: percorsi fangosi e tecnici tipici del periodo invernale europeo, sfida tra specialisti come Van der Poel, Van Aert e gli azzurri (Casasola).",
+    "Atletica": "Meeting internazionale di atletica leggera: riflettori su record stagionali, top star mondiali (Duplantis, Warholm, Ingebrigtsen) e gli azzurri (Tamberi, Jacobs, Furlani, Battocletti).",
+    "Nuoto": "Grande evento internazionale di nuoto: gare ad alta velocità tra primati mondiali e protagonisti azzurri (Ceccon, Paltrinieri, Martinenghi, Quadarella, Pilato).",
+    "Tennis": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+    "Motorsport": "Evento motoristico internazionale in diretta: sfida di strategia, velocità pura e gestione gomme/mezzo.",
+    "Snooker & Darts": "Grande appuntamento britannico in diretta: nervi saldi, massima precisione e pubblico calorosissimo.",
+    "Golf": "Torneo internazionale di golf: quattro giri decisivi su percorsi tecnici tra birdie, fairway stretti e green velocissimi.",
+    "UFC & MMA": "Serata di arti marziali miste: card internazionale ad altissima intensità nell'ottagono.",
+    "Boxe": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
+    "Pallavolo": "Sfida di pallavolo di alto livello: potenza in battuta, muro e difese acrobatiche.",
+    "Pallamano": "Sfida di pallamano internazionale ad altissimo ritmo e tanti gol.",
+    "Pallanuoto": "Sfida di pallanuoto: intensità fisica costante e superiorità numeriche decisive.",
+    "Rugby": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
+    "Cricket": "Match di cricket internazionale: duelli tra lanciatori e battitori decisivi inning dopo inning.",
+    "Hockey su ghiaccio": "Hockey su ghiaccio ad alta velocità: ritmi serrati, power-play e grandi parate in porta.",
+    "Basket": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+}
 
 
 def _winter_hour_ok(dt_utc: datetime, cfg: AppConfig, text: str) -> bool:
@@ -108,6 +136,46 @@ def _is_in_history(
     return False
 
 
+def _compose_fixture_note(fx: Fixture) -> str:
+    parts: list[str] = []
+    if fx.extra_note:
+        parts.append(fx.extra_note)
+    if fx.venue and "Impianto:" not in fx.extra_note:
+        parts.append(f"Impianto: {fx.venue}")
+    if fx.competition == "Serie A1 Femminile":
+        parts.append("Streaming: tutte le gare gratis su YouTube Lega Volley nel mondo (3 partite gratis a giornata in Italia).")
+    return " • ".join(parts)
+
+
+def _enrich_missing_note(ev: ValidatedEvent) -> None:
+    if ev.note:
+        return
+    low = f"{ev.competition} {ev.title}".lower()
+    if ev.sport == "Snooker & Darts":
+        if "pdc" in low or "darts" in low or "freccette" in low:
+            ev.note = "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen."
+            return
+        if "snooker" in low or "british seniors" in low:
+            ev.note = "Torneo di snooker britannico: sfida di tattica, precisione millimetrale e serie decisive al tavolo verde."
+            return
+    if ev.sport == "Motorsport":
+        if "x-trial" in low:
+            ev.note = "Campionato mondiale FIM X-Trial indoor: ostacoli verticali estremi ed equilibrio millimetrico (riferimento assoluto Toni Bou)."
+            return
+        if "dakar" in low:
+            ev.note = "Rally Dakar: la maratona motoristica più dura al mondo tra dune, piste rocciose e navigazione estrema."
+            return
+    if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
+        ev.note = "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia)."
+        return
+    if ev.sport == "Hockey su ghiaccio" and ("u20" in low or "world juniors" in low):
+        ev.note = "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri fenomeni NHL tra Canada, USA, Svezia, Finlandia, Rep. Ceca e Slovacchia."
+        return
+    base = _SPORT_RICH_NOTES.get(ev.sport, "")
+    if base:
+        ev.note = base
+
+
 def _seed_events_from_fixtures(
     cfg: AppConfig, fixtures: list[Fixture]
 ) -> dict[str, ValidatedEvent]:
@@ -117,7 +185,6 @@ def _seed_events_from_fixtures(
             continue
         dt_loc = fx.start_utc.astimezone(cfg.display_tz)
         comp_lbl = f"{fx.competition} • {fx.round_label}" if fx.round_label else fx.competition
-        note_parts = [p for p in (fx.extra_note, f"Impianto: {fx.venue}" if fx.venue else "") if p]
         ev = ValidatedEvent(
             id=fx.id,
             start_utc=fx.start_utc,
@@ -130,7 +197,7 @@ def _seed_events_from_fixtures(
             home=fx.home,
             away=fx.away,
             venue=fx.venue,
-            note=" • ".join(note_parts),
+            note=_compose_fixture_note(fx),
             validation="fixture_exact",
         )
 
@@ -157,6 +224,47 @@ def _seed_events_from_fixtures(
         if ev.broadcasts:
             events[ev.id] = ev
     return events
+
+
+def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
+    """Unisce duplicati dello stesso match (es. Cricket calendar_venue + fixture_exact, NHL, Basket greco/portoghese)."""
+    val_prio = {"manual": 0, "fixture_exact": 1, "editorial_live": 2, "calendar_venue": 3, "quorum_live": 4}
+    ordered = sorted(
+        events,
+        key=lambda e: (val_prio.get(e.validation, 9), -len(e.note), -len(e.broadcasts), e.start_utc),
+    )
+    kept: list[ValidatedEvent] = []
+    kept_meta: list[tuple[ValidatedEvent, tuple[str, str] | None, str]] = []
+
+    for ev in ordered:
+        pair = extract_team_pair(ev.title)
+        t_norm = re.sub(r"[^a-z0-9]", "", ev.title.lower())
+        merged_into: ValidatedEvent | None = None
+        for k_ev, k_pair, k_tnorm in kept_meta:
+            if k_ev.sport != ev.sport:
+                continue
+            if abs((ev.start_utc - k_ev.start_utc).total_seconds()) > 25 * 60:
+                continue
+            if pair and k_pair and pair == k_pair:
+                merged_into = k_ev
+                break
+            if t_norm and k_tnorm and t_norm == k_tnorm:
+                merged_into = k_ev
+                break
+        if merged_into is not None:
+            for ref in ev.broadcasts.values():
+                merged_into.add_broadcast(ref)
+            if not merged_into.note and ev.note:
+                merged_into.note = ev.note
+            if not merged_into.venue and ev.venue:
+                merged_into.venue = ev.venue
+            if not merged_into.home and ev.home:
+                merged_into.home = ev.home
+                merged_into.away = ev.away
+        else:
+            kept.append(ev)
+            kept_meta.append((ev, pair, t_norm))
+    return kept
 
 
 def match_and_validate(
@@ -248,7 +356,6 @@ def match_and_validate(
         if ev is None:
             dt_loc = fx.start_utc.astimezone(cfg.display_tz)
             comp_lbl = f"{fx.competition} • {fx.round_label}" if fx.round_label else fx.competition
-            note_parts = [p for p in (fx.extra_note, f"Impianto: {fx.venue}" if fx.venue else "") if p]
             ev = ValidatedEvent(
                 id=fx.id,
                 start_utc=fx.start_utc,
@@ -261,7 +368,7 @@ def match_and_validate(
                 home=fx.home,
                 away=fx.away,
                 venue=fx.venue,
-                note=" • ".join(note_parts),
+                note=_compose_fixture_note(fx),
                 validation="fixture_exact",
             )
             events_map[fx.id] = ev
@@ -276,6 +383,10 @@ def match_and_validate(
     quorum_buckets: dict[tuple[str, str, str, int], list[BroadcastSighting]] = defaultdict(list)
 
     for s in sightings:
+        if cfg.is_channel_blocked(s.channel_name, s.country):
+            _reject(s, "blocked_channel")
+            continue
+
         sp_cfg = cfg.sports.get(s.sport) or {}
         policy = str(sp_cfg.get("policy") or "quorum_only")
         sp_block = cfg.sport_block_res.get(s.sport)
@@ -289,7 +400,7 @@ def match_and_validate(
         if has_past_year(f"{s.competition} {s.title}", cfg.now_local):
             _reject(s, "past_year")
             continue
-        if s.sport == "Calcio" and _EXCLUDED_DIV_RE.search(f"{s.competition} {s.raw_text}"):
+        if s.sport in ("Calcio", "Cricket") and _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
             _reject(s, "excluded_division")
             continue
         if _is_hidden(s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
@@ -309,6 +420,11 @@ def match_and_validate(
 
         low_all = f"{s.competition} {s.title} {s.raw_text}".lower()
 
+        # Escludi campionato turco basket SOLO se non è già stato abbinato a Eurolega/Eurocup!
+        if s.sport == "Basket" and infer_competition("Basket", s.title, f"{s.competition} {s.raw_text}") == "BSL Turchia (Basket)":
+            _reject(s, "excluded_division")
+            continue
+
         # ── POLICY 1: STRICT ────────────────────────────────────────────────
         if policy == "strict":
             allow_specials = [x.lower() for x in (sp_cfg.get("allow_special_titles") or [])]
@@ -325,6 +441,7 @@ def match_and_validate(
                         sport=s.sport,
                         competition=s.competition,
                         title=s.title,
+                        note="Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
                         validation="quorum_live",
                     ),
                 )
@@ -407,14 +524,24 @@ def match_and_validate(
                 _reject(s, "no_calendar_slot_today")
                 continue
 
+            if s.eurosport_strict and not s.has_live_flag and not s.venue_tokens:
+                _reject(s, "eurosport_unverified")
+                continue
+
+            s_subdisc = detect_subdisc(s.sport, low_all)
             scored_slots: list[tuple[int, float, CalendarSlot]] = []
             for sl in active_slots:
-                venue_ok = (not s.venue_tokens) or bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
+                if sl.subdisc and s_subdisc and sl.subdisc != s_subdisc:
+                    continue
+                if s.venue_tokens:
+                    venue_ok = bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
+                else:
+                    venue_ok = any(v in low_all for v in sl.venues if len(v) >= 4)
                 if not venue_ok:
                     continue
                 if sl.start_utc is not None:
                     delta_m = (s.start_utc - sl.start_utc).total_seconds() / 60.0
-                    max_after = 55.0 if sl.subdisc == "cyclocross" else 180.0
+                    max_after = 55.0 if sl.subdisc == "cyclocross" else 90.0
                     if not (-60.0 <= delta_m <= max_after):
                         continue
                     time_dist = abs(delta_m)
@@ -432,10 +559,6 @@ def match_and_validate(
 
             if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, low_all):
                 _reject(s, "winter_off_hours")
-                continue
-
-            if s.eurosport_strict and not s.has_live_flag and not s.venue_tokens:
-                _reject(s, "eurosport_unverified")
                 continue
 
             sig = _history_sig(s.sport, matched_slot.title or s.title, s.pair, matched_slot.session_tag or s.session_tag)
@@ -478,9 +601,11 @@ def match_and_validate(
         has_trusted = any(x.source_kind in ("editorial", "api_trusted") for x in group)
         rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
 
+        # Solo un vero match (con 2 squadre/avversari: rep.pair is not None) può saltare il quorum!
         known_domestic_live = (
             rep.has_live_flag
             and rep.sport_only
+            and rep.pair is not None
             and sp in ("Basket", "Pallavolo", "Hockey su ghiaccio", "Pallamano", "Pallanuoto", "Cricket")
         )
         if not has_trusted and not known_domestic_live and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
@@ -557,10 +682,11 @@ def match_and_validate(
         if k in health.sources:
             health.sources[k].matched_items = cnt
 
-    final_events = sorted(
-        (ev for ev in events_map.values() if ev.broadcasts),
-        key=lambda e: (e.start_utc, e.sport, e.title),
-    )
+    deduped = _deduplicate_events([ev for ev in events_map.values() if ev.broadcasts])
+    for ev in deduped:
+        _enrich_missing_note(ev)
+
+    final_events = sorted(deduped, key=lambda e: (e.start_utc, e.sport, e.title))
     for ev in final_events:
         health.events_by_sport[ev.sport] += 1
     health.events_count = len(final_events)
