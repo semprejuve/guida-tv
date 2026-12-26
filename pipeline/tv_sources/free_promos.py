@@ -77,16 +77,17 @@ DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
 }
 
 _FREE_RSS_SOURCES: list[tuple[str, str]] = [
-    ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR freemium) when:5d') + "&hl=it&gl=IT&ceid=IT:it"),
+    ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR "modalità gratuita" OR freemium) when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
+    ("IT", "https://news.google.com/rss/search?q=" + quote_plus('site:digital-news.it DAZN ("modalità gratuita" OR gratis OR "in chiaro") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://www.digital-news.it/rss/"),
     ("IT", "https://www.sportintv.eu/feed/"),
-    ("ES", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "en abierto" OR "App Gratis") (NBA OR "Premier League" OR "Liga Endesa" OR LaLiga OR NFL) when:5d') + "&hl=es&gl=ES&ceid=ES:es"),
+    ("ES", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "en abierto" OR "App Gratis") (NBA OR "Premier League" OR "Liga Endesa" OR LaLiga OR NFL) when:7d') + "&hl=es&gl=ES&ceid=ES:es"),
     ("BE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR gratis OR free) ("FA Cup" OR "Coppa Italia" OR "DFB-Pokal" OR "Pro League") when:7d') + "&hl=fr&gl=BE&ceid=BE:fr"),
-    ("DE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR kostenlos OR "free-to-air") (Bundesliga OR NBA OR NFL OR "Champions League") when:5d') + "&hl=de&gl=DE&ceid=DE:de"),
-    ("PT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR grátis OR aberto) ("Premier League" OR LaLiga OR NBA OR NFL) when:5d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150"),
+    ("DE", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR kostenlos OR "free-to-air") (Bundesliga OR NBA OR NFL OR "Champions League") when:7d') + "&hl=de&gl=DE&ceid=DE:de"),
+    ("PT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR grátis OR aberto) ("Premier League" OR LaLiga OR NBA OR NFL) when:7d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150"),
     ("CA", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR gratis) (NCAA OR "college football" OR bowl OR NFL) when:7d') + "&hl=en-CA&gl=CA&ceid=CA:en"),
-    ("FR", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR "en clair" OR free) (Ligue OR NFL OR NBA OR Serie) when:5d') + "&hl=fr&gl=FR&ceid=FR:fr"),
-    ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:5d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+    ("FR", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR "en clair" OR free) (Ligue OR NFL OR NBA OR Serie) when:7d') + "&hl=fr&gl=FR&ceid=FR:fr"),
+    ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
 ]
 
 # RSS aggiuntivi per canali gratuiti non-DAZN (YouTube / OTT pubblici)
@@ -97,6 +98,7 @@ _SPECIAL_FREE_CHANNELS_RSS: list[tuple[str, str, str, str]] = [
     ("Spagna", "Cuatro", "https://news.google.com/rss/search?q=" + quote_plus('(Cuatro OR "Be Mad" OR Mediaset) NFL "en abierto" when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cuatro|be\s*mad|nfl"),
     ("Spagna", "Be Mad", "https://news.google.com/rss/search?q=" + quote_plus('"Be Mad" NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"be\s*mad|nfl"),
     ("Brasile", "GE TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GE TV" OR CazéTV OR CazeTV) NFL when:7d') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419", r"ge\s*tv|nfl"),
+    ("Giappone", "ABEMA", "https://news.google.com/rss/search?q=" + quote_plus('ABEMA (NFL OR "Sunday Night Football" OR "Serie A" OR "Jupiler" OR "Liga Portugal") when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"abema|nfl|serie\s*a|jupiler|portugal"),
     ("Nuova Zelanda", "TVNZ+", "https://news.google.com/rss/search?q=" + quote_plus('("TVNZ+" OR TVNZ) NFL free when:10d') + "&hl=en-NZ&gl=NZ&ceid=NZ:en", r"tvnz|nfl"),
     ("Inghilterra", "BBC iPlayer", "https://news.google.com/rss/search?q=" + quote_plus('"BBC iPlayer" URC rugby when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"iplayer|urc|rugby"),
     ("Inghilterra", "S4C", "https://news.google.com/rss/search?q=" + quote_plus('S4C URC rugby live when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"s4c|urc|rugby"),
@@ -106,8 +108,9 @@ _SPECIAL_FREE_CHANNELS_RSS: list[tuple[str, str, str, str]] = [
 ]
 
 _FREE_KW_RE = re.compile(
-    r"\b(?:gratis|gr[áa]tis|gratuit\w*|in\s+chiaro|en\s+abierto|aberto|app\s+gratis|free\s+on\s+dazn|"
-    r"free-to-air|freemium|kostenlos|sin\s+coste|senza\s+abbonamento|solo\s+registr\w*|\bfree\b)\b",
+    r"\b(?:gratis|gr[áa]tis|gratuit\w*|modalit[àa]\s+gratuit\w*|a\s+titolo\s+gratuito|in\s+chiaro|en\s+abierto|"
+    r"aberto|app\s+gratis|free\s+on\s+dazn|free-to-air|freemium|kostenlos|sin\s+coste|"
+    r"senza\s+abbonamento|solo\s+registr\w*|\bfree\b)\b",
     re.I,
 )
 _WHOLE_SLATE_RE = re.compile(
@@ -127,7 +130,6 @@ _COMP_KEYWORDS_FOR_SLATE: list[tuple[str, str, str]] = [
     ("Basket", "Liga Endesa", r"\bliga\s+endesa\b|\bacb\b"),
 ]
 
-# Regole strutturali DAZN Freemium verificate (es. Belgio: tutte le coppe nazionali gratis su DAZN)
 _STRUCTURAL_FREEMIUM: list[tuple[str, str, set[str]]] = [
     ("BE", "Calcio", {"FA Cup", "Coppa Italia", "Coppa di Germania"}),
 ]
@@ -205,18 +207,15 @@ async def fetch_free_promos(
     def _emit(region_code: str, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
         _emit_ch(_ensure_free_channel(cfg, region_code), dt_utc, sport, comp, title, raw, kind)
 
-    # 1) Regole strutturali verificate
     for fx in active_fx:
         for reg_code, sp_req, comps_req in _STRUCTURAL_FREEMIUM:
             if fx.sport == sp_req and fx.competition in comps_req:
                 _emit(reg_code, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", "DAZN Freemium Cup")
-        # Serie A1 Femminile Volley: TUTTE le gare gratis su YouTube Lega Volley nel mondo
         if fx.sport == "Pallavolo" and fx.competition == "Serie A1 Femminile":
             ch_mondo = cfg.resolve_channel("Lega Volley Femminile (YouTube Mondo)", country="Italia")
             if ch_mondo:
                 _emit_ch(ch_mondo, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", "LVF YouTube Mondo (free)")
 
-    # 2) Scan parallelo RSS DAZN Free + canali gratuiti speciali + home DAZN
     async def _fetch_rss(region: str, url: str, require_dazn: bool = True, kw_re: re.Pattern[str] = _FREE_KW_RE) -> tuple[str, list[str]]:
         xml_txt = await client.get_text(url, timeout=8.0)
         texts: list[str] = []
@@ -263,16 +262,13 @@ async def fetch_free_promos(
             reg, txts = res
             by_region_texts.setdefault(reg, []).extend(txts)
 
-    # 3) Matching DAZN Free per regione contro le fixture reali
     for reg, texts in by_region_texts.items():
         for txt in texts:
             txt_fold = norm_team(txt)
-            # Match puntuale squadra A + squadra B
             for fx in active_fx:
                 if any(len(k1) >= 4 and len(k2) >= 4 and k1 in txt_fold and k2 in txt_fold for k1, k2 in fx.pair_keys):
                     _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
 
-            # Match su intera giornata / promo Christmas Day / Boxing Day (controllato per singola frase!)
             for sent in re.split(r"[.!?\n]+", txt):
                 sent_low = sent.lower()
                 if not (_FREE_KW_RE.search(sent_low) or "dazn" in sent_low):
@@ -285,7 +281,6 @@ async def fetch_free_promos(
                             if fx.sport == sp_name and fx.competition == comp_name:
                                 _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", sent)
 
-    # 4) Matching news canali gratuiti speciali (LVF YT IT, CdS YT, CayoTV, Cuatro, Be Mad, GE TV, TVNZ+, BBC iPlayer, S4C, ERT2, L'Équipe, ČT sport Plus)
     for res in spec_res:
         if not isinstance(res, tuple):
             continue
