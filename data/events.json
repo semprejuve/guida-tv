@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T19:01:11.099678Z",
+  "generated_at_utc": "2026-12-26T19:03:54.869162Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 144,
+  "count": 143,
   "events": [
     {
       "id": "cricket:2026-12-26:australia-nuovazelanda",
@@ -1085,20 +1085,20 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -1180,8 +1180,8 @@
         {
           "channel_id": "inghilterra_s4c",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1262,8 +1262,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -1327,6 +1327,12 @@
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -1548,20 +1554,20 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -1678,6 +1684,12 @@
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -1847,6 +1859,12 @@
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -2278,6 +2296,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -2600,20 +2624,14 @@
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -2630,8 +2648,8 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -2842,29 +2860,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:benettontreviso-zebre",
-      "start_utc": "2026-12-27T13:30:00Z",
-      "end_utc_est": "2026-12-27T15:25:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "14:30",
-      "sport": "Rugby",
-      "competition": "United Rugby Championship",
-      "title": "Benetton Treviso - Zebre",
-      "home": "Benetton Treviso",
-      "away": "Zebre",
-      "venue": "Stadio Comunale di Monigo",
-      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Benetton Treviso (WWTWL) vs Zebre (LLLLL) • Impianto: Stadio Comunale di Monigo (Treviso)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_arena",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-27:albaberlin-veoliatowershamburg",
       "start_utc": "2026-12-27T14:00:00Z",
       "end_utc_est": "2026-12-27T16:05:00Z",
@@ -2945,16 +2940,10 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "inghilterra_sky_sports_premier_league",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -3300,12 +3289,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_canal_11",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3398,8 +3381,8 @@
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -3796,6 +3779,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -3917,26 +3906,26 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -4041,12 +4030,6 @@
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4230,6 +4213,12 @@
           "tier": "free",
           "pre_game_min": 30,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -4444,6 +4433,12 @@
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -4916,6 +4911,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -5315,12 +5316,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5360,6 +5355,12 @@
           "tier": "free",
           "pre_game_min": 30,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },

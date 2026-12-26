@@ -1,7 +1,67 @@
 {
-  "generated_at_utc": "2026-12-26T19:01:11.099678Z",
+  "generated_at_utc": "2026-12-26T19:03:54.869162Z",
   "sample_count": 600,
   "rejected": [
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Hull City - Liverpool",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Newcastle - Manchester City",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Manchester Utd - Nottingham Forest",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
     {
       "date": "2026-12-26",
       "time": "18:30",
@@ -54,13 +114,143 @@
     },
     {
       "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Hull City - Liverpool",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Hull City - Liverpool",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Newcastle - Manchester City",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Newcastle - Manchester City",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:45",
+      "sport": "Calcio",
+      "title": "Kilmarnock - Rangers",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
       "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Al Nassr FC - Al-Wasl",
+      "channel": "Canal 11",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Sport TV 3",
+      "country": "Portogallo",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -70,7 +260,7 @@
       "channel": "Sport TV 2",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -80,7 +270,7 @@
       "channel": "Sport TV 3",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -1770,7 +1960,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -1800,7 +1990,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -1850,7 +2040,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -1900,7 +2090,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -2010,7 +2200,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -2110,7 +2300,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -2180,7 +2370,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -2300,7 +2490,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -2430,7 +2620,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-26",
@@ -3150,7 +3340,7 @@
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -3180,7 +3370,7 @@
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -3910,7 +4100,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-26",
@@ -3940,7 +4130,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-26",
@@ -3950,7 +4140,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-26",
@@ -3970,7 +4160,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -4040,7 +4230,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -4064,13 +4254,23 @@
     },
     {
       "date": "2026-12-27",
+      "time": "18:15",
+      "sport": "Basket",
+      "title": "Generazione Olimpia - Un Settore",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
       "time": "18:35",
       "sport": "NBA",
       "title": "Boston Celtics - Miami Heat",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -4080,7 +4280,27 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:15",
+      "sport": "Basket",
+      "title": "Generazione Olimpia - Un Settore",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:35",
+      "sport": "Basket",
+      "title": "Olimpia Milano - Maxima Roma",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -4101,6 +4321,16 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:00",
+      "sport": "Basket",
+      "title": "Generazione Olimpia - Un Settore",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4130,7 +4360,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4141,6 +4371,26 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:10",
+      "sport": "Basket",
+      "title": "Olimpia Milano - Maxima Roma",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:10",
+      "sport": "Basket",
+      "title": "Generazione Olimpia - Un Settore",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4160,7 +4410,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4181,6 +4431,26 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:10",
+      "sport": "Basket",
+      "title": "Olimpia Milano - Maxima Roma",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:10",
+      "sport": "Basket",
+      "title": "Generazione Olimpia - Un Settore",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4610,7 +4880,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -4800,7 +5070,7 @@
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-26",
@@ -4831,6 +5101,16 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:25",
+      "sport": "Rugby",
+      "title": "Benetton Rugby - Zebre",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -4880,7 +5160,7 @@
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-28",
@@ -5343,6 +5623,16 @@
       "reason": "no_calendar_slot_today"
     },
     {
+      "date": "2026-12-28",
+      "time": "21:35",
+      "sport": "Pallavolo",
+      "title": "Conegliano - Novara",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2026-12-26",
       "time": "01:37",
       "sport": "Motorsport",
@@ -5711,296 +6001,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "08:35",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "09:50",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:10",
-      "sport": "Pattinaggio",
-      "title": "Pattinaggio di Figura",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "12:55",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "14:10",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "15:55",
-      "sport": "Bob & Skeleton",
-      "title": "Bob",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "16:25",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "20:30",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:55",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "22:55",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "23:30",
-      "sport": "Calcio",
-      "title": "Femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "06:10",
-      "sport": "Sci Alpino",
-      "title": "La Grande Vallata: L'ombra di un gigante",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile: Bormio (ITA): Discesa maschile",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:40",
-      "sport": "Snowboard",
-      "title": "Snowboard: Copper Mountain: Half Pipe",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 1",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:30",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 2",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross: Antwerp: Elite Donne",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:15",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 1",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:50",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 2",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:20",
-      "sport": "Snowboard",
-      "title": "Snowboard: Copper Mountain: Half Pipe",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Bob & Skeleton",
-      "title": "Skeleton: Cortina: Mixed Team",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:50",
-      "sport": "Pattinaggio",
-      "title": "Pattinaggio di Figura: 3a giornata: Programma libero uomini",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:50",
-      "sport": "Calcio",
-      "title": "Femminile: 16a giornata: Macerata - Consolini",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Maschile: 2a giornata: Civitanova - Verona",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross: Gavere: Elite Uomini",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Nuoto",
-      "title": "Nuoto: ISL All-Star Match",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:00",
-      "sport": "Calcio",
-      "title": "Maschile: 2a giornata: Civitanova - Verona",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "07:20",
-      "sport": "Snowboard",
-      "title": "Snowboard: Copper Mountain: Half Pipe",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
     }
   ]
 }
