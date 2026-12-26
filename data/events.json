@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T16:12:58.335222Z",
+  "generated_at_utc": "2026-12-26T16:17:55.845253Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 152,
@@ -874,12 +874,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_4_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -993,12 +987,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1101,12 +1089,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1243,12 +1225,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1564,12 +1540,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2190,12 +2160,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3608,12 +3572,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4044,12 +4002,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4668,12 +4620,6 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

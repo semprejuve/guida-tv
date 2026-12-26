@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T16:12:58.335222+00:00",
+  "generated_at_utc": "2026-12-26T16:17:55.845253+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -4766,16 +4766,6 @@
       "name": "Setanta Sports 2 Eurasia",
       "country": "Setanta Eurasia",
       "tz": "Asia/Tbilisi",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://app.setantasports.com/"
-    },
-    {
-      "id": "setanta_eurasia_setanta_sports_kz",
-      "name": "Setanta Sports KZ",
-      "country": "Setanta Eurasia",
-      "tz": "Asia/Almaty",
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
