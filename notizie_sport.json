@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 18:34",
+  "aggiornato": "26/12/2026 18:41",
   "totale": 90,
   "notizie": [
     {
@@ -438,7 +438,7 @@
       "titolo": "Oscar 2026, il flop dell’anno è l’Italia del calcio. Ma gli azzurri del volley…",
       "riassunto": "L’Italia archivia un 2026 caratterizzato da risultati brillanti dal punto di vista sportivo, come testimoniano le eccellenti Olimpiadi Invernali, l’apoteosi di Kimi Antonelli nel Mondiale F1, le tante medaglie conquistate nelle varie rassegne iridate, i trionfi in Coppa Davis e di Jannik Sinner a Wimbledon, i vari successi in Coppa...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-il-flop-dellanno-e-litalia-del-calcio-ma-gli-azzurri-del-volley/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -735,54 +735,6 @@
       "ts": 1798228396
     },
     {
-      "titolo": "LBA 2026-27, 13ª giornata: analisi e precedenti di Virtus Bologna-Tortona",
-      "riassunto": "Lottomatica.Sport",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEl6enliNzJiR1BkVDhYaG9uMDAwNHJFWXVZd2lXbUVScmpHZEsxSlZPNUxta202bVBUV0hvVGlmZG03ekJtOENZNGhOTUVTMm9TQlFrcno5anlTdmxBcXM2MWFNdnNVSHZ1SXR0djNTQ1ZEYVVNRXR3bmV0Wlppc3JaUEJ4cVVuMENZX0hqTHU1ZTNCSFlNbEdoc2VQTW1DZmhUQXNXdkJrdngzU2lKaENoem4?oc=5",
-      "fonte": "Lottomatica.Sport",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "20:27",
-      "ts": 1798226820
-    },
-    {
-      "titolo": "Equitazione, il 2026 l’anno della riscossa per l’Italia. Ora un biennio per elevare le ambizioni verso le Olimpiadi",
-      "riassunto": "OA Sport",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUVZZb0ZmdTVHU0lMVU5aaHYxTGR3NmZXdnVRV21LdV83QmwzZ0JlQ3EtXzk3dldqY08yQU5lZzhLQjVjOHZ5a2UwUER3S1JDNWxFd1p2alNycVRpU2FSX3VUQVN5Z1VtM1ppMXprN1pQVkIzS3E3azlnUUtpNlBJV3JsZDlhRXVMWmxxT1RrX2liSFF3anNtd293QzVvb0VFSjBRVmtfRDV4emRjdml1MC1KcjlxQ3RsNmtrdEFObWJBaG93ZFMtYnpjUWltSWpfVDg1LVR1Mm5LNTTSAeABQVVfeXFMUGR5NXR6dEVxRmdOUElZeWtpWk1WdTloMXFQV01IZWpWcGNEOE5WZW1OMUhEWkZhb2xVMV9FbXBhTVRfdVphbG82dFNhNGNwbGhTRTJyMlNnbW9oaG10SEhWZlVUbDBCNmQ1dGdiNGI5TWs0YWlGVWsyUFZ5U1JjOUhlamFkc0RFaVlzRlhqcnE4dVZLOUFZazA1WnpDRFNzUDMzekpNaml2cHN0eWI5Z05qaG90UVJrRXlBeHpkazVpdlNmckxodk1hejkzWHRHUFA1bkk1Q0tjQUpTOVVsNmE?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Equitazione",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "20:05",
-      "ts": 1798225505
-    },
-    {
-      "titolo": "Giovanni Ficarra: “L’Italia non è da meno alle nazioni di riferimento nel beach rowing”",
-      "riassunto": "OA Sport",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzZUSEFtbDJJTjl2cFJCSkFwUXJFX0Jacm93cERXWUxwY2daSlBuWlhKdTJXV2dJLWVUcVVYeTZXVHN3VDQ3dTk4YVhDcGZWejh0aGRIdUVyaFhQNkNQUWJTNzNzbUFVYWRQdEhMQ1o5YXhuQURKR01uSWtVeEkxUGdPNkRJSTNtRjc2VTBReTMtMjVxamtPOVJaaW5wZXNwNlNxeGNqdDBVVkUzRjFiMzVkbm03UdIBuwFBVV95cUxOTktJWTlpaUctSlFZNjFVc3k4RTJLSGcwM1JGVjl3S0JuVHNfZkljZmQ5TGxhZUFrNVkxSnJCS3lDN3UyUks2QTgzQTRtUHR3X0JBczNUbmhBdl9XZlNMaDczSGxsWXM0MXZneFNmSDVPbVI1cjBEZ1N0WXBYQmJqRXB4d0pseGpOd1VjUmxOSEl3UlJ6aGwtNGkxNS1odGttU1B2RldEYk5Vck5nZU9tbnRTanEycXlLSHQ4?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Canottaggio",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "19:58",
-      "ts": 1798225120
-    },
-    {
-      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
-      "riassunto": "OA Sport",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTIzNVZfcV9TMlpId2tpV3lYU2VBNkRhazVZYUx4VnRJWW1qVXE1RkNRbW9sRTYtR3hkOW1QZnMxWnlVVEo4Ml90MzJCNkh5bGwtUnRyWW1UelByQnZYaUdYNDhpNmNlVDVuNmM0SVFIV3VFVU9pY0lOdkR5bF9FZWNOSDQ0TzZscWJhTHJWT21BVTlmZkxzdm5vT1NPNF8zUGlfSmJnMWp6M1NWU3VQMEE2QVNESUZjU21CZXdiVG51cHZkdmZLaEJvZ1VvUXJEQjNaOUx6U0tQRTlaZC1n0gHkAUFVX3lxTE1kcHRZYURGejZJdHFzVmVCOHhJVGNrWUkyeE9WclAxOUNpeVhQel94akwxVF83MDlIaWxGMEtkTzF1VVRYUVRqLXFrTFdqcVc4NUhLSlRRTEdha3YxdnFvWDlVTWhteWptaFltMlh4OTRkWEhjY3h6cUc0YWpQcWVMc2w1Q29jc3pxd2RPSHJ2UnAyd2Z3QWtwMGUyN0VmVEExY0JPUjVXX05PVmRTS2Q4Umk1ZHc4bDdMekhyQVF1YkxSczVKMlRYclI5RGEtRXRYdkdGZklLM2lSQmhmdzYtNXRtUA?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sollevamento Pesi",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "19:00",
-      "ts": 1798221633
-    },
-    {
       "titolo": "Come la F1 ha influenzato la nuova serie di Harry Potter",
       "riassunto": "Il giorno di Natale è sempre una giornata speciale in tutto il mondo: dopo la Vigilia, arriva il momento di ricevere i primi regali di un periodo da trascorrere con la famiglia e con le persone più care. Ma il 25 dicembre di questo 2026 ha un significato ancora più marcato per i fan di \"Harry Potter\". La mitica franchise di libri di...",
       "url": "https://it.motorsport.com/f1/news/come-la-f1-ha-influenzato-la-nuova-serie-di-harry-potter-/10884943/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
@@ -870,7 +822,7 @@
       "titolo": "Agostini cambia approccio: “Rossi e Marquez si arrangino…”. E risponde con signorilità a Cassano",
       "riassunto": "Continua a tenere banco a distanza di undici anni dai fatti del 2015 la diatriba tra Valentino Rossi e Marc Marquez, con Giacomo Agostini che è finito nell’occhio del ciclone proprio in queste ultime settimane dopo essersi proposto nel ruolo di paciere tra i due storici rivali. L’approccio del quindici volte campione mondiale non è...",
       "url": "https://www.oasport.it/2026/12/agostini-cambia-approccio-rossi-e-marquez-si-arrangino-e-risponde-con-signorilita-a-cassano/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • MotoGP",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": false,
@@ -894,7 +846,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e gesta memorabili, capaci di scaldare il cuore di tutti gli appassionati. La redazione di OA Sport conferisce i premi e gli...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Scherma",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -906,7 +858,7 @@
       "titolo": "Biagio Maglienti: “Un colosso cinese potrebbe entrare in F1. Antonelli ha avvicinato i ragazzini”",
       "riassunto": "Il Mondiale di F1 2026 è ormai alle spalle. Una stagione che ha rivoluzionato il concetto stesso di prestazione, visto il complicato connubio tra motore endotermico ed elettrico. L’ultima puntata di Motor News, approfondimento di Motorsport sul canale Youtube di OA Sport, è stata l’occasione per tracciare un bilancio e nello stesso...",
       "url": "https://www.oasport.it/2026/12/biagio-maglienti-un-colosso-cinese-potrebbe-entrare-in-f1-antonelli-ha-avvicinato-i-ragazzini/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -918,7 +870,7 @@
       "titolo": "Giorgio Piola: “Nel 2027 vedo Red Bull e Mercedes davanti, Ferrari dietro la McLaren”",
       "riassunto": "Un campionato di F1 che ha rivoluzionato le gare, modificato gli equilibri e messo alla prova le aspettative della vigilia. Ma quanto di quello che immaginavamo all’inizio della stagione si è realmente verificato? E quali sono state le sorprese più significative? A tracciare un bilancio lucido e approfondito della stagione appena...",
       "url": "https://www.oasport.it/2026/12/giorgio-piola-nel-2027-vedo-red-bull-e-mercedes-davanti-ferrari-dietro-la-mclaren/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -937,30 +889,6 @@
       "data_str": "25/12/2026",
       "ora_str": "15:34",
       "ts": 1798209293
-    },
-    {
-      "titolo": "Taekwondo, Marco Reale è campione d'Italia: oro alla Olympic Dream Cup nei -58 kg",
-      "riassunto": "Tutto Sport Taranto",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1B1T0JFYnhpVlBvZlh2S0JuLXlaM1VQNnZ4YmtKYUZROWU1VE5ZRWwyQXhkTHVwamJlTFFROXgwVURJbkpEWU1OSUo3ZUw5dlluQnlzOEYtSlNzOWRWbjNjeU9yZW5ITW5ic21KUFl2dzdBVlI4YXRTUHRMc2VGYmx6RVVWUzg4c1o3RUtZbHhTSENId3hwLUFSVjB2cnNPaEhDd1VORHE5LU9xbnZsRmQ2WEN1YUdJRU9hY2IwWmljNTQxa0gwNkdn?oc=5",
-      "fonte": "Tutto Sport Taranto",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Combattimento Olimpico",
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "14:34",
-      "ts": 1798205681
-    },
-    {
-      "titolo": "Anis Lounifi morto a 48 anni: fu l'unico africano campione del mondo di judo",
-      "riassunto": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajE2TVBiSHU4NHNIbF95T0J2Y2FzWUZHNXNIXzdZVjBOUjdsN1hwX0kyRlRGSWFMZl8yekxPV0t5Qld4YmFLY0h2aGltYzVaRVd3NjRjT1ByZU1WdDFOSE1iSG56SUlvMjl6ejFkTFRMSkpqQzl0TDRJNTQtbll1Mmotb3JxMkRyUlEyZ2hkQmpCQkY2cDNmM2NkUGRKcGNVTzZMTjFIeENxOHpKQXo2cNIBtgFBVV95cUxNQzlGUGtXRldiZmpXMDVtcE9PQU12WkJKZWh6NWtpc1F4VWdtYTBPRnBDUzJwMFoxY1QyU2ZXcmdlYnUxQ21oXzhQekhBamVfWFF4Q2hmUFJ6OWhBUHN1Zk12VGlEaVdzZElGeGFSaDJKZzhGVWp1b0pIaWkzVV9ja25Ea3UxdlpwMEM2aThnMGJ6bVh5bGdYbTZjZ1ZMVHlyejlXT2J1MzExUlV4X3VKY1hDYTFQdw?oc=5",
-      "fonte": "Corriere della Sera",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Combattimento Olimpico",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "13:59",
-      "ts": 1798203540
     },
     {
       "titolo": "Jasmine Paolini si arrende a Iga Swiatek nel Six Queens Slam 2026: poco concreta l’azzurra, polacca in semifinale",
@@ -985,18 +913,6 @@
       "data_str": "25/12/2026",
       "ora_str": "12:35",
       "ts": 1798198533
-    },
-    {
-      "titolo": "Addio ad Anis Lounifi, il primo campione del mondo africano di judo",
-      "riassunto": "RaiNews",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcUJ2Q0Vvb3dzSW5NS2JPbkpmeERfZ01OOVBmY2Z3dWVDUWJIeGVyOGdDMU9QV3RQcl9leVNvdDNkQ1Y4VklvSURxR3Y4cHk5dHJHTFJpcE5wa1NHWU40Z216MzFUemF0NDhJaFB4d1ZRemF3akZ4S3ZfR1dPSGswWWcyaHlRUmg2QnJpd1NzSktuR0U2VzVqeHVpS3dnZTQ4UG1taTZkb0FRSWQyb2NZSXFfTkIyNEtZbjYwUWgzZ2V2YWdFSmV6b25tZWM1Rk01MUhZU0tBVjlBRGVmQ1oyVE130gHnAUFVX3lxTE9rdTJoTmZyRDBLWVpTa1h4UG1Zektybm9INjExREx3VGxZcUM5RXgtTExwSk1pRFg4SHV1bUNrSWhWZXRVaUs3NkRkYVJDUHdocWJuamdDemM4SU8wTVdpY25nbkN3OXR3M3dNdHF5d2xGaTZTd0luSmhVbmMwaXdTbGE4cDh4QUVGN0NXVU1iSU84SllrNGE2dTdreWI1dnBiT2NKbW50OFhZNmNnb0h3b3BoTDlySXdPb3ZxMlA3TUdvdGdJOFBXbHF1SXR0OWs1NTJ4UmVISUh2TEhzR3l3RHV2WmJ6dw?oc=5",
-      "fonte": "RaiNews",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Combattimento Olimpico",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "12:05",
-      "ts": 1798196700
     },
     {
       "titolo": "Quando gioca Matteo Berrettini i primi tornei del 2027? L’azzurro salta il primo Slam stagionale",
@@ -1081,6 +997,90 @@
       "data_str": "25/12/2026",
       "ora_str": "11:00",
       "ts": 1798192840
+    },
+    {
+      "titolo": "World Team Challenge biathlon 2026: chi parteciperà? Le coppie confermate per Gelsenkirchen",
+      "riassunto": "C’è un appuntamento che, per collocazione temporale e impatto mediatico, rappresenta da quasi un quarto di secolo uno spartiacque imprescindibile nel calendario degli sport invernali: la World Team Challenge alla Veltins-Arena di Gelsenkirchen. Giunta alla sua ventiquattresima edizione, la kermesse della Ruhr – in programma mercoledì...",
+      "url": "https://www.oasport.it/2026/12/world-team-challenge-biathlon-2026-chi-partecipera-le-coppie-confermate-per-gelsenkirchen/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "11:00",
+      "ts": 1798192809
+    },
+    {
+      "titolo": "Jannik Sinner e la svolta social: cosa c’è dietro l’improvvisa raffica di post sull’infortunio",
+      "riassunto": "Se c’è una cosa che abbiamo imparato in questi anni, è che Jannik Sinner non fa mai nulla per caso. Nemmeno quando preme il tasto “pubblica” sul telefono. Per lungo tempo i suoi canali ufficiali sono stati una bacheca istituzionale, quasi riluttante: una foto dopo una vittoria, un ringraziamento di rito, qualche scatto concordato a...",
+      "url": "https://www.oasport.it/2026/12/jannik-sinner-e-la-svolta-social-cosa-ce-dietro-limprovvisa-raffica-di-post-sullinfortunio/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "25/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798192064
+    },
+    {
+      "titolo": "MotoGP | 13 Campioni e 24 titoli Mondiali: ecco tutti gli iridati della griglia definitiva per il 2027",
+      "riassunto": "Confermato l’ingaggio di Manu González da parte del Trackhouse Racing, sono 22 i piloti che comporranno la griglia di partenza della stagione 2027 di MotoGP, totalizzando ad oggi 24 titoli mondiali, dei quali solo 5 però della Classe Regina. Nel 2026, il totale era di 32 Mondiali (12 di MotoGP) tra i 22 piloti titolari. Siamo così...",
+      "url": "https://it.motorsport.com/motogp/news/motogp-13-campioni-e-24-titoli-mondiali-ecco-tutti-gli-iridati-della-griglia-definitiva-per-il-2027/10884876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
+      "fonte": "Motorsport IT",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "MotoGP",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "10:30",
+      "ts": 1798191003
+    },
+    {
+      "titolo": "Allarme per João Fonseca: salta Brisbane, dubbi sugli Australian Open 2027",
+      "riassunto": "Nuovo stop per João Fonseca, costretto a rinunciare all’ATP 250 di Brisbane (4-10 gennaio 2027) a causa di un problema al ginocchio sinistro. Una decisione prudenziale che getta inevitabili ombre sulla presenza del ventenne carioca agli Australian Open, al via il prossimo 17 gennaio a Melbourne. “ Il mio ginocchio non è ancora al 100%...",
+      "url": "https://www.oasport.it/2026/12/allarme-per-joao-fonseca-salta-brisbane-dubbi-sugli-australian-open-2027/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "10:18",
+      "ts": 1798190338
+    },
+    {
+      "titolo": "Jack Draper dà forfait agli Australian Open 2027: l’annuncio sui social e quando rientra",
+      "riassunto": "C’è un momento, nella carriera di un tennista martoriato dagli infortuni, in cui l’ambizione deve lasciare il passo al buon senso. E Jack Draper, che pure di fame ne ha da vendere, non si arriva per caso al numero 4 del mondo a ventitré anni, ha dimostrato di aver imparato la lezione a sue spese. Niente trasferta oceanica, niente...",
+      "url": "https://www.oasport.it/2026/12/jack-draper-da-forfait-agli-australian-open-2027-lannuncio-sui-social-e-quando-rientra/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:55",
+      "ts": 1798188917
+    },
+    {
+      "titolo": "Su che canale vedere in tv Sara Casasola a Gavere: orario, programma 26 dicembre, streaming",
+      "riassunto": "Sabato 26 dicembre andrà in scena il sesto appuntamento della Coppa del Mondo di ciclocross. Il massimo circuito internazionale fa tappa sullo storico e selettivo tracciato belga di Gavere. Riflettori puntati su Sara Casasola, assoluta dominatrice di questa prima metà d’inverno sui prati fangosi e sulle dune sabbiose d’Europa. La...",
+      "url": "https://www.oasport.it/2026/12/su-che-canale-vedere-in-tv-sara-casasola-a-gavere-orario-programma-26-dicembre-streaming/",
+      "fonte": "OA Sport • Ciclismo",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Ciclismo",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "08:55",
+      "ts": 1798185311
+    },
+    {
+      "titolo": "MotoGP, i piloti che cambiano team e moto nel 2027",
+      "riassunto": "Sky Sport",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFA4N19ZZnZCWnE3VHUwWllCMHl6Z0J5YjJKUkk4TXRRTkFJV19ycktaVUE4MlNIdC1RemU1UXRuSlFJSmZiR0QxSHptelg4NUpzdFBlbHhGYXluN05IRTFaMzdFdW43QXdpeTY0YklHWXJZa3p5RjZkbmI0emZCYlo1aDNFVWozeWQyeQ?oc=5",
+      "fonte": "Sky Sport",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "MotoGP",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "08:00",
+      "ts": 1798182047
     }
   ]
 }
