@@ -42,7 +42,6 @@ SPONSOR_STRIP_RE = re.compile(
     re.I,
 )
 
-# Prefissi di competizione che alcuni EPG incollano davanti alla prima squadra
 _LEADING_COMP_PREFIX_RE = re.compile(
     r"^(?:[\(\[]?\s*(?:femminile\s+serie\s*a1|serie\s*a1(?:\s+femminile)?(?:\s+tigot[àa])?|"
     r"serie\s*a\s*(?:unipol|basket|volley)?|superlega(?:\s+credem\s+banca)?|"
@@ -73,6 +72,7 @@ _PROTECTED_COMPOUNDS: list[tuple[str, str]] = [
     (r"\bswansea\s+city\b", "swansea"),
     (r"\bleicester\s+city\b", "leicester"),
     (r"\bstoke\s+city\b", "stoke"),
+    (r"\bbolton\s+wanderers\b", "bolton"),
 ]
 
 _SQUADRE_RAW: dict[str, list[str]] = {
@@ -138,6 +138,8 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "USC": ["southern cal", "usc trojans", "southern california"],
     "Blackburn Rovers": ["blackburn"],
     "Birmingham City": ["birmingham"],
+    "Bolton Wanderers": ["bolton"],
+    "Burnley": ["burnley fc"],
     "Club Brugge": ["brugge", "club bruges"],
     "Charleroi": ["royal charleroi sc", "sporting charleroi"],
     "Sint-Truiden": ["saint-trond", "st. truiden", "st.truiden", "sint-truidense"],
@@ -198,7 +200,20 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Trento": ["itas trentino", "trentino", "trentino itas"],
     "Piacenza": ["gas sales bluenergy piacenza", "gas sales piacenza"],
     "Modena": ["valsa group modena"],
-    # NBA (incluse traslitterazioni greche REALI dopo translit_greek: γκ->g, ντ->d, μπ->b!)
+    "Verona": ["rana verona", "tezenis verona", "scaligera verona"],
+    "Derthona": ["bertram derthona", "derthona basket", "tortona"],
+    "Brescia": ["germani brescia", "pallacanestro brescia"],
+    "Sassari": ["banco di sardegna sassari", "dinamo sassari"],
+    "Varese": ["openjobmetis varese", "pallacanestro varese"],
+    "Trieste": ["pallacanestro trieste"],
+    "Treviso": ["nutribullet treviso", "treviso basket"],
+    "Reggio Emilia": ["unahotels reggio emilia", "pallacanestro reggiana"],
+    "Cremona": ["vanoli cremona", "vanoli basket"],
+    "Pistoia": ["estra pistoia", "pistoia basket"],
+    "Scafati": ["givova scafati", "scafati basket"],
+    "Trapani": ["trapani shark"],
+    "Cantu": ["acqua s.bernardo cantu", "pallacanestro cantu"],
+    # NBA traslitterazioni greche
     "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers", "los adzeles leikers"],
     "Los Angeles Clippers": ["la clippers", "clippers", "klipers", "los adzeles klipers"],
     "New York Knicks": ["ny knicks", "knicks", "niou giork niks", "niks"],
@@ -689,6 +704,9 @@ def classify_sport(
     t_all = f"{title} {full_text} {tl}".lower() if sport_only else f"{title} {tl}".lower()
     ch_low = (channel_name or "").lower()
 
+    # Rimuove immediatamente "boxing day" prima di qualsiasi classificazione
+    t_noboxingday = re.sub(r"\bboxing\s+day\b", " ", t_all)
+
     if "sky sports darts" in ch_low:
         return "Snooker & Darts"
     if "sky sports cricket" in ch_low:
@@ -696,7 +714,8 @@ def classify_sport(
     if "sky sports nfl" in ch_low:
         return "Football Americano"
 
-    if re.search(r"\b(?:ligue\s*1|caf\s+confederations|efl\s+cup|efl\s+championship|spfl|scottish\s+premiership)\b", t_all):
+    # Priorità assoluta al Calcio se sono presenti termini inequivocabili (evita Bolton Boxe!)
+    if re.search(r"\b(?:ligue\s*1|championship|premier\s+league|serie\s*[abc]|la\s*liga|bundesliga|fa\s+cup|scottish\s+premiership|football|soccer|calcio)\b", t_noboxingday):
         return "Calcio"
     if _BASKET_BBL_NBL_RE.search(t_all):
         return "Basket"
@@ -725,6 +744,11 @@ def classify_sport(
             continue
         for kw in cfg.get("epg_keywords") or []:
             kw_l = str(kw).lower().strip()
+            # Se la keyword è boxing, non deve MAI matchare boxing day!
+            if kw_l == "boxing":
+                if re.search(r"\bboxing(?!\s*day)\b", tl):
+                    return "Boxe"
+                continue
             if kw_l and re.search(rf"\b{re.escape(kw_l)}\b", tl):
                 return sp_name
     if sport_only:
@@ -734,6 +758,10 @@ def classify_sport(
                 continue
             for kw in cfg.get("epg_keywords") or []:
                 kw_l = str(kw).lower().strip()
-                if kw_l and re.search(rf"\b{re.escape(kw_l)}\b", t_all):
+                if kw_l == "boxing":
+                    if re.search(r"\bboxing(?!\s*day)\b", t_noboxingday):
+                        return "Boxe"
+                    continue
+                if kw_l and re.search(rf"\b{re.escape(kw_l)}\b", t_noboxingday):
                     return sp_name
     return None
