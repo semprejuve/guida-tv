@@ -1,12 +1,16 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
 =======
   "aggiornato": "26/12/2026 18:51",
 >>>>>>> Stashed changes
 =======
   "aggiornato": "26/12/2026 18:54",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "26/12/2026 18:59",
 >>>>>>> Stashed changes
   "totale": 90,
   "notizie": [
@@ -21,6 +25,18 @@
       "data_str": "26/12/2026",
       "ora_str": "18:39",
       "ts": 1798306783
+    },
+    {
+      "titolo": "Segui LIVE la 13ª giornata della LBA Serie A SisalClub 2026/27!",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGVndHdndyR0Z1ZUlGZWktcUFRR0syamM5akx6bDI2aHpWV0dwRzJ4ZGRFYzVyNXlvbVdaejQ0dlhvMlhWT0x2WmxLbUhUNjh5WXFrT3RTaTFSY1liMXl4bDcxWXU?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "18:30",
+      "ts": 1798306200
     },
     {
       "titolo": "Video | Come è nata la Ferrari 296 GT Modificata: ecco il dietro le quinte",
@@ -914,11 +930,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e gesta memorabili, capaci di scaldare il cuore di tutti gli appassionati. La redazione di OA Sport conferisce i premi e gli...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-<<<<<<< Updated upstream
       "fonte": "OA Sport • Motori",
-=======
-      "fonte": "OA Sport • Atletica",
->>>>>>> Stashed changes
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -1081,18 +1093,6 @@
       "data_str": "25/12/2026",
       "ora_str": "11:39",
       "ts": 1798195143
-    },
-    {
-      "titolo": "Jarrad Drizners arrestato ad Andorra: cosa è successo e le scuse del corridore della Red Bull-BORA-hansgrohe",
-      "riassunto": "Brutta pagina fuori dalle corse per il ciclismo internazionale durante le festività natalizie. L’australiano Jarrad Drizners, 27 anni, corridore della Red Bull-BORA-hansgrohe, è stato arrestato nella giornata di lunedì 21 dicembre ad Arinsa l, nel Principato di Andorra, per guida in stato di ebbrezza. L’atleta è stato successivamente...",
-      "url": "https://www.oasport.it/2026/12/jarrad-drizners-arrestato-ad-andorra-cosa-e-successo-e-le-scuse-del-corridore-della-red-bull-bora-hansgrohe/",
-      "fonte": "OA Sport • Ciclismo",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Ciclismo",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "11:14",
-      "ts": 1798193641
     }
   ]
 }

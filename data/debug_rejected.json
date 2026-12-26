@@ -1,12 +1,16 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.524635Z",
 =======
   "generated_at_utc": "2026-12-26T17:51:31.981512Z",
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-26T17:54:56.767441Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-26T17:58:58.747255Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -511,6 +515,59 @@
       "reason": "venue_or_session_mismatch"
     },
     {
+<<<<<<< Updated upstream
+=======
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Denver Broncos @ Las Vegas Raiders",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:01",
+      "sport": "Football Americano",
+      "title": "New England Patriots @ New York Jets",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Live & Upcoming Cricket",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Auckland Hearts v Northern Brave (W)",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+>>>>>>> Stashed changes
       "date": "2026-12-26",
       "time": "01:30",
       "sport": "NBA",

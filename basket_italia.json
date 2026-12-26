@@ -1,6 +1,7 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "26/12/2026 18:48",
 =======
   "aggiornato": "26/12/2026 18:51",
@@ -8,8 +9,23 @@
 =======
   "aggiornato": "26/12/2026 18:54",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "26/12/2026 18:59",
+>>>>>>> Stashed changes
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "Segui LIVE la 13ª giornata della LBA Serie A SisalClub 2026/27!",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGVndHdndyR0Z1ZUlGZWktcUFRR0syamM5akx6bDI2aHpWV0dwRzJ4ZGRFYzVyNXlvbVdaejQ0dlhvMlhWT0x2WmxLbUhUNjh5WXFrT3RTaTFSY1liMXl4bDcxWXU?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "18:30",
+      "ts": 1798306200
+    },
     {
       "titolo": "Tezenis Verona-Reyer Venezia | La diretta testuale",
       "riassunto": "La Tezenis Verona ospita la Reyer Venezia nel Round 13 di LBA. Palla a due alle 20.30: questa è la diretta testuale di Sportando. L'articolo Tezenis Verona-Reyer Venezia | La diretta testuale proviene da Sportando.",
@@ -417,18 +433,6 @@
       "data_str": "23/12/2026",
       "ora_str": "22:41",
       "ts": 1798062079
-    },
-    {
-      "titolo": "LIVE Olimpia Milano-Paris 103-94, Eurolega basket in DIRETTA: ottava vittoria consecutiva dei meneghini, Wright e Matthews decisivi",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 22:43 Termina qui la nostra diretta Live per questa sera. Grazie a tutti voi, amiche e amici di OA Sport, per averci seguito anche quest’oggi. Buon proseguimento di serata e un saluto sportivo! 22:40 Dopo un primo tempo equilibrato l’Armani ha aumentato i giri del proprio motore nella ripresa,...",
-      "url": "https://www.oasport.it/2026/12/live-olimpia-milano-paris-eurolega-basket-in-diretta-proseguire-la-striscia-per-credere-nella-post-season/",
-      "fonte": "OA Sport • Basket",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "22:40",
-      "ts": 1798062059
     }
   ]
 }

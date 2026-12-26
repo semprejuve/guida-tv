@@ -1,6 +1,7 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-26T17:47:58.524635Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
@@ -17,7 +18,36 @@
   "window_days": 3,
   "count": 140,
 >>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-26T17:58:58.747255Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 143,
+>>>>>>> Stashed changes
   "events": [
+    {
+      "id": "cricket:2026-12-26:australia-nuovazelanda",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "Australia",
+      "away": "Nuova Zelanda",
+      "venue": "Melbourne Cricket Ground",
+      "note": "Impianto: Melbourne Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
     {
       "id": "nba:2026-12-26:minnesotatimberwolves-oklahomathunder",
       "start_utc": "2026-12-26T01:00:00Z",
@@ -310,6 +340,7 @@
       "id": "cricket:2026-12-26:melbournestars-perthscorchers",
       "start_utc": "2026-12-26T10:15:00Z",
       "end_utc_est": "2026-12-26T15:15:00Z",
+<<<<<<< Updated upstream
       "date_rome": "2026-12-26",
       "time_rome": "11:15",
       "sport": "Cricket",
@@ -339,22 +370,30 @@
       "id": "boxe:2026-12-26:sat26thdecember2026championshipchampionshi",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T15:30:00Z",
+=======
+>>>>>>> Stashed changes
       "date_rome": "2026-12-26",
-      "time_rome": "13:30",
-      "sport": "Boxe",
-      "competition": "Boxe",
-      "title": "Sat 26th December 2026 Championship Championship Boxing Day Football Bolton Wanderers v Burnley Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Riunione di pugilato in diretta: match chiave per ranking e cinture internazionali.",
-      "validation": "editorial_live",
+      "time_rome": "11:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Perth Scorchers - Melbourne Stars",
+      "home": "Perth Scorchers",
+      "away": "Melbourne Stars",
+      "venue": "Perth Stadium",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Perth Stadium",
+      "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -983,6 +1022,7 @@
     },
     {
       "id": "calcio:2026-12-26:swansea-wolverhampton",
+<<<<<<< Updated upstream
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
@@ -1035,24 +1075,55 @@
     },
     {
       "id": "tennis:2026-12-26:sat26thdecember2026leagueoneleagueoneboxin_",
+=======
+>>>>>>> Stashed changes
       "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc_est": "2026-12-26T18:00:00Z",
+      "end_utc_est": "2026-12-26T17:00:00Z",
       "date_rome": "2026-12-26",
       "time_rome": "16:00",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "Sat 26th December 2026 League One League One Boxing Day Football Leicester City v AFC Wimbledon Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
-      "validation": "editorial_live",
+      "sport": "Calcio",
+      "competition": "EFL Championship",
+      "title": "Wolverhampton - Swansea City",
+      "home": "Wolverhampton",
+      "away": "Swansea City",
+      "venue": "Molineux Stadium",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Wolverhampton (12-7-4) vs Swansea City (10-6-7) • Impianto: Molineux Stadium (Wolverhampton)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:cardiffrugby-dragons",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T16:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Dragons - Cardiff Rugby",
+      "home": "Dragons",
+      "away": "Cardiff Rugby",
+      "venue": "Rodney Parade",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Dragons (LWLWL) vs Cardiff Rugby (WLLWL) • Impianto: Rodney Parade (Newport)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_s4c",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2572,6 +2643,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
+      "start_utc": "2026-12-27T03:15:00Z",
+      "end_utc_est": "2026-12-27T08:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:15",
+      "sport": "Cricket",
+      "competition": "New Zealand Domestic Twenty20",
+      "title": "Auckland - Northern Districts",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Match di cricket internazionale: duelli tra lanciatori e battitori decisivi inning dopo inning.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "nuova_zelanda_tvnz_duke",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
