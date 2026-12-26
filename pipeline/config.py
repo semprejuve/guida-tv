@@ -23,7 +23,7 @@ CACHE_DIR.mkdir(parents=True, exist_ok=True)
 _QUALITY_SFX_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 
 _FREE_SUBSTRINGS = (
-    "aci sport tv", "corriere dello sport", "sportface", "pallamanotv",
+    "aci sport tv", "abema", "corriere dello sport", "sportface", "pallamanotv",
     "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv",
     "ge tv", "cazétv", "cazetv", "tvnz+", "bbc iplayer", "sportytv",
     "čt sport plus", "ct sport plus", "ivysílání", "ivysilani", "tubi",
