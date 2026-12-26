@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 15:05",
+  "aggiornato": "26/12/2026 17:15",
   "totale": 60,
   "notizie": [
     {
@@ -423,22 +423,6 @@
       "ora_str": "15:00",
       "ts": 1798034400,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "FOX e NBC mettono due partite dell'ex ESPN al centro dei colloqui sui diritti dei media della NFL",
-      "titolo_orig": "FOX, NBC, get two of ex-ESPN games at center of NFL media rights talks",
-      "riassunto": "Orologio multimediale sportivo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEtMWjJzNmlTbmpGZVdMejBxVmFnZWhhUzVmc1RURHlyZ3VRYTI3eXNGbkhjTGQ2ZUFVVHo0T25RQnYwdzRtRVlMZHdYSEczVlM5QmFLOWhXNkxxcWlSc0JfTi1FeWpDbWhXLTdFOW1VZVFCa2l1eUJmU0UzWmxBdlpwamdyWHo2S2loRGQxOEtxQW0y?oc=5",
-      "fonte": "Sports Media Watch",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "13:11",
-      "ts": 1798027897,
-      "canali": [
-        "ESPN"
-      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -902,6 +886,20 @@
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dalla Liga 1,3 miliardi ai club per i diritti tv 25/26: Real e Barça al top. Il confronto con la Serie A",
+      "titolo_orig": "",
+      "riassunto": "Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkVPd2QyZUltUW5kZjhSVWlRZGhFOWNTRG1UNGIzY2ZOV1piQnFRV2JGMlotcEcwakxQQmQ2SU1iZkozYUdwa01zMGV3TVpqcHBiNE9ZektYMzAxV3RTSGVqSTNLcldOcUZKc3pDZkRIVTctMjBnbjhkZUU2TjRwR1pkak9VM0dwd0lMLVZ4MlJ5dw?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "16/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797408000,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "Diritti TV: perché diversi club di Ligue 1 sono contro Vincent Labrune?",

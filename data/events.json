@@ -1,9 +1,32 @@
 {
-  "generated_at_utc": "2026-12-26T14:03:04.082119Z",
+  "generated_at_utc": "2026-12-26T16:12:58.335222Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 139,
+  "count": 152,
   "events": [
+    {
+      "id": "cricket:2026-12-26:australia-nuovazelanda",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "Australia",
+      "away": "Nuova Zelanda",
+      "venue": "Melbourne Cricket Ground",
+      "note": "Impianto: Melbourne Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
       "start_utc": "2026-12-26T01:00:00Z",
@@ -53,6 +76,18 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_nba_league_pass",
@@ -112,6 +147,24 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
@@ -178,6 +231,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -239,6 +304,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-26:brisbaneheat-sydneysixers",
+      "start_utc": "2026-12-26T07:05:00Z",
+      "end_utc_est": "2026-12-26T12:05:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "08:05",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Sixers - Brisbane Heat",
+      "home": "Sydney Sixers",
+      "away": "Brisbane Heat",
+      "venue": "Sydney Cricket Ground",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Sydney Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "tennis:2026-12-26:tennis-thesixsemifinaleandreevaswiatek_",
       "start_utc": "2026-12-26T09:30:00Z",
       "end_utc_est": "2026-12-26T12:30:00Z",
@@ -262,6 +356,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-26:melbournestars-perthscorchers",
+      "start_utc": "2026-12-26T10:15:00Z",
+      "end_utc_est": "2026-12-26T15:15:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "11:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Perth Scorchers - Melbourne Stars",
+      "home": "Perth Scorchers",
+      "away": "Melbourne Stars",
+      "venue": "Perth Stadium",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Perth Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-26:astonvilla-leeds",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
@@ -273,26 +396,14 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "venue": "Villa Park",
-      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Aston Villa (6-7-3) vs Leeds United (7-6-3) • Impianto: Villa Park (Birmingham)",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Aston Villa (7-7-3) vs Leeds United (7-6-4) • Impianto: Villa Park (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
@@ -307,40 +418,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "francia_canal_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -352,31 +439,7 @@
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_kz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_dazn_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_usa_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -392,49 +455,14 @@
       "home": "Bolton Wanderers",
       "away": "Burnley",
       "venue": "Toughsheet Community Stadium",
-      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Bolton Wanderers (9-3-10) vs Burnley (2-11-9) • Impianto: Toughsheet Community Stadium (Bolton)",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Bolton Wanderers (10-3-10) vs Burnley (2-11-10) • Impianto: Toughsheet Community Stadium (Bolton)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-26:charleroi-clubbrugge",
-      "start_utc": "2026-12-26T12:30:00Z",
-      "end_utc_est": "2026-12-26T14:30:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "13:30",
-      "sport": "Calcio",
-      "competition": "Campionato Belga",
-      "title": "Club Brugge - Charleroi",
-      "home": "Club Brugge",
-      "away": "Charleroi",
-      "venue": "Jan Breydel Stadium",
-      "note": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei. • Record: Club Brugge (11-2-2) vs Charleroi (9-2-4) • Impianto: Jan Breydel Stadium (Brugge)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_dazn_pro_league_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "belgio_dazn_pro_league_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -450,92 +478,26 @@
       "home": "Sheffield United",
       "away": "Middlesbrough",
       "venue": "Bramall Lane",
-      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Sheffield United (8-8-6) vs Middlesbrough (13-6-3) • Impianto: Bramall Lane (Sheffield)",
+      "note": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier. • Record: Sheffield United (9-8-6) vs Middlesbrough (13-6-4) • Impianto: Bramall Lane (Sheffield)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_sport_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_2_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_english",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "polonia_tvp_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 6,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -575,6 +537,12 @@
         {
           "channel_id": "germania_eurosport_1_de",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -641,35 +609,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:britonferryllansawel-trefelinbgc",
-      "start_utc": "2026-12-26T12:45:00Z",
-      "end_utc_est": "2026-12-26T14:45:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "13:45",
-      "sport": "Calcio",
-      "competition": "Premier League",
-      "title": "Trefelin BGC - Briton Ferry Llansawel",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_bbc_iplayer",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_s4c",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "ciclismo:2026-12-26:coppa_del_mondo_di_ciclocross_gavere_m",
       "start_utc": "2026-12-26T14:00:00Z",
       "end_utc_est": "2026-12-26T16:30:00Z",
@@ -697,14 +636,14 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "francia_eurosport_1_fr",
-          "tier": "pay",
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -1398,6 +1337,35 @@
       ]
     },
     {
+      "id": "rugby:2026-12-26:cardiffrugby-dragons",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T16:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Dragons - Cardiff Rugby",
+      "home": "Dragons",
+      "away": "Cardiff Rugby",
+      "venue": "Rodney Parade",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Dragons (LWLWL) vs Cardiff Rugby (WLLWL) • Impianto: Rodney Parade (Newport)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_s4c",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "pallavolo:2026-12-26:conegliano-talmassons",
       "start_utc": "2026-12-26T15:50:00Z",
       "end_utc_est": "2026-12-26T17:50:00Z",
@@ -1671,10 +1639,39 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_s4c",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-26:gloucesterrugby-salesharks",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc_est": "2026-12-26T19:25:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "title": "Sale Sharks - Gloucester Rugby",
+      "home": "Sale Sharks",
+      "away": "Gloucester Rugby",
+      "venue": "CorpAcq Stadium",
+      "note": "Il massimo campionato inglese di rugby a 15. • Record: Sale Sharks (WWTWW) vs Gloucester Rugby (LLWLW) • Impianto: CorpAcq Stadium (Salford)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1716,6 +1713,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -2326,6 +2329,24 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2920,6 +2941,29 @@
       ]
     },
     {
+      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
+      "start_utc": "2026-12-27T03:15:00Z",
+      "end_utc_est": "2026-12-27T08:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:15",
+      "sport": "Cricket",
+      "competition": "New Zealand Domestic Twenty20",
+      "title": "Auckland - Northern Districts",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Match di cricket internazionale: duelli tra lanciatori e battitori decisivi inning dopo inning.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "nuova_zelanda_tvnz_duke",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "nba:2026-12-27:losangelesclippers-memphisgrizzlies",
       "start_utc": "2026-12-27T03:30:00Z",
       "end_utc_est": "2026-12-27T06:05:00Z",
@@ -2945,6 +2989,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-27:melbournerenegades-sydneythunder",
+      "start_utc": "2026-12-27T08:15:00Z",
+      "end_utc_est": "2026-12-27T13:15:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Thunder - Melbourne Renegades",
+      "home": "Sydney Thunder",
+      "away": "Melbourne Renegades",
+      "venue": "Sydney Showground Stadium",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Sydney Showground Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3211,6 +3278,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3300,6 +3373,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_channel_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3315,6 +3406,29 @@
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:clermont-pau",
+      "start_utc": "2026-12-27T13:00:00Z",
+      "end_utc_est": "2026-12-27T14:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:00",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Pau - Clermont",
+      "home": "Pau",
+      "away": "Clermont",
+      "venue": "Stade du Hameau",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Pau (WLWLW) vs Clermont (WLWWL) • Impianto: Stade du Hameau (Pau)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -3541,6 +3655,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3639,6 +3759,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:larochelle-vannes",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Vannes - La Rochelle",
+      "home": "Vannes",
+      "away": "La Rochelle",
+      "venue": "Stade de la Rabine",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Vannes (LWWTW) vs La Rochelle (LWLWW) • Impianto: Stade de la Rabine (Vannes)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4018,6 +4161,104 @@
       ]
     },
     {
+      "id": "football_americano:2026-12-27:special_live_nfl_redzone",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T20:50:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Football Americano",
+      "competition": "Football Americano",
+      "title": "Live NFL RedZone",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-27:special_live_nfl_redzone_cov",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T20:50:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Football Americano",
+      "competition": "Football Americano",
+      "title": "Live NFL Redzone: Coverage of the NFL Network show that switches between today's games",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:bathrugby-leicestertigers",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "Premiership Rugby",
+      "title": "Bath Rugby - Leicester Tigers",
+      "home": "Bath Rugby",
+      "away": "Leicester Tigers",
+      "venue": "Recreation Ground",
+      "note": "Il massimo campionato inglese di rugby a 15. • Record: Bath Rugby (WWLWL) vs Leicester Tigers (LWWLL) • Impianto: Recreation Ground (Bath)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:connacht-ulster",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Ulster - Connacht",
+      "home": "Ulster",
+      "away": "Connacht",
+      "venue": "Affidea Stadium",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ulster (WWWLL) vs Connacht (WWWLW) • Impianto: Affidea Stadium (Belfast)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
@@ -4178,10 +4419,22 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "nuova_zelanda_tvnz_duke",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "spagna_dazn_3_es",
@@ -4216,6 +4469,18 @@
           "channel_id": "germania_rtl",
           "tier": "free",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -4467,6 +4732,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4507,6 +4790,12 @@
       "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Munster (WWWLL) vs Leinster (WLWWW) • Impianto: Thomond Park (Limerick)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "irlanda_tg4",
           "tier": "free",
@@ -4723,6 +5012,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4761,6 +5056,24 @@
           "channel_id": "germania_rtl",
           "tier": "free",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_channel_5",
+          "tier": "free",
+          "pre_game_min": 25,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "epg_live"
         },
         {
@@ -5126,6 +5439,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
+      "start_utc": "2026-12-28T00:35:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:35",
+      "sport": "Calcio",
+      "competition": "Major Arena Soccer League",
+      "title": "San Diego Sockers - Empire Strykers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_cbs_sports_golazo",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-28:juventus-krepsiniocempionulygaunicaja",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:05:00Z",
@@ -5225,6 +5561,24 @@
           "channel_id": "germania_rtl",
           "tier": "free",
           "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "epg_live"
         },
         {
@@ -5394,6 +5748,29 @@
       ]
     },
     {
+      "id": "cricket:2026-12-28:adelaidestrikers-brisbaneheat",
+      "start_utc": "2026-12-28T08:15:00Z",
+      "end_utc_est": "2026-12-28T13:15:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Brisbane Heat - Adelaide Strikers",
+      "home": "Brisbane Heat",
+      "away": "Adelaide Strikers",
+      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "note": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva. • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "snooker_&_darts:2026-12-28:mondiali_pdc_darts_aft",
       "start_utc": "2026-12-28T12:30:00Z",
       "end_utc_est": "2026-12-28T16:00:00Z",
@@ -5423,6 +5800,24 @@
         {
           "channel_id": "germania_sport1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_channel_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -5628,6 +6023,30 @@
         {
           "channel_id": "germania_sport1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
