@@ -1,28 +1,57 @@
 {
-  "generated_at_utc": "2026-12-25T23:04:53.450870Z",
+  "generated_at_utc": "2026-12-26T11:55:53.463017Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 153,
+  "count": 169,
   "events": [
     {
-      "id": "basket:2026-12-26:eurofighters",
-      "start_utc": "2026-12-25T23:36:00Z",
-      "end_utc_est": "2026-12-26T01:41:00Z",
+      "id": "cricket:2026-12-26:new_zealand_tour_of_australia_2026_27",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
       "date_rome": "2026-12-26",
-      "time_rome": "00:36",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Eurofighters",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "quorum_live",
+      "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "spagna_m_plus_deportes_1",
+          "channel_id": "inghilterra_premier_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-25:australia-nuovazelanda",
+      "start_utc": "2026-12-25T23:30:00Z",
+      "end_utc_est": "2026-12-26T04:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27",
+      "title": "Australia - Nuova Zelanda",
+      "home": "Australia",
+      "away": "Nuova Zelanda",
+      "venue": "",
+      "note": "",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
           "source_kind": "epg_live"
         }
       ]
@@ -39,7 +68,7 @@
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
       "venue": "Target Center",
-      "note": "Record: Minnesota Timberwolves (21-10) vs Oklahoma City Thunder (16-14) • Impianto: Target Center",
+      "note": "Record: Minnesota Timberwolves (21-11) vs Oklahoma City Thunder (17-14) • Impianto: Target Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -67,6 +96,18 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 1,
@@ -89,12 +130,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -110,7 +145,7 @@
       "home": "Seattle Seahawks",
       "away": "Los Angeles Rams",
       "venue": "Lumen Field",
-      "note": "Record: Seattle Seahawks (9-5) vs Los Angeles Rams (8-6) • Impianto: Lumen Field",
+      "note": "Record: Seattle Seahawks (10-5) vs Los Angeles Rams (8-7) • Impianto: Lumen Field",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -157,7 +192,7 @@
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
       "venue": "Chase Center",
-      "note": "Record: Golden State Warriors (15-15) vs Denver Nuggets (16-12) • Impianto: Chase Center",
+      "note": "Record: Golden State Warriors (15-16) vs Denver Nuggets (17-12) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -185,6 +220,18 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 1,
@@ -207,12 +254,52 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-26:tennis-thesixsemifinalerybakinasabalenka_",
+      "start_utc": "2026-12-26T05:00:00Z",
+      "end_utc_est": "2026-12-26T08:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "06:00",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "TENNIS – The Six, semifinale Rybakina-Sabalenka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
         {
-          "channel_id": "usa_espn_deportes",
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:national_t20_cup_silver_league_2026_27",
+      "start_utc": "2026-12-26T06:30:00Z",
+      "end_utc_est": "2026-12-26T11:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "07:30",
+      "sport": "Cricket",
+      "competition": "National T20 Cup Silver League 2026/27",
+      "title": "Peshawar Panthers - Peshawar Markhors",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -246,35 +333,6 @@
       ]
     },
     {
-      "id": "cricket:2026-12-26:big_bash_league",
-      "start_utc": "2026-12-26T07:05:00Z",
-      "end_utc_est": "2026-12-26T12:05:00Z",
-      "date_rome": "2026-12-26",
-      "time_rome": "08:05",
-      "sport": "Cricket",
-      "competition": "Big Bash League",
-      "title": "Sydney Sixers - Brisbane Heat",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "nba:2026-12-26:southeastmelbourne-tasmaniajackjumpers",
       "start_utc": "2026-12-26T08:30:00Z",
       "end_utc_est": "2026-12-26T11:05:00Z",
@@ -298,43 +356,25 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:newcastlejets-westernsydney",
-      "start_utc": "2026-12-26T08:40:00Z",
-      "end_utc_est": "2026-12-26T10:40:00Z",
+      "id": "tennis:2026-12-26:tennis-thesixsemifinaleandreevaswiatek_",
+      "start_utc": "2026-12-26T09:30:00Z",
+      "end_utc_est": "2026-12-26T12:30:00Z",
       "date_rome": "2026-12-26",
-      "time_rome": "09:40",
-      "sport": "Calcio",
-      "competition": "A-League",
-      "title": "Western Sydney Wanderers FC - Newcastle Jets",
+      "time_rome": "10:30",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "TENNIS – The Six, semifinale Andreeva-Swiatek",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "quorum_live",
+      "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
+          "channel_id": "italia_supertennis",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -398,6 +438,29 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:bcb_d3_trophy_t20_2026_27",
+      "start_utc": "2026-12-26T12:00:00Z",
+      "end_utc_est": "2026-12-26T17:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "13:00",
+      "sport": "Cricket",
+      "competition": "BCB D3 Trophy T20 2026/27",
+      "title": "Blue Star - Fortune",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -568,7 +631,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:boro-sheffieldutd",
+      "id": "calcio:2026-12-26:middlesbrough-sheffield",
       "start_utc": "2026-12-26T12:30:00Z",
       "end_utc_est": "2026-12-26T14:30:00Z",
       "date_rome": "2026-12-26",
@@ -626,6 +689,12 @@
         },
         {
           "channel_id": "mena_bein_sports_2_english",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -702,16 +771,34 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "norvegia_eurosport_1_no",
@@ -745,6 +832,12 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -779,8 +872,8 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "francia_eurosport_1_fr",
-          "tier": "pay",
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -789,6 +882,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "norvegia_eurosport_1_no",
@@ -827,8 +932,37 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:indian_street_premier_league",
+      "start_utc": "2026-12-26T14:30:00Z",
+      "end_utc_est": "2026-12-26T19:30:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "15:30",
+      "sport": "Cricket",
+      "competition": "Indian Street Premier League",
+      "title": "Bengaluru Strikers - Srinagar Ke Veer",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -1047,6 +1181,12 @@
         },
         {
           "channel_id": "italia_sky_sport_251",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1355,6 +1495,29 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-26:femminile-macerataconsolini",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc_est": "2026-12-26T17:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "FEMMINILE (Serie A1) - Macerata-Consolini",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-26:cardiffrugby-dragons",
       "start_utc": "2026-12-26T15:00:00Z",
       "end_utc_est": "2026-12-26T16:55:00Z",
@@ -1378,6 +1541,29 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-26:conegliano-talmassons",
+      "start_utc": "2026-12-26T15:50:00Z",
+      "end_utc_est": "2026-12-26T17:50:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "16:50",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Conegliano - Talmassons",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-26:flyerswels-swansgmundenauswels",
       "start_utc": "2026-12-26T16:00:00Z",
       "end_utc_est": "2026-12-26T18:05:00Z",
@@ -1396,6 +1582,58 @@
           "channel_id": "austria_orf_sport_plus",
           "tier": "free",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-26:india_women_tour_of_south_africa_2026_27_w",
+      "start_utc": "2026-12-26T16:00:00Z",
+      "end_utc_est": "2026-12-26T21:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "17:00",
+      "sport": "Cricket",
+      "competition": "India Women tour of South Africa 2026/27",
+      "title": "South Africa Women - India Women",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-26:avellino-juvestabia",
+      "start_utc": "2026-12-26T16:15:00Z",
+      "end_utc_est": "2026-12-26T18:15:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "17:15",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "US Avellino - Juve Stabia",
+      "home": "US Avellino",
+      "away": "Juve Stabia",
+      "venue": "Partenio",
+      "note": "Record: US Avellino (7-6-5) vs Juve Stabia (6-5-7) • Impianto: Partenio",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 15,
           "source_kind": "epg_live"
         }
       ]
@@ -1430,7 +1668,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:ohleuven-westerlo",
+      "id": "calcio:2026-12-26:kvcwesterlo-ohleuven",
       "start_utc": "2026-12-26T17:15:00Z",
       "end_utc_est": "2026-12-26T19:15:00Z",
       "date_rome": "2026-12-26",
@@ -1572,25 +1810,25 @@
       ]
     },
     {
-      "id": "pallavolo:2026-12-26:civitanova-ranaverona",
+      "id": "pallavolo:2026-12-26:volleysuperlegacivitanovaverona",
       "start_utc": "2026-12-26T17:30:00Z",
       "end_utc_est": "2026-12-26T19:30:00Z",
       "date_rome": "2026-12-26",
       "time_rome": "18:30",
       "sport": "Pallavolo",
       "competition": "SuperLega",
-      "title": "Civitanova - Rana Verona",
-      "home": "Civitanova",
-      "away": "Rana Verona",
+      "title": "(Superlega) - Civitanova-Verona",
+      "home": "",
+      "away": "",
       "venue": "",
       "note": "",
-      "validation": "fixture_exact",
+      "validation": "editorial_live",
       "broadcasts": [
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1686,6 +1924,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "lettonia_setanta_sports_1_lv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "lituania_setanta_sports_lt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "polonia_polsat_sport_premium_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1765,7 +2015,88 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:jamesmadison-pitt",
+      "id": "pallavolo:2026-12-26:piacenza-trento",
+      "start_utc": "2026-12-26T18:00:00Z",
+      "end_utc_est": "2026-12-26T20:00:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Piacenza - Trento",
+      "home": "Piacenza",
+      "away": "Trento",
+      "venue": "",
+      "note": "",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-26:virtusbolognaderthonabasket",
+      "start_utc": "2026-12-26T18:50:00Z",
+      "end_utc_est": "2026-12-26T20:55:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "19:50",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Virtus Bologna - Derthona Basket",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-26:basketserieavirtusbolognatortona",
+      "start_utc": "2026-12-26T19:00:00Z",
+      "end_utc_est": "2026-12-26T21:05:00Z",
+      "date_rome": "2026-12-26",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "(Serie A) - Virtus Bologna-Tortona",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-26:jamesmadisondukes-pittsburghpanthers",
       "start_utc": "2026-12-26T19:00:00Z",
       "end_utc_est": "2026-12-26T22:20:00Z",
       "date_rome": "2026-12-26",
@@ -1817,7 +2148,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-26:standardliege-unionsg",
+      "id": "calcio:2026-12-26:standardliege-unionstgilloise",
       "start_utc": "2026-12-26T19:45:00Z",
       "end_utc_est": "2026-12-26T21:45:00Z",
       "date_rome": "2026-12-26",
@@ -2009,6 +2340,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2064,7 +2401,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-26:indianapacers-utahjazz",
+      "id": "nba:2026-12-26:jazz-pacers",
       "start_utc": "2026-12-26T22:00:00Z",
       "end_utc_est": "2026-12-27T00:35:00Z",
       "date_rome": "2026-12-26",
@@ -2093,7 +2430,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-26:cmichigan-marshall",
+      "id": "football_americano:2026-12-26:centralmichiganchippewas-marshallthunderingherd",
       "start_utc": "2026-12-26T22:30:00Z",
       "end_utc_est": "2026-12-27T01:50:00Z",
       "date_rome": "2026-12-26",
@@ -2137,6 +2474,18 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_disney_plus_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2174,7 +2523,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-26:brooklynnets-neworleanspelicans",
+      "id": "nba:2026-12-26:nets-pelicans",
       "start_utc": "2026-12-26T23:00:00Z",
       "end_utc_est": "2026-12-27T01:35:00Z",
       "date_rome": "2026-12-27",
@@ -2209,7 +2558,143 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:bostonbruins-newyorkislanders",
+      "id": "cricket:2026-12-27:new_zealand_cricket_women_s_twenty20_w",
+      "start_utc": "2026-12-26T23:30:00Z",
+      "end_utc_est": "2026-12-27T04:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "00:30",
+      "sport": "Cricket",
+      "competition": "New Zealand Cricket Women's Twenty20",
+      "title": "Auckland Women - Northern Districts Women",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "motorsport:2026-12-27:fim_x_trial_pamplona",
+      "start_utc": "2026-12-26T23:55:00Z",
+      "end_utc_est": "2026-12-27T01:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "00:55",
+      "sport": "Motorsport",
+      "competition": "FIM X-Trial • Pamplona",
+      "title": "FIM X-Trial • Pamplona",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "albania_supersport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_canal_plus_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_canal_plus_sport_360",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_f1_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "grecia_magenta_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_aci_sport_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_max",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_motogp",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "mena_4k_digital_mono_ar",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_motowizja",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_dazn_5_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_adrenalin_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_dazn_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_dazn_f1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:bruins-islanders",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -2232,18 +2717,18 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:devils-sabres",
+      "id": "hockey_su_ghiaccio:2026-12-27:bostonbruins-newyorkislanders",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "01:00",
       "sport": "Hockey su ghiaccio",
       "competition": "NHL • Regular Season",
-      "title": "Buffalo Sabres - New Jersey Devils",
-      "home": "Buffalo Sabres",
-      "away": "New Jersey Devils",
-      "venue": "KeyBank Center",
-      "note": "Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center",
+      "title": "Boston Bruins - New York Islanders",
+      "home": "Boston Bruins",
+      "away": "New York Islanders",
+      "venue": "TD Garden",
+      "note": "Impianto: TD Garden",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2266,7 +2751,30 @@
       "home": "Buffalo Sabres",
       "away": "New Jersey Devils",
       "venue": "KeyBank Center",
-      "note": "Impianto: KeyBank Center",
+      "note": "Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:hurricanes-penguins",
+      "start_utc": "2026-12-27T00:00:00Z",
+      "end_utc_est": "2026-12-27T02:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Carolina Hurricanes - Pittsburgh Penguins",
+      "home": "Carolina Hurricanes",
+      "away": "Pittsburgh Penguins",
+      "venue": "Lenovo Center",
+      "note": "Record: Carolina Hurricanes (27-6-3) vs Pittsburgh Penguins (15-19-3) • Impianto: Lenovo Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2289,7 +2797,7 @@
       "home": "Carolina Hurricanes",
       "away": "Pittsburgh Penguins",
       "venue": "Lenovo Center",
-      "note": "Record: Carolina Hurricanes (27-6-3) vs Pittsburgh Penguins (15-19-3) • Impianto: Lenovo Center",
+      "note": "Impianto: Lenovo Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2393,7 +2901,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:detroitredwings-nashvillepredators",
+      "id": "hockey_su_ghiaccio:2026-12-27:predators-redwings",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
@@ -2416,67 +2924,25 @@
       ]
     },
     {
-      "id": "motorsport:2026-12-27:fim_x_trial_pamplona",
+      "id": "hockey_su_ghiaccio:2026-12-27:detroitredwings-nashvillepredators",
       "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc_est": "2026-12-27T02:00:00Z",
+      "end_utc_est": "2026-12-27T02:35:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "01:00",
-      "sport": "Motorsport",
-      "competition": "FIM X-Trial • Pamplona",
-      "title": "FIM X-Trial • Pamplona",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Nashville Predators - Detroit Red Wings",
+      "home": "Nashville Predators",
+      "away": "Detroit Red Wings",
+      "venue": "Bridgestone Arena",
+      "note": "Impianto: Bridgestone Arena",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_2",
+          "channel_id": "italia_disney_plus_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "grecia_magenta_sport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "mena_4k_digital_mono_ar",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_motowizja",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_dazn_5_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_adrenalin_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_dazn_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_dazn_f1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -2539,7 +3005,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:minnesotavikings-washingtoncommanders",
+      "id": "football_americano:2026-12-27:commanders-vikings",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T04:20:00Z",
       "date_rome": "2026-12-27",
@@ -2620,7 +3086,7 @@
       ]
     },
     {
-      "id": "nba:2026-12-27:dallasmavericks-suns",
+      "id": "nba:2026-12-27:dallasmavericks-phoenixsuns",
       "start_utc": "2026-12-27T01:00:00Z",
       "end_utc_est": "2026-12-27T03:35:00Z",
       "date_rome": "2026-12-27",
@@ -2655,7 +3121,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:calgaryflames-vancouvercanucks",
+      "id": "hockey_su_ghiaccio:2026-12-27:canucks-flames",
       "start_utc": "2026-12-27T03:00:00Z",
       "end_utc_est": "2026-12-27T05:35:00Z",
       "date_rome": "2026-12-27",
@@ -2678,6 +3144,52 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-27:calgaryflames-vancouvercanucks",
+      "start_utc": "2026-12-27T03:00:00Z",
+      "end_utc_est": "2026-12-27T05:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Calgary Flames - Vancouver Canucks",
+      "home": "Calgary Flames",
+      "away": "Vancouver Canucks",
+      "venue": "Scotiabank Saddledome",
+      "note": "Impianto: Scotiabank Saddledome",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-27:kings-mammoth",
+      "start_utc": "2026-12-27T03:00:00Z",
+      "end_utc_est": "2026-12-27T05:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Los Angeles Kings - Utah Mammoth",
+      "home": "Los Angeles Kings",
+      "away": "Utah Mammoth",
+      "venue": "crypto.com Arena",
+      "note": "Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: crypto.com Arena",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-27:losangeleskings-utahmammoth",
       "start_utc": "2026-12-27T03:00:00Z",
       "end_utc_est": "2026-12-27T05:35:00Z",
@@ -2689,7 +3201,7 @@
       "home": "Los Angeles Kings",
       "away": "Utah Mammoth",
       "venue": "Crypto.com Arena",
-      "note": "Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: Crypto.com Arena",
+      "note": "Impianto: Crypto.com Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2747,6 +3259,29 @@
       ]
     },
     {
+      "id": "cricket:2026-12-27:new_zealand_domestic_twenty20",
+      "start_utc": "2026-12-27T03:20:00Z",
+      "end_utc_est": "2026-12-27T08:20:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "04:20",
+      "sport": "Cricket",
+      "competition": "New Zealand Domestic Twenty20",
+      "title": "Otago - Canterbury",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "nba:2026-12-27:grizzlies-losangelesclippers",
       "start_utc": "2026-12-27T03:30:00Z",
       "end_utc_est": "2026-12-27T06:05:00Z",
@@ -2776,94 +3311,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:melbourne-sydney",
-      "start_utc": "2026-12-27T04:15:00Z",
-      "end_utc_est": "2026-12-27T06:15:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "05:15",
-      "sport": "Calcio",
-      "competition": "A-League Women",
-      "title": "Melbourne City FC - Sydney FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-27:auckland-melbourne",
-      "start_utc": "2026-12-27T07:00:00Z",
-      "end_utc_est": "2026-12-27T09:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "08:00",
-      "sport": "Calcio",
-      "competition": "A-League",
-      "title": "Melbourne City FC - Auckland FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2026-12-27:big_bash_league",
-      "start_utc": "2026-12-27T08:15:00Z",
-      "end_utc_est": "2026-12-27T13:15:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "09:15",
-      "sport": "Cricket",
-      "competition": "Big Bash League",
-      "title": "Sydney Thunder - Melbourne Renegades",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2026-12-27:mr-st",
+      "id": "cricket:2026-12-27:melbournerenegades-sydneythunder",
       "start_utc": "2026-12-27T08:15:00Z",
       "end_utc_est": "2026-12-27T13:15:00Z",
       "date_rome": "2026-12-27",
@@ -2886,31 +3334,25 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:adelaidestrikers-centralcoastmariners",
-      "start_utc": "2026-12-27T09:00:00Z",
-      "end_utc_est": "2026-12-27T11:00:00Z",
+      "id": "cricket:2026-12-27:big_bash_league",
+      "start_utc": "2026-12-27T08:15:00Z",
+      "end_utc_est": "2026-12-27T13:15:00Z",
       "date_rome": "2026-12-27",
-      "time_rome": "10:00",
-      "sport": "Calcio",
-      "competition": "A-League",
-      "title": "Adelaide United - Central Coast Mariners",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Thunder - Melbourne Renegades",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "quorum_live",
+      "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_tnt_sports_1",
+          "channel_id": "inghilterra_sky_sports_mix",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2934,6 +3376,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -2987,6 +3435,12 @@
       "note": "Record: Hearts (11-2-5) vs Hibernian (5-3-10) • Impianto: Tynecastle Park",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "bosnia_arena_premium_1_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "croazia_arena_sport_3_hr",
           "tier": "pay",
@@ -3130,6 +3584,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_max",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "norvegia_eurosport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3166,6 +3638,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -3189,6 +3667,12 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_f1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3196,6 +3680,12 @@
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3236,6 +3726,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3266,6 +3768,29 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:benettontreviso-zebre",
+      "start_utc": "2026-12-27T13:30:00Z",
+      "end_utc_est": "2026-12-27T15:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Benetton Treviso - Zebre",
+      "home": "Benetton Treviso",
+      "away": "Zebre",
+      "venue": "Stadio Comunale di Monigo",
+      "note": "Record: Benetton Treviso (WWTWL) vs Zebre (LLLLL) • Impianto: Stadio Comunale di Monigo",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -3436,6 +3961,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "norvegia_eurosport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3478,6 +4009,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -3509,7 +4046,36 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:genk-lommel",
+      "id": "basket:2026-12-27:olimpiamilano-roma",
+      "start_utc": "2026-12-27T14:50:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:50",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Olimpia Milano - Maxima Roma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:lommel-racinggenk",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T17:00:00Z",
       "date_rome": "2026-12-27",
@@ -3705,6 +4271,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3843,6 +4415,29 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-27:milano-monza",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Allianz Milano - Vero Volley Monza",
+      "home": "Allianz Milano",
+      "away": "Vero Volley Monza",
+      "venue": "",
+      "note": "",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-27:racing92-stadefrancais",
       "start_utc": "2026-12-27T17:05:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -3858,7 +4453,7 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "spagna_m_plus_deportes_1",
+          "channel_id": "spagna_m_plus_vamos",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -3987,7 +4582,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:buccaneers-falcons",
+      "id": "football_americano:2026-12-27:atlantafalcons-tampabaybuccaneers",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -4045,7 +4640,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:chargers-dolphins",
+      "id": "football_americano:2026-12-27:losangeleschargers-miamidolphins",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -4074,7 +4669,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:cardinals-saints",
+      "id": "football_americano:2026-12-27:arizonacardinals-neworleanssaints",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -4103,7 +4698,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:newenglandpatriots-newyorkjets",
+      "id": "football_americano:2026-12-27:jets-patriots",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
       "date_rome": "2026-12-27",
@@ -4136,12 +4731,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "nuova_zelanda_tvnz_duke",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
           "pre_game_min": 4,
@@ -4170,6 +4759,12 @@
       "note": "Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "inghilterra_sky_sports_action",
           "tier": "pay",
@@ -4239,6 +4834,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -4395,6 +4996,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_f1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4443,6 +5050,12 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -4599,7 +5212,7 @@
       "home": "Houston Rockets",
       "away": "Oklahoma City Thunder",
       "venue": "Toyota Center (Houston)",
-      "note": "Record: Houston Rockets (22-8) vs Oklahoma City Thunder (16-14) • Impianto: Toyota Center (Houston)",
+      "note": "Record: Houston Rockets (22-8) vs Oklahoma City Thunder (17-14) • Impianto: Toyota Center (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4635,7 +5248,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:raiders-titans",
+      "id": "football_americano:2026-12-27:lasvegasraiders-tennesseetitans",
       "start_utc": "2026-12-27T21:05:00Z",
       "end_utc_est": "2026-12-28T00:25:00Z",
       "date_rome": "2026-12-27",
@@ -4668,6 +5281,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "spagna_dazn_1_es",
+          "tier": "pay",
+          "pre_game_min": 4,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_fox",
           "tier": "free",
           "pre_game_min": 0,
@@ -4690,6 +5309,12 @@
       "note": "Record: Kansas City Chiefs (9-5) vs San Francisco 49ers (13-1) • Impianto: Arrowhead Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "inghilterra_sky_sports_action",
           "tier": "pay",
@@ -4723,29 +5348,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-27:blues-rangers",
-      "start_utc": "2026-12-27T22:00:00Z",
-      "end_utc_est": "2026-12-28T00:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "23:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "St. Louis Blues - New York Rangers",
-      "home": "St. Louis Blues",
-      "away": "New York Rangers",
-      "venue": "Enterprise Center",
-      "note": "Record: St. Louis Blues (21-14-4) vs New York Rangers (19-16-3) • Impianto: Enterprise Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:newyorkrangers-stlouisblues",
       "start_utc": "2026-12-27T22:00:00Z",
       "end_utc_est": "2026-12-28T00:35:00Z",
@@ -4757,7 +5359,7 @@
       "home": "St. Louis Blues",
       "away": "New York Rangers",
       "venue": "Enterprise Center",
-      "note": "Impianto: Enterprise Center",
+      "note": "Record: St. Louis Blues (21-14-4) vs New York Rangers (19-16-3) • Impianto: Enterprise Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4960,35 +5562,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:canadiens-stars",
-      "start_utc": "2026-12-28T00:00:00Z",
-      "end_utc_est": "2026-12-28T02:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Montreal Canadiens - Dallas Stars",
-      "home": "Montreal Canadiens",
-      "away": "Dallas Stars",
-      "venue": "Bell Centre",
-      "note": "Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Bell Centre",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-28:dallasstars-montrealcanadiens",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
@@ -5000,7 +5573,7 @@
       "home": "Montréal Canadiens",
       "away": "Dallas Stars",
       "venue": "Centre Bell",
-      "note": "Impianto: Centre Bell",
+      "note": "Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Centre Bell",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5018,7 +5591,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:bostonbruins-newjerseydevils",
+      "id": "hockey_su_ghiaccio:2026-12-28:bruins-devils",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -5037,11 +5610,40 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:newyorkislanders-ottawasenators",
+      "id": "hockey_su_ghiaccio:2026-12-28:bostonbruins-newjerseydevils",
+      "start_utc": "2026-12-28T00:00:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "New Jersey Devils - Boston Bruins",
+      "home": "New Jersey Devils",
+      "away": "Boston Bruins",
+      "venue": "Prudential Center",
+      "note": "Impianto: Prudential Center",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-28:islanders-senators",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -5064,7 +5666,30 @@
       ]
     },
     {
-      "id": "nba:2026-12-28:pistons-trailblazers",
+      "id": "hockey_su_ghiaccio:2026-12-28:newyorkislanders-ottawasenators",
+      "start_utc": "2026-12-28T00:00:00Z",
+      "end_utc_est": "2026-12-28T02:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "New York Islanders - Ottawa Senators",
+      "home": "New York Islanders",
+      "away": "Ottawa Senators",
+      "venue": "UBS Arena",
+      "note": "Impianto: UBS Arena",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2026-12-28:detroitpistons-portlandtrailblazers",
       "start_utc": "2026-12-28T00:00:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
       "date_rome": "2026-12-28",
@@ -5145,7 +5770,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:avalanche-ducks",
+      "id": "hockey_su_ghiaccio:2026-12-28:anaheimducks-coloradoavalanche",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:35:00Z",
       "date_rome": "2026-12-28",
@@ -5174,36 +5799,7 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-28:anaheimducks-coloradoavalanche",
-      "start_utc": "2026-12-28T01:00:00Z",
-      "end_utc_est": "2026-12-28T03:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "02:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Anaheim Ducks - Colorado Avalanche",
-      "home": "Anaheim Ducks",
-      "away": "Colorado Avalanche",
-      "venue": "Honda Center",
-      "note": "Impianto: Honda Center",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2026-12-28:denvernuggets-pacers",
+      "id": "nba:2026-12-28:denvernuggets-indianapacers",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:35:00Z",
       "date_rome": "2026-12-28",
@@ -5214,7 +5810,7 @@
       "home": "Denver Nuggets",
       "away": "Indiana Pacers",
       "venue": "Ball Arena",
-      "note": "Record: Denver Nuggets (16-12) vs Indiana Pacers (13-17) • Impianto: Ball Arena",
+      "note": "Record: Denver Nuggets (17-12) vs Indiana Pacers (13-17) • Impianto: Ball Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5232,7 +5828,7 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-28:dallascowboys-jacksonvillejaguars",
+      "id": "football_americano:2026-12-28:cowboys-jaguars",
       "start_utc": "2026-12-28T01:20:00Z",
       "end_utc_est": "2026-12-28T04:40:00Z",
       "date_rome": "2026-12-28",
@@ -5247,10 +5843,40 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "portogallo_dazn_1_pt",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_nbc",
@@ -5272,7 +5898,7 @@
       "home": "Golden State Warriors",
       "away": "Minnesota Timberwolves",
       "venue": "Chase Center",
-      "note": "Record: Golden State Warriors (15-15) vs Minnesota Timberwolves (21-10) • Impianto: Chase Center",
+      "note": "Record: Golden State Warriors (15-16) vs Minnesota Timberwolves (21-11) • Impianto: Chase Center",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5301,7 +5927,7 @@
       "home": "Los Angeles Clippers",
       "away": "Philadelphia 76ers",
       "venue": "Intuit Dome",
-      "note": "Record: Los Angeles Clippers (6-23) vs Philadelphia 76ers (19-11) • Impianto: Intuit Dome",
+      "note": "Record: Los Angeles Clippers (6-23) vs Philadelphia 76ers (20-11) • Impianto: Intuit Dome",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5330,7 +5956,7 @@
       "home": "Los Angeles Lakers",
       "away": "Memphis Grizzlies",
       "venue": "crypto.com Arena",
-      "note": "Record: Los Angeles Lakers (23-7) vs Memphis Grizzlies (21-11) • Impianto: crypto.com Arena",
+      "note": "Record: Los Angeles Lakers (23-8) vs Memphis Grizzlies (21-11) • Impianto: crypto.com Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5354,125 +5980,25 @@
       ]
     },
     {
-      "id": "snooker_&_darts:2026-12-28:british_seniors_open",
-      "start_utc": "2026-12-28T02:00:00Z",
-      "end_utc_est": "2026-12-28T05:30:00Z",
+      "id": "cricket:2026-12-28:adelaidestrikers-brisbaneheat",
+      "start_utc": "2026-12-28T08:15:00Z",
+      "end_utc_est": "2026-12-28T13:15:00Z",
       "date_rome": "2026-12-28",
-      "time_rome": "03:00",
-      "sport": "Snooker & Darts",
-      "competition": "British Seniors Open",
-      "title": "British Seniors Open",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Brisbane Heat - Adelaide Strikers",
+      "home": "Brisbane Heat",
+      "away": "Adelaide Strikers",
+      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "note": "Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "slovacchia_eurosport_1_sk",
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-28:canberra-westernsydney",
-      "start_utc": "2026-12-28T06:00:00Z",
-      "end_utc_est": "2026-12-28T08:00:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "07:00",
-      "sport": "Calcio",
-      "competition": "A-League Women",
-      "title": "Western Sydney Wanderers FC - Canberra United FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-28:macarthur-sydney",
-      "start_utc": "2026-12-28T08:00:00Z",
-      "end_utc_est": "2026-12-28T10:00:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "09:00",
-      "sport": "Calcio",
-      "competition": "A-League",
-      "title": "Sydney FC - Macarthur FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_5_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -5492,6 +6018,18 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "belgio_vtm_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5500,6 +6038,94 @@
         {
           "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "snooker_&_darts:2026-12-28:british_seniors_open",
+      "start_utc": "2026-12-28T12:50:00Z",
+      "end_utc_est": "2026-12-28T16:20:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "13:50",
+      "sport": "Snooker & Darts",
+      "competition": "British Seniors Open",
+      "title": "British Seniors Open",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_f1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "bob_&_skeleton:2026-12-28:coppa_del_mondo_obdach_winterleiten_aut_austria",
+      "start_utc": "2026-12-28T14:55:00Z",
+      "end_utc_est": "2026-12-28T16:25:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "15:55",
+      "sport": "Bob & Skeleton",
+      "competition": "Coppa del Mondo • Obdach-Winterleiten (AUT) (Austria)",
+      "title": "Slittino - Obdach-Winterleiten (AUT) (Austria)",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -5608,10 +6234,34 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "germania_nitro",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_disney_plus_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5653,6 +6303,18 @@
       "note": "",
       "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "belgio_vtm_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",

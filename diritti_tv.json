@@ -1,7 +1,23 @@
 {
-  "aggiornato": "26/12/2026 00:07",
+  "aggiornato": "26/12/2026 12:57",
   "totale": 60,
   "notizie": [
+    {
+      "titolo": "DAZN trasmette gratuitamente questo fine settimana le dieci partite del Santo Stefano di Premier League: gli orari e dove vederle",
+      "titolo_orig": "DAZN emite gratis este fin de semana los diez partidos del Boxing Day de la Premier League: horarios y dónde verlos",
+      "riassunto": "Il motivo",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV2xWWkxQWFJjbDl3S1RWLWVmeWU1RnVhMmxXZ1JOb2RVeXNuZHRJaVhlOXFLblpKWl9wdjAxUmdfN1VXZGdNb1hJNmtSM3hOWk1ZeXNUMzgtQlBTMkpSelZQaEZ4bTBXd3otY1plZ1dfTE5idkE3M0x6ckN5Y21rd3gxN0ViYWpaTEVKR2VJZFViNkl3VGhDbTlON0poeXkxbDV5MXptWWpFOXE2d0UyYTdhUW5YMi1DTk5LcndFRFNkYm5iQTFFNHNnOERONGoxXzlhMzRDby1GdjdmZnJOYm1Kb04zcVZnR0N4WUlRbHNqY2N3N1lTdnZQc9IBjwJBVV95cUxNemh6ck1ZdHJPcjJwV2d3Ujd2Mm55bi1ubG9KOEY4SW5aZHJiV3pYSVBJVG43R1FkWHFLX1dsQUlxdF9nWGVqWDNNajUtbDRzcUZKTUFrR0hFY3dKM2ppR1BXMlJHNUJsT3MwNFRtVmRQMUkxWXc4Tk1NY3NJZEJFMm1NUVBKTkFXQjRnaTR0RlZOZWZsZmxRMER0ZWhZX1E5WVAwa2g0Q2o4bmwwQjAwaGZ5WWJUZzk2ZHMzN1VHQ00xUm83VERhWkctWlktNXFZY1dvWDlzd0ItZXU3cU1KSmItbV9qN0ZteC1DNU1UTE5FQ3U3aEdnSFg5S1ZXYVB2dkhNSWh4ajkxSFlvdVdF?oc=5",
+      "fonte": "La Razón",
+      "categoria": "COPPE",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798272019,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "DAZN trasmette oggi gratuitamente le cinque partite dell'NBA di Natale: gli orari e dove vederle",
       "titolo_orig": "DAZN emite hoy gratis los cinco partidos de la NBA en Navidad: horarios y dónde verlos",
@@ -461,22 +477,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Skydance rende DMAX & Co. disponibile su Pluto TV",
-      "titolo_orig": "Skydance macht DMAX & Co. bei Pluto TV verfügbar",
-      "riassunto": "Dopo l'acquisizione di Warner Bros. Discovery da parte di Skydance, i canali TV gratuiti DMAX, TLC, HGTV e Tele 5 vengono ora distribuiti anche tramite la piattaforma di streaming Pluto TV. Ci sono anche tre canali VoD.",
-      "url": "https://www.dwdl.de/nachrichten/109053/skydance_macht_dmax__co_bei_pluto_tv_verfuegbar/",
-      "fonte": "DWDL.de",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "21/12/2026",
-      "ora_str": "15:48",
-      "ts": 1797864480,
-      "canali": [
-        "Pluto TV"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Coppa d’Africa 2027 in diretta TV: Sportitalia si aggiudica i diritti battendo DAZN e Sky Sport",
       "titolo_orig": "",
       "riassunto": "La Coppa d’Africa 2027 sarà trasmessa in diretta e in chiaro, ancora da Sportitalia. L’emittente italiana si è infatti aggiudicata i diritti televisivi della prossima edizione della principale competizione calcistica...",
@@ -491,22 +491,6 @@
         "DAZN",
         "Sky Sport",
         "Sportitalia"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Mondiali su Netflix, dagli USA pressioni sulla FIFA per le partite in chiaro",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjU5azVuX3ZvcXdKUEU0T3BlTTJiVm11RnRFTWVKUjNOZVZ2MzdfNk5MSXdIWDhJZUxMOUVKdl9waDVKQlYyRkVZOExQT1ZqLTdEamx5VjdKZ0N0R1Z2a3JfWGZTcGZHSTMyUm51Y2hhSnlGWEx0am81bFpXTExWTkFUdzR2ZXJ5YTBJQ0Qtd0NoMG1ZbDhvZ2dDdw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "19/12/2026",
-      "ora_str": "10:47",
-      "ts": 1797673639,
-      "canali": [
-        "Netflix"
       ],
       "lingua": "IT"
     },
@@ -541,38 +525,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
-      "titolo_orig": "Selon le directeur général de LFP Media, «il n'y a pas eu de précipitation» dans l'attribution des droits TV de la Ligue 1 à beIN Sports",
-      "riassunto": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdzlLSUl3ZUZjdjhqaXFrcGRfNEl4T3k0SzNIcjlMXzFwckVoTnIwRlJpdE90YnJIRGhjbUl5V01CblpkYjBBaExsTTI0cW8yaFpkdnc1Z2ZlLTYzLTF2YVRfazJVYUppTnZ6cUhfZlE5SlJqZ01sRHVVcWdHaG1rZ0duOUtmNzNwN0tOLXBQX0RmajgzaTJjRHZlMXJiTm5aZEhHZmNNQ19tQWlmRGZDQmJCY1l4eld0QUFZNDR3X20tNUc5NW5RSEJZSDhtRVFrTXNqOXVYWmtKTHNYVzQtcmJqekZlRExBVGlOY3VZS1dWemk1NXhLcXZRU0xnOWVXb0p0V09mdnBKMnhUMUFj?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "17:35",
-      "ts": 1797525335,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Serie B, la sfida Hellas Verona-Cremonese sarà visibile gratuitamente su DAZN",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTVYQ2ZWSUVpTXNXSWp6S0ZmUEo1QkdmSkxtaHh1NEU1NEZ1akdJY2c4amxDMkZQV29wMnFvSHhHa3NCTEZXc0VHLS1xTGZWemFITkJWNlU0RzZzQmUxczh0OGZGYlNaQjhnRWV6V1hwVFdKZGJEMF9vWXN2MzdFZjBCZ1pBcVhZ?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "17/12/2026",
-      "ora_str": "15:59",
-      "ts": 1797519547,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Il 2026 in rassegna: l’anno del business sportivo in affari",
       "titolo_orig": "2026 in review: The sports business year in deals",
       "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
@@ -589,20 +541,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend",
+      "titolo": "Serie B, la sfida Hellas Verona-Cremonese sarà visibile gratuitamente su DAZN",
       "titolo_orig": "",
       "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTVYQ2ZWSUVpTXNXSWp6S0ZmUEo1QkdmSkxtaHh1NEU1NEZ1akdJY2c4amxDMkZQV29wMnFvSHhHa3NCTEZXc0VHLS1xTGZWemFITkJWNlU0RzZzQmUxczh0OGZGYlNaQjhnRWV6V1hwVFdKZGJEMF9vWXN2MzdFZjBCZ1pBcVhZ?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
       "italia": true,
       "data_str": "17/12/2026",
-      "ora_str": "10:45",
-      "ts": 1797500717,
+      "ora_str": "09:00",
+      "ts": 1797494400,
       "canali": [
         "DAZN"
       ],
-      "lingua": "IT"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Diritti TV L1: email fastidiosa, garanzia finanziaria di beIN Sports non ricevuta, rientro di Canal+… Cosa ricordare dell'audizione al Senato",
@@ -617,6 +569,22 @@
       "ts": 1797494400,
       "canali": [
         "Canal+",
+        "beIN Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
+      "titolo_orig": "Selon le directeur général de LFP Media, «il n'y a pas eu de précipitation» dans l'attribution des droits TV de la Ligue 1 à beIN Sports",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdzlLSUl3ZUZjdjhqaXFrcGRfNEl4T3k0SzNIcjlMXzFwckVoTnIwRlJpdE90YnJIRGhjbUl5V01CblpkYjBBaExsTTI0cW8yaFpkdnc1Z2ZlLTYzLTF2YVRfazJVYUppTnZ6cUhfZlE5SlJqZ01sRHVVcWdHaG1rZ0duOUtmNzNwN0tOLXBQX0RmajgzaTJjRHZlMXJiTm5aZEhHZmNNQ19tQWlmRGZDQmJCY1l4eld0QUFZNDR3X20tNUc5NW5RSEJZSDhtRVFrTXNqOXVYWmtKTHNYVzQtcmJqekZlRExBVGlOY3VZS1dWemk1NXhLcXZRU0xnOWVXb0p0V09mdnBKMnhUMUFj?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797494400,
+      "canali": [
         "beIN Sports"
       ],
       "lingua": "Tradotta IT"
@@ -698,20 +666,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV Ligue 1: la vicepresidente del consiglio di vigilanza dell'OM messa con la museruola dalla LFP dopo la sua convocazione al Senato?",
-      "titolo_orig": "Droits TV de la Ligue 1: la vice-présidente du conseil de surveillance de l'OM muselée par la LFP après sa convocation au Sénat?",
-      "riassunto": "RMC Sport",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPajNkZ29Cb3piekNuV0RJeDJVSDE1Z0c4SXlqeUItTzQ0N1pZUU43TlpNOEZVNVZMcU5sTnhhUTBPeGx4QV92UVI4WHNjNm5nZGNnRloydkJ6T21sR05KOS1tMGNLNHhkS0NfSFc0UkFyalpTX3h3ekJtdTJ4eDJBTWFqMGV4b1pPeXY0WThncXlRc2Q5ZG5FQ2tZRUJzT3dZejY3bjNMUmhjUjUyRllXUWd2TThST2lnN0dxaWROX1ljeVRfeHd5MnBlOHl1Z1gyYW9NRjUwZ3NxUk5JYlFqUzlpRzJST1hrb1B0eg?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Coppa Italia 2026/27: in esclusiva assoluta su Mediaset altri due ottavi di finale",
       "titolo_orig": "",
       "riassunto": "Corriere dello Sport",
@@ -725,6 +679,22 @@
       "canali": [
         "Corriere dello Sport",
         "Mediaset"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Serie A, come vedere Lazio Roma in chiaro e gratis su DAZN: tutte le info",
+      "titolo_orig": "",
+      "riassunto": "Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sa3czb3BrVXZHZF85dWxJQVdpSVFpbFVTQ3hYcHkxRzZpYWtPTVY1X3hwN2NyQzZucHQtWFBwUHBYVjgtbzJXc2xuVkQxeF83NDhtMnZXRzJPR3E1b1VIeURSMnhYakN1anlrelZsX0J3S1JGTEVaSy1ZYmQ1b2M?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "13/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797148800,
+      "canali": [
+        "DAZN"
       ],
       "lingua": "IT"
     },
@@ -945,6 +915,34 @@
       "canali": [
         "beIN Sports"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Bruno Genesio insoddisfatto dell'importo dei diritti tv della Ligue 1: \"Non possiamo essere contenti di avere 300 milioni quando circa dieci anni fa c'erano 600 milioni di euro\"",
+      "titolo_orig": "Bruno Genesio insatisfait du montant des droits TV de la Ligue 1: « On ne peut pas se réjouir d'avoir 300 millions alors qu'il y avait 600 millions d'euros il y a une dizaine d'années »",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNWDBnaFlDOWxJNUxBR2tzQXE5TlVmNzNBbWd3MGFhcWlIRERZeWI3Vmx4MXR2QlVEa3ROUWZvNnByTVZ2eVM0TW1hM21GTWpHckFIWXNMZG04YWFia3FEU25tWlh2RHFkaHdnRGFVTlhMbEZtMHlYYk9FSmhRcHh0djktbFk4dFZBSGxiVHlMbzVwVGYxR1BXYXZGZlBULVJkRFdMN0ZHMmQ2eHVKV2ptMzl3S3djem5xT2l0alNTTEt6Y1l3SVZXemc1M0ZTSGVRT3k1R3RlV3FhTTc4djU4QmhUTlhjM08yaktOVUJxVjFNbGE0a0EzLVU3TEZIeVRNS2dacFVTUGt3czg4UjJ2MF9LdXg2QzZuYlhRWFozVWsyYnNhODhsMDRFYUFRM1pTVnNMYWo2dDVtVGFjQ0lPWVV1THdwNFdSWDFVU1lsS2k?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Davvero i diritti TV della Ligue 1 equivalgono a quelli del Campionato turco?",
+      "titolo_orig": "Les droits TV de la Ligue 1 sont-ils vraiment équivalents à ceux du Championnat turc?",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVpEUHhmRUlrQjFwc0QzVkppZTlUWFNZODJqYnZKN281SS03SHZUWlJ4OEJ5dTBHS3J1YTBmc3p6TUN6SWdQQ0ZCV1Uwd0NHQmdVQUR5MXFxMklvdW96SERPdmpaRFNQTnFaVGZkb1B4TlBsR2Z3SWNucjVQUTY2VmVZNzE4YkN2Q2ZMdFliYmxFcG1DdjRRWTZZN0JoY3p0TzFvNGJqTVhNQnVUUjJ3dEJrLVpxdkRPVm9zRFlGcHZsZ1U0RWt1YndVTkNXQQ?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "canali": [],
       "lingua": "Tradotta IT"
     }
   ]

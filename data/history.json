@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T23:04:53.450870Z",
+  "updated_at_utc": "2026-12-26T11:55:53.463017Z",
   "retention_days": 30,
-  "count": 227,
+  "count": 240,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -96,7 +96,15 @@
       "start_utc": "2026-12-26T03:30:00Z"
     },
     {
+      "sig": "tennis|tennis-thesixsemifinalerybakinasabalenka|",
+      "start_utc": "2026-12-26T05:00:00Z"
+    },
+    {
       "sig": "cricket|citizensbank-sevenrings|",
+      "start_utc": "2026-12-26T06:30:00Z"
+    },
+    {
+      "sig": "cricket|peshawarmarkhors-peshawarpanthers|",
       "start_utc": "2026-12-26T06:30:00Z"
     },
     {
@@ -112,12 +120,20 @@
       "start_utc": "2026-12-26T08:40:00Z"
     },
     {
+      "sig": "tennis|tennis-thesixsemifinaleandreevaswiatek|",
+      "start_utc": "2026-12-26T09:30:00Z"
+    },
+    {
       "sig": "basket|denizli-fenerbahce|",
       "start_utc": "2026-12-26T10:00:00Z"
     },
     {
       "sig": "cricket|melbournestars-perthscorchers|",
       "start_utc": "2026-12-26T10:15:00Z"
+    },
+    {
+      "sig": "cricket|bluestar-fortune|",
+      "start_utc": "2026-12-26T12:00:00Z"
     },
     {
       "sig": "calcio|aldershot-woking|",
@@ -344,6 +360,10 @@
       "start_utc": "2026-12-26T15:00:00Z"
     },
     {
+      "sig": "pallavolo|femminile-macerataconsolini|w",
+      "start_utc": "2026-12-26T15:00:00Z"
+    },
+    {
       "sig": "rugby|cardiffrugby-dragons|",
       "start_utc": "2026-12-26T15:00:00Z"
     },
@@ -357,6 +377,10 @@
     },
     {
       "sig": "basket|flyerswels-swansgmundenauswels|",
+      "start_utc": "2026-12-26T16:00:00Z"
+    },
+    {
+      "sig": "cricket|indiawomen-southafricawomen|w",
       "start_utc": "2026-12-26T16:00:00Z"
     },
     {
@@ -377,6 +401,10 @@
     },
     {
       "sig": "pallavolo|civitanova-ranaverona|",
+      "start_utc": "2026-12-26T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|superlegacivitanovaverona|",
       "start_utc": "2026-12-26T17:30:00Z"
     },
     {
@@ -406,6 +434,10 @@
     {
       "sig": "basket|virtusbolognaderthonabasket|",
       "start_utc": "2026-12-26T18:50:00Z"
+    },
+    {
+      "sig": "basket|serieavirtusbolognatortona|",
+      "start_utc": "2026-12-26T19:00:00Z"
     },
     {
       "sig": "football americano|jamesmadisondukes-pittsburghpanthers|",
@@ -462,6 +494,10 @@
     {
       "sig": "snooker & darts|britishseniorsopen|",
       "start_utc": "2026-12-26T23:00:00Z"
+    },
+    {
+      "sig": "cricket|aucklandwomen-northerndistrictswomen|w",
+      "start_utc": "2026-12-26T23:30:00Z"
     },
     {
       "sig": "motorsport|fimxtrialpamplona|",
@@ -534,6 +570,10 @@
     {
       "sig": "hockey su ghiaccio|sanjosesharks-vegasgoldenknights|",
       "start_utc": "2026-12-27T03:00:00Z"
+    },
+    {
+      "sig": "cricket|canterbury-otago|",
+      "start_utc": "2026-12-27T03:20:00Z"
     },
     {
       "sig": "nba|losangelesclippers-memphisgrizzlies|",
@@ -880,8 +920,20 @@
       "start_utc": "2026-12-28T08:00:00Z"
     },
     {
+      "sig": "cricket|adelaidestrikers-brisbaneheat|",
+      "start_utc": "2026-12-28T08:15:00Z"
+    },
+    {
       "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
       "start_utc": "2026-12-28T12:30:00Z"
+    },
+    {
+      "sig": "snooker & darts|britishseniorsopen|",
+      "start_utc": "2026-12-28T12:50:00Z"
+    },
+    {
+      "sig": "bob & skeleton|slittinoobdachwinterleitenautaustria|",
+      "start_utc": "2026-12-28T14:55:00Z"
     },
     {
       "sig": "calcio|braga-maritimo|",
