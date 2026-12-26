@@ -57,6 +57,8 @@ _EXCLUDED_DIV_RE = re.compile(
 _CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "7mate", "TVNZ Duke", "TVNZ+", "TNT Sports 1"}
 _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
+_SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
+_INTL_CUP_RE = re.compile(r"\b(?:champions\s+league|bcl|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b", re.I)
 
 _SPORT_RICH_NOTES: dict[str, str] = {
     "Sci Alpino": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
@@ -176,7 +178,7 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
         ev.note = "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia)."
         return
     if ev.sport == "Hockey su ghiaccio" and ("u20" in low or "world juniors" in low):
-        ev.note = "Mondiali IIHF Under 20 (World Juniors): il torneo natalizio più atteso per scoprire i futuri prospetti NHL."
+        ev.note = "Mondiali IIHF Under 20 (World Juniors): sfida tra i migliori prospetti mondiali verso il Draft NHL."
         return
     base = _SPORT_RICH_NOTES.get(ev.sport, "")
     if base:
@@ -229,7 +231,7 @@ def _seed_events_from_fixtures(
             if ch:
                 ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", pre_game_min=0, source_kind="fixture_api"))
         elif fx.source == "iihf_u20":
-            for ch_n, ch_c in (("ČT sport Plus (iVysílání)", "Rep. Ceca"), ("TSN 1", "Canada")):
+            for ch_n, ch_c in (("ČT sport Plus (iVysílání)", "Rep. Ceca"), ("TSN 1", "Canada"), ("NHL Network", "USA")):
                 ch = cfg.resolve_channel(ch_n, country=ch_c)
                 if ch:
                     ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier=ch.tier, pre_game_min=0, source_kind="fixture_api"))
@@ -312,12 +314,17 @@ def match_and_validate(
             fx_by_sport_pair[(fx.sport, pk)].append(fx)
             pair_list_by_sport[fx.sport].append(pk)
 
-    # Indice occupazione EPG ufficiale: se l'XMLTV mostra un altro evento LIVE su un canale,
-    # non accettiamo proposte conflittuali di fotmob_tv sullo stesso canale/ora (es. Arena Premium 2 RS!)
+    # Indice occupazione EPG ufficiale: evita conflitti fantasma (es. Arena Premium 2 RS sui Rangers)
     epg_live_busy: dict[str, list[tuple[datetime, str, tuple[str, str] | None]]] = defaultdict(list)
     for s in sightings:
         if s.source_kind == "epg_xmltv" and (s.has_live_flag or s.pair is not None) and not cfg.global_block_re.search(f"{s.competition} {s.title}"):
             epg_live_busy[s.channel_id].append((s.start_utc, s.sport, s.pair))
+
+    # Mappa temporale per rilevare repliche in loop dello stesso match sullo stesso canale nello stesso giorno (es. Sabah-Rytas 16:00 e 20:00)
+    channel_pair_times: dict[tuple[str, str, tuple[str, str]], list[datetime]] = defaultdict(list)
+    for s in sightings:
+        if s.pair is not None:
+            channel_pair_times[(s.date_local, s.channel_id, s.pair)].append(s.start_utc)
 
     slots_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
     rest_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
@@ -446,6 +453,12 @@ def match_and_validate(
         if has_past_year(f"{s.competition} {s.title}", cfg.now_local):
             _reject(s, "past_year")
             continue
+
+        # Protezione anti-falso-positivo Boxe: niente partite di calcio classificate come Boxe
+        if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+            _reject(s, "wrong_sport_match")
+            continue
+
         if s.sport in ("Calcio", "Cricket") and _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
             _reject(s, "excluded_division")
             continue
@@ -455,6 +468,13 @@ def match_and_validate(
         if not (cfg.window_start_utc <= s.start_utc <= cfg.window_end_utc):
             _reject(s, "out_of_window")
             continue
+
+        # Rilevamento repliche in loop sullo stesso canale (es. Sabah-Rytas mandato alle 16:00 e alle 20:00)
+        if s.pair is not None:
+            all_t = channel_pair_times.get((s.date_local, s.channel_id, s.pair), [])
+            if len(all_t) > 1 and s.start_utc > min(all_t):
+                _reject(s, "same_day_repeat")
+                continue
 
         fx_hit, pre_min, fx_err = _find_fixture_match(s)
         if fx_hit is not None:
@@ -659,10 +679,13 @@ def match_and_validate(
         has_trusted = any(x.source_kind in ("editorial", "api_trusted") for x in group)
         rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
 
+        # Le coppe internazionali (BCL, Eurolega, Champions Cup) NON possono saltare il quorum su un singolo canale straniero!
+        is_intl_cup = bool(_INTL_CUP_RE.search(f"{rep.competition} {rep.title} {rep.raw_text}"))
         known_domestic_live = (
             rep.has_live_flag
             and rep.sport_only
             and rep.pair is not None
+            and not is_intl_cup
             and sp in ("Basket", "Pallavolo", "Hockey su ghiaccio", "Pallamano", "Pallanuoto", "Cricket")
         )
         if not has_trusted and not known_domestic_live and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
