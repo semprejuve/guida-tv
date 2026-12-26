@@ -16,7 +16,7 @@ on:
       - 'manual_events.json'
       - '*.md'
   schedule:
-    - cron: '23 6,9,13,18,21 * * *' # 07:23, 10:23, 14:23, 19:23, 22:23 CET
+    - cron: '23 6,8,10,12,14,16,18,20,22 * * *' # Ogni 2 ore: 07:23 → 23:23 CET
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -35,12 +35,9 @@ env:
   TZ: "Europe/Rome"
 
 jobs:
-  build:
+  pipeline_tv:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: write
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -87,31 +84,12 @@ jobs:
           FORCE_REFRESH: ${{ steps.meta.outputs.force }}
         run: python -u -m pipeline.main
 
-      - name: Esegui sezioni extra (non bloccante)
-        if: hashFiles('sezioni_extra.py') != ''
-        run: |
-          if ! python -u sezioni_extra.py; then
-            echo "⚠️ Errore parziale in sezioni_extra.py (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
-          fi
-
-      - name: Valida output e scrivi riepilogo
+      - name: Valida output TV e scrivi riepilogo
         run: |
           python - <<'EOF'
-          import json, os, shutil, sys
+          import json, os, sys
 
           REQUIRED = ["data/events.json", "data/channels.json", "data/health.json"]
-          OPTIONAL = [
-              "data/debug_rejected.json",
-              "data/history.json",
-              "diritti_tv.json",
-              "notizie_sport.json",
-              "basket_italia.json",
-              "calciomercato.json",
-              "sport_usa.json",
-              "fantasy_usa.json",
-              "cache_traduzioni.json",
-          ]
-
           for path in REQUIRED:
               if not os.path.exists(path) or os.path.getsize(path) < 5:
                   print(f"❌ Errore critico: {path} mancante o vuoto")
@@ -125,21 +103,6 @@ jobs:
           if len(events) == 0:
               print("❌ Errore critico: 0 eventi validati in data/events.json")
               sys.exit(1)
-
-          os.makedirs("/tmp/guida_out/data", exist_ok=True)
-          for path in REQUIRED + OPTIONAL:
-              if not os.path.exists(path):
-                  continue
-              try:
-                  with open(path, "r", encoding="utf-8") as f:
-                      json.load(f)
-                  dest = os.path.join("/tmp/guida_out", path)
-                  os.makedirs(os.path.dirname(dest), exist_ok=True)
-                  shutil.copy2(path, dest)
-              except Exception as e:
-                  print(f"⚠️ {path} non valido ({e}), ignorato.")
-                  if path in REQUIRED:
-                      sys.exit(1)
 
           summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary_path:
@@ -179,6 +142,101 @@ jobs:
                   sf.write("\n".join(lines) + "\n")
           EOF
 
+      - name: Carica dati TV
+        uses: actions/upload-artifact@v4
+        with:
+          name: tv-data
+          path: data/
+          retention-days: 1
+
+  extra_news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    if: hashFiles('sezioni_extra.py') != ''
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Installa dipendenze news
+        run: pip install --no-cache-dir requests beautifulsoup4 curl_cffi
+
+      - name: Esegui sezioni extra
+        run: |
+          if ! python -u sezioni_extra.py; then
+            echo "⚠️ Errore parziale in sezioni_extra.py (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Filtra JSON validi
+        run: |
+          python - <<'EOF'
+          import json, os, shutil
+          os.makedirs("/tmp/news_out", exist_ok=True)
+          FILES = [
+              "diritti_tv.json",
+              "notizie_sport.json",
+              "basket_italia.json",
+              "calciomercato.json",
+              "sport_usa.json",
+              "fantasy_usa.json",
+              "cache_traduzioni.json",
+          ]
+          for path in FILES:
+              if not os.path.exists(path):
+                  continue
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      json.load(f)
+                  shutil.copy2(path, os.path.join("/tmp/news_out", path))
+              except Exception as e:
+                  print(f"⚠️ {path} non valido ({e}), ignorato.")
+          EOF
+
+      - name: Carica dati news
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-data
+          path: /tmp/news_out/
+          if-no-files-found: ignore
+          retention-days: 1
+
+  publish_and_deploy:
+    needs: [pipeline_tv, extra_news]
+    if: ${{ always() && needs.pipeline_tv.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Scarica dati TV
+        uses: actions/download-artifact@v4
+        with:
+          name: tv-data
+          path: data/
+
+      - name: Scarica dati news
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: news-data
+          path: .
+
       - name: Salva dati aggiornati su main
         run: |
           git config user.name "Robottino Guida TV"
@@ -187,8 +245,6 @@ jobs:
           git fetch origin main
           git pull --rebase --autostash origin main
 
-          mkdir -p data
-          cp -r /tmp/guida_out/. .
           git add -A data/
           for f in diritti_tv.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json cache_traduzioni.json; do
             if [ -f "$f" ]; then git add "$f"; fi
@@ -225,16 +281,6 @@ jobs:
         with:
           path: '_site'
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - name: Pubblica sito online
         id: deployment
         uses: actions/deploy-pages@v5
