@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:37",
+  "aggiornato": "26/12/2026 13:43",
   "totale": 60,
   "notizie": [
     {
@@ -161,7 +161,7 @@
     {
       "titolo": "DAZN esplora le opzioni di vendita",
       "titolo_orig": "DAZN exploring sales options",
-      "riassunto": "DAZN sta esplorando opzioni strategiche che potrebbero includere la vendita dell’attività, secondo diversi rapporti. Le opzioni sul tavolo includono una fusione e delle partnership. Si dice inoltre che la società stia ancora valutando un'offerta pubblica iniziale. Il servizio di streaming sportivo, che nonostante abbia un valore di circa 16 miliardi di sterline (19,1 miliardi di euro).",
+      "riassunto": "DAZN sta esplorando opzioni strategiche che potrebbero includere la vendita dell’azienda, secondo diversi rapporti. Le opzioni sul tavolo includono una fusione e delle partnership. Si dice inoltre che la società stia ancora valutando un'offerta pubblica iniziale. Il servizio di streaming sportivo, che nonostante abbia un valore di circa 16 miliardi di sterline (19,1 miliardi di euro).",
       "url": "https://www.advanced-television.com/2026/12/24/dazn-exploring-sales-options/",
       "fonte": "Advanced Television",
       "categoria": "MEDIA",
@@ -492,7 +492,7 @@
     {
       "titolo": "CFP Draws 10M Viewers Per Game but Remains No Match for NFL",
       "titolo_orig": "",
-      "riassunto": "Il numero di spettatori per le quattro partite del primo turno dei College Football Playoff è aumentato leggermente rispetto alla scorsa stagione, ma il CFP ancora una volta non è stato all'altezza dell'azione NFL di fine stagione contro cui si è scontrata per il terzo anno consecutivo. Bills-Bears su CBS in prima serata è stato il gioco e il programma più visto di qualsiasi tipo sabato, attirando 21,9 milioni di spettatori su...",
+      "riassunto": "Il numero di spettatori per le quattro partite del primo turno dei College Football Playoff è aumentato leggermente rispetto alla scorsa stagione, ma ancora una volta il CFP non è stato all'altezza dell'azione NFL di fine stagione contro cui si è scontrata per il terzo anno consecutivo. Bills-Bears su CBS in prima serata è stato il gioco e il programma più visto di qualsiasi tipo sabato, attirando 21,9 milioni di spettatori su...",
       "url": "https://frontofficesports.com/article/cfp-draws-10m-viewers-per-game-but-remains-no-match-for-nfl/",
       "fonte": "Front Office Sports",
       "categoria": "EXTRA",
@@ -779,20 +779,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "12:01",
-      "ts": 1797591676,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
       "titolo": "FC Bayern-Werder Brema è in TV gratuita oggi?",
       "titolo_orig": "Läuft FC Bayern vs. Werder Bremen heute im Free-TV?",
       "riassunto": "DAZN",
@@ -949,6 +935,20 @@
       "canali": [
         "beIN Sports"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti TV Ligue 1: Shéhérazade Semsar-de Boisséson alla fine non sarà ascoltato dal Senato",
+      "titolo_orig": "Droits TV de la Ligue 1: Shéhérazade Semsar-de Boisséson ne sera finalement pas auditionnée par le Sénat",
+      "riassunto": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFZJMXdCVVk3c1FnUG5CTnR6VWNDeWhtOHlodHlaTmx3WW80SWlIbzc5YVZtOXRxQUFTUl8tQzltdmFrTEpwbUJWSDFwWWtsZXpmdXZGTVBNQWczOWhaNmMwVTV4WVdmOTh3Q3FSdmZ2b0RDRWlqT2UwMHAxS213SDJmMjg0OXFyb3BQVEhPeWtIdGVFX2hMWXhpOTNWU0gwaEE3R0YxTE5xXzVRQzJKX3EzVWNLMFJoa3hDbWdtTXY2YjZWNGFOZW50YW81bVhwT292bTJxc0JrS3htbTh0a1dvU1o4TGM?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "15/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797321600,
+      "canali": [],
       "lingua": "Tradotta IT"
     }
   ]
