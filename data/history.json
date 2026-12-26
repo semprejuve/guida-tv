@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T17:39:21.293146Z",
+  "updated_at_utc": "2026-12-26T17:47:58.524635Z",
   "retention_days": 30,
-  "count": 280,
+  "count": 284,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -144,6 +144,10 @@
       "start_utc": "2026-12-26T12:00:00Z"
     },
     {
+      "sig": "boxe|sat26thdecember2026championshipchampionshi|",
+      "start_utc": "2026-12-26T12:30:00Z"
+    },
+    {
       "sig": "calcio|aldershot-woking|",
       "start_utc": "2026-12-26T12:30:00Z"
     },
@@ -190,6 +194,14 @@
     {
       "sig": "cricket|bengalurustrikers-srinagarkeveer|",
       "start_utc": "2026-12-26T14:30:00Z"
+    },
+    {
+      "sig": "boxe|sat26thdecember2026leagueoneleagueoneboxin|",
+      "start_utc": "2026-12-26T15:00:00Z"
+    },
+    {
+      "sig": "boxe|sat26thdecember2026leaguetwoleaguetwoboxin|",
+      "start_utc": "2026-12-26T15:00:00Z"
     },
     {
       "sig": "calcio|accringtonstanley-tranmere|",
@@ -381,6 +393,10 @@
     },
     {
       "sig": "rugby|cardiffrugby-dragons|",
+      "start_utc": "2026-12-26T15:00:00Z"
+    },
+    {
+      "sig": "tennis|sat26thdecember2026leagueoneleagueoneboxin|",
       "start_utc": "2026-12-26T15:00:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T17:39:21.293146Z",
+  "generated_at_utc": "2026-12-26T17:47:58.524635Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -470,6 +470,86 @@
       "channel": "HBO Max IT",
       "country": "Italia",
       "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Cricket",
+      "title": "South Africa Women v India Women TV Channels and Start Time South Africa Women v India Women Women's T20 16:00 Sat 26th December 2026 Women's T20 Women's T20 South Africa Women v India Women Broadcast on",
+      "channel": "Sky Sports Cricket",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "17:00",
+      "sport": "Cricket",
+      "title": "South Africa Women v India Women TV Channels and Start Time South Africa Women v India Women Women's T20 16:00 Sat 26th December 2026 Women's T20 Women's T20 South Africa Women v India Women Broadcast on",
+      "channel": "Sky Sports Mix",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:30",
+      "sport": "Cricket",
+      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 2 23:30 Sat 26th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 2 Australia v New Zealand Broadcast on",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Live & Upcoming NFL",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:01",
+      "sport": "Football Americano",
+      "title": "New England Patriots @ New York Jets",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Live & Upcoming Cricket",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Auckland Hearts v Northern Brave (W)",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -5921,86 +6001,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Ciclismo",
-      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Namur: Donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "22:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Scottish Open: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
     }
   ]
 }
