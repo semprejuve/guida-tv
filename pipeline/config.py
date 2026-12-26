@@ -20,6 +20,8 @@ CACHE_DIR = ROOT_DIR / ".cache" / "guida_tv"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
+_QUALITY_SFX_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
+
 
 def slugify(text: str) -> str:
     norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
@@ -30,6 +32,10 @@ def slugify(text: str) -> str:
 
 def _norm_key(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "").strip().lower())
+
+
+def _strip_quality(text: str) -> str:
+    return _QUALITY_SFX_RE.sub("", _norm_key(text)).strip()
 
 
 def _load_yaml(path: Path) -> dict[str, Any]:
@@ -90,7 +96,7 @@ class EpgFeedConfig:
     tz: str
     epg_url: str
     epg_fallback_url: str = ""
-    timeout_sec: int = 20
+    timeout_sec: int = 18
     channels: list[ChannelConfig] = field(default_factory=list)
     auto_match_rules: list[AutoMatchRule] = field(default_factory=list)
 
@@ -156,7 +162,12 @@ class AppConfig:
         if ch.id in self.channels:
             return self.channels[ch.id]
         self.channels[ch.id] = ch
-        names = {_norm_key(ch.name), *(_norm_key(a) for a in ch.aliases if a)}
+        raw_names = {_norm_key(ch.name), *(_norm_key(a) for a in ch.aliases if a)}
+        names = set(raw_names)
+        for n in raw_names:
+            stripped = _strip_quality(n)
+            if stripped:
+                names.add(stripped)
         for n in names:
             self.by_country_alias[(ch.country, n)] = ch
             self.by_global_alias.setdefault(n, ch)
@@ -184,7 +195,7 @@ class AppConfig:
         )
 
     def _build_channels(self) -> None:
-        default_timeout = int(self.ch_defaults.get("http_timeout_sec", 20))
+        default_timeout = int(self.ch_defaults.get("http_timeout_sec", 18))
         countries = self.channels_raw.get("countries") or {}
 
         for country_key, c_cfg in countries.items():
@@ -275,6 +286,9 @@ class AppConfig:
             return True
         if low in ("nba league pass", "dazn nfl game pass"):
             return False
+        # Setanta: ammessa esclusivamente la versione Eurasia
+        if "setanta" in low and country != "Setanta Eurasia":
+            return True
         if any(rx.search(low) for rx in self.blocked_patterns):
             return True
         for home, rx in self.cross_border_res.items():
@@ -288,13 +302,22 @@ class AppConfig:
             if hit:
                 return hit
         key = _norm_key(name)
+        key_nq = _strip_quality(name)
         if country:
-            return self.by_country_alias.get((country, key))
-        return self.by_global_alias.get(key)
+            return (
+                self.by_country_alias.get((country, key))
+                or self.by_country_alias.get((country, key_nq))
+            )
+        return self.by_global_alias.get(key) or self.by_global_alias.get(key_nq)
 
     def infer_tier(self, name: str, country: str = "") -> str:
         low = _norm_key(name)
-        if low in ("aci sport tv", "corriere dello sport", "sportface", "pallamanotv", "vivo azzurro tv", "fisg tv"):
+        if any(k in low for k in (
+            "aci sport tv", "corriere dello sport", "sportface", "pallamanotv",
+            "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv",
+            "ge tv", "cazétv", "cazetv", "tvnz+", "bbc iplayer", "sportytv",
+            "čt sport plus", "ct sport plus", "ivysílání", "ivysilani", "tubi",
+        )):
             return "free"
         if "dazn free" in (country or "").lower() or "(youtube)" in low:
             return "free"
