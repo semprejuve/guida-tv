@@ -284,13 +284,13 @@ def _clean_rights_desc(desc, title, src_lbl, max_len=360):
     return (d[:max_len - 3].rsplit(" ", 1)[0] + "...") if len(d) > max_len else d
 
 
-def _enrich_missing_summaries(results, max_fetch=20, transl_cache=None):
+def _enrich_missing_summaries(results, max_fetch=24, transl_cache=None):
     missing = [it for it in results if len((it.get("riassunto") or "").strip()) < 35 and it.get("url") and "news.google.com" not in it["url"]][:max_fetch]
     if not missing:
         return
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
     futs = {ex.submit(_fetch_og_description, it["url"], 5): it for it in missing}
-    done, _ = concurrent.futures.wait(futs, timeout=18)
+    done, _ = concurrent.futures.wait(futs, timeout=20)
     for fut in done:
         it = futs[fut]
         try:
@@ -305,7 +305,7 @@ def _enrich_missing_summaries(results, max_fetch=20, transl_cache=None):
 
 
 # ==============================================================================
-# SEZIONE 1: DIRITTI SPORTIVI
+# SEZIONE 1: DIRITTI SPORTIVI (incl. DAZN Free, ABEMA JP, ZEE5 IN, Golazo, BR YT)
 # ==============================================================================
 
 RIGHTS_KW_RE = re.compile(
@@ -315,13 +315,13 @@ RIGHTS_KW_RE = re.compile(
     r"broadcast\s+rights|media\s+rights|tv\s+rights|streaming\s+rights|rights\s+deal|acquires?|secures?|buys?|sale|merger|extends?|renews?|tender|free-to-air|fast\s+channel|pluto\s*tv|"
     r"droits\s+tv|droits\s+de\s+diffusion|diffuseur|en\s+clair|"
     r"derechos\s+tv|derechos\s+audiovisuales|derechos|adquiere|compra|emite|emitir[áa]|en\s+abierto|zona\s+dakar|acuerdo|"
-    r"direitos\s+tv|direitos\s+de\s+transmiss[ãa]o|übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|sportrechte|free-tv|primetime|handball-?wm|weltmeisterschaft)\b",
+    r"direitos\s+tv|direitos\s+de\s+transmiss[ãa]o|transmiss[ãa]o\s+ao\s+vivo|gr[áa]tis|übertragungsrechte|fernsehrechte|medienrechte|tv-rechte|sportrechte|free-tv|primetime|handball-?wm|weltmeisterschaft|partnership|free\s+to\s+stream)\b",
     re.I,
 )
 
 SPORT_OR_COMP_RE = re.compile(
     r"\b(?:dazn|sky|rai|mediaset|tv8|eurosport|discovery|prime\s+video|netflix|disney|corriere\s+dello\s+sport|"
-    r"prosieben|sat\.?1|ard\b|zdf\b|rtl\b|sport1|cayo\s*tv|ge\s*tv|tvnz|tubi|"
+    r"prosieben|sat\.?1|ard\b|zdf\b|rtl\b|sport1|cayo\s*tv|ge\s*tv|caz[ée]\s*tv|tvnz|tubi|abema|zee5|golazo|"
     r"serie\s*a|serie\s*b|coppa\s+italia|supercoppa(?:\s+(?:di\s+turchia|turca))?|s[üu]per\s*kupa|"
     r"champions\s+league|europa\s+league|conference\s+league|premier\s+league|la\s*liga|laliga|bundesliga|ligue\s*1|"
     r"formula\s*1|f1\b|motogp|superbike|dakar|rally|wrc|nba|nfl|nhl|mlb|tennis|volley|superlega|rugby|hockey|world\s+juniors?|pallamano|handball|olimpi|mondiali|wm\b|pluto\s*tv|sport)\b",
@@ -336,19 +336,23 @@ TRUSTED_GN_DOMAINS = {
     "repubblica.it", "corriere.it", "ansa.it", "agi.it", "rainews.it", "sky.it", "sportitalia.it", "tvblog.it", "davidemaggio.it",
     "advanced-television.com", "broadbandtvnews.com", "sportspro.com", "sportbusiness.com", "sportcal.com",
     "sportsmediawatch.com", "frontofficesports.com", "awfulannouncing.com", "sportico.com", "reuters.com",
-    "bbc.com", "bbc.co.uk", "theguardian.com", "skysports.com", "espn.com", "variety.com",
+    "bbc.com", "bbc.co.uk", "theguardian.com", "skysports.com", "espn.com", "variety.com", "nfl.com",
     "lequipe.fr", "mediasportif.fr", "rmcsport.bfmtv.com", "dwdl.de", "digitalfernsehen.de", "quotenmeter.de",
     "sport1.de", "ran.de", "prosieben.de",
     "larazon.es", "mundoplus.tv", "2playbook.com", "palco23.com", "dazn.com", "dazngroup.com",
     "marca.com", "as.com", "mundodeportivo.com", "sport.es", "elpais.com", "elmundo.es",
     "mktesportivo.com", "globo.com", "indiantelevision.com", "sportsmintmedia.com", "rogerssportsandmedia.com",
+    "abema.tv", "zee5.com", "cbssports.com", "yahoo.com", "sports.yahoo.com",
 }
 
-AUTHORITATIVE_MEDIA_KEYS = ("sport in tv", "calcio e finanza", "digital-news", "sporteconomy", "dday", "reuters", "sportspro", "sportbusiness", "sportcal", "broadband tv news", "advanced television", "sports media watch", "front office sports", "sportico", "mundoplus", "2playbook", "palco23", "la razón", "la razon", "dazn", "corriere dello sport", "dwdl", "quotenmeter")
+AUTHORITATIVE_MEDIA_KEYS = ("sport in tv", "calcio e finanza", "digital-news", "sporteconomy", "dday", "reuters", "sportspro", "sportbusiness", "sportcal", "broadband tv news", "advanced television", "sports media watch", "front office sports", "sportico", "mundoplus", "2playbook", "palco23", "la razón", "la razon", "dazn", "corriere dello sport", "dwdl", "quotenmeter", "mktesportivo", "sportsmint", "indian television")
 
 
 def _build_guide_channel_patterns():
     return [
+        ("ABEMA (JP)", r"\babema\b"),
+        ("ZEE5 (IN)", r"\bzee5\b"),
+        ("CBS Sports Golazo", r"\bgolazo\b"),
         ("Corriere dello Sport", r"\bcorriere\s+dello\s+sport\b"),
         ("ProSieben", r"\bprosieben\b|\bpro7\b"),
         ("RTL / ARD / ZDF", r"\brtl\b|\bard\b|\bzdf\b"),
@@ -358,7 +362,7 @@ def _build_guide_channel_patterns():
         ("Prime Video", r"\bprime\s+video\b"), ("Netflix", r"\bnetflix\b"), ("Disney+", r"\bdisney\s*\+"),
         ("Sportitalia", r"\bsportitalia\b"), ("SuperTennis", r"\bsupertennis\b"), ("Pluto TV / Tubi", r"\bpluto\s*tv|\btubi\b"),
         ("Movistar+", r"\bmovistar\b"), ("RTVE / Teledeporte", r"\brtve|teledeporte\b"),
-        ("CayoTV / GE TV", r"\bcayo\s*tv|\bge\s*tv|\bcaz[ée]\s*tv\b"),
+        ("CayoTV / GE TV / CazéTV", r"\bcayo\s*tv|\bge\s*tv|\bcaz[ée]\s*tv\b"),
         ("Canal+", r"\bcanal\s*\+"), ("beIN Sports", r"\bbein\s*sports?\b"), ("ESPN", r"\bespn\b"),
         ("TNT Sports", r"\btnt\s+sports?\b"), ("ČT sport / iVysílání", r"\b(?:čt|ct)\s*sport|ivys[íi]l[áa]n[íi]\b"),
         ("TVNZ+", r"\btvnz\+?"), ("TSN / Sportsnet", r"\btsn\b|\bsportsnet\b"), ("YouTube", r"\byoutube\b"),
@@ -369,9 +373,9 @@ def _categorizza_diritti_news(full_txt, fonte):
     low = full_txt.lower()
     if re.search(r"\b(?:serie\s*a|serie\s*b|coppa\s+italia|supercoppa\s+italiana|corriere\s+dello\s+sport|rai|mediaset|tv8|dazn\s+italia|sky\s+italia|sportitalia|lba|superlega|auditel|italia)\b", low) or any(s in fonte.lower() for s in ("calcio e finanza", "sporteconomy", "digital-news", "sport in tv")):
         return "IT"
-    if re.search(r"\b(?:formula\s*1|f1\b|motogp|dakar|rally|superbike|olimpiad|sci|biathlon|tennis|nuoto|atletica|scherma|nhl|hockey|world\s+juniors?|pallamano|handball|nba|nfl|pluto\s*tv|tubi|prosieben)\b", low):
+    if re.search(r"\b(?:formula\s*1|f1\b|motogp|dakar|rally|superbike|olimpiad|sci|biathlon|tennis|nuoto|atletica|scherma|nhl|hockey|world\s+juniors?|pallamano|handball|nba|nfl|pluto\s*tv|tubi|prosieben|abema)\b", low):
         return "EXTRA"
-    if re.search(r"\b(?:champions|europa\s+league|conference|premier\s+league|laliga|bundesliga|ligue\s*1|supercoppa\s+turca|s[üu]per\s*kupa|uefa|fifa|mondiali)\b", low):
+    if re.search(r"\b(?:champions|europa\s+league|conference|premier\s+league|laliga|bundesliga|ligue\s*1|supercoppa\s+turca|s[üu]per\s*kupa|uefa|fifa|mondiali|zee5)\b", low):
         return "COPPE"
     return "MEDIA"
 
@@ -398,12 +402,17 @@ def aggiorna_diritti_tv():
         ("DWDL.de", "https://www.dwdl.de/rss/allethemen.xml"),
         ("MediaSportif FR", "https://www.mediasportif.fr/feed/"),
         ("DAZN Group Official", "https://dazngroup.com/feed/"),
+        ("Indian Television", "https://www.indiantelevision.com/feed"),
+        ("SportsMint Media", "https://sportsmintmedia.com/feed/"),
+        ("MktEsportivo BR", "https://www.mktesportivo.com/feed/"),
     ]
     gn_guide = [
         ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('("diritti tv" OR "diritti sportivi" OR "in chiaro" OR "valuta la vendita" OR vendita OR acquisisce) (DAZN OR Sky OR Rai OR Mediaset OR Prime OR Netflix OR Eurosport OR Sportitalia OR "Corriere dello Sport") when:21d') + "&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News DAZN Free", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "en abierto" OR "in chiaro" OR gratuito OR free) (NBA OR NFL OR "Premier League" OR NCAA OR Serie) when:14d') + "&hl=it&gl=IT&ceid=IT:it"),
         ("Google News SportInTV", "https://news.google.com/rss/search?q=" + quote_plus('site:sportintv.eu when:21d') + "&hl=it&gl=IT&ceid=IT:it"),
         ("Google News CeF", "https://news.google.com/rss/search?q=" + quote_plus('site:calcioefinanza.it (diritti OR DAZN OR Sky OR streaming OR vendita OR ascolti) when:14d') + "&hl=it&gl=IT&ceid=IT:it"),
         ("Google News DE-TV", "https://news.google.com/rss/search?q=" + quote_plus('(ProSieben OR ZDF OR ARD OR RTL OR DAZN) (Handball OR Übertragungsrechte OR "Free-TV" OR Primetime OR WM) when:21d') + "&hl=de&gl=DE&ceid=DE:de"),
+        ("Google News ABEMA-ZEE5", "https://news.google.com/rss/search?q=" + quote_plus('(ABEMA NFL OR ZEE5 ("Serie A" OR Bundesliga) OR "CBS Sports Golazo" OR CazéTV OR "GE TV") (free OR gratis OR rights OR streaming OR live) when:21d') + "&hl=en-US&gl=US&ceid=US:en"),
         ("Google News Turca-CdS", "https://news.google.com/rss/search?q=" + quote_plus('("Supercoppa turca" OR "Supercoppa di Turchia" OR "Süper Kupa") ("Corriere dello Sport" OR diretta OR streaming OR diritti OR YouTube) when:30d') + "&hl=it&gl=IT&ceid=IT:it"),
         ("Google News ES", "https://news.google.com/rss/search?q=" + quote_plus('(DAZN OR Movistar OR RTVE OR CayoTV OR Cuatro) ("derechos tv" OR "derechos audiovisuales" OR "en abierto" OR Dakar OR NFL) when:21d') + "&hl=es&gl=ES&ceid=ES:es"),
         ("Google News ES-Media", "https://news.google.com/rss/search?q=" + quote_plus('(site:mundoplus.tv OR site:palco23.com OR site:2playbook.com OR site:larazon.es) (DAZN OR Movistar OR derechos OR Dakar OR emisiones) when:21d') + "&hl=es&gl=ES&ceid=ES:es"),
@@ -415,7 +424,7 @@ def aggiorna_diritti_tv():
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
     futs = {ex.submit(_http_text, u, None, 10, False): src for src, u in rss_sources + gn_guide}
-    done, _ = concurrent.futures.wait(futs, timeout=42)
+    done, _ = concurrent.futures.wait(futs, timeout=45)
     for fut in done:
         src = futs[fut]
         try:
@@ -448,7 +457,7 @@ def aggiorna_diritti_tv():
             continue
         matched_chs = list(dict.fromkeys(lbl for lbl, pat in guide_patterns if re.search(pat, full, re.I)))
         is_it_orig = _looks_italian(title)
-        score = (0 if it.get("_is_gn") else 40) + (30 if any(k in src_lbl.lower() for k in AUTHORITATIVE_MEDIA_KEYS) else 0) + (15 if is_it_orig else 0) + (10 if desc_c else 0)
+        score = (0 if it.get("_is_gn") else 45) + (30 if any(k in src_lbl.lower() for k in AUTHORITATIVE_MEDIA_KEYS) else 0) + (15 if is_it_orig else 0) + (25 if len(desc_c) >= 60 else (10 if desc_c else 0))
         candidates.append({
             "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url,
             "fonte": src_lbl, "categoria": _categorizza_diritti_news(full, src_lbl),
@@ -473,7 +482,7 @@ def aggiorna_diritti_tv():
 
     selected.sort(key=lambda x: x["ts"], reverse=True)
     results = []
-    for item in selected[:60]:
+    for item in selected[:65]:
         if not item.get("_is_it_orig"):
             tr_t = _translate_rights_text(item["titolo"], transl_cache)
             if tr_t != item["titolo"]:
@@ -482,7 +491,7 @@ def aggiorna_diritti_tv():
         if item["riassunto"] and not _looks_italian(item["riassunto"]):
             item["riassunto"] = _translate_rights_text(item["riassunto"], transl_cache)
         results.append({k: v for k, v in item.items() if not k.startswith("_")})
-    _enrich_missing_summaries(results, max_fetch=18, transl_cache=transl_cache)
+    _enrich_missing_summaries(results, max_fetch=24, transl_cache=transl_cache)
     _save_transl_cache(transl_cache)
     with open(OUTPUT_DIRITTI, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
@@ -509,7 +518,6 @@ SPORT_NEWS_EXCL_RE = re.compile(
 )
 US_LEAGUES_ONLY_RE = re.compile(r"\b(?:nba|nfl|nhl|mlb|ncaa|super\s+bowl|march\s+madness|stanley\s+cup|world\s+series)\b", re.I)
 
-# Club/leghe estere da scartare nella sezione Notizie Sportive (ammessi solo se Italia/Eurolega!)
 _FOREIGN_CLUB_LEAGUE_RE = re.compile(
     r"\b(?:liga\s+endesa|\bacb\b|\bbsl\b|lnb\s+pro\s*a|vtb\s+united|orlen\s+basket|plusliga|tauron\s+liga|"
     r"turkey\s+bsl|fenerbahce|anadolu\s+efes|galatasaray|besiktas|panathinaikos|olympiacos|maccabi|partizan|"
@@ -565,7 +573,6 @@ def _classify_sport_news(txt):
             return "🏎️ Motori", sub
     for sub, pat in SQUADRA_SUBS:
         if re.search(pat, low):
-            # Per sport di squadra: niente news solo su club esteri (ammessi solo Italia o Eurolega)
             is_eurolega = bool(re.search(r"\b(?:eurolega|euroleague)\b", low))
             is_it = _is_italia_news(txt)
             if sub == "Basket (Serie A & Eurolega)":
@@ -649,7 +656,7 @@ def aggiorna_notizie_sport():
         macro, sub = _classify_sport_news(f"{src_lbl} {full}")
         if not macro:
             continue
-        score = (0 if it.get("_is_gn") else 40) + (12 if desc_c else 0) + (15 if _is_italia_news(full) else 0)
+        score = (0 if it.get("_is_gn") else 45) + (20 if len(desc_c) >= 60 else (10 if desc_c else 0)) + (15 if _is_italia_news(full) else 0)
         candidates.append({
             "titolo": title, "riassunto": desc_c, "url": url, "fonte": src_lbl or "Sport News",
             "categoria": macro, "sotto_categoria": sub, "italia": _is_italia_news(f"{full} {src_lbl}"),
@@ -672,7 +679,7 @@ def aggiorna_notizie_sport():
     deduped.sort(key=lambda x: x["ts"], reverse=True)
     basket_only = [it for it in deduped if "Basket" in (it.get("sotto_categoria") or "")][:35]
     results = deduped[:90]
-    _enrich_missing_summaries(results, max_fetch=18)
+    _enrich_missing_summaries(results, max_fetch=22)
 
     with open(OUTPUT_NOTIZIE, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
@@ -772,6 +779,7 @@ def aggiorna_calciomercato():
             item["riassunto"] = _translate_rights_text(item["riassunto"], transl_cache)
         results.append({k: v for k, v in item.items() if not k.startswith("_")})
     results = results[:45]
+    _enrich_missing_summaries(results, max_fetch=18, transl_cache=transl_cache)
     _save_transl_cache(transl_cache)
     with open(OUTPUT_CALCIOMERCATO, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
@@ -779,7 +787,7 @@ def aggiorna_calciomercato():
 
 
 # ==============================================================================
-# SEZIONE 4 & 5: SPORT USA e FANTASY USA (Alta qualità + enrichment + deduplica)
+# SEZIONE 4 & 5: SPORT USA e FANTASY USA (Alta qualità + anteprime complete)
 # ==============================================================================
 
 TRUSTED_USA_DOMAINS = {"espn.com", "cbssports.com", "nbcsports.com", "foxsports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com", "si.com", "oasport.it"}
@@ -850,7 +858,7 @@ def aggiorna_sport_usa():
         cat = _categorizza_sport_usa(f"{title} {desc_c}")
         if cat == "🇺🇸 Sport USA":
             cat = it.get("_cat_hint", cat)
-        score = (15 if USA_QUALITY_BOOST_RE.search(f"{title} {desc_c}") else 0) + (12 if len(desc_c) >= 80 else 0) + (10 if _is_italia_news(f"{title} {desc_c}") else 0)
+        score = (15 if USA_QUALITY_BOOST_RE.search(f"{title} {desc_c}") else 0) + (20 if len(desc_c) >= 80 else (10 if desc_c else 0)) + (10 if _is_italia_news(f"{title} {desc_c}") else 0)
         candidates.append({
             "_raw_title": title, "_raw_desc": desc_c, "url": it["url"], "fonte": it["source"], "categoria": cat,
             "italia": _is_italia_news(f"{title} {desc_c}"),
@@ -884,7 +892,7 @@ def aggiorna_sport_usa():
             "italia": item["italia"], "data_str": item["data_str"], "ora_str": item["ora_str"],
             "ts": item["ts"], "lingua": "IT" if _looks_italian(t_raw) else "Tradotta IT",
         })
-    _enrich_missing_summaries(results, max_fetch=20, transl_cache=transl_cache)
+    _enrich_missing_summaries(results, max_fetch=22, transl_cache=transl_cache)
     _save_transl_cache(transl_cache)
     with open(OUTPUT_SPORT_USA, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
@@ -935,7 +943,7 @@ def aggiorna_fantasy_usa():
             continue
         low = _ascii_fold(f"{title} {desc_c}")
         cat = it["_cat"] or ("🏈 Fantasy NFL" if "nfl" in low else ("🏀 Fantasy NBA" if "nba" in low else ("⚾ Fantasy MLB" if "mlb" in low else ("🏒 Fantasy NHL" if "nhl" in low else "🎓 Fantasy CFB"))))
-        score = (18 if re.search(r"\b(?:start\s*(?:/|and)?\s*sit|waiver|rankings?|injury\s+report|sleepers?|trade\s+value)\b", low) else 0) + (12 if len(desc_c) >= 70 else 0)
+        score = (0 if it["_is_gn"] else 35) + (18 if re.search(r"\b(?:start\s*(?:/|and)?\s*sit|waiver|rankings?|injury\s+report|sleepers?|trade\s+value)\b", low) else 0) + (20 if len(desc_c) >= 70 else 0)
         candidates.append({
             "_raw_title": title, "_raw_desc": desc_c, "url": it["url"], "fonte": it["source"], "categoria": cat,
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
@@ -968,7 +976,7 @@ def aggiorna_fantasy_usa():
             "italia": False, "data_str": item["data_str"], "ora_str": item["ora_str"],
             "ts": item["ts"], "lingua": "Tradotta IT",
         })
-    _enrich_missing_summaries(results, max_fetch=20, transl_cache=transl_cache)
+    _enrich_missing_summaries(results, max_fetch=24, transl_cache=transl_cache)
     _save_transl_cache(transl_cache)
     with open(OUTPUT_FANTASY_USA, "w", encoding="utf-8") as f:
         json.dump({"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results}, f, ensure_ascii=False, indent=2)
