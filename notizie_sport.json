@@ -1,5 +1,5 @@
 {
-  "aggiornato": "26/12/2026 13:10",
+  "aggiornato": "26/12/2026 13:13",
   "totale": 90,
   "notizie": [
     {
@@ -16,12 +16,12 @@
     },
     {
       "titolo": "LIVE Sci alpino, Prova discesa Bormio 2026 in DIRETTA: Franzoni spazza via i dubbi ed é terzo. Guida Von Allmen!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.08: Sesto in alto l’austriaco Ploier che perde 98 centesimi nel tratto centrale ed è 25mo a 1”30. Ora il francese Sam Alphand. 13.07: Lo...",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.11: Bel finale dell’azzurro Gregorio Bernardi che, dopo aver perso 1”07 nel tratto centrale, fa segnare il sesto tempo nell’ultimo settore e...",
       "url": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-bormio-2026-in-diretta-paris-assaggia-la-stelvio/",
       "fonte": "OA Sport • Invernali",
       "categoria": "🏅 Sport Individuali",
       "sotto_categoria": "Sport Invernali",
-      "italia": false,
+      "italia": true,
       "data_str": "26/12/2026",
       "ora_str": "12:40",
       "ts": 1798285249
@@ -531,18 +531,6 @@
       "ts": 1798261011
     },
     {
-      "titolo": "dettagli gare - LBA",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3pBSjhKUW0zUGoxdThSV0JGTnRKZ3RlbktwTUxoXzN3NkVvelFBbk1yN0VJYmFyVTk3a0kyM3Fhc1dYalFlU2VQSnBQVlNKX2FyZGtfcHA5ODdnQmI2UEJyWW5aOTZhQ0JwcDBWSUxycnl6VlVmVGRuNkU1YmdvdFAtV2JaRko2S2c4Qy1JbkNXa1pz?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "04:18",
-      "ts": 1798255111
-    },
-    {
       "titolo": "Startlist prima prova discesa Bormio 2026: orario, tv, streaming, pettorali degli italiani",
       "riassunto": "Tutto pronto a Bormio per la decima tappa della Coppa del Mondo maschile di sci alpino 2026-2027, in programma da sabato 26 a martedì 29 dicembre. La mitica pista Stelvio ospiterà nei prossimi giorni la terza discesa...",
       "url": "https://www.oasport.it/2026/12/startlist-prima-prova-discesa-bormio-2026-orario-tv-streaming-pettorali-degli-italiani/",
@@ -627,6 +615,18 @@
       "ts": 1798220995
     },
     {
+      "titolo": "Formula 1 2027, tutti i piloti in griglia: niente numero 1 e un esordiente",
+      "riassunto": "Lottomatica.Sport",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUYzNUJFWlgxMjlOV0R4R2FTVzNFSXlkREczWWJtNHM0ZFF4dERMeWJhVVBOZGtEUk0yaVZpUnZ0cmFQb3FLYjdrY1pqTGlyQUlMU3BRWG1jZEc5Tm9LX3d6dzA0WkVfNDJaLS1WN2l5RWVjN1hRSWJYVmI4clNKV0dZNzVERlFRb0NJUFhidHZkUkt4dzBkQVR3cFZQMS1rcXVRTjVsRDZBVkNiaFZKaG45S1NhbE1mVFlpdXc1WVdPcDQ?oc=5",
+      "fonte": "Lottomatica.Sport",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Formula 1",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "18:17",
+      "ts": 1798219071
+    },
+    {
       "titolo": "Basket: 13a giornata di Serie A dai mille intrecci. Milano riceve la Maxima Roma, per la Virtus Bologna c’è Tortona",
       "riassunto": "Nemmeno il tempo di far passare il Natale, ed ecco che torna già in campo il basket con la Serie A. Tredicesima giornata, pochi passi ancora alla definizione delle Final Eight di Coppa Italia e una grande serie di...",
       "url": "https://www.oasport.it/2026/12/basket-13a-giornata-di-serie-a-dai-mille-intrecci-milano-riceve-la-maxima-roma-per-la-virtus-bologna-ce-tortona/",
@@ -702,7 +702,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Motori",
+      "fonte": "OA Sport • Scherma",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T12:08:12.110183Z",
+  "generated_at_utc": "2026-12-26T12:11:14.285039Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -160,7 +160,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -170,7 +170,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -180,7 +180,7 @@
       "channel": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -450,7 +450,7 @@
       "channel": "beIN_SPORTS2_DIGITAL_Mono_AR",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -460,7 +460,7 @@
       "channel": "beIN_SPORTS2_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -550,7 +550,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -560,7 +560,7 @@
       "channel": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -750,7 +750,7 @@
       "channel": "beIN_SPORTS3_DIGITAL_Mono_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1870,7 +1870,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1890,7 +1890,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1900,7 +1900,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1910,7 +1910,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-26",
@@ -1930,7 +1930,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -1940,7 +1940,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -1950,7 +1950,7 @@
       "channel": "logos-_beINSPORTS8_EN",
       "country": "MENA",
       "source": "epg:MENA",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -4176,7 +4176,7 @@
       "date": "2026-12-27",
       "time": "16:19",
       "sport": "Calcio",
-      "title": "Liga Portugal Betclic - Santa Clara x Estrela da Amadora (Direto)",
+      "title": "Liga Portugal Betclic - Santa Clara x Estrela da Amadora",
       "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "epg:Portogallo",
@@ -4216,7 +4216,7 @@
       "date": "2026-12-27",
       "time": "23:58",
       "sport": "NBA",
-      "title": "NBA - Detroit Pistons x Portland Trail Blazers (Direto)",
+      "title": "NBA - Detroit Pistons x Portland Trail Blazers",
       "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "epg:Portogallo",
@@ -4946,7 +4946,7 @@
       "date": "2026-12-27",
       "time": "14:49",
       "sport": "Calcio",
-      "title": "Liga Portugal 2 - AFS x FC Porto B (Direto)",
+      "title": "Liga Portugal 2 - AFS x FC Porto B",
       "channel": "Sport TV 2",
       "country": "Portogallo",
       "source": "epg:Portogallo",
@@ -5186,7 +5186,7 @@
       "date": "2026-12-27",
       "time": "17:30",
       "sport": "Ciclismo",
-      "title": "Campeonato do Mundo de BTT - Pamplona (Direto)",
+      "title": "Campeonato do Mundo de BTT - Pamplona",
       "channel": "Sport TV 4",
       "country": "Portogallo",
       "source": "epg:Portogallo",

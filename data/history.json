@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T12:08:12.110183Z",
+  "updated_at_utc": "2026-12-26T12:11:14.285039Z",
   "retention_days": 30,
-  "count": 250,
+  "count": 259,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -80,6 +80,10 @@
       "start_utc": "2026-12-25T23:36:00Z"
     },
     {
+      "sig": "basket|minesotatibergoulvs-oklachomasitithader|",
+      "start_utc": "2026-12-26T01:00:00Z"
+    },
+    {
       "sig": "nba|minnesotatimberwolves-oklahomathunder|",
       "start_utc": "2026-12-26T01:00:00Z"
     },
@@ -90,6 +94,10 @@
     {
       "sig": "bob & skeleton|slittinoobdachwinterleitenautaustria|",
       "start_utc": "2026-12-26T01:45:00Z"
+    },
+    {
+      "sig": "basket|denvernagets-goldensteitouoriors|",
+      "start_utc": "2026-12-26T03:30:00Z"
     },
     {
       "sig": "nba|denvernuggets-goldenstatewarriors|",
@@ -153,6 +161,10 @@
     },
     {
       "sig": "calcio|eastleigh-worthing|",
+      "start_utc": "2026-12-26T12:30:00Z"
+    },
+    {
+      "sig": "calcio|middlesbrough-sheffieldutd|",
       "start_utc": "2026-12-26T12:30:00Z"
     },
     {
@@ -424,6 +436,10 @@
       "start_utc": "2026-12-26T17:45:00Z"
     },
     {
+      "sig": "basket|ouasingtonouizards-portladtreilbleizers|",
+      "start_utc": "2026-12-26T18:00:00Z"
+    },
+    {
       "sig": "nba|portlandtrailblazers-washingtonwizards|",
       "start_utc": "2026-12-26T18:00:00Z"
     },
@@ -462,6 +478,14 @@
     {
       "sig": "calcio|manchesterutd-newcastle|",
       "start_utc": "2026-12-26T20:00:00Z"
+    },
+    {
+      "sig": "calcio|mancity-newcastle|",
+      "start_utc": "2026-12-26T20:00:00Z"
+    },
+    {
+      "sig": "basket|atladachoks-sarlotchornets|",
+      "start_utc": "2026-12-26T20:30:00Z"
     },
     {
       "sig": "ciclismo|ciclocrossgavere|",
@@ -644,6 +668,10 @@
       "start_utc": "2026-12-27T12:00:00Z"
     },
     {
+      "sig": "basket|bilbao-tenerife|",
+      "start_utc": "2026-12-27T12:00:00Z"
+    },
+    {
       "sig": "calcio|hearts-hibernian|",
       "start_utc": "2026-12-27T12:00:00Z"
     },
@@ -729,6 +757,10 @@
     },
     {
       "sig": "calcio|manchesterutd-nottinghamforest|",
+      "start_utc": "2026-12-27T16:30:00Z"
+    },
+    {
+      "sig": "calcio|manutd-nottinghamforest|",
       "start_utc": "2026-12-27T16:30:00Z"
     },
     {
@@ -834,6 +866,10 @@
     {
       "sig": "rugby|stadetoulousain-toulon|",
       "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
+      "sig": "basket|chioustonrokets-oklachomasitithader|",
+      "start_utc": "2026-12-27T20:30:00Z"
     },
     {
       "sig": "calcio|farense-portimonense|",
