@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T12:29:43.593358Z",
+  "updated_at_utc": "2026-12-26T12:32:56.615952Z",
   "retention_days": 30,
-  "count": 263,
+  "count": 264,
   "entries": [
     {
       "sig": "ciclismo|ciclocrossheusdenzolder|",
@@ -862,6 +862,10 @@
     {
       "sig": "basket|barcellona-realmadrid|",
       "start_utc": "2026-12-27T19:55:00Z"
+    },
+    {
+      "sig": "basket|barcellona-realmadrid|",
+      "start_utc": "2026-12-27T20:00:00Z"
     },
     {
       "sig": "basket|bartselona-realmadritis|",

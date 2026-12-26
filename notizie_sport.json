@@ -1,10 +1,22 @@
 {
-  "aggiornato": "26/12/2026 13:31",
+  "aggiornato": "26/12/2026 13:35",
   "totale": 90,
   "notizie": [
     {
+      "titolo": "LIVE Sci alpino, Prova discesa Bormio 2026 in DIRETTA: Franzoni spazza via i dubbi ed é terzo. Miglior tempo di Von Allmen!",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.34: Franjo Von Allmen chiude al comando la prima prova cronometrata della discesa di Bormio davanti a Felix Monsen e Giovanni Franzoni. Quattro...",
+      "url": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-bormio-2026-in-diretta-paris-assaggia-la-stelvio/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "13:27",
+      "ts": 1798288069
+    },
+    {
       "titolo": "LIVE Ciclocross, Coppa del Mondo Gavere 2026 in DIRETTA: dalle 13.40 la gara femminile",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELLA GARA ELITA MASCHILE DI CICLOCROSS DALLE 15.10 13:27 Sesto appuntamento stagionale con Sara Casasola che vuole continuare a stupire. L’azzurra, leader in...",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELLA GARA ELITA MASCHILE DI CICLOCROSS DALLE 15.10 13:31 L’atleta italiana dovrà vedersela con le olandesi Lucinda Brand e Manon Bakker. Occhi puntati anche...",
       "url": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-gavere-2026-in-diretta-sara-casasola-per-proseguire-il-filotto/",
       "fonte": "OA Sport • Ciclismo",
       "categoria": "🏅 Sport Individuali",
@@ -25,18 +37,6 @@
       "data_str": "26/12/2026",
       "ora_str": "12:55",
       "ts": 1798286100
-    },
-    {
-      "titolo": "LIVE Sci alpino, Prova discesa Bormio 2026 in DIRETTA: Franzoni spazza via i dubbi ed é terzo. Guida Von Allmen!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE I PETTORALI DI PARTENZA 13.27: Il norvegese Haugen perde oltre un secondo nella parte alta e chiude 54mo a 2”12 dalla vetta. 13.26: Il francese Chaix perde 1”10 in alto ma...",
-      "url": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-bormio-2026-in-diretta-paris-assaggia-la-stelvio/",
-      "fonte": "OA Sport • Invernali",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "12:40",
-      "ts": 1798285249
     },
     {
       "titolo": "The Six 2026, Mirra Andreeva non dà scampo ad Iga Swiatek e raggiunge Sabalenka in finale",
@@ -198,7 +198,7 @@
       "titolo": "Oscar 2026, il flop dell’anno è l’Italia del calcio. Ma gli azzurri del volley…",
       "riassunto": "L’Italia archivia un 2026 caratterizzato da risultati brillanti dal punto di vista sportivo, come testimoniano le eccellenti Olimpiadi Invernali, l’apoteosi di Kimi Antonelli nel Mondiale F1, le tante medaglie...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-il-flop-dellanno-e-litalia-del-calcio-ma-gli-azzurri-del-volley/",
-      "fonte": "OA Sport • MotoGP",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -678,7 +678,7 @@
       "titolo": "Agostini cambia approccio: “Rossi e Marquez si arrangino…”. E risponde con signorilità a Cassano",
       "riassunto": "Continua a tenere banco a distanza di undici anni dai fatti del 2015 la diatriba tra Valentino Rossi e Marc Marquez, con Giacomo Agostini che è finito nell’occhio del ciclone proprio in queste ultime settimane dopo...",
       "url": "https://www.oasport.it/2026/12/agostini-cambia-approccio-rossi-e-marquez-si-arrangino-e-risponde-con-signorilita-a-cassano/",
-      "fonte": "OA Sport • MotoGP",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": false,
@@ -702,7 +702,7 @@
       "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
       "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
-      "fonte": "OA Sport • Formula 1",
+      "fonte": "OA Sport • Atletica",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,

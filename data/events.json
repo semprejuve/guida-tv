@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T12:29:43.593358Z",
+  "generated_at_utc": "2026-12-26T12:32:56.615952Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 126,
+  "count": 124,
   "events": [
     {
       "id": "basket:2026-12-26:minesotatibergoulvs-oklachomasitithader",
@@ -59,12 +59,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 1,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_abc",
@@ -172,12 +166,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 1,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_abc",
           "tier": "free",
           "pre_game_min": 0,
@@ -271,12 +259,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -509,12 +491,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -528,12 +504,6 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -609,12 +579,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -628,12 +592,6 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -793,12 +751,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_3_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -918,12 +870,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_2_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1029,12 +975,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_dazn_4_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_5_rs",
@@ -1165,12 +1105,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_4_rs",
@@ -1417,12 +1351,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -1883,12 +1811,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2112,7 +2034,7 @@
       "home": "Florida Panthers",
       "away": "Tampa Bay Lightning",
       "venue": "Amerant Bank Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Amerant Bank Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Florida Panthers (21-11-5) vs Tampa Bay Lightning (20-12-5) • Impianto: Amerant Bank Arena (Sunrise)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2120,12 +2042,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_2",
-          "tier": "pay",
-          "pre_game_min": 1,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2155,12 +2071,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 3,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2176,7 +2086,7 @@
       "home": "Boston Bruins",
       "away": "New York Islanders",
       "venue": "TD Garden",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: TD Garden",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Boston Bruins (19-17-1) vs New York Islanders (18-12-7) • Impianto: TD Garden (Boston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2199,7 +2109,7 @@
       "home": "Buffalo Sabres",
       "away": "New Jersey Devils",
       "venue": "KeyBank Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: KeyBank Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Buffalo Sabres (19-13-5) vs New Jersey Devils (27-11-0) • Impianto: KeyBank Center (Buffalo)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2222,7 +2132,7 @@
       "home": "Carolina Hurricanes",
       "away": "Pittsburgh Penguins",
       "venue": "Lenovo Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Lenovo Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Carolina Hurricanes (27-6-3) vs Pittsburgh Penguins (15-19-3) • Impianto: Lenovo Center (Raleigh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2245,7 +2155,7 @@
       "home": "Minnesota Wild",
       "away": "Winnipeg Jets",
       "venue": "Grand Casino Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Grand Casino Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Minnesota Wild (24-8-7) vs Winnipeg Jets (19-15-5) • Impianto: Grand Casino Arena (Saint Paul)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2268,7 +2178,7 @@
       "home": "Montréal Canadiens",
       "away": "Toronto Maple Leafs",
       "venue": "Centre Bell",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Centre Bell",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Montreal Canadiens (18-12-8) vs Toronto Maple Leafs (12-21-6) • Impianto: Bell Centre (Montreal)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2297,7 +2207,7 @@
       "home": "Nashville Predators",
       "away": "Detroit Red Wings",
       "venue": "Bridgestone Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Bridgestone Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Nashville Predators (19-10-8) vs Detroit Red Wings (14-18-5) • Impianto: Bridgestone Arena (Nashville)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2323,6 +2233,12 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Orlando Magic (15-14) vs Toronto Raptors (12-18) • Impianto: Kia Center (Orlando)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
@@ -2407,7 +2323,7 @@
       "home": "Washington Capitals",
       "away": "Columbus Blue Jackets",
       "venue": "Capital One Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Capital One Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Washington Capitals (19-15-0) vs Columbus Blue Jackets (18-17-1) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2541,7 +2457,7 @@
       "home": "Calgary Flames",
       "away": "Vancouver Canucks",
       "venue": "Scotiabank Saddledome",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Scotiabank Saddledome",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Calgary Flames (14-20-4) vs Vancouver Canucks (8-29-2) • Impianto: Scotiabank Saddledome (Calgary)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2570,7 +2486,7 @@
       "home": "Los Angeles Kings",
       "away": "Utah Mammoth",
       "venue": "Crypto.com Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Crypto.com Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Los Angeles Kings (15-17-3) vs Utah Mammoth (20-14-5) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2593,7 +2509,7 @@
       "home": "San Jose Sharks",
       "away": "Vegas Golden Knights",
       "venue": "SAP Center at San Jose",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: SAP Center at San Jose",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: San Jose Sharks (19-18-3) vs Vegas Golden Knights (20-9-9) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2896,12 +2812,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -2915,12 +2825,6 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3079,12 +2983,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3150,12 +3048,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
           "pre_game_min": 0,
@@ -3169,12 +3061,6 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3450,12 +3336,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3506,29 +3386,6 @@
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:racing92-stadefrancais",
-      "start_utc": "2026-12-27T17:05:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:05",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Racing 92 - Stade Français",
-      "home": "Racing 92",
-      "away": "Stade Français",
-      "venue": "Paris La Defense Arena",
-      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Racing 92 (WWLWW) vs Stade Français (WLLTL) • Impianto: Paris La Defense Arena (Nanterre)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -3723,12 +3580,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "spagna_dazn_3_es",
-          "tier": "pay",
-          "pre_game_min": 4,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_cbs",
           "tier": "free",
           "pre_game_min": 0,
@@ -3917,12 +3768,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4026,10 +3871,10 @@
     },
     {
       "id": "basket:2026-12-27:barcellona-realmadrid",
-      "start_utc": "2026-12-27T19:55:00Z",
-      "end_utc_est": "2026-12-27T22:00:00Z",
+      "start_utc": "2026-12-27T20:00:00Z",
+      "end_utc_est": "2026-12-27T22:05:00Z",
       "date_rome": "2026-12-27",
-      "time_rome": "20:55",
+      "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
       "title": "Barcellona - Real Madrid",
@@ -4041,12 +3886,6 @@
       "broadcasts": [
         {
           "channel_id": "grecia_magenta_sport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4071,7 +3910,7 @@
       "home": "Chicago Blackhawks",
       "away": "Philadelphia Flyers",
       "venue": "United Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: United Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Chicago Blackhawks (13-21-2) vs Philadelphia Flyers (15-17-7) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4107,29 +3946,6 @@
           "channel_id": "slovacchia_joj_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:stadetoulousain-toulon",
-      "start_utc": "2026-12-27T20:05:00Z",
-      "end_utc_est": "2026-12-27T22:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "21:05",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Stade Toulousain - Toulon",
-      "home": "Stade Toulousain",
-      "away": "Toulon",
-      "venue": "Stadium de Toulouse",
-      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Stade Toulousain (LWWLW) vs Toulon (LWWLW) • Impianto: Stadium de Toulouse",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "portogallo_sport_tv_3",
-          "tier": "pay",
-          "pre_game_min": 5,
           "source_kind": "epg_live"
         }
       ]
@@ -4173,6 +3989,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -4188,12 +4010,6 @@
           "channel_id": "norvegia_eurosport_n_no",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_2",
-          "tier": "pay",
-          "pre_game_min": 1,
           "source_kind": "epg_live"
         }
       ]
@@ -4226,12 +4042,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "spagna_dazn_1_es",
-          "tier": "pay",
-          "pre_game_min": 4,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_fox",
           "tier": "free",
           "pre_game_min": 0,
@@ -4261,12 +4071,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_cbs",
           "tier": "free",
           "pre_game_min": 0,
@@ -4286,7 +4090,7 @@
       "home": "St. Louis Blues",
       "away": "New York Rangers",
       "venue": "Enterprise Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Enterprise Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: St. Louis Blues (21-14-4) vs New York Rangers (19-16-3) • Impianto: Enterprise Center (St. Louis)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4309,7 +4113,7 @@
       "home": "Columbus Blue Jackets",
       "away": "Edmonton Oilers",
       "venue": "Nationwide Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Nationwide Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Columbus Blue Jackets (18-17-1) vs Edmonton Oilers (27-8-4) • Impianto: Nationwide Arena (Columbus)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4400,6 +4204,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -4483,7 +4293,7 @@
       "home": "Montréal Canadiens",
       "away": "Dallas Stars",
       "venue": "Centre Bell",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Centre Bell",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Montreal Canadiens (18-12-8) vs Dallas Stars (22-12-2) • Impianto: Bell Centre (Montreal)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4512,7 +4322,7 @@
       "home": "New Jersey Devils",
       "away": "Boston Bruins",
       "venue": "Prudential Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Prudential Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: New Jersey Devils (27-11-0) vs Boston Bruins (19-17-1) • Impianto: Prudential Center (Newark)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4520,12 +4330,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -4541,7 +4345,7 @@
       "home": "New York Islanders",
       "away": "Ottawa Senators",
       "venue": "UBS Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: UBS Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: New York Islanders (18-12-7) vs Ottawa Senators (23-10-5) • Impianto: UBS Arena (Elmont)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4645,7 +4449,7 @@
       "home": "Anaheim Ducks",
       "away": "Colorado Avalanche",
       "venue": "Honda Center",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Honda Center",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Anaheim Ducks (18-18-3) vs Colorado Avalanche (22-9-5) • Impianto: Honda Center (Anaheim)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4713,18 +4517,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_cuatro",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_nbc",
           "tier": "free",
           "pre_game_min": 0,
@@ -4788,6 +4580,12 @@
       "note": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani. • Record: Golden State Warriors (15-16) vs Minnesota Timberwolves (21-11) • Impianto: Chase Center (San Francisco)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
@@ -5006,7 +4804,7 @@
       "home": "Minnesota Wild",
       "away": "Vegas Golden Knights",
       "venue": "Grand Casino Arena",
-      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Impianto: Grand Casino Arena",
+      "note": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup. • Record: Minnesota Wild (24-8-7) vs Vegas Golden Knights (20-9-9) • Impianto: Grand Casino Arena (Saint Paul)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5020,12 +4818,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
