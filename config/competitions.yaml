@@ -106,7 +106,6 @@ global_block_keywords:
   - "vorbericht"
   - "nachbericht"
   - "halftime show"
-  - "tip-off"
   - "countdown"
   - "all access"
   - "inside the"
@@ -203,23 +202,39 @@ sports:
       - "soccer/ita.1"
       - "soccer/ita.2"
       - "soccer/ita.3"
+      - "soccer/ita.coppa_italia"
       - "soccer/eng.1"
       - "soccer/eng.2"
+      - "soccer/eng.fa"
+      - "soccer/eng.league_cup"
       - "soccer/esp.1"
+      - "soccer/esp.copa_del_rey"
       - "soccer/ger.1"
+      - "soccer/ger.dfb_pokal"
       - "soccer/fra.1"
-      - "soccer/ned.1"
+      - "soccer/fra.coupe_de_france"
       - "soccer/por.1"
-      - "soccer/usa.1"
-      - "soccer/bra.1"
+      - "soccer/ned.1"
+      - "soccer/bel.1"
+      - "soccer/sco.1"
+      - "soccer/tur.1"
+      - "soccer/tur.cup"
       - "soccer/uefa.champions"
+      - "soccer/uefa.wchampions"
       - "soccer/uefa.europa"
       - "soccer/uefa.europa.conf"
+      - "soccer/uefa.nations"
+      - "soccer/bra.1"
+      - "soccer/arg.1"
     trusted_tv_sources: ["fotmob", "livesoccertv"]
     extra_block_keywords:
       - "mistrzostwa świata 2026"
       - "mistrzostwa swiata 2026"
       - "gol premier league"
+      - "major arena soccer league"
+      - "masl"
+      - "san diego sockers"
+      - "empire strykers"
       - "a-league"
       - "aleague"
       - "a-league men"
@@ -258,11 +273,31 @@ sports:
       - "basketball/mens-college-basketball"
       - "basketball/womens-college-basketball"
       - "basketball/wnba"
+    official_feeds: ["euroleague_api", "lba_italy"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    # Basketball Champions League (BCL) resta ATTIVA — bloccate solo leghe/club esclusi dall'utente
+    # Basketball Champions League (BCL) e LBA restano ATTIVE — bloccate BSL Turchia, NBL Australia, Win2Day Austria e BBL Germania
     extra_block_keywords:
       - "eurofighters"
       - "dunk the halls"
+      - "easycredit bbl"
+      - "basketball bundesliga"
+      - "bbl germania"
+      - "veolia towers"
+      - "hamburg towers"
+      - "ratiopharm ulm"
+      - "telekom baskets"
+      - "brose bamberg"
+      - "niners chemnitz"
+      - "riesen ludwigsburg"
+      - "ewe baskets"
+      - "rasta vechta"
+      - "baskets oldenburg"
+      - "syntainics mbc"
+      - "mlp academics"
+      - "bg gottingen"
+      - "fit/one wurzburg"
+      - "s.oliver wurzburg"
+      - "science city jena"
       - "bsl"
       - "bsl turchia"
       - "türkiye sigorta"
@@ -288,7 +323,7 @@ sports:
       - "illawarra hawks"
       - "new zealand breakers"
       - "nz breakers"
-    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "basketball champions league", "acb"]
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "eurocup", "basketball champions league", "acb", "lba", "legabasket", "serie a basket", "serie a unipol", "lba tv"]
 
   Football Americano:
     policy: "strict"
@@ -307,9 +342,9 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api", "iihf_u20"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice"]
 
   Baseball:
     policy: "strict"
@@ -324,6 +359,7 @@ sports:
   Cricket:
     policy: "calendar_venue"
     default_duration_min: 300
+    espn_leagues: ["cricket/8044"]
     official_feeds: ["espn_cricket_scorepanel"]
     trusted_tv_sources: ["livesportsontv"]
     extra_block_keywords:
@@ -339,14 +375,16 @@ sports:
     default_duration_min: 115
     espn_leagues:
       - "rugby-league/3"
+      - "rugby/270557"
       - "rugby/267979"
       - "rugby/271937"
+      - "rugby/272073"
       - "rugby/270559"
       - "rugby/180659"
       - "rugby/244293"
       - "rugby/242041"
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["rugby", "six nations", "urc", "top 14", "premiership rugby", "nrl"]
+    epg_keywords: ["rugby", "six nations", "sei nazioni", "urc", "united rugby", "top 14", "premiership rugby", "nrl"]
 
   Tennis:
     policy: "calendar_venue"
@@ -354,14 +392,14 @@ sports:
     espn_leagues: ["tennis/atp", "tennis/wta"]
     official_feeds: ["atp_wta_calendar"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["tennis", "tenis", "atp", "wta", "grand slam", "australian open", "roland garros", "wimbledon", "us open", "davis cup", "cupa davis"]
+    epg_keywords: ["tennis", "tenis", "atp", "wta", "grand slam", "australian open", "roland garros", "wimbledon", "us open", "davis cup", "cupa davis", "six kings slam", "six kings"]
 
   Golf:
     policy: "calendar_venue"
     default_duration_min: 240
     espn_leagues: ["golf/pga", "golf/lpga", "golf/eur"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["golf", "pga", "lpga", "dp world", "masters", "ryder cup", "solheim cup", "presidents cup"]
+    epg_keywords: ["golf", "pga", "lpga", "dp world", "the masters", "masters tournament", "augusta masters", "ryder cup", "solheim cup", "presidents cup"]
 
   UFC & MMA:
     policy: "calendar_venue"
@@ -382,7 +420,7 @@ sports:
     default_duration_min: 120
     official_feeds: ["jolpica_f1", "openf1", "motogp_pulselive", "motorsport_calendar"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["formula 1", "f1", "formula 2", "f2", "formula 3", "motogp", "moto2", "moto3", "wsbk", "superbike", "wec", "le mans", "wrc", "rally", "dakar", "indycar", "nascar", "formula e", "x-trial"]
+    epg_keywords: ["formula 1", "f1", "formula 2", "f2", "formula 3", "motogp", "moto2", "moto3", "wsbk", "superbike", "wec", "le mans", "wrc", "rally", "dakar", "indycar", "nascar", "formula e", "x-trial", "frec"]
 
   Sci Alpino:
     policy: "calendar_venue"
@@ -443,8 +481,9 @@ sports:
   Pallavolo:
     policy: "quorum_only"
     default_duration_min: 120
-    trusted_tv_sources: ["oasport"]
-    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1", "legavolley", "lvf"]
+    official_feeds: ["superlega_ics", "lvf_a1_html"]
+    trusted_tv_sources: ["oasport", "volleynews"]
+    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf"]
 
   Pallamano:
     policy: "quorum_only"
