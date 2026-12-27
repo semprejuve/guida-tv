@@ -2,6 +2,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -11,6 +12,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:13:38.448929Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:17:54.840601Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -452,6 +456,76 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Ciclismo",
+      "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
+      "channel": "TNT Sports 4",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL New York Jets v New England Patriots Broadcast on",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
+      "channel": "Sky Sports NFL",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:05",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL Las Vegas Raiders v Tennessee Titans Broadcast on",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Sun 27th December 2026 NHL NHL Columbus Blue Jackets v Edmonton Oilers Broadcast on",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:30",
+      "sport": "Cricket",
+      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Sun 27th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 3 Australia v New Zealand Broadcast on",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Mon 28th December 2026 NHL NHL New Jersey Devils v Boston Bruins Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
@@ -5724,7 +5798,10 @@
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-12-28",
@@ -5921,6 +5998,29 @@
       "time": "20:20",
       "sport": "Motorsport",
       "title": "Speciale Rally-Dentro la Direzione Gara",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:40",
+      "sport": "Motorsport",
+      "title": "MLMC - Silverstone",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:36",
+      "sport": "Motorsport",
+      "title": "CI Esport Hyper GT - Silverstone",
       "channel": "ACI Sport TV",
       "country": "Italia",
       "source": "epg:Italia",

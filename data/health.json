@@ -2,6 +2,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:52.906862Z",
   "duration_sec": 157.77,
   "fixtures_count": 354,
@@ -9,38 +10,23 @@
 =======
   "generated_at_utc": "2026-12-27T17:50:44.474445Z",
   "duration_sec": 150.55,
+=======
+  "generated_at_utc": "2026-12-27T18:17:54.708982Z",
+  "duration_sec": 155.37,
+>>>>>>> Stashed changes
   "fixtures_count": 431,
-  "calendar_slots_count": 49,
->>>>>>> Stashed changes
-  "events_count": 180,
-=======
-  "generated_at_utc": "2026-12-27T17:46:25.611163Z",
-  "duration_sec": 192.97,
-  "fixtures_count": 427,
-  "calendar_slots_count": 47,
-  "events_count": 181,
->>>>>>> Stashed changes
-  "sources_ok": 47,
-<<<<<<< Updated upstream
-  "sources_warn": 11,
-  "sources_dead": 2,
-  "events_by_sport": {
-    "Hockey su ghiaccio": 37,
-<<<<<<< Updated upstream
-    "Basket": 33,
-=======
-    "Basket": 34,
->>>>>>> Stashed changes
-=======
-  "sources_warn": 14,
+  "calendar_slots_count": 48,
+  "events_count": 191,
+  "sources_ok": 48,
+  "sources_warn": 13,
   "sources_dead": 2,
   "events_by_sport": {
     "Hockey su ghiaccio": 37,
     "Basket": 34,
->>>>>>> Stashed changes
-    "Calcio": 24,
+    "Calcio": 28,
     "NBA": 21,
     "Football Americano": 18,
+<<<<<<< Updated upstream
     "Rugby": 10,
 =======
   "generated_at_utc": "2026-12-27T18:13:38.259350Z",
@@ -59,6 +45,9 @@
     "Football Americano": 18,
     "Rugby": 16,
 >>>>>>> Stashed changes
+=======
+    "Rugby": 16,
+>>>>>>> Stashed changes
     "Tennis": 6,
     "Bob & Skeleton": 6,
     "Snooker & Darts": 6,
@@ -68,9 +57,11 @@
     "Sci Alpino": 2,
     "Salto con gli Sci": 1,
     "Nuoto": 1,
+    "Golf": 1,
     "Pallamano": 1
   },
   "rejected_by_reason": {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     "strict_no_fixture": 2521,
     "no_calendar_slot_today": 1208,
@@ -78,10 +69,19 @@
     "venue_or_session_mismatch": 576,
     "low_quorum": 557,
     "outside_fixture_window": 334,
+=======
+    "strict_no_fixture": 2581,
+    "no_calendar_slot_today": 1214,
+    "low_quorum": 623,
+    "venue_or_session_mismatch": 581,
+    "outside_fixture_window": 536,
+    "same_day_repeat": 294,
+>>>>>>> Stashed changes
     "eurosport_unverified": 166,
-    "excluded_division": 112,
+    "excluded_division": 116,
     "block_keyword": 37,
     "missing_live_tag": 28,
+<<<<<<< Updated upstream
     "epg_conflict": 13,
     "history_replay": 7,
 =======
@@ -98,6 +98,9 @@
     "history_replay": 9,
     "epg_conflict": 8,
 >>>>>>> Stashed changes
+=======
+    "epg_conflict": 8,
+>>>>>>> Stashed changes
     "studio_show_channel": 3,
     "wrong_sport_match": 1
   },
@@ -107,6 +110,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -120,6 +124,9 @@
 =======
       "latency_ms": 544,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 739,
+>>>>>>> Stashed changes
       "error": ""
     },
     "bbc_epcr": {
@@ -127,6 +134,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -140,6 +148,9 @@
 =======
       "latency_ms": 179256,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 147263,
+>>>>>>> Stashed changes
       "error": ""
     },
     "bolanatv_pt": {
@@ -147,6 +158,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -160,11 +172,15 @@
 =======
       "latency_ms": 167954,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 133046,
+>>>>>>> Stashed changes
       "error": ""
     },
     "dazn_free_promos": {
       "kind": "tv_source",
       "status": "ok",
+<<<<<<< Updated upstream
       "raw_items": 39,
       "matched_items": 39,
 <<<<<<< Updated upstream
@@ -180,6 +196,11 @@
 =======
       "latency_ms": 1569,
 >>>>>>> Stashed changes
+=======
+      "raw_items": 31,
+      "matched_items": 31,
+      "latency_ms": 2144,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Albania": {
@@ -187,6 +208,7 @@
       "status": "ok",
       "raw_items": 10,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -200,6 +222,9 @@
 =======
       "latency_ms": 150329,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 116889,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Australia": {
@@ -207,6 +232,7 @@
       "status": "ok",
       "raw_items": 22,
       "matched_items": 6,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -220,6 +246,9 @@
 =======
       "latency_ms": 188150,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 145696,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Austria": {
@@ -227,6 +256,7 @@
       "status": "ok",
       "raw_items": 111,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -240,6 +270,9 @@
 =======
       "latency_ms": 89950,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 68182,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Belgio": {
@@ -247,6 +280,7 @@
       "status": "ok",
       "raw_items": 20,
       "matched_items": 7,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -260,6 +294,9 @@
 =======
       "latency_ms": 188573,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 146131,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Bosnia": {
@@ -267,6 +304,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -280,6 +318,9 @@
 =======
       "latency_ms": 161934,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 126783,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Bulgaria": {
@@ -287,6 +328,7 @@
       "status": "ok",
       "raw_items": 68,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -300,12 +342,16 @@
 =======
       "latency_ms": 124049,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 99489,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Canada": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 134,
+<<<<<<< Updated upstream
       "matched_items": 34,
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -320,6 +366,10 @@
 =======
       "latency_ms": 188269,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 40,
+      "latency_ms": 145819,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Croazia": {
@@ -327,6 +377,7 @@
       "status": "ok",
       "raw_items": 169,
       "matched_items": 3,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -340,6 +391,9 @@
 =======
       "latency_ms": 147926,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 118072,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Danimarca": {
@@ -347,6 +401,7 @@
       "status": "ok",
       "raw_items": 110,
       "matched_items": 14,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -360,6 +415,9 @@
 =======
       "latency_ms": 109854,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 84975,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Finlandia": {
@@ -367,6 +425,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -380,6 +439,9 @@
 =======
       "latency_ms": 118398,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 91442,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Francia": {
@@ -387,6 +449,7 @@
       "status": "ok",
       "raw_items": 312,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -400,12 +463,16 @@
 =======
       "latency_ms": 55957,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 42119,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Germania": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 424,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 36,
@@ -422,6 +489,10 @@
       "matched_items": 39,
       "latency_ms": 52156,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 39,
+      "latency_ms": 38940,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Grecia": {
@@ -429,6 +500,7 @@
       "status": "ok",
       "raw_items": 342,
       "matched_items": 8,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -442,12 +514,16 @@
 =======
       "latency_ms": 144907,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 113588,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Inghilterra": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 953,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 54,
@@ -464,6 +540,10 @@
       "matched_items": 65,
       "latency_ms": 49298,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 65,
+      "latency_ms": 36387,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Irlanda": {
@@ -471,6 +551,7 @@
       "status": "ok",
       "raw_items": 4,
       "matched_items": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -484,12 +565,16 @@
 =======
       "latency_ms": 140904,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 110198,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Italia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 855,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 34,
@@ -506,6 +591,10 @@
       "matched_items": 37,
       "latency_ms": 27746,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 37,
+      "latency_ms": 20484,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Lettonia": {
@@ -513,6 +602,7 @@
       "status": "ok",
       "raw_items": 72,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -526,6 +616,9 @@
 =======
       "latency_ms": 13349,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 10322,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Lituania": {
@@ -533,6 +626,7 @@
       "status": "ok",
       "raw_items": 22,
       "matched_items": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -546,6 +640,9 @@
 =======
       "latency_ms": 12293,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 9366,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:MENA": {
@@ -553,6 +650,7 @@
       "status": "ok",
       "raw_items": 20,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -566,6 +664,9 @@
 =======
       "latency_ms": 7126,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 5124,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Malta": {
@@ -573,6 +674,7 @@
       "status": "ok",
       "raw_items": 7,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -586,6 +688,9 @@
 =======
       "latency_ms": 162308,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 127959,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Norvegia": {
@@ -593,6 +698,7 @@
       "status": "ok",
       "raw_items": 11,
       "matched_items": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -606,6 +712,9 @@
 =======
       "latency_ms": 115156,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 88327,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Nuova Zelanda": {
@@ -613,6 +722,7 @@
       "status": "ok",
       "raw_items": 1,
       "matched_items": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -626,6 +736,9 @@
 =======
       "latency_ms": 181841,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 138814,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Olanda": {
@@ -633,6 +746,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -646,12 +760,16 @@
 =======
       "latency_ms": 175685,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 135774,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Polonia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 809,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 31,
@@ -668,6 +786,10 @@
       "matched_items": 32,
       "latency_ms": 113992,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 32,
+      "latency_ms": 94708,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Portogallo": {
@@ -675,6 +797,7 @@
       "status": "ok",
       "raw_items": 347,
       "matched_items": 26,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -688,6 +811,9 @@
 =======
       "latency_ms": 41714,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 30471,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Rep. Ceca": {
@@ -695,6 +821,7 @@
       "status": "ok",
       "raw_items": 157,
       "matched_items": 32,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -708,6 +835,9 @@
 =======
       "latency_ms": 114061,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 88598,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Romania": {
@@ -715,6 +845,7 @@
       "status": "ok",
       "raw_items": 84,
       "matched_items": 2,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -728,6 +859,9 @@
 =======
       "latency_ms": 64422,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 48308,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Serbia": {
@@ -735,6 +869,7 @@
       "status": "ok",
       "raw_items": 469,
       "matched_items": 12,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -748,12 +883,16 @@
 =======
       "latency_ms": 183057,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 140482,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Slovacchia": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 103,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 5,
 <<<<<<< Updated upstream
@@ -769,6 +908,10 @@
       "matched_items": 7,
       "latency_ms": 74178,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 7,
+      "latency_ms": 56175,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Spagna": {
@@ -776,6 +919,7 @@
       "status": "ok",
       "raw_items": 524,
       "matched_items": 9,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -789,6 +933,9 @@
 =======
       "latency_ms": 48912,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 36373,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Svezia": {
@@ -796,6 +943,7 @@
       "status": "ok",
       "raw_items": 47,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -809,6 +957,9 @@
 =======
       "latency_ms": 143292,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 111202,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Svizzera": {
@@ -816,6 +967,7 @@
       "status": "ok",
       "raw_items": 10,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -829,6 +981,9 @@
 =======
       "latency_ms": 96195,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 73324,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Turchia": {
@@ -836,6 +991,7 @@
       "status": "ok",
       "raw_items": 55,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -849,12 +1005,16 @@
 =======
       "latency_ms": 120117,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 95315,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:USA": {
       "kind": "epg",
       "status": "ok",
       "raw_items": 133,
+<<<<<<< Updated upstream
       "matched_items": 12,
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -869,6 +1029,10 @@
 =======
       "latency_ms": 188496,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 13,
+      "latency_ms": 146110,
+>>>>>>> Stashed changes
       "error": ""
     },
     "epg:Ungheria": {
@@ -876,6 +1040,7 @@
       "status": "ok",
       "raw_items": 63,
       "matched_items": 6,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -889,6 +1054,9 @@
 =======
       "latency_ms": 73570,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 55153,
+>>>>>>> Stashed changes
       "error": ""
     },
     "ert_gr": {
@@ -896,6 +1064,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -909,11 +1078,15 @@
 =======
       "latency_ms": 168058,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 133573,
+>>>>>>> Stashed changes
       "error": ""
     },
     "espn_api": {
       "kind": "fixture",
       "status": "ok",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -935,6 +1108,11 @@
       "matched_items": 0,
       "latency_ms": 182035,
 >>>>>>> Stashed changes
+=======
+      "raw_items": 403,
+      "matched_items": 0,
+      "latency_ms": 150415,
+>>>>>>> Stashed changes
       "error": ""
     },
     "euroleague_api": {
@@ -942,6 +1120,7 @@
       "status": "ok",
       "raw_items": 13,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -955,6 +1134,9 @@
 =======
       "latency_ms": 181701,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 150103,
+>>>>>>> Stashed changes
       "error": ""
     },
     "fisi_db": {
@@ -962,6 +1144,7 @@
       "status": "ok",
       "raw_items": 1,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -975,6 +1158,9 @@
 =======
       "latency_ms": 182297,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 150479,
+>>>>>>> Stashed changes
       "error": ""
     },
     "fotmob_fixtures": {
@@ -982,6 +1168,7 @@
       "status": "dead",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -999,10 +1186,15 @@
       "latency_ms": 182343,
       "error": "HTTP 403"
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 151443,
+      "error": "HTTP 403"
+>>>>>>> Stashed changes
     },
     "fotmob_tv": {
       "kind": "tv_source",
       "status": "ok",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "raw_items": 186,
       "matched_items": 151,
@@ -1020,6 +1212,11 @@
       "matched_items": 164,
       "latency_ms": 182830,
 >>>>>>> Stashed changes
+=======
+      "raw_items": 172,
+      "matched_items": 164,
+      "latency_ms": 152105,
+>>>>>>> Stashed changes
       "error": ""
     },
     "futbolenlatv_es": {
@@ -1027,6 +1224,7 @@
       "status": "ok",
       "raw_items": 47,
       "matched_items": 18,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1040,6 +1238,9 @@
 =======
       "latency_ms": 167793,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 135494,
+>>>>>>> Stashed changes
       "error": ""
     },
     "ibu_biathlon": {
@@ -1050,12 +1251,16 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 6018,
 =======
       "latency_ms": 6008,
 >>>>>>> Stashed changes
 =======
       "latency_ms": 20000,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 20001,
 >>>>>>> Stashed changes
       "error": "TimeoutError:"
 =======
@@ -1076,6 +1281,7 @@
       "status": "ok",
       "raw_items": 36,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "matched_items": 16,
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1090,6 +1296,10 @@
       "matched_items": 17,
       "latency_ms": 169424,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 17,
+      "latency_ms": 135664,
+>>>>>>> Stashed changes
       "error": ""
     },
     "jolpica_f1": {
@@ -1097,6 +1307,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1109,6 +1320,9 @@
 =======
       "latency_ms": 179834,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 147652,
+>>>>>>> Stashed changes
       "error": ""
     },
     "lba_italy": {
@@ -1117,10 +1331,14 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 664,
 >>>>>>> Stashed changes
 =======
       "latency_ms": 461,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 650,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -1129,6 +1347,7 @@
       "status": "warn",
       "raw_items": 0,
       "matched_items": 0,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1142,6 +1361,9 @@
 =======
       "latency_ms": 599,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 1005,
+>>>>>>> Stashed changes
       "error": ""
     },
     "livesportsontv": {
@@ -1149,6 +1371,7 @@
       "status": "ok",
       "raw_items": 28,
       "matched_items": 12,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1161,6 +1384,9 @@
 =======
       "latency_ms": 168515,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 133066,
+>>>>>>> Stashed changes
       "error": ""
     },
     "lvf_a1_html": {
@@ -1169,10 +1395,14 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 1499,
 >>>>>>> Stashed changes
 =======
       "latency_ms": 899,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 1359,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -1184,7 +1414,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 11619,
+=======
+      "latency_ms": 0,
+>>>>>>> Stashed changes
 =======
       "latency_ms": 0,
 >>>>>>> Stashed changes
@@ -1204,6 +1438,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 136549,
 =======
       "latency_ms": 183168,
@@ -1214,12 +1449,16 @@
 =======
       "latency_ms": 179787,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 147593,
+>>>>>>> Stashed changes
       "error": ""
     },
     "oasport_rss": {
       "kind": "tv_source",
       "status": "ok",
       "raw_items": 8,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "matched_items": 8,
@@ -1235,6 +1474,10 @@
       "matched_items": 7,
       "latency_ms": 183243,
 >>>>>>> Stashed changes
+=======
+      "matched_items": 7,
+      "latency_ms": 147056,
+>>>>>>> Stashed changes
       "error": ""
     },
     "six_kings_slam": {
@@ -1244,6 +1487,9 @@
       "matched_items": 0,
       "latency_ms": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1257,6 +1503,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 12366,
 =======
       "latency_ms": 184330,
@@ -1267,6 +1514,9 @@
 =======
       "latency_ms": 182134,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 150703,
+>>>>>>> Stashed changes
       "error": ""
     },
     "tvnz_nz": {
@@ -1275,9 +1525,13 @@
       "raw_items": 0,
       "matched_items": 0,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "latency_ms": 11005,
 =======
       "latency_ms": 11003,
+>>>>>>> Stashed changes
+=======
+      "latency_ms": 11001,
 >>>>>>> Stashed changes
       "error": ""
     },
@@ -1286,6 +1540,7 @@
       "status": "ok",
       "raw_items": 3,
       "matched_items": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1299,6 +1554,9 @@
 =======
       "latency_ms": 168732,
 >>>>>>> Stashed changes
+=======
+      "latency_ms": 134063,
+>>>>>>> Stashed changes
       "error": ""
     },
     "verified_calendars": {
@@ -1311,9 +1569,9 @@
     },
     "wheresthematch": {
       "kind": "tv_source",
-<<<<<<< Updated upstream
       "status": "ok",
       "raw_items": 19,
+<<<<<<< Updated upstream
       "matched_items": 10,
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1329,6 +1587,10 @@
 >>>>>>> Stashed changes
 =======
       "latency_ms": 179410,
+>>>>>>> Stashed changes
+=======
+      "matched_items": 12,
+      "latency_ms": 147436,
 >>>>>>> Stashed changes
       "error": ""
     }

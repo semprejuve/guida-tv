@@ -2,6 +2,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "updated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "updated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -17,6 +18,11 @@
   "updated_at_utc": "2026-12-27T18:13:38.448929Z",
   "retention_days": 30,
   "count": 202,
+>>>>>>> Stashed changes
+=======
+  "updated_at_utc": "2026-12-27T18:17:54.840601Z",
+  "retention_days": 30,
+  "count": 191,
 >>>>>>> Stashed changes
   "entries": [
     {
@@ -104,10 +110,6 @@
       "start_utc": "2026-12-27T03:30:00Z"
     },
     {
-      "sig": "tennis|arynasabalenkamirraandreeva-supertennishd|",
-      "start_utc": "2026-12-27T05:00:00Z"
-    },
-    {
       "sig": "bob & skeleton|slittinocoppadelmondodoppiofemminileayanqi|w",
       "start_utc": "2026-12-27T05:01:00Z"
     },
@@ -172,10 +174,6 @@
       "start_utc": "2026-12-27T12:30:00Z"
     },
     {
-      "sig": "calcio|anderlecht-sinttruiden|",
-      "start_utc": "2026-12-27T12:30:00Z"
-    },
-    {
       "sig": "ciclismo|ciclocrossdonnelitenamur|w",
       "start_utc": "2026-12-27T12:30:00Z"
     },
@@ -236,10 +234,6 @@
       "start_utc": "2026-12-27T14:50:00Z"
     },
     {
-      "sig": "calcio|lommel-racinggenk|",
-      "start_utc": "2026-12-27T15:00:00Z"
-    },
-    {
       "sig": "rugby|larochelle-vannes|",
       "start_utc": "2026-12-27T15:00:00Z"
     },
@@ -264,15 +258,11 @@
       "start_utc": "2026-12-27T15:30:00Z"
     },
     {
-      "sig": "calcio|estreladaamadora-santaclara|",
-      "start_utc": "2026-12-27T15:30:00Z"
-    },
-    {
       "sig": "basket|ligaendesaligaregularmorabancandorramoraba|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
-      "sig": "basket|napoli-varesedirettastreaming|",
+      "sig": "basket|napoli-varese|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
@@ -284,6 +274,7 @@
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
+<<<<<<< Updated upstream
       "sig": "calcio|alnassr-alwasl|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
@@ -293,6 +284,9 @@
     },
     {
       "sig": "pallavolo|dazn-vallefogliabrescia|w",
+=======
+      "sig": "pallavolo|brescia-vallefoglia|w",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
@@ -313,10 +307,13 @@
     },
     {
       "sig": "pallavolo|chieri-cuneo|w",
+<<<<<<< Updated upstream
       "start_utc": "2026-12-27T17:00:00Z"
     },
     {
       "sig": "pallavolo|chiericuneo-dazn|w",
+=======
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T17:00:00Z"
     },
     {
@@ -417,14 +414,17 @@
     },
     {
       "sig": "basket|bcroma-udine|",
+<<<<<<< Updated upstream
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
       "sig": "basket|bcromadirettastreaming-udine|",
+=======
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
-      "sig": "basket|derthona-scafatidirettastreaming|",
+      "sig": "basket|derthona-scafati|",
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
@@ -440,7 +440,7 @@
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
-      "sig": "basket|cantu-trentodirettastreaming|",
+      "sig": "basket|cantu-trento|",
       "start_utc": "2026-12-27T19:30:00Z"
     },
     {
