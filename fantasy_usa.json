@@ -5,6 +5,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:45",
 =======
   "aggiornato": "27/12/2026 18:50",
@@ -24,21 +25,11 @@
 =======
   "aggiornato": "27/12/2026 19:45",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 19:48",
+>>>>>>> Stashed changes
   "totale": 45,
   "notizie": [
-    {
-      "titolo": "Inattivi della settimana 16 della NFL: chi è dentro e chi è fuori?",
-      "titolo_orig": "NFL Week 16 inactives: Who’s in & who’s out?",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORl95a09XY0p5RmxNVC1hWEhaMDNLVjV4eEpjRkN0N29EbnQxR1B3V2NBS201a2ROZkhIQ2ZSZnJRWUF6S3lmbFBLZW1VSWJzc3ctTGVORU9idk9zeU9VNXJqc2oyU0FBVWhvbk9UaFN6TWhmRklfamtYa1RmaEhqRXdPSkQ?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "18:03",
-      "ts": 1798390987,
-      "lingua": "Tradotta IT"
-    },
     {
       "titolo": "Proiezioni aggiornate del Fantasy Football della settimana 16 (metà PPR): RB, WR, TE, QB, D/ST, K",
       "titolo_orig": "Updated Week 16 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K",
@@ -79,7 +70,11 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Classifiche WR Fantasy Football della settimana 16: i migliori ricevitori larghi di Justin Boone",
+=======
+      "titolo": "Classifiche Fantasy Football WR della settimana 16: i migliori ricevitori larghi di Justin Boone",
+>>>>>>> Stashed changes
       "titolo_orig": "Week 16 Fantasy Football WR Rankings: Justin Boone's top wide receivers",
       "riassunto": "Yahoo Sport",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2VLb1lILUJ3NDN1WHByZ29OcjBfSjNwXzVPTGJzYUNDY2h5bG5PdDNtZVhOMU9KMF9iZ0lDQnhwSHgwZlJWQUFOY2tLaHdUbUx1Vk4xcHZmdTFobThJVTFPNEtFa0hHT2lEZklmS1M3bDYwSFgyRVl5NnZiTDA1WGR2YkFOMzZ4WDR2cHFvcFpFSjVtMDdUMjZ2TjlFQ0tYbG9fZ2pVaENoVFJoWDF1RXdvYzdPMFhndDZLZQ?oc=5",
@@ -224,14 +219,14 @@
     {
       "titolo": "Proiezioni e classifiche finali del Fantasy Football della settimana 16: ultimi aggiornamenti per infortuni gravi",
       "titolo_orig": "Final Full Week 16 Fantasy Football Projections & Rankings: Latest Updates for Key Injuries",
-      "riassunto": "Lo sport illustrato",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWxHVVRGU3Mtcmx2aWxzNU1XWjNtbU1UbUlrMnpZUHVCejY4V3hIQ2laRzBJUS1ZcG1WZzBBMEVJSV9XOFE3WWltaXdQX3laWGNmTm5PWmUyM0Q1elNXMk5RXzB5MGR6c2E2MDgtYmRyVFRiSVA3bzFFUnBadVpDUEpBMHhCRnJvRWJKeDVuaTRKaFNFOUtaVmZ5UlRlYTdoMTkxSE1jVDgzUQ?oc=5",
-      "fonte": "Sports Illustrated",
+      "riassunto": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSTBkd2U0eTFxaFZFYmU3NFE5MXJTa3ZRWmxGTjltVnZNeDRiSFFvcnVFb2ZpVndnbXFZelprVXBTM0NpMkRRVmNGSUhDelFlU2NVZG1RUGdab1BnalgtTG82XzlERjlVT2Z3RllPbUF1SXFVVU1Nai00M2VHelk?oc=5",
+      "fonte": "Yahoo",
       "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "27/12/2026",
       "ora_str": "04:38",
-      "ts": 1798342696,
+      "ts": 1798342680,
       "lingua": "Tradotta IT"
     },
     {
@@ -473,6 +468,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
@@ -493,6 +489,10 @@
 >>>>>>> Stashed changes
       "titolo": "Classifiche kicker della settimana 16 del Fantasy Football: quale PK iniziare e sedersi?",
       "titolo_orig": "Fantasy Football Week 16 Kicker Rankings: Which PK to Start and Sit?",
+=======
+      "titolo": "Classifiche di difesa della settimana 16 del Fantasy Football: quale D/ST iniziare e sedersi?",
+      "titolo_orig": "Fantasy Football Week 16 Defense Rankings: Which D/ST to Start and Sit?",
+>>>>>>> Stashed changes
 =======
       "titolo": "Classifiche di difesa della settimana 16 del Fantasy Football: quale D/ST iniziare e sedersi?",
       "titolo_orig": "Fantasy Football Week 16 Defense Rankings: Which D/ST to Start and Sit?",
@@ -555,6 +555,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Alex Caruso fuori dal rapporto sugli infortuni per il giorno di Natale - NBA News | Fantasy Basket",
+      "titolo_orig": "Alex Caruso Off the Injury Report for Christmas Day - NBA News | Fantasy Basketball",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWpoeDJxVU1sbmdzX01vZGF2a2tNNk9VMEpQQVpxVGZ6ZE80am9tVE9ETnB5bkY0MWVxdkhURERQcTZwVEluMm80MkdmUm1zSDIxbFd5MUxoUVYtd01wZGhuSUc2WGxDMHNjNHNVTk9lSU1xckpncFZnQUhIRkQxcVUzQW05cDJXMUxUN0FqWTNiNlJXLWRzSjgyZzgyOHc?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "00:32",
+      "ts": 1798155132,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Classifiche del fantasy football dagli esperti più accurati (settimana 16)",
       "titolo_orig": "Fantasy Football Rankings From the Most Accurate Experts (Week 16)",
       "riassunto": "FantasyPro",
@@ -581,7 +594,6 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
       "titolo": "Fantasy Basketball Waiver Wire: Donte DiVincenzo fa il suo ritorno",
       "titolo_orig": "Fantasy Basketball Waiver Wire: Donte DiVincenzo makes his return",
       "riassunto": "Yahoo Sport",
@@ -595,6 +607,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 =======
@@ -615,6 +628,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Inizio/Sedenza Fantasy Football: Kyle Monangai, Luther Burden, Bo Nix",
       "titolo_orig": "Fantasy Football Start/Sit: Kyle Monangai, Luther Burden, Bo Nix",
       "riassunto": "FantasyPro",
@@ -629,6 +644,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -645,19 +663,23 @@
       "lingua": "Tradotta IT"
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
     },
     {
-      "titolo": "Fantasy Football Week 16: opzioni dormienti per le semifinali dei playoff",
-      "titolo_orig": "Fantasy Football Week 16: Sleeper options for the playoff semifinals",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFF4TkgzczBWd2tnRm9oQnZEWjBqZFpfOEF3WHhNMmF1bk11MUsxczJRMkQwU3FCRHp4cW9SamNvbXIyV2JnSFlYMjZYdGlTb3loMEtteGZHazJDQ2RlZ3A3eXBRTUlXaTUzME50eEIxSjJmZ1RoYTRYUjdkM1BadHdqWWppcUhRS2ZGSFpZQ2pHVkVVRTlScFFuSnZzcHVJYnV2QjdpVXNDdEtMVWpZV2dEQzBGRGpBcWRpdUZENWY?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Statistiche, notizie, classifiche, proiezioni di Keegan Murray Fantasy",
+      "titolo_orig": "Keegan Murray Fantasy Stats, News, Rankings, Projections",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0SXBLcGU4dm5lOXRldk1RY2Jyakhkb3JlMTVUb09hbkN2dGt1Q0VBRWhrYldSbUVpSUJFVVVIZnE4WmNJeXBiaVdieEs4Qk9DWHgtSUlaZnJKbkdMSlY0ODU0TjZJNFVqb1I5Wg?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "18:25",
-      "ts": 1798046716,
+      "ora_str": "21:36",
+      "ts": 1798058216,
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 =======
     },
@@ -686,6 +708,8 @@
       "ora_str": "13:16",
       "ts": 1798028202,
       "lingua": "Tradotta IT"
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes

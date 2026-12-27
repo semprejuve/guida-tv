@@ -5,6 +5,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -23,6 +24,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:41:37.210480Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:46:21.841754Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -278,6 +282,7 @@
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
       "time": "15:00",
       "sport": "Calcio",
       "title": "Premier League",
@@ -339,72 +344,37 @@
     {
 <<<<<<< Updated upstream
       "date": "2026-12-27",
-      "time": "15:00",
-<<<<<<< Updated upstream
-      "sport": "Ciclismo",
-      "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
-      "channel": "TNT Sports 4",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL New York Jets v New England Patriots Broadcast on",
-      "channel": "Sky Sports+",
 =======
+>>>>>>> Stashed changes
+      "time": "15:00",
       "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Main Event",
->>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-<<<<<<< Updated upstream
-      "time": "19:00",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
-      "channel": "Sky Sports NFL",
-=======
       "time": "15:00",
       "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Premier League",
->>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-<<<<<<< Updated upstream
-      "time": "22:05",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL Las Vegas Raiders v Tennessee Titans Broadcast on",
-      "channel": "Sky Sports+",
-=======
       "time": "17:30",
       "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Main Event",
->>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
-<<<<<<< Updated upstream
-      "date": "2026-12-28",
-      "time": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Sun 27th December 2026 NHL NHL Columbus Blue Jackets v Edmonton Oilers Broadcast on",
-      "channel": "Premier Sports 2",
-=======
       "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
@@ -430,7 +400,6 @@
       "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Premier League",
->>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
@@ -439,16 +408,16 @@
       "date": "2026-12-28",
       "time": "00:30",
       "sport": "Cricket",
-<<<<<<< Updated upstream
-      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Sun 27th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 3 Australia v New Zealand Broadcast on",
-=======
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
       "date": "2026-12-28",
       "time": "00:30",
       "sport": "Cricket",
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
       "channel": "TNT Sports 1",
       "country": "Inghilterra",
@@ -458,6 +427,7 @@
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "time": "01:00",
       "sport": "Hockey su ghiaccio",
@@ -483,6 +453,8 @@
     },
     {
       "date": "2026-12-27",
+=======
+>>>>>>> Stashed changes
       "time": "19:55",
       "sport": "Calcio",
       "title": "⚽ Foot · Premier League Crystal Palace – Arsenal ✨",
@@ -765,7 +737,7 @@
       "date": "2026-12-27",
       "time": "06:00",
       "sport": "Football Americano",
-      "title": "Denver Broncos @ Las Vegas Raiders",
+      "title": "Live & Upcoming NFL",
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
@@ -5774,7 +5746,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -5971,7 +5946,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
-<<<<<<< Updated upstream
     },
     {
       "date": "2026-12-27",
@@ -5984,8 +5958,11 @@
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -6009,10 +5986,13 @@
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-12-28",
@@ -6183,6 +6163,9 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     }
   ]

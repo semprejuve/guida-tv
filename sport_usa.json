@@ -5,6 +5,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
 =======
   "aggiornato": "27/12/2026 18:53",
@@ -14,6 +15,9 @@
 >>>>>>> Stashed changes
 =======
   "aggiornato": "27/12/2026 19:45",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 19:48",
 >>>>>>> Stashed changes
   "totale": 55,
   "notizie": [
@@ -26,6 +30,7 @@
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "ora_str": "19:09",
       "ts": 1798394970,
@@ -42,6 +47,13 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+      "ora_str": "19:36",
+      "ts": 1798396593,
+      "lingua": "Tradotta IT"
+    },
+    {
+>>>>>>> Stashed changes
       "titolo": "Il quarterback degli Steelers Will Howard lancia un intercetto contro i Panthers al secondo passaggio in carriera, ripreso più tardi nel 1° quarto",
       "titolo_orig": "Steelers QB Will Howard throws interception vs. Panthers on second career pass, picked off again later in 1st quarter",
       "riassunto": "Will Howard sta iniziando per la prima volta la sua carriera nella NFL come quarterback dei Pittsburgh Steelers a causa di un infortunio al tendine del ginocchio di Mason Rudolph. Di fronte ai Carolina Panthers, Howard ha avuto subito il suo momento di \"Benvenuto nella NFL\", lanciando un intercetto al suo secondo passaggio. Sul terzo e 10 dalla linea delle 23 yard di Pittsburgh, Howard ha effettuato un profondo...",
@@ -58,8 +70,13 @@
       "titolo": "Il centro dei Cardinals Jon Gaines è stato espulso con un grave infortunio alla gamba",
       "titolo_orig": "Cardinals center Jon Gaines carted off with serious leg injury",
       "riassunto": "Il centro dei Cardinals Jon Gaines è stato portato fuori dal campo oggi a New Orleans con un infortunio alla gamba apparentemente grave. Gaines scese e rimase giù per alcuni minuti, e gli fu posizionato un gesso sulla parte inferiore della gamba. I compagni di squadra erano ovviamente preoccupati per ciò che vedevano e l'intera squadra uscì dalla linea laterale per sostenere Gaines in campo. Alla fine il...",
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-center-jon-gaines-carted-off-with-serious-leg-injury",
       "fonte": "ProFootballTalk",
+=======
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-center-jon-gaines-carted-182643367.html",
+      "fonte": "Yahoo Sports • NFL",
+>>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -67,9 +84,11 @@
       "ts": 1798396003,
       "lingua": "Tradotta IT"
     },
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     {
->>>>>>> Stashed changes
       "titolo": "I fan dei Bills scelgono da che parte stare in base alle questioni dei playoff durante l'azione domenicale della settimana 16 della NFL",
       "titolo_orig": "Bills fans pick sides based on playoff matters during Sunday action in NFL Week 16",
       "riassunto": "EAST RUTHERFORD, NEW JERSEY - 27 DICEMBRE: Demario Davis n. 56 dei New York Jets urla in una calca prima dell'inizio della partita NFL contro i New England Patriots al MetLife Stadium il 27 dicembre 2026 a East Rutherford, New Jersey. (Foto di Kathryn Riley/Getty Images) | Getty Images I Buffalo Bills potrebbero aver spostato l'attenzione sulla settimana 17...",
@@ -86,6 +105,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -110,12 +132,16 @@
       "titolo_orig": "Steelers vs. Panthers: Week 16 game chat",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
       "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare il brutto pareggio della settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
       "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-panthers-week-16-173000828.html",
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 =======
@@ -142,6 +168,8 @@
       "data_str": "27/12/2026",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -172,6 +200,7 @@
       "riassunto": "Il New England è 8-6 e attualmente è settimo nella corsa ai playoff dell'AFC. I Jets sono 5-9. I Patriots hanno vinto 19 delle ultime 21 partite contro i Jets, a partire dal 2016. Eppure i Jets rimangono favoriti nella partita di domenica contro i Patriots, con 2,5 punti. È uno strano contrasto. Sì, i Jets hanno dimostrato di saper giocare bene. Sì, i Patriots sono...",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
       "fonte": "ProFootballTalk",
 =======
@@ -181,6 +210,10 @@
 =======
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
       "fonte": "ProFootballTalk",
+>>>>>>> Stashed changes
+=======
+      "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
+      "fonte": "Yahoo Sports • NFL",
 >>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
@@ -273,6 +306,7 @@
       "riassunto": "I Patriots hanno elencato tre giocatori chiave come discutibili per affrontare i Jets domenica pomeriggio al MetLife Stadium e li avranno tutti e tre in formazione. Il quarterback Tommy DeVito è il protagonista di quel gruppo. DeVito sta affrontando un infortunio al torace che lo ha portato anche a essere indicato come discutibile per affrontare i Chiefs nella settimana 15, ma ha giocato in quella partita...",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
       "fonte": "ProFootballTalk",
 =======
@@ -283,6 +317,10 @@
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
       "fonte": "ProFootballTalk",
 >>>>>>> Stashed changes
+=======
+      "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-active-patriots-163318562.html",
+      "fonte": "Yahoo Sports • NFL",
+>>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -292,19 +330,29 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Aggiornamenti LIVE dell'immagine dei playoff della NFL: un po 'di aiuto per Bills, i Broncos porterebbero grandi ritorni",
       "titolo_orig": "NFL playoff picture LIVE updates: Some help for Bills, Broncos would bring big returns",
       "riassunto": "Ogni settimana per tutta la durata della stagione regolare 2026, USA TODAY Sports fornirà aggiornamenti tempestivi al quadro dei playoff in continua evoluzione della NFL, in genere a partire da giovedì sera e poi andando avanti per il resto della settimana (attraverso le partite di domenica e lunedì... più quelle di sabato, se applicabile. E, quando le vacanze arriveranno, saremo...",
       "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-live-updates-163011616.html",
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
+=======
+      "titolo": "Utah Jazz ai Sacramento Kings: anteprima, ora di inizio, come guardare",
+      "titolo_orig": "Utah Jazz at Sacramento Kings: Preview, start time, how to watch",
+      "riassunto": "SALT LAKE CITY, UT - 26 DICEMBRE: Jaren Jackson Jr. #20 e Cam Thomas #24 degli Utah Jazz danno il cinque durante la partita contro gli Indiana Pacers il 26 dicembre 2026 al Delta Center di Salt Lake City, Utah. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa Fotografia, acconsente ai termini e...",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-sacramento-kings-preview-163143956.html",
+      "fonte": "Yahoo Sports • NBA",
+      "categoria": "🏀 NBA",
+>>>>>>> Stashed changes
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "17:30",
-      "ts": 1798389011,
+      "ora_str": "17:31",
+      "ts": 1798389103,
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -323,6 +371,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -376,7 +426,7 @@
     {
       "titolo": "Anteprima della partita: Knicks vs. Nets, 27 dicembre 2026",
       "titolo_orig": "Game Preview: Knicks vs. Nets, December 27, 2026",
-      "riassunto": "NEW YORK, NEW YORK - NOVEMBER 02: OG Anunoby #8 of the New York Knicks fights for rebound against Julius Randle #30 of the Brooklyn Nets during the third quarter at Madison Square Garden on November 02, 2026 in New York City. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente a...",
+      "riassunto": "NEW YORK, NEW YORK - 02 NOVEMBRE: OG Anunoby n. 8 dei New York Knicks combatte per il rimbalzo contro Julius Randle n. 30 dei Brooklyn Nets durante il terzo trimestre al Madison Square Garden il 02 novembre 2026 a New York City. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente a...",
       "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-nets-133003212.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
@@ -674,6 +724,7 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Anthony Richardson va negli spogliatoi dopo il quarto turnover, i Bengals sono avanti 34-16",
       "titolo_orig": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
       "riassunto": "La giornata del quarterback dei Colts Anthony Richardson potrebbe essere finita a causa di un infortunio e nessuno incolperebbe la squadra per averla terminata a causa della prestazione. Richardson si è alzato afferrandosi il gomito sinistro dopo aver perso un fumble alla fine di una corsa alla fine del terzo quarto della partita di sabato a Indianapolis. È stato il terzo turnover del trimestre per Richardson e il quarto del...",
@@ -687,6 +738,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "titolo": "Cade Cunningham sta accelerando, ma resterà fuori per altre 2 settimane",
@@ -806,19 +859,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "La frecciata di LeBron James ai tifosi dei Lakers diventa virale mentre i 76ers dominano a Natale",
-      "titolo_orig": "LeBron James’ dig at Lakers fans goes viral as 76ers dominate on Christmas",
-      "riassunto": "LeBron James è stato accolto con un mix di applausi e fischi alla Crypto.com Arena il giorno di Natale. Era la prima volta che James giocava sul campo dei Lakers da Gara 4 delle semifinali della Western Conference contro i Thunder. Anche se il quattro volte campione NBA ha giocato otto stagioni a Los Angeles, ha sempre avuto un rapporto complicato con i tifosi dei Lakers.",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-dig-lakers-fans-192255208.html",
-      "fonte": "Yahoo Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "20:22",
-      "ts": 1798312975,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Knicks e Karl-Anthony Towns concordano un'estensione del contratto quadriennale da 220 milioni di dollari: valutazione dell'accordo",
       "titolo_orig": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "riassunto": "Nonostante le voci commerciali nel mezzo di una stagione deludente, questo accordo a lungo termine sembra una riconsacrazione al nucleo dei Knicks",
@@ -844,7 +884,10 @@
       "ts": 1798292113,
       "lingua": "Tradotta IT"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
     },
     {
       "titolo": "Infortuni della settimana 16 della NFL: Jeremiyah Love ritorna, la difesa di Cleveland è alle prese con infortuni durante la spinta ai playoff",
@@ -871,6 +914,9 @@
       "ora_str": "00:13",
       "ts": 1798240397,
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     }
   ]
