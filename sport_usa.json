@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 13:50",
+=======
+  "aggiornato": "27/12/2026 13:56",
+>>>>>>> Stashed changes
   "totale": 55,
   "notizie": [
     {
@@ -188,8 +192,8 @@
       "titolo": "Immagine playoff NFL 2026: classifiche AFC e NFC aggiornate, girone e tie-break per la settimana 16",
       "titolo_orig": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
       "riassunto": "I Commanders sono ancora vivi nella corsa NFC East, mentre i Vikings sono fuori dalla corsa NFC North dopo la vittoria di Washington in Minnesota sabato. Ecco lo stato delle cose sui playoff in vista della domenica della settimana 16: Immagine dei playoff dell'AFC LEADER DIVISIONE 1. Conti (13-2): ha conquistato l'AFC East e conquisterà la testa di serie numero 1 se i Jaguars perdono. 2....",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
-      "fonte": "Yahoo Sports • NFL",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "fonte": "ProFootballTalk",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -201,8 +205,8 @@
       "titolo": "Bill Belichick devia la domanda sul possibile ritorno nella NFL",
       "titolo_orig": "Bill Belichick deflects question about possible NFL return",
       "riassunto": "L'allenatore della Carolina del Nord Bill Belichick ha concluso la sua seconda stagione universitaria con una sconfitta, abbassando il suo record del 2026 a 6-7 e portando la sua serie di stagioni sconfitte a quattro. Dopo la sconfitta per 35-14 contro l'Illinois al Duke's Mayo Bowl di Charlotte, l'ultima domanda durante la conferenza stampa post-partita di Belichick era se avesse allenato la sua ultima partita della NFL. \"Sì,...",
-      "url": "https://sports.yahoo.com/nfl/articles/bill-belichick-deflects-possible-nfl-052247026.html",
-      "fonte": "Yahoo Sports • NFL",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-deflects-question-about-possible-nfl-return",
+      "fonte": "ProFootballTalk",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -226,7 +230,11 @@
     {
       "titolo": "Dove sono i Chiefs nella foto dei playoff dell'AFC dopo la partita dei Bengals?",
       "titolo_orig": "Where are the Chiefs in the AFC playoff picture after the Bengals game?",
+<<<<<<< Updated upstream
       "riassunto": "(Foto di Ian Johnson/Icon Sportswire tramite Getty Images) | Icon Sportswire tramite Getty Images L'unico incontro dell'AFC nel programma NFL di sabato è stato una sconfitta significativa inflitta dai Cincinnati Bengals, una vittoria in trasferta per 41-23 contro gli Indianapolis Colts per passare al 10-5, molto più vicino al titolo dell'AFC North. La vittoria ha rafforzato...",
+=======
+      "riassunto": "(Foto di Ian Johnson/Icon Sportswire tramite Getty Images) | Icon Sportswire tramite Getty Images L'unico incontro dell'AFC nel programma della NFL di sabato è stata una sconfitta significativa inflitta dai Cincinnati Bengals, una vittoria per 41-23 in trasferta contro gli Indianapolis Colts per passare al 10-5, molto più vicino al titolo dell'AFC North. La vittoria ha rafforzato...",
+>>>>>>> Stashed changes
       "url": "https://sports.yahoo.com/nfl/articles/where-chiefs-afc-playoff-picture-050000164.html",
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
@@ -419,7 +427,7 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Dove si trovano i Broncos nella foto dei playoff dell'AFC dopo la settimana 16",
+      "titolo": "Dove si trovano i Broncos nella foto dei playoff AFC dopo la settimana 16",
       "titolo_orig": "Where the Broncos stand in the AFC playoff picture after Week 16",
       "riassunto": "Foto di Jamie Schwaberow/Getty Images | Getty Images Dopo la straziante sconfitta nella notte di Natale, i Denver Broncos scendono a 11-4 in stagione, e le loro speranze di ottenere una testa di serie n. 1 consecutiva sono quasi morte ormai. I Buffalo Bills sono migliorati fino a 13-2 durante l'anno e sono i favoriti per la testa di serie con questa vittoria. Guardando avanti al resto...",
       "url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-011534700.html",
@@ -642,7 +650,7 @@
     {
       "titolo": "La sconfitta di Natale mette in luce problemi familiari per Stephen Curry, Warriors",
       "titolo_orig": "Christmas loss exposes familiar problems for Stephen Curry, Warriors",
-      "riassunto": "SAN FRANCISCO ― Stephen Curry è stato aggiunto tardi alla formazione titolare dopo essere arrivato con uno status discutibile a causa di un infortunio al gomito destro, ma non è stato comunque sufficiente per superare i Denver Nuggets. I Golden State Warriors sono caduti a Denver in un incontro il giorno di Natale per concludere un programma di cinque partite durante le vacanze invernali. I Nuggets erano guidati dai loro...",
+      "riassunto": "SAN FRANCISCO ― Stephen Curry è stato aggiunto tardi alla formazione titolare dopo essere arrivato con uno status discutibile a causa di un infortunio al gomito destro, ma non è stato comunque sufficiente per superare i Denver Nuggets. I Golden State Warriors sono caduti a Denver in un incontro del giorno di Natale per concludere un programma di cinque partite durante le vacanze invernali. I Nuggets erano guidati dai loro...",
       "url": "https://sports.yahoo.com/nba/articles/christmas-loss-exposes-familiar-problems-231727385.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",

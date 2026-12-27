@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 13:50",
+=======
+  "aggiornato": "27/12/2026 13:56",
+>>>>>>> Stashed changes
   "totale": 35,
   "notizie": [
     {
@@ -11,8 +15,8 @@
       "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "27/12/2026",
-      "ora_str": "13:33",
-      "ts": 1798374821
+      "ora_str": "13:55",
+      "ts": 1798376156
     },
     {
       "titolo": "Reggiana, a Scafati è già una partita decisiva",

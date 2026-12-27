@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 13:50",
+=======
+  "aggiornato": "27/12/2026 13:56",
+>>>>>>> Stashed changes
   "totale": 90,
   "notizie": [
     {
@@ -23,8 +27,20 @@
       "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "27/12/2026",
-      "ora_str": "13:33",
-      "ts": 1798374821
+      "ora_str": "13:55",
+      "ts": 1798376156
+    },
+    {
+      "titolo": "LIVE Ciclocross, Coppa del Mondo Namur 2026 in DIRETTA: Casasola e Schreiber appaiate dopo la prima tornata",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE LA DIRETTA LIVE DELLA COPPA DEL MONDO MASCHILE DI CICLOCROSS DALLE 15.10 13:52 Arriva l’attacco di Casasola lungo la prima salita da percorrere in bici. Schreiber paga 3-4 secondi. 13:50 Cambio di bicicletta per le battistrada. Lucia Bramati è sesta dopo la prima tornata. 13:49 Terminato il...",
+      "url": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-namur-2026-in-diretta-sara-casasola-per-continuare-a-sbalordire/",
+      "fonte": "OA Sport • Ciclismo",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Ciclismo",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "13:36",
+      "ts": 1798374960
     },
     {
       "titolo": "Seconda prova discesa Bormio: risultati e classifica. Attenzione agli asterischi",
