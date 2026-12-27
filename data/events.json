@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T20:57:35.424027Z",
+  "generated_at_utc": "2026-12-27T21:01:10.072906Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 164,
+  "count": 162,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -1480,52 +1480,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:clubvannes-larochelle_",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Club Vannes - La Rochelle",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:unitedrugbychampionship_",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "United Rugby Championship",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "rugby:2026-12-27:exeterchiefs-saracens",
       "start_utc": "2026-12-27T15:05:00Z",
       "end_utc_est": "2026-12-27T17:00:00Z",
@@ -2162,12 +2116,6 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "francia_bein_sports_1_fr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2313,6 +2261,12 @@
       "note": "Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "brasile_ge_tv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "danimarca_tv_2_sport_dk",
           "tier": "pay",
@@ -3044,6 +2998,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_bein_sports_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "germania_rtl",
