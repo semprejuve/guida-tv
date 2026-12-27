@@ -39,15 +39,14 @@ _HARD_ARCHIVE_RE = re.compile(
     r"powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|tekrar\w*|reluare|rezumat|repetici[óo]n|diferido|repeti[çc][ãa]o|"
     r"compacto|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|snimka|repriza|повтор|обзор|"
     r"eurofighters|dunk\s+the\s+halls|pre-?partita|post-?partita|pre-?game|post-?game|pre-?match|post-?match|"
-    r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص)\b)",
+    r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص)(?![\w]))",
     re.I,
 )
-# Regex più stretta per la sola descrizione <desc>: evita di scartare vere dirette che citano "highlights al termine" o "pre-partita"
 _DESC_REPLAY_RE = re.compile(
     r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:in\s+replica|replica\s+d[ei]|in\s+differita|differita\s+d[ei]|"
     r"replay|re-?run|re-?air|re-?live|as-?live|delayed|zeitversetzt|wiederholung|wdh\.?|rediff\w*|"
     r"en\s+diff[ée]r[ée]|diferido|repetici[óo]n|repeti[çc][ãa]o|powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|"
-    r"tekrar\w*|reluare|snimka|repriza|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|повтор|إعادة)\b)",
+    r"tekrar\w*|reluare|snimka|repriza|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|повтор|إعادة)(?![\w]))",
     re.I,
 )
 _DESC_NOT_LIVE_RE = re.compile(r"\b(?:not\s+live|non\s+in\s+diretta|studio\s+live|live\s+from\s+the\s+studio)\b", re.I)
@@ -62,6 +61,19 @@ def _norm_alias(text: str) -> str:
     clean = re.sub(r"^\s*\[[^\]]+\]\s*", "", clean)
     clean = re.sub(r"\s+", " ", clean.strip().lower())
     return clean
+
+
+def _clean_dynamic_channel_name(disp: str) -> str:
+    """Pulisce nomi auto-matchati tipo 'Alkass_1_AR' o 'beIN_SPORTS_XTRA_04_bein.com_AR'."""
+    s = (disp or "").strip()
+    if "_" not in s and ".com" not in s.lower():
+        return s
+    s = re.sub(r"(?i)\.?bein\.com", "", s)
+    s = s.replace("_", " ")
+    s = re.sub(r"\b0+(\d+)\b", r"\1", s)
+    s = re.sub(r"\s+", " ", s).strip(" -–—")
+    s = re.sub(r"\b(ar|en)\s*$", lambda m: f"({m.group(1).upper()})", s, flags=re.I)
+    return s.strip()
 
 
 def _parse_xmltv_start(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
@@ -144,7 +156,6 @@ def _parse_feed_bytes(
                     if (dn.text or "").strip()
                 ]
 
-                # Esclude esplicitamente canali timeshift (+1, plus 1, timeshift)
                 if _TIMESHIFT_CH_RE.search(cid_low) or any(_TIMESHIFT_CH_RE.search(dn) for dn in dns):
                     _clear_elem(elem, root)
                     continue
@@ -166,8 +177,9 @@ def _parse_feed_bytes(
                             disp = dns[0] if dns else cid
                             if cfg.is_channel_blocked(disp, rule.country) or cfg.is_channel_blocked(cid, rule.country):
                                 break
+                            clean_disp = _clean_dynamic_channel_name(disp)
                             ch_found = cfg.register_dynamic_channel(
-                                name=disp,
+                                name=clean_disp or disp,
                                 country=rule.country,
                                 tz=rule.tz,
                                 tier=rule.tier,
@@ -220,10 +232,12 @@ def _parse_feed_bytes(
                     or bool(re.search(r"\blive\b", cats, re.I))
                 )
 
+                title_hard_bad = bool(_HARD_ARCHIVE_RE.search(title) or cfg.global_block_re.search(f"{title} {sub}"))
+                soft_archive_hit = bool(_HARD_ARCHIVE_RE.search(head_txt)) and not native_live
                 if (
-                    _HARD_ARCHIVE_RE.search(head_txt)
+                    title_hard_bad
+                    or soft_archive_hit
                     or (ch.sport_only and desc and not native_live and _DESC_REPLAY_RE.search(desc))
-                    or cfg.global_block_re.search(f"{title} {sub}")
                     or has_past_year(f"{title} {sub}", cfg.now_local)
                 ):
                     _clear_elem(elem, root)
@@ -242,10 +256,13 @@ def _parse_feed_bytes(
                 )
 
                 ev_raw = f"{title}: {sub}" if sub and sub.lower() not in title.lower() else title
+                # Estrai coppia PRIMA di tradurre, così la traduzione non altera mai nomi esteri!
+                orig_pair = extract_team_pair(ev_raw, sport)
                 ev_title = _TRAILING_DIR_STREAM_RE.sub("", translate_text_it(ev_raw)).strip(" .,-–—:")
                 if not ev_title:
                     _clear_elem(elem, root)
                     continue
+                pair = orig_pair or extract_team_pair(ev_title, sport)
                 dt_loc = dt_utc.astimezone(cfg.display_tz)
 
                 sightings.append(
@@ -269,7 +286,7 @@ def _parse_feed_bytes(
                         xmltv_previously_shown=False,
                         has_live_flag=has_live_tag,
                         session_tag=extract_session_tag(full_txt, cfg.multi_session_tokens),
-                        pair=extract_team_pair(ev_title),
+                        pair=pair,
                         venue_tokens=extract_venue_tokens(full_txt, sport),
                     )
                 )
@@ -286,6 +303,8 @@ async def _fetch_one_feed(
     urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
     errs: list[str] = []
     total_ms = 0
+    best_sightings: list[BroadcastSighting] = []
+
     for url in urls:
         fname = url.split("/")[-1]
         t_fetch = time.monotonic()
@@ -296,7 +315,7 @@ async def _fetch_one_feed(
             max_bytes=40_000_000,
             persist_blob=True,
         )
-        fetch_ms = int((time.monotonic() - t_fetch) * 1000)
+        fetch_ms = client.last_latency_ms.get(url, int((time.monotonic() - t_fetch) * 1000))
         total_ms += fetch_ms
         if not raw_bytes:
             why = client.last_errors.get(url, "vuoto/timeout")
@@ -307,18 +326,30 @@ async def _fetch_one_feed(
             sightings, matched_cnt, skipped_prev = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
             parse_ms = int((time.monotonic() - t_parse) * 1000)
             total_ms += parse_ms
-            if matched_cnt > 0:
-                return sightings, SourceReport(
+            if matched_cnt > len(best_sightings):
+                best_sightings = sightings
+            if matched_cnt >= 3:
+                return best_sightings, SourceReport(
                     key=f"epg:{feed.key}",
                     kind="epg",
-                    raw_items=matched_cnt,
+                    raw_items=len(best_sightings),
                     latency_ms=total_ms,
                 )
-            errs.append(f"{fname}: 0 match (prev-shown:{skipped_prev})")
+            errs.append(f"{fname}: {matched_cnt} match (prev-shown:{skipped_prev})")
         except Exception as e:
             errs.append(f"{fname}: {type(e).__name__}: {e}")
 
+    if best_sightings:
+        return best_sightings, SourceReport(
+            key=f"epg:{feed.key}",
+            kind="epg",
+            raw_items=len(best_sightings),
+            latency_ms=total_ms,
+        )
+
     summary_err = "; ".join(errs)
+    if summary_err:
+        print(f"🟡 epg:{feed.key} -> {summary_err}")
     return [], SourceReport(
         key=f"epg:{feed.key}",
         kind="epg",
