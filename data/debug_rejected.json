@@ -1,17 +1,7 @@
 {
-  "generated_at_utc": "2026-12-27T13:42:22.576408Z",
+  "generated_at_utc": "2026-12-27T17:41:53.036360Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
     {
       "date": "2026-12-27",
       "time": "17:30",
@@ -44,16 +34,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
       "title": "Manchester Utd - Nottingham Forest",
@@ -68,16 +48,6 @@
       "sport": "Calcio",
       "title": "Crystal Palace - Arsenal",
       "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Sportdigital",
       "country": "Germania",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
@@ -104,16 +74,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
       "time": "20:00",
       "sport": "Calcio",
       "title": "Crystal Palace - Arsenal",
@@ -127,26 +87,6 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
       "channel": "Sky Sports Main Event",
       "country": "Inghilterra",
       "source": "fotmob_tv",
@@ -203,16 +143,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "DAZN 1 ES",
-      "country": "Spagna",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
       "date": "2026-12-29",
       "time": "20:30",
       "sport": "Calcio",
@@ -224,30 +154,10 @@
     },
     {
       "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
       "time": "17:00",
       "sport": "Calcio",
       "title": "Al Nassr FC - Al-Wasl",
       "channel": "Canal 11",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Sport TV 3",
       "country": "Portogallo",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
@@ -313,102 +223,12 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "Nova Sports Prime",
-      "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
       "date": "2026-12-29",
       "time": "20:30",
       "sport": "Calcio",
       "title": "Hull City - Leeds United",
       "channel": "Nova Sports News",
       "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 6 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 1 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 6 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 1 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 2 RS",
-      "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -438,26 +258,6 @@
       "sport": "Calcio",
       "title": "Manchester Utd - Nottingham Forest",
       "channel": "Arena Sport 1 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 3 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "Calcio",
-      "title": "Santa Clara - Estrela da Amadora",
-      "channel": "Arena Sport 5 HR",
       "country": "Croazia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -494,16 +294,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "V Sport Premium",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
       "title": "Manchester Utd - Nottingham Forest",
@@ -529,16 +319,6 @@
       "title": "Marítimo - Braga",
       "channel": "TV4 Sportkanalen",
       "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Coventry City - Chelsea",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -934,16 +714,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup TV Channels and Start Time Pool Taom Pro Cup Day 1 - Newcastle Under-Lyme 11:00 Sun 27th December 2026 Ultimate Pool Professional Ultimate Pool Professional Pool Taom Pro Cup Broadcast on",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
       "time": "15:00",
       "sport": "Ciclismo",
       "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
@@ -951,6 +721,16 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Rugby",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Ulster v Connacht Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
     },
     {
       "date": "2026-12-27",
@@ -971,6 +751,16 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:45",
+      "sport": "Rugby",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Munster v Leinster Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
     },
     {
       "date": "2026-12-27",
@@ -3504,6 +3294,16 @@
     },
     {
       "date": "2026-12-28",
+      "time": "20:15",
+      "sport": "Motorsport",
+      "title": "Stati Uniti",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "20:40",
       "sport": "Motorsport",
       "title": "Ep.15",
@@ -3577,6 +3377,16 @@
       "time": "00:55",
       "sport": "Motorsport",
       "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:10",
+      "sport": "Motorsport",
+      "title": "Stati Uniti",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3664,6 +3474,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "08:15",
+      "sport": "Motorsport",
+      "title": "Stati Uniti",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "08:45",
       "sport": "Motorsport",
       "title": "Ep.15",
@@ -3737,6 +3557,16 @@
       "time": "13:00",
       "sport": "Motorsport",
       "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "14:15",
+      "sport": "Motorsport",
+      "title": "Stati Uniti",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -5284,6 +5114,16 @@
     },
     {
       "date": "2026-12-28",
+      "time": "05:05",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "06:55",
       "sport": "Rugby",
       "title": "Inghilterra - All Blacks",
@@ -5554,6 +5394,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "13:20",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
       "time": "14:25",
       "sport": "Rugby",
       "title": "Benetton Rugby - Zebre",
@@ -5647,6 +5497,16 @@
       "time": "12:30",
       "sport": "Atletica",
       "title": "Speciale Il 2026 Atletica Leggera",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:55",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
@@ -5874,6 +5734,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "01:20",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
       "time": "02:15",
       "sport": "Atletica",
       "title": "Buffa&Tortu Ricordano Livio Berruti",
@@ -5897,6 +5767,16 @@
       "time": "06:00",
       "sport": "Tennis",
       "title": "Ep.8",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:30",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
       "channel": "Sky Sport Mix",
       "country": "Italia",
       "source": "epg:Italia",
@@ -6001,6 +5881,126 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Cremonini",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:00",
+      "sport": "Atletica",
+      "title": "Hl Maratona Reggio Emilia 2026",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:30",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Lippi",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:30",
+      "sport": "Vela",
+      "title": "Abu Dhabi",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:30",
+      "sport": "Motorsport",
+      "title": "Speciale Natale",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:35",
+      "sport": "Pallavolo",
+      "title": "Conegliano - Novara",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:15",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 1",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:45",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 2",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "06:00",
+      "sport": "Motorsport",
+      "title": "Galà del Motomondiale",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:30",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 1",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:00",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 2",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
     }
   ]
 }

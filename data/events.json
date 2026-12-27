@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T13:42:22.576408Z",
+  "generated_at_utc": "2026-12-27T17:41:53.036360Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 182,
+  "count": 180,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -59,12 +59,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "polonia_tvp_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_nova_sport_2_cz",
@@ -677,8 +671,8 @@
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_willow_tv",
@@ -865,16 +859,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_3_rs",
@@ -942,33 +930,9 @@
       "home": "Hearts",
       "away": "Hibernian",
       "venue": "Tynecastle Park",
-      "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (11-2-5) vs Hibernian (5-3-10) • Impianto: Tynecastle Park (Edinburgh)",
+      "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_5_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_sportklub_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
@@ -982,46 +946,16 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "lettonia_go3_sport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1083,15 +1017,9 @@
       "home": "Anderlecht",
       "away": "Sint-Truiden",
       "venue": "Lotto Park",
-      "note": "Record: Anderlecht (10-2-3) vs Sint-Truiden (4-5-6) • Impianto: Lotto Park (Brussels)",
+      "note": "Record: Anderlecht (10-3-3) vs Sint-Truiden (4-6-6) • Impianto: Lotto Park (Brussels)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "belgio_dazn_pro_league_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
@@ -1188,8 +1116,8 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "ungheria_m4_sport",
-          "tier": "free",
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -1359,26 +1287,14 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "venue": "Coventry Building Society Arena",
-      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-10) vs Chelsea (7-2-7) • Impianto: Coventry Building Society Arena",
+      "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
@@ -1389,12 +1305,6 @@
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_canal_plus_foot",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -1414,25 +1324,13 @@
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -1444,25 +1342,13 @@
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 10,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_usa_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1546,12 +1432,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "ungheria_m4_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1581,29 +1461,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-27:lommel-racinggenk",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T17:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "Jupiler Pro League",
-      "title": "Racing Genk - Lommel SK",
-      "home": "Racing Genk",
-      "away": "Lommel SK",
-      "venue": "Cegeka Arena",
-      "note": "Record: Racing Genk (6-4-5) vs Lommel SK (4-6-5) • Impianto: Cegeka Arena (Genk)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_dazn_pro_league_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1645,12 +1502,6 @@
       "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
       "validation": "editorial_live",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
         {
           "channel_id": "inghilterra_premier_sports_2",
           "tier": "pay",
@@ -1748,41 +1599,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-27:estreladaamadora-santaclara",
-      "start_utc": "2026-12-27T15:30:00Z",
-      "end_utc_est": "2026-12-27T17:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:30",
-      "sport": "Calcio",
-      "competition": "Liga Portugal",
-      "title": "Santa Clara - Estrela da Amadora",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "brasile_espn_brasil_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_bein_sports_max_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2562,6 +2378,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 30,
@@ -3037,6 +2859,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3474,6 +3302,12 @@
       "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Kansas City Chiefs (9-5) vs San Francisco 49ers (13-1) • Impianto: Arrowhead Stadium (Kansas City)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "brasile_ge_tv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "danimarca_tv_2_sport_dk",
           "tier": "pay",
@@ -5041,30 +4875,6 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
-          "channel_id": "canada_sportsnet_east",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_west",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "canada_tsn_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5995,6 +5805,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -6282,6 +6098,12 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
