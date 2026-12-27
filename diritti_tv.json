@@ -1,5 +1,5 @@
 {
-  "aggiornato": "27/12/2026 20:48",
+  "aggiornato": "27/12/2026 21:05",
   "totale": 65,
   "notizie": [
     {
@@ -281,20 +281,6 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
-      "titolo_orig": "",
-      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
-      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
-      "fonte": "Sporteconomy",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "14:09",
-      "ts": 1798117740,
-      "canali": [],
-      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -1019,6 +1005,22 @@
       "ts": 1797546960,
       "canali": [
         "Netflix"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Il 2026 in rassegna: l'anno del business sportivo in affari",
+      "titolo_orig": "2026 in review: The sports business year in deals",
+      "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
+      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
+      "fonte": "SportsPro",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "11:05",
+      "ts": 1797501944,
+      "canali": [
+        "Disney+"
       ],
       "lingua": "Tradotta IT"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T19:46:50.155967Z",
+  "generated_at_utc": "2026-12-27T20:03:28.874203Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 181,
@@ -1290,7 +1290,7 @@
           "channel_id": "inghilterra_tnt_sports_4",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -1479,12 +1479,6 @@
       "note": "",
       "validation": "editorial_live",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
         {
           "channel_id": "inghilterra_premier_sports_2",
           "tier": "pay",
@@ -2435,12 +2429,6 @@
       "note": "Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "brasile_ge_tv_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
         {
           "channel_id": "danimarca_tv_2_sport_dk",
           "tier": "pay",
@@ -4055,18 +4043,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "italia_sky_sport_tennis",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4879,30 +4855,6 @@
       "note": "",
       "validation": "quorum_live",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_east",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_sportsnet_west",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "canada_tsn_2",
           "tier": "pay",

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T19:46:50.155967Z",
+  "generated_at_utc": "2026-12-27T20:03:28.874203Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -244,26 +244,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
       "title": "Premier League",
@@ -284,6 +264,26 @@
     },
     {
       "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Rugby",
+      "title": "United Rugby Championship",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Rugby",
+      "title": "Gallagher PREM Rugby",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-27",
       "time": "20:00",
       "sport": "Calcio",
       "title": "Premier League",
@@ -301,6 +301,16 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:45",
+      "sport": "Rugby",
+      "title": "United Rugby Championship",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
     },
     {
       "date": "2026-12-28",
@@ -591,6 +601,36 @@
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Live & Upcoming NFL",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:01",
+      "sport": "Football Americano",
+      "title": "New England Patriots @ New York Jets",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-29",
@@ -5957,46 +5997,6 @@
       "time": "07:18",
       "sport": "Motorsport",
       "title": "IMOLA - CI Sport Prototipi - G1",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "08:04",
-      "sport": "Motorsport",
-      "title": "Ruote nella Storia",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "08:26",
-      "sport": "Motorsport",
-      "title": "IMOLA - CI Sport Prototipi - G2",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "09:14",
-      "sport": "Motorsport",
-      "title": "Super Salita - Fasano G1",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "12:35",
-      "sport": "Motorsport",
-      "title": "Super Salita - Fasano G2",
       "channel": "ACI Sport TV",
       "country": "Italia",
       "source": "epg:Italia",
