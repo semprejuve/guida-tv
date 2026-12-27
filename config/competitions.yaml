@@ -164,12 +164,34 @@ multi_session_tokens:
   - "giorno 2"
   - "giorno 3"
   - "giorno 4"
+  - "gara 1"
+  - "gara 2"
+  - "gara 3"
+  - "gara 4"
+  - "gara 5"
+  - "game 1"
+  - "game 2"
+  - "game 3"
+  - "game 4"
+  - "game 5"
+  - "game 6"
+  - "game 7"
+  - "race 1"
+  - "race 2"
+  - "race 3"
+  - "heat 1"
+  - "heat 2"
   - "1a manche"
   - "1ª manche"
   - "2a manche"
   - "2ª manche"
   - "run 1"
   - "run 2"
+  - "prove libere"
+  - "batterie"
+  - "semifinale"
+  - "semifinal"
+  - "finale"
   - "sessione pomeridiana"
   - "sessione serale"
   - "afternoon session"
@@ -277,8 +299,6 @@ sports:
     trusted_tv_sources: ["livesportsontv", "oasport"]
     # Basketball Champions League (BCL) e LBA restano ATTIVE — bloccate BSL Turchia, NBL Australia, Win2Day Austria e BBL Germania
     extra_block_keywords:
-      - "eurofighters"
-      - "dunk the halls"
       - "easycredit bbl"
       - "basketball bundesliga"
       - "bbl germania"
@@ -323,7 +343,7 @@ sports:
       - "illawarra hawks"
       - "new zealand breakers"
       - "nz breakers"
-    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "eurocup", "basketball champions league", "acb", "lba", "legabasket", "serie a basket", "serie a unipol", "lba tv"]
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "eurocup", "basketball champions league", "acb", "lba", "legabasket", "serie a basket", "serie a sisalclub", "sisalclub", "serie a unipol", "lba tv"]
 
   Football Americano:
     policy: "strict"
@@ -412,7 +432,17 @@ sports:
     policy: "quorum_only"
     default_duration_min: 180
     require_live_tag_on_xmltv: true
-    extra_block_keywords: ["ali", "frazier", "tyson", "bruno", "bonavena", "usyk - fury 2", "pacquiao - barrios"]
+    extra_block_keywords:
+      - "muhammad ali"
+      - "cassius clay"
+      - "ali vs frazier"
+      - "ali - frazier"
+      - "joe frazier"
+      - "mike tyson"
+      - "frank bruno"
+      - "oscar bonavena"
+      - "usyk - fury 2"
+      - "pacquiao - barrios"
     epg_keywords: ["boxe", "boxing", "boks", "boxeo", "bkfc"]
 
   Motorsport:
@@ -483,7 +513,7 @@ sports:
     default_duration_min: 120
     official_feeds: ["superlega_ics", "lvf_a1_html"]
     trusted_tv_sources: ["oasport", "volleynews"]
-    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf"]
+    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf", "cev", "champions league volley", "volley champions league"]
 
   Pallamano:
     policy: "quorum_only"
