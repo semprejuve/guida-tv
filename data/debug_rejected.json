@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T17:50:44.604455Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -518,6 +522,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "Tennis - Six Queens Slam: finale - Aryna Sabalenka-Mirra Andreeva – SuperTennis HD",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "09:00",
       "sport": "Biathlon & Fondo",
       "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, prova di salto. Diretta streaming",
@@ -714,96 +728,6 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Ciclismo",
-      "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
-      "channel": "TNT Sports 4",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:30",
-      "sport": "Rugby",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Ulster v Connacht Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL New York Jets v New England Patriots Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
-      "channel": "Sky Sports NFL",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:45",
-      "sport": "Rugby",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Munster v Leinster Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "22:05",
-      "sport": "Football Americano",
-      "title": "Sun 27th December 2026 NFL NFL Las Vegas Raiders v Tennessee Titans Broadcast on",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Sun 27th December 2026 NHL NHL Columbus Blue Jackets v Edmonton Oilers Broadcast on",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "00:30",
-      "sport": "Cricket",
-      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Sun 27th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 3 Australia v New Zealand Broadcast on",
-      "channel": "TNT Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Mon 28th December 2026 NHL NHL New Jersey Devils v Boston Bruins Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
@@ -1304,7 +1228,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2128,23 +2052,13 @@
     },
     {
       "date": "2026-12-27",
-      "time": "00:10",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
       "time": "03:40",
       "sport": "Tennis",
       "title": "Finale, Cobolli - Tiafoe",
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2154,7 +2068,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2164,7 +2078,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2174,7 +2088,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2184,7 +2098,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2194,7 +2108,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2204,7 +2118,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2214,7 +2128,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -2224,7 +2138,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2234,7 +2148,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2244,7 +2158,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2254,7 +2168,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2264,17 +2178,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "09:10",
-      "sport": "Tennis",
-      "title": "Zverev - Alcaraz Singolare: Finale",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2284,7 +2188,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2294,7 +2198,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2304,7 +2208,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2314,7 +2218,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2324,7 +2228,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2334,7 +2238,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2344,7 +2248,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -2354,7 +2258,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-29",
@@ -5054,7 +4958,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -5184,7 +5088,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -5194,7 +5098,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -5394,7 +5298,7 @@
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -5774,7 +5678,7 @@
       "channel": "Sky Sport Mix",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -6005,6 +5909,106 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "14:00",
+      "sport": "Vela",
+      "title": "Abu Dhabi Day 2",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Il Toro Di Mondonico",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "22:00",
+      "sport": "Motorsport",
+      "title": "Galà del Motomondiale",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
     }
   ]
 }

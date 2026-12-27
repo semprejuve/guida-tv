@@ -1,6 +1,10 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
+=======
+  "generated_at_utc": "2026-12-27T17:50:44.604455Z",
+>>>>>>> Stashed changes
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 180,
@@ -23,7 +27,7 @@
       "home": "Canada",
       "away": "Svizzera",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "note": "Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -101,6 +105,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-27:six_kings_slam",
+      "start_utc": "2026-12-26T23:10:00Z",
+      "end_utc_est": "2026-12-27T02:10:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "00:10",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam",
+      "title": "Six Kings Slam",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_polsat_sport_premium_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -458,7 +503,7 @@
       "home": "Stati Uniti",
       "away": "Germania",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -588,29 +633,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2026-12-27:arynasabalenkamirraandreeva-supertennishd_",
-      "start_utc": "2026-12-27T05:00:00Z",
-      "end_utc_est": "2026-12-27T08:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "06:00",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "Tennis - Six Queens Slam: finale - Aryna Sabalenka-Mirra Andreeva – SuperTennis HD",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_supertennis",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -938,7 +960,11 @@
       "away": "Hibernian",
       "venue": "Tynecastle Park",
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
+=======
+      "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
+>>>>>>> Stashed changes
 =======
       "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
 >>>>>>> Stashed changes
@@ -1029,7 +1055,11 @@
       "away": "Sint-Truiden",
       "venue": "Lotto Park",
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Record: Anderlecht (10-3-3) vs Sint-Truiden (4-6-6) • Impianto: Lotto Park (Brussels)",
+=======
+      "note": "Classifica: Anderlecht 3ª (32 pt, +9) vs Sint-Truiden 13ª (18 pt, +4) • Impianto: Lotto Park (Brussels)",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Anderlecht 3ª (32 pt, +9) vs Sint-Truiden 13ª (18 pt, +4) • Impianto: Lotto Park (Brussels)",
 >>>>>>> Stashed changes
@@ -1074,7 +1104,7 @@
           "channel_id": "inghilterra_tnt_sports_4",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1245,29 +1275,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:pauvclermontauvergnetvchannelsandstarttime_",
-      "start_utc": "2026-12-27T13:00:00Z",
-      "end_utc_est": "2026-12-27T14:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "14:00",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Pau v Clermont Auvergne TV Channels and Start Time Pau v Clermont Auvergne French Top 14 13:00 Sun 27th December 2026 French Top 14 French Top 14 Pau v Clermont Auvergne Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "cricket:2026-12-27:india-srilanka",
       "start_utc": "2026-12-27T13:30:00Z",
       "end_utc_est": "2026-12-27T18:30:00Z",
@@ -1303,7 +1310,11 @@
       "away": "Chelsea",
       "venue": "Coventry Building Society Arena",
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
+=======
+      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
 >>>>>>> Stashed changes
@@ -1480,52 +1491,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:rugbyclubvannesvlarochelletvchannelsandsta_",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Rugby Club Vannes v La Rochelle TV Channels and Start Time Rugby Club Vannes v La Rochelle French Top 14 15:00 Sun 27th December 2026 French Top 14 French Top 14 Rugby Club Vannes v La Rochelle Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:sun27thdecember2026unitedrugbychampionship_",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -1909,6 +1874,29 @@
       ]
     },
     {
+      "id": "tennis:2026-12-27:sks_daniilmedvedev-lorenzomusetti",
+      "start_utc": "2026-12-27T16:30:00Z",
+      "end_utc_est": "2026-12-27T18:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "17:30",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam • Quarti di finale",
+      "title": "Lorenzo Musetti - Daniil Medvedev",
+      "home": "Lorenzo Musetti",
+      "away": "Daniil Medvedev",
+      "venue": "ANB Arena, Riad",
+      "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "nuoto:2026-12-27:islallstarmatchalondra-nuoto_",
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -1932,29 +1920,6 @@
       ]
     },
     {
-      "id": "pallavolo:2026-12-27:milano-monza",
-      "start_utc": "2026-12-27T17:00:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Allianz Milano - Vero Volley Monza",
-      "home": "Allianz Milano",
-      "away": "Vero Volley Monza",
-      "venue": "",
-      "note": "SuperLega Credem Banca: massimo campionato italiano di pallavolo maschile, il torneo più competitivo al mondo.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "pallavolo:2026-12-27:chiericuneo-dazn",
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -1974,6 +1939,29 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:milano-monza",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Milano - Monza",
+      "home": "Milano",
+      "away": "Monza",
+      "venue": "",
+      "note": "Sfida di pallavolo di alto livello: potenza in battuta, muro e difese acrobatiche.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2020,29 +2008,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:racing92vstadefrancaistvchannelsandstartti_",
-      "start_utc": "2026-12-27T17:05:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:05",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Racing 92 v Stade Francais TV Channels and Start Time Racing 92 v Stade Francais French Top 14 17:05 Sun 27th December 2026 French Top 14 French Top 14 Racing 92 v Stade Francais Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -2494,29 +2459,6 @@
       ]
     },
     {
-      "id": "golf:2026-12-27:sun27thdecember2026tgl2027tgl2027tglbroadc_",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc_est": "2026-12-27T22:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "19:00",
-      "sport": "Golf",
-      "competition": "Golf",
-      "title": "Sun 27th December 2026 TGL 2027 TGL 2027 TGL Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Torneo internazionale di golf: quattro giri decisivi su percorsi tecnici tra birdie, fairway stretti e green velocissimi.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_golf",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-27:lettonia-repubblicaceca",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:35:00Z",
@@ -2528,7 +2470,7 @@
       "home": "Lettonia",
       "away": "Repubblica Ceca",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "note": "Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2557,6 +2499,29 @@
         },
         {
           "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-27:sks_alexanderzverev-casperruud",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc_est": "2026-12-27T20:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "19:00",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam • Quarti di finale",
+      "title": "Alexander Zverev - Casper Ruud",
+      "home": "Alexander Zverev",
+      "away": "Casper Ruud",
+      "venue": "ANB Arena, Riad",
+      "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -2853,13 +2818,13 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -3085,29 +3050,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:toulousevtoulontvchannelsandstarttimetoulo_",
-      "start_utc": "2026-12-27T20:05:00Z",
-      "end_utc_est": "2026-12-27T22:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "21:05",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Toulouse v Toulon TV Channels and Start Time Toulouse v Toulon French Top 14 20:05 Sun 27th December 2026 French Top 14 French Top 14 Toulouse v Toulon Broadcast on",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-27:houstonrockets-oklahomathunder",
       "start_utc": "2026-12-27T20:30:00Z",
       "end_utc_est": "2026-12-27T22:35:00Z",
@@ -3148,7 +3090,7 @@
       "home": "Slovacchia",
       "away": "Svezia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3482,7 +3424,7 @@
       "home": "Svizzera",
       "away": "Norvegia",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "note": "Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3989,7 +3931,7 @@
       "home": "Germania",
       "away": "Finlandia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4118,6 +4060,47 @@
       ]
     },
     {
+      "id": "tennis:2026-12-28:six_kings_slam",
+      "start_utc": "2026-12-28T08:10:00Z",
+      "end_utc_est": "2026-12-28T11:10:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "09:10",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam",
+      "title": "Six Kings Slam",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "germania_sky_sport_tennis_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-28:adelaidestrikers-brisbaneheat",
       "start_utc": "2026-12-28T08:15:00Z",
       "end_utc_est": "2026-12-28T13:15:00Z",
@@ -4218,6 +4201,29 @@
       ]
     },
     {
+      "id": "tennis:2026-12-28:sks_carlosalcaraz-vincentemusettimedvedev",
+      "start_utc": "2026-12-28T16:30:00Z",
+      "end_utc_est": "2026-12-28T18:30:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "17:30",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam • Semifinale",
+      "title": "Carlos Alcaraz - Vincente Musetti/Medvedev",
+      "home": "Carlos Alcaraz",
+      "away": "Vincente Musetti/Medvedev",
+      "venue": "ANB Arena, Riad",
+      "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-28:harlequins-northamptonsaints",
       "start_utc": "2026-12-28T17:00:00Z",
       "end_utc_est": "2026-12-28T18:55:00Z",
@@ -4313,6 +4319,29 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-28:sks_novakdjokovic-vincentezverevruud",
+      "start_utc": "2026-12-28T18:00:00Z",
+      "end_utc_est": "2026-12-28T20:00:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "19:00",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam • Semifinale",
+      "title": "Novak Djokovic - Vincente Zverev/Ruud",
+      "home": "Novak Djokovic",
+      "away": "Vincente Zverev/Ruud",
+      "venue": "ANB Arena, Riad",
+      "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -4510,7 +4539,7 @@
       "home": "Slovacchia",
       "away": "Stati Uniti",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4652,7 +4681,7 @@
       "home": "Canada",
       "away": "Lettonia",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "note": "Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5617,7 +5646,7 @@
       "home": "Svizzera",
       "away": "Repubblica Ceca",
       "venue": "Rogers Place, Edmonton",
-      "note": "Mondiali IIHF Under 20 2027 (Girone B): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Rogers Place, Edmonton",
+      "note": "Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6499,7 +6528,7 @@
       "home": "Finlandia",
       "away": "Stati Uniti",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Mondiali IIHF Under 20 2027 (Girone A): sfida tra i migliori prospetti mondiali verso il Draft NHL. Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
