@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T20:03:28.874203+00:00",
+  "generated_at_utc": "2026-12-27T20:27:44.029856+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -2002,6 +2002,16 @@
       "link": "https://www.novasports.gr/"
     },
     {
+      "id": "india_zee5",
+      "name": "ZEE5",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.zee5.com/"
+    },
+    {
       "id": "inghilterra_bbc_one",
       "name": "BBC One",
       "country": "Inghilterra",
@@ -2402,6 +2412,16 @@
       "link": "https://www.dazn.com/it-IT/home"
     },
     {
+      "id": "italia_dazn_it",
+      "name": "DAZN IT",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dazn.com/it-IT/home"
+    },
+    {
       "id": "italia_dazn_nfl_game_pass",
       "name": "DAZN NFL Game Pass",
       "country": "Italia",
@@ -2622,6 +2642,16 @@
       "link": "https://www.nove.tv/"
     },
     {
+      "id": "italia_onefootball_tv",
+      "name": "OneFootball TV",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.onefootball.com/"
+    },
+    {
       "id": "italia_prime_video_it",
       "name": "Prime Video IT",
       "country": "Italia",
@@ -2670,6 +2700,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.raiplay.it/dirette/raisport"
+    },
+    {
+      "id": "italia_raiplay",
+      "name": "RaiPlay",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.raiplay.it/"
     },
     {
       "id": "italia_sky_sport_251",
@@ -5220,6 +5260,56 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.rsi.ch/play/tv"
+    },
+    {
+      "id": "svizzera_rts_1",
+      "name": "RTS 1",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rts.ch/play/tv"
+    },
+    {
+      "id": "svizzera_rts_2",
+      "name": "RTS 2",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rts.ch/play/tv"
+    },
+    {
+      "id": "svizzera_srf_1",
+      "name": "SRF 1",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.srf.ch/play/tv"
+    },
+    {
+      "id": "svizzera_srf_2",
+      "name": "SRF 2",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.srf.ch/play/tv"
+    },
+    {
+      "id": "svizzera_srf_info",
+      "name": "SRF info",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.srf.ch/play/tv"
     },
     {
       "id": "turchia_a_spor",

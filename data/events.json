@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T20:03:28.874203Z",
+  "generated_at_utc": "2026-12-27T20:27:44.029856Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 181,
+  "count": 167,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -584,8 +584,8 @@
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
-      "title": "BC Roma - Cantu",
+      "competition": "Serie A SisalClub",
+      "title": "BC Roma - Cantù",
       "home": "",
       "away": "",
       "venue": "",
@@ -653,7 +653,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Udine - Napoli",
       "home": "",
       "away": "",
@@ -735,7 +735,7 @@
       "time_rome": "13:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Tenerife - bilbao",
+      "title": "Tenerife - Bilbao",
       "home": "",
       "away": "",
       "venue": "",
@@ -976,29 +976,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:clermont-pau",
-      "start_utc": "2026-12-27T13:00:00Z",
-      "end_utc_est": "2026-12-27T14:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "14:00",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Pau - Clermont",
-      "home": "Pau",
-      "away": "Clermont",
-      "venue": "Stade du Hameau",
-      "note": "Record: Pau (WLWLW) vs Clermont (WLWWL) • Impianto: Stade du Hameau (Pau)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "cricket:2026-12-27:india-srilanka",
       "start_utc": "2026-12-27T13:30:00Z",
       "end_utc_est": "2026-12-27T18:30:00Z",
@@ -1056,7 +1033,7 @@
       "home": "Arezzo",
       "away": "Vicenza",
       "venue": "Stadio Città di Arezzo",
-      "note": "Classifica: Arezzo 13ª (23 pt, -14) vs Vicenza 20ª (13 pt, -16) • Impianto: Stadio Città di Arezzo • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Arezzo 14ª (23 pt, -14) vs Vicenza 20ª (13 pt, -16) • Impianto: Stadio Città di Arezzo • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1390,7 +1367,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "15:50",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Olimpia Milano - Maxima Roma",
       "home": "",
       "away": "",
@@ -1419,7 +1396,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "16:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Milano - Maxima Roma",
       "home": "",
       "away": "",
@@ -1442,7 +1419,7 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
+      "id": "rugby:2026-12-27:clubvannes-larochelle_",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T16:55:00Z",
       "date_rome": "2026-12-27",
@@ -1484,29 +1461,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:larochelle-vannes",
-      "start_utc": "2026-12-27T15:00:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "16:00",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Vannes - La Rochelle",
-      "home": "Vannes",
-      "away": "La Rochelle",
-      "venue": "Stade de la Rabine",
-      "note": "Record: Vannes (LWWTW) vs La Rochelle (LWLWW) • Impianto: Stade de la Rabine (Vannes)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1632,7 +1586,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "17:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Trieste - Trento",
       "home": "",
       "away": "",
@@ -1689,7 +1643,7 @@
       "home": "Cesena",
       "away": "Pisa",
       "venue": "Stadio Dino Manuzzi",
-      "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Cesena 10ª (25 pt, +0) vs Pisa 11ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1713,7 +1667,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "17:30",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Varese - Treviso",
       "home": "",
       "away": "",
@@ -1944,33 +1898,16 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
-      "start_utc": "2026-12-27T17:05:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:05",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Racing 92 v Stade Francais French Top 14 17:05 French Top 14",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
           "channel_id": "inghilterra_premier_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "spagna_m_plus_vamos",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1981,7 +1918,7 @@
       "date_rome": "2026-12-27",
       "time_rome": "18:30",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Serie A SisalClub",
       "title": "Scafati - Reggio Emilia",
       "home": "",
       "away": "",
@@ -1994,29 +1931,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-27:gent-royalantwerp",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T19:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Calcio",
-      "competition": "Jupiler Pro League",
-      "title": "Gent - Royal Antwerp",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_dazn_pro_league_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2096,52 +2010,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:bathrugby-leicestertigers",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T19:25:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Rugby",
-      "competition": "Premiership Rugby",
-      "title": "Bath Rugby - Leicester Tigers",
-      "home": "Bath Rugby",
-      "away": "Leicester Tigers",
-      "venue": "Recreation Ground",
-      "note": "Record: Bath Rugby (WWLWL) vs Leicester Tigers (LWWLL) • Impianto: Recreation Ground (Bath)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:connacht-ulster",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T19:25:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Rugby",
-      "competition": "United Rugby Championship",
-      "title": "Ulster - Connacht",
-      "home": "Ulster",
-      "away": "Connacht",
-      "venue": "Affidea Stadium",
-      "note": "Record: Ulster (WWWLL) vs Connacht (WWWLW) • Impianto: Affidea Stadium (Belfast)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-27:ligaendesaligaregularbasquetgironavalencia",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:05:00Z",
@@ -2188,29 +2056,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:basketligaendesaobradoirocabcbmurcie",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc_est": "2026-12-27T20:05:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "19:00",
-      "sport": "Basket",
-      "competition": "Liga Endesa ACB",
-      "title": "🏀 Basket · Liga Endesa Obradoiro CAB – CB Murcie",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "francia_dazn_1_fr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T21:20:00Z",
@@ -2248,6 +2093,12 @@
       "note": "Record: Atlanta Falcons (4-10) vs Tampa Bay Buccaneers (5-9) • Impianto: Mercedes-Benz Stadium (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
@@ -2567,29 +2418,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:kvmechelen-zultewaregem",
-      "start_utc": "2026-12-27T18:15:00Z",
-      "end_utc_est": "2026-12-27T20:15:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "19:15",
-      "sport": "Calcio",
-      "competition": "Jupiler Pro League",
-      "title": "KV Mechelen - Zulte-Waregem",
-      "home": "KV Mechelen",
-      "away": "Zulte-Waregem",
-      "venue": "AFAS Stadion",
-      "note": "Classifica: KV Mechelen 16ª (13 pt, -17) vs Zulte-Waregem 10ª (19 pt, -4) • Impianto: AFAS Stadion (Mechelen)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_dazn_pro_league_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-27:hellasverona-sampdoria",
       "start_utc": "2026-12-27T18:30:00Z",
       "end_utc_est": "2026-12-27T20:30:00Z",
@@ -2601,15 +2429,9 @@
       "home": "Sampdoria",
       "away": "Hellas Verona",
       "venue": "Stadio Luigi Ferraris",
-      "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Sampdoria 13ª (23 pt, -8) vs Hellas Verona 9ª (25 pt, +4) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_lab_channel_prime_video",
           "tier": "pay",
@@ -2620,7 +2442,7 @@
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2884,12 +2706,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_premier_sports_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "irlanda_tg4",
           "tier": "free",
           "pre_game_min": 35,
@@ -2935,6 +2751,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesabarcelone-realmadrid",
+      "start_utc": "2026-12-27T20:00:00Z",
+      "end_utc_est": "2026-12-27T22:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "21:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Liga Endesa FC Barcelone - Real Madrid",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "francia_dazn_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2997,14 +2836,14 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:top14toulouse-toulon_",
+      "id": "rugby:2026-12-27:rugbytop14toulousetoulon_",
       "start_utc": "2026-12-27T20:05:00Z",
       "end_utc_est": "2026-12-27T22:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "21:05",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Rugby · TOP 14 Toulouse – Toulon ✨",
+      "title": "Rugby · TOP 14 Toulouse – Toulon",
       "home": "",
       "away": "",
       "venue": "",
@@ -3020,30 +2859,7 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:stadetoulousain-toulon",
-      "start_utc": "2026-12-27T20:05:00Z",
-      "end_utc_est": "2026-12-27T22:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "21:05",
-      "sport": "Rugby",
-      "competition": "Top 14",
-      "title": "Stade Toulousain - Toulon",
-      "home": "Stade Toulousain",
-      "away": "Toulon",
-      "venue": "Stadium de Toulouse",
-      "note": "Record: Stade Toulousain (LWWLW) vs Toulon (LWWLW) • Impianto: Stadium de Toulouse",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "portogallo_sport_tv_3",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
+      "id": "rugby:2026-12-27:toulon-toulouse_",
       "start_utc": "2026-12-27T20:05:00Z",
       "end_utc_est": "2026-12-27T22:00:00Z",
       "date_rome": "2026-12-27",
@@ -3062,35 +2878,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:houstonrockets-oklahomathunder",
-      "start_utc": "2026-12-27T20:30:00Z",
-      "end_utc_est": "2026-12-27T22:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "21:30",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Houston Rockets - Oklahoma City Thunder",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "norvegia_eurosport_n_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_tvp_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -3175,6 +2962,18 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "norvegia_eurosport_n_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_tvp_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 1,
@@ -3208,12 +3007,6 @@
           "tier": "free",
           "pre_game_min": 4,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
@@ -3373,29 +3166,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-28:nbaligaregularmiamiheatcharlottehornetsnba",
-      "start_utc": "2026-12-27T23:00:00Z",
-      "end_utc_est": "2026-12-28T01:05:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "00:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "NBA Liga Regular Miami Heat Charlotte Hornets NBA League Pass",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -4189,6 +3959,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_itv4",
+          "tier": "free",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_nova_sport_1_cz",
           "tier": "pay",
           "pre_game_min": 5,
@@ -4502,7 +4278,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-28:cdnacional-porto",
+      "id": "calcio:2026-12-28:nacional-porto",
       "start_utc": "2026-12-28T20:45:00Z",
       "end_utc_est": "2026-12-28T22:45:00Z",
       "date_rome": "2026-12-28",
@@ -4551,6 +4327,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
@@ -4841,58 +4623,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:nbabasketball",
-      "start_utc": "2026-12-29T01:00:00Z",
-      "end_utc_est": "2026-12-29T03:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "02:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "NBA Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_tsn_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_nbc",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:nbaligaregularbostoncelticsclevelandcavali",
-      "start_utc": "2026-12-29T01:00:00Z",
-      "end_utc_est": "2026-12-29T03:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "02:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "NBA Liga Regular Boston Celtics Cleveland Cavaliers NBA League Pass",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "nba:2026-12-29:bostonceltics-clevelandcavaliers",
       "start_utc": "2026-12-29T01:00:00Z",
       "end_utc_est": "2026-12-29T03:35:00Z",
@@ -5093,52 +4823,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:denvernuggets-minnesotatimberwolves",
-      "start_utc": "2026-12-29T03:30:00Z",
-      "end_utc_est": "2026-12-29T05:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "04:30",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Minnesota Timberwolves - Denver Nuggets",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:nbaligaregulardenvernuggetsminnesotatimber",
-      "start_utc": "2026-12-29T03:30:00Z",
-      "end_utc_est": "2026-12-29T05:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "04:30",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "NBA Liga Regular Denver Nuggets Minnesota Timberwolves NBA League Pass",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "nba:2026-12-29:denvernuggets-minnesotatimberwolves",
       "start_utc": "2026-12-29T03:30:00Z",
       "end_utc_est": "2026-12-29T06:05:00Z",
@@ -5158,6 +4842,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "canada_sportsnet_ontario",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
@@ -5462,7 +5158,7 @@
       "date_rome": "2026-12-29",
       "time_rome": "19:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Coppe Europee Basket",
       "title": "Buducnost - Trento",
       "home": "",
       "away": "",
@@ -5626,7 +5322,7 @@
       "date_rome": "2026-12-29",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Coppe Europee Basket",
       "title": "Umana Reyer Venezia - Tenerife",
       "home": "",
       "away": "",
@@ -5762,7 +5458,7 @@
       "time_rome": "20:30",
       "sport": "Basket",
       "competition": "Eurocup",
-      "title": "Liga Regular Kids&Us Manresa BC Balkan Botevgrad M+ Basket 4 Cataluña",
+      "title": "Liga Regular Kids&Us Manresa BC Balkan Botevgrad",
       "home": "",
       "away": "",
       "venue": "",
@@ -5784,7 +5480,7 @@
       "date_rome": "2026-12-29",
       "time_rome": "20:30",
       "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
+      "competition": "Coppe Europee Basket",
       "title": "Maxima Roma - BC Siauliai",
       "home": "",
       "away": "",
@@ -6196,7 +5892,7 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:birmingham-cardiffrugby",
+      "id": "calcio:2026-12-29:birmingham-cardiffcity",
       "start_utc": "2026-12-29T20:00:00Z",
       "end_utc_est": "2026-12-29T22:00:00Z",
       "date_rome": "2026-12-29",
@@ -6529,6 +6225,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "romania_digi_sport_1",

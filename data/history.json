@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27T20:03:28.874203Z",
+  "updated_at_utc": "2026-12-27T20:27:44.029856Z",
   "retention_days": 30,
-  "count": 181,
+  "count": 192,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -188,6 +188,10 @@
       "start_utc": "2026-12-27T15:00:00Z"
     },
     {
+      "sig": "rugby|clubvannes-larochelle|",
+      "start_utc": "2026-12-27T15:00:00Z"
+    },
+    {
       "sig": "rugby|larochelle-vannes|",
       "start_utc": "2026-12-27T15:00:00Z"
     },
@@ -237,6 +241,10 @@
     },
     {
       "sig": "tennis|daniilmedvedev-lorenzomusetti|",
+      "start_utc": "2026-12-27T16:30:00Z"
+    },
+    {
+      "sig": "tennis|daniilmedvedev-lorenzomusetti|finale",
       "start_utc": "2026-12-27T16:30:00Z"
     },
     {
@@ -340,6 +348,10 @@
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {
+      "sig": "tennis|alexanderzverev-casperruud|finale",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
       "sig": "calcio|kvmechelen-zultewaregem|",
       "start_utc": "2026-12-27T18:15:00Z"
     },
@@ -364,6 +376,10 @@
       "start_utc": "2026-12-27T19:55:00Z"
     },
     {
+      "sig": "basket|ligaendesabarcelone-realmadrid|",
+      "start_utc": "2026-12-27T20:00:00Z"
+    },
+    {
       "sig": "basket|ligaendesaligaregularbarabasketrealmadridb|",
       "start_utc": "2026-12-27T20:00:00Z"
     },
@@ -372,11 +388,19 @@
       "start_utc": "2026-12-27T20:00:00Z"
     },
     {
+      "sig": "rugby|rugbytop14toulousetoulon|",
+      "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
       "sig": "rugby|stadetoulousain-toulon|",
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {
       "sig": "rugby|top14toulouse-toulon|",
+      "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
+      "sig": "rugby|toulon-toulouse|",
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {
@@ -512,6 +536,10 @@
       "start_utc": "2026-12-28T16:30:00Z"
     },
     {
+      "sig": "tennis|carlosalcaraz-vincentemusettimedvedev|finale_semifi",
+      "start_utc": "2026-12-28T16:30:00Z"
+    },
+    {
       "sig": "rugby|harlequins-northamptonsaints|",
       "start_utc": "2026-12-28T17:00:00Z"
     },
@@ -521,6 +549,10 @@
     },
     {
       "sig": "tennis|novakdjokovic-vincentezverevruud|",
+      "start_utc": "2026-12-28T18:00:00Z"
+    },
+    {
+      "sig": "tennis|novakdjokovic-vincentezverevruud|finale_semifi",
       "start_utc": "2026-12-28T18:00:00Z"
     },
     {
@@ -545,6 +577,10 @@
     },
     {
       "sig": "calcio|cdnacional-porto|",
+      "start_utc": "2026-12-28T20:45:00Z"
+    },
+    {
+      "sig": "calcio|nacional-porto|",
       "start_utc": "2026-12-28T20:45:00Z"
     },
     {
@@ -676,6 +712,10 @@
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
+      "sig": "basket|ligaregularkidsusmanresabcbalkanbotevgrad|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
       "sig": "calcio|brighton-tottenham|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
@@ -701,6 +741,10 @@
     },
     {
       "sig": "basket|usc-wisconsinbadgers|w",
+      "start_utc": "2026-12-29T20:00:00Z"
+    },
+    {
+      "sig": "calcio|birmingham-cardiffcity|",
       "start_utc": "2026-12-29T20:00:00Z"
     },
     {
