@@ -6,7 +6,6 @@ import hashlib
 import json
 import os
 import time
-from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
@@ -31,6 +30,8 @@ META_FILE = CACHE_DIR / "http_meta.json"
 BLOBS_DIR = CACHE_DIR / "blobs"
 BLOBS_DIR.mkdir(parents=True, exist_ok=True)
 
+MAX_CACHE_BLOB_BYTES = 12_000_000  # 12 MB: permette la cache ETag anche dei feed XMLTV grandi (es. CH1, IT1, DE1, UK1)
+
 
 def _url_hash(url: str) -> str:
     return hashlib.sha256(url.encode("utf-8")).hexdigest()[:24]
@@ -46,6 +47,12 @@ def _is_cf_block(text: str) -> bool:
     )
 
 
+def _atomic_write_bytes(path: Any, data: bytes) -> None:
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
+
+
 class AsyncHttpClient:
     """Client HTTP asincrono condiviso con limiti per host, IPv4 forzato, retry e cache ETag."""
 
@@ -56,8 +63,13 @@ class AsyncHttpClient:
         self._host_sems: dict[str, asyncio.Semaphore] = {
             "epgshare01.online": asyncio.Semaphore(max_epgshare),
             "www.open-epg.com": asyncio.Semaphore(2),
+            "site.api.espn.com": asyncio.Semaphore(10),
             "www.fotmob.com": asyncio.Semaphore(4),
             "www.livesportsontv.com": asyncio.Semaphore(4),
+            "www.legavolley.it": asyncio.Semaphore(3),
+            "www.legavolleyfemminile.it": asyncio.Semaphore(3),
+            "www.legabasket.it": asyncio.Semaphore(3),
+            "www.rsi.ch": asyncio.Semaphore(3),
         }
         self._meta: dict[str, dict[str, Any]] = self._load_meta()
         self.last_errors: dict[str, str] = {}
@@ -75,7 +87,7 @@ class AsyncHttpClient:
         """Elimina i blob vecchi così la cache su GitHub Actions resta sempre leggera."""
         cutoff = time.time() - max_age_hours * 3600
         alive_keys: set[str] = set()
-        for blob in BLOBS_DIR.glob("*"):
+        for blob in BLOBS_DIR.glob("*.bin"):
             try:
                 if blob.stat().st_mtime < cutoff:
                     blob.unlink(missing_ok=True)
@@ -85,7 +97,7 @@ class AsyncHttpClient:
                 pass
         self._meta = {k: v for k, v in self._meta.items() if v.get("blob") in alive_keys}
         try:
-            META_FILE.write_text(json.dumps(self._meta, ensure_ascii=False), encoding="utf-8")
+            _atomic_write_bytes(META_FILE, json.dumps(self._meta, ensure_ascii=False).encode("utf-8"))
         except OSError:
             pass
 
@@ -123,10 +135,15 @@ class AsyncHttpClient:
         retries: int = 1,
     ) -> str | None:
         """Scarica testo HTML/JSON/XML. Se impersonate=True prova prima curl_cffi per siti anti-bot."""
+        self.last_errors.pop(url, None)
+        last_reason = ""
+
         if impersonate and cffi_requests is not None:
-            txt = await self._cffi_get_text(url, timeout=timeout, headers=headers)
+            txt, cffi_err = await self._cffi_get_text(url, timeout=timeout, headers=headers)
             if txt is not None:
                 return txt
+            if cffi_err:
+                last_reason = f"cffi:{cffi_err}"
 
         assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
         host_sem = self._sem_for(url)
@@ -141,17 +158,25 @@ class AsyncHttpClient:
                         ),
                         timeout=timeout + 8.0,
                     )
-                if resp.status_code == 200 and not _is_cf_block(resp.text):
-                    return resp.text
+                if resp.status_code == 200:
+                    if not _is_cf_block(resp.text):
+                        self.last_errors.pop(url, None)
+                        return resp.text
+                    last_reason = "Cloudflare"
+                    break
+                last_reason = f"HTTP {resp.status_code}"
                 if resp.status_code in (429, 500, 502, 503, 504) and attempt < retries:
                     await asyncio.sleep(0.9 * (attempt + 1))
                     continue
-                return None
-            except Exception:
+                break
+            except Exception as e:
+                last_reason = type(e).__name__
                 if attempt < retries:
                     await asyncio.sleep(0.6)
                     continue
-                return None
+                break
+        if last_reason:
+            self.last_errors[url] = last_reason
         return None
 
     async def get_json(
@@ -166,11 +191,15 @@ class AsyncHttpClient:
         if headers:
             hdrs.update(headers)
         raw = await self.get_text(url, timeout=timeout, headers=hdrs, impersonate=impersonate)
-        if not raw or not raw.lstrip().startswith(("{", "[")):
+        if not raw:
+            return None
+        if not raw.lstrip().startswith(("{", "[")):
+            self.last_errors[url] = "non-JSON"
             return None
         try:
             return json.loads(raw)
         except json.JSONDecodeError:
+            self.last_errors[url] = "JSONDecodeError"
             return None
 
     async def get_bytes_cached(
@@ -244,8 +273,8 @@ class AsyncHttpClient:
                                 last_reason = f">{max_bytes // 1_000_000}MB"
                                 break
                             data = bytes(buf)
-                            if persist_blob and data and len(data) <= 2_500_000:
-                                blob_path.write_bytes(data)
+                            if persist_blob and data and len(data) <= MAX_CACHE_BLOB_BYTES:
+                                _atomic_write_bytes(blob_path, data)
                                 self._meta[key] = {
                                     "url": url,
                                     "blob": blob_path.name,
@@ -270,20 +299,22 @@ class AsyncHttpClient:
 
     async def _cffi_get_text(
         self, url: str, *, timeout: float, headers: dict[str, str] | None
-    ) -> str | None:
-        def _run() -> str | None:
+    ) -> tuple[str | None, str]:
+        def _run() -> tuple[str | None, str]:
             try:
                 hdrs = {k: v for k, v in (headers or {}).items() if k.lower() != "user-agent"}
                 if "accept-language" not in {k.lower() for k in hdrs}:
                     hdrs["Accept-Language"] = DEFAULT_HEADERS["Accept-Language"]
                 r = cffi_requests.get(url, headers=hdrs, timeout=timeout, impersonate="chrome")
-                if r.status_code == 200 and not _is_cf_block(r.text):
-                    return r.text
-            except Exception:
-                return None
-            return None
+                if r.status_code == 200:
+                    if not _is_cf_block(r.text):
+                        return r.text, ""
+                    return None, "Cloudflare"
+                return None, f"HTTP {r.status_code}"
+            except Exception as e:
+                return None, type(e).__name__
 
         try:
             return await asyncio.wait_for(asyncio.to_thread(_run), timeout=timeout + 3.0)
-        except Exception:
-            return None
+        except Exception as e:
+            return None, type(e).__name__
