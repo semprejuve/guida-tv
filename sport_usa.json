@@ -9,6 +9,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
 =======
   "aggiornato": "27/12/2026 18:53",
@@ -31,8 +32,24 @@
 =======
   "aggiornato": "27/12/2026 20:05",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 20:12",
+>>>>>>> Stashed changes
   "totale": 55,
   "notizie": [
+    {
+      "titolo": "L'OG Damien Lewis lascia il carrello per un infortunio al ginocchio mentre i Panthers si portano in vantaggio per 7-0",
+      "titolo_orig": "OG Damien Lewis leaves on cart with knee injury as Panthers take 7-0 lead",
+      "riassunto": "La guardia sinistra dei Panthers Damien Lewis sembrava gravemente infortunata quando è stato rotolato da dietro nel secondo quarto. Con 11:12 rimasti nel primo tempo, Lewis stava bloccando il passaggio di Bryce Young quando il quarterback si è affrettato per un primo down. Il compagno di squadra di Lewis, Rasheed Walker, ha bloccato Nate Herbig, nella parte posteriore della gamba di Lewis. La gamba destra di Lewis era...",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/og-damien-lewis-leaves-on-cart-with-knee-injury-as-panthers-take-7-0-lead",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "20:08",
+      "ts": 1798398505,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Aggiornamenti in tempo reale di Patriots vs. Jets: punteggio, notizie, discussioni per la settimana 16 della NFL",
       "titolo_orig": "Patriots vs. Jets live updates: Score, news, discussion for NFL Week 16",
@@ -42,6 +59,7 @@
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -61,14 +79,18 @@
       "ora_str": "19:49",
       "ts": 1798397399,
 >>>>>>> Stashed changes
+=======
+      "ora_str": "19:53",
+      "ts": 1798397605,
+>>>>>>> Stashed changes
       "lingua": "Tradotta IT"
     },
     {
       "titolo": "I Jets ritengono discutibile il ritorno di Geno Smith dall'infortunio al ginocchio",
       "titolo_orig": "Jets call Geno Smith questionable to return from knee injury",
       "riassunto": "I Jets guidano i Patriots, ma potrebbero restare senza il quarterback titolare per il resto della partita di domenica. Geno Smith è andato negli spogliatoi dopo aver preso un tiro diretto alle ginocchia dal placcaggio difensivo dei Patriots Milton Williams in tasca. Smith ha visitato brevemente la tenda medica a bordo campo prima di entrare per un'ulteriore valutazione. I Jets chiamano...",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-call-geno-smith-questionable-to-return-from-knee-injury",
-      "fonte": "ProFootballTalk",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-call-geno-smith-questionable-184704134.html",
+      "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -119,6 +141,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Il quarterback dei Jets Geno Smith si arrabbia mentre esce per infortunio dopo un colpo basso da parte di Milton Williams dei Patriots",
+      "titolo_orig": "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams",
+      "riassunto": "Il quarterback dei Jets Geno Smith ha subito un infortunio al ginocchio ed è stato costretto ad abbandonare la partita verso la fine del primo quarto nell'incontro di domenica con i Patriots. Smith stava lanciando dalla sua stessa end zone ed è stato colpito alle gambe dal placcaggio difensivo dei Patriots Milton Williams, che è stato segnalato per aver maltrattato il passante. Il lasciapassare, destinato a Mason Taylor, risultava incompleto....",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-qb-geno-smith-exits-184558203.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "19:45",
+      "ts": 1798397158,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Aggiornamento sull'infortunio di Geno Smith mentre il QB dei Jets si fa male alla gamba contro i Patriots",
       "titolo_orig": "Geno Smith injury update as Jets QB hurts leg vs. Patriots",
       "riassunto": "Il quarterback dei New York Jets Geno Smith è uscito dalla partita della settimana 16 contro i New England Patriots dopo un colpo basso e spaventoso. Il guardalinee difensivo dei Patriots Milton Williams è andato a deviare un passaggio di Smith, ma è caduto in avanti ed è rotolato nella gamba sinistra del quarterback. La gamba di Smith era intrappolata sotto la Williams e sembrava iperestendersi. Dopo essere sceso in campo,...",
@@ -133,12 +168,15 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Il quarterback degli Steelers Will Howard lancia un intercetto contro i Panthers al secondo passaggio in carriera, ripreso di nuovo più tardi nel 1° quarto",
 =======
+=======
+>>>>>>> Stashed changes
       "titolo": "Il quarterback degli Steelers Will Howard lancia un intercetto contro i Panthers al secondo passaggio in carriera, ripreso più tardi nel 1° quarto",
 >>>>>>> Stashed changes
       "titolo_orig": "Steelers QB Will Howard throws interception vs. Panthers on second career pass, picked off again later in 1st quarter",
-      "riassunto": "Will Howard sta iniziando per la prima volta la sua carriera nella NFL come quarterback dei Pittsburgh Steelers a causa di un infortunio al tendine del ginocchio di Mason Rudolph. Di fronte ai Carolina Panthers, Howard ha avuto subito il suo momento di \"Benvenuto nella NFL\", lanciando un intercetto al suo secondo passaggio. Sul terzo e 10 dalla linea delle 23 yard di Pittsburgh, Howard ha effettuato un profondo...",
+      "riassunto": "Will Howard sta iniziando per la prima volta la sua carriera nella NFL come quarterback dei Pittsburgh Steelers a causa di un infortunio al tendine del ginocchio di Mason Rudolph. Di fronte ai Carolina Panthers, Howard ebbe subito il suo momento di \"Benvenuto nella NFL\", lanciando un intercetto al suo secondo passaggio. Sul terzo e 10 dalla linea delle 23 yard di Pittsburgh, Howard ha effettuato un profondo...",
       "url": "https://sports.yahoo.com/nfl/article/steelers-qb-will-howard-throws-interception-vs-panthers-on-second-career-pass-picked-off-again-later-in-1st-quarter-184427733.html",
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
@@ -152,8 +190,13 @@
       "titolo": "Il centro dei Cardinals Jon Gaines è stato espulso con un grave infortunio alla gamba",
       "titolo_orig": "Cardinals center Jon Gaines carted off with serious leg injury",
       "riassunto": "Il centro dei Cardinals Jon Gaines è stato portato fuori dal campo oggi a New Orleans con un infortunio alla gamba apparentemente grave. Gaines scese e rimase giù per alcuni minuti, e gli fu posizionato un gesso sulla parte inferiore della gamba. I compagni di squadra erano ovviamente preoccupati per ciò che vedevano e l'intera squadra uscì dalla linea laterale per sostenere Gaines in campo. Alla fine il...",
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-center-jon-gaines-carted-off-with-serious-leg-injury",
       "fonte": "ProFootballTalk",
+=======
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-center-jon-gaines-carted-182643367.html",
+      "fonte": "Yahoo Sports • NFL",
+>>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -165,6 +208,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -195,6 +241,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -231,6 +280,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -245,6 +297,7 @@
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -275,6 +328,8 @@
       "data_str": "27/12/2026",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -317,6 +372,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
       "fonte": "ProFootballTalk",
 =======
@@ -342,6 +398,10 @@
 =======
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
       "fonte": "ProFootballTalk",
+>>>>>>> Stashed changes
+=======
+      "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
+      "fonte": "Yahoo Sports • NFL",
 >>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
@@ -377,6 +437,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Anteprima Pistons vs Trail Blazers: la profondità di Detroit sarà nuovamente messa alla prova",
+      "titolo_orig": "Pistons vs Trail Blazers preview: Detroit’s depth will be tested again",
+      "riassunto": "CHICAGO, IL - 26 DICEMBRE: Ronald Holland II n. 5 dei Detroit Pistons gestisce la palla durante la partita contro i Chicago Bulls il 26 dicembre 2026 allo United Center di Chicago, Illinois. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e alle condizioni del Getty...",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-trail-blazers-preview-170337957.html",
+      "fonte": "Yahoo Sports • NBA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "18:03",
+      "ts": 1798391017,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Rhamondre Stevenson gioca oggi? Aggiornamento sugli infortuni, stato per la settimana 16",
       "titolo_orig": "Is Rhamondre Stevenson playing today? Injury update, status for Week 16",
       "riassunto": "I New England Patriots continuano la loro spinta ai playoff e hanno alcune notizie positive su un pezzo chiave del backfield che entra nella Settimana 16. Il running back Rhamondre Stevenson, che era indicato come discutibile nella partita della Settimana 16 dei Patriots contro i New York Jets, giocherà domenica. Stevenson ha partecipato in modo limitato agli allenamenti questa settimana con ciò che è stato etichettato...",
@@ -406,7 +479,11 @@
       "titolo": "Anteprima: i Nets cercano di colmare il divario sui Knicks",
       "titolo_orig": "Preview: Nets look to close gap on Knicks",
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
+=======
+      "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: L'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
+>>>>>>> Stashed changes
 =======
       "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: L'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
 >>>>>>> Stashed changes
@@ -442,6 +519,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
       "fonte": "ProFootballTalk",
 =======
@@ -455,6 +533,10 @@
 =======
       "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-active-patriots-163318562.html",
       "fonte": "Yahoo Sports • NFL",
+>>>>>>> Stashed changes
+=======
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
+      "fonte": "ProFootballTalk",
 >>>>>>> Stashed changes
 =======
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
@@ -481,6 +563,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Aggiornamenti LIVE dell'immagine dei playoff della NFL: un po 'di aiuto per Bills, i Broncos porterebbero grandi ritorni",
       "titolo_orig": "NFL playoff picture LIVE updates: Some help for Bills, Broncos would bring big returns",
       "riassunto": "Ogni settimana per tutta la durata della stagione regolare 2026, USA TODAY Sports fornirà aggiornamenti tempestivi al quadro dei playoff in continua evoluzione della NFL, in genere a partire da giovedì sera e poi andando avanti per il resto della settimana (attraverso le partite di domenica e lunedì... più quelle di sabato, se applicabile. E, quando le vacanze arriveranno, saremo...",
@@ -488,6 +571,8 @@
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -503,6 +588,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -526,6 +614,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Penei Sewell vuole riabilitare l'infortunio al ginocchio",
       "titolo_orig": "Penei Sewell wants to rehab knee injury",
       "riassunto": "Penei Sewell (ginocchio) dei Detroit Lions avrà bisogno di un intervento chirurgico al ginocchio infortunato nel prossimo futuro, anche se preferirebbe riabilitarlo con l'intenzione di tornare in campo più avanti in questa stagione, secondo molteplici fonti. Originariamente si credeva che la lesione fosse solo una distorsione del legamento collaterale mediale, ma ora è considerata più grave....",
@@ -539,6 +628,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -889,6 +980,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "titolo": "Anthony Richardson va negli spogliatoi dopo il quarto turnover, i Bengals sono avanti 34-16",
       "titolo_orig": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
       "riassunto": "La giornata del quarterback dei Colts Anthony Richardson potrebbe essere finita a causa di un infortunio e nessuno incolperebbe la squadra per averla terminata a causa della prestazione. Richardson si è alzato afferrandosi il gomito sinistro dopo aver perso un fumble alla fine di una corsa alla fine del terzo quarto della partita di sabato a Indianapolis. È stato il terzo turnover del trimestre per Richardson e il quarto del...",
@@ -902,6 +994,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -1003,6 +1097,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Luka Doncic interpreta Babbo Natale il giorno di Natale, regala un regalo speciale ai fan dei Lakers",
       "titolo_orig": "Luka Doncic plays Santa Claus on Christmas Day, gifts Lakers fans special present",
       "riassunto": "Luka Doncic non era alla Crypto.com Arena per la partita dei Lakers contro i Sixers il giorno di Natale. La superstar dei Lakers si stava riprendendo da un malore mentre curava anche una contusione al quadricipite subita nella sconfitta di mercoledì contro i Nuggets. Ma Doncic non ha perso l’occasione di interpretare Babbo Natale per i tifosi dei Lakers. Luka Doncic #77 dei Los Angeles Lakers palleggia...",
@@ -1016,6 +1111,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Reazioni eccessive dalle partite della vigilia di Natale e del giorno di Natale della NFL: è ora o mai più per Josh Allen e i Bills",
       "titolo_orig": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
       "riassunto": "I Rams sono la squadra più deludente del 2026? Pat Bryant non è più \"il ragazzo\" di Denver?",
@@ -1040,6 +1137,7 @@
       "ora_str": "19:26",
       "ts": 1798309608,
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     },
     {
@@ -1088,6 +1186,8 @@
       "ts": 1798240397,
       "lingua": "Tradotta IT"
 <<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes

@@ -9,6 +9,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:50:44.604455Z",
@@ -66,6 +67,12 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T19:03:09.216353Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 181,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T19:10:33.334720Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 181,
@@ -164,6 +171,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "id": "tennis:2026-12-27:six_kings_slam",
       "start_utc": "2026-12-26T23:10:00Z",
       "end_utc_est": "2026-12-27T02:10:00Z",
@@ -217,6 +225,8 @@
       ]
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -824,7 +834,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena)",
+=======
+      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -939,7 +953,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
+=======
+      "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
+>>>>>>> Stashed changes
 =======
       "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
 >>>>>>> Stashed changes
@@ -999,6 +1017,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1101,6 +1120,8 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
       "id": "ciclismo:2026-12-27:coppa_del_mondo_di_ciclocross_namur_w",
       "start_utc": "2026-12-27T12:30:00Z",
       "end_utc_est": "2026-12-27T15:00:00Z",
@@ -1132,6 +1153,15 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+<<<<<<< Updated upstream
+=======
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+>>>>>>> Stashed changes
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1310,6 +1340,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
@@ -1357,6 +1388,8 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1485,7 +1518,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
+=======
+      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
 >>>>>>> Stashed changes
@@ -1711,6 +1748,9 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
         },
@@ -1837,6 +1877,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
@@ -1851,6 +1892,8 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
       "id": "basket:2026-12-27:milano-roma",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T17:05:00Z",
@@ -1881,6 +1924,7 @@
     },
     {
       "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -1916,6 +1960,8 @@
     },
     {
       "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1967,7 +2013,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -1992,6 +2041,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -2020,6 +2072,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -2244,7 +2299,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Cesena 14ª (22 pt, -2) vs Pisa 9ª (24 pt, +0) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena)",
+=======
+      "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -2327,6 +2386,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
           "channel_id": "albania_supersport_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2364,6 +2424,8 @@
           "source_kind": "tv_agg"
         },
         {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -2505,6 +2567,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "title": "Chieri-Cuneo - DAZN",
 =======
       "title": "Chieri-Cuneo",
@@ -2519,6 +2582,9 @@
 =======
 >>>>>>> Stashed changes
       "title": "Chieri-Cuneo",
+=======
+      "title": "Chieri - Cuneo",
+>>>>>>> Stashed changes
 =======
       "title": "Chieri - Cuneo",
 >>>>>>> Stashed changes
@@ -2596,6 +2662,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "id": "pallavolo:2026-12-27:milano-monza",
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -2628,6 +2695,9 @@
     },
     {
       "id": "rugby:2026-12-27:_",
+=======
+      "id": "rugby:2026-12-27:encoursrugbytop14racing92stadefranais_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:encoursrugbytop14racing92stadefranais_",
 >>>>>>> Stashed changes
@@ -2699,10 +2769,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:racing92vstadefrancaistvchannelsandstartti_",
+=======
+      "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
 >>>>>>> Stashed changes
@@ -2750,12 +2824,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -2791,6 +2868,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -3261,10 +3341,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "golf:2026-12-27:sun27thdecember2026tgl2027tgl2027tglbroadc_",
+=======
+      "id": "golf:2026-12-27:tgl2027_",
+>>>>>>> Stashed changes
 =======
       "id": "golf:2026-12-27:tgl2027_",
 >>>>>>> Stashed changes
@@ -3312,6 +3396,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -3439,7 +3526,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Sampdoria 10ª (23 pt, -7) vs Hellas Verona 13ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova)",
+=======
+      "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -3913,10 +4004,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:toulousevtoulontvchannelsandstarttimetoulo_",
+=======
+      "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
 >>>>>>> Stashed changes
@@ -3964,6 +4059,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -4948,7 +5046,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
 =======
       "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
 >>>>>>> Stashed changes
@@ -6946,6 +7048,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
 =======
@@ -6954,6 +7057,8 @@
           "source_kind": "tv_agg"
         },
         {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -7118,7 +7223,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes
@@ -7196,7 +7305,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes
@@ -7316,7 +7429,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -7335,6 +7451,9 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
