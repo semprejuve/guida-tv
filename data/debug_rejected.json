@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T12:30:27.548240Z",
 =======
   "generated_at_utc": "2026-12-27T12:36:20.122969Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T12:41:46.969583Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -54,7 +58,7 @@
       "channel": "Sky Sport Premier League",
       "country": "Germania",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -64,7 +68,7 @@
       "channel": "Sky Sport Premier League",
       "country": "Germania",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -74,7 +78,7 @@
       "channel": "Sky Sport Premier League",
       "country": "Germania",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -94,7 +98,7 @@
       "channel": "Sky Sport Mix DE",
       "country": "Germania",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-29",
@@ -104,7 +108,7 @@
       "channel": "Sky Sport Premier League",
       "country": "Germania",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -203,6 +207,26 @@
       "title": "Southampton - West Ham United",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "DAZN 1 ES",
+      "country": "Spagna",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Hull City - Leeds United",
+      "channel": "DAZN 3 ES",
+      "country": "Spagna",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
     },
@@ -332,6 +356,7 @@
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
@@ -342,6 +367,8 @@
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "channel": "Arena Premium 2 RS",
@@ -361,6 +388,7 @@
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 =======
       "time": "16:30",
@@ -395,9 +423,12 @@
       "date": "2026-12-27",
 >>>>>>> Stashed changes
       "time": "13:00",
+=======
+      "time": "16:30",
+>>>>>>> Stashed changes
       "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Premium 2 RS",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -407,7 +438,7 @@
       "time": "13:00",
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 2 RS",
+      "channel": "Arena Sport 6 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -427,7 +458,17 @@
       "time": "13:00",
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 6 RS",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 2 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -513,6 +554,36 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Coventry City - Chelsea",
+      "channel": "V Sport Premium",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Manchester Utd - Nottingham Forest",
+      "channel": "V Sport Premium",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Crystal Palace - Arsenal",
+      "channel": "V Sport Premium",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
       "date": "2026-12-28",
       "time": "19:00",
       "sport": "Calcio",
@@ -521,26 +592,6 @@
       "country": "Svezia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Wrexham - Blackburn Rovers",
-      "channel": "Nova Sport 3 CZ",
-      "country": "Rep. Ceca",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Southampton - West Ham United",
-      "channel": "Nova Sport 3 CZ",
-      "country": "Rep. Ceca",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -845,12 +896,12 @@
     {
       "date": "2026-12-27",
       "time": "14:30",
-      "sport": "Calcio",
+      "sport": "Rugby",
       "title": "Rugby – United Rugby Championship: Zebre-Benetton",
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -926,16 +977,6 @@
       "date": "2026-12-27",
       "time": "17:00",
       "sport": "Calcio",
-      "title": "Basket – Serie A: Napoli-Varese. Diretta streaming",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Calcio",
       "title": "Calcio – Supercoppa araba: Al Qadsiah-Al Ahli. Diretta streaming",
       "channel": "Como TV",
       "country": "Italia",
@@ -984,36 +1025,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Basket – Serie A: Tortona-Scafati. Diretta streaming",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Basket – Serie A: Udine-BC Roma. Diretta streaming",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Basket – Serie A: Cantù-Trento. Diretta streaming",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
       "time": "20:45",
       "sport": "Calcio",
       "title": "Calcio – Serie A: Roma-Juventus",
@@ -1034,23 +1045,13 @@
     },
     {
       "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
-      "channel": "Premier Sports 2",
+      "time": "15:00",
+      "sport": "Ciclismo",
+      "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
+      "channel": "TNT Sports 4",
       "country": "Inghilterra",
       "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Ulster v Connacht Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -1068,16 +1069,6 @@
       "sport": "Football Americano",
       "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
       "channel": "Sky Sports NFL",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Munster v Leinster Broadcast on",
-      "channel": "Premier Sports 1",
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
@@ -1304,16 +1295,6 @@
     },
     {
       "date": "2026-12-28",
-      "time": "00:00",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Miami Heat Miami Heat Charlotte Hornets Charlotte Hornets NBA League Pass )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
       "time": "02:20",
       "sport": "Football Americano",
       "title": "Fútbol Americano NFL Liga Regular Dallas Cowboys Dallas Cowboys Jacksonville Jaguars Jacksonville Jaguars",
@@ -1367,26 +1348,6 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Fútbol LaLiga Futures 1/4 de Final )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "02:00",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Boston Celtics Boston Celtics Cleveland Cavaliers Cleveland Cavaliers NBA League Pass )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "04:30",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Denver Nuggets Denver Nuggets Minnesota Timberwolves Minnesota Timberwolves NBA League Pass )",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -1477,16 +1438,6 @@
       "time": "04:00",
       "sport": "NBA",
       "title": "Boston Celtics - Miami Heat",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2835,22 +2786,22 @@
     {
       "date": "2026-12-27",
       "time": "03:05",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "Danish Golf Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
       "time": "06:00",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "DP World India Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
@@ -2865,12 +2816,12 @@
     {
       "date": "2026-12-27",
       "time": "09:55",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "DP World Tour Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
@@ -2905,12 +2856,12 @@
     {
       "date": "2026-12-27",
       "time": "16:50",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "Abu Dhabi Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
@@ -2935,32 +2886,32 @@
     {
       "date": "2026-12-28",
       "time": "03:00",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "Nexo Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
       "time": "06:00",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "DP World India Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
       "time": "09:55",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "DP World Tour Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -2995,12 +2946,12 @@
     {
       "date": "2026-12-28",
       "time": "16:50",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "Abu Dhabi Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -3035,22 +2986,22 @@
     {
       "date": "2026-12-29",
       "time": "03:00",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "Nexo Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
       "time": "06:00",
-      "sport": "Calcio",
+      "sport": "Golf",
       "title": "DP World Tour Championship: Giorno 4",
       "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -3144,9 +3095,59 @@
     },
     {
       "date": "2026-12-27",
+      "time": "02:00",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:10",
+      "sport": "Motorsport",
+      "title": "Kasa",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:40",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:35",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "05:45",
       "sport": "Motorsport",
       "title": "F2 - Andrea Kimi Antonelli",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: Imola",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3174,9 +3175,59 @@
     },
     {
       "date": "2026-12-27",
+      "time": "07:55",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:10",
+      "sport": "Motorsport",
+      "title": "Kasa",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:40",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "10:45",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "11:45",
       "sport": "Motorsport",
       "title": "F2 - Andrea Kimi Antonelli",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: Imola",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3204,6 +3255,46 @@
     },
     {
       "date": "2026-12-27",
+      "time": "13:55",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:10",
+      "sport": "Motorsport",
+      "title": "Kasa",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:40",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:45",
+      "sport": "Motorsport",
+      "title": "GP Singapore: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "17:45",
       "sport": "Motorsport",
       "title": "F2 - Andrea Kimi Antonelli",
@@ -3211,6 +3302,16 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:55",
+      "sport": "Motorsport",
+      "title": "GP Stati Uniti: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -3234,6 +3335,26 @@
     },
     {
       "date": "2026-12-27",
+      "time": "19:55",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: San Marino",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Motorsport",
+      "title": "GP Canada: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "21:50",
       "sport": "Motorsport",
       "title": "Speciale Natale",
@@ -3241,6 +3362,26 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Motorsport",
+      "title": "GP Stati Uniti: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -3264,9 +3405,49 @@
     },
     {
       "date": "2026-12-28",
+      "time": "01:50",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: San Marino",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "02:55",
+      "sport": "Motorsport",
+      "title": "GP Canada: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "04:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Motorsport",
+      "title": "GP Stati Uniti: Gara",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3294,9 +3475,49 @@
     },
     {
       "date": "2026-12-28",
+      "time": "08:00",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: San Marino",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:00",
+      "sport": "Motorsport",
+      "title": "GP Canada: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "10:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:00",
+      "sport": "Motorsport",
+      "title": "GP Stati Uniti: Gara",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3324,6 +3545,26 @@
     },
     {
       "date": "2026-12-28",
+      "time": "13:55",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: San Marino",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:00",
+      "sport": "Motorsport",
+      "title": "GP Canada: Sprint",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
@@ -3334,19 +3575,59 @@
     },
     {
       "date": "2026-12-28",
+      "time": "17:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:00",
+      "sport": "Motorsport",
+      "title": "GP Australia: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:00",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "20:40",
-      "sport": "Calcio",
+      "sport": "Motorsport",
       "title": "Ep.15",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
       "time": "21:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:00",
+      "sport": "Motorsport",
+      "title": "Il nuovo Max",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3363,20 +3644,70 @@
       "reason": "no_calendar_slot_today"
     },
     {
+      "date": "2026-12-28",
+      "time": "22:30",
+      "sport": "Motorsport",
+      "title": "Las Vegas",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:55",
+      "sport": "Motorsport",
+      "title": "GP Australia: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:55",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
       "date": "2026-12-29",
       "time": "02:45",
-      "sport": "Calcio",
+      "sport": "Motorsport",
       "title": "Ep.15",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
       "time": "03:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:00",
+      "sport": "Motorsport",
+      "title": "Il nuovo Max",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3394,19 +3725,69 @@
     },
     {
       "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "Motorsport",
+      "title": "Las Vegas",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "06:00",
+      "sport": "Motorsport",
+      "title": "GP Australia: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:00",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "08:45",
-      "sport": "Calcio",
+      "sport": "Motorsport",
       "title": "Ep.15",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
       "time": "09:00",
       "sport": "Motorsport",
       "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "sport": "Motorsport",
+      "title": "Il nuovo Max",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3424,13 +3805,53 @@
     },
     {
       "date": "2026-12-29",
+      "time": "10:30",
+      "sport": "Motorsport",
+      "title": "Las Vegas",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Motorsport",
+      "title": "GP Australia: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "14:45",
-      "sport": "Calcio",
+      "sport": "Motorsport",
       "title": "Ep.15",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -3444,9 +3865,99 @@
     },
     {
       "date": "2026-12-29",
+      "time": "16:00",
+      "sport": "Motorsport",
+      "title": "Il nuovo Max",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "16:15",
       "sport": "Motorsport",
       "title": "Kampione: L'intervista",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:30",
+      "sport": "Motorsport",
+      "title": "Las Vegas",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "17:00",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "sport": "Motorsport",
+      "title": "Kimi Antonelli - From Here: Imola",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "sport": "Motorsport",
+      "title": "GP Cina: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "sport": "Motorsport",
+      "title": "Kampione",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Motorsport",
+      "title": "GP Abu Dhabi: Gara",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "22:15",
+      "sport": "Motorsport",
+      "title": "Il nuovo Max",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "22:30",
+      "sport": "Motorsport",
+      "title": "Kasa",
       "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3474,9 +3985,39 @@
     },
     {
       "date": "2026-12-27",
+      "time": "00:30",
+      "sport": "Motorsport",
+      "title": "Americana",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "01:00",
       "sport": "Motorsport",
       "title": "Pregara e Sprint",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:30",
+      "sport": "Motorsport",
+      "title": "La gara",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:45",
+      "sport": "Motorsport",
+      "title": "2a Giornata",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3504,6 +4045,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "05:40",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "06:00",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -3514,9 +4065,39 @@
     },
     {
       "date": "2026-12-27",
+      "time": "06:35",
+      "sport": "Motorsport",
+      "title": "Americana",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "07:00",
       "sport": "Motorsport",
       "title": "Pregara e Sprint",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:30",
+      "sport": "Motorsport",
+      "title": "La gara",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:00",
+      "sport": "Motorsport",
+      "title": "2a Giornata",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3544,6 +4125,16 @@
     },
     {
       "date": "2026-12-27",
+      "time": "11:40",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "11:55",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -3554,9 +4145,39 @@
     },
     {
       "date": "2026-12-27",
+      "time": "12:35",
+      "sport": "Motorsport",
+      "title": "Americana",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "13:00",
       "sport": "Motorsport",
       "title": "Pregara e Sprint",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "sport": "Motorsport",
+      "title": "La gara",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Motorsport",
+      "title": "2a Giornata",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3577,6 +4198,16 @@
       "time": "16:55",
       "sport": "Motorsport",
       "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:40",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3614,9 +4245,29 @@
     },
     {
       "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Motorsport",
+      "title": "3a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
       "time": "22:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:00",
+      "sport": "Motorsport",
+      "title": "La gara",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3654,9 +4305,29 @@
     },
     {
       "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Motorsport",
+      "title": "3a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "04:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:00",
+      "sport": "Motorsport",
+      "title": "La gara",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3694,9 +4365,29 @@
     },
     {
       "date": "2026-12-28",
+      "time": "09:00",
+      "sport": "Motorsport",
+      "title": "3a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "10:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:55",
+      "sport": "Motorsport",
+      "title": "La gara",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3734,9 +4425,29 @@
     },
     {
       "date": "2026-12-28",
+      "time": "14:55",
+      "sport": "Motorsport",
+      "title": "3a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "16:25",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "16:55",
+      "sport": "Motorsport",
+      "title": "La gara",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3757,6 +4468,26 @@
       "time": "18:25",
       "sport": "Motorsport",
       "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:15",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:30",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3804,6 +4535,16 @@
     },
     {
       "date": "2026-12-28",
+      "time": "21:05",
+      "sport": "Motorsport",
+      "title": "4a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
       "time": "22:35",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -3837,6 +4578,26 @@
       "time": "00:25",
       "sport": "Motorsport",
       "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:10",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:30",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3884,6 +4645,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "02:55",
+      "sport": "Motorsport",
+      "title": "4a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "04:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -3917,6 +4688,26 @@
       "time": "06:30",
       "sport": "Motorsport",
       "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:15",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:30",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -3964,6 +4755,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "09:00",
+      "sport": "Motorsport",
+      "title": "4a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "10:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -3997,6 +4798,26 @@
       "time": "12:30",
       "sport": "Motorsport",
       "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:15",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:30",
+      "sport": "Motorsport",
+      "title": "Guido Meda",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -4044,6 +4865,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "15:00",
+      "sport": "Motorsport",
+      "title": "4a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "16:30",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
@@ -4064,9 +4895,29 @@
     },
     {
       "date": "2026-12-29",
+      "time": "19:30",
+      "sport": "Motorsport",
+      "title": "Ep.7",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
       "time": "19:45",
       "sport": "Motorsport",
       "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:15",
+      "sport": "Motorsport",
+      "title": "Americana",
       "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
@@ -4083,40 +4934,30 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-27",
-      "time": "00:40",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Motorsport",
+      "title": "La gara",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "22:15",
+      "sport": "Motorsport",
+      "title": "1a Giornata",
+      "channel": "Sky Sport MotoGP",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
       "time": "01:30",
       "sport": "NBA",
       "title": "Boston Celtics - Miami Heat",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "03:25",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
@@ -4145,22 +4986,12 @@
     {
       "date": "2026-12-27",
       "time": "10:25",
-      "sport": "NBA",
+      "sport": "Basket",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:15",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4195,7 +5026,7 @@
     {
       "date": "2026-12-27",
       "time": "20:30",
-      "sport": "NBA",
+      "sport": "Basket",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
       "channel": "Sky Sport Basket",
       "country": "Italia",
@@ -4223,26 +5054,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-27",
-      "time": "23:55",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "02:00",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2026-12-28",
       "time": "05:00",
       "sport": "Basket",
@@ -4254,28 +5065,8 @@
     },
     {
       "date": "2026-12-28",
-      "time": "05:15",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
       "time": "08:00",
-      "sport": "NBA",
+      "sport": "Basket",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
       "channel": "Sky Sport Basket",
       "country": "Italia",
@@ -4325,7 +5116,7 @@
     {
       "date": "2026-12-28",
       "time": "15:20",
-      "sport": "NBA",
+      "sport": "Basket",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
       "channel": "Sky Sport Basket",
       "country": "Italia",
@@ -4337,16 +5128,6 @@
       "time": "16:10",
       "sport": "NBA",
       "title": "Minnesota Timberwolves - Oklahoma City Thunder",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
@@ -4384,26 +5165,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "01:30",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "08:30",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "09:00",
       "sport": "NBA",
       "title": "New York Knicks - San Antonio Spurs",
@@ -4421,16 +5182,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:30",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-29",
@@ -4635,12 +5386,12 @@
     {
       "date": "2026-12-28",
       "time": "06:55",
-      "sport": "Calcio",
+      "sport": "Rugby",
       "title": "Inghilterra - All Blacks",
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -4795,12 +5546,12 @@
     {
       "date": "2026-12-29",
       "time": "07:00",
-      "sport": "Calcio",
+      "sport": "Rugby",
       "title": "Italia - Fiji",
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -4974,16 +5725,6 @@
     },
     {
       "date": "2026-12-28",
-      "time": "04:05",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
       "time": "06:00",
       "sport": "Atletica",
       "title": "Speciale Il 2026 Atletica Leggera",
@@ -5131,16 +5872,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-29",
@@ -5331,6 +6062,7 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
+<<<<<<< Updated upstream
     },
     {
       "date": "2026-12-28",
@@ -6069,6 +6801,8 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     }
   ]

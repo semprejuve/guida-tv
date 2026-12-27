@@ -1,5 +1,6 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T12:30:27.548240Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
@@ -9,6 +10,12 @@
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 158,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T12:41:46.969583Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 178,
 >>>>>>> Stashed changes
   "events": [
     {
@@ -66,6 +73,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_tvp_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_nova_sport_2_cz",
@@ -592,7 +605,7 @@
       ]
     },
     {
-      "id": "tennis:2026-12-27:sixqueensslam-tennis_",
+      "id": "tennis:2026-12-27:arynasabalenkamirraandreeva-supertennishd_",
       "start_utc": "2026-12-27T05:00:00Z",
       "end_utc_est": "2026-12-27T08:00:00Z",
       "date_rome": "2026-12-27",
@@ -730,6 +743,29 @@
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:basket",
+      "start_utc": "2026-12-27T11:00:00Z",
+      "end_utc_est": "2026-12-27T13:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "12:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -1126,8 +1162,38 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "danimarca_tv3_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_channel_5",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -1139,6 +1205,12 @@
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -1272,6 +1344,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "germania_sky_sport_premier_league",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1302,12 +1386,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1322,14 +1400,8 @@
         {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_usa_network",
@@ -1370,7 +1442,7 @@
           "channel_id": "inghilterra_tnt_sports_4",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1497,6 +1569,35 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:sun27thdecember2026unitedrugbychampionship_",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1654,6 +1755,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:napoli-varesedirettastreaming",
+      "start_utc": "2026-12-27T16:00:00Z",
+      "end_utc_est": "2026-12-27T18:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "17:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Napoli - Varese. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "bob_&_skeleton:2026-12-27:skeletoncoppadelmondogaraacoppiemisteacort_",
       "start_utc": "2026-12-27T16:00:00Z",
       "end_utc_est": "2026-12-27T17:30:00Z",
@@ -1714,6 +1838,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:dazn-vallefogliabrescia",
+      "start_utc": "2026-12-27T16:00:00Z",
+      "end_utc_est": "2026-12-27T18:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Vallefoglia-Brescia - DAZN",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lega_volley_femminile_youtube_it",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1792,6 +1939,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "germania_sky_sport_premier_league",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1852,16 +2011,56 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "usa_usa_network",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:milano-monza",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Allianz Milano - Vero Volley Monza",
+      "home": "Allianz Milano",
+      "away": "Vero Volley Monza",
+      "venue": "",
+      "note": "SuperLega Credem Banca: massimo campionato italiano di pallavolo maschile, il torneo più competitivo al mondo.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:chiericuneo-dazn",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Chieri-Cuneo - DAZN",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lega_volley_femminile_youtube_it",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1885,6 +2084,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:racing92-stadefrancais",
+      "start_utc": "2026-12-27T17:05:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:05",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Racing 92 - Stade Français",
+      "home": "Racing 92",
+      "away": "Stade Français",
+      "venue": "Paris La Defense Arena",
+      "note": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo. • Record: Racing 92 (WWLWW) vs Stade Français (WLLTL) • Impianto: Paris La Defense Arena (Nanterre)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "spagna_m_plus_vamos",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1958,6 +2180,35 @@
       ]
     },
     {
+      "id": "football_americano:2026-12-27:special_live_nfl_redzone",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T20:50:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Football Americano",
+      "competition": "Football Americano",
+      "title": "Live NFL RedZone",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-27:special_live_nfl_redzone_cov",
       "start_utc": "2026-12-27T17:30:00Z",
       "end_utc_est": "2026-12-27T20:50:00Z",
@@ -1999,6 +2250,29 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 15,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:connacht-ulster",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Ulster - Connacht",
+      "home": "Ulster",
+      "away": "Connacht",
+      "venue": "Affidea Stadium",
+      "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Ulster (WWWLL) vs Connacht (WWWLW) • Impianto: Affidea Stadium (Belfast)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         }
       ]
@@ -2046,6 +2320,29 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc_est": "2026-12-27T21:20:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "19:00",
+      "sport": "Football Americano",
+      "competition": "Football Americano",
+      "title": "Američki Calcio – Nfl Redzone",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2187,6 +2484,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2227,6 +2530,24 @@
       "note": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl. • Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
@@ -2296,6 +2617,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -2370,6 +2697,52 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:derthona-scafatidirettastreaming",
+      "start_utc": "2026-12-27T19:00:00Z",
+      "end_utc_est": "2026-12-27T21:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Derthona - Scafati. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:bcromadirettastreaming-udine",
+      "start_utc": "2026-12-27T19:00:00Z",
+      "end_utc_est": "2026-12-27T21:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Udine - BC Roma. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:arsenal-crystalpalace",
       "start_utc": "2026-12-27T19:00:00Z",
       "end_utc_est": "2026-12-27T21:00:00Z",
@@ -2433,6 +2806,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "germania_sky_sport_premier_league",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 15,
@@ -2481,12 +2860,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2500,12 +2873,6 @@
         },
         {
           "channel_id": "spagna_dazn_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2546,6 +2913,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "danimarca_tv3_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_dazn_2_de",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2570,16 +2943,68 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "ungheria_sport_1_hu",
+          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:cantu-trentodirettastreaming",
+      "start_utc": "2026-12-27T19:30:00Z",
+      "end_utc_est": "2026-12-27T21:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "20:30",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Cantu - Trento. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:brescia-chieri",
+      "start_utc": "2026-12-27T19:30:00Z",
+      "end_utc_est": "2026-12-27T21:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Brescia - Chieri",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2598,6 +3023,18 @@
       "note": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste. • Record: Munster (WWWLL) vs Leinster (WLWWW) • Impianto: Thomond Park (Limerick)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "irlanda_tg4",
+          "tier": "free",
+          "pre_game_min": 35,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
@@ -2746,6 +3183,35 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:houstonrockets-oklahomathunder",
+      "start_utc": "2026-12-27T20:30:00Z",
+      "end_utc_est": "2026-12-27T22:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "21:30",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "Houston Rockets - Oklahoma City Thunder",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "norvegia_eurosport_n_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_tvp_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-27:slovacchia-svezia",
       "start_utc": "2026-12-27T20:30:00Z",
       "end_utc_est": "2026-12-27T23:05:00Z",
@@ -2765,6 +3231,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -2826,12 +3298,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "norvegia_eurosport_n_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 1,
@@ -2864,6 +3330,12 @@
           "channel_id": "australia_7mate",
           "tier": "free",
           "pre_game_min": 4,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -2925,9 +3397,27 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_channel_5",
           "tier": "free",
           "pre_game_min": 25,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "epg_live"
         },
         {
@@ -2952,6 +3442,12 @@
           "channel_id": "rep_ceca_nova_sport_5_cz",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -2988,6 +3484,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-28:nbaligaregularmiamiheatmiamiheatcharlotteh",
+      "start_utc": "2026-12-27T23:00:00Z",
+      "end_utc_est": "2026-12-28T01:05:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "NBA Liga Regular Miami Heat Miami Heat Charlotte Hornets Charlotte Hornets NBA League Pass )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3040,6 +3559,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -3359,6 +3884,7 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
       "start_utc": "2026-12-28T00:35:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
@@ -3382,6 +3908,8 @@
       ]
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "id": "hockey_su_ghiaccio:2026-12-28:anaheimducks-coloradoavalanche",
@@ -3454,7 +3982,7 @@
       "date_rome": "2026-12-28",
       "time_rome": "02:20",
       "sport": "Basket",
-      "competition": "Liga Endesa ACB",
+      "competition": "Basketball Champions League",
       "title": "Krepšinio Čempionų lyga. \"Unicaja\" - \"Juventus\"",
       "home": "",
       "away": "",
@@ -3486,6 +4014,30 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
           "pre_game_min": 10,
@@ -3507,6 +4059,12 @@
           "channel_id": "rep_ceca_nova_sport_5_cz",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -3537,6 +4095,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -3714,7 +4278,31 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_canal_plus_sport_5_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3959,8 +4547,20 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_sport1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -3977,13 +4577,19 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "ungheria_sport_1_hu",
+          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4010,6 +4616,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -4146,6 +4758,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -4353,6 +4977,82 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:nbabasketball",
+      "start_utc": "2026-12-29T01:00:00Z",
+      "end_utc_est": "2026-12-29T03:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "02:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "NBA Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_east",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_sportsnet_ontario",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_sportsnet_west",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_tsn_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nbc",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-29:nbaligaregularbostoncelticsbostoncelticscl",
+      "start_utc": "2026-12-29T01:00:00Z",
+      "end_utc_est": "2026-12-29T03:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "02:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "NBA Liga Regular Boston Celtics Boston Celtics Cleveland Cavaliers Cleveland Cavaliers NBA League Pass )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "nba:2026-12-29:bostonceltics-clevelandcavaliers",
       "start_utc": "2026-12-29T01:00:00Z",
       "end_utc_est": "2026-12-29T03:35:00Z",
@@ -4451,6 +5151,30 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
           "pre_game_min": 15,
@@ -4541,6 +5265,52 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:denvernuggets-minnesotatimberwolves",
+      "start_utc": "2026-12-29T03:30:00Z",
+      "end_utc_est": "2026-12-29T05:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "04:30",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "Minnesota Timberwolves - Denver Nuggets",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_ontario",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-29:nbaligaregulardenvernuggetsdenvernuggetsmi",
+      "start_utc": "2026-12-29T03:30:00Z",
+      "end_utc_est": "2026-12-29T05:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "04:30",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "NBA Liga Regular Denver Nuggets Denver Nuggets Minnesota Timberwolves Minnesota Timberwolves NBA League Pass )",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "nba:2026-12-29:denvernuggets-minnesotatimberwolves",
       "start_utc": "2026-12-29T03:30:00Z",
       "end_utc_est": "2026-12-29T06:05:00Z",
@@ -4562,22 +5332,10 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
@@ -4727,8 +5485,38 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_sport1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_canal_plus_sport_5_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_2_cz",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -4846,14 +5634,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:aquilatrento-buducnost",
+      "id": "basket:2026-12-29:buducnost-trento",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:05:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "19:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Buducnost - Aquila Trento",
+      "title": "Buducnost - Trento",
       "home": "",
       "away": "",
       "venue": "",
@@ -4916,8 +5704,8 @@
         {
           "channel_id": "rep_ceca_nova_sport_3_cz",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -4959,6 +5747,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -5100,6 +5894,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "danimarca_tv3_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_dazn_2_de",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5124,19 +5924,25 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "slovacchia_eurosport_2_sk",
+          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "ungheria_sport_1_hu",
+          "channel_id": "slovacchia_eurosport_2_sk",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5150,7 +5956,7 @@
       "date_rome": "2026-12-29",
       "time_rome": "20:30",
       "sport": "Basket",
-      "competition": "Liga Endesa ACB",
+      "competition": "Eurocup",
       "title": "Liga Regular Kids&Us Manresa Kids&Us Manresa BC Balkan Botevgrad BC Balkan Botevgrad M+ Basket 4 (M195) Esport3 (Cataluña)",
       "home": "",
       "away": "",
@@ -5303,8 +6109,8 @@
         {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "svezia_v_sport_1_se",
@@ -5370,6 +6176,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "germania_sky_sport_mix_de",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "grecia_nova_sports_6",
@@ -5534,6 +6346,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_polsat_sport_premium_6",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5612,6 +6430,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "germania_sky_sport_premier_league",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5633,12 +6463,6 @@
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 5,
           "source_kind": "epg_live"
         },
         {
@@ -5721,8 +6545,8 @@
         {
           "channel_id": "rep_ceca_nova_sport_3_cz",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "romania_digi_sport_2",
@@ -5770,6 +6594,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_tsn_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",

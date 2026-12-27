@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 13:33",
 =======
   "aggiornato": "27/12/2026 13:38",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 13:43",
 >>>>>>> Stashed changes
   "totale": 45,
   "notizie": [
@@ -31,6 +35,19 @@
       "data_str": "27/12/2026",
       "ora_str": "13:02",
       "ts": 1798372979
+    },
+    {
+      "titolo": "Italia U17, Franceschini: \"Talento ce n'è, va solo incoraggiato. Mancini ci ha stimolato, ora spazio ai giovani\"",
+      "titolo_orig": "",
+      "riassunto": "Gianluca Di Marzio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXY1TFRsLW5Ca0hlSG5LTy1UanFqN2hFb1RDV1hLS1pCWXJQVFRQS3BOWFFoei1vc0xKQTVzNTMyWjFoOG1DczlzcldkdmxiUEltc2Z2YkF5WTJISmxqS09FdThrYjlJUnFXUUJfT1ZpMUktcGtQMXpQTDE3LVJDV0g3czNSa0FlVC1OQmxGX2VGak9lQi1NUHg1UHBRajd5SGlXRzdnNlQxQWpoaGdZ?oc=5",
+      "fonte": "Gianluca Di Marzio",
+      "insider": "Gianluca Di Marzio",
+      "categoria": "🌍 Estero & Altri",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "10:05",
+      "ts": 1798362317
     },
     {
       "titolo": "Leao: \"Pioli mi ha trattato come una persona e mi ha portato al top. Ibra mi ha scritto dopo il trasferimento\"",
@@ -161,19 +178,6 @@
       "data_str": "26/12/2026",
       "ora_str": "20:35",
       "ts": 1798313700
-    },
-    {
-      "titolo": "Il #Besiktas ha ufficialmente parlato con gli agenti di Matteo #Politano per un trasferimento in #Turchia, richiesta esplicita di Vincenzo #Italiano, #DeLaurentis attende l’offerta ufficiale, per il momento nessuna chiusura al trasferimento. Di Marzio #noisiamoilnap",
-      "titolo_orig": "",
-      "riassunto": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CbmVWcVVpTldYdVg0SGUwNkQxNkhtWG5GQ3RaQ1JHajVNMHBOQ2ZVczhVVzFiRGtoN1dvbXoxVUpaUzJvRUNoU2VOVjVlR3pSaUE?oc=5",
-      "fonte": "Gianluca Di Marzio",
-      "insider": "Gianluca Di Marzio",
-      "categoria": "✅ Ufficiale",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "20:16",
-      "ts": 1798312564
     },
     {
       "titolo": "Diogo Costa incorona Sérgio Conceição: \"Mi ha trasmesso i valori del Porto\"",

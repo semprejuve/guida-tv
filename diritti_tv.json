@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 13:33",
 =======
   "aggiornato": "27/12/2026 13:38",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 13:43",
 >>>>>>> Stashed changes
   "totale": 65,
   "notizie": [
@@ -243,20 +247,6 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
-      "titolo_orig": "",
-      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
-      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
-      "fonte": "Sporteconomy",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "14:09",
-      "ts": 1798117740,
-      "canali": [],
-      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -1030,6 +1020,22 @@
       "ts": 1797591676,
       "canali": [],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Netflix si assicura i diritti di trasmissione negli Stati Uniti per i Mondiali maschili del 2030 e del 2034",
+      "titolo_orig": "Netflix secures US broadcast rights for 2030 and 2034 Men's World Cups",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWhBWDU3RWR1VThPSGl1ZnNLNGZXdk8zMTdxYTE3OF9jcFJPZHJic2xjcThHVHlLUExReWgySTV1dXFXV2ZqT2ZqRzNhTVlWQ0VaTXBEYkQ0WGIyS21lT0J4dkYtZ1pvS3RQSnh6b1FmMFZBU3AxQ3RxOXhpajdyMkZGZC1qQUJHWE5RZHVXSWs0eDREZEE?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "18/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797580800,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "Tradotta IT"
     }
   ]
 }

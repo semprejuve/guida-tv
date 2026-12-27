@@ -1,11 +1,15 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "updated_at_utc": "2026-12-27T12:30:27.548240Z",
 =======
   "updated_at_utc": "2026-12-27T12:36:20.122969Z",
 >>>>>>> Stashed changes
+=======
+  "updated_at_utc": "2026-12-27T12:41:46.969583Z",
+>>>>>>> Stashed changes
   "retention_days": 30,
-  "count": 209,
+  "count": 231,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -276,6 +280,10 @@
       "start_utc": "2026-12-27T03:30:00Z"
     },
     {
+      "sig": "tennis|arynasabalenkamirraandreeva-supertennishd|",
+      "start_utc": "2026-12-27T05:00:00Z"
+    },
+    {
       "sig": "tennis|sixqueensslam-tennis|",
       "start_utc": "2026-12-27T05:00:00Z"
     },
@@ -305,6 +313,10 @@
     },
     {
       "sig": "basket|ligaendesaligaregularjoventutbadalonajoven|",
+      "start_utc": "2026-12-27T11:00:00Z"
+    },
+    {
+      "sig": "basket||",
       "start_utc": "2026-12-27T11:00:00Z"
     },
     {
@@ -384,6 +396,10 @@
       "start_utc": "2026-12-27T15:00:00Z"
     },
     {
+      "sig": "rugby|sun27thdecember2026unitedrugbychampionship|",
+      "start_utc": "2026-12-27T15:00:00Z"
+    },
+    {
       "sig": "rugby|exeterchiefs-saracens|",
       "start_utc": "2026-12-27T15:05:00Z"
     },
@@ -404,11 +420,19 @@
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
+      "sig": "basket|napoli-varesedirettastreaming|",
+      "start_utc": "2026-12-27T16:00:00Z"
+    },
+    {
       "sig": "bob & skeleton|skeletoncoppadelmondogaraacoppiemisteacort|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
       "sig": "calcio|alnassr-alwasl|",
+      "start_utc": "2026-12-27T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|dazn-vallefogliabrescia|w",
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
@@ -420,8 +444,20 @@
       "start_utc": "2026-12-27T16:30:00Z"
     },
     {
+      "sig": "pallavolo|chiericuneo-dazn|w",
+      "start_utc": "2026-12-27T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|milano-monza|",
+      "start_utc": "2026-12-27T17:00:00Z"
+    },
+    {
       "sig": "rugby||",
       "start_utc": "2026-12-27T17:00:00Z"
+    },
+    {
+      "sig": "rugby|racing92-stadefrancais|",
+      "start_utc": "2026-12-27T17:05:00Z"
     },
     {
       "sig": "rugby|racing92vstadefrancaistvchannelsandstartti|",
@@ -440,7 +476,15 @@
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
+      "sig": "football americano|livenflredzone|",
+      "start_utc": "2026-12-27T17:30:00Z"
+    },
+    {
       "sig": "rugby|bathrugby-leicestertigers|",
+      "start_utc": "2026-12-27T17:30:00Z"
+    },
+    {
+      "sig": "rugby|connacht-ulster|",
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
@@ -449,6 +493,10 @@
     },
     {
       "sig": "basket|ligaendesaligaregularmonbusobradoiromonbus|",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
+      "sig": "football americano|americkicalcio-redzone|",
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {
@@ -492,12 +540,28 @@
       "start_utc": "2026-12-27T18:30:00Z"
     },
     {
+      "sig": "basket|bcromadirettastreaming-udine|",
+      "start_utc": "2026-12-27T19:00:00Z"
+    },
+    {
+      "sig": "basket|derthona-scafatidirettastreaming|",
+      "start_utc": "2026-12-27T19:00:00Z"
+    },
+    {
       "sig": "calcio|arsenal-crystalpalace|",
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
       "sig": "snooker & darts|mondialipdcsessioneserale|eve",
       "start_utc": "2026-12-27T19:00:00Z"
+    },
+    {
+      "sig": "basket|cantu-trentodirettastreaming|",
+      "start_utc": "2026-12-27T19:30:00Z"
+    },
+    {
+      "sig": "pallavolo|brescia-chieri|w",
+      "start_utc": "2026-12-27T19:30:00Z"
     },
     {
       "sig": "rugby|leinster-munster|",
@@ -524,6 +588,10 @@
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {
+      "sig": "basket|houstonrockets-oklahomathunder|",
+      "start_utc": "2026-12-27T20:30:00Z"
+    },
+    {
       "sig": "hockey su ghiaccio|slovacchia-svezia|",
       "start_utc": "2026-12-27T20:30:00Z"
     },
@@ -546,6 +614,10 @@
     {
       "sig": "hockey su ghiaccio|newyorkrangers-stlouisblues|",
       "start_utc": "2026-12-27T22:00:00Z"
+    },
+    {
+      "sig": "basket|nbaligaregularmiamiheatmiamiheatcharlotteh|",
+      "start_utc": "2026-12-27T23:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|columbusbluejackets-edmontonoilers|",
@@ -712,6 +784,14 @@
       "start_utc": "2026-12-29T00:30:00Z"
     },
     {
+      "sig": "basket|nbabasketball|",
+      "start_utc": "2026-12-29T01:00:00Z"
+    },
+    {
+      "sig": "basket|nbaligaregularbostoncelticsbostoncelticscl|",
+      "start_utc": "2026-12-29T01:00:00Z"
+    },
+    {
       "sig": "nba|bostonceltics-clevelandcavaliers|",
       "start_utc": "2026-12-29T01:00:00Z"
     },
@@ -726,6 +806,14 @@
     {
       "sig": "hockey su ghiaccio|losangeleskings-vancouvercanucks|",
       "start_utc": "2026-12-29T02:30:00Z"
+    },
+    {
+      "sig": "basket|denvernuggets-minnesotatimberwolves|",
+      "start_utc": "2026-12-29T03:30:00Z"
+    },
+    {
+      "sig": "basket|nbaligaregulardenvernuggetsdenvernuggetsmi|",
+      "start_utc": "2026-12-29T03:30:00Z"
     },
     {
       "sig": "nba|denvernuggets-minnesotatimberwolves|",
@@ -757,6 +845,10 @@
     },
     {
       "sig": "basket|aquilatrento-buducnost|",
+      "start_utc": "2026-12-29T18:00:00Z"
+    },
+    {
+      "sig": "basket|buducnost-trento|",
       "start_utc": "2026-12-29T18:00:00Z"
     },
     {
