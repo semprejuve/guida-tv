@@ -15,7 +15,7 @@ on:
       - 'cache_traduzioni.json'
       - '*.md'
   schedule:
-    - cron: '23 6,8,10,12,14,16,18,20,22 * * *' # Ogni 2 ore: 07:23 → 23:23 CET
+    - cron: '23 6,8,10,12,14,16,18,20,22 * * *' # Ogni 2 ore UTC (07:23-23:23 CET / 08:23-00:23 CEST)
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -82,6 +82,39 @@ jobs:
             guidatv-${{ runner.os }}-${{ steps.meta.outputs.day }}-
             guidatv-${{ runner.os }}-
 
+      - name: Ripristina eventuali JSON extra corrotti da vecchi conflitti
+        run: |
+          python - <<'EOF'
+          import json, os, re
+
+          CONFLICT_RE = re.compile(r"^(?:<<<<<<< |>>>>>>> )", re.M)
+          EXTRA_NEWS = [
+              "diritti_tv.json",
+              "notizie_sport.json",
+              "basket_italia.json",
+              "calciomercato.json",
+              "sport_usa.json",
+              "fantasy_usa.json",
+          ]
+          for path in EXTRA_NEWS + ["cache_traduzioni.json"]:
+              if not os.path.exists(path):
+                  continue
+              ok = False
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      txt = f.read()
+                  if not CONFLICT_RE.search(txt):
+                      json.loads(txt)
+                      ok = True
+              except Exception:
+                  ok = False
+              if not ok:
+                  print(f"🧹 Pulizia file corrotto: {path}")
+                  fallback = {} if path == "cache_traduzioni.json" else {"aggiornato": "", "totale": 0, "notizie": []}
+                  with open(path, "w", encoding="utf-8") as f:
+                      json.dump(fallback, f, ensure_ascii=False, indent=2)
+          EOF
+
       - name: Test anti-replica (matcher & filtri)
         run: |
           if [ -f tests/test_no_replays.py ]; then
@@ -104,22 +137,57 @@ jobs:
       - name: Valida output e scrivi riepilogo
         run: |
           python - <<'EOF'
-          import json, os, sys
+          import json, os, re, sys
 
-          REQUIRED = ["data/events.json", "data/channels.json", "data/health.json"]
+          CONFLICT_RE = re.compile(r"^(?:<<<<<<< |>>>>>>> )", re.M)
+
+          def load_checked(path):
+              if not os.path.exists(path) or os.path.getsize(path) < 2:
+                  raise ValueError(f"{path} mancante o vuoto")
+              with open(path, "r", encoding="utf-8") as f:
+                  txt = f.read()
+              if CONFLICT_RE.search(txt):
+                  raise ValueError(f"{path} contiene marcatori di conflitto Git")
+              return json.loads(txt)
+
+          REQUIRED = ["data/events.json", "data/channels.json", "data/health.json", "data/history.json"]
+          loaded = {}
           for path in REQUIRED:
-              if not os.path.exists(path) or os.path.getsize(path) < 5:
-                  print(f"❌ Errore critico: {path} mancante o vuoto")
+              try:
+                  loaded[path] = load_checked(path)
+              except Exception as exc:
+                  print(f"❌ Errore critico: {exc}")
                   sys.exit(1)
 
-          events_data = json.load(open("data/events.json", encoding="utf-8"))
-          channels_data = json.load(open("data/channels.json", encoding="utf-8"))
-          health_data = json.load(open("data/health.json", encoding="utf-8"))
+          events_data = loaded["data/events.json"]
+          channels_data = loaded["data/channels.json"]
+          health_data = loaded["data/health.json"]
 
           events = events_data.get("events", events_data if isinstance(events_data, list) else [])
           if len(events) == 0:
               print("❌ Errore critico: 0 eventi validati in data/events.json")
               sys.exit(1)
+
+          # Controllo sicurezza anche sui JSON extra: se corrotti vengono azzerati in sicurezza
+          EXTRA_NEWS = [
+              "diritti_tv.json",
+              "notizie_sport.json",
+              "basket_italia.json",
+              "calciomercato.json",
+              "sport_usa.json",
+              "fantasy_usa.json",
+          ]
+          broken_extra = []
+          for path in EXTRA_NEWS + ["cache_traduzioni.json"]:
+              if not os.path.exists(path):
+                  continue
+              try:
+                  load_checked(path)
+              except Exception as exc:
+                  broken_extra.append(f"`{path}` ({exc})")
+                  fallback = {} if path == "cache_traduzioni.json" else {"aggiornato": "", "totale": 0, "notizie": []}
+                  with open(path, "w", encoding="utf-8") as f:
+                      json.dump(fallback, f, ensure_ascii=False, indent=2)
 
           summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary_path:
@@ -145,7 +213,7 @@ jobs:
                   f"{health_data.get('sources_ok', 0)} / {health_data.get('sources_warn', 0)} / {health_data.get('sources_dead', 0)}",
               ]
               if by_sport:
-                  sport_str = ", ".join(f"{k}: {v}" for k, v in sorted(by_sport.items(), key=lambda x: -x[1])[:12])
+                  sport_str = ", ".join(f"{k}: {v}" for k, v in sorted(by_sport.items(), key=lambda x: -x[1]))
                   lines.append(f"- **Per sport:** {sport_str}")
               if rej:
                   rej_str = ", ".join(f"{k}: {v}" for k, v in sorted(rej.items(), key=lambda x: -x[1])[:10])
@@ -154,30 +222,77 @@ jobs:
                   lines.append(f"- **⚠️ Fonti in errore:** {', '.join(dead[:15])}")
               if warn:
                   lines.append(f"- **🟡 Fonti vuote (0 item):** {', '.join(warn[:15])}")
+              if broken_extra:
+                  lines.append(f"- **🧹 JSON extra riparati:** {', '.join(broken_extra)}")
 
               with open(summary_path, "a", encoding="utf-8") as sf:
                   sf.write("\n".join(lines) + "\n")
           EOF
 
-      - name: Salva dati aggiornati su main
+      - name: Salva dati aggiornati su main (senza conflitti autostash)
         run: |
           git config user.name "Robottino Guida TV"
           git config user.email "bot@users.noreply.github.com"
 
-          git fetch origin main
-          git pull --rebase --autostash origin main
+          OUT_TMP="$(mktemp -d)"
+          mkdir -p "$OUT_TMP/data"
 
-          git add -A data/
-          for f in diritti_tv.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json cache_traduzioni.json; do
-            if [ -f "$f" ]; then git add "$f"; fi
+          DATA_FILES=(
+            "data/events.json"
+            "data/channels.json"
+            "data/health.json"
+            "data/history.json"
+            "data/debug_rejected.json"
+          )
+          EXTRA_FILES=(
+            "diritti_tv.json"
+            "notizie_sport.json"
+            "basket_italia.json"
+            "calciomercato.json"
+            "sport_usa.json"
+            "fantasy_usa.json"
+            "cache_traduzioni.json"
+          )
+
+          for f in "${DATA_FILES[@]}" "${EXTRA_FILES[@]}"; do
+            if [ -f "$f" ]; then
+              cp -f "$f" "$OUT_TMP/$f"
+            fi
           done
 
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            mkdir -p data
+            for f in "${DATA_FILES[@]}" "${EXTRA_FILES[@]}"; do
+              if [ -f "$OUT_TMP/$f" ]; then
+                cp -f "$OUT_TMP/$f" "$f"
+                git add "$f"
+              fi
+            done
+
+            if git diff --cached --quiet; then
+              echo "Nessuna modifica ai file dati."
+              break
+            fi
+
             git commit -m "🤖 Aggiornamento automatico dirette e notizie"
-            git push origin main
-          else
-            echo "Nessuna modifica ai file dati."
-          fi
+            if git push origin main; then
+              echo "✅ Push riuscito al tentativo $attempt"
+              break
+            fi
+
+            echo "⚠️ Push rifiutato (nuovo commit su main), riprovo ($attempt/3)..."
+            sleep 3
+            if [ "$attempt" -eq 3 ]; then
+              echo "❌ Impossibile salvare su main dopo 3 tentativi."
+              rm -rf "$OUT_TMP"
+              exit 1
+            fi
+          done
+
+          rm -rf "$OUT_TMP"
 
       - name: Prepara pacchetto GitHub Pages
         run: |
@@ -192,11 +307,40 @@ jobs:
           fi
 
           for f in data/events.json data/channels.json data/health.json; do
-            [ -f "$f" ] && cp "$f" _site/data/
+            [ -f "$f" ] && cp -f "$f" _site/data/
           done
           for f in diritti_tv.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json manual_events.json; do
-            [ -f "$f" ] && cp "$f" _site/
+            [ -f "$f" ] && cp -f "$f" _site/
           done
+
+      - name: Verifica finale integrità JSON pubblicati
+        run: |
+          python - <<'EOF'
+          import json, os, re, sys
+
+          CONFLICT_RE = re.compile(r"^(?:<<<<<<< |>>>>>>> )", re.M)
+          errors = []
+          for root, _, files in os.walk("_site"):
+              for name in files:
+                  if not name.endswith(".json"):
+                      continue
+                  path = os.path.join(root, name)
+                  try:
+                      with open(path, "r", encoding="utf-8") as f:
+                          txt = f.read()
+                      if CONFLICT_RE.search(txt):
+                          raise ValueError("contiene marcatori di conflitto Git")
+                      json.loads(txt)
+                  except Exception as exc:
+                      errors.append(f"{path}: {exc}")
+
+          if errors:
+              print("❌ Deploy bloccato! JSON non validi in _site/:")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+          print("✅ Tutti i file JSON in _site/ sono validi e senza conflitti!")
+          EOF
 
       - name: Carica artifact GitHub Pages
         uses: actions/upload-pages-artifact@v5
