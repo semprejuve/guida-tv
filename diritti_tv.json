@@ -1,13 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "aggiornato": "27/12/2026 13:33",
-=======
-  "aggiornato": "27/12/2026 13:38",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 13:43",
->>>>>>> Stashed changes
+  "aggiornato": "27/12/2026 13:50",
   "totale": 65,
   "notizie": [
     {
@@ -43,11 +35,7 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
       "titolo": "RTL trasmette oggi queste partite della NFL in diretta sulla TV gratuita",
-=======
-      "titolo": "RTL trasmette queste partite della NFL in diretta sulla TV gratuita oggi",
->>>>>>> Stashed changes
       "titolo_orig": "Diese NFL-Spiele zeigt RTL heute live im Free-TV",
       "riassunto": "Sport.de",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk94ZUZHc2J5TmVRMVB6aXF2SUZwV0ZtaWljN0NfQzFHakt5aFlKLU5yVnkwVkVKQ3l2UlozTGptOVBwWHpQUEhOakNldHBZckZFRFhaeEZOT2NySjM3cjI0S3RjMTRTbTZBZTJzWnRLUjdLQVpWcVNsc1IyZk9KQTRTLUF6TUphMFFaV0hCcw?oc=5",
@@ -247,6 +235,20 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
+      "titolo_orig": "",
+      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
+      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
+      "fonte": "Sporteconomy",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "14:09",
+      "ts": 1798117740,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -989,23 +991,6 @@
         "DAZN"
       ],
       "lingua": "IT"
-    },
-    {
-      "titolo": "Milan-Como solo su Dazn, anche in modalità gratuita",
-      "titolo_orig": "",
-      "riassunto": "Corriere dello Sport",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlBNWE5UVklfNkcxcmpzRENsc3E1NjBtaVZlOERPT3dqMmh3ZTFmaW1MSW5BVVFpdVBJMzRJUU1fUzZtWFNjRHBFeE1EamtFU09MTzJ2ZEExUzNRZ1ZoNzhibWpSV09YT0tYTjZBeE5LRzVxekhuNFlsUGNCQ2JfSVAxR2NwWTdsYTEwbWxEUUlwLXJZWnVnTTQzZDE1V09BWUpVNnA4b0phMGxaRUYwOHRPT3BGZzh3em5KQkE4VTEzOWxFWUlVSGRtaUVqd9IB0AFBVV95cUxPejVuOGNaOUVsNzBVZ3ctcXJZazJtd1NuRUQxYVRRVU40NjJnM25CN3FZbUZjVUZDWUU4QVphWW53X2RKbXhSSmxsQ2M2eFhWaVkwZ1hWekVWN2ZHSnZNMHkzSTJzdFgxN25ybXFUNjRCRTJITVl2WEowUWhmVkxfc2FxU1FQN053RGV3emhKN2hEdmxMWEF6VjUzUmRNY3lLbFlWdGVUY1Q3YUVhd0p3cFA2SVJITXpwVFJuckVuTC0xN1NDNTdfOWo1d1B6Z0I1?oc=5",
-      "fonte": "Corriere dello Sport",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "13:03",
-      "ts": 1797595380,
-      "canali": [
-        "Corriere dello Sport",
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",

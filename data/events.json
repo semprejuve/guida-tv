@@ -1,22 +1,8 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-27T12:30:27.548240Z",
+  "generated_at_utc": "2026-12-27T12:48:59.950973Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 160,
-=======
-  "generated_at_utc": "2026-12-27T12:36:20.122969Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 158,
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T12:41:46.969583Z",
-  "display_timezone": "Europe/Rome",
-  "window_days": 3,
-  "count": 178,
->>>>>>> Stashed changes
+  "count": 182,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -749,6 +735,29 @@
       ]
     },
     {
+      "id": "sci_alpino:2026-12-27:coppadelmondo-scialpino_w",
+      "start_utc": "2026-12-27T09:30:00Z",
+      "end_utc_est": "2026-12-27T11:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "10:30",
+      "sport": "Sci Alpino",
+      "competition": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: SuperG femminile a St. Moritz",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-27:basket",
       "start_utc": "2026-12-27T11:00:00Z",
       "end_utc_est": "2026-12-27T13:05:00Z",
@@ -811,6 +820,29 @@
       "broadcasts": [
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2026-12-27:coppadelmondo-scialpino_m",
+      "start_utc": "2026-12-27T11:00:00Z",
+      "end_utc_est": "2026-12-27T12:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "12:00",
+      "sport": "Sci Alpino",
+      "competition": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -990,6 +1022,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci:2026-12-27:saltocongliscicoppadelmondohs140femminilea_w",
+      "start_utc": "2026-12-27T12:15:00Z",
+      "end_utc_est": "2026-12-27T13:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "13:15",
+      "sport": "Salto con gli Sci",
+      "competition": "Salto con gli Sci",
+      "title": "Salto con gli sci – Coppa del Mondo: HS140 femminile a Engelberg. Diretta streaming",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Salto con gli Sci: sfide su trampolini storici dove contano stacco, volo e telemark; grande tradizione austro-tedesca, norvegese e polacca.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2015,6 +2070,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "nuoto:2026-12-27:islallstarmatchalondra-nuoto_",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Nuoto",
+      "competition": "Nuoto",
+      "title": "Nuoto – ISL All Star Match a Londra",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Grande evento internazionale di nuoto: gare ad alta velocità tra primati mondiali e protagonisti azzurri (Ceccon, Paltrinieri, Martinenghi, Quadarella, Pilato).",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3883,35 +3961,6 @@
       ]
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
-      "start_utc": "2026-12-28T00:35:00Z",
-      "end_utc_est": "2026-12-28T02:35:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "01:35",
-      "sport": "Calcio",
-      "competition": "Major Arena Soccer League",
-      "title": "San Diego Sockers - Empire Strykers",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "id": "hockey_su_ghiaccio:2026-12-28:anaheimducks-coloradoavalanche",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:35:00Z",

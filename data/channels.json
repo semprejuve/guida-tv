@@ -1,13 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-27T12:30:27.548240+00:00",
-=======
-  "generated_at_utc": "2026-12-27T12:36:20.122969+00:00",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T12:41:46.969583+00:00",
->>>>>>> Stashed changes
+  "generated_at_utc": "2026-12-27T12:48:59.950973+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -4227,7 +4219,7 @@
       "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.digisport.ro/live/digisport-{i}"
+      "link": "https://www.digisport.ro/live/digisport-1"
     },
     {
       "id": "romania_digi_sport_2",
@@ -4237,7 +4229,7 @@
       "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.digisport.ro/live/digisport-{i}"
+      "link": "https://www.digisport.ro/live/digisport-2"
     },
     {
       "id": "romania_digi_sport_3",
@@ -4247,7 +4239,7 @@
       "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.digisport.ro/live/digisport-{i}"
+      "link": "https://www.digisport.ro/live/digisport-3"
     },
     {
       "id": "romania_digi_sport_4",
@@ -4257,7 +4249,7 @@
       "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.digisport.ro/live/digisport-{i}"
+      "link": "https://www.digisport.ro/live/digisport-4"
     },
     {
       "id": "romania_eurosport_1_ro",

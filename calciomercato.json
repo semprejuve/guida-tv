@@ -1,13 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "aggiornato": "27/12/2026 13:33",
-=======
-  "aggiornato": "27/12/2026 13:38",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 13:43",
->>>>>>> Stashed changes
+  "aggiornato": "27/12/2026 13:50",
   "totale": 45,
   "notizie": [
     {
@@ -35,19 +27,6 @@
       "data_str": "27/12/2026",
       "ora_str": "13:02",
       "ts": 1798372979
-    },
-    {
-      "titolo": "Italia U17, Franceschini: \"Talento ce n'è, va solo incoraggiato. Mancini ci ha stimolato, ora spazio ai giovani\"",
-      "titolo_orig": "",
-      "riassunto": "Gianluca Di Marzio",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXY1TFRsLW5Ca0hlSG5LTy1UanFqN2hFb1RDV1hLS1pCWXJQVFRQS3BOWFFoei1vc0xKQTVzNTMyWjFoOG1DczlzcldkdmxiUEltc2Z2YkF5WTJISmxqS09FdThrYjlJUnFXUUJfT1ZpMUktcGtQMXpQTDE3LVJDV0g3czNSa0FlVC1OQmxGX2VGak9lQi1NUHg1UHBRajd5SGlXRzdnNlQxQWpoaGdZ?oc=5",
-      "fonte": "Gianluca Di Marzio",
-      "insider": "Gianluca Di Marzio",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "10:05",
-      "ts": 1798362317
     },
     {
       "titolo": "Leao: \"Pioli mi ha trattato come una persona e mi ha portato al top. Ibra mi ha scritto dopo il trasferimento\"",
@@ -178,6 +157,32 @@
       "data_str": "26/12/2026",
       "ora_str": "20:35",
       "ts": 1798313700
+    },
+    {
+      "titolo": "Calciomercato Napoli, tre situazioni da risolvere in difesa: 🔎 Il Napoli è al lavoro per definire le strategie in vista di gennaio e il reparto difensivo resta uno dei nodi principali. Secondo quanto riferito da Nicolò Schira, il club deve ancora decidere il futuro di Luca Marianucci, per il quale resta aperta l'ipotesi del prestito oppure della permanenza in rosa. Diversa la situazione di Rafa Marin, destinato a restare a Napoli nonostante le recenti tensioni dopo la gara di Bergamo. Per Amir Rrahmani, invece, la strada verso l'uscita è ancora aperta: il Besiktas resta il club più avanti, ma starebbe iniziando a spazientirsi per i tempi della trattativa. Qualora l'operazione con i turchi non dovesse concretizzarsi, il Napoli dovrebbe valutare altre possibilità, con Gatti tra le piste già emerse. Come cambiereste la difesa azzurra a gennaio? 👇 #Napoli #Napolita #Rrahmani #Marianucci #Calciomercato",
+      "titolo_orig": "",
+      "riassunto": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZnJiOG1LYTk0RTJzNGlMekhjSVk5OFVHWG9OUlVlUlVxSEhLT293c2hxWk1ITHhuSXN0cmpfV2M4di1fYVl3NlktdGNIYWJfTkdWZUlNRzBXN0NDaDFFeThRWmluZmRQSDdrV3AwWmhiSFFuazhkX2N0REd2dkNzQnFkSktWWm5GRld3VEhMVUk3b19XSkwzVGxWSzZQSXhHRzVzMW1LWWJBdnBRbk5ZT1JPZi1fcFRVazhVQ1ZXbkkwUTBuandOaV9MUGZUS3NfdDB3UnJDUE1ocm5DSUpIT0VKRWFkQQ?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "20:19",
+      "ts": 1798312753
+    },
+    {
+      "titolo": "Il #Besiktas ha ufficialmente parlato con gli agenti di Matteo #Politano per un trasferimento in #Turchia, richiesta esplicita di Vincenzo #Italiano, #DeLaurentis attende l’offerta ufficiale, per il momento nessuna chiusura al trasferimento. Di Marzio #noisiamoilnap",
+      "titolo_orig": "",
+      "riassunto": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CbmVWcVVpTldYdVg0SGUwNkQxNkhtWG5GQ3RaQ1JHajVNMHBOQ2ZVczhVVzFiRGtoN1dvbXoxVUpaUzJvRUNoU2VOVjVlR3pSaUE?oc=5",
+      "fonte": "Gianluca Di Marzio",
+      "insider": "Gianluca Di Marzio",
+      "categoria": "✅ Ufficiale",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "20:16",
+      "ts": 1798312564
     },
     {
       "titolo": "Diogo Costa incorona Sérgio Conceição: \"Mi ha trasmesso i valori del Porto\"",
@@ -416,15 +421,15 @@
     {
       "titolo": "Matteo Politano verso il Besiktas: secondo Nicolò Schira l’esterno ha dato il suo sì a un contratto fino al 2029 da 4 milioni netti a stagione ✍️ Il Napoli è pronto a trattare e chiede 5 milioni di euro per la cessione 💰 A volerlo in Turchia è Vincenzo Italiano, nessu",
       "titolo_orig": "",
-      "riassunto": "TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ29RbUZsUHhFcnZKbjZIN2NvaWxDNjJJMXFLQ2ZtRVE3VDBJVkNmelZRNXNZdlVDdm1oNnJsNm9xY3hXTEIxaGY2dzRFWFN1ODBKYWp0bi1KOGc2amRJSjU1NjZORFhmd3lwZTB6dFlmLXFPaHJQc3F6RFdCZXNiNVByUQ?oc=5",
+      "riassunto": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VN0lienpnQzF0aXliRWRTMVVEbC1LYUZONmZCNzJjeWtvQWtnWjV2NElnTHNZVlNtOU40dFJGa09JMUpPS3VjRldtMHFuMFpNcGc?oc=5",
       "fonte": "Nicolò Schira",
       "insider": "Nicolò Schira",
       "categoria": "🇮🇹 Serie A",
       "italia": true,
       "data_str": "26/12/2026",
-      "ora_str": "15:30",
-      "ts": 1798295452
+      "ora_str": "15:29",
+      "ts": 1798295374
     },
     {
       "titolo": "Palermo, Inzaghi alla vigilia del Modena: \"Sarà una grande sfida, mi aspetto un bello spettacolo\"",
@@ -581,19 +586,6 @@
       "data_str": "26/12/2026",
       "ora_str": "10:20",
       "ts": 1798276808
-    },
-    {
-      "titolo": "Fabrizio Romano Notizie: La cronologia del trasferimento di Paz è stata rivelata mentre il Man Utd ha chiamato Fernandez",
-      "titolo_orig": "Fabrizio Romano News: Paz transfer timeline revealed as Man Utd make Fernandez call",
-      "riassunto": "FootballTransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTFNTVXVYaEhiSEVTU3VydzFOQlRnTDdkYy1rSm10bi1iTzRNWVRQNHNKeFVxWWFGc2p3bE5HRVlocVB2ZUtTSnNRTGpvZl9iN2w4VTduVEJDRVE5Y18zWUJOWFEtOHItSzFwQi1EeGNGZktFcHdDR3Q1V2cyVS04U3U5aGRKRW9Oc25pS1NfdDN1VHNXZnJWbkcwSkpTNF9zMTBkRVRnYXZaTUV1dG9lcDVzLTRTWXNQVDZCeVlaRDAyNUhtWmpINlNVR25VZEo1WFU3aHd0aERZQnRLcW1mYm1kRVdKUFJxMTJCc0I5LXg?oc=5",
-      "fonte": "Fabrizio Romano",
-      "insider": "Fabrizio Romano",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "10:05",
-      "ts": 1798275900
     }
   ]
 }
