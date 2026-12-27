@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import json
 import re
 import time
 from datetime import datetime, timedelta, timezone
@@ -18,7 +19,6 @@ from pipeline.text_utils import (
     translate_team_it,
 )
 
-# Metadati (sport, etichetta competizione, query extra) per i path ESPN configurati in config/competitions.yaml
 _ESPN_META: dict[str, tuple[str, str, str]] = {
     "soccer/ita.1": ("Calcio", "Serie A", ""),
     "soccer/ita.2": ("Calcio", "Serie BKT", ""),
@@ -73,7 +73,6 @@ _ESPN_META: dict[str, tuple[str, str, str]] = {
     "mma/ufc": ("UFC & MMA", "UFC", ""),
 }
 
-# Rivalità e derby storici (senza dati che invecchiano: solo vere curiosità per match specifici!)
 _RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
     tuple(sorted(("inter", "juventus"))): "Derby d'Italia: una delle rivalità più storiche e sentite del calcio europeo.",
     tuple(sorted(("inter", "milan"))): "Derby della Madonnina: stracittadina di Milano tra due club che condividono lo stadio.",
@@ -83,7 +82,7 @@ _RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
     tuple(sorted(("barcellona", "realmadrid"))): "El Clásico: la rivalità sportiva più seguita al mondo.",
     tuple(sorted(("atleticomadrid", "realmadrid"))): "Derby di Madrid.",
     tuple(sorted(("arsenal", "tottenham"))): "North London Derby.",
-    tuple(sorted(("liverpool", "manutd"))): "North West Derby: storica rivalità tra le due club più titolate d'Inghilterra.",
+    tuple(sorted(("liverpool", "manutd"))): "North West Derby: storica rivalità tra i due club più titolati d'Inghilterra.",
     tuple(sorted(("mancity", "manutd"))): "Derby di Manchester.",
     tuple(sorted(("everton", "liverpool"))): "Merseyside Derby.",
     tuple(sorted(("celtic", "rangers"))): "Old Firm: storica rivalità cittadina di Glasgow.",
@@ -107,10 +106,10 @@ _EXCLUDED_SOCCER_DIV_RE = re.compile(
     re.I,
 )
 _EXCLUDED_CRICKET_RE = re.compile(r"\b(?:indian\s+street\s+premier\s+league|ispl|street\s+premier)\b", re.I)
+_COMMON_SURNAMES = {"wang", "chen", "zhang", "zhao", "liu", "wu", "yang", "li", "kim", "park", "lee", "garcia", "lopez", "perez", "diaz", "martinez", "gomez", "silva"}
 
 
 def _active_espn_leagues(cfg: AppConfig) -> list[tuple[str, str, str, str]]:
-    """Usa config/competitions.yaml come single source of truth; salta MLB fuori stagione."""
     out: list[tuple[str, str, str, str]] = []
     seen: set[str] = set()
     cur_month = cfg.now_local.month
@@ -183,7 +182,6 @@ def _rank_prefix(comp_entry: dict[str, Any]) -> str:
 
 
 def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, int]]:
-    """Estrae {team_norm_key: {'rank': r, 'points': pt, 'played': pg, 'diff': gd, 'size': n}}."""
     out: dict[str, dict[str, int]] = {}
 
     def _walk(node: dict[str, Any]) -> None:
@@ -209,7 +207,7 @@ def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, int]]:
                 }
                 for nm in (team.get("displayName"), team.get("shortDisplayName"), team.get("name")):
                     if nm:
-                        k = norm_team(str(nm))
+                        k = norm_team(str(nm), "Calcio")
                         if k:
                             out[k] = rec
         for ch in node.get("children") or []:
@@ -227,8 +225,8 @@ def _format_soccer_standing_note(
     t2_it: str,
     standings: dict[str, dict[str, int]],
 ) -> str:
-    s1 = standings.get(norm_team(t1_raw)) or standings.get(norm_team(t1_it))
-    s2 = standings.get(norm_team(t2_raw)) or standings.get(norm_team(t2_it))
+    s1 = standings.get(norm_team(t1_raw, "Calcio")) or standings.get(norm_team(t1_it, "Calcio"))
+    s2 = standings.get(norm_team(t2_raw, "Calcio")) or standings.get(norm_team(t2_it, "Calcio"))
     if not s1 or not s2:
         return ""
     diff1 = f"{s1['diff']:+d}" if s1["played"] > 0 else "0"
@@ -340,9 +338,9 @@ def _parse_espn_payload(
                     if not p1 or not p2 or "TBD" in (p1.upper(), p2.upper()):
                         continue
                     s1, s2 = p1.split()[-1], p2.split()[-1]
-                    cands = [canon_pair(p1, p2)]
-                    if len(s1) >= 4 and len(s2) >= 4:
-                        cands.append(canon_pair(s1, s2))
+                    cands = [canon_pair(p1, p2, "Tennis")]
+                    if len(s1) >= 4 and len(s2) >= 4 and s1.lower() not in _COMMON_SURNAMES and s2.lower() not in _COMMON_SURNAMES:
+                        cands.append(canon_pair(s1, s2, "Tennis"))
                     keys = _ordered_unique_pairs(cands)
                     if not keys:
                         continue
@@ -402,9 +400,9 @@ def _parse_espn_payload(
         t1_it = translate_team_it(t1_raw, is_cricket=is_crk)
         t2_it = translate_team_it(t2_raw, is_cricket=is_crk)
         keys = _ordered_unique_pairs([
-            canon_pair(t1_raw, t2_raw),
-            canon_pair(t1_it, t2_it),
-            canon_pair(s1_raw, s2_raw),
+            canon_pair(t1_raw, t2_raw, sport),
+            canon_pair(t1_it, t2_it, sport),
+            canon_pair(s1_raw, s2_raw, sport),
         ])
         if not keys:
             continue
@@ -417,7 +415,7 @@ def _parse_espn_payload(
                     competition=comp_lbl,
                     date_local=d_rome,
                     source="espn_cricket_bbl",
-                    venues={norm_team(t1_it), norm_team(t2_it), comp_lbl.lower()},
+                    venues={norm_team(t1_it, "Cricket"), norm_team(t2_it, "Cricket"), comp_lbl.lower()},
                     start_utc=dt_ev,
                     title=f"{t1_it} - {t2_it}",
                     raw=f"{comp_lbl} {t1_it} {t2_it}",
@@ -495,15 +493,19 @@ async def fetch_espn_all(
         for d in range(-1, days_ahead + 1)
     ]
 
-    # 1) Fetch scoreboard ESPN
     payloads: list[tuple[str, str, str, dict[str, Any]]] = []
     active_soccer_paths: set[str] = set()
+    errs: list[str] = []
 
     async def _one(path: str, sport: str, comp_lbl: str, extra_q: str, day_s: str) -> None:
         q = f"dates={day_s}{extra_q}" if "limit=" in extra_q else f"dates={day_s}&limit=200{extra_q}"
         url = f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?{q}"
         data = await client.get_json(url, timeout=9.0)
-        if not isinstance(data, dict) or not (data.get("events") or []):
+        if not isinstance(data, dict):
+            if url in client.last_errors:
+                errs.append(client.last_errors[url])
+            return
+        if not (data.get("events") or []):
             return
         payloads.append((path, sport, comp_lbl, data))
         if sport == "Calcio" and "uefa." not in path and "coppa" not in comp_lbl.lower() and "cup" not in comp_lbl.lower() and "copa" not in comp_lbl.lower() and "pokal" not in comp_lbl.lower() and "coupe" not in comp_lbl.lower():
@@ -514,7 +516,6 @@ async def fetch_espn_all(
         return_exceptions=True,
     )
 
-    # 2) Fetch classifiche REALI solo per i campionati calcio che giocano davvero in questi 3 giorni!
     standings_by_path: dict[str, dict[str, dict[str, int]]] = {}
     if active_soccer_paths:
         async def _st(path: str) -> None:
@@ -550,7 +551,7 @@ async def fetch_espn_all(
                     continue
                 t1 = translate_team_it(str((comps[0].get("team") or {}).get("displayName") or ""), is_cricket=True)
                 t2 = translate_team_it(str((comps[1].get("team") or {}).get("displayName") or ""), is_cricket=True)
-                pair = canon_pair(t1, t2)
+                pair = canon_pair(t1, t2, "Cricket")
                 d_rome = dt_c.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                 venue = str((c0.get("venue") or {}).get("fullName") or "").strip()
                 slots.append(
@@ -559,7 +560,7 @@ async def fetch_espn_all(
                         competition=lg_name,
                         date_local=d_rome,
                         source="espn_cricket",
-                        venues={norm_team(t1), norm_team(t2), lg_name.lower()},
+                        venues={norm_team(t1, "Cricket"), norm_team(t2, "Cricket"), lg_name.lower()},
                         session_tag=extract_session_tag(str(ev.get("name") or "")),
                         start_utc=dt_c,
                         title=f"{t1} - {t2}",
@@ -602,6 +603,7 @@ async def fetch_espn_all(
         kind="fixture",
         raw_items=raw_ok,
         latency_ms=int((time.monotonic() - t0) * 1000),
+        error=errs[0] if raw_ok == 0 and errs else "",
     )
     return list(uniq.values()), slots, rep
 
@@ -609,7 +611,6 @@ async def fetch_espn_all(
 async def fetch_nhl_official(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
-    """L'endpoint NHL restituisce già 7 giorni (gameWeek): 1 sola chiamata copre tutta la finestra!"""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
@@ -618,11 +619,8 @@ async def fetch_nhl_official(
     data = await client.get_json(url, timeout=8.0)
     err = "" if isinstance(data, dict) else client.last_errors.get(url, "")
 
-    covered_dates: set[str] = set()
     if isinstance(data, dict):
         for week_blk in data.get("gameWeek") or []:
-            if week_blk.get("date"):
-                covered_dates.add(str(week_blk["date"]))
             for g in week_blk.get("games") or []:
                 dt_g = _parse_iso_utc(str(g.get("startTimeUTC") or ""))
                 if not dt_g or not _in_buffer(cfg, dt_g):
@@ -633,7 +631,10 @@ async def fetch_nhl_official(
                 a_name = f"{(at.get('placeName') or {}).get('default', '')} {(at.get('commonName') or {}).get('default', '')}".strip()
                 h_short = str((ht.get("commonName") or {}).get("default") or "").strip()
                 a_short = str((at.get("commonName") or {}).get("default") or "").strip()
-                keys = _ordered_unique_pairs([canon_pair(h_name, a_name), canon_pair(h_short, a_short)])
+                keys = _ordered_unique_pairs([
+                    canon_pair(h_name, a_name, "Hockey su ghiaccio"),
+                    canon_pair(h_short, a_short, "Hockey su ghiaccio"),
+                ])
                 if not keys:
                     continue
                 d_rome = dt_g.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -667,7 +668,6 @@ async def fetch_mlb_official(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
     t0 = time.monotonic()
-    # MLB è completamente ferma a dicembre e gennaio (evita un falso warn)
     if cfg.now_local.month in (12, 1):
         return [], SourceReport(key="mlb_statsapi", kind="fixture", raw_items=0, latency_ms=0)
     s_d = (cfg.window_start_local - timedelta(days=1)).strftime("%Y-%m-%d")
@@ -683,7 +683,7 @@ async def fetch_mlb_official(
                 teams = g.get("teams") or {}
                 h = str(((teams.get("home") or {}).get("team") or {}).get("name") or "").strip()
                 a = str(((teams.get("away") or {}).get("team") or {}).get("name") or "").strip()
-                pair = canon_pair(h, a)
+                pair = canon_pair(h, a, "Baseball")
                 if dt_g and _in_buffer(cfg, dt_g) and pair:
                     d_rome = dt_g.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                     venue = str((g.get("venue") or {}).get("name") or "")
@@ -714,9 +714,15 @@ async def fetch_euroleague_api(
     errs: list[str] = []
     for code, comp_lbl in (("E", "Eurolega"), ("U", "Eurocup")):
         url = f"https://api-live.euroleague.net/v2/competitions/{code}/seasons/{code}{seas_yr}/games?limit=500"
-        data = await client.get_json(url, timeout=12.0)
-        if data is None and url in client.last_errors:
-            errs.append(f"{code}:{client.last_errors[url]}")
+        raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
+        if not raw_b:
+            if url in client.last_errors:
+                errs.append(f"{code}:{client.last_errors[url]}")
+            continue
+        try:
+            data = json.loads(raw_b.decode("utf-8", errors="replace"))
+        except Exception:
+            errs.append(f"{code}:JSONDecodeError")
             continue
         games = data.get("data", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
         for g in games:
@@ -730,7 +736,10 @@ async def fetch_euroleague_api(
             h_raw = str(((g.get("local") or {}).get("club") or {}).get("name") or "").strip()
             a_raw = str(((g.get("road") or {}).get("club") or {}).get("name") or "").strip()
             h_it, a_it = translate_team_it(h_raw), translate_team_it(a_raw)
-            keys = _ordered_unique_pairs([canon_pair(h_it, a_it), canon_pair(h_raw, a_raw)])
+            keys = _ordered_unique_pairs([
+                canon_pair(h_it, a_it, "Basket"),
+                canon_pair(h_raw, a_raw, "Basket"),
+            ])
             if dt_g and _in_buffer(cfg, dt_g) and keys:
                 d_rome = dt_g.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                 venue = str((g.get("arena") or {}).get("name") or "").strip()
@@ -763,7 +772,12 @@ async def fetch_fotmob_fixtures(
     async def _one_day(day_dt: datetime) -> list[Fixture]:
         local: list[Fixture] = []
         url = f"https://www.fotmob.com/api/data/matches?date={day_dt.strftime('%Y%m%d')}&timezone=UTC"
-        data = await client.get_json(url, timeout=12.0, impersonate=True)
+        data = await client.get_json(
+            url,
+            timeout=12.0,
+            headers={"Referer": "https://www.fotmob.com/", "Origin": "https://www.fotmob.com"},
+            impersonate=True,
+        )
         if not isinstance(data, dict):
             if url in client.last_errors:
                 errs.append(client.last_errors[url])
@@ -782,7 +796,7 @@ async def fetch_fotmob_fixtures(
                 dt_m = _parse_iso_utc(str(((mt.get("status") or {}).get("utcTime")) or ""))
                 h = translate_team_it(str(((mt.get("home") or {}).get("name")) or ""))
                 a = translate_team_it(str(((mt.get("away") or {}).get("name")) or ""))
-                pair = canon_pair(h, a)
+                pair = canon_pair(h, a, "Calcio")
                 if dt_m and _in_buffer(cfg, dt_m) and pair:
                     d_rome = dt_m.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                     note = _RIVALRY_TRIVIA.get(pair, "")
@@ -816,6 +830,8 @@ async def fetch_jolpica_f1(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
     t0 = time.monotonic()
+    if cfg.now_local.month in (12, 1):
+        return [], SourceReport(key="jolpica_f1", kind="fixture", raw_items=0, latency_ms=0)
     slots: list[CalendarSlot] = []
     yr = cfg.now_local.year
     url = f"https://api.jolpi.ca/ergast/f1/{yr}.json"
