@@ -1,4 +1,4 @@
-# tests/test_no_replays.p
+# tests/test_no_replays.py
 from __future__ import annotations
 
 import re
