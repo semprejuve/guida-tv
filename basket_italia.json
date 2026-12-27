@@ -1,22 +1,42 @@
 {
-<<<<<<< Updated upstream
-  "aggiornato": "27/12/2026 13:50",
-=======
-  "aggiornato": "27/12/2026 13:56",
->>>>>>> Stashed changes
+  "aggiornato": "27/12/2026 14:45",
   "totale": 35,
   "notizie": [
     {
-      "titolo": "APU Udine-Napoli Basketball | La diretta testuale",
-      "riassunto": "Palla a due alle ore 12 per APU Old Wild West Udine-Napoli Basketball. Si gioca al PalaCarnera Credifriuli, arbitrano Denny Borgioni, Giacomo Dori e Gian Lorenzo Miniati. Diretta streaming su LBATV. Udine vuole dare continuità al successo sulla BC Roma per alimentare le proprie ambizioni in chiave Final Eight, mentre Napoli, già...",
+      "titolo": "La Nutribullet Treviso è ufficialmente tra le partecipanti alle Final Eight di Coppa Italia 2027",
+      "riassunto": "La Nutribullet Treviso Basket è ufficialmente qualificata alla Frecciarossa Final Eight 2027! Per la prima volta nella sua storia, il club biancoazzurro sarà tra le otto protagoniste della manifestazione che assegna la Coppa Italia di Serie A. Un traguardo storico, raggiunto nel corso del miglior girone d’andata di TVB nella massima...",
+      "url": "https://sportando.basketball/la-nutribullet-treviso-e-ufficialmente-tra-le-partecipanti-alle-final-eight-di-coppa-italia-2027/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "14:16",
+      "ts": 1798377411
+    },
+    {
+      "titolo": "Vittoria cruciale BC, sempre più ultima Cantù",
+      "riassunto": "La spuntano i padroni di casa nella partita di mezzogiorno che gli permette di allontanarsi ulteriormente dal terrore della retrocessione, 94-89 il risultato finale con una Cantù in vantaggio per larghi tratti del match, ma un quarto quarto da 25-16 complessivo decreta la sconfitta. Non basta un Udom cinico da 21 punti in 27 minuti e...",
+      "url": "https://sportando.basketball/bc-roma-pallacanestro-cantu-risultato-cronaca-lba-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "14:03",
+      "ts": 1798376580
+    },
+    {
+      "titolo": "Napoli espugna Udine: Jahmi’us Ramsey trascina gli uomini di Repesa",
+      "riassunto": "Il Napoli Basketball chiude il 2026 in campionato con un’importante vittoria sul campo dell’APU Old Wild West Udine, imponendosi per 97-85 al PalaCarnera e conquistando il decimo successo stagionale in Serie A. Dopo un primo tempo di grande equilibrio, chiuso sul 48-48, la squadra di Jasmin Repesa cambia volto nella ripresa,...",
       "url": "https://sportando.basketball/apu-udine-napoli-basketball-lba-26-27/",
       "fonte": "Sportando",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "27/12/2026",
-      "ora_str": "13:55",
-      "ts": 1798376156
+      "ora_str": "13:56",
+      "ts": 1798376216
     },
     {
       "titolo": "Reggiana, a Scafati è già una partita decisiva",
@@ -65,42 +85,6 @@
       "data_str": "27/12/2026",
       "ora_str": "11:24",
       "ts": 1798367061
-    },
-    {
-      "titolo": "BC Roma-Pallacanestro Cantù | 69-73 dopo 30′",
-      "riassunto": "Palla a due alle ore 12 per BC Roma-Acqua S.Bernardo Cantù. Si gioca al Palazzetto dello Sport di Roma, arbitrano Michele Rossi, Gianluca Capotorto e Simone Patti. Diretta streaming su LBATV. Sfida delicatissima in chiave salvezza: la squadra di Alessandro Magro, a quota tre vittorie, viene da due sconfitte consecutive in campionato,...",
-      "url": "https://sportando.basketball/bc-roma-pallacanestro-cantu-risultato-cronaca-lba-26-27/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "11:07",
-      "ts": 1798366040
-    },
-    {
-      "titolo": "Il filo tra Cantù e la famiglia Mannion: Pace sugli spalti per Nico",
-      "riassunto": "La sfida tra Bc Roma e Cantù porta con sé un legame speciale con il passato. Sugli spalti del PalaTiziano, scrive La Provincia, ci sarà infatti Pace Mannion, padre di Nico, oggi uno dei principali riferimenti della formazione capitolina. Un’occasione per seguire da vicino il figlio, ma anche per riabbracciare la delegazione canturina:...",
-      "url": "https://sportando.basketball/il-filo-tra-cantu-e-la-famiglia-mannion-pace-sugli-spalti-per-nico/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "11:06",
-      "ts": 1798365989
-    },
-    {
-      "titolo": "Il Resto de Carlino: “Virtus, quanti rischi contro Tortona”",
-      "riassunto": "L’ottava vittoria consecutiva conferma il momento positivo della Virtus Bologna, ma il successo contro Tortona lascia anche qualche spunto di riflessione. Nel suo articolo sul Resto del Carlino, Alessandro Gallo invita a guardare oltre il risultato, sottolineando le difficoltà incontrate dai bianconeri in una partita che, dopo aver...",
-      "url": "https://sportando.basketball/il-resto-de-carlino-virtus-quanti-rischi-contro-tortona/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "10:51",
-      "ts": 1798365082
     },
     {
       "titolo": "Highlights Nutribullet Treviso Basket vs Tezenis Verona 12° Giornata",
@@ -425,6 +409,18 @@
       "data_str": "24/12/2026",
       "ora_str": "00:05",
       "ts": 1798067113
+    },
+    {
+      "titolo": "Eurolega: l'Armani Olimpia Milano vince 103-94 contro Paris Basketball e conquista l'ottava vittoria consecutiva nella competizione",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LNjVhaWpDc1dHUC1Mdk1na0dHUXpaREhOY3FRdGRZeFZ5N2FaZ0ZXV2JnNG1aNzhIM3RySG5RdHpOMnFFUDFKdnI1dXBPeHlMTWZOMy10Nm9GSFJyVDZPVW1kc0ZweVRVX0tz?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "23:30",
+      "ts": 1798065000
     }
   ]
 }
