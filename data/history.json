@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27T20:42:17.714399Z",
+  "updated_at_utc": "2026-12-27T20:46:38.248512Z",
   "retention_days": 30,
-  "count": 192,
+  "count": 194,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -288,6 +288,10 @@
       "start_utc": "2026-12-27T17:30:00Z"
     },
     {
+      "sig": "football americano|nflredzone|",
+      "start_utc": "2026-12-27T17:30:00Z"
+    },
+    {
       "sig": "rugby|bathrugby-leicestertigers|",
       "start_utc": "2026-12-27T17:30:00Z"
     },
@@ -389,6 +393,10 @@
     },
     {
       "sig": "rugby|rugbytop14toulousetoulon|",
+      "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
+      "sig": "rugby|rugby|",
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {

@@ -1,47 +1,7 @@
 {
-  "generated_at_utc": "2026-12-27T20:42:17.714399Z",
+  "generated_at_utc": "2026-12-27T20:46:38.248512Z",
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-28",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Marítimo - Braga",
-      "channel": "Sport TV 2",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "19:45",
-      "sport": "Calcio",
-      "title": "Gil Vicente - Arouca",
-      "channel": "Sport TV 3",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "Porto - Nacional",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:45",
-      "sport": "Calcio",
-      "title": "Casa Pia AC - Famalicão",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
     {
       "date": "2026-12-29",
       "time": "20:30",
@@ -50,17 +10,8 @@
       "channel": "Nova Sports News",
       "country": "Grecia",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "V Sport Premium",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "epg_conflict",
+      "detail": "Calcio: Calcio: Chal - Lids"
     },
     {
       "date": "2026-12-28",
@@ -70,7 +21,8 @@
       "channel": "TV4 Sportkanalen",
       "country": "Svezia",
       "source": "fotmob_tv",
-      "reason": "epg_conflict"
+      "reason": "epg_conflict",
+      "detail": "Hockey su ghiaccio: Ishockey: SHL"
     },
     {
       "date": "2026-12-28",
@@ -631,6 +583,36 @@
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Live & Upcoming NFL",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:01",
+      "sport": "Football Americano",
+      "title": "New England Patriots @ New York Jets",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-29",
@@ -5997,6 +5979,26 @@
       "time": "07:18",
       "sport": "Motorsport",
       "title": "IMOLA - CI Sport Prototipi - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:04",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:26",
+      "sport": "Motorsport",
+      "title": "IMOLA - CI Sport Prototipi - G2",
       "channel": "ACI Sport TV",
       "country": "Italia",
       "source": "epg:Italia",

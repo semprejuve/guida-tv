@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T20:42:17.714399Z",
+  "generated_at_utc": "2026-12-27T20:46:38.248512Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 167,
+  "count": 164,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -681,11 +681,23 @@
       "home": "Modena",
       "away": "Palermo",
       "venue": "Alberto Braglia",
-      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -728,7 +740,7 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:bilbao-tenerife",
+      "id": "basket:2026-12-27:surnebilbaobasket-tenerife",
       "start_utc": "2026-12-27T12:00:00Z",
       "end_utc_est": "2026-12-27T14:05:00Z",
       "date_rome": "2026-12-27",
@@ -1033,11 +1045,23 @@
       "home": "Arezzo",
       "away": "Vicenza",
       "venue": "Stadio Città di Arezzo",
-      "note": "Classifica: Arezzo 14ª (23 pt, -14) vs Vicenza 20ª (13 pt, -16) • Impianto: Stadio Città di Arezzo • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Arezzo 14ª (23 pt, -14) vs Vicenza 20ª (13 pt, -16) • Impianto: Stadio Città di Arezzo • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1056,11 +1080,23 @@
       "home": "Catanzaro",
       "away": "Empoli",
       "venue": "Stadio Nicola Ceravolo",
-      "note": "Classifica: Catanzaro 15ª (21 pt, -6) vs Empoli 19ª (15 pt, -14) • Impianto: Stadio Nicola Ceravolo (Catanzaro) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Catanzaro 15ª (21 pt, -6) vs Empoli 19ª (15 pt, -14) • Impianto: Stadio Nicola Ceravolo (Catanzaro) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1156,11 +1192,23 @@
       "home": "Cremonese",
       "away": "Ascoli",
       "venue": "Stadio Giovanni Zini",
-      "note": "Classifica: Cremonese 12ª (23 pt, +1) vs Ascoli 6ª (28 pt, +6) • Impianto: Stadio Giovanni Zini (Cremona) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Cremonese 12ª (23 pt, +1) vs Ascoli 6ª (28 pt, +6) • Impianto: Stadio Giovanni Zini (Cremona) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1179,11 +1227,23 @@
       "home": "Mantova",
       "away": "Padova",
       "venue": "Stadio Danilo Martelli",
-      "note": "Classifica: Mantova 3ª (36 pt, +11) vs Padova 16ª (20 pt, -7) • Impianto: Stadio Danilo Martelli (Mantova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Mantova 3ª (36 pt, +11) vs Padova 16ª (20 pt, -7) • Impianto: Stadio Danilo Martelli (Mantova) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1202,11 +1262,23 @@
       "home": "Sudtirol",
       "away": "Carrarese",
       "venue": "Stadio Druso",
-      "note": "Classifica: Sudtirol 7ª (28 pt, -2) vs Carrarese 5ª (30 pt, +6) • Scontro diretto • Impianto: Stadio Druso (Bolzano) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Sudtirol 7ª (28 pt, -2) vs Carrarese 5ª (30 pt, +6) • Scontro diretto • Impianto: Stadio Druso (Bolzano) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1225,11 +1297,23 @@
       "home": "Virtus Entella",
       "away": "Benevento",
       "venue": "Comunale Aldo Gastaldi",
-      "note": "Classifica: Virtus Entella 18ª (17 pt, -12) vs Benevento 8ª (26 pt, +7) • Impianto: Comunale Aldo Gastaldi (Chiavari) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Virtus Entella 18ª (17 pt, -12) vs Benevento 8ª (26 pt, +7) • Impianto: Comunale Aldo Gastaldi (Chiavari) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1362,35 +1446,6 @@
     },
     {
       "id": "basket:2026-12-27:olimpiamilano-roma",
-      "start_utc": "2026-12-27T14:50:00Z",
-      "end_utc_est": "2026-12-27T16:55:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "15:50",
-      "sport": "Basket",
-      "competition": "Serie A SisalClub",
-      "title": "Olimpia Milano - Maxima Roma",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_basket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_sky_sport_uno",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:milano-roma",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T17:05:00Z",
       "date_rome": "2026-12-27",
@@ -1415,6 +1470,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1426,7 +1487,7 @@
       "time_rome": "16:00",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Rugby Club Vannes v La Rochelle French Top 14 15:00 French Top 14",
+      "title": "Club Vannes - La Rochelle",
       "home": "",
       "away": "",
       "venue": "",
@@ -1643,11 +1704,23 @@
       "home": "Cesena",
       "away": "Pisa",
       "venue": "Stadio Dino Manuzzi",
-      "note": "Classifica: Cesena 10ª (25 pt, +0) vs Pisa 11ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Cesena 10ª (25 pt, +0) vs Pisa 11ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1783,7 +1856,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+      "note": "ANB Arena, Riad.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1958,20 +2031,26 @@
       ]
     },
     {
-      "id": "football_americano:2026-12-27:special_live_nfl_redzone",
+      "id": "football_americano:2026-12-27:special_nfl_redzone",
       "start_utc": "2026-12-27T17:30:00Z",
       "end_utc_est": "2026-12-27T20:50:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "18:30",
       "sport": "Football Americano",
-      "competition": "Football Americano",
-      "title": "Live NFL RedZone",
+      "competition": "NFL • RedZone",
+      "title": "NFL RedZone",
       "home": "",
       "away": "",
       "venue": "",
       "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
       "validation": "quorum_live",
       "broadcasts": [
+        {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
@@ -1980,29 +2059,6 @@
         },
         {
           "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2026-12-27:special_live_nfl_redzone_cov",
-      "start_utc": "2026-12-27T17:30:00Z",
-      "end_utc_est": "2026-12-27T20:50:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "18:30",
-      "sport": "Football Americano",
-      "competition": "Football Americano",
-      "title": "Live NFL Redzone: Coverage of the NFL Network show that switches between today's games",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -2052,29 +2108,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2026-12-27:special_ameri_ki_calcio_nfl_",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc_est": "2026-12-27T21:20:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "19:00",
-      "sport": "Football Americano",
-      "competition": "Football Americano",
-      "title": "Američki Calcio – Nfl Redzone",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2275,12 +2308,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "brasile_ge_tv_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "danimarca_tv_2_sport_dk",
           "tier": "pay",
           "pre_game_min": 5,
@@ -2429,11 +2456,23 @@
       "home": "Sampdoria",
       "away": "Hellas Verona",
       "venue": "Stadio Luigi Ferraris",
-      "note": "Classifica: Sampdoria 13ª (23 pt, -8) vs Hellas Verona 9ª (25 pt, +4) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "note": "Classifica: Sampdoria 13ª (23 pt, -8) vs Hellas Verona 9ª (25 pt, +4) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.",
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_onefootball_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -2589,6 +2628,12 @@
         },
         {
           "channel_id": "spagna_dazn_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "svezia_v_sport_premium",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2843,7 +2888,7 @@
       "time_rome": "21:05",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Rugby · TOP 14 Toulouse – Toulon",
+      "title": "Rugby •",
       "home": "",
       "away": "",
       "venue": "",
@@ -2866,7 +2911,7 @@
       "time_rome": "21:05",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Toulouse v Toulon French Top 14 20:05 French Top 14",
+      "title": "Toulouse - Toulon",
       "home": "",
       "away": "",
       "venue": "",
@@ -3803,7 +3848,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+      "note": "ANB Arena, Riad.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4008,8 +4053,8 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 11,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "svezia_tv4_fotboll",
@@ -4060,8 +4105,8 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 12,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -4337,8 +4382,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 13,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -5310,8 +5355,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 12,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
