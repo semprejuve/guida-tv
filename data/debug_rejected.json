@@ -4,6 +4,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -19,6 +20,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:21:56.419407Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:41:37.210480Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -266,7 +270,7 @@
       "date": "2026-12-27",
       "time": "06:00",
       "sport": "Tennis",
-      "title": "Tennis - Six Queens Slam: finale - Aryna Sabalenka-Mirra Andreeva – SuperTennis HD",
+      "title": "Tennis, Six Queens Slam: finale, Aryna Sabalenka-Mirra Andreeva",
       "channel": "SuperTennis",
       "country": "Italia",
       "source": "oasport_rss",
@@ -274,195 +278,66 @@
     },
     {
       "date": "2026-12-27",
-      "time": "09:00",
-      "sport": "Biathlon & Fondo",
-      "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, prova di salto. Diretta streaming",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:00",
-      "sport": "Biathlon & Fondo",
-      "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, prova di salto. Diretta streaming",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "Sci Alpino",
-      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
+      "time": "15:00",
       "sport": "Calcio",
-      "title": "Calcio – 2. Bundesliga: St. Pauli-Hertha Berlino",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Calcio – Premier League: Brentford-Newcastle",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "13:30",
+      "time": "15:00",
       "sport": "Calcio",
-      "title": "Calcio – Championship: Birmingham-West Ham. Diretta streaming",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "Calcio – Serie C: Sorrento-Potenza",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:45",
-      "sport": "Biathlon & Fondo",
-      "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, 10 km. Diretta streaming",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:30",
-      "sport": "Biathlon & Fondo",
-      "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, 5 km. Diretta streaming",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:30",
-      "sport": "Calcio",
-      "title": "Calcio – Bundesliga: Bayer Leverkusen-Eintracht Francoforte",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli sci – Coppa del Mondo: HS140 maschile a Engelberg. Diretta streaming",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Calcio – Premier League: Bournemouth-Coventry",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Calcio – Premier League: Manchester City-Hull City",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Calcio – Campionato inglese: Southampton-Blackburn. Diretta streaming",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Calcio – Supercoppa araba: Al Qadsiah-Al Ahli. Diretta streaming",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
-      "title": "Calcio – Serie C: Audace Cerignola-Bari",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "18:30",
+      "time": "17:30",
       "sport": "Calcio",
-      "title": "Calcio – Premier League: Liverpool-Tottenham",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "18:30",
+      "time": "20:00",
       "sport": "Calcio",
-      "title": "Calcio – Bundesliga: Lipsia-Borussia Dortmund",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
-      "time": "20:45",
+      "time": "20:00",
       "sport": "Calcio",
-      "title": "Calcio – Serie A: Roma-Juventus",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "it_extra_guides",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
+<<<<<<< Updated upstream
       "date": "2026-12-27",
       "time": "15:00",
 <<<<<<< Updated upstream
@@ -569,10 +444,17 @@
 =======
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
 >>>>>>> Stashed changes
+=======
+      "date": "2026-12-28",
+      "time": "00:30",
+      "sport": "Cricket",
+      "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
+>>>>>>> Stashed changes
       "channel": "TNT Sports 1",
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
     },
     {
       "date": "2026-12-27",
@@ -596,6 +478,8 @@
       "country": "Francia",
       "source": "tvsports_fr",
       "reason": "strict_no_fixture"
+=======
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-12-27",
@@ -5889,7 +5773,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -6096,8 +5983,11 @@
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-12-27",
@@ -6118,8 +6008,181 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+    },
+    {
+      "date": "2026-12-28",
+      "time": "02:10",
+      "sport": "Motorsport",
+      "title": "CIVCA - Vallelunga",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:39",
+      "sport": "Motorsport",
+      "title": "SPECIALE Rally - MIstero Set Up",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:31",
+      "sport": "Motorsport",
+      "title": "MONZA - GT Cup - Gara 1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:50",
+      "sport": "Motorsport",
+      "title": "ALMS Cup - Le Castellet - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:43",
+      "sport": "Motorsport",
+      "title": "MONZA - GT Cup - Gara 2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:32",
+      "sport": "Motorsport",
+      "title": "ALMS Series - 4 h of Le Castellet - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:31",
+      "sport": "Motorsport",
+      "title": "Super Salita - Vallecamonica G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:52",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:17",
+      "sport": "Motorsport",
+      "title": "Super Salita - Vallecamonica G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:39",
+      "sport": "Motorsport",
+      "title": "GT Cup - Barcellona - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:57",
+      "sport": "Motorsport",
+      "title": "Speciale Stage Karting 2026",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:07",
+      "sport": "Motorsport",
+      "title": "GT Cup - Barcellona - G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:31",
+      "sport": "Motorsport",
+      "title": "Speciale FIA Girls On Track",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:40",
+      "sport": "Motorsport",
+      "title": "MISANO - GT ENDURANCE - Gara",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:44",
+      "sport": "Motorsport",
+      "title": "Karting in Piazza - Pescara",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:02",
+      "sport": "Motorsport",
+      "title": "SPECIALE Rally - Dietro le quinte",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:18",
+      "sport": "Motorsport",
+      "title": "IMOLA - CI Sport Prototipi - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
 >>>>>>> Stashed changes
     }
   ]

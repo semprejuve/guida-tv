@@ -4,6 +4,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
 =======
   "aggiornato": "27/12/2026 18:49",
@@ -23,6 +24,25 @@
   "totale": 45,
   "notizie": [
     {
+=======
+  "aggiornato": "27/12/2026 19:45",
+  "totale": 45,
+  "notizie": [
+    {
+      "titolo": "Tutto confermato: domani la firma di Cassa con il Mantova",
+      "titolo_orig": "",
+      "riassunto": "Gianluca Di Marzio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHTVZNaWFTaEtFcnRhdnE5aFFNYlotU1FfQVRnNGJzejFWVTRrNTlTMEl5RFh4NENsRnlRbWlVck9XWks4Q0JEbnNfekgxZnRGSEwydjJCMDJkNEZSRlg0VnJJbmhlZS1vNTQ5MWM0Z1k4TV84bHBSWnFHUmQ2Zw?oc=5",
+      "fonte": "Gianluca Di Marzio",
+      "insider": "Gianluca Di Marzio",
+      "categoria": "🌍 Estero & Altri",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "19:02",
+      "ts": 1798394579
+    },
+    {
+>>>>>>> Stashed changes
       "titolo": "Il punto sul mercato di Fabrizio Romano. Biondini nel mirino del Toro",
       "titolo_orig": "",
       "riassunto": "Torino Granata",
@@ -188,8 +208,8 @@
       "categoria": "🌍 Estero & Altri",
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "14:16",
-      "ts": 1798377396
+      "ora_str": "14:25",
+      "ts": 1798377936
     },
     {
       "titolo": "Modena-Palermo, Montevago trova la rete dell'1-1",
@@ -556,19 +576,6 @@
       "ts": 1798303414
     },
     {
-      "titolo": "Calciomercato Napoli, il Besiktas fa sul serio 🇹🇷 Il futuro di Matteo Politano potrebbe essere lontano da Napoli. Secondo quanto riferito da Nicolò Schira sul proprio account X, l'esterno avrebbe dato la propria disponibilità al Besiktas per un contratto fino al 2029 da 4 milioni di euro a stagione. Anche il Napoli sarebbe pronto a trattare e avrebbe fissato a 5 milioni di euro la richiesta per lasciar partire il giocatore, finito nel mirino del club turco su richiesta dell'allenatore Vincenzo Italiano. Schira precisa inoltre che non ci sarebbero stati contatti con il Borussia Mönchengladbach, nonostante le ultime indiscrezioni. Cosa fareste? 👇 #Napoli #Napolita #Politano #Besiktas #Calciomercato",
-      "titolo_orig": "",
-      "riassunto": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT1BzOVcxSFZ3RFN4ajFMeXFpU2JMVHoyYXZYaHEzeGxpRW94bVRzY2xpa3BzbjVRUURrdGVqRWVIelcwVnN0OVAtWTFPenBPWGtkUV9SaVF6TllDX0pOcnBpRlNOSEotM3FPOTF5OUVLck1CZ0ZKN1FQOG4xSEtZaHpqSEFSajdsYUxFWV9HVks0QXFfanJPd0hiNUFsV0h4YlhIWktYZ0RVRlU2SjBENnJqUmpPTFJtYWpHaUl5VTQ1N21SU1hUNW5PdVpNUFBIRThZbFR2OUZjOGtvV1I4?oc=5",
-      "fonte": "Nicolò Schira",
-      "insider": "Nicolò Schira",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "26/12/2026",
-      "ora_str": "17:33",
-      "ts": 1798302834
-    },
-    {
       "titolo": "Emery sul futuro di Garnacho: \"È chiaro, vuole andare via\"",
       "titolo_orig": "",
       "riassunto": "Gianluca Di Marzio",
@@ -606,6 +613,7 @@
       "data_str": "26/12/2026",
       "ora_str": "17:00",
       "ts": 1798300839
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     },
     {
@@ -646,6 +654,8 @@
       "data_str": "26/12/2026",
       "ora_str": "15:25",
       "ts": 1798295150
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     }

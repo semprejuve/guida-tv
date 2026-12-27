@@ -4,6 +4,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "updated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "updated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -30,6 +31,11 @@
   "retention_days": 30,
   "count": 190,
 >>>>>>> Stashed changes
+=======
+  "updated_at_utc": "2026-12-27T18:41:37.210480Z",
+  "retention_days": 30,
+  "count": 182,
+>>>>>>> Stashed changes
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -42,10 +48,6 @@
     {
       "sig": "nba|brooklynnets-neworleanspelicans|",
       "start_utc": "2026-12-26T23:00:00Z"
-    },
-    {
-      "sig": "tennis|sixkingsslam|",
-      "start_utc": "2026-12-26T23:10:00Z"
     },
     {
       "sig": "hockey su ghiaccio|bostonbruins-newyorkislanders|",
@@ -116,6 +118,7 @@
       "start_utc": "2026-12-27T03:30:00Z"
     },
     {
+<<<<<<< Updated upstream
       "sig": "bob & skeleton|slittinocoppadelmondodoppiofemminileayanqi|w",
       "start_utc": "2026-12-27T05:01:00Z"
     },
@@ -124,10 +127,13 @@
       "start_utc": "2026-12-27T06:44:00Z"
     },
     {
+=======
+>>>>>>> Stashed changes
       "sig": "cricket|melbournerenegades-sydneythunder|",
       "start_utc": "2026-12-27T08:15:00Z"
     },
     {
+<<<<<<< Updated upstream
       "sig": "bob & skeleton|slittinocoppadelmondosingolofemminileayanq|w",
       "start_utc": "2026-12-27T08:32:00Z"
     },
@@ -145,14 +151,21 @@
     },
     {
       "sig": "basket|ligaendesaligaregularjoventutbadalonakidsu|",
+=======
+      "sig": "basket|bcroma-cantu|",
       "start_utc": "2026-12-27T11:00:00Z"
     },
     {
-      "sig": "basket||",
+      "sig": "basket|ligaendesaligaregularbaskoniarobreogn|",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T11:00:00Z"
     },
     {
-      "sig": "sci alpino|coppadelmondo-scialpino|m",
+      "sig": "basket|ligaendesaligaregularjoventutbadalonakidsu|",
+      "start_utc": "2026-12-27T11:00:00Z"
+    },
+    {
+      "sig": "basket|napoli-udine|",
       "start_utc": "2026-12-27T11:00:00Z"
     },
     {
@@ -172,6 +185,7 @@
       "start_utc": "2026-12-27T12:00:00Z"
     },
     {
+<<<<<<< Updated upstream
       "sig": "salto con gli sci|saltocongliscicoppadelmondohs140femminilea|w",
       "start_utc": "2026-12-27T12:15:00Z"
     },
@@ -180,6 +194,8 @@
       "start_utc": "2026-12-27T12:30:00Z"
     },
     {
+=======
+>>>>>>> Stashed changes
       "sig": "ciclismo|ciclocrossdonnelitenamur|w",
       "start_utc": "2026-12-27T12:30:00Z"
     },
@@ -236,12 +252,23 @@
       "start_utc": "2026-12-27T14:00:00Z"
     },
     {
+      "sig": "pallavolo|firenze-scandicci|w",
+      "start_utc": "2026-12-27T14:30:00Z"
+    },
+    {
       "sig": "basket|olimpiamilano-roma|",
       "start_utc": "2026-12-27T14:50:00Z"
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+      "sig": "basket|milano-roma|",
+      "start_utc": "2026-12-27T15:00:00Z"
+    },
+    {
+>>>>>>> Stashed changes
       "sig": "rugby|clubvannes-larochellefrenchtop1415|",
       "start_utc": "2026-12-27T15:00:00Z"
     },
@@ -272,6 +299,7 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "sig": "basket|ligaendesaligaregularmorabancandorramoraba|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
@@ -294,6 +322,13 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "sig": "calcio|alnassr-alwasl|",
+=======
+      "sig": "basket|ligaendesaligaregularmorabancandorrailerna|",
+      "start_utc": "2026-12-27T16:00:00Z"
+    },
+    {
+      "sig": "basket|trento-trieste|",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
@@ -303,6 +338,7 @@
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "sig": "pallavolo|dazn-vallefogliabrescia|w",
 =======
@@ -313,8 +349,14 @@
     {
 =======
 >>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
       "sig": "calcio|cesena-pisa|",
       "start_utc": "2026-12-27T16:15:00Z"
+    },
+    {
+      "sig": "basket|treviso-varese|",
+      "start_utc": "2026-12-27T16:30:00Z"
     },
     {
       "sig": "calcio|manutd-nottinghamforest|",
@@ -325,8 +367,8 @@
       "start_utc": "2026-12-27T16:30:00Z"
     },
     {
-      "sig": "nuoto|islallstarmatchalondra-nuoto|",
-      "start_utc": "2026-12-27T17:00:00Z"
+      "sig": "tennis|sixkingsslam|",
+      "start_utc": "2026-12-27T16:30:00Z"
     },
     {
       "sig": "pallavolo|chieri-cuneo|w",
@@ -335,12 +377,15 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "sig": "pallavolo|chiericuneo-dazn|w",
 =======
 >>>>>>> Stashed changes
       "start_utc": "2026-12-27T17:00:00Z"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "sig": "pallavolo|milano-monza|",
@@ -352,11 +397,23 @@
     },
     {
       "sig": "rugby|racing92-stadefrancaisfrenchtop1417|",
+<<<<<<< Updated upstream
       "start_utc": "2026-12-27T17:05:00Z"
     },
     {
       "sig": "rugby|racing92-stadefrancais|",
       "start_utc": "2026-12-27T17:05:00Z"
+=======
+      "start_utc": "2026-12-27T17:05:00Z"
+    },
+    {
+      "sig": "rugby|racing92-stadefrancais|",
+      "start_utc": "2026-12-27T17:05:00Z"
+    },
+    {
+      "sig": "basket|reggioemilia-scafati|",
+      "start_utc": "2026-12-27T17:30:00Z"
+>>>>>>> Stashed changes
     },
     {
       "sig": "calcio|antwerp-kaagent|",
@@ -439,6 +496,7 @@
       "start_utc": "2026-12-27T18:30:00Z"
     },
     {
+<<<<<<< Updated upstream
       "sig": "basket|bcroma-udine|",
 <<<<<<< Updated upstream
       "start_utc": "2026-12-27T19:00:00Z"
@@ -461,6 +519,8 @@
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
+=======
+>>>>>>> Stashed changes
       "sig": "calcio|arsenal-crystalpalace|",
       "start_utc": "2026-12-27T19:00:00Z"
     },
@@ -469,6 +529,7 @@
       "start_utc": "2026-12-27T19:00:00Z"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "sig": "basket|cantu-trento|",
       "start_utc": "2026-12-27T19:30:00Z"
@@ -484,6 +545,8 @@
       "start_utc": "2026-12-27T19:30:00Z"
     },
     {
+=======
+>>>>>>> Stashed changes
       "sig": "rugby|leinster-munster|",
       "start_utc": "2026-12-27T19:45:00Z"
     },
@@ -504,6 +567,13 @@
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {
+<<<<<<< Updated upstream
+=======
+      "sig": "rugby|top14toulouse-toulon|",
+      "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
+>>>>>>> Stashed changes
       "sig": "rugby|toulonfrenchtop1420-toulouse|",
       "start_utc": "2026-12-27T20:05:00Z"
     },

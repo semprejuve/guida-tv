@@ -4,6 +4,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:50:44.604455Z",
@@ -34,6 +35,12 @@
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 190,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:41:37.210480Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 182,
 >>>>>>> Stashed changes
   "events": [
     {
@@ -124,6 +131,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
       "id": "tennis:2026-12-27:six_kings_slam",
       "start_utc": "2026-12-26T23:10:00Z",
       "end_utc_est": "2026-12-27T02:10:00Z",
@@ -177,6 +185,8 @@
       ]
     },
     {
+=======
+>>>>>>> Stashed changes
       "id": "hockey_su_ghiaccio:2026-12-27:bostonbruins-newyorkislanders",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc_est": "2026-12-27T02:35:00Z",
@@ -634,52 +644,6 @@
       ]
     },
     {
-      "id": "bob_&_skeleton:2026-12-27:slittinocoppadelmondodoppiofemminileayanqi_w",
-      "start_utc": "2026-12-27T05:01:00Z",
-      "end_utc_est": "2026-12-27T06:31:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "06:01",
-      "sport": "Bob & Skeleton",
-      "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio femminile a Yanqing",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "bob_&_skeleton:2026-12-27:slittinocoppadelmondodoppiomaschileayanqin_m",
-      "start_utc": "2026-12-27T06:44:00Z",
-      "end_utc_est": "2026-12-27T08:14:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "07:44",
-      "sport": "Bob & Skeleton",
-      "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio maschile a Yanqing",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "cricket:2026-12-27:melbournerenegades-sydneythunder",
       "start_utc": "2026-12-27T08:15:00Z",
       "end_utc_est": "2026-12-27T13:15:00Z",
@@ -709,83 +673,14 @@
       ]
     },
     {
-      "id": "bob_&_skeleton:2026-12-27:slittinocoppadelmondosingolofemminileayanq_w",
-      "start_utc": "2026-12-27T08:32:00Z",
-      "end_utc_est": "2026-12-27T10:02:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "09:32",
-      "sport": "Bob & Skeleton",
-      "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Singolo femminile a Yanqing",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "bob_&_skeleton:2026-12-27:skeletoncoppadelmondogaramaschileacortinad_m",
-      "start_utc": "2026-12-27T09:00:00Z",
-      "end_utc_est": "2026-12-27T10:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "10:00",
-      "sport": "Bob & Skeleton",
-      "competition": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara maschile a Cortina d’Ampezzo",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "sci_alpino:2026-12-27:coppadelmondo-scialpino_w",
-      "start_utc": "2026-12-27T09:30:00Z",
-      "end_utc_est": "2026-12-27T11:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "10:30",
-      "sport": "Sci Alpino",
-      "competition": "Sci Alpino",
-      "title": "Sci alpino – Coppa del Mondo: SuperG femminile a St. Moritz",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:basket",
+      "id": "basket:2026-12-27:bcroma-cantu",
       "start_utc": "2026-12-27T11:00:00Z",
       "end_utc_est": "2026-12-27T13:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "",
+      "title": "BC Roma - Cantu",
       "home": "",
       "away": "",
       "venue": "",
@@ -847,14 +742,14 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-27:coppadelmondo-scialpino_m",
+      "id": "basket:2026-12-27:napoli-udine",
       "start_utc": "2026-12-27T11:00:00Z",
-      "end_utc_est": "2026-12-27T12:30:00Z",
+      "end_utc_est": "2026-12-27T13:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
-      "sport": "Sci Alpino",
-      "competition": "Sci Alpino",
-      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Udine - Napoli",
       "home": "",
       "away": "",
       "venue": "",
@@ -862,8 +757,8 @@
       "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -884,7 +779,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena)",
+=======
+      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -979,7 +878,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
+=======
+      "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
+>>>>>>> Stashed changes
 =======
       "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
 >>>>>>> Stashed changes
@@ -1024,6 +927,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
       "id": "salto_con_gli_sci:2026-12-27:saltocongliscicoppadelmondohs140femminilea_w",
       "start_utc": "2026-12-27T12:15:00Z",
       "end_utc_est": "2026-12-27T13:55:00Z",
@@ -1111,6 +1015,8 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
       "id": "ciclismo:2026-12-27:coppa_del_mondo_di_ciclocross_namur_w",
       "start_utc": "2026-12-27T12:30:00Z",
       "end_utc_est": "2026-12-27T15:00:00Z",
@@ -1144,16 +1050,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_eurosport_1_pl",
@@ -1269,12 +1187,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1321,10 +1233,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:pauvclermontauvergnetvchannelsandstarttime_",
+=======
+      "id": "rugby:2026-12-27:clermontauvergnefrenchtop1413-pau_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:clermontauvergnefrenchtop1413-pau_",
 >>>>>>> Stashed changes
@@ -1352,6 +1268,9 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1465,7 +1384,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
+=======
+      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
 >>>>>>> Stashed changes
@@ -1669,12 +1592,27 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+<<<<<<< Updated upstream
+=======
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+>>>>>>> Stashed changes
         },
         {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_eurosport_1_pl",
@@ -1721,6 +1659,35 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-27:firenze-scandicci",
+      "start_utc": "2026-12-27T14:30:00Z",
+      "end_utc_est": "2026-12-27T16:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:30",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Firenze - Scandicci",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-27:olimpiamilano-roma",
       "start_utc": "2026-12-27T14:50:00Z",
       "end_utc_est": "2026-12-27T16:55:00Z",
@@ -1753,11 +1720,44 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:rugbyclubvannesvlarochelletvchannelsandsta_",
 =======
+      "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
+>>>>>>> Stashed changes
+=======
+      "id": "basket:2026-12-27:milano-roma",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T17:05:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Milano - Maxima Roma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
 >>>>>>> Stashed changes
       "start_utc": "2026-12-27T15:00:00Z",
@@ -1799,7 +1799,10 @@
         {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
           "channel_id": "inghilterra_premier_sports_1",
@@ -1809,6 +1812,9 @@
         },
         {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1822,6 +1828,9 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1965,14 +1974,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:napoli-varesedirettastreaming",
+      "id": "basket:2026-12-27:trento-trieste",
       "start_utc": "2026-12-27T16:00:00Z",
       "end_utc_est": "2026-12-27T18:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "17:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Napoli - Varese",
+      "title": "Trieste - Trento",
       "home": "",
       "away": "",
       "venue": "",
@@ -1988,43 +1997,26 @@
       ]
     },
     {
-      "id": "bob_&_skeleton:2026-12-27:skeletoncoppadelmondogaraacoppiemisteacort_",
-      "start_utc": "2026-12-27T16:00:00Z",
-      "end_utc_est": "2026-12-27T17:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "17:00",
-      "sport": "Bob & Skeleton",
-      "competition": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara a coppie miste a Cortina d’Ampezzo",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-27:dazn-vallefogliabrescia",
+      "id": "pallavolo:2026-12-27:brescia-vallefoglia",
       "start_utc": "2026-12-27T16:00:00Z",
       "end_utc_est": "2026-12-27T18:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "17:00",
       "sport": "Pallavolo",
       "competition": "Serie A1 Femminile",
-      "title": "Vallefoglia-Brescia",
+      "title": "Vallefoglia - Brescia",
       "home": "",
       "away": "",
       "venue": "",
       "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
       "validation": "editorial_live",
       "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "italia_lega_volley_femminile_youtube_it",
           "tier": "free",
@@ -2048,7 +2040,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Cesena 14ª (22 pt, -2) vs Pisa 9ª (24 pt, +0) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena)",
+=======
+      "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -2075,6 +2071,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-27:treviso-varese",
+      "start_utc": "2026-12-27T16:30:00Z",
+      "end_utc_est": "2026-12-27T18:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "17:30",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Varese - Treviso",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:manutd-nottinghamforest",
       "start_utc": "2026-12-27T16:30:00Z",
       "end_utc_est": "2026-12-27T18:30:00Z",
@@ -2086,7 +2105,7 @@
       "home": "Manchester Utd",
       "away": "Nottingham Forest",
       "venue": "Old Trafford",
-      "note": "Classifica: Manchester Utd 20ª (11 pt, -14) vs Nottingham Forest 13ª (18 pt, -4) • Impianto: Old Trafford (Manchester)",
+      "note": "Classifica: Manchester Utd 17ª (14 pt, -12) vs Nottingham Forest 13ª (18 pt, -6) • Impianto: Old Trafford (Manchester)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2110,9 +2129,14 @@
         },
         {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
 =======
+>>>>>>> Stashed changes
+=======
+          "channel_id": "danimarca_see_dk",
+          "tier": "pay",
 >>>>>>> Stashed changes
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2186,6 +2210,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2235,36 +2265,61 @@
       ]
     },
     {
-      "id": "nuoto:2026-12-27:islallstarmatchalondra-nuoto_",
-      "start_utc": "2026-12-27T17:00:00Z",
-      "end_utc_est": "2026-12-27T19:00:00Z",
+      "id": "tennis:2026-12-27:six_kings_slam",
+      "start_utc": "2026-12-27T16:30:00Z",
+      "end_utc_est": "2026-12-27T19:30:00Z",
       "date_rome": "2026-12-27",
-      "time_rome": "18:00",
-      "sport": "Nuoto",
-      "competition": "Nuoto",
-      "title": "Nuoto – ISL All Star Match a Londra",
+      "time_rome": "17:30",
+      "sport": "Tennis",
+      "competition": "Six Kings Slam",
+      "title": "Six Kings Slam",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
-      "validation": "editorial_live",
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+      "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_netflix",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_polsat_sport_premium_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "pallavolo:2026-12-27:chiericuneo-dazn",
+      "id": "pallavolo:2026-12-27:chieri-cuneo",
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "18:00",
       "sport": "Pallavolo",
       "competition": "Serie A1 Femminile",
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -2282,12 +2337,21 @@
 =======
 >>>>>>> Stashed changes
       "title": "Chieri-Cuneo",
+=======
+      "title": "Chieri - Cuneo",
+>>>>>>> Stashed changes
       "home": "",
       "away": "",
       "venue": "",
       "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
       "validation": "editorial_live",
       "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "italia_lega_volley_femminile_youtube_it",
           "tier": "free",
@@ -2313,10 +2377,16 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_rai_sport",
           "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_vbtv",
@@ -2327,6 +2397,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "id": "pallavolo:2026-12-27:milano-monza",
       "start_utc": "2026-12-27T17:00:00Z",
@@ -2360,6 +2431,9 @@
     },
     {
       "id": "rugby:2026-12-27:_",
+=======
+      "id": "rugby:2026-12-27:encoursrugbytop14racing92stadefranais_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:encoursrugbytop14racing92stadefranais_",
 >>>>>>> Stashed changes
@@ -2411,10 +2485,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:racing92vstadefrancaistvchannelsandstartti_",
+=======
+      "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
 >>>>>>> Stashed changes
@@ -2442,10 +2520,36 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "id": "basket:2026-12-27:reggioemilia-scafati",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:35:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Basket",
+      "competition": "Serie A Unipol (Basket)",
+      "title": "Scafati - Reggio Emilia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
 >>>>>>> Stashed changes
       "id": "calcio:2026-12-27:gent-royalantwerp",
       "start_utc": "2026-12-27T17:30:00Z",
@@ -2897,10 +3001,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "golf:2026-12-27:sun27thdecember2026tgl2027tgl2027tglbroadc_",
+=======
+      "id": "golf:2026-12-27:tgl2027_",
+>>>>>>> Stashed changes
 =======
       "id": "golf:2026-12-27:tgl2027_",
 >>>>>>> Stashed changes
@@ -2928,6 +3036,9 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -3040,7 +3151,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Sampdoria 10ª (23 pt, -7) vs Hellas Verona 13ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova)",
+=======
+      "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -3073,52 +3188,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:derthona-scafatidirettastreaming",
-      "start_utc": "2026-12-27T19:00:00Z",
-      "end_utc_est": "2026-12-27T21:05:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
-      "title": "Derthona - Scafati",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_lba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:bcromadirettastreaming-udine",
-      "start_utc": "2026-12-27T19:00:00Z",
-      "end_utc_est": "2026-12-27T21:05:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
-      "title": "Udine - BC Roma",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_lba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-27:arsenal-crystalpalace",
       "start_utc": "2026-12-27T19:00:00Z",
       "end_utc_est": "2026-12-27T21:00:00Z",
@@ -3130,7 +3199,7 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "venue": "Selhurst Park",
-      "note": "Classifica: Crystal Palace 19ª (12 pt, -16) vs Arsenal 1ª (37 pt, +14) • Impianto: Selhurst Park (London)",
+      "note": "Classifica: Crystal Palace 20ª (12 pt, -16) vs Arsenal 1ª (37 pt, +14) • Impianto: Selhurst Park (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3153,6 +3222,12 @@
         },
         {
           "channel_id": "croazia_arena_sport_1_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "danimarca_see_dk",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3234,6 +3309,12 @@
           "tier": "pay",
           "pre_game_min": 10,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -3347,52 +3428,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:cantu-trentodirettastreaming",
-      "start_utc": "2026-12-27T19:30:00Z",
-      "end_utc_est": "2026-12-27T21:35:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "20:30",
-      "sport": "Basket",
-      "competition": "Serie A Unipol (Basket)",
-      "title": "Cantu - Trento",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_lba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-27:brescia-chieri",
-      "start_utc": "2026-12-27T19:30:00Z",
-      "end_utc_est": "2026-12-27T21:30:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "Serie A1 Femminile",
-      "title": "Brescia - Chieri",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -3525,6 +3560,29 @@
       ]
     },
     {
+      "id": "rugby:2026-12-27:top14toulouse-toulon_",
+      "start_utc": "2026-12-27T20:05:00Z",
+      "end_utc_est": "2026-12-27T22:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "21:05",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Rugby · TOP 14 Toulouse – Toulon ✨",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "francia_canal_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-27:stadetoulousain-toulon",
       "start_utc": "2026-12-27T20:05:00Z",
       "end_utc_est": "2026-12-27T22:00:00Z",
@@ -3551,10 +3609,14 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:toulousevtoulontvchannelsandstarttimetoulo_",
+=======
+      "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
+>>>>>>> Stashed changes
 =======
       "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
 >>>>>>> Stashed changes
@@ -3582,6 +3644,9 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -4551,7 +4616,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
 =======
       "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
 >>>>>>> Stashed changes
@@ -4750,12 +4819,6 @@
       "note": "Classifica: Maritimo 17ª (9 pt, -15) vs Braga 6ª (24 pt, +3) • Impianto: Estádio do Marítimo (Funchal)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "francia_bein_sports_max_4",
           "tier": "pay",
@@ -5061,12 +5124,6 @@
       "note": "Classifica: Porto 1ª (43 pt, +26) vs C.D. Nacional 11ª (17 pt, -10) • Impianto: Estádio do Dragão (Porto)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
@@ -6463,6 +6520,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_sport_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6536,6 +6599,7 @@
         },
         {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
 =======
@@ -6544,6 +6608,8 @@
           "source_kind": "tv_agg"
         },
         {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -6607,6 +6673,12 @@
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_4_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6687,7 +6759,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes
@@ -6745,7 +6821,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes
@@ -6845,6 +6925,15 @@
           "source_kind": "tv_agg"
         },
         {
+<<<<<<< Updated upstream
+=======
+          "channel_id": "danimarca_see_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+>>>>>>> Stashed changes
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -6909,6 +6998,12 @@
           "tier": "pay",
           "pre_game_min": 10,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
@@ -7081,12 +7176,6 @@
       "note": "Derby di Lisbona. • Classifica: Benfica 2ª (40 pt, +32) vs Sporting Lisbona 3ª (33 pt, +18) • Sfida di vertice • Impianto: Estádio da Luz (Lisbon)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",

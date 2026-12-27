@@ -4,6 +4,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
 =======
   "aggiornato": "27/12/2026 18:49",
@@ -20,8 +21,27 @@
 =======
   "aggiornato": "27/12/2026 19:25",
 >>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 19:44",
+>>>>>>> Stashed changes
   "totale": 65,
   "notizie": [
+    {
+      "titolo": "Dove guardare gratuitamente Dallas Cowboys-Jacksonville Jaguars in Spagna: quando si gioca, ora e canale TV della NFL 2026",
+      "titolo_orig": "Dónde ver el Dallas Cowboys vs Jacksonville Jaguars gratis en España: cuándo se juega, horario y canal de TV de la NFL 2026",
+      "riassunto": "DAZN",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNLW52TFhzNUVycFRwSGloOUtLRTNyQlJGV1V5eVRTM1hxcUtJMXd4UE4zQ3VCVWFDODZiMDJvRlR1X2VlRWdTWGIzT2hyZVpHTTQ0TE8zejI5cWItN2NmLUNBT29PTFRMOF9xOThDVXlUekdfTU91QTJQVjN1RWI1SnFrakJwWk9hNU93bnB1TFowaXZwVkV6Z2k4VWxFaTVhTVNhOXhwa0g4bVBfRmo4ZTdEZDRqRmE2dkM0S3pTVDBYNkdSNlBvdDlMYW1sa0hncm5kbk5tQlBzZ2NYWE1leFI4VkhRdW1xVlBqdVZhWUoxM2U2WlppZ3Y1WnUyajI4UUI1OWxVQQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "19:20",
+      "ts": 1798395600,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Dove guardare gratuitamente Las Vegas Raiders vs Tennessee Titans in Spagna: quando si gioca, ora e canale TV della NFL 2026",
       "titolo_orig": "Dónde ver el Las Vegas Raiders vs Tennessee Titans gratis en España: cuándo se juega, horario y canal de TV de la NFL 2026",
@@ -1005,8 +1025,8 @@
       "categoria": "IT",
       "italia": true,
       "data_str": "18/12/2026",
-      "ora_str": "12:01",
-      "ts": 1797591676,
+      "ora_str": "09:00",
+      "ts": 1797580800,
       "canali": [],
       "lingua": "IT"
     },
@@ -1021,22 +1041,6 @@
       "data_str": "18/12/2026",
       "ora_str": "09:00",
       "ts": 1797580800,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Netflix si aggiudica i diritti di trasmissione della Coppa del Mondo con un mega accordo da 4 miliardi di dollari - The Mirror US - Notizie, sport, celebrità e spettacolo",
-      "titolo_orig": "Netflix wins World Cup broadcast rights in mega $4 billion deal - The Mirror US - News, Sports, Celebrities and Showbiz",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmZBMkRtQlpCbzRYME9lcTRQSVl2SG5ESkJFSm1ablB4TmVvUE1tNzh1VFA5ZFc0dmNaSjNPOV9zcjBuUENpMTJobXZQdzVXMUE1UFN2eWRvcVVwLXJtTTREOWVMckJ0VWNnQXVudm05UmRGUUpEcWtPVl9mREc4MnhwUdIBiAFBVV95cUxPQWVFbHR0T2NQT0dqbjhvUl8tRmVacWRHM2d2cDBYWk1PZ3hwbFVDdFNHNjlnLTAwUERxeG9NRjhXTVlCSk9ZdHdwZ1lPSlNUSXc1X0NnaXpmMFIxd256UFM5d0xmQzhuN3laTkplbFRVSGJXZGQtS2tCRUNnRTRjcF9tNVVqb0ZR?oc=5",
-      "fonte": "The Mirror US - News, Sports, Celebrities and Showbiz",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "23:36",
-      "ts": 1797546960,
       "canali": [
         "Netflix"
       ],
