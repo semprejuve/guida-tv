@@ -28,7 +28,7 @@ def _atomic_write_json(path: Path, payload: Any) -> None:
 
 
 def _sig_for_event(cfg: AppConfig, ev: ValidatedEvent) -> str:
-    pair = extract_team_pair(ev.title)
+    pair = extract_team_pair(ev.title, ev.sport)
     core = f"{pair[0]}-{pair[1]}" if pair else re.sub(r"[^a-z0-9]", "", ev.title.lower())[:42]
     sess = extract_session_tag(f"{ev.competition} {ev.title}", cfg.multi_session_tokens)
     return f"{ev.sport.lower()}|{core}|{sess}"
@@ -57,8 +57,8 @@ def load_history(cfg: AppConfig) -> dict[str, list[datetime]]:
                 continue
             if cutoff <= dt <= cfg.window_end_utc + timedelta(days=1):
                 index[sig].append(dt)
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"⚠️ Errore lettura {HISTORY_FILE.name} (verrà rigenerato): {exc}")
     return index
 
 
@@ -118,9 +118,22 @@ def load_manual_events(cfg: AppConfig) -> tuple[list[dict[str, Any]], list[dict[
         for h in data.get("nascosti") or []:
             if isinstance(h, dict) and (not h.get("data") or str(h["data"]) >= today_s):
                 nascosti.append(h)
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"⚠️ Errore lettura {MANUAL_FILE.name}: {exc}")
     return aggiunti, nascosti
+
+
+def _sample_rejected(rejected_log: list[dict[str, Any]], per_bucket: int = 25, max_total: int = 600) -> list[dict[str, Any]]:
+    counts: dict[tuple[str, str], int] = defaultdict(int)
+    sampled: list[dict[str, Any]] = []
+    for row in rejected_log:
+        key = (str(row.get("source") or ""), str(row.get("reason") or ""))
+        if counts[key] < per_bucket:
+            counts[key] += 1
+            sampled.append(row)
+            if len(sampled) >= max_total:
+                break
+    return sampled
 
 
 def save_outputs(
@@ -145,11 +158,12 @@ def save_outputs(
 
     _atomic_write_json(HEALTH_FILE, health.to_dict())
 
+    sampled = _sample_rejected(rejected_log)
     _atomic_write_json(
         DEBUG_REJECTED_FILE,
         {
             "generated_at_utc": cfg.now_utc.isoformat().replace("+00:00", "Z"),
-            "sample_count": len(rejected_log),
-            "rejected": rejected_log,
+            "sample_count": len(sampled),
+            "rejected": sampled,
         },
     )
