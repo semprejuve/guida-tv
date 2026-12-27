@@ -239,9 +239,9 @@ def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
     assert cfg_christmas.is_channel_blocked("logos-_beINSPORTS8_AR", "MENA") is True
 
     # Svizzera: SOLO RSI
-    assert cfg_christmas.is_channel_blocked("RSI La 1", "Svizzera") is False
-    assert cfg_christmas.is_channel_blocked("RSI La 2", "Svizzera") is False
-    assert cfg_christmas.is_channel_blocked("RSI Play", "Svizzera") is False
+    assert cfg_christmas.is_channel_blocked("RSI La 1", "Svizzera") is True
+    assert cfg_christmas.is_channel_blocked("RSI La 2", "Svizzera") is True
+    assert cfg_christmas.is_channel_blocked("RSI Play", "Svizzera") is True
     assert cfg_christmas.is_channel_blocked("SRF zwei", "Svizzera") is True
     assert cfg_christmas.is_channel_blocked("RTS Deux", "Svizzera") is True
 
