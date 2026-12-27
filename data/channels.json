@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T01:43:04.027990+00:00",
+  "generated_at_utc": "2026-12-27T12:30:27.548240+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -310,6 +310,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.servustv.com/sport/"
+    },
+    {
+      "id": "austria_sporteurope_tv",
+      "name": "Sporteurope.TV",
+      "country": "Austria",
+      "tz": "Europe/Vienna",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://sporteurope.tv/"
     },
     {
       "id": "belgio_dazn_belgium",
@@ -982,6 +992,16 @@
       "link": "https://www.dazn.com/es-ES/home"
     },
     {
+      "id": "dazn_free_uk_dazn_app_gratis_uk",
+      "name": "DAZN App Gratis (UK)",
+      "country": "DAZN Free UK",
+      "tz": "Europe/London",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dazn.com/en-GB/home"
+    },
+    {
       "id": "danimarca_dr_1",
       "name": "DR 1",
       "country": "Danimarca",
@@ -1012,6 +1032,26 @@
       "link": "https://www.eurosport.dk/"
     },
     {
+      "id": "danimarca_see_dk",
+      "name": "See DK",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "danimarca_tv_2_dk",
+      "name": "TV 2 DK",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://play.tv2.dk/"
+    },
+    {
       "id": "danimarca_tv_2_sport_dk",
       "name": "TV 2 Sport DK",
       "country": "Danimarca",
@@ -1030,6 +1070,46 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://play.tv2.dk/"
+    },
+    {
+      "id": "danimarca_tv3",
+      "name": "TV3",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "danimarca_tv3_max_dk",
+      "name": "TV3 MAX DK",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "danimarca_tv3_sport_dk",
+      "name": "TV3 Sport DK",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "danimarca_tv3_plus_dk",
+      "name": "TV3+ DK",
+      "country": "Danimarca",
+      "tz": "Europe/Copenhagen",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.dk/"
     },
     {
       "id": "finlandia_yle_tv2",
@@ -2472,6 +2552,16 @@
       "link": "https://www.la7.it/dirette-tv"
     },
     {
+      "id": "italia_lab_channel_prime_video",
+      "name": "LaB Channel (Prime Video)",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.primevideo.com/"
+    },
+    {
       "id": "italia_lega_volley_femminile_youtube_it",
       "name": "Lega Volley Femminile (YouTube IT)",
       "country": "Italia",
@@ -2520,6 +2610,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.nowtv.it/"
+    },
+    {
+      "id": "italia_netflix",
+      "name": "Netflix",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.netflix.com/"
     },
     {
       "id": "italia_nove",
@@ -2812,6 +2912,16 @@
       "link": "https://tv8.it/streaming"
     },
     {
+      "id": "italia_vbtv",
+      "name": "VBTV",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.volleyballworld.com/"
+    },
+    {
       "id": "lettonia_go3_sport_1",
       "name": "Go3 Sport 1",
       "country": "Lettonia",
@@ -3010,26 +3120,6 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.alkass.net/"
-    },
-    {
-      "id": "mena_new_bein_sports_max_05_ar",
-      "name": "NEW_beIN-SPORTS-MAX-05_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_new_bein_sports_max_06_ar",
-      "name": "NEW_beIN-SPORTS-MAX-06_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
       "id": "mena_bein_sports_1_english",
@@ -3302,366 +3392,6 @@
       "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
-      "id": "mena_bein_sports1_digital_mono_ar",
-      "name": "beIN_SPORTS1_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports1_digital_mono_en",
-      "name": "beIN_SPORTS1_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports1_english_digital_mono_ar",
-      "name": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports1_english_digital_mono_en",
-      "name": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports1_french_digital_mono_ar",
-      "name": "beIN_SPORTS1_FRENCH_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports1_french_digital_mono_en",
-      "name": "beIN_SPORTS1_FRENCH_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_digital_mono_ar",
-      "name": "beIN_SPORTS2_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_digital_mono_en",
-      "name": "beIN_SPORTS2_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_english_digital_mono_ar",
-      "name": "beIN_SPORTS2_ENGLISH_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_english_digital_mono_en",
-      "name": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_french_digital_mono_ar",
-      "name": "beIN_SPORTS2_FRENCH_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports2_french_digital_mono_en",
-      "name": "beIN_SPORTS2_FRENCH_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports3_digital_mono_ar",
-      "name": "beIN_SPORTS3_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports3_digital_mono_en",
-      "name": "beIN_SPORTS3_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports4_digital_mono_ar",
-      "name": "beIN_SPORTS4_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports4_digital_mono_en",
-      "name": "beIN_SPORTS4_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports5_digital_mono_ar",
-      "name": "beIN_SPORTS5_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports5_digital_mono_en",
-      "name": "beIN_SPORTS5_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports66_digital_mono_01_en",
-      "name": "beIN_SPORTS66_DIGITAL_Mono-01_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports6_digital_mono_d_1_ar",
-      "name": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports7_digital_mono_ar",
-      "name": "beIN_SPORTS7_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports7_digital_mono_en",
-      "name": "beIN_SPORTS7_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max1_digital_mono_ar",
-      "name": "beIN_SPORTS_MAX1_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max1_digital_mono_en",
-      "name": "beIN_SPORTS_MAX1_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max2_digital_mono_ar",
-      "name": "beIN_SPORTS_MAX2_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max2_digital_mono_en",
-      "name": "beIN_SPORTS_MAX2_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max3_digital_mono_ar",
-      "name": "beIN_SPORTS_MAX3_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max3_digital_mono_en",
-      "name": "beIN_SPORTS_MAX3_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max4_digital_mono_ar",
-      "name": "beIN_SPORTS_MAX4_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max4_digital_mono_en",
-      "name": "beIN_SPORTS_MAX4_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max5_digital_mono_en",
-      "name": "beIN_SPORTS_MAX5_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_max6_digital_mono_en",
-      "name": "beIN_SPORTS_MAX6_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra1_digital_mono_ar",
-      "name": "beIN_SPORTS_XTRA1_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra1_digital_mono_en",
-      "name": "beIN_SPORTS_XTRA1_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra2_digital_mono_ar",
-      "name": "beIN_SPORTS_XTRA2_Digital_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra2_digital_mono_en",
-      "name": "beIN_SPORTS_XTRA2_Digital_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
       "id": "mena_bein_sports_xtra_04_bein_com_ar",
       "name": "beIN_SPORTS_XTRA_04_bein.com_AR",
       "country": "MENA",
@@ -3754,106 +3484,6 @@
     {
       "id": "mena_bein_sports_xtra_08_bein_com_en",
       "name": "beIN_SPORTS_XTRA_08_Bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_digital_09_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_Digital_09_Bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_digital_09_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_Digital_09_Bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_fta_digital_mono_ar",
-      "name": "bein_SPORTS_FTA_DIGITAL_Mono_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_fta_digital_mono_en",
-      "name": "bein_SPORTS_FTA_DIGITAL_Mono_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsports8_ar",
-      "name": "logos-_beINSPORTS8_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsports8_en",
-      "name": "logos-_beINSPORTS8_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsports9_ar",
-      "name": "logos-_beINSPORTS9_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsports9_en",
-      "name": "logos-_beINSPORTS9_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsportsxtra3_ar",
-      "name": "logos-_beINSPORTSXTRA3_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_logos_beinsportsxtra3_en",
-      "name": "logos-_beINSPORTSXTRA3_EN",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "pay",
@@ -4400,6 +4030,146 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.sporttv.pt/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_2_cz",
+      "name": "Canal+ Sport 2 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_3_cz",
+      "name": "Canal+ Sport 3 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_4_cz",
+      "name": "Canal+ Sport 4 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_5_cz",
+      "name": "Canal+ Sport 5 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_6_cz",
+      "name": "Canal+ Sport 6 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_7_cz",
+      "name": "Canal+ Sport 7 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_8_cz",
+      "name": "Canal+ Sport 8 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_canal_plus_sport_cz",
+      "name": "Canal+ Sport CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.canalplussport.cz/"
+    },
+    {
+      "id": "rep_ceca_nova_sport_1_cz",
+      "name": "Nova Sport 1 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
+    },
+    {
+      "id": "rep_ceca_nova_sport_2_cz",
+      "name": "Nova Sport 2 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
+    },
+    {
+      "id": "rep_ceca_nova_sport_3_cz",
+      "name": "Nova Sport 3 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
+    },
+    {
+      "id": "rep_ceca_nova_sport_4_cz",
+      "name": "Nova Sport 4 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
+    },
+    {
+      "id": "rep_ceca_nova_sport_5_cz",
+      "name": "Nova Sport 5 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
+    },
+    {
+      "id": "rep_ceca_nova_sport_6_cz",
+      "name": "Nova Sport 6 CZ",
+      "country": "Rep. Ceca",
+      "tz": "Europe/Prague",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.nova.cz/sport"
     },
     {
       "id": "rep_ceca_sport_1_cz",
@@ -5252,6 +5022,216 @@
       "link": "https://www.svtplay.se/kanaler/svt24"
     },
     {
+      "id": "svezia_tv4_fotboll",
+      "name": "TV4 Fotboll",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_hockey",
+      "name": "TV4 Hockey",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_motor",
+      "name": "TV4 Motor",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_sport_live_1",
+      "name": "TV4 Sport Live 1",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_sport_live_2",
+      "name": "TV4 Sport Live 2",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_sport_live_3",
+      "name": "TV4 Sport Live 3",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_sport_live_4",
+      "name": "TV4 Sport Live 4",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_sportkanalen",
+      "name": "TV4 Sportkanalen",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_tv4_tennis",
+      "name": "TV4 Tennis",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
+      "id": "svezia_v_sport_1_se",
+      "name": "V Sport 1 SE",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_extra",
+      "name": "V Sport Extra",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_football",
+      "name": "V Sport Football",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_golf",
+      "name": "V Sport Golf",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_motor",
+      "name": "V Sport Motor",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_premium",
+      "name": "V Sport Premium",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_ultra_hd",
+      "name": "V Sport Ultra HD",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_v_sport_vinter",
+      "name": "V Sport Vinter",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svezia_viaplay_sport_se",
+      "name": "Viaplay Sport SE",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.se/sport"
+    },
+    {
+      "id": "svizzera_rsi_la_1",
+      "name": "RSI La 1",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rsi.ch/play/tv"
+    },
+    {
+      "id": "svizzera_rsi_la_2",
+      "name": "RSI La 2",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rsi.ch/play/tv"
+    },
+    {
+      "id": "svizzera_rsi_play",
+      "name": "RSI Play",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.rsi.ch/play/tv"
+    },
+    {
       "id": "turchia_a_spor",
       "name": "A Spor",
       "country": "Turchia",
@@ -5350,6 +5330,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.cbssports.com/cbssn/"
+    },
+    {
+      "id": "usa_destination_calcio_tv",
+      "name": "Destination Calcio TV",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.destinationcalcio.com/"
     },
     {
       "id": "usa_espn",
@@ -5492,6 +5482,16 @@
       "link": "https://www.tntdrama.com/"
     },
     {
+      "id": "usa_tennis_channel",
+      "name": "Tennis Channel",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tennischannel.com/"
+    },
+    {
       "id": "usa_the_cw",
       "name": "The CW",
       "country": "USA",
@@ -5520,6 +5520,36 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.usanetwork.com/"
+    },
+    {
+      "id": "usa_willow_2",
+      "name": "Willow 2",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.willow.tv/"
+    },
+    {
+      "id": "usa_willow_tv",
+      "name": "Willow TV",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.willow.tv/"
+    },
+    {
+      "id": "usa_willow_xtra",
+      "name": "Willow Xtra",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.willow.tv/"
     },
     {
       "id": "usa_bein_sports_xtra",
