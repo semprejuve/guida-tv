@@ -116,6 +116,15 @@
     .type-pill.active-live { background:var(--live-bg); color:var(--live); border-color:var(--live); }
     .type-pill.active-fav { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
 
+    .fav-rules-bar { display:none; flex-direction:column; gap:8px; padding:10px 13px; margin-bottom:12px; border-radius:11px; background:var(--surface); border:1px solid var(--dazn-border); }
+    .fav-rules-bar.open { display:flex; }
+    .fav-rules-top { display:flex; flex-wrap:wrap; gap:7px; align-items:center; }
+    .fav-rule-inp { flex:1 1 200px; padding:6px 10px; border-radius:8px; border:1px solid var(--border-strong); background:var(--surface-alt); color:var(--text); font-size:.82rem; outline:none; }
+    .fav-rule-btn { background:var(--dazn-bg); color:var(--dazn-text); border:1px solid var(--dazn-border); border-radius:8px; padding:6px 11px; font-size:.78rem; font-weight:700; cursor:pointer; }
+    .fav-rules-chips { display:flex; flex-wrap:wrap; gap:6px; }
+    .fav-chip { display:inline-flex; align-items:center; gap:5px; padding:3px 9px; border-radius:999px; font-size:.74rem; font-weight:700; background:var(--amber-bg); color:var(--amber); border:1px solid var(--amber-border); }
+    .fav-chip button { background:transparent; border:none; color:inherit; cursor:pointer; font-weight:900; font-size:.78rem; }
+
     .days-row { display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; padding-bottom:3px; }
     .days-row.dimmed { opacity:.42; }
     .days-row::-webkit-scrollbar { display:none; }
@@ -158,12 +167,14 @@
     .card-sport-slot { justify-self:end; }
 
     .mini-icon-btn { background:var(--surface-alt); border:1px solid var(--border); color:var(--muted); border-radius:7px; width:26px; height:26px; font-size:.8rem; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; }
+    .mini-icon-btn:hover { border-color:var(--blue); color:var(--title-color); }
     .mini-icon-btn.fav-on { color:#f59e0b; border-color:rgba(245,158,11,.5); background:rgba(245,158,11,.12); }
     .mini-icon-btn.admin-hide-btn { color:var(--live); border-color:var(--live-border); }
 
     .live-badge { display:inline-flex; align-items:center; gap:5px; background:var(--live-bg); color:var(--live); border:1px solid var(--live-border); font-size:.69rem; font-weight:800; padding:2px 8px; border-radius:999px; white-space:nowrap; }
     .live-dot { width:6px; height:6px; border-radius:50%; background:var(--live); }
     .sched-badge { display:inline-flex; align-items:center; gap:4px; background:var(--surface-alt); color:var(--muted); border:1px solid var(--border); font-size:.68rem; font-weight:700; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+    .sched-badge.soon { color:var(--amber); background:var(--amber-bg); border-color:var(--amber-border); }
     .verif-badge { display:inline-flex; align-items:center; gap:3px; background:var(--free-bg); color:var(--free); border:1px solid var(--free-border); font-size:.64rem; font-weight:800; padding:1px 6px; border-radius:999px; white-space:nowrap; }
     .verif-badge.amber { background:var(--amber-bg); color:var(--amber); border-color:var(--amber-border); }
     .sport-tag { font-size:.79rem; color:var(--blue-light); font-weight:800; background:var(--blue-bg); border:1px solid var(--blue-border); padding:3px 9px; border-radius:999px; white-space:nowrap; display:inline-block; }
@@ -195,7 +206,7 @@
     .extra-channels.open { display:flex; }
     .toggle-channels-btn { width:100%; background:var(--surface-alt); color:var(--blue-light); border:1px dashed var(--blue-border); border-radius:7px; padding:5px 8px; font-size:.76rem; font-weight:700; cursor:pointer; }
 
-    /* Timeline: pulita, con canali nascosti finché non clicchi */
+    /* Timeline */
     .tl-row { display:grid; grid-template-columns:82px 1fr auto auto; align-items:center; gap:8px 12px; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--accent,var(--blue)); border-radius:10px; padding:11px 13px; content-visibility:auto; contain-intrinsic-size:66px; }
     .tl-row.live-card { border-color:rgba(248,113,113,.55); border-left-color:var(--live); }
     .tl-row.concluded { opacity:.65; }
@@ -213,7 +224,7 @@
     .tl-actions { display:flex; gap:4px; }
     @media (max-width:700px) { .tl-row { grid-template-columns:1fr auto; gap:6px; } .tl-time { flex-direction:row; align-items:center; } .tl-main { grid-column:1/-1; } }
 
-    /* Sezioni News sincronizzate alla palette globale */
+    /* Sezioni News */
     .news-scope {
       --n-bg:transparent; --n-surface:var(--surface); --n-surface-alt:var(--surface-alt); --n-surface-hover:var(--surface-hover); --n-border:var(--border-strong);
       --n-text:var(--title-color); --n-dim:var(--text); --n-muted:var(--muted); --n-accent:var(--blue); --n-accent-text:var(--blue-light);
@@ -227,7 +238,9 @@
     .news-ticker-badge { background:var(--n-warm-bg); color:var(--n-warm); border:1px solid var(--n-warm-border); font-weight:800; font-size:.7rem; padding:2px 8px; border-radius:999px; white-space:nowrap; }
     .news-ticker-wrap { overflow:hidden; flex:1; }
     .news-ticker-track { display:inline-block; white-space:nowrap; color:var(--n-dim); font-weight:600; animation:newsTicker 38s linear infinite; }
+    .news-ticker:hover .news-ticker-track { animation-play-state:paused; }
     .news-ticker-track a { color:inherit; text-decoration:none; }
+    @media (prefers-reduced-motion:reduce) { .news-ticker-track { animation:none; white-space:normal; } }
     @keyframes newsTicker { 0% { transform:translateX(12%); } 100% { transform:translateX(-100%); } }
     .news-chips { display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; padding-bottom:4px; margin-bottom:10px; }
     .news-chips::-webkit-scrollbar { display:none; }
@@ -245,6 +258,7 @@
     .news-bm-btn { background:var(--n-surface-alt); color:var(--n-muted); border:1px solid var(--n-border); border-radius:8px; padding:3px 8px; font-size:.74rem; font-weight:800; cursor:pointer; }
     .news-bm-btn.saved { background:var(--n-warm-bg); color:var(--n-warm); border-color:var(--n-warm-border); }
     .news-link-a { color:inherit; text-decoration:none; }
+    .news-link-a:hover { text-decoration:underline; }
     .news-grid { display:grid; grid-template-columns:1fr; gap:13px; }
     @media (min-width:780px) { .news-grid { grid-template-columns:repeat(2,1fr); gap:15px; } }
     .news-card, .news-mag-hero, .news-tl-item { display:flex; flex-direction:column; gap:9px; padding:16px 17px; background:var(--n-surface); border:1px solid var(--n-border); border-left:4px solid var(--n-accent); border-radius:14px; }
@@ -298,7 +312,7 @@
   <header>
     <h1>📺 <span class="title-gradient">Guida TV Sportiva</span></h1>
     <p class="hero-desc">
-      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, tutta Europa, <strong>beIN MENA</strong>, <strong>Setanta Eurasia</strong>, <strong>ABEMA</strong>, <strong>DAZN</strong>, <strong>YouTube</strong>, <strong>FAST</strong>, Africa e Americhe in ora italiana.
+      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, <strong>RSI Svizzera</strong>, Europa, <strong>beIN MENA</strong>, <strong>Setanta Eurasia</strong>, <strong>ABEMA</strong>, <strong>DAZN</strong>, <strong>YouTube</strong>, <strong>FAST</strong> e Americhe in ora italiana.
     </p>
     <div class="hero-badges">
       <span id="heroStatsPill" class="hero-pill guide-badge" style="display:none;"></span>
@@ -321,8 +335,8 @@
     <section id="tabGuida" class="tab-section active">
       <div class="style-bar" id="tvStyleBar"></div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, MySports, beIN, Setanta, YouTube, ABEMA)..." />
-        <button type="button" id="searchClear" class="search-clear">✕</button>
+        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, RSI, VBTV, Willow, beIN, Setanta, YouTube, ABEMA)..." />
+        <button type="button" id="searchClear" class="search-clear" aria-label="Pulisci ricerca">✕</button>
       </div>
       <div class="filters-grid">
         <div><label class="filter-label" for="sportSelect">Sport</label><select id="sportSelect" class="filter-select"></select></div>
@@ -346,6 +360,14 @@
         <button type="button" class="type-pill" data-type="pay">💎 Solo Pay TV</button>
         <button type="button" class="type-pill" id="liveNowBtn">🔴 In onda ora</button>
         <button type="button" class="type-pill" id="favOnlyBtn">⭐ Preferiti</button>
+      </div>
+      <div class="fav-rules-bar" id="favRulesBar">
+        <div class="fav-rules-top">
+          <input type="text" id="favRuleInp" class="fav-rule-inp" placeholder="⭐ Segui sempre squadra, atleta o canale (es. Sinner, Juventus, RSI, SuperLega)..." />
+          <button type="button" id="favRuleAddBtn" class="fav-rule-btn">➕ Segui</button>
+          <button type="button" id="favRuleSportBtn" class="fav-rule-btn" style="display:none;"></button>
+        </div>
+        <div class="fav-rules-chips" id="favRulesChips"></div>
       </div>
       <div style="margin-bottom:12px;">
         <span class="filter-label">Giorno (prossimi 3 giorni)</span>
@@ -373,25 +395,29 @@
             <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener">Lega Volley Femminile YT</a>
             <a href="https://www.youtube.com/@corrieredellosport" target="_blank" rel="noopener">Corriere dello Sport TV YT</a>
             <a href="https://tv.comofootball.com/" target="_blank" rel="noopener">Como TV</a>
+            <a href="https://www.lbatv.com/" target="_blank" rel="noopener">LBA TV</a>
+            <a href="https://tv.volleyballworld.com/" target="_blank" rel="noopener">VBTV</a>
             <a href="https://sport.sky.it/" target="_blank" rel="noopener">Sky Sport / NOW</a>
             <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener">DAZN IT / NFL Game Pass</a>
+            <a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video / LaB Channel</a>
+            <a href="https://www.netflix.com/" target="_blank" rel="noopener">Netflix</a>
             <a href="https://www.nba.com/watch/league-pass-stream" target="_blank" rel="noopener">NBA League Pass</a>
             <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+ IT</a>
           </div>
           <div class="dir-box">
-            <h3>🇪🇺 Europa • Piattaforme Free &amp; Pay</h3>
-            <a href="https://www.rsi.ch/play/tv/sport" target="_blank" rel="noopener">Play RSI / SRF / RTS (CH)</a>
-            <a href="https://www.mysports.ch/" target="_blank" rel="noopener">MySports (CH)</a>
+            <h3>🇪🇺 Svizzera &amp; Europa Free/Pay</h3>
+            <a href="https://www.rsi.ch/play/tv" target="_blank" rel="noopener">RSI La 1 / La 2 / RSI Play (CH)</a>
             <a href="https://www.ceskatelevize.cz/ivysilani/" target="_blank" rel="noopener">ČT sport / iVysílání (CZ)</a>
+            <a href="https://tv.nova.cz/sport" target="_blank" rel="noopener">Nova Sport / Canal+ Sport (CZ)</a>
             <a href="https://www.ertflix.gr/" target="_blank" rel="noopener">ERTFLIX / Nova Sports (GR)</a>
-            <a href="https://www.rtp.pt/play/" target="_blank" rel="noopener">RTP Play (PT)</a>
+            <a href="https://www.rtp.pt/play/" target="_blank" rel="noopener">RTP Play / DAZN PT (PT)</a>
             <a href="https://www.rtve.es/play/deportes/" target="_blank" rel="noopener">RTVE Play / CayoTV (ES)</a>
             <a href="https://www.bbc.co.uk/iplayer/categories/sport/featured" target="_blank" rel="noopener">BBC iPlayer / S4C / ITVX</a>
-            <a href="https://www.ziggosport.nl/" target="_blank" rel="noopener">Ziggo Sport (NL)</a>
-            <a href="https://viaplay.dk/sport" target="_blank" rel="noopener">TV3 / Viaplay (DK)</a>
-            <a href="https://playdiemaxtra.bg/" target="_blank" rel="noopener">Diema Sport (BG)</a>
-            <a href="https://www.cyta.com.cy/cytavision" target="_blank" rel="noopener">Cytavision (CY)</a>
-            <a href="https://matchtv.ru/on-air" target="_blank" rel="noopener">Match TV (RU)</a>
+            <a href="https://viaplay.dk/" target="_blank" rel="noopener">TV 2 / TV3 / See (DK)</a>
+            <a href="https://www.tv4play.se/" target="_blank" rel="noopener">TV4 / V Sport (SE)</a>
+            <a href="https://www.magentasport.de/" target="_blank" rel="noopener">MagentaSport / Sport1 (DE)</a>
+            <a href="https://on.orf.at/live" target="_blank" rel="noopener">ORF SPORT + / Sporteurope.TV (AT)</a>
+            <a href="https://www.digisport.ro/" target="_blank" rel="noopener">Digi Sport / Prima Sport (RO)</a>
           </div>
           <div class="dir-box">
             <h3>🌎 Mondo • MENA • Asia • Africa</h3>
@@ -400,10 +426,11 @@
             <a href="https://abema.tv/video/genre/sports" target="_blank" rel="noopener">ABEMA (JP)</a>
             <a href="https://www.tvnz.co.nz/livetv" target="_blank" rel="noopener">TVNZ+ / TVNZ Duke (NZ)</a>
             <a href="https://www.espn.com/watch/" target="_blank" rel="noopener">ESPN / ABC / Tubi</a>
+            <a href="https://www.tennischannel.com/" target="_blank" rel="noopener">Tennis Channel / Willow (US)</a>
+            <a href="https://tv.destinationcalcio.com/" target="_blank" rel="noopener">Destination Calcio TV</a>
             <a href="https://www.tsn.ca/live" target="_blank" rel="noopener">TSN / Sportsnet (CA)</a>
-            <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV / CazéTV (BR YT)</a>
+            <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener">GE TV / CazéTV / ESPN YT (BR)</a>
             <a href="https://www.sportytv.com/" target="_blank" rel="noopener">SportyTV (Africa)</a>
-            <a href="https://varzeshtv.ir/" target="_blank" rel="noopener">IRIB Varzesh (IR)</a>
           </div>
         </div>
       </div>
@@ -541,7 +568,7 @@
   <div id="toast" class="toast"></div>
 
   <script>
-    const STORAGE_KEY="guidaTvV2_filters", FAVS_KEY="guidaTvSportFavs_v1", GH_PAT_KEY="guidaTvGhPat_v1";
+    const STORAGE_KEY="guidaTvV2_filters", FAVS_KEY="guidaTvSportFavs_v1", FAV_RULES_KEY="guidaTvFavRules_v1", GH_PAT_KEY="guidaTvGhPat_v1";
     const PALETTE_KEY="guidaTvPalette_v3", NEWS_LAYOUT_KEY="guidaTvNewsLayout_v2", BOOKMARKS_KEY="guidaTvBookmarks_v1";
     const PREVIEW_CHANNELS_COUNT=4, GH_REPO="semprejuve/guida-tv", MANUAL_FILE="manual_events.json";
 
@@ -593,24 +620,32 @@
       "MENA":"🇶🇦","Setanta Eurasia":"🌏","Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
       "Spagna":"🇪🇸","Austria":"🇦🇹","Belgio":"🇧🇪","Olanda":"🇳🇱","Romania":"🇷🇴","Portogallo":"🇵🇹","Polonia":"🇵🇱",
       "Grecia":"🇬🇷","Bulgaria":"🇧🇬","Malta":"🇲🇹","Turchia":"🇹🇷","Rep. Ceca":"🇨🇿","Slovacchia":"🇸🇰","Ungheria":"🇭🇺",
-      "Serbia":"🇷🇸","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱","Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰",
+      "Serbia":"🇸🇷","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱","Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰",
       "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Brasile":"🇧🇷","Argentina":"🇦🇷","Africa":"🌍","Asia":"🌏","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿"
     };
 
     const ITALIA_COUNTRIES = ["Italia","DAZN Free Italia","San Marino"];
-    const EU_COUNTRIES = ["Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Svizzera","Cipro","Russia","Slovenia","Estonia","Lettonia","Lituania","Ucraina","Lussemburgo","Islanda","Montenegro","Macedonia del Nord","Moldavia","Kosovo","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo","DAZN Free Francia","DAZN Free UK"];
+    const EU_COUNTRIES = ["Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Svizzera","Slovenia","Estonia","Lettonia","Lituania","Lussemburgo","Islanda","Montenegro","Macedonia del Nord","Moldavia","Kosovo","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo","DAZN Free Francia","DAZN Free UK"];
     const ASIA_OCEANIA_COUNTRIES = ["MENA","Setanta Eurasia","Giappone","Asia","Israele","Georgia","Azerbaigian","Kazakistan","Australia","Nuova Zelanda"];
     const NORTH_AMERICA_COUNTRIES = ["USA","Canada","DAZN Free Canada"];
     const SOUTH_AMERICA_COUNTRIES = ["Brasile","Argentina"];
     const AFRICA_COUNTRIES = ["Africa"];
 
-    let channelsById = {}, allEvents = [], manualHidden = [];
-    let selectedSport="Tutti", selectedCountry="Tutti", selectedTimeSlot="tutti", selectedTipo="tutti", onlyFavorites=false, viewMode="cards", selectedDay="", searchQuery="", showConcluded=false, favKeys=new Set();
-    let activePalette="graphite", newsLayout="cards", bookmarks=[], splitActiveIdx={};
+    let channelsById = {}, allEvents = [], manualHidden = [], unmappedChannelCount = 0;
+    let selectedSport="Tutti", selectedCountry="Tutti", selectedTimeSlot="tutti", selectedTipo="tutti", onlyFavorites=false, viewMode="cards", selectedDay="", searchQuery="", showConcluded=false, favKeys=new Set(), favRules=[];
+    let activeTab="tabGuida", activePalette="graphite", newsLayout="cards", bookmarks=[], splitActiveIdx={}, cacheVersion="";
 
     try{ const p=localStorage.getItem(PALETTE_KEY); if(PALETTES.some(x=>x.id===p)) activePalette=p; }catch(_){}
     try{ const nl=localStorage.getItem(NEWS_LAYOUT_KEY); if(NEWS_LAYOUTS.some(x=>x.id===nl)) newsLayout=nl; }catch(_){}
     try{ bookmarks=JSON.parse(localStorage.getItem(BOOKMARKS_KEY)||"[]"); if(!Array.isArray(bookmarks)) bookmarks=[]; }catch(_){}
+    try{ favRules=JSON.parse(localStorage.getItem(FAV_RULES_KEY)||"[]"); if(!Array.isArray(favRules)) favRules=[]; }catch(_){}
+
+    function escapeHtml(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+    function safeUrl(u){ const s=String(u||"").trim(); return /^https?:\/\//i.test(s)?s:"#"; }
+    function normSearch(s){ return String(s||"").toLowerCase().replace(/ł/g,"l").replace(/ø/g,"o").replace(/đ/g,"d").replace(/ß/g,"ss").replace(/ı/g,"i").normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+    function debounce(fn,ms){ let t; return (...a)=>{ clearTimeout(t); t=setTimeout(()=>fn(...a),ms); }; }
+    function showToast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._tm); t._tm=setTimeout(()=>t.classList.remove("show"),2600); }
+    function hasAdminToken(){ return Boolean((localStorage.getItem(GH_PAT_KEY)||"").trim()); }
 
     function applyPalette(id){
       activePalette=PALETTES.some(x=>x.id===id)?id:"graphite";
@@ -641,24 +676,27 @@
     function isBookmarked(x){ const k=getBmKey(x); return Boolean(k)&&bookmarks.some(b=>getBmKey(b)===k); }
     function toggleBookmark(it,sec){ const k=getBmKey(it); if(!k) return false; const i=bookmarks.findIndex(b=>getBmKey(b)===k); if(i>=0){bookmarks.splice(i,1);saveBookmarks();showToast("🗑️ Rimosso");return false;} bookmarks.unshift({...it,sezione:sec,savedAt:Math.floor(Date.now()/1000)}); saveBookmarks(); showToast("🔖 Salvato!"); return true; }
 
-    function hasAdminToken(){ return Boolean((localStorage.getItem(GH_PAT_KEY)||"").trim()); }
-    function showToast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._tm); t._tm=setTimeout(()=>t.classList.remove("show"),2500); }
-    function escapeHtml(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-    function normSearch(s){ return String(s||"").toLowerCase().replace(/ł/g,"l").replace(/ø/g,"o").replace(/đ/g,"d").replace(/ß/g,"ss").replace(/ı/g,"i").normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
     function getRomeNow(){ const m=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(p=>[p.type,p.value])); return { dateStr:`${m.year}-${m.month}-${m.day}`, mins:(parseInt(m.hour,10)%24)*60+parseInt(m.minute,10), ms:Date.now() }; }
     function getDaysList(todayStr){ const [y,m,d]=todayStr.split("-").map(Number), days=[]; for(let i=0;i<3;i++){ const dt=new Date(Date.UTC(y,m-1,d+i)); days.push({ dateStr:`${dt.getUTCFullYear()}-${String(dt.getUTCMonth()+1).padStart(2,"0")}-${String(dt.getUTCDate()).padStart(2,"0")}`, topLabel:i===0?"OGGI":(i===1?"DOMANI":dt.toLocaleDateString("it-IT",{weekday:"short",timeZone:"UTC"}).replace(".","").toUpperCase()), subLabel:dt.toLocaleDateString("it-IT",{day:"2-digit",month:"short",timeZone:"UTC"}).replace(".","") }); } return days; }
     function formatDayLabel(ds){ const today=getRomeNow().dateStr, [y,m,d]=ds.split("-").map(Number), lbl=new Date(Date.UTC(y,m-1,d)).toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}); return ds===today?`OGGI • ${lbl}`:lbl; }
     function formatShortDay(ds,ts){ if(ds===ts) return "Oggi"; const [y,m,d]=ds.split("-").map(Number); return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"}); }
     function timeToMinutes(o){ const m=/^(\d{1,2}):(\d{2})$/.exec((o||"").trim()); return m?parseInt(m[1],10)*60+parseInt(m[2],10):0; }
+    function formatCountdown(startMs,nowMs){
+      const diffM=Math.round((startMs-nowMs)/60000);
+      if(diffM<=0) return "Tra poco";
+      if(diffM<60) return `Tra ${diffM}m`;
+      if(diffM<=180){ const h=Math.floor(diffM/60), r=diffM%60; return r?`Tra ${h}h ${r}m`:`Tra ${h}h`; }
+      return "";
+    }
 
     function isFastCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return /\b(?:tubi|pluto|golazo|fast)\b|bein\s*sports?\s*xtra/.test(s); }
     function isYouTubeCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return s.includes("youtube")||/\b(?:cayotv|ge\s*tv|caz[ée]\s*tv|rom[áa]rio\s*tv|jovem\s*pan|sportynet)\b/.test(s); }
     function isDaznCh(c){ const s=`${c.name} ${c.country}`.toLowerCase(); return s.includes("dazn"); }
 
-    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="MENA"?5:(EU_COUNTRIES.includes(p)?6:10)))); }
+    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="Svizzera"?3:(p==="MENA"?5:(EU_COUNTRIES.includes(p)?6:10))))); }
     function hydrateEvent(ev){
       const chans = (ev.broadcasts||[]).map(b=>{
-        const meta = channelsById[b.channel_id] || { id:b.channel_id, name:b.channel_id, country:"Europa", tier:b.tier||"pay", link:"#" };
+        const meta = channelsById[b.channel_id] || (unmappedChannelCount++, { id:b.channel_id, name:b.channel_id, country:"Europa", tier:b.tier||"pay", link:"#" });
         return { ...meta, tier:b.tier||meta.tier, pre_game_min:b.pre_game_min||0, source_kind:b.source_kind||"", prio:chPrio({ ...meta, tier:b.tier||meta.tier }) };
       }).sort((a,b)=>a.prio-b.prio||a.name.localeCompare(b.name));
       return {
@@ -667,7 +705,7 @@
         endMs: Date.parse(ev.end_utc_est),
         mins: timeToMinutes(ev.time_rome),
         channels: chans,
-        searchBlob: normSearch(`${ev.title} ${ev.competition} ${ev.sport} ${ev.venue} ${ev.note||""} ${chans.map(c=>`${c.name} ${c.country}`).join(" ")}`),
+        searchBlob: normSearch(`${ev.title} ${ev.competition} ${ev.sport} ${ev.venue||""} ${ev.note||""} ${chans.map(c=>`${c.name} ${c.country}`).join(" ")}`),
       };
     }
 
@@ -695,12 +733,69 @@
       return ev.mins>=1080;
     }
     function filterEvChannels(ev){ return ev.channels.filter(c=>matchesCountryCh(c,selectedCountry)&&(selectedTipo==="tutti"||c.tier===selectedTipo)); }
-    function isHiddenByManual(ev){ return manualHidden.some(h=>(!h.data||h.data===ev.date_rome)&&(!h.sport||h.sport.toLowerCase()===(ev.sport||"").toLowerCase())&&h.evento&&(ev.title||"").toLowerCase().includes(h.evento.toLowerCase())); }
+    function isHiddenByManual(ev){
+      return manualHidden.some(h=>{
+        if(h.id&&ev.id&&String(h.id)===String(ev.id)) return true;
+        return (!h.data||h.data===ev.date_rome)&&(!h.sport||h.sport.toLowerCase()===(ev.sport||"").toLowerCase())&&h.evento&&h.evento.length>=3&&(ev.title||"").toLowerCase().includes(h.evento.toLowerCase());
+      });
+    }
+    function isFavoriteEvent(ev){
+      if(favKeys.has(ev.id)) return true;
+      return favRules.some(r=>{
+        if(r.startsWith("sport:")) return ev.sport===r.slice(6);
+        const rn=normSearch(r);
+        return rn.length>=2&&ev.searchBlob.includes(rn);
+      });
+    }
 
-    function saveFilters(){ try{localStorage.setItem(STORAGE_KEY,JSON.stringify({sport:selectedSport,country:selectedCountry,timeSlot:selectedTimeSlot,tipo:selectedTipo,onlyFavorites,viewMode}));}catch(_){} }
+    function syncUrlParams(){
+      try{
+        const u=new URL(window.location.href), p=u.searchParams;
+        if(activeTab&&activeTab!=="tabGuida") p.set("tab",activeTab); else p.delete("tab");
+        if(selectedSport!=="Tutti") p.set("sport",selectedSport); else p.delete("sport");
+        if(selectedCountry!=="Tutti") p.set("country",selectedCountry); else p.delete("country");
+        if(selectedTipo!=="tutti") p.set("type",selectedTipo); else p.delete("type");
+        if(searchQuery.trim()) p.set("q",searchQuery.trim()); else p.delete("q");
+        history.replaceState(null,"",u.toString());
+      }catch(_){}
+    }
+    function saveFilters(){
+      try{
+        // Non salvare "live" / "next2h" per evitare schermate vuote il giorno dopo a mattina presto
+        const slotToSave=(selectedTimeSlot==="live"||selectedTimeSlot==="next2h")?"tutti":selectedTimeSlot;
+        localStorage.setItem(STORAGE_KEY,JSON.stringify({sport:selectedSport,country:selectedCountry,timeSlot:slotToSave,tipo:selectedTipo,onlyFavorites,viewMode}));
+      }catch(_){}
+      syncUrlParams();
+    }
     function saveFavs(){ try{localStorage.setItem(FAVS_KEY,JSON.stringify([...favKeys]));}catch(_){} }
-    function clearSearch(){ document.getElementById("searchInput").value=""; searchQuery=""; document.getElementById("searchClear").classList.remove("visible"); updateUI(); }
+    function saveFavRules(){ try{localStorage.setItem(FAV_RULES_KEY,JSON.stringify(favRules));}catch(_){} }
+    function clearSearch(){ document.getElementById("searchInput").value=""; searchQuery=""; document.getElementById("searchClear").classList.remove("visible"); syncUrlParams(); updateUI(); }
     function resetAllFilters(){ selectedSport="Tutti"; selectedCountry="Tutti"; selectedTimeSlot="tutti"; selectedTipo="tutti"; onlyFavorites=false; document.getElementById("timeSlotSelect").value="tutti"; document.querySelectorAll(".type-pill[data-type]").forEach(b=>b.classList.toggle("active",b.dataset.type==="tutti")); clearSearch(); selectedDay=getRomeNow().dateStr; saveFilters(); updateUI(); }
+
+    function downloadEventIcs(ev){
+      const fmtIcs=ms=>new Date(ms).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+      const escIcs=s=>String(s||"").replace(/\\/g,"\\\\").replace(/,/g,"\\,").replace(/;/g,"\\;").replace(/\n/g,"\\n");
+      const chNames=ev.channels.slice(0,6).map(c=>`${c.name} (${c.tier.toUpperCase()})`).join(", ");
+      const desc=[ev.competition,ev.note,`Canali: ${chNames}`].filter(Boolean).join(" | ");
+      const ics=[
+        "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GuidaTVSportiva//IT","BEGIN:VEVENT",
+        `UID:${ev.id}@guidatvsportiva`,
+        `DTSTAMP:${fmtIcs(Date.now())}`,
+        `DTSTART:${fmtIcs(ev.startMs)}`,
+        `DTEND:${fmtIcs(ev.endMs)}`,
+        `SUMMARY:${escIcs(`${ev.title} (${ev.sport})`)}`,
+        ev.venue?`LOCATION:${escIcs(ev.venue)}`:"",
+        `DESCRIPTION:${escIcs(desc)}`,
+        "END:VEVENT","END:VCALENDAR"
+      ].filter(Boolean).join("\r\n");
+      const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+      const a=document.createElement("a");
+      a.href=URL.createObjectURL(blob);
+      a.download=`${(ev.title||"evento").toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)}.ics`;
+      a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+      showToast("📅 Evento aggiunto (.ics)");
+    }
 
     const PLATFORM_OPTIONS = [
       ["Tutti","🌍 Tutte le nazioni"],
@@ -715,6 +810,26 @@
       ["ALL_DAZN","⚡ DAZN"]
     ];
 
+    function renderFavRulesBar(){
+      const bar=document.getElementById("favRulesBar");
+      bar.classList.toggle("open",onlyFavorites);
+      if(!onlyFavorites) return;
+      const sb=document.getElementById("favRuleSportBtn");
+      const spKey=selectedSport!=="Tutti"&&!SPORT_GROUPS[selectedSport]?`sport:${selectedSport}`:"";
+      if(spKey&&!favRules.includes(spKey)){
+        sb.style.display="inline-block";
+        sb.textContent=`⭐ Segui tutto ${selectedSport}`;
+        sb.onclick=()=>{ if(!favRules.includes(spKey)){ favRules.push(spKey); saveFavRules(); updateUI(); showToast(`⭐ Segui ${selectedSport}`); } };
+      } else {
+        sb.style.display="none";
+      }
+      const chips=document.getElementById("favRulesChips");
+      chips.innerHTML=favRules.length
+        ? favRules.map((r,idx)=>`<span class="fav-chip">${r.startsWith("sport:")?`🏆 ${escapeHtml(r.slice(6))}`:`🔍 ${escapeHtml(r)}`}<button type="button" data-del-rule="${idx}" title="Rimuovi">✕</button></span>`).join("")
+        : `<span style="font-size:.76rem;color:var(--muted);">Aggiungi una regola per seguire automaticamente tutte le gare di una squadra, un atleta, un canale o uno sport.</span>`;
+      chips.querySelectorAll("[data-del-rule]").forEach(b=>b.onclick=()=>{ favRules.splice(parseInt(b.dataset.delRule,10),1); saveFavRules(); updateUI(); });
+    }
+
     function renderControls(){
       const ss=document.getElementById("sportSelect"), uniq=[...new Set(allEvents.map(e=>e.sport))].sort();
       ss.innerHTML=`<option value="Tutti">🏆 Tutti gli sport</option>`;
@@ -723,24 +838,36 @@
       ss.value=(selectedSport==="Tutti"||SPORT_GROUPS[selectedSport]||uniq.includes(selectedSport))?selectedSport:(selectedSport="Tutti");
 
       const cs=document.getElementById("countrySelect");
-      cs.innerHTML=PLATFORM_OPTIONS.map(([v,lbl])=>`<option value="${v}">${lbl}</option>`).join("");
-      cs.value=PLATFORM_OPTIONS.some(([v])=>v===selectedCountry)?selectedCountry:(selectedCountry="Tutti");
+      const countryCnt={};
+      allEvents.forEach(ev=>{
+        if(isHiddenByManual(ev)) return;
+        const seenC=new Set();
+        ev.channels.forEach(c=>{ if(c.country&&!seenC.has(c.country)){ seenC.add(c.country); countryCnt[c.country]=(countryCnt[c.country]||0)+1; } });
+      });
+      const singleCountries=Object.keys(countryCnt).sort((a,b)=>a.localeCompare(b,"it"));
+      cs.innerHTML=PLATFORM_OPTIONS.map(([v,lbl])=>`<option value="${v}">${lbl}</option>`).join("")+
+        (singleCountries.length?`<optgroup label="🏳️ Singole nazioni e piattaforme">${singleCountries.map(c=>`<option value="${escapeHtml(c)}">${countryFlags[c]||"📺"} ${escapeHtml(c)} (${countryCnt[c]})</option>`).join("")}</optgroup>`:"");
+      const validCountries=new Set([...PLATFORM_OPTIONS.map(x=>x[0]),...singleCountries]);
+      if(!validCountries.has(selectedCountry)) selectedCountry="Tutti";
+      cs.value=selectedCountry;
 
       const {dateStr:todayStr, ms:nowMs}=getRomeNow(), daysList=getDaysList(todayStr);
       if(!daysList.some(d=>d.dateStr===selectedDay)) selectedDay=todayStr;
       const qN=normSearch(searchQuery.trim());
       const base=allEvents.filter(ev=>!isHiddenByManual(ev)&&matchesSport(ev,selectedSport)&&(!qN||ev.searchBlob.includes(qN)));
       const dCnt={};
-      base.forEach(ev=>{ if((!onlyFavorites||favKeys.has(ev.id))&&filterEvChannels(ev).length) dCnt[ev.date_rome]=(dCnt[ev.date_rome]||0)+1; });
-      const curDay=base.filter(ev=>ev.date_rome===selectedDay&&ev.channels.some(c=>matchesCountryCh(c,selectedCountry)));
+      base.forEach(ev=>{ if((!onlyFavorites||isFavoriteEvent(ev))&&filterEvChannels(ev).length) dCnt[ev.date_rome]=(dCnt[ev.date_rome]||0)+1; });
+      const curDay=base.filter(ev=>ev.date_rome===selectedDay&&(!onlyFavorites||isFavoriteEvent(ev))&&ev.channels.some(c=>matchesCountryCh(c,selectedCountry)));
       document.querySelector('[data-type="tutti"]').textContent=`🌍 Tutti (${curDay.length})`;
       document.querySelector('[data-type="free"]').textContent=`🆓 Solo Free (${curDay.filter(e=>e.channels.some(c=>matchesCountryCh(c,selectedCountry)&&c.tier==="free")).length})`;
       document.querySelector('[data-type="pay"]').textContent=`💎 Solo Pay TV (${curDay.filter(e=>e.channels.some(c=>matchesCountryCh(c,selectedCountry)&&c.tier==="pay")).length})`;
-      const liveNow=base.filter(e=>nowMs>=e.startMs&&nowMs<=e.endMs&&filterEvChannels(e).length).length;
+      const liveNow=base.filter(e=>(!onlyFavorites||isFavoriteEvent(e))&&nowMs>=e.startMs&&nowMs<=e.endMs&&filterEvChannels(e).length).length;
       document.getElementById("liveNowBtn").textContent=`🔴 In onda ora (${liveNow})`;
       document.getElementById("liveNowBtn").classList.toggle("active-live",selectedTimeSlot==="live");
-      document.getElementById("favOnlyBtn").textContent=`⭐ Preferiti${favKeys.size?` (${favKeys.size})`:""}`;
+      const totalFavs=favKeys.size+favRules.length;
+      document.getElementById("favOnlyBtn").textContent=`⭐ Preferiti${totalFavs?` (${totalFavs})`:""}`;
       document.getElementById("favOnlyBtn").classList.toggle("active-fav",onlyFavorites);
+      renderFavRulesBar();
       document.querySelectorAll("[data-set-tvview]").forEach(b=>b.classList.toggle("active",b.dataset.setTvview===viewMode));
       const hs=document.getElementById("heroStatsPill");
       hs.textContent=`📡 ${allEvents.length} Dirette • ${new Set(allEvents.flatMap(e=>e.channels.map(c=>c.id))).size} Canali`;
@@ -757,7 +884,7 @@
 
     function buildChRow(c){
       const isPay=c.tier==="pay", isDazn=isDaznCh(c)&&!isPay, pre=c.pre_game_min>0?` <span class="channel-time">• pre -${c.pre_game_min}m</span>`:"";
-      return `<a class="channel-row ${isDazn?"dazn":(!isPay&&ITALIA_COUNTRIES.includes(c.country)?"it-free":"")}" href="${escapeHtml(c.link||"#")}" target="_blank" rel="noopener"><span class="channel-name">${countryFlags[c.country]||"📺"} ${escapeHtml(c.name)}${pre}</span><span class="ch-badge ${isPay?"pay":"free"}">${isPay?"PAY ↗":"FREE ↗"}</span></a>`;
+      return `<a class="channel-row ${isDazn?"dazn":(!isPay&&ITALIA_COUNTRIES.includes(c.country)?"it-free":"")}" href="${escapeHtml(safeUrl(c.link))}" target="_blank" rel="noopener"><span class="channel-name">${countryFlags[c.country]||"📺"} ${escapeHtml(c.name)}${pre}</span><span class="ch-badge ${isPay?"pay":"free"}">${isPay?"PAY ↗":"FREE ↗"}</span></a>`;
     }
     function renderPane(chans){
       const p=chans.slice(0,PREVIEW_CHANNELS_COUNT), ex=chans.slice(PREVIEW_CHANNELS_COUNT);
@@ -766,24 +893,26 @@
 
     function renderEvents(){
       const container=document.getElementById("eventsContainer"), qN=normSearch(searchQuery.trim());
-      const isGlobal=qN.length>=2||selectedTimeSlot==="live"||selectedTimeSlot==="next2h";
+      const isGlobal=qN.length>=2||selectedTimeSlot==="live"||selectedTimeSlot==="next2h"||onlyFavorites;
       const {dateStr:todayStr, ms:nowMs}=getRomeNow();
       document.getElementById("dayFilters").classList.toggle("dimmed",isGlobal);
       document.getElementById("resetFiltersBtn").classList.toggle("visible",selectedSport!=="Tutti"||selectedCountry!=="Tutti"||selectedTimeSlot!=="tutti"||selectedTipo!=="tutti"||onlyFavorites||qN.length>0);
 
       const prepared=allEvents
-        .filter(ev=>!isHiddenByManual(ev)&&matchesSport(ev,selectedSport)&&(isGlobal||ev.date_rome===selectedDay)&&(!onlyFavorites||favKeys.has(ev.id))&&(!qN||ev.searchBlob.includes(qN)))
+        .filter(ev=>!isHiddenByManual(ev)&&matchesSport(ev,selectedSport)&&(isGlobal||ev.date_rome===selectedDay)&&(!onlyFavorites||isFavoriteEvent(ev))&&(!qN||ev.searchBlob.includes(qN)))
         .map(ev=>{
           const visCh=filterEvChannels(ev);
           const durMs=Math.max(1,ev.endMs-ev.startMs);
           const isLive=nowMs>=ev.startMs&&nowMs<=ev.endMs;
           const isConcluded=nowMs>ev.endMs;
-          return { ...ev, visCh, isLive, isConcluded, elapsedMins:isLive?Math.round((nowMs-ev.startMs)/60000):0, livePct:isLive?Math.min(100,Math.round((nowMs-ev.startMs)/durMs*100)):0 };
+          const countdown=!isLive&&!isConcluded?formatCountdown(ev.startMs,nowMs):"";
+          return { ...ev, visCh, isLive, isConcluded, countdown, elapsedMins:isLive?Math.round((nowMs-ev.startMs)/60000):0, livePct:isLive?Math.min(100,Math.round((nowMs-ev.startMs)/durMs*100)):0 };
         })
         .filter(ev=>ev.visCh.length>0&&matchesTimeSlot(ev,selectedTimeSlot,nowMs));
 
       const active=prepared.filter(e=>!(e.isConcluded&&selectedTimeSlot==="tutti")), concl=prepared.filter(e=>e.isConcluded&&selectedTimeSlot==="tutti");
-      document.getElementById("resultsCount").textContent=`${isGlobal?(selectedTimeSlot==="live"?"In onda ora":(selectedTimeSlot==="next2h"?"Prossime 2 ore":"3 giorni")):formatShortDay(selectedDay,todayStr)}: ${active.length} dirette verificate${concl.length?` • ${concl.length} concluse`:""}`;
+      const scopeLbl=isGlobal?(selectedTimeSlot==="live"?"In onda ora":(selectedTimeSlot==="next2h"?"Prossime 2 ore":(onlyFavorites?"Preferiti (3 giorni)":"3 giorni"))):formatShortDay(selectedDay,todayStr);
+      document.getElementById("resultsCount").textContent=`${scopeLbl}: ${active.length} dirette verificate${concl.length?` • ${concl.length} concluse`:""}`;
       container.innerHTML="";
       if(!active.length&&!concl.length){ container.innerHTML=`<div class="empty-msg">😕 Nessuna diretta verificata con questi filtri.</div>`; return; }
 
@@ -798,12 +927,13 @@
 
           if(viewMode==="timeline"){
             el.className=`tl-row ${!isC&&ev.isLive?"live-card":""} ${isC?"concluded":""}`;
-            el.innerHTML=`<div class="tl-time"><span class="time-badge">${ev.time_rome}</span>${ev.isLive?`<span class="live-badge">LIVE • ${ev.elapsedMins}'</span>`:""}</div><div class="tl-main"><div class="tl-meta">${sportIcons[ev.sport]||"🏅"} ${escapeHtml(ev.sport)} ${ev.competition?`• ${escapeHtml(ev.competition)}`:""}</div><div class="tl-title">${escapeHtml(ev.title)}</div></div><button type="button" class="tl-chans-toggle">📺 Canali (${ev.visCh.length}) ▾</button><div class="tl-actions">${isAdmin?`<button type="button" class="mini-icon-btn admin-hide-btn">🗑️</button>`:""}<button type="button" class="mini-icon-btn fav-btn ${isFav?"fav-on":""}">${isFav?"★":"☆"}</button></div><div class="tl-chans-panel">${ev.visCh.map(c=>`<a class="tl-pill ${c.tier}" href="${escapeHtml(c.link||"#")}" target="_blank" rel="noopener">${countryFlags[c.country]||"📺"} ${escapeHtml(c.name)} <span style="opacity:.75;">${c.tier==="pay"?"PAY":"FREE"} ↗</span></a>`).join("")}</div>`;
+            el.innerHTML=`<div class="tl-time"><span class="time-badge">${ev.time_rome}</span>${ev.isLive?`<span class="live-badge">LIVE • ${ev.elapsedMins}'</span>`:(ev.countdown?`<span class="sched-badge soon">${ev.countdown}</span>`:"")}</div><div class="tl-main"><div class="tl-meta">${sportIcons[ev.sport]||"🏅"} ${escapeHtml(ev.sport)} ${ev.competition?`• ${escapeHtml(ev.competition)}`:""}</div><div class="tl-title">${escapeHtml(ev.title)}</div></div><button type="button" class="tl-chans-toggle">📺 Canali (${ev.visCh.length}) ▾</button><div class="tl-actions">${isAdmin?`<button type="button" class="mini-icon-btn admin-hide-btn" title="Nascondi">🗑️</button>`:""}<button type="button" class="mini-icon-btn ics-btn" title="Aggiungi al calendario (.ics)">📅</button><button type="button" class="mini-icon-btn fav-btn ${isFav?"fav-on":""}" title="Preferito">${isFav?"★":"☆"}</button></div><div class="tl-chans-panel">${ev.visCh.map(c=>`<a class="tl-pill ${c.tier}" href="${escapeHtml(safeUrl(c.link))}" target="_blank" rel="noopener">${countryFlags[c.country]||"📺"} ${escapeHtml(c.name)} <span style="opacity:.75;">${c.tier==="pay"?"PAY":"FREE"} ↗</span></a>`).join("")}</div>`;
             const tbtn=el.querySelector(".tl-chans-toggle"), panel=el.querySelector(".tl-chans-panel");
             tbtn.onclick=()=>{ const open=panel.classList.toggle("open"); tbtn.textContent=open?`📺 Nascondi canali ▴`:`📺 Canali (${ev.visCh.length}) ▾`; };
           } else {
+            const schedTxt=ev.countdown?`⏱️ ${ev.countdown}`:"🕒 In programma";
             el.className=`card ${!isC&&ev.isLive?"live-card":""} ${isC?"concluded":""}`;
-            el.innerHTML=`<div><div class="card-top"><span class="time-badge">${ev.time_rome}</span><div class="card-actions-top">${isAdmin?`<button type="button" class="mini-icon-btn admin-hide-btn" title="Nascondi">🗑️</button>`:""}<button type="button" class="mini-icon-btn fav-btn ${isFav?"fav-on":""}">${isFav?"★":"☆"}</button></div><div class="card-status-slot">${!isC&&ev.isLive?`<span class="live-badge"><span class="live-dot"></span>IN ONDA • ${ev.elapsedMins}'</span>`:(isC?`<span class="sched-badge">🏁 Concluso</span>`:`<span class="sched-badge">🕒 In programma</span>`)}<span class="verif-badge ${vb.cls}">${vb.label}</span></div><div class="card-sport-slot"><span class="sport-tag">${sportIcons[ev.sport]||"🏅"} ${escapeHtml(ev.sport)}</span></div></div>${!isC&&ev.isLive?`<div class="live-progress"><div class="live-progress-bar" style="width:${ev.livePct}%"></div></div>`:""}${ev.competition?`<div class="comp-name">${escapeHtml(ev.competition)}</div>`:""}<div class="event-title">${escapeHtml(ev.title)}</div>${ev.note?`<div class="event-desc">ℹ️ ${escapeHtml(ev.note)}</div>`:""}</div>${both?`<div class="card-tabs"><button type="button" class="card-tab-btn active-free" data-tab="free">Free (${freeC.length})</button><button type="button" class="card-tab-btn" data-tab="pay">Pay TV (${payC.length})</button></div>`:""}<div class="card-channels ${both?"":"no-tabs"}">${freeC.length?`<div class="channel-pane" data-pane="free">${renderPane(freeC)}</div>`:""}${payC.length?`<div class="channel-pane ${freeC.length?"hidden":""}" data-pane="pay">${renderPane(payC)}</div>`:""}</div>`;
+            el.innerHTML=`<div><div class="card-top"><span class="time-badge">${ev.time_rome}</span><div class="card-actions-top">${isAdmin?`<button type="button" class="mini-icon-btn admin-hide-btn" title="Nascondi">🗑️</button>`:""}<button type="button" class="mini-icon-btn ics-btn" title="Aggiungi al calendario (.ics)">📅</button><button type="button" class="mini-icon-btn fav-btn ${isFav?"fav-on":""}" title="Preferito">${isFav?"★":"☆"}</button></div><div class="card-status-slot">${!isC&&ev.isLive?`<span class="live-badge"><span class="live-dot"></span>IN ONDA • ${ev.elapsedMins}'</span>`:(isC?`<span class="sched-badge">🏁 Concluso</span>`:`<span class="sched-badge ${ev.countdown?"soon":""}">${schedTxt}</span>`)}<span class="verif-badge ${vb.cls}">${vb.label}</span></div><div class="card-sport-slot"><span class="sport-tag">${sportIcons[ev.sport]||"🏅"} ${escapeHtml(ev.sport)}</span></div></div>${!isC&&ev.isLive?`<div class="live-progress"><div class="live-progress-bar" style="width:${ev.livePct}%"></div></div>`:""}${ev.competition?`<div class="comp-name">${escapeHtml(ev.competition)}</div>`:""}<div class="event-title">${escapeHtml(ev.title)}</div>${ev.note?`<div class="event-desc">ℹ️ ${escapeHtml(ev.note)}</div>`:""}</div>${both?`<div class="card-tabs"><button type="button" class="card-tab-btn active-free" data-tab="free">Free (${freeC.length})</button><button type="button" class="card-tab-btn" data-tab="pay">Pay TV (${payC.length})</button></div>`:""}<div class="card-channels ${both?"":"no-tabs"}">${freeC.length?`<div class="channel-pane" data-pane="free">${renderPane(freeC)}</div>`:""}${payC.length?`<div class="channel-pane ${freeC.length?"hidden":""}" data-pane="pay">${renderPane(payC)}</div>`:""}</div>`;
             el.querySelectorAll(".toggle-channels-btn").forEach(b=>{ const box=b.previousElementSibling, cl=b.textContent; b.onclick=()=>{ b.textContent=box.classList.toggle("open")?"Mostra meno ▴":cl; }; });
             if(both){
               const bf=el.querySelector('[data-tab="free"]'), bp=el.querySelector('[data-tab="pay"]'), pf=el.querySelector('[data-pane="free"]'), pp=el.querySelector('[data-pane="pay"]');
@@ -812,6 +942,7 @@
             }
           }
           el.querySelector(".fav-btn").onclick=()=>{ if(favKeys.has(ev.id)) favKeys.delete(ev.id); else favKeys.add(ev.id); saveFavs(); updateUI(); };
+          el.querySelector(".ics-btn").onclick=()=>downloadEventIcs(ev);
           const hb=el.querySelector(".admin-hide-btn"); if(hb) hb.onclick=()=>adminHideEvent(ev);
           wrap.appendChild(el);
         });
@@ -834,36 +965,77 @@
     }
 
     function updateUI(){ renderControls(); renderEvents(); }
-    try{ const s=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}"); if(s.sport) selectedSport=s.sport; if(s.country) selectedCountry=s.country; if(s.timeSlot) selectedTimeSlot=s.timeSlot; if(s.tipo) selectedTipo=s.tipo; if(s.onlyFavorites) onlyFavorites=true; if(s.viewMode&&TV_VIEWS.some(v=>v.id===s.viewMode)) viewMode=s.viewMode; }catch(_){}
+    try{
+      const s=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");
+      if(s.sport) selectedSport=s.sport;
+      if(s.country) selectedCountry=s.country;
+      if(s.timeSlot&&s.timeSlot!=="live"&&s.timeSlot!=="next2h") selectedTimeSlot=s.timeSlot;
+      if(s.tipo) selectedTipo=s.tipo;
+      if(s.onlyFavorites) onlyFavorites=true;
+      if(s.viewMode&&TV_VIEWS.some(v=>v.id===s.viewMode)) viewMode=s.viewMode;
+    }catch(_){}
     try{ favKeys=new Set(JSON.parse(localStorage.getItem(FAVS_KEY)||"[]")); }catch(_){}
+
+    // Ripristina eventuali filtri condivisi via URL (?sport=...&country=...&type=...&q=...&tab=...)
+    try{
+      const up=new URLSearchParams(window.location.search);
+      if(up.get("sport")) selectedSport=up.get("sport");
+      if(up.get("country")) selectedCountry=up.get("country");
+      if(up.get("type")&&["tutti","free","pay"].includes(up.get("type"))) selectedTipo=up.get("type");
+      if(up.get("q")) searchQuery=up.get("q");
+      if(up.get("tab")&&document.getElementById(up.get("tab"))) activeTab=up.get("tab");
+    }catch(_){}
+
     mountTvStyleBar();
     mountNewsStyleBars();
+
+    if(searchQuery){ document.getElementById("searchInput").value=searchQuery; document.getElementById("searchClear").classList.add("visible"); }
+    if(selectedTimeSlot!=="tutti") document.getElementById("timeSlotSelect").value=selectedTimeSlot;
+    document.querySelectorAll(".type-pill[data-type]").forEach(x=>x.classList.toggle("active",x.dataset.type===selectedTipo));
+
     document.getElementById("sportSelect").onchange=e=>{ selectedSport=e.target.value; saveFilters(); updateUI(); };
     document.getElementById("countrySelect").onchange=e=>{ selectedCountry=e.target.value; saveFilters(); updateUI(); };
     document.getElementById("timeSlotSelect").onchange=e=>{ selectedTimeSlot=e.target.value; saveFilters(); updateUI(); };
     document.getElementById("liveNowBtn").onclick=()=>{ selectedTimeSlot=selectedTimeSlot==="live"?"tutti":"live"; document.getElementById("timeSlotSelect").value=selectedTimeSlot; saveFilters(); updateUI(); };
     document.getElementById("favOnlyBtn").onclick=()=>{ onlyFavorites=!onlyFavorites; saveFilters(); updateUI(); };
-    document.getElementById("searchInput").oninput=e=>{ searchQuery=e.target.value; document.getElementById("searchClear").classList.toggle("visible",!!searchQuery); updateUI(); };
+    document.getElementById("favRuleAddBtn").onclick=()=>{
+      const inp=document.getElementById("favRuleInp"), val=inp.value.trim();
+      if(val.length<2){ showToast("⚠️ Scrivi almeno 2 caratteri"); return; }
+      if(!favRules.some(r=>r.toLowerCase()===val.toLowerCase())){ favRules.push(val); saveFavRules(); updateUI(); showToast(`⭐ Segui "${val}"`); }
+      inp.value="";
+    };
+    document.getElementById("favRuleInp").onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); document.getElementById("favRuleAddBtn").click(); } };
+
+    const onTvSearchDebounced=debounce(()=>{ syncUrlParams(); updateUI(); },120);
+    document.getElementById("searchInput").oninput=e=>{ searchQuery=e.target.value; document.getElementById("searchClear").classList.toggle("visible",!!searchQuery); onTvSearchDebounced(); };
     document.getElementById("searchClear").onclick=clearSearch;
     document.getElementById("resetFiltersBtn").onclick=resetAllFilters;
     document.querySelectorAll(".type-pill[data-type]").forEach(b=>b.onclick=()=>{ selectedTipo=b.dataset.type; document.querySelectorAll(".type-pill[data-type]").forEach(x=>x.classList.toggle("active",x===b)); saveFilters(); updateUI(); });
     window.addEventListener("scroll",()=>document.getElementById("scrollTopBtn").classList.toggle("visible",window.scrollY>450),{passive:true});
     document.getElementById("scrollTopBtn").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 
+    // Ticker automatico ogni 60s per aggiornare minuti IN ONDA, progress bar e countdown
+    setInterval(()=>{
+      if(document.visibilityState==="visible"&&activeTab==="tabGuida"&&allEvents.length) updateUI();
+    },60000);
+
     async function loadDataWithRetry(attempt = 1) {
       try {
         if (window.location.protocol === "file:") {
-          throw new Error("Stai aprendo il file in locale (file://). I browser bloccano le fetch() per sicurezza CORS: avvia un server locale o visita il sito online su GitHub Pages.");
+          throw new Error("Stai aprendo il file in locale (file://). Avvia un server locale o visita il sito online su GitHub Pages.");
         }
 
-        const [chRes, evRes, healthRes, manRes] = await Promise.all([
-          fetch(`data/channels.json?v=${Date.now()}`),
-          fetch(`data/events.json?v=${Date.now()}`),
-          fetch(`data/health.json?v=${Date.now()}`).catch(() => null),
-          fetch(`manual_events.json?v=${Date.now()}`).catch(() => null),
+        // Carica prima health.json (leggerissimo) per usare generated_at_utc come cache-key su channels/events
+        const healthRes = await fetch(`data/health.json?v=${Date.now()}`, { cache: "no-store" }).catch(() => null);
+        const health = healthRes && healthRes.ok ? await healthRes.json().catch(() => null) : null;
+        cacheVersion = encodeURIComponent(health?.generated_at_utc || String(Date.now()));
+
+        const [chRes, evRes, manRes] = await Promise.all([
+          fetch(`data/channels.json?v=${cacheVersion}`),
+          fetch(`data/events.json?v=${cacheVersion}`),
+          fetch(`manual_events.json?v=${Date.now()}`, { cache: "no-store" }).catch(() => null),
         ]);
 
-        // Se GitHub Pages sta aggiornando i file in questo preciso secondo, ritenta silenziosamente
         if ((!evRes.ok || !chRes.ok) && attempt < 3) {
           await new Promise(res => setTimeout(res, 1800));
           return loadDataWithRetry(attempt + 1);
@@ -872,13 +1044,15 @@
         if (!evRes.ok) throw new Error(`data/events.json non disponibile (HTTP ${evRes.status})`);
         if (!chRes.ok) throw new Error(`data/channels.json non disponibile (HTTP ${chRes.status})`);
 
-        const chD = await chRes.json();
-        const evD = await evRes.json();
-        const health = healthRes && healthRes.ok ? await healthRes.json().catch(() => null) : null;
-        const manD = manRes && manRes.ok ? await manRes.json().catch(() => ({ nascosti: [] })) : { nascosti: [] };
+        const [chD, evD, manD] = await Promise.all([
+          chRes.json(),
+          evRes.json(),
+          manRes && manRes.ok ? manRes.json().catch(() => ({ nascosti: [] })) : { nascosti: [] },
+        ]);
 
         channelsById = Object.fromEntries(((chD && chD.channels) || (Array.isArray(chD) ? chD : [])).map(c => [c.id, c]));
         manualHidden = Array.isArray(manD?.nascosti) ? manD.nascosti : [];
+        unmappedChannelCount = 0;
         allEvents = ((evD && evD.events) || (Array.isArray(evD) ? evD : [])).map(hydrateEvent);
         updateUI();
 
@@ -890,7 +1064,7 @@
           const h = document.getElementById("adminHealthSummary");
           if (h) {
             h.style.display = "block";
-            h.innerHTML = `<strong>🩺 Pipeline v2 (${health.duration_sec}s):</strong> ${health.events_count} eventi • ${health.fixtures_count} fixture • Fonti OK/Warn/Dead: ${health.sources_ok}/${health.sources_warn}/${health.sources_dead}${rej ? `<br><strong>🛡️ Scarti anti-replica:</strong> ${escapeHtml(rej)}` : ""}`;
+            h.innerHTML = `<strong>🩺 Pipeline v2 (${escapeHtml(health.duration_sec)}s):</strong> ${escapeHtml(health.events_count)} eventi • ${escapeHtml(health.fixtures_count)} fixture • Fonti OK/Warn/Dead: ${escapeHtml(health.sources_ok)}/${escapeHtml(health.sources_warn)}/${escapeHtml(health.sources_dead)}${unmappedChannelCount?` • ⚠️ Canali non mappati: ${unmappedChannelCount}`:""}${rej ? `<br><strong>🛡️ Scarti anti-replica:</strong> ${escapeHtml(rej)}` : ""}`;
           }
         }
       } catch (err) {
@@ -906,38 +1080,62 @@
 
     loadDataWithRetry();
 
+    function encodeUtf8Base64(str){
+      const bytes=new TextEncoder().encode(str);
+      let bin="";
+      bytes.forEach(b=>{ bin+=String.fromCharCode(b); });
+      return btoa(bin);
+    }
+    function decodeUtf8Base64(b64){
+      const bin=atob(b64.replace(/\s+/g,""));
+      const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
     function refreshAdminUI(){ const t=(localStorage.getItem(GH_PAT_KEY)||"").trim(); document.getElementById("adminAuthStatus").textContent=t?"🔓 Token attivo":"🔒 Token non impostato"; if(!document.getElementById("admData").value) document.getElementById("admData").value=getRomeNow().dateStr; }
-    async function ghUpdateManualBox(fn){
+    async function ghUpdateManualBox(fn, attempt=1){
       const pat=(localStorage.getItem(GH_PAT_KEY)||"").trim(); if(!pat) throw new Error("Token mancante");
       const api=`https://api.github.com/repos/${GH_REPO}/contents/${MANUAL_FILE}`, hdrs={"Authorization":`Bearer ${pat}`,"Accept":"application/vnd.github+json","Content-Type":"application/json"};
       let cur={aggiunti:[],nascosti:[]}, sha=null;
       const gr=await fetch(`${api}?ref=main&v=${Date.now()}`,{headers:hdrs});
-      if(gr.ok){ const gj=await gr.json(); sha=gj.sha; cur=JSON.parse(decodeURIComponent(escape(atob((gj.content||"").replace(/\s+/g,""))))); }
+      if(gr.ok){
+        const gj=await gr.json();
+        sha=gj.sha;
+        cur=JSON.parse(decodeUtf8Base64(gj.content||"e30="));
+        if(!Array.isArray(cur.aggiunti)) cur.aggiunti=[];
+        if(!Array.isArray(cur.nascosti)) cur.nascosti=[];
+      } else if(gr.status!==404){
+        throw new Error(`Errore lettura GitHub HTTP ${gr.status}`);
+      }
       fn(cur);
-      const body={message:"✍️ Update manuale",content:btoa(unescape(encodeURIComponent(JSON.stringify(cur,null,2)))),branch:"main"}; if(sha) body.sha=sha;
-      const pr=await fetch(api,{method:"PUT",headers:hdrs,body:JSON.stringify(body)}); if(!pr.ok) throw new Error(`Errore GitHub ${pr.status}`);
+      const body={message:"✍️ Update manuale",content:encodeUtf8Base64(JSON.stringify(cur,null,2)),branch:"main"};
+      if(sha) body.sha=sha;
+      const pr=await fetch(api,{method:"PUT",headers:hdrs,body:JSON.stringify(body)});
+      if(pr.status===409&&attempt<2) return ghUpdateManualBox(fn,attempt+1);
+      if(!pr.ok) throw new Error(`Errore GitHub ${pr.status}`);
       manualHidden=cur.nascosti||[]; updateUI();
     }
-    async function adminHideEvent(ev){ if(!confirm(`Nascondere "${ev.title}"?`)) return; try{ await ghUpdateManualBox(b=>{ b.nascosti.push({data:ev.date_rome,sport:ev.sport,evento:ev.title}); }); showToast("🗑️ Nascosto!"); }catch(e){ showToast("❌ "+e.message); } }
+    async function adminHideEvent(ev){ if(!confirm(`Nascondere "${ev.title}"?`)) return; try{ await ghUpdateManualBox(b=>{ b.nascosti.push({id:ev.id,data:ev.date_rome,sport:ev.sport,evento:ev.title}); }); showToast("🗑️ Nascosto!"); }catch(e){ showToast("❌ "+e.message); } }
     document.getElementById("adminToggleBtn").onclick=()=>{ document.getElementById("adminBox").classList.toggle("open"); refreshAdminUI(); };
     document.getElementById("adminSaveTokenBtn").onclick=()=>{ const v=document.getElementById("adminTokenInp").value.trim(); if(v){localStorage.setItem(GH_PAT_KEY,v); document.getElementById("adminTokenInp").value=""; refreshAdminUI(); updateUI(); showToast("🔓 Token salvato!");} };
     document.getElementById("adminClearTokenBtn").onclick=()=>{ localStorage.removeItem(GH_PAT_KEY); refreshAdminUI(); updateUI(); };
     document.getElementById("adminAddBtn").onclick=async()=>{
       const data=document.getElementById("admData").value||getRomeNow().dateStr, ora=document.getElementById("admOra").value||"18:00", sport=document.getElementById("admSport").value.trim()||"Calcio", competizione=document.getElementById("admComp").value.trim()||sport, evento=document.getElementById("admEvento").value.trim(), canale=document.getElementById("admCanale").value.trim(), paese=document.getElementById("admPaese").value.trim()||"Italia", tipo=document.getElementById("admTipo").value, link=document.getElementById("admLink").value.trim();
       if(!evento||!canale||!/^https?:\/\//i.test(link)){ showToast("⚠️ Inserisci Evento, Canale e Link ufficiale!"); return; }
-      try{ await ghUpdateManualBox(b=>{ b.aggiunti.push({data,ora,sport,competizione,evento,paese,canale,link,tipo}); }); showToast("✅ Salvato su GitHub! Entrerà al prossimo run."); }catch(e){ showToast("❌ "+e.message); }
+      try{ await ghUpdateManualBox(b=>{ b.aggiunti.push({data,ora,sport,competizione,evento,paese,canale,link,tipo}); }); showToast("✅ Salvato su GitHub! Il deploy parte in automatico."); }catch(e){ showToast("❌ "+e.message); }
     };
 
     // ===== SEZIONI NOTIZIE =====
     let dirittiData=null, dirittiCat="Tutti", dirittiQ="", notizieData=null, notizieCat="Tutti", notizieSub="Tutti", notizieQ="";
     let mercatoData=null, mercatoCat="Tutti", mercatoQ="", usaData=null, usaCat="Tutti", usaQ="", fantasyData=null, fantasyCat="Tutti", fantasyQ="", savedCat="Tutti", savedQ="";
     const NEWS_MESI_IT=["GEN","FEB","MAR","APR","MAG","GIU","LUG","AGO","SET","OTT","NOV","DIC"];
+
     function formatNewsDateTime(x){ if(x.ts){ const m=Object.fromEntries(new Intl.DateTimeFormat("it-IT",{timeZone:"Europe/Rome",day:"2-digit",month:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date(Number(x.ts)*1000)).map(p=>[p.type,p.value])); return `${m.day} ${NEWS_MESI_IT[Math.max(0,parseInt(m.month,10)-1)]} • ${m.hour}:${m.minute}`; } return [x.data_str,x.ora_str].filter(Boolean).join(" • "); }
     function bmBtn(x){ const s=isBookmarked(x); return `<button type="button" class="news-bm-btn ${s?"saved":""}" data-bm-key="${escapeHtml(getBmKey(x))}">${s?"🔖 Salvato":"🔖 Salva"}</button>`; }
     function renderSingleArt(x,lbl,cls,cName){
-      const dt=formatNewsDateTime(x), href=escapeHtml(x.url||x.link||"#"), src=escapeHtml(x.fonte||""), chs=(x.canali&&x.canali.length)?`<div class="news-ch-row">${x.canali.map(c=>`<span class="news-ch-chip">📺 ${escapeHtml(c)}</span>`).join("")}</div>`:"";
+      const dt=formatNewsDateTime(x), href=escapeHtml(safeUrl(x.url||x.link)), src=escapeHtml(x.fonte||""), chs=(x.canali&&x.canali.length)?`<div class="news-ch-row">${x.canali.map(c=>`<span class="news-ch-chip">📺 ${escapeHtml(c)}</span>`).join("")}</div>`:"";
       if(newsLayout==="list") return `<article class="news-row-b"><div class="news-b-left"><span class="news-date-pill">${dt||"—"}</span><div class="news-src-pill">${src}</div></div><div class="news-b-main"><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener">${escapeHtml(x.titolo)}</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}</div><div style="display:flex;gap:6px;align-items:center;"><span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span>${bmBtn(x)}</div></article>`;
-      return `<article class="${cName} ${x.italia?"ita-card":""}"><div class="news-card-top"><div class="news-card-meta">${dt?`<span class="news-date-pill">${dt}</span>`:""}${x.italia?`<span class="news-ita-badge">🇮🇹 ITALIA</span>`:""}<span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span></div>${bmBtn(x)}</div><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener">${escapeHtml(x.titolo)}</a><a class="news-link-a" href="${href}" target="_blank" rel="noopener">↗</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}<div class="news-card-foot"><span class="news-src-pill">${src}</span>${chs}</div></article>`;
+      return `<article class="${cName} ${x.italia?"ita-card":""}"><div class="news-card-top"><div class="news-card-meta">${dt?`<span class="news-date-pill">${dt}</span>`:""}${x.italia?`<span class="news-ita-badge">🇮🇹 ITALIA</span>`:""}<span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span></div>${bmBtn(x)}</div><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener">${escapeHtml(x.titolo)} ↗</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}<div class="news-card-foot"><span class="news-src-pill">${src}</span>${chs}</div></article>`;
     }
     function renderNewsInto(cId,items,secKey,secLbl,metaFn){
       const box=document.getElementById(cId); if(!items.length){ box.innerHTML=`<div class="empty-msg">Nessun articolo per questi filtri.</div>`; return; }
@@ -945,53 +1143,75 @@
       if(newsLayout==="magazine"){ box.innerHTML=`<div class="news-mag">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-mag-hero");}).join("")}</div>`; }
       else if(newsLayout==="list"){ box.innerHTML=`<div class="news-list-b">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-row-b");}).join("")}</div>`; }
       else if(newsLayout==="timeline"){ box.innerHTML=`<div class="news-tl-wrap">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-tl-item");}).join("")}</div>`; }
-      else if(newsLayout==="split"){ let idx=splitActiveIdx[secKey]||0; if(idx>=items.length) idx=0; const cur=items[idx]; box.innerHTML=`<div class="news-split"><div class="news-split-list">${items.map((x,i)=>`<button type="button" class="news-split-item ${i===idx?"active":""}" data-sp-idx="${i}"><span class="news-date-pill">${formatNewsDateTime(x)}</span><div style="font-weight:750;">${escapeHtml(x.titolo)}</div></button>`).join("")}</div><div class="news-split-preview"><div class="news-card-title">${escapeHtml(cur.titolo)}</div><div class="news-card-desc">${escapeHtml(cur.riassunto||"")}</div><a class="news-split-cta" href="${escapeHtml(cur.url||"#")}" target="_blank" rel="noopener">Leggi articolo ↗</a></div></div>`; box.querySelectorAll("[data-sp-idx]").forEach(b=>b.onclick=()=>{ splitActiveIdx[secKey]=parseInt(b.dataset.spIdx,10); renderNewsInto(cId,items,secKey,secLbl,metaFn); }); return; }
+      else if(newsLayout==="split"){
+        let idx=splitActiveIdx[secKey]||0; if(idx>=items.length) idx=0; const cur=items[idx];
+        box.innerHTML=`<div class="news-split"><div class="news-split-list">${items.map((x,i)=>`<button type="button" class="news-split-item ${i===idx?"active":""}" data-sp-idx="${i}"><span class="news-date-pill">${formatNewsDateTime(x)}</span><div style="font-weight:750;">${escapeHtml(x.titolo)}</div></button>`).join("")}</div><div class="news-split-preview"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><span class="news-src-pill">${escapeHtml(cur.fonte||"")} • ${formatNewsDateTime(cur)}</span>${bmBtn(cur)}</div><div class="news-card-title">${escapeHtml(cur.titolo)}</div><div class="news-card-desc">${escapeHtml(cur.riassunto||"")}</div><a class="news-split-cta" href="${escapeHtml(safeUrl(cur.url||cur.link))}" target="_blank" rel="noopener">Leggi articolo ↗</a></div></div>`;
+        box.querySelectorAll("[data-sp-idx]").forEach(b=>b.onclick=()=>{ splitActiveIdx[secKey]=parseInt(b.dataset.spIdx,10); renderNewsInto(cId,items,secKey,secLbl,metaFn); });
+      }
       else { box.innerHTML=`<div class="news-grid">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-card");}).join("")}</div>`; }
+
       box.querySelectorAll(".news-bm-btn").forEach(b=>b.onclick=()=>{ const it=map.get(b.dataset.bmKey); if(!it) return; const on=toggleBookmark(it,secLbl); if(secKey==="saved") renderSaved(); else { b.classList.toggle("saved",on); b.textContent=on?"🔖 Salvato":"🔖 Salva"; } });
     }
-    function renderTicker(bId,tId,items){ const b=document.getElementById(bId), t=document.getElementById(tId); if(b&&t&&items.length){ t.innerHTML=items.slice(0,6).map(x=>`<a href="${escapeHtml(x.url||"#")}" target="_blank" rel="noopener">${escapeHtml(x.titolo)}</a>`).join(" &nbsp;•&nbsp; "); b.style.display="flex"; } }
+    function renderTicker(bId,tId,items){ const b=document.getElementById(bId), t=document.getElementById(tId); if(b&&t&&items.length){ t.innerHTML=items.slice(0,6).map(x=>`<a href="${escapeHtml(safeUrl(x.url||x.link))}" target="_blank" rel="noopener">${escapeHtml(x.titolo)}</a>`).join(" &nbsp;•&nbsp; "); b.style.display="flex"; } }
     function rerenderAllLoadedNews(){ if(dirittiData) renderDiritti(); if(notizieData) renderNotizie(); if(mercatoData) renderMercato(); if(usaData) renderUsa(); if(fantasyData) renderFantasy(); renderSaved(); }
 
-    document.querySelectorAll(".main-tab-btn").forEach(b=>b.onclick=()=>{
-      document.querySelectorAll(".main-tab-btn").forEach(x=>x.classList.remove("active")); document.querySelectorAll(".tab-section").forEach(s=>s.classList.remove("active"));
-      b.classList.add("active"); const id=b.dataset.section; document.getElementById(id).classList.add("active");
-      if(id==="tabDiritti"&&!dirittiData) fetch(`diritti_tv.json?v=${Date.now()}`).then(r=>r.json()).then(d=>{dirittiData=d;renderDiritti();});
-      if(id==="tabNotizie"&&!notizieData) fetch(`notizie_sport.json?v=${Date.now()}`).then(r=>r.json()).then(d=>{notizieData=d;renderNotizie();});
-      if(id==="tabMercato"&&!mercatoData) fetch(`calciomercato.json?v=${Date.now()}`).then(r=>r.json()).then(d=>{mercatoData=d;renderMercato();});
-      if(id==="tabUsa"&&!usaData) fetch(`sport_usa.json?v=${Date.now()}`).then(r=>r.json()).then(d=>{usaData=d;renderUsa();});
-      if(id==="tabFantasy"&&!fantasyData) fetch(`fantasy_usa.json?v=${Date.now()}`).then(r=>r.json()).then(d=>{fantasyData=d;renderFantasy();});
+    async function fetchNewsFeed(file, statusId, containerId, onDone){
+      const st=document.getElementById(statusId), box=document.getElementById(containerId);
+      if(st) st.textContent="⏳ Caricamento in corso...";
+      try{
+        const r=await fetch(`${file}?v=${cacheVersion||Date.now()}`);
+        if(!r.ok) throw new Error(`HTTP ${r.status}`);
+        const d=await r.json();
+        onDone(d);
+      }catch(err){
+        if(st) st.textContent="⚠️ Errore caricamento dati";
+        if(box) box.innerHTML=`<div class="empty-msg" style="border-color:var(--live-border);color:var(--live);">⚠️ Impossibile caricare ${escapeHtml(file)} (${escapeHtml(err.message||String(err))}).</div>`;
+      }
+    }
+
+    function activateTab(id){
+      activeTab=id;
+      document.querySelectorAll(".main-tab-btn").forEach(x=>x.classList.toggle("active",x.dataset.section===id));
+      document.querySelectorAll(".tab-section").forEach(s=>s.classList.toggle("active",s.id===id));
+      if(id==="tabDiritti"&&!dirittiData) fetchNewsFeed("diritti_tv.json","dirittiStatus","dirittiContainer",d=>{dirittiData=d;renderDiritti();});
+      if(id==="tabNotizie"&&!notizieData) fetchNewsFeed("notizie_sport.json","notizieStatus","notizieContainer",d=>{notizieData=d;renderNotizie();});
+      if(id==="tabMercato"&&!mercatoData) fetchNewsFeed("calciomercato.json","mercatoStatus","mercatoContainer",d=>{mercatoData=d;renderMercato();});
+      if(id==="tabUsa"&&!usaData) fetchNewsFeed("sport_usa.json","usaStatus","usaContainer",d=>{usaData=d;renderUsa();});
+      if(id==="tabFantasy"&&!fantasyData) fetchNewsFeed("fantasy_usa.json","fantasyStatus","fantasyContainer",d=>{fantasyData=d;renderFantasy();});
       if(id==="tabSaved") renderSaved();
-    });
+      syncUrlParams();
+    }
+    document.querySelectorAll(".main-tab-btn").forEach(b=>b.onclick=()=>activateTab(b.dataset.section));
+    if(activeTab!=="tabGuida") activateTab(activeTab);
+
+    function bindNewsControls(filterSel, attr, searchId, clearId, setCat, setQ, renderFn){
+      document.querySelectorAll(`${filterSel} [${attr}]`).forEach(b=>b.onclick=()=>{
+        setCat(b.getAttribute(attr));
+        document.querySelectorAll(`${filterSel} [${attr}]`).forEach(x=>x.classList.toggle("active",x===b));
+        renderFn();
+      });
+      const deb=debounce(renderFn,120);
+      document.getElementById(searchId).oninput=e=>{ setQ(e.target.value); document.getElementById(clearId).classList.toggle("visible",!!e.target.value); deb(); };
+      document.getElementById(clearId).onclick=()=>{ document.getElementById(searchId).value=""; setQ(""); document.getElementById(clearId).classList.remove("visible"); renderFn(); };
+    }
 
     function renderDiritti(){ if(!dirittiData) return; const q=normSearch(dirittiQ.trim()), all=(dirittiData.notizie||[]).map(x=>({...x,_pl:/pluto\s*tv|tubi|fast\s+channel/i.test(`${x.titolo} ${x.riassunto}`)})); renderTicker("dirittiTickerBox","dirittiTickerTrack",all); const items=all.filter(x=>(dirittiCat==="Tutti"||(dirittiCat==="ITA_ONLY"?x.italia:(dirittiCat==="PLUTO"?x._pl:x.categoria===dirittiCat)))&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${(x.canali||[]).join(" ")}`).includes(q))); document.getElementById("dirittiStatus").textContent=`📡 ${items.length} notizie diritti TV • ${dirittiData.aggiornato||""}`; renderNewsInto("dirittiContainer",items,"diritti","Diritti",x=>({label:x._pl?"📺 Pluto TV & FAST":x.categoria,cls:x.categoria==="IT"?"it":"tv"})); }
-    document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b=>b.onclick=()=>{ dirittiCat=b.dataset.dcat; document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(x=>x.classList.toggle("active",x===b)); renderDiritti(); });
-    document.getElementById("dirittiSearch").oninput=e=>{ dirittiQ=e.target.value; document.getElementById("dirittiSearchClear").classList.toggle("visible",!!dirittiQ); renderDiritti(); };
-    document.getElementById("dirittiSearchClear").onclick=()=>{ document.getElementById("dirittiSearch").value=""; dirittiQ=""; document.getElementById("dirittiSearchClear").classList.remove("visible"); renderDiritti(); };
+    bindNewsControls("#dirittiFilters","data-dcat","dirittiSearch","dirittiSearchClear",v=>{dirittiCat=v;},v=>{dirittiQ=v;},renderDiritti);
 
     function renderNotizie(){ if(!notizieData) return; const q=normSearch(notizieQ.trim()), all=notizieData.notizie||[]; renderTicker("notizieTickerBox","notizieTickerTrack",all); const cnt={}; all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; }); document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>{ const c=b.dataset.ncat; if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`; else if(c==="ITA_ONLY") b.textContent=`🇮🇹 Italia / Azzurri (${all.filter(x=>x.italia).length})`; else b.textContent=`${c} (${cnt[c]||0})`; }); const subRow=document.getElementById("notizieSubFilters"); if(["🏅 Sport Individuali","🏎️ Motori","🤝 Sport di Squadra"].includes(notizieCat)){ const subs=[...new Set(all.filter(x=>x.categoria===notizieCat&&x.sotto_categoria).map(x=>x.sotto_categoria))].sort(); subRow.style.display=subs.length?"flex":"none"; subRow.innerHTML=`<button type="button" class="news-chip sub ${notizieSub==="Tutti"?"active":""}" data-nsub="Tutti">Tutte</button>`+subs.map(s=>`<button type="button" class="news-chip sub ${notizieSub===s?"active":""}" data-nsub="${escapeHtml(s)}">${escapeHtml(s)}</button>`).join(""); subRow.querySelectorAll("[data-nsub]").forEach(sb=>sb.onclick=()=>{ notizieSub=sb.dataset.nsub; renderNotizie(); }); } else { subRow.style.display="none"; notizieSub="Tutti"; } const items=all.filter(x=>(notizieCat==="Tutti"||(notizieCat==="ITA_ONLY"?x.italia:x.categoria===notizieCat))&&(notizieSub==="Tutti"||x.sotto_categoria===notizieSub)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.sotto_categoria} ${x.fonte}`).includes(q))); document.getElementById("notizieStatus").textContent=`🏆 ${items.length} notizie sportive • ${notizieData.aggiornato||""}`; renderNewsInto("notizieContainer",items,"notizie","Notizie",x=>({label:x.sotto_categoria||x.categoria,cls:"it"})); }
-    document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>b.onclick=()=>{ notizieCat=b.dataset.ncat; notizieSub="Tutti"; document.querySelectorAll("#notizieFilters [data-ncat]").forEach(x=>x.classList.toggle("active",x===b)); renderNotizie(); });
-    document.getElementById("notizieSearch").oninput=e=>{ notizieQ=e.target.value; document.getElementById("notizieSearchClear").classList.toggle("visible",!!notizieQ); renderNotizie(); };
-    document.getElementById("notizieSearchClear").onclick=()=>{ document.getElementById("notizieSearch").value=""; notizieQ=""; document.getElementById("notizieSearchClear").classList.remove("visible"); renderNotizie(); };
+    bindNewsControls("#notizieFilters","data-ncat","notizieSearch","notizieSearchClear",v=>{notizieCat=v;notizieSub="Tutti";},v=>{notizieQ=v;},renderNotizie);
 
     function renderMercato(){ if(!mercatoData) return; const q=normSearch(mercatoQ.trim()), all=mercatoData.notizie||[]; renderTicker("mercatoTickerBox","mercatoTickerTrack",all); const items=all.filter(x=>(mercatoCat==="Tutti"||x.categoria===mercatoCat||x.insider===mercatoCat||x.fonte===mercatoCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("mercatoStatus").textContent=`🔁 ${items.length} news (Di Marzio, Schira, Romano) • ${mercatoData.aggiornato||""}`; renderNewsInto("mercatoContainer",items,"mercato","Mercato",x=>({label:`${x.fonte} • ${x.categoria}`,cls:x.categoria==="✅ Ufficiale"?"it":"tv"})); }
-    document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(b=>b.onclick=()=>{ mercatoCat=b.dataset.mcat; document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(x=>x.classList.toggle("active",x===b)); renderMercato(); });
-    document.getElementById("mercatoSearch").oninput=e=>{ mercatoQ=e.target.value; document.getElementById("mercatoSearchClear").classList.toggle("visible",!!mercatoQ); renderMercato(); };
-    document.getElementById("mercatoSearchClear").onclick=()=>{ document.getElementById("mercatoSearch").value=""; mercatoQ=""; document.getElementById("mercatoSearchClear").classList.remove("visible"); renderMercato(); };
+    bindNewsControls("#mercatoFilters","data-mcat","mercatoSearch","mercatoSearchClear",v=>{mercatoCat=v;},v=>{mercatoQ=v;},renderMercato);
 
     function renderUsa(){ if(!usaData) return; const q=normSearch(usaQ.trim()), all=usaData.notizie||[]; renderTicker("usaTickerBox","usaTickerTrack",all); const items=all.filter(x=>(usaCat==="Tutti"||(usaCat==="ITA_ONLY"?x.italia:x.categoria===usaCat))&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("usaStatus").textContent=`🇺🇸 ${items.length} news Sport USA • ${usaData.aggiornato||""}`; renderNewsInto("usaContainer",items,"usa","USA",x=>({label:x.categoria,cls:x.italia?"it":""})); }
-    document.querySelectorAll("#usaFilters [data-ucat]").forEach(b=>b.onclick=()=>{ usaCat=b.dataset.ucat; document.querySelectorAll("#usaFilters [data-ucat]").forEach(x=>x.classList.toggle("active",x===b)); renderUsa(); });
-    document.getElementById("usaSearch").oninput=e=>{ usaQ=e.target.value; document.getElementById("usaSearchClear").classList.toggle("visible",!!usaQ); renderUsa(); };
-    document.getElementById("usaSearchClear").onclick=()=>{ document.getElementById("usaSearch").value=""; usaQ=""; document.getElementById("usaSearchClear").classList.remove("visible"); renderUsa(); };
+    bindNewsControls("#usaFilters","data-ucat","usaSearch","usaSearchClear",v=>{usaCat=v;},v=>{usaQ=v;},renderUsa);
 
     function renderFantasy(){ if(!fantasyData) return; const q=normSearch(fantasyQ.trim()), all=fantasyData.notizie||[]; renderTicker("fantasyTickerBox","fantasyTickerTrack",all); const items=all.filter(x=>(fantasyCat==="Tutti"||x.categoria===fantasyCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("fantasyStatus").textContent=`🎮 ${items.length} news Fantasy USA • ${fantasyData.aggiornato||""}`; renderNewsInto("fantasyContainer",items,"fantasy","Fantasy",x=>({label:x.categoria,cls:"tv"})); }
-    document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(b=>b.onclick=()=>{ fantasyCat=b.dataset.fcat; document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(x=>x.classList.toggle("active",x===b)); renderFantasy(); });
-    document.getElementById("fantasySearch").oninput=e=>{ fantasyQ=e.target.value; document.getElementById("fantasySearchClear").classList.toggle("visible",!!fantasyQ); renderFantasy(); };
-    document.getElementById("fantasySearchClear").onclick=()=>{ document.getElementById("fantasySearch").value=""; fantasyQ=""; document.getElementById("fantasySearchClear").classList.remove("visible"); renderFantasy(); };
+    bindNewsControls("#fantasyFilters","data-fcat","fantasySearch","fantasySearchClear",v=>{fantasyCat=v;},v=>{fantasyQ=v;},renderFantasy);
 
     function renderSaved(){ const q=normSearch(savedQ.trim()), items=bookmarks.filter(x=>(savedCat==="Tutti"||x.sezione===savedCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("savedStatus").textContent=`🔖 ${items.length} articoli salvati`; document.getElementById("savedClearAllBtn").classList.toggle("visible",bookmarks.length>0); renderNewsInto("savedContainer",items,"saved","Da leggere",x=>({label:x.categoria||x.sezione,cls:"tv"})); }
-    document.querySelectorAll("#savedFilters [data-scat]").forEach(b=>b.onclick=()=>{ savedCat=b.dataset.scat; document.querySelectorAll("#savedFilters [data-scat]").forEach(x=>x.classList.toggle("active",x===b)); renderSaved(); });
-    document.getElementById("savedSearch").oninput=e=>{ savedQ=e.target.value; document.getElementById("savedSearchClear").classList.toggle("visible",!!savedQ); renderSaved(); };
-    document.getElementById("savedSearchClear").onclick=()=>{ document.getElementById("savedSearch").value=""; savedQ=""; document.getElementById("savedSearchClear").classList.remove("visible"); renderSaved(); };
+    bindNewsControls("#savedFilters","data-scat","savedSearch","savedSearchClear",v=>{savedCat=v;},v=>{savedQ=v;},renderSaved);
     document.getElementById("savedClearAllBtn").onclick=()=>{ if(bookmarks.length&&confirm("Svuotare elenco?")){ bookmarks=[]; saveBookmarks(); rerenderAllLoadedNews(); } };
   </script>
 </body>
