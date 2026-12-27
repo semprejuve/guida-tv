@@ -1,7 +1,33 @@
 {
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
   "totale": 55,
   "notizie": [
+    {
+      "titolo": "Steelers vs. Panthers: chat di gioco della settimana 16",
+      "titolo_orig": "Steelers vs. Panthers: Week 16 game chat",
+      "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare il brutto pareggio della settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-panthers-week-16-173000828.html",
+=======
+  "aggiornato": "27/12/2026 18:49",
+  "totale": 55,
+  "notizie": [
+    {
+      "titolo": "Guida al rooting dei Patriots per la settimana 16",
+      "titolo_orig": "Patriots rooting guide for Week 16",
+      "riassunto": "Grazie alla vittoria di lunedì a Kansas City, i New England Patriots sono tornati nella foto dei playoff della NFL. Per restare lì dovranno ovviamente vincere il torneo delle 13:00. Domenica la partita degli ET contro i New York Jets al MetLife Stadium di East Rutherford. Tuttavia, aiuterebbe anche le loro prospettive post-stagionali se alcuni dei loro rivali finissero per abbandonare...",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-rooting-guide-week-16-011743019.html",
+>>>>>>> Stashed changes
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "27/12/2026",
+<<<<<<< Updated upstream
+=======
+      "ora_str": "18:38",
+      "ts": 1798393102,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Steelers vs. Panthers: chat di gioco della settimana 16",
       "titolo_orig": "Steelers vs. Panthers: Week 16 game chat",
@@ -11,6 +37,7 @@
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
+>>>>>>> Stashed changes
       "ora_str": "18:30",
       "ts": 1798392600,
       "lingua": "Tradotta IT"
@@ -45,8 +72,13 @@
       "titolo": "I Jets rimangono favoriti contro i Patriots nella gara della Settimana 15",
       "titolo_orig": "Jets remain favored against Patriots in Week 15 contest",
       "riassunto": "Il New England è 8-6 e attualmente è settimo nella corsa ai playoff dell'AFC. I Jets sono 5-9. I Patriots hanno vinto 19 delle ultime 21 partite contro i Jets, a partire dal 2016. Eppure i Jets rimangono favoriti nella partita di domenica contro i Patriots, con 2,5 punti. È uno strano contrasto. Sì, i Jets hanno dimostrato di saper giocare bene. Sì, i Patriots sono...",
+<<<<<<< Updated upstream
       "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
       "fonte": "Yahoo Sports • NFL",
+=======
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
+      "fonte": "ProFootballTalk",
+>>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -149,8 +181,13 @@
       "titolo": "Tommy Devito è attivo per i Patriots",
       "titolo_orig": "Tommy Devito is active for the Patriots",
       "riassunto": "I Patriots hanno elencato tre giocatori chiave come discutibili per affrontare i Jets domenica pomeriggio al MetLife Stadium e li avranno tutti e tre in formazione. Il quarterback Tommy DeVito è il protagonista di quel gruppo. DeVito sta affrontando un infortunio al torace che lo ha portato anche a essere indicato come discutibile per affrontare i Chiefs nella settimana 15, ma ha giocato in quella partita...",
+<<<<<<< Updated upstream
       "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-active-patriots-163318562.html",
       "fonte": "Yahoo Sports • NFL",
+=======
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
+      "fonte": "ProFootballTalk",
+>>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -172,6 +209,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Penei Sewell vuole riabilitare l'infortunio al ginocchio",
       "titolo_orig": "Penei Sewell wants to rehab knee injury",
       "riassunto": "Penei Sewell (ginocchio) dei Detroit Lions avrà bisogno di un intervento chirurgico al ginocchio infortunato nel prossimo futuro, anche se preferirebbe riabilitarlo con l'intenzione di tornare in campo più avanti in questa stagione, secondo molteplici fonti. Originariamente si credeva che la lesione fosse solo una distorsione del legamento collaterale mediale, ma ora è considerata più grave....",
@@ -185,6 +223,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "I Sixers hanno un'occasione d'oro per restare nella colonna vincente di fronte ai Clippers",
       "titolo_orig": "Sixers with golden opportunity to stay in win column facing Clippers",
       "riassunto": "I Philadelphia 76ers hanno un'occasione d'oro per mettere insieme due vittorie insieme per la prima volta dopo settimane affrontando i Los Angeles Clippers domenica sera. I Sixers vengono da una vittoria tanto necessaria e decisiva sui Los Angeles Lakers il giorno di Natale. Era iniziato in modo difficile come abbiamo visto giocare a Filadelfia di recente, con i Sixers rapidamente...",

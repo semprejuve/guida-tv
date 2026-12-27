@@ -1,7 +1,11 @@
 {
+<<<<<<< Updated upstream
   "updated_at_utc": "2026-12-27T17:41:53.036360Z",
+=======
+  "updated_at_utc": "2026-12-27T17:46:25.802731Z",
+>>>>>>> Stashed changes
   "retention_days": 30,
-  "count": 182,
+  "count": 183,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -705,6 +709,10 @@
     },
     {
       "sig": "basket|dubaibasketball-realmadrid|",
+      "start_utc": "2026-12-29T20:00:00Z"
+    },
+    {
+      "sig": "basket|usc-wisconsinbadgers|w",
       "start_utc": "2026-12-29T20:00:00Z"
     },
     {
