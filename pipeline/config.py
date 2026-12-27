@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -24,16 +25,15 @@ _QUALITY_SFX_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd
 
 _FREE_SUBSTRINGS = (
     "aci sport tv", "abema", "corriere dello sport", "sportface", "pallamanotv",
-    "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv",
+    "vivo azzurro tv", "fisg tv", "lega volley femminile", "cayotv", "destination calcio",
     "ge tv", "cazétv", "cazetv", "tvnz+", "bbc iplayer", "sportytv",
     "čt sport plus", "ct sport plus", "ivysílání", "ivysilani", "tubi",
     "raiplay", "rtp play", "rtve play", "ertflix", "france.tv",
     "ard mediathek", "zdf mediathek", "joyn", "itvx", "vrt max",
     "rtbf auvio", "npo start", "orf on", "nrk tv", "svt play", "drtv",
     "yle areena", "rté player", "rte player", "tg4 player", "médiaklikk",
-    "hrti", "tvr+", "prima tv", "play rsi", "play srf", "play rts",
-    "rsi la", "srf ", "rts un", "rts deux", "suspilne", "tv slo",
-    "rtv 365", "etv", "ltv7", "lrt", "rtl zwee", "rúv", "tvcg",
+    "hrti", "tvr+", "prima tv", "play rsi", "rsi la", "rsi play",
+    "suspilne", "tv slo", "rtv 365", "etv", "ltv7", "lrt", "rtl zwee", "rúv", "tvcg",
     "mrt ", "moldova 1", "rtk 1", "1tv georgia", "ictimai", "qazsport",
     "match tv", "pervyj", "rossiya", "rik 1", "rik 2", "ziggo sport free",
     "crtv sports", "la nouvelle chaine", "la nouvelle chaîne", "ortb benin",
@@ -52,7 +52,8 @@ def slugify(text: str) -> str:
 
 
 def _norm_key(text: str) -> str:
-    return re.sub(r"\s+", " ", (text or "").strip().lower())
+    s = (text or "").replace("’", "'").replace("‘", "'").replace("´", "'")
+    return re.sub(r"\s+", " ", s.strip().lower())
 
 
 def _strip_quality(text: str) -> str:
@@ -232,15 +233,17 @@ class AppConfig:
 
             for ser in (c_cfg.get("series") or []):
                 start_i, end_i = int(ser["start"]), int(ser["end"])
+                raw_link = str(ser.get("link") or "")
                 for i in range(start_i, end_i + 1):
                     name = str(ser["name"]).format(i=i)
+                    link_i = raw_link.format(i=i) if "{i}" in raw_link else raw_link
                     raw_i = {
                         "tier": ser.get("tier", "pay"),
                         "sport_only": ser.get("sport_only", True),
                         "eurosport_strict": ser.get("eurosport_strict", False),
                         "country_override": ser.get("country_override"),
                         "tz": ser.get("tz", tz),
-                        "link": ser.get("link", ""),
+                        "link": link_i,
                         "aliases": [str(a).format(i=i) for a in (ser.get("aliases") or [])],
                         "ids": [str(x).format(i=i) for x in (ser.get("ids") or [])],
                     }
@@ -353,5 +356,7 @@ class AppConfig:
                 key=lambda c: (c["country"], c["name"]),
             ),
         }
-        target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp = target.with_suffix(target.suffix + ".tmp")
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        os.replace(tmp, target)
         return target
