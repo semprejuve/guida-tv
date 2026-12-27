@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:50:44.604455Z",
@@ -27,6 +28,12 @@
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 191,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:21:56.419407Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 190,
 >>>>>>> Stashed changes
   "events": [
     {
@@ -109,12 +116,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -136,7 +137,11 @@
       "venue": "",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
 =======
       "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
 >>>>>>> Stashed changes
@@ -343,12 +348,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -453,12 +452,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -481,12 +474,6 @@
       "note": "Record: Dallas Mavericks (19-11) vs Phoenix Suns (15-16) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -638,12 +625,6 @@
       "note": "Record: Los Angeles Clippers (6-24) vs Memphis Grizzlies (22-11) • Impianto: Intuit Dome (Inglewood)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -820,14 +801,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularbaskoniabaskoniarobre",
+      "id": "basket:2026-12-27:ligaendesaligaregularbaskoniarobreogn",
       "start_utc": "2026-12-27T11:00:00Z",
       "end_utc_est": "2026-12-27T13:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Baskonia Baskonia Río Breogán Río Breogán )",
+      "title": "Liga Endesa Liga Regular Baskonia Río Breogán",
       "home": "",
       "away": "",
       "venue": "",
@@ -843,14 +824,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularjoventutbadalonajoven",
+      "id": "basket:2026-12-27:ligaendesaligaregularjoventutbadalonakidsu",
       "start_utc": "2026-12-27T11:00:00Z",
       "end_utc_est": "2026-12-27T13:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "12:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Joventut Badalona Joventut Badalona Kids&Us Manresa Kids&Us Manresa )",
+      "title": "Liga Endesa Liga Regular Joventut Badalona Kids&Us Manresa",
       "home": "",
       "away": "",
       "venue": "",
@@ -902,7 +883,11 @@
       "venue": "Alberto Braglia",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena)",
+=======
+      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -932,14 +917,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularlalagunatenerifelalag",
+      "id": "basket:2026-12-27:ligaendesaligaregularlalagunatenerifebilba",
       "start_utc": "2026-12-27T12:00:00Z",
       "end_utc_est": "2026-12-27T14:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "13:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular La Laguna Tenerife La Laguna Tenerife Bilbao Basket Bilbao Basket )",
+      "title": "Liga Endesa Liga Regular La Laguna Tenerife Bilbao Basket",
       "home": "",
       "away": "",
       "venue": "",
@@ -993,7 +978,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
+=======
+      "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
+>>>>>>> Stashed changes
 =======
       "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
 >>>>>>> Stashed changes
@@ -1082,6 +1071,7 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "id": "calcio:2026-12-27:anderlecht-sinttruiden",
       "start_utc": "2026-12-27T12:30:00Z",
       "end_utc_est": "2026-12-27T14:30:00Z",
@@ -1117,6 +1107,8 @@
       ]
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
       "id": "ciclismo:2026-12-27:coppa_del_mondo_di_ciclocross_namur_w",
@@ -1259,10 +1251,16 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_darts",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -1322,17 +1320,21 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:pauvclermontauvergnetvchannelsandstarttime_",
+=======
+      "id": "rugby:2026-12-27:clermontauvergnefrenchtop1413-pau_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T13:00:00Z",
       "end_utc_est": "2026-12-27T14:55:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "14:00",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Pau v Clermont Auvergne TV Channels and Start Time Pau v Clermont Auvergne French Top 14 13:00 Sun 27th December 2026 French Top 14 French Top 14 Pau v Clermont Auvergne Broadcast on",
+      "title": "Pau v Clermont Auvergne French Top 14 13:00 French Top 14",
       "home": "",
       "away": "",
       "venue": "",
@@ -1349,6 +1351,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1459,7 +1464,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
+=======
+      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
 >>>>>>> Stashed changes
@@ -1659,7 +1668,7 @@
           "channel_id": "inghilterra_tnt_sports_4",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1743,17 +1752,21 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:rugbyclubvannesvlarochelletvchannelsandsta_",
+=======
+      "id": "rugby:2026-12-27:clubvannes-larochellefrenchtop1415_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T16:55:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "16:00",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Rugby Club Vannes v La Rochelle TV Channels and Start Time Rugby Club Vannes v La Rochelle French Top 14 15:00 Sun 27th December 2026 French Top 14 French Top 14 Rugby Club Vannes v La Rochelle Broadcast on",
+      "title": "Rugby Club Vannes v La Rochelle French Top 14 15:00 French Top 14",
       "home": "",
       "away": "",
       "venue": "",
@@ -1769,14 +1782,14 @@
       ]
     },
     {
-      "id": "rugby:2026-12-27:sun27thdecember2026unitedrugbychampionship_",
+      "id": "rugby:2026-12-27:unitedrugbychampionship_",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T16:55:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "16:00",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
+      "title": "United Rugby Championship",
       "home": "",
       "away": "",
       "venue": "",
@@ -1785,13 +1798,19 @@
       "broadcasts": [
         {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
           "channel_id": "inghilterra_premier_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         },
         {
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
           "channel_id": "inghilterra_premier_sports_2",
           "tier": "pay",
@@ -1802,6 +1821,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -1851,14 +1873,37 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularbsquetcoruabsquetcoru",
+      "id": "rugby:2026-12-27:gallagherpremrugby_",
+      "start_utc": "2026-12-27T15:05:00Z",
+      "end_utc_est": "2026-12-27T17:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:05",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Gallagher PREM Rugby",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-27:ligaendesaligaregularbsquetcoruaunicajamla",
       "start_utc": "2026-12-27T15:30:00Z",
       "end_utc_est": "2026-12-27T17:35:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "16:30",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Básquet Coruña Básquet Coruña Unicaja Málaga Unicaja Málaga )",
+      "title": "Liga Endesa Liga Regular Básquet Coruña Unicaja Málaga",
       "home": "",
       "away": "",
       "venue": "",
@@ -1874,14 +1919,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularsanpabloburgossanpabl",
+      "id": "basket:2026-12-27:ligaendesaligaregularsanpabloburgoscasadem",
       "start_utc": "2026-12-27T15:30:00Z",
       "end_utc_est": "2026-12-27T17:35:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "16:30",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular San Pablo Burgos San Pablo Burgos Casademont Zaragoza Casademont Zaragoza )",
+      "title": "Liga Endesa Liga Regular San Pablo Burgos Casademont Zaragoza",
       "home": "",
       "away": "",
       "venue": "",
@@ -1897,14 +1942,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularmorabancandorramoraba",
+      "id": "basket:2026-12-27:ligaendesaligaregularmorabancandorrailerna",
       "start_utc": "2026-12-27T16:00:00Z",
       "end_utc_est": "2026-12-27T18:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "17:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular MoraBanc Andorra MoraBanc Andorra iLERNA Lleida iLERNA Lleida )",
+      "title": "Liga Endesa Liga Regular MoraBanc Andorra iLERNA Lleida",
       "home": "",
       "away": "",
       "venue": "",
@@ -2002,7 +2047,11 @@
       "venue": "Stadio Dino Manuzzi",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Cesena 14ª (22 pt, -2) vs Pisa 9ª (24 pt, +0) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena)",
+=======
+      "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -2060,6 +2109,7 @@
           "source_kind": "tv_agg"
         },
         {
+<<<<<<< Updated upstream
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
 =======
@@ -2068,6 +2118,8 @@
           "source_kind": "tv_agg"
         },
         {
+=======
+>>>>>>> Stashed changes
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -2215,6 +2267,7 @@
       "competition": "Serie A1 Femminile",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "title": "Chieri-Cuneo - DAZN",
 =======
       "title": "Chieri-Cuneo",
@@ -2226,6 +2279,8 @@
       "validation": "editorial_live",
       "broadcasts": [
 =======
+=======
+>>>>>>> Stashed changes
       "title": "Chieri-Cuneo",
       "home": "",
       "away": "",
@@ -2263,7 +2318,6 @@
           "pre_game_min": 5,
           "source_kind": "epg_live"
         },
->>>>>>> Stashed changes
         {
           "channel_id": "italia_vbtv",
           "tier": "pay",
@@ -2273,6 +2327,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
       "id": "pallavolo:2026-12-27:milano-monza",
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
@@ -2305,13 +2360,16 @@
     },
     {
       "id": "rugby:2026-12-27:_",
+=======
+      "id": "rugby:2026-12-27:encoursrugbytop14racing92stadefranais_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T17:00:00Z",
       "end_utc_est": "2026-12-27T18:55:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "18:00",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "✨",
+      "title": "En cours Rugby · TOP 14 Racing 92 – Stade Français ✨",
       "home": "",
       "away": "",
       "venue": "",
@@ -2352,17 +2410,21 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:racing92vstadefrancaistvchannelsandstartti_",
+=======
+      "id": "rugby:2026-12-27:racing92-stadefrancaisfrenchtop1417_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T17:05:00Z",
       "end_utc_est": "2026-12-27T19:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "18:05",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Racing 92 v Stade Francais TV Channels and Start Time Racing 92 v Stade Francais French Top 14 17:05 Sun 27th December 2026 French Top 14 French Top 14 Racing 92 v Stade Francais Broadcast on",
+      "title": "Racing 92 v Stade Francais French Top 14 17:05 French Top 14",
       "home": "",
       "away": "",
       "venue": "",
@@ -2379,6 +2441,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -2526,14 +2591,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularbasquetgironabasquetg",
+      "id": "basket:2026-12-27:ligaendesaligaregularbasquetgironavalencia",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "19:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Basquet Girona Basquet Girona Valencia Basket Valencia Basket )",
+      "title": "Liga Endesa Liga Regular Basquet Girona Valencia Basket",
       "home": "",
       "away": "",
       "venue": "",
@@ -2549,14 +2614,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularmonbusobradoiromonbus",
+      "id": "basket:2026-12-27:ligaendesaligaregularmonbusobradoiroucammu",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "19:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Monbus Obradoiro Monbus Obradoiro UCAM Murcia CB UCAM Murcia CB )",
+      "title": "Liga Endesa Liga Regular Monbus Obradoiro UCAM Murcia CB",
       "home": "",
       "away": "",
       "venue": "",
@@ -2831,17 +2896,21 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "golf:2026-12-27:sun27thdecember2026tgl2027tgl2027tglbroadc_",
+=======
+      "id": "golf:2026-12-27:tgl2027_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T22:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "19:00",
       "sport": "Golf",
       "competition": "Golf",
-      "title": "Sun 27th December 2026 TGL 2027 TGL 2027 TGL Broadcast on",
+      "title": "TGL 2027",
       "home": "",
       "away": "",
       "venue": "",
@@ -2858,6 +2927,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -2967,7 +3039,11 @@
       "venue": "Stadio Luigi Ferraris",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Classifica: Sampdoria 10ª (23 pt, -7) vs Hellas Verona 13ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova)",
+=======
+      "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
 >>>>>>> Stashed changes
@@ -3231,6 +3307,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_darts",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3385,14 +3467,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-27:ligaendesaligaregularbarabasketbarabasketr",
+      "id": "basket:2026-12-27:ligaendesaligaregularbarabasketrealmadridb",
       "start_utc": "2026-12-27T20:00:00Z",
       "end_utc_est": "2026-12-27T22:05:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Liga Endesa Liga Regular Barça Basket Barça Basket Real Madrid Basket Real Madrid Basket )",
+      "title": "Liga Endesa Liga Regular Barça Basket Real Madrid Basket",
       "home": "",
       "away": "",
       "venue": "",
@@ -3468,17 +3550,21 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 =======
 >>>>>>> Stashed changes
       "id": "rugby:2026-12-27:toulousevtoulontvchannelsandstarttimetoulo_",
+=======
+      "id": "rugby:2026-12-27:toulonfrenchtop1420-toulouse_",
+>>>>>>> Stashed changes
       "start_utc": "2026-12-27T20:05:00Z",
       "end_utc_est": "2026-12-27T22:00:00Z",
       "date_rome": "2026-12-27",
       "time_rome": "21:05",
       "sport": "Rugby",
       "competition": "Rugby",
-      "title": "Toulouse v Toulon TV Channels and Start Time Toulouse v Toulon French Top 14 20:05 Sun 27th December 2026 French Top 14 French Top 14 Toulouse v Toulon Broadcast on",
+      "title": "Toulouse v Toulon French Top 14 20:05 French Top 14",
       "home": "",
       "away": "",
       "venue": "",
@@ -3495,6 +3581,9 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -3597,12 +3686,6 @@
         {
           "channel_id": "canada_sportsnet_one",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3736,10 +3819,16 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
@@ -3803,14 +3892,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-28:nbaligaregularmiamiheatmiamiheatcharlotteh",
+      "id": "basket:2026-12-28:nbaligaregularmiamiheatcharlottehornetsnba",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc_est": "2026-12-28T01:05:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "00:00",
       "sport": "Basket",
       "competition": "Basket",
-      "title": "NBA Liga Regular Miami Heat Miami Heat Charlotte Hornets Charlotte Hornets NBA League Pass )",
+      "title": "NBA Liga Regular Miami Heat Charlotte Hornets NBA League Pass",
       "home": "",
       "away": "",
       "venue": "",
@@ -3911,12 +4000,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3981,12 +4064,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4010,12 +4087,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4038,12 +4109,6 @@
       "note": "Record: Sacramento Kings (4-25) vs Utah Jazz (8-24) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -4155,12 +4220,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4183,12 +4242,6 @@
       "note": "Record: San Antonio Spurs (27-6) vs Atlanta Hawks (18-12) • Impianto: Frost Bank Center (San Antonio)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -4247,12 +4300,6 @@
       "note": "Record: Denver Nuggets (17-12) vs Indiana Pacers (14-17) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -4430,12 +4477,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4459,12 +4500,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4487,12 +4522,6 @@
       "note": "Record: Los Angeles Lakers (23-8) vs Memphis Grizzlies (22-11) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -4521,7 +4550,11 @@
       "venue": "",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
 =======
       "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
 >>>>>>> Stashed changes
@@ -4752,29 +4785,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-28:supercopadeespaacvguaguascvguaguascvmanaco",
-      "start_utc": "2026-12-28T18:00:00Z",
-      "end_utc_est": "2026-12-28T20:00:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "19:00",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Supercopa de España CV Guaguas CV Guaguas CV Manacor CV Manacor",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "spagna_teledeporte",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -5374,12 +5384,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5441,14 +5445,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:nbaligaregularbostoncelticsbostoncelticscl",
+      "id": "basket:2026-12-29:nbaligaregularbostoncelticsclevelandcavali",
       "start_utc": "2026-12-29T01:00:00Z",
       "end_utc_est": "2026-12-29T03:05:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "02:00",
       "sport": "Basket",
       "competition": "Basket",
-      "title": "NBA Liga Regular Boston Celtics Boston Celtics Cleveland Cavaliers Cleveland Cavaliers NBA League Pass )",
+      "title": "NBA Liga Regular Boston Celtics Cleveland Cavaliers NBA League Pass",
       "home": "",
       "away": "",
       "venue": "",
@@ -5481,12 +5485,6 @@
         {
           "channel_id": "canada_tsn_2",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5633,12 +5631,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5699,14 +5691,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:nbaligaregulardenvernuggetsdenvernuggetsmi",
+      "id": "basket:2026-12-29:nbaligaregulardenvernuggetsminnesotatimber",
       "start_utc": "2026-12-29T03:30:00Z",
       "end_utc_est": "2026-12-29T05:35:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "04:30",
       "sport": "Basket",
       "competition": "Basket",
-      "title": "NBA Liga Regular Denver Nuggets Denver Nuggets Minnesota Timberwolves Minnesota Timberwolves NBA League Pass )",
+      "title": "NBA Liga Regular Denver Nuggets Minnesota Timberwolves NBA League Pass",
       "home": "",
       "away": "",
       "venue": "",
@@ -5739,12 +5731,6 @@
         {
           "channel_id": "canada_sportsnet_one",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6209,29 +6195,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:ligafemeninaendesaligaregularspargironaspa",
-      "start_utc": "2026-12-29T19:00:00Z",
-      "end_utc_est": "2026-12-29T21:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "Liga Endesa ACB",
-      "title": "Liga Femenina Endesa Liga Regular Spar Girona Spar Girona BAXI Ferrol BAXI Ferrol Siroko TV",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "spagna_teledeporte",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:tenerife-venezia",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T21:05:00Z",
@@ -6367,14 +6330,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:ligaregularkidsusmanresakidsusmanresabcbal",
+      "id": "basket:2026-12-29:ligaregularkidsusmanresabcbalkanbotevgradm",
       "start_utc": "2026-12-29T19:30:00Z",
       "end_utc_est": "2026-12-29T21:35:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "20:30",
       "sport": "Basket",
       "competition": "Eurocup",
-      "title": "Liga Regular Kids&Us Manresa Kids&Us Manresa BC Balkan Botevgrad BC Balkan Botevgrad M+ Basket 4 (M195) Esport3 (Cataluña)",
+      "title": "Liga Regular Kids&Us Manresa BC Balkan Botevgrad M+ Basket 4 Cataluña",
       "home": "",
       "away": "",
       "venue": "",
@@ -6572,6 +6535,7 @@
           "source_kind": "tv_agg"
         },
         {
+<<<<<<< Updated upstream
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
 =======
@@ -6580,6 +6544,8 @@
           "source_kind": "tv_agg"
         },
         {
+=======
+>>>>>>> Stashed changes
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -6720,7 +6686,11 @@
       "venue": "",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes
@@ -6774,7 +6744,11 @@
       "venue": "",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
 =======
       "note": "",
 >>>>>>> Stashed changes

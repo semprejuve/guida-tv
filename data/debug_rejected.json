@@ -3,6 +3,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -15,6 +16,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:17:54.840601Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:21:56.419407Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -461,6 +465,7 @@
     {
       "date": "2026-12-27",
       "time": "15:00",
+<<<<<<< Updated upstream
       "sport": "Ciclismo",
       "title": "Sun 27th December 2026 UCI Cyclo-Cross UCI Cyclo-Cross CycloCross Superprestige Broadcast on",
       "channel": "TNT Sports 4",
@@ -474,36 +479,83 @@
       "sport": "Football Americano",
       "title": "Sun 27th December 2026 NFL NFL New York Jets v New England Patriots Broadcast on",
       "channel": "Sky Sports+",
+=======
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+>>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
       "time": "19:00",
       "sport": "Football Americano",
       "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
       "channel": "Sky Sports NFL",
+=======
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+>>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
       "time": "22:05",
       "sport": "Football Americano",
       "title": "Sun 27th December 2026 NFL NFL Las Vegas Raiders v Tennessee Titans Broadcast on",
       "channel": "Sky Sports+",
+=======
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+>>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
     },
     {
+<<<<<<< Updated upstream
       "date": "2026-12-28",
       "time": "00:00",
       "sport": "Hockey su ghiaccio",
       "title": "Sun 27th December 2026 NHL NHL Columbus Blue Jackets v Edmonton Oilers Broadcast on",
       "channel": "Premier Sports 2",
+=======
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Premier League",
+      "channel": "Sky Sports Premier League",
+>>>>>>> Stashed changes
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "strict_no_fixture"
@@ -512,7 +564,11 @@
       "date": "2026-12-28",
       "time": "00:30",
       "sport": "Cricket",
+<<<<<<< Updated upstream
       "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Sun 27th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 3 Australia v New Zealand Broadcast on",
+=======
+      "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
+>>>>>>> Stashed changes
       "channel": "TNT Sports 1",
       "country": "Inghilterra",
       "source": "wheresthematch",
@@ -520,6 +576,7 @@
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
       "time": "01:00",
       "sport": "Hockey su ghiaccio",
       "title": "Mon 28th December 2026 NHL NHL New Jersey Devils v Boston Bruins Broadcast on",
@@ -530,9 +587,11 @@
     },
     {
       "date": "2026-12-27",
+=======
+>>>>>>> Stashed changes
       "time": "17:25",
       "sport": "Calcio",
-      "title": "⭐",
+      "title": "En cours ⚽ Foot · Premier League Manchester United – Nottingham Forest ⭐",
       "channel": "Canal+ Foot",
       "country": "Francia",
       "source": "tvsports_fr",
@@ -542,7 +601,7 @@
       "date": "2026-12-27",
       "time": "19:55",
       "sport": "Calcio",
-      "title": "✨",
+      "title": "⚽ Foot · Premier League Crystal Palace – Arsenal ✨",
       "channel": "Canal+ Foot",
       "country": "Francia",
       "source": "tvsports_fr",
@@ -552,7 +611,7 @@
       "date": "2026-12-28",
       "time": "18:30",
       "sport": "Calcio",
-      "title": "1/4 de Final )",
+      "title": "1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -562,7 +621,7 @@
       "date": "2026-12-28",
       "time": "19:00",
       "sport": "Calcio",
-      "title": "1/4 de Final )",
+      "title": "1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -572,7 +631,7 @@
       "date": "2026-12-28",
       "time": "19:30",
       "sport": "Calcio",
-      "title": "1/4 de Final )",
+      "title": "1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -582,7 +641,7 @@
       "date": "2026-12-28",
       "time": "20:00",
       "sport": "Calcio",
-      "title": "1/4 de Final )",
+      "title": "1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -592,7 +651,7 @@
       "date": "2026-12-29",
       "time": "12:00",
       "sport": "Calcio",
-      "title": "Semifinales )",
+      "title": "Semifinales",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -602,7 +661,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Semifinales )",
+      "title": "Semifinales",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -612,7 +671,7 @@
       "date": "2026-12-29",
       "time": "19:30",
       "sport": "Calcio",
-      "title": "3er Puesto )",
+      "title": "3er Puesto",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -632,7 +691,7 @@
       "date": "2026-12-27",
       "time": "13:30",
       "sport": "Calcio",
-      "title": "Fútbol Jupiler Pro League Anderlecht Anderlecht Sint-Truiden VV Sint-Truiden VV )",
+      "title": "Jupiler Pro League Anderlecht Sint-Truiden VV",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -642,7 +701,7 @@
       "date": "2026-12-27",
       "time": "15:00",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Coventry City Coventry City Chelsea Chelsea )",
+      "title": "Premier League Coventry City Chelsea",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -652,7 +711,7 @@
       "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Manchester Utd. Manchester Utd. Nottingham Forest Nottingham Forest )",
+      "title": "Premier League Manchester Utd. Nottingham Forest",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -660,29 +719,9 @@
     },
     {
       "date": "2026-12-27",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Fútbol Sala Liga Prime Torneo Apertura Barça FS Barça FS Movistar Inter Movistar Inter )",
-      "channel": "Teledeporte",
-      "country": "Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Fútbol Sala Liga Prime Torneo Apertura Barça FS Barça FS Movistar Inter Movistar Inter )",
-      "channel": "Esport3",
-      "country": "Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
       "time": "18:30",
       "sport": "Calcio",
-      "title": "Fútbol Jupiler Pro League Gent Gent Antwerp Antwerp )",
+      "title": "Jupiler Pro League Gent Antwerp",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -692,7 +731,7 @@
       "date": "2026-12-27",
       "time": "19:00",
       "sport": "Football Americano",
-      "title": "Fútbol Americano NFL Liga Regular Atlanta Falcons Atlanta Falcons Tampa Bay Buccaneers Tampa Bay Buccaneers )",
+      "title": "NFL Liga Regular Atlanta Falcons Tampa Bay Buccaneers",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -702,7 +741,7 @@
       "date": "2026-12-27",
       "time": "20:00",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Crystal Palace Crystal Palace Arsenal Arsenal )",
+      "title": "Premier League Crystal Palace Arsenal",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -712,7 +751,7 @@
       "date": "2026-12-28",
       "time": "02:20",
       "sport": "Football Americano",
-      "title": "Fútbol Americano NFL Liga Regular Dallas Cowboys Dallas Cowboys Jacksonville Jaguars Jacksonville Jaguars",
+      "title": "NFL Liga Regular Dallas Cowboys Jacksonville Jaguars",
       "channel": "Cuatro",
       "country": "Spagna",
       "source": "futbolenlatv_es",
@@ -722,7 +761,7 @@
       "date": "2026-12-28",
       "time": "16:00",
       "sport": "Calcio",
-      "title": "Fútbol Dubai Globe Soccer Awards 2026 Edition Atlantis The Palm (Dubai) )",
+      "title": "Dubai Globe Soccer Awards 2026 Edition Atlantis The Palm Dubai",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -732,7 +771,7 @@
       "date": "2026-12-28",
       "time": "18:30",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "title": "LaLiga Futures 1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -742,7 +781,7 @@
       "date": "2026-12-28",
       "time": "19:00",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "title": "LaLiga Futures 1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -752,7 +791,7 @@
       "date": "2026-12-28",
       "time": "19:30",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "title": "LaLiga Futures 1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -762,7 +801,7 @@
       "date": "2026-12-28",
       "time": "20:00",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures 1/4 de Final )",
+      "title": "LaLiga Futures 1/4 de Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -772,7 +811,7 @@
       "date": "2026-12-29",
       "time": "12:00",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures Semifinales )",
+      "title": "LaLiga Futures Semifinales",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -782,7 +821,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures Semifinales )",
+      "title": "LaLiga Futures Semifinales",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -792,7 +831,7 @@
       "date": "2026-12-29",
       "time": "19:30",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures 3er Puesto )",
+      "title": "LaLiga Futures 3er Puesto",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -802,7 +841,7 @@
       "date": "2026-12-29",
       "time": "20:00",
       "sport": "Calcio",
-      "title": "Fútbol LaLiga Futures Final",
+      "title": "LaLiga Futures Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -812,7 +851,7 @@
       "date": "2026-12-29",
       "time": "20:30",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Tottenham Tottenham Brighton Brighton )",
+      "title": "Premier League Tottenham Brighton",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -822,7 +861,7 @@
       "date": "2026-12-29",
       "time": "20:30",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Hull City Hull City Leeds Utd Leeds Utd )",
+      "title": "Premier League Hull City Leeds Utd",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -832,11 +871,61 @@
       "date": "2026-12-29",
       "time": "21:15",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Everton Everton Manchester City Manchester City )",
+      "title": "Premier League Everton Manchester City",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Denver Broncos @ Las Vegas Raiders",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Football Americano",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:01",
+      "sport": "Football Americano",
+      "title": "New England Patriots @ New York Jets",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:50",
+      "sport": "Cricket",
+      "title": "Auckland Aces v Northern Brave M",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:35",
+      "sport": "Cricket",
+      "title": "Northern Brave (W) v Central Hinds",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-27",
@@ -5799,7 +5888,10 @@
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -5992,6 +6084,7 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
     },
     {
       "date": "2026-12-27",
@@ -6025,6 +6118,8 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     }
   ]
