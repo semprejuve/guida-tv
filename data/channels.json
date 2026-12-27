@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T20:49:31.153912+00:00",
+  "generated_at_utc": "2026-12-27T20:54:05.550217+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -2993,7 +2993,7 @@
     },
     {
       "id": "mena_alkass_1_ar",
-      "name": "Alkass_1_AR",
+      "name": "Alkass 1 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3003,7 +3003,7 @@
     },
     {
       "id": "mena_alkass_1_en",
-      "name": "Alkass_1_EN",
+      "name": "Alkass 1 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3013,7 +3013,7 @@
     },
     {
       "id": "mena_alkass_2_ar",
-      "name": "Alkass_2_AR",
+      "name": "Alkass 2 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3023,7 +3023,7 @@
     },
     {
       "id": "mena_alkass_2_en",
-      "name": "Alkass_2_EN",
+      "name": "Alkass 2 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3033,7 +3033,7 @@
     },
     {
       "id": "mena_alkass_3_ar",
-      "name": "Alkass_3_AR",
+      "name": "Alkass 3 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3043,7 +3043,7 @@
     },
     {
       "id": "mena_alkass_3_en",
-      "name": "Alkass_3_EN",
+      "name": "Alkass 3 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3053,7 +3053,7 @@
     },
     {
       "id": "mena_alkass_4_ar",
-      "name": "Alkass_4_AR",
+      "name": "Alkass 4 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3063,7 +3063,7 @@
     },
     {
       "id": "mena_alkass_4_en",
-      "name": "Alkass_4_EN",
+      "name": "Alkass 4 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3073,7 +3073,7 @@
     },
     {
       "id": "mena_alkass_5_ar",
-      "name": "Alkass_5_AR",
+      "name": "Alkass 5 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3083,7 +3083,7 @@
     },
     {
       "id": "mena_alkass_5_en",
-      "name": "Alkass_5_EN",
+      "name": "Alkass 5 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3093,7 +3093,7 @@
     },
     {
       "id": "mena_alkass_6_ar",
-      "name": "Alkass_6_AR",
+      "name": "Alkass 6 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3103,7 +3103,7 @@
     },
     {
       "id": "mena_alkass_6_en",
-      "name": "Alkass_6_EN",
+      "name": "Alkass 6 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3113,7 +3113,7 @@
     },
     {
       "id": "mena_alkass_7_ar",
-      "name": "Alkass_7_AR",
+      "name": "Alkass 7 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3123,7 +3123,7 @@
     },
     {
       "id": "mena_alkass_7_en",
-      "name": "Alkass_7_EN",
+      "name": "Alkass 7 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3133,7 +3133,7 @@
     },
     {
       "id": "mena_alkass_8_ar",
-      "name": "Alkass_8_AR",
+      "name": "Alkass 8 (AR)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3143,7 +3143,7 @@
     },
     {
       "id": "mena_alkass_8_en",
-      "name": "Alkass_8_EN",
+      "name": "Alkass 8 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "free",
@@ -3362,8 +3362,48 @@
       "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
+      "id": "mena_bein_sports_xtra_4_ar",
+      "name": "beIN SPORTS XTRA 4 (AR)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_4_en",
+      "name": "beIN SPORTS XTRA 4 (EN)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
       "id": "mena_bein_sports_xtra_4_mena",
       "name": "beIN SPORTS XTRA 4 MENA",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_5_ar",
+      "name": "beIN SPORTS XTRA 5 (AR)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_5_en",
+      "name": "beIN SPORTS XTRA 5 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "pay",
@@ -3382,6 +3422,26 @@
       "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
+      "id": "mena_bein_sports_xtra_6_ar",
+      "name": "beIN SPORTS XTRA 6 (AR)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_6_en",
+      "name": "beIN SPORTS XTRA 6 (EN)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
       "id": "mena_bein_sports_xtra_6_mena",
       "name": "beIN SPORTS XTRA 6 MENA",
       "country": "MENA",
@@ -3392,8 +3452,48 @@
       "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
+      "id": "mena_bein_sports_xtra_7_ar",
+      "name": "beIN SPORTS XTRA 7 (AR)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_7_en",
+      "name": "beIN SPORTS XTRA 7 (EN)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
       "id": "mena_bein_sports_xtra_7_mena",
       "name": "beIN SPORTS XTRA 7 MENA",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_8_ar",
+      "name": "beIN SPORTS XTRA 8 (AR)",
+      "country": "MENA",
+      "tz": "Asia/Qatar",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.beinsports.com/en-mena/tv-guide"
+    },
+    {
+      "id": "mena_bein_sports_xtra_8_en",
+      "name": "beIN SPORTS XTRA 8 (EN)",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "pay",
@@ -3414,106 +3514,6 @@
     {
       "id": "mena_bein_sports_xtra_9_mena",
       "name": "beIN SPORTS XTRA 9 MENA",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_04_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_04_bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_04_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_04_bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_05_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_05_bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_05_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_05_bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_06_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_06_bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_06_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_06_bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_07_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_07_bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_07_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_07_bein.com_EN",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_08_bein_com_ar",
-      "name": "beIN_SPORTS_XTRA_08_Bein.com_AR",
-      "country": "MENA",
-      "tz": "Asia/Qatar",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://www.beinsports.com/en-mena/tv-guide"
-    },
-    {
-      "id": "mena_bein_sports_xtra_08_bein_com_en",
-      "name": "beIN_SPORTS_XTRA_08_Bein.com_EN",
       "country": "MENA",
       "tz": "Asia/Qatar",
       "tier": "pay",

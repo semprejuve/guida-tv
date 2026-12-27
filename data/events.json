@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T20:49:31.153912Z",
+  "generated_at_utc": "2026-12-27T20:54:05.550217Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 163,
+  "count": 164,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -1125,6 +1125,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "germania_sky_sport_premier_league",
           "tier": "pay",
           "pre_game_min": 10,
@@ -1760,6 +1772,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "germania_sky_sport_premier_league",
           "tier": "pay",
           "pre_game_min": 10,
@@ -1990,6 +2008,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-27:antwerp-kaagent",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "end_utc_est": "2026-12-27T19:30:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:30",
+      "sport": "Calcio",
+      "competition": "Jupiler Pro League",
+      "title": "KAA Gent - Antwerp",
+      "home": "KAA Gent",
+      "away": "Antwerp",
+      "venue": "Ghelamco Arena",
+      "note": "Classifica: KAA Gent 3ª (32 pt, +13) vs Antwerp 15ª (16 pt, -9) • Impianto: Ghelamco Arena (Ghent)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-27:special_nfl_redzone",
       "start_utc": "2026-12-27T17:30:00Z",
       "end_utc_est": "2026-12-27T20:50:00Z",
@@ -2115,6 +2156,18 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "brasile_ge_tv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "francia_bein_sports_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2206,6 +2259,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
@@ -2474,6 +2533,18 @@
         {
           "channel_id": "danimarca_see_dk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3257,6 +3328,12 @@
       "note": "Record: Miami Heat (20-11) vs Charlotte Hornets (12-18) • Impianto: Kaseya Center (Miami)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -5498,6 +5575,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_canal_plus_live_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5625,6 +5708,12 @@
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5906,6 +5995,12 @@
         {
           "channel_id": "danimarca_see_dk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },

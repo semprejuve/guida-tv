@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T20:49:31.153912Z",
+  "generated_at_utc": "2026-12-27T20:54:05.550217Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -273,16 +273,6 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:55",
-      "sport": "Calcio",
-      "title": "Foot · Premier League Crystal Palace – Arsenal",
-      "channel": "Canal+ Foot",
-      "country": "Francia",
-      "source": "tvsports_fr",
-      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -5999,6 +5989,16 @@
       "time": "08:26",
       "sport": "Motorsport",
       "title": "IMOLA - CI Sport Prototipi - G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:14",
+      "sport": "Motorsport",
+      "title": "Super Salita - Fasano G1",
       "channel": "ACI Sport TV",
       "country": "Italia",
       "source": "epg:Italia",
