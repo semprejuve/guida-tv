@@ -1,57 +1,18 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "aggiornato": "27/12/2026 18:44",
-=======
-  "aggiornato": "27/12/2026 18:53",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 19:25",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 19:45",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 19:48",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 19:51",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 19:59",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 20:05",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 20:12",
->>>>>>> Stashed changes
-=======
-  "aggiornato": "27/12/2026 20:21",
->>>>>>> Stashed changes
+  "aggiornato": "27/12/2026 20:49",
   "totale": 55,
   "notizie": [
     {
-      "titolo": "L'OG Damien Lewis lascia il carrello per un infortunio al ginocchio mentre i Panthers si portano in vantaggio per 7-0",
-      "titolo_orig": "OG Damien Lewis leaves on cart with knee injury as Panthers take 7-0 lead",
-      "riassunto": "La guardia sinistra dei Panthers Damien Lewis sembrava gravemente infortunata quando è stato rotolato da dietro nel secondo quarto. Con 11:12 rimasti nel primo tempo, Lewis stava bloccando il passaggio di Bryce Young quando il quarterback si è affrettato per un primo down. Il compagno di squadra di Lewis, Rasheed Walker, ha bloccato Nate Herbig, nella parte posteriore della gamba di Lewis. La gamba destra di Lewis era...",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/og-damien-lewis-leaves-on-cart-with-knee-injury-as-panthers-take-7-0-lead",
+      "titolo": "I Jets guidano i Patriots 17-0 all'intervallo",
+      "titolo_orig": "Jets lead Patriots 17-0 at halftime",
+      "riassunto": "I Jets hanno perso Geno Smith per un infortunio al ginocchio nel primo quarto di domenica, ma ciò non ha impedito loro di costruire un grande vantaggio sui Patriots. Smith ha lanciato un touchdown al ricevitore largo Isaiah Williams nel primo drive della partita e il debuttante Cade Klubnik ha colpito Garrett Wilson per un altro punteggio nel secondo quarto. I Jets hanno poi esteso il loro vantaggio a...",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lead-patriots-17-0-at-halftime",
       "fonte": "ProFootballTalk",
-      "categoria": "🏒 NHL",
+      "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "20:08",
-      "ts": 1798398505,
+      "ora_str": "20:31",
+      "ts": 1798399895,
       "lingua": "Tradotta IT"
     },
     {
@@ -63,40 +24,14 @@
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "ora_str": "19:09",
-      "ts": 1798394970,
-=======
-      "ora_str": "19:49",
-      "ts": 1798397399,
->>>>>>> Stashed changes
-=======
-      "ora_str": "19:49",
-      "ts": 1798397399,
->>>>>>> Stashed changes
-=======
-      "ora_str": "19:49",
-      "ts": 1798397399,
->>>>>>> Stashed changes
-=======
-      "ora_str": "19:53",
-      "ts": 1798397605,
->>>>>>> Stashed changes
-=======
-      "ora_str": "20:12",
-      "ts": 1798398762,
+      "ora_str": "20:30",
+      "ts": 1798399845,
       "lingua": "Tradotta IT"
     },
     {
       "titolo": "L'OG Damien Lewis lascia il carrello per un infortunio al ginocchio mentre i Panthers si portano in vantaggio per 7-0",
       "titolo_orig": "OG Damien Lewis leaves on cart with knee injury as Panthers take 7-0 lead",
-      "riassunto": "La guardia sinistra dei Panthers Damien Lewis sembrava gravemente infortunata quando è stato rotolato da dietro nel secondo quarto. Con 11:12 rimasti nel primo tempo, Lewis stava bloccando il passaggio di Bryce Young quando il quarterback si è affrettato per un primo down. Il compagno di squadra di Lewis, Rasheed Walker, ha bloccato Nate Herbig, nella parte posteriore della gamba di Lewis. La gamba destra di Lewis era...",
+      "riassunto": "La guardia sinistra dei Panthers Damien Lewis sembrava gravemente infortunata quando è stato rotolato da dietro nel secondo quarto. Con 11:12 rimanenti nel primo tempo, Lewis stava bloccando il passaggio per Bryce Young quando il quarterback si è affrettato per un primo down. Il compagno di squadra di Lewis, Rasheed Walker, ha bloccato Nate Herbig, nella parte posteriore della gamba di Lewis. La gamba destra di Lewis era...",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/og-damien-lewis-leaves-on-cart-with-knee-injury-as-panthers-take-7-0-lead",
       "fonte": "ProFootballTalk",
       "categoria": "🏒 NHL",
@@ -104,75 +39,19 @@
       "data_str": "27/12/2026",
       "ora_str": "20:08",
       "ts": 1798398505,
->>>>>>> Stashed changes
       "lingua": "Tradotta IT"
     },
     {
       "titolo": "I Jets ritengono discutibile il ritorno di Geno Smith dall'infortunio al ginocchio",
       "titolo_orig": "Jets call Geno Smith questionable to return from knee injury",
       "riassunto": "I Jets guidano i Patriots, ma potrebbero restare senza il quarterback titolare per il resto della partita di domenica. Geno Smith è andato negli spogliatoi dopo aver preso un tiro diretto alle ginocchia dal placcaggio difensivo dei Patriots Milton Williams in tasca. Smith ha visitato brevemente la tenda medica a bordo campo prima di entrare per un'ulteriore valutazione. I Jets chiamano...",
-      "url": "https://sports.yahoo.com/nfl/articles/jets-call-geno-smith-questionable-184704134.html",
-      "fonte": "Yahoo Sports • NFL",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-call-geno-smith-questionable-to-return-from-knee-injury",
+      "fonte": "ProFootballTalk",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
       "ora_str": "19:47",
       "ts": 1798397224,
-<<<<<<< Updated upstream
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Aggiornamento sull'infortunio di Geno Smith mentre il QB dei Jets si fa male alla gamba contro i Patriots",
-      "titolo_orig": "Geno Smith injury update as Jets QB hurts leg vs. Patriots",
-      "riassunto": "Il quarterback dei New York Jets Geno Smith è uscito dalla partita della settimana 16 contro i New England Patriots dopo un colpo basso e spaventoso. Il guardalinee difensivo dei Patriots Milton Williams è andato a deviare un passaggio di Smith, ma è caduto in avanti ed è rotolato nella gamba sinistra del quarterback. La gamba di Smith era intrappolata sotto la Williams e sembrava iperestendersi. Dopo essere sceso in campo,...",
-      "url": "https://sports.yahoo.com/nfl/articles/geno-smith-injury-jets-qb-184106166.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:41",
-      "ts": 1798396866,
-=======
->>>>>>> Stashed changes
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il quarterback dei Jets Geno Smith esce per infortunio dopo un colpo basso da parte di Milton Williams dei Patriots",
-      "titolo_orig": "Jets QB Geno Smith exits with injury after low hit by Patriots’ Milton Williams",
-      "riassunto": "Il quarterback dei Jets Geno Smith ha subito un infortunio al ginocchio ed è stato costretto ad abbandonare la partita verso la fine del primo quarto nell'incontro di domenica con i Patriots. Smith stava lanciando dalla sua stessa end zone ed è stato colpito alle gambe dal placcaggio difensivo dei Patriots Milton Williams, che è stato segnalato per aver maltrattato il passante. Il lasciapassare, destinato a Mason Taylor, risultava incompleto....",
-      "url": "https://sports.yahoo.com/nfl/articles/jets-qb-geno-smith-exits-184558203.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:45",
-      "ts": 1798397158,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il quarterback dei Jets Geno Smith esce per infortunio dopo un colpo basso da parte di Milton Williams dei Patriots",
-      "titolo_orig": "Jets QB Geno Smith exits with injury after low hit by Patriots’ Milton Williams",
-      "riassunto": "Il quarterback dei Jets Geno Smith ha subito un infortunio al ginocchio ed è stato costretto ad abbandonare la partita verso la fine del primo quarto nell'incontro di domenica con i Patriots. Smith stava lanciando dalla sua stessa end zone ed è stato colpito alle gambe dal placcaggio difensivo dei Patriots Milton Williams, che è stato segnalato per aver maltrattato il passante. Il lasciapassare, destinato a Mason Taylor, risultava incompleto....",
-      "url": "https://sports.yahoo.com/nfl/articles/jets-qb-geno-smith-exits-184558203.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:45",
-      "ts": 1798397158,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il quarterback dei Jets Geno Smith si arrabbia mentre esce per infortunio dopo un colpo basso da parte di Milton Williams dei Patriots",
-      "titolo_orig": "Jets QB Geno Smith fumes as he exits with injury after low hit by Patriots’ Milton Williams",
-      "riassunto": "Il quarterback dei Jets Geno Smith ha subito un infortunio al ginocchio ed è stato costretto ad abbandonare la partita verso la fine del primo quarto nell'incontro di domenica con i Patriots. Smith stava lanciando dalla sua stessa end zone ed è stato colpito alle gambe dal placcaggio difensivo dei Patriots Milton Williams, che è stato segnalato per aver maltrattato il passante. Il lasciapassare, destinato a Mason Taylor, risultava incompleto....",
-      "url": "https://sports.yahoo.com/nfl/articles/jets-qb-geno-smith-exits-184558203.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:45",
-      "ts": 1798397158,
       "lingua": "Tradotta IT"
     },
     {
@@ -202,17 +81,7 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
       "titolo": "Il quarterback degli Steelers Will Howard lancia un intercetto contro i Panthers al secondo passaggio in carriera, ripreso di nuovo più tardi nel 1° quarto",
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-      "titolo": "Il quarterback degli Steelers Will Howard lancia un intercetto contro i Panthers al secondo passaggio in carriera, ripreso più tardi nel 1° quarto",
->>>>>>> Stashed changes
       "titolo_orig": "Steelers QB Will Howard throws interception vs. Panthers on second career pass, picked off again later in 1st quarter",
       "riassunto": "Will Howard sta iniziando per la prima volta la sua carriera nella NFL come quarterback dei Pittsburgh Steelers a causa di un infortunio al tendine del ginocchio di Mason Rudolph. Di fronte ai Carolina Panthers, Howard ebbe subito il suo momento di \"Benvenuto nella NFL\", lanciando un intercetto al suo secondo passaggio. Sul terzo e 10 dalla linea delle 23 yard di Pittsburgh, Howard ha effettuato un profondo...",
       "url": "https://sports.yahoo.com/nfl/article/steelers-qb-will-howard-throws-interception-vs-panthers-on-second-career-pass-picked-off-again-later-in-1st-quarter-184427733.html",
@@ -237,25 +106,6 @@
       "ts": 1798396003,
       "lingua": "Tradotta IT"
     },
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     {
       "titolo": "I fan dei Bills scelgono da che parte stare in base alle questioni dei playoff durante l'azione domenicale della settimana 16 della NFL",
       "titolo_orig": "Bills fans pick sides based on playoff matters during Sunday action in NFL Week 16",
@@ -270,34 +120,6 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "titolo": "Guida al rooting dei Patriots per la settimana 16",
       "titolo_orig": "Patriots rooting guide for Week 16",
       "riassunto": "Grazie alla vittoria di lunedì a Kansas City, i New England Patriots sono tornati nella foto dei playoff della NFL. Per restare lì dovranno ovviamente vincere il torneo delle 13:00. Domenica la partita degli ET contro i New York Jets al MetLife Stadium di East Rutherford. Tuttavia, aiuterebbe anche le loro prospettive post-stagionali se alcuni dei loro rivali finissero per abbandonare...",
@@ -313,83 +135,12 @@
     {
       "titolo": "Steelers vs. Panthers: chat di gioco della settimana 16",
       "titolo_orig": "Steelers vs. Panthers: Week 16 game chat",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare il brutto pareggio della settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
       "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-panthers-week-16-173000828.html",
       "fonte": "Yahoo Sports • NFL",
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
-      "ora_str": "18:38",
-      "ts": 1798393102,
-      "lingua": "Tradotta IT"
-    },
-    {
-=======
->>>>>>> Stashed changes
-      "titolo": "Steelers vs. Panthers: chat di gioco della settimana 16",
-      "titolo_orig": "Steelers vs. Panthers: Week 16 game chat",
-      "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare il brutto pareggio della settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
-=======
-      "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare un brutto pareggio nella settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
->>>>>>> Stashed changes
-=======
-      "riassunto": "Foto di David Jensen/Getty Images | Getty Images Gli Steelers sperano di superare un brutto pareggio nella settimana 15 questa domenica, affrontando una squadra rovente dei Carolina Panthers che ha sconfitto i Bengals 45-20 la scorsa settimana. Gli Steelers, ora in 8-5-1, restano in corsa per i playoff dell'AFC mentre la fine della stagione regolare si avvicina. Nel frattempo, i Panthers 8-6 hanno...",
->>>>>>> Stashed changes
-      "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-panthers-week-16-173000828.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "ora_str": "18:30",
       "ts": 1798392600,
       "lingua": "Tradotta IT"
@@ -411,48 +162,8 @@
       "titolo": "I Jets rimangono favoriti contro i Patriots nella gara della Settimana 15",
       "titolo_orig": "Jets remain favored against Patriots in Week 15 contest",
       "riassunto": "Il New England è 8-6 e attualmente è settimo nella corsa ai playoff dell'AFC. I Jets sono 5-9. I Patriots hanno vinto 19 delle ultime 21 partite contro i Jets, a partire dal 2016. Eppure i Jets rimangono favoriti nella partita di domenica contro i Patriots, con 2,5 punti. È uno strano contrasto. Sì, i Jets hanno dimostrato di saper giocare bene. Sì, i Patriots sono...",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
       "fonte": "ProFootballTalk",
-=======
-      "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
-      "fonte": "Yahoo Sports • NFL",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
-      "fonte": "Yahoo Sports • NFL",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://sports.yahoo.com/betting/articles/jets-remain-favored-against-patriots-172220716.html",
-      "fonte": "Yahoo Sports • NFL",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -528,19 +239,7 @@
     {
       "titolo": "Anteprima: i Nets cercano di colmare il divario sui Knicks",
       "titolo_orig": "Preview: Nets look to close gap on Knicks",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
       "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
-=======
-      "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: L'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
->>>>>>> Stashed changes
-=======
-      "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: L'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
->>>>>>> Stashed changes
-=======
-      "riassunto": "NEW YORK, NEW YORK - 10 GIUGNO: Timothée Chalamet reagisce dopo la quarta partita delle finali NBA 2026 tra i San Antonio Spurs e i New York Knicks al Madison Square Garden il 10 giugno 2026 a New York City. NOTA PER L'UTENTE: L'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa fotografia, acconsente ai termini e...",
->>>>>>> Stashed changes
       "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-close-gap-164509534.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
@@ -551,64 +250,11 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Patriots vs. Jets inattivi: giocherà Christian Gonzalez?",
-      "titolo_orig": "Patriots vs. Jets inactives: Will Christian Gonzalez play?",
-      "riassunto": "Prima di dirigersi a New York per la partita della settimana 16 contro i Jets, i New England Patriots hanno aggiunto Christian Gonzalez al loro rapporto sugli infortuni. Il cornerback più pagato della NFL è stato considerato discutibile per partecipare alla gara a causa di una malattia. Uno sguardo all'elenco degli inattivi dei Patriots pubblicato 90 minuti prima del calcio d'inizio, tuttavia, mostra che Gonzalez...",
-      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-jets-inactives-christian-164018358.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "17:40",
-      "ts": 1798389618,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Tommy Devito è attivo per i Patriots",
       "titolo_orig": "Tommy Devito is active for the Patriots",
       "riassunto": "I Patriots hanno elencato tre giocatori chiave come discutibili per affrontare i Jets domenica pomeriggio al MetLife Stadium e li avranno tutti e tre in formazione. Il quarterback Tommy DeVito è il protagonista di quel gruppo. DeVito sta affrontando un infortunio al torace che lo ha portato anche a essere indicato come discutibile per affrontare i Chiefs nella settimana 15, ma ha giocato in quella partita...",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
       "fonte": "ProFootballTalk",
-=======
-      "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-active-patriots-163318562.html",
-      "fonte": "Yahoo Sports • NFL",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-active-patriots-163318562.html",
-      "fonte": "Yahoo Sports • NFL",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
-=======
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
-      "fonte": "ProFootballTalk",
->>>>>>> Stashed changes
       "categoria": "🏈 NFL",
       "italia": false,
       "data_str": "27/12/2026",
@@ -617,52 +263,12 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "titolo": "Aggiornamenti LIVE dell'immagine dei playoff della NFL: un po 'di aiuto per Bills, i Broncos porterebbero grandi ritorni",
-      "titolo_orig": "NFL playoff picture LIVE updates: Some help for Bills, Broncos would bring big returns",
-      "riassunto": "Ogni settimana per tutta la durata della stagione regolare 2026, USA TODAY Sports fornirà aggiornamenti tempestivi al quadro dei playoff in continua evoluzione della NFL, in genere a partire da giovedì sera e poi andando avanti per il resto della settimana (attraverso le partite di domenica e lunedì... più quelle di sabato, se applicabile. E, quando le vacanze arriveranno, saremo...",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-live-updates-163011616.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "titolo": "Utah Jazz ai Sacramento Kings: anteprima, ora di inizio, come guardare",
       "titolo_orig": "Utah Jazz at Sacramento Kings: Preview, start time, how to watch",
       "riassunto": "SALT LAKE CITY, UT - 26 DICEMBRE: Jaren Jackson Jr. #20 e Cam Thomas #24 degli Utah Jazz danno il cinque durante la partita contro gli Indiana Pacers il 26 dicembre 2026 al Delta Center di Salt Lake City, Utah. NOTA PER L'UTENTE: l'Utente riconosce e accetta espressamente che, scaricando e/o utilizzando questa Fotografia, acconsente ai termini e...",
       "url": "https://sports.yahoo.com/nba/articles/utah-jazz-sacramento-kings-preview-163143956.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "italia": false,
       "data_str": "27/12/2026",
       "ora_str": "17:31",
@@ -670,54 +276,6 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "titolo": "Penei Sewell vuole riabilitare l'infortunio al ginocchio",
-      "titolo_orig": "Penei Sewell wants to rehab knee injury",
-      "riassunto": "Penei Sewell (ginocchio) dei Detroit Lions avrà bisogno di un intervento chirurgico al ginocchio infortunato nel prossimo futuro, anche se preferirebbe riabilitarlo con l'intenzione di tornare in campo più avanti in questa stagione, secondo molteplici fonti. Originariamente si credeva che la lesione fosse solo una distorsione del legamento collaterale mediale, ma ora è considerata più grave....",
-      "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-wants-rehab-knee-155130178.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "16:51",
-      "ts": 1798386690,
-      "lingua": "Tradotta IT"
-    },
-    {
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "titolo": "I Sixers hanno un'occasione d'oro per restare nella colonna vincente di fronte ai Clippers",
       "titolo_orig": "Sixers with golden opportunity to stay in win column facing Clippers",
       "riassunto": "I Philadelphia 76ers hanno un'occasione d'oro per mettere insieme due vittorie insieme per la prima volta dopo settimane affrontando i Los Angeles Clippers domenica sera. I Sixers vengono da una vittoria tanto necessaria e decisiva sui Los Angeles Lakers il giorno di Natale. Era iniziato in modo difficile come abbiamo visto giocare a Filadelfia di recente, con i Sixers rapidamente...",
@@ -785,7 +343,7 @@
     {
       "titolo": "Anteprima di Milwaukee Bucks vs. Orlando Magic e discussione del gioco: come spezzare la serie di vittorie consecutive",
       "titolo_orig": "Milwaukee Bucks vs. Orlando Magic Preview & Game Thread: Snapping the streak",
-      "riassunto": "I Milwaukee Bucks tornano in campo stasera contro gli Orlando Magic dopo una pausa natalizia di tre giorni che includeva la partenza di Gary Trent Jr.. I Bucks hanno perso nove partite consecutive (la loro ultima vittoria è arrivata contro i New York Knicks il 2 dicembre) e sono 1-14 in trasferta. Una partita in trasferta contro gli Orlando Magic, tormentati da infortuni, potrebbe aiutare i Bucks a superare entrambi...",
+      "riassunto": "I Milwaukee Bucks tornano in campo stasera contro gli Orlando Magic dopo una pausa natalizia di tre giorni che includeva la partenza di Gary Trent Jr.. I Bucks hanno perso nove partite consecutive (la loro ultima vittoria è arrivata contro i New York Knicks il 2 dicembre) e sono 1-14 in trasferta. Una partita in trasferta contro gli Orlando Magic, tormentati da infortuni, potrebbe aiutare i Bucks a rompere entrambi...",
       "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-orlando-magic-130000828.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
@@ -874,7 +432,7 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Immagine dei playoff NFL, classifica: i comandanti mantengono vive le speranze del titolo NFC East, Bears and Lions perforano i biglietti",
+      "titolo": "Immagine dei playoff NFL, classifica: i comandanti mantengono vive le speranze del titolo NFC East, Bears e Lions perforano i biglietti",
       "titolo_orig": "NFL playoff picture, standings: Commanders keep NFC East title hopes alive, Bears and Lions punch tickets",
       "riassunto": "Uno sguardo completo a tutte e sette le teste di serie dell'AFC e della NFC e alle squadre esterne che osservano",
       "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
@@ -1043,40 +601,6 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "titolo": "Anthony Richardson va negli spogliatoi dopo il quarto turnover, i Bengals sono avanti 34-16",
-      "titolo_orig": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
-      "riassunto": "La giornata del quarterback dei Colts Anthony Richardson potrebbe essere finita a causa di un infortunio e nessuno incolperebbe la squadra per averla terminata a causa della prestazione. Richardson si è alzato afferrandosi il gomito sinistro dopo aver perso un fumble alla fine di una corsa alla fine del terzo quarto della partita di sabato a Indianapolis. È stato il terzo turnover del trimestre per Richardson e il quarto del...",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "00:55",
-      "ts": 1798329340,
-      "lingua": "Tradotta IT"
-    },
-    {
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "titolo": "Cade Cunningham sta accelerando, ma resterà fuori per altre 2 settimane",
       "titolo_orig": "Cade Cunningham ramping up, but will be out 2 more weeks",
       "riassunto": "DETROIT, MICHIGAN - 29 NOVEMBRE: Cade Cunningham n. 2 dei Detroit Pistons, fuori per un infortunio, reagisce dalla panchina dopo un canestro della prima metà mentre i suoi compagni di squadra giocano all'Orlando Magic alla Little Caesars Arena il 29 novembre 2026 a Detroit, Michigan. NOTA PER L'UTENTE: l'utente riconosce e accetta espressamente che, scaricando e/o utilizzando questo...",
@@ -1105,7 +629,7 @@
     {
       "titolo": "La sconfitta di Natale mette in luce problemi familiari per Stephen Curry, Warriors",
       "titolo_orig": "Christmas loss exposes familiar problems for Stephen Curry, Warriors",
-      "riassunto": "SAN FRANCISCO ― Stephen Curry è stato aggiunto tardi alla formazione titolare dopo essere arrivato con uno status discutibile a causa di un infortunio al gomito destro, ma non è stato comunque sufficiente per superare i Denver Nuggets. I Golden State Warriors sono caduti a Denver in un incontro del giorno di Natale per concludere un programma di cinque partite durante le vacanze invernali. I Nuggets erano guidati dai loro...",
+      "riassunto": "SAN FRANCISCO ― Stephen Curry è stato aggiunto tardi alla formazione titolare dopo essere arrivato con uno status discutibile a causa di un infortunio al gomito destro, ma non è stato comunque sufficiente per superare i Denver Nuggets. I Golden State Warriors sono caduti a Denver in un incontro il giorno di Natale per concludere un programma di cinque partite durante le vacanze invernali. I Nuggets erano guidati dai loro...",
       "url": "https://sports.yahoo.com/nba/articles/christmas-loss-exposes-familiar-problems-231727385.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
@@ -1168,25 +692,6 @@
       "lingua": "Tradotta IT"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "titolo": "Luka Doncic interpreta Babbo Natale il giorno di Natale, regala un regalo speciale ai fan dei Lakers",
-      "titolo_orig": "Luka Doncic plays Santa Claus on Christmas Day, gifts Lakers fans special present",
-      "riassunto": "Luka Doncic non era alla Crypto.com Arena per la partita dei Lakers contro i Sixers il giorno di Natale. La superstar dei Lakers si stava riprendendo da un malore mentre curava anche una contusione al quadricipite subita nella sconfitta di mercoledì contro i Nuggets. Ma Doncic non ha perso l’occasione di interpretare Babbo Natale per i tifosi dei Lakers. Luka Doncic #77 dei Los Angeles Lakers palleggia...",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-plays-santa-claus-202404337.html",
-      "fonte": "Yahoo Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "21:24",
-      "ts": 1798316644,
-      "lingua": "Tradotta IT"
-    },
-    {
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "titolo": "Reazioni eccessive dalle partite della vigilia di Natale e del giorno di Natale della NFL: è ora o mai più per Josh Allen e i Bills",
       "titolo_orig": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
       "riassunto": "I Rams sono la squadra più deludente del 2026? Pat Bryant non è più \"il ragazzo\" di Denver?",
@@ -1211,69 +716,6 @@
       "ora_str": "19:26",
       "ts": 1798309608,
       "lingua": "Tradotta IT"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-    },
-    {
-      "titolo": "Promozioni sulle scommesse sul football universitario: ricevi quasi $ 4.000 in bonus dalle app di scommesse e dai bookmaker per il 26 dicembre",
-      "titolo_orig": "College football betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for December 26",
-      "riassunto": "Le migliori app per scommesse sul football universitario includono DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics e Hard Rock Bet per le partite di football universitario 2026-27",
-      "url": "https://www.cbssports.com/betting/news/college-football-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-december-26/",
-      "fonte": "CBS Sports • NCAAF",
-      "categoria": "🎓 NCAA",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "14:35",
-      "ts": 1798292113,
-      "lingua": "Tradotta IT"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
-=======
->>>>>>> Stashed changes
-    },
-    {
-      "titolo": "Infortuni della settimana 16 della NFL: Jeremiyah Love ritorna, la difesa di Cleveland è alle prese con infortuni durante la spinta ai playoff",
-      "titolo_orig": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
-      "riassunto": "Dopo l'azione della vigilia e del giorno di Natale, le squadre si stanno preparando per un altro fine settimana pieno di azione NFL.",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
-      "fonte": "CBS Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "01:59",
-      "ts": 1798246777,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Infortunio a Kyle Monangai: Bears RB espulso dopo che Zaire Franklin gli ha strattonato la gamba in seguito al contrasto",
-      "titolo_orig": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
-      "riassunto": "Secondo quanto riferito, Chicago è preoccupata per il MCL di Monangai, ma crede che il suo ACL sia intatto.",
-      "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
-      "fonte": "CBS Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "00:13",
-      "ts": 1798240397,
-      "lingua": "Tradotta IT"
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     }
   ]
 }

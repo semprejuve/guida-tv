@@ -1,53 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-  "generated_at_utc": "2026-12-27T17:41:53.036360Z",
-=======
-  "generated_at_utc": "2026-12-27T17:46:25.802731Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T17:50:44.604455Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:13:38.448929Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:17:54.840601Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:21:56.419407Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:41:37.210480Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:46:21.841754Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:49:10.434494Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T18:54:12.567541Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T19:03:09.216353Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T19:10:33.334720Z",
->>>>>>> Stashed changes
-=======
-  "generated_at_utc": "2026-12-27T19:18:30.915272Z",
->>>>>>> Stashed changes
+  "generated_at_utc": "2026-12-27T19:46:50.155967Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -97,16 +49,6 @@
       "title": "Hull City - Leeds United",
       "channel": "Nova Sports News",
       "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Manchester Utd - Nottingham Forest",
-      "channel": "V Sport Premium",
-      "country": "Svezia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -302,83 +244,6 @@
     },
     {
       "date": "2026-12-27",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "date": "2026-12-27",
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "time": "15:00",
       "sport": "Calcio",
       "title": "Premier League",
@@ -442,96 +307,13 @@
       "time": "00:30",
       "sport": "Cricket",
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
-=======
->>>>>>> Stashed changes
-      "date": "2026-12-28",
-      "time": "00:30",
-      "sport": "Cricket",
-      "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "channel": "TNT Sports 1",
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
     },
     {
       "date": "2026-12-27",
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-      "time": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Mon 28th December 2026 NHL NHL New Jersey Devils v Boston Bruins Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-=======
->>>>>>> Stashed changes
-      "time": "17:25",
-      "sport": "Calcio",
-      "title": "En cours ⚽ Foot · Premier League Manchester United – Nottingham Forest ⭐",
-      "channel": "Canal+ Foot",
-      "country": "Francia",
-      "source": "tvsports_fr",
-      "reason": "strict_no_fixture"
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-    },
-    {
-      "date": "2026-12-27",
-=======
->>>>>>> Stashed changes
-=======
-    },
-    {
-      "date": "2026-12-27",
->>>>>>> Stashed changes
-=======
-    },
-    {
-      "date": "2026-12-27",
->>>>>>> Stashed changes
-=======
-    },
-    {
-      "date": "2026-12-27",
->>>>>>> Stashed changes
-=======
-    },
-    {
-      "date": "2026-12-27",
->>>>>>> Stashed changes
       "time": "19:55",
       "sport": "Calcio",
       "title": "En cours ⚽ Foot · Premier League Crystal Palace – Arsenal ✨",
@@ -811,54 +593,6 @@
       "reason": "strict_no_fixture"
     },
     {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Live & Upcoming NFL",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Los Angeles Chargers @ Miami Dolphins",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "09:01",
-      "sport": "Football Americano",
-      "title": "New England Patriots @ New York Jets",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
       "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
@@ -5837,35 +5571,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     },
     {
       "date": "2026-12-28",
@@ -6066,30 +5771,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     },
     {
       "date": "2026-12-27",
@@ -6110,29 +5791,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     },
     {
       "date": "2026-12-28",
@@ -6303,22 +5961,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     },
     {
       "date": "2026-12-29",
@@ -6359,18 +6001,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
-=======
->>>>>>> Stashed changes
     }
   ]
 }
