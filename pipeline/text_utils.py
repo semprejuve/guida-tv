@@ -899,6 +899,11 @@ _SOCCER_CTX_RE = re.compile(
     r"football|soccer|calcio|caf|confederations|sky\s+sports?\s+(?:premier\s+league|football|calcio))\b",
     re.I,
 )
+_NON_NBA_BASKET_CTX_RE = re.compile(
+    r"\b(?:nhl|hockey|nfl|cricket|tennis|rugby|six\s+kings|eurolega|euroleague|eurocup|\bbcl\b|"
+    r"acb|lba|endesa|win2day|kapfenberg|gmunden|wels|oberwart|traiskirchen)\b",
+    re.I,
+)
 
 
 def classify_sport(
@@ -942,16 +947,12 @@ def classify_sport(
     if _UNTRACKED_SPORT_RE.search(tl_noboxing):
         return None
 
-    # 3) NBA PRIMA del controllo generico Basket
+    # 3) NBA esplicito ("\bnba\b") prima di Basket generico (cattura "NBA Basketball", "NBA Liga Regular", ecc.)
     if re.search(r"\bnba\b", tl_all) and not re.search(r"\b(?:eurolega|euroleague|acb|lba|endesa)\b", tl_noboxing):
         return "NBA"
-    if _NBA_TEAM_HINT_RE.search(tl_all) and not _SOCCER_CTX_RE.search(f"{t_noboxing} {ch_low}") and not re.search(r"\b(?:nhl|hockey|nfl|eurolega|euroleague|acb|lba|endesa)\b", t_noboxing):
-        return "NBA"
 
-    # 4) Riconoscimento esplicito sul TITOLO
+    # 4) Sport espliciti sul TITOLO (PRIMA dei nickname NBA come "Kings", "Spurs", "Heat"!)
     if _BASKET_BBL_NBL_RE.search(tl_all) or _BASKET_BBL_NBL_RE.search(t_all):
-        return "Basket"
-    if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
         return "Basket"
     if re.search(r"\b(?:pallavolo|volley|volleyball|siatk[óo]wka|odbojka|voleibol|superlega|legavolley|lvf|cev|champions\s+league\s+volley|serie\s*a1\s+(?:femminile|fineco|tigot[àa]|volley))\b", tl_noboxing):
         return "Pallavolo"
@@ -971,14 +972,14 @@ def classify_sport(
         return "Nuoto"
     if CX_TROFEE_RE.search(t_noboxing):
         return "Ciclismo"
-    if re.search(r"\b(?:world\s+juniors?|iihf\s+u-?20|mondiali\s+hockey\s+u20|pwhl|nhl|icehl|ice\s+hockey\s+league|win2day\s+ice)\b", t_noboxing):
+    if re.search(r"\b(?:world\s+juniors?|iihf\s+u-?20|mondiali\s+hockey\s+u20|pwhl|nhl|icehl|ice\s+hockey\s+league|win2day\s+ice|(?:la|los\s+angeles)\s+kings)\b", t_noboxing):
         return "Hockey su ghiaccio"
     if re.search(r"\b(?:nfl|red\s*zone|hawai'?i\s+bowl|college\s+football|ncaaf|american\s+football|football\s+americano)\b", t_noboxing):
         return "Football Americano"
-    if re.search(r"\b(?:big\s*bash|super\s+smash|test\s+(?:match|series)|boxing\s+day\s+test|t20i?|odi\b)\b", t_all):
+    if re.search(r"\b(?:big\s*bash|super\s+smash|test\s+(?:match|series)|boxing\s+day\s+test|t20i?|odi\b|brisbane\s+heat|adelaide\s+strikers)\b", t_all):
         return "Cricket"
 
-    # 5) Calcio inequivocabile sul TITOLO
+    # Calcio esplicito sul titolo
     is_calcio_title = bool(
         re.search(
             r"\b(?:ligue\s*1|efl\s+championship|premier\s+league|la\s*liga|laliga|"
@@ -996,6 +997,14 @@ def classify_sport(
         is_calcio_title = True
     if is_calcio_title:
         return "Calcio"
+
+    # 5) Squadre NBA anche senza parola "NBA" (prima di Basket generico, es. "Houston Rockets - Oklahoma City Thunder")
+    if _NBA_TEAM_HINT_RE.search(tl_all) and not _SOCCER_CTX_RE.search(f"{t_noboxing} {ch_low}") and not _NON_NBA_BASKET_CTX_RE.search(t_noboxing):
+        return "NBA"
+
+    # 6) Basket esplicito (Eurolega, ACB, LBA, generico)
+    if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
+        return "Basket"
 
     priority_order = [
         "Bob & Skeleton", "Salto con gli Sci", "Biathlon & Fondo", "Sci Alpino", "Snowboard", "Pattinaggio",
