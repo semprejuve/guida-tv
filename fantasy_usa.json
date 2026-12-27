@@ -7,6 +7,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:45",
 =======
   "aggiornato": "27/12/2026 18:50",
@@ -33,7 +34,24 @@
   "aggiornato": "27/12/2026 19:53",
 >>>>>>> Stashed changes
   "totale": 45,
+=======
+  "aggiornato": "27/12/2026 20:01",
+  "totale": 36,
+>>>>>>> Stashed changes
   "notizie": [
+    {
+      "titolo": "Victor Wembanyama (caviglia) è stato escluso domenica",
+      "titolo_orig": "Victor Wembanyama (ankle) ruled out Sunday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVyemR4SGJtYzdfZWRSQU1NQUJTWUc4cEpWYXlXdEZhejg0eFdvSWtDVzJfLVRXVEgyVTJXTlJjSjBVakktVUx4SVNjNmRybEgyeVh6VlU2UmdoYVJXVGFWX1VtdlVRY2k1STUySmhReGU4Uy1YRDNKLXpPVDlWcDA2Vm1keHF4ZXFBNXpNR3lOUdIBlwFBVV95cUxObS1URE95bktuUTQwZW5XRFdvTXFEZ2JhV1lTajVNLTNkdGVmTFVmY2t2UzBMRm1Ka3hPbzI4ZU5hSmI3bEJkZmVaYnlFeDB2WEtnZTk3aW5WSEZsaUVhYUtLN05ubTN5VjEyVFZ4QmVNVnFnVFdlRXBucHFaOWxlLUJZWFRVWWtxelZsd2lPT3N1ejBOallB?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "19:28",
+      "ts": 1798396137,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Proiezioni aggiornate del Fantasy Football della settimana 16 (metà PPR): RB, WR, TE, QB, D/ST, K",
       "titolo_orig": "Updated Week 16 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K",
@@ -48,14 +66,15 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche Fantasy Football della settimana 16",
-      "titolo_orig": "Week 16 Fantasy Football Rankings",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFV6dEY0MUlYZkZrYnhTR1BGcWRQUnV5bURMUG1GNzhlYjk1bXg3QksxaHJaNVRlZl9mZjBJampXeUlrdWN3eEZKRTM5aUhhOXc3eVU0LTllLV8xdHRxNUFhTFRuQURKVWlVdlhBeU9kMWJqOHZ0X3VRLV9NTnZkVEhFWFBFaWl6UDlfTUFPSXBTWGlBT1ZQejhBNzUtMzh0?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Mikel Brown Jr. segna 23 punti nella vittoria di sabato",
+      "titolo_orig": "Mikel Brown Jr. scores 23 in Saturday's win",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0U1Y1lBRkptMjJWZzY2UGN1eUozX3diQ2I5OW9zUEdiME5LTnEwM1JuQUtxTm9ic0xSZlpNWnNNNHJLUFpQdHVJYU5xcEt2R3d4Qm05c29uMnlwLU1Jei1EWnp0dWl5SnNDeUlMY040LVAydkxzcjJGcFAyczh6RGM1MldXVEJMNktOcW1hONIBlAFBVV95cUxNWndqZi0tcTgxNlBSQ3ZkaVVOSmFzV09VRVF2bWZfZXJDVnlMTEFrOEZDUk53Mkl3QVRSOWRYaE1VMWhsRHZQTTJxMVQ2VlV0dzR6ZDRjZGE5V1pZRXdQQ1E4emFfWjZISEpNZnBqb1kzcm42TU1HNjRxc1U3RXpXaXJjSHBXWl9mVW5FZWJ5ckQ3VDRU?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "27/12/2026",
+<<<<<<< Updated upstream
       "ora_str": "15:51",
       "ts": 1798383091,
       "lingua": "Tradotta IT"
@@ -92,6 +111,10 @@
       "data_str": "27/12/2026",
       "ora_str": "15:33",
       "ts": 1798382011,
+=======
+      "ora_str": "16:15",
+      "ts": 1798384553,
+>>>>>>> Stashed changes
       "lingua": "Tradotta IT"
     },
     {
@@ -105,19 +128,6 @@
       "data_str": "27/12/2026",
       "ora_str": "14:03",
       "ts": 1798376613,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Classifiche fantasy della settimana 16: Travis Kelce si proietta come sesto miglior TE",
-      "titolo_orig": "Week 16 fantasy rankings: Travis Kelce projects as sixth-best TE",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWc5UVpTZVF5STFRN3VyZW1mZ3VLOHVTVFZtYkF0bG9fVFo4T1dVT054dFBpUXZPOEVPYjVhTU12V1poSHZXMGl2bkhjYWlxNnlRMDR0V1V5UzI3ZDF5anhPQ3RWamdhaEx1R1FsS1NsV1JiclUwaXNlbzFJalBIUFJCOEpMSldaVGZRdkdrR3Uydw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "13:30",
-      "ts": 1798374644,
       "lingua": "Tradotta IT"
     },
     {
@@ -173,19 +183,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche fantasy della settimana 16: Kenneth Walker si proietta come il quarto miglior RB",
-      "titolo_orig": "Week 16 fantasy rankings: Kenneth Walker projects as fourth-best RB",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUFXMk5ZVkpGdjRqWUgzTGplVDdybjI2SXV0Zk9oaGY4OUdJaUdFdVFXZXk5TjAweENfVTZaVENVZUJ6dmFxT21ZUW5RSHNSemVZUmdWUmZ4eFZDaVJ0bGcxMWRaU0JBZ3FrMFhubXU0VDdCWmYxQ0lfTXpQMDBVUi03QU1MdHJsbWRXNW5Pc3VaRFk?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "12:30",
-      "ts": 1798371048,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Principali partenti e sfide difficili - Vincitori della settimana 16 tra cui Ashton Jeanty, Elic Ayomanor, Quentin Johnston",
       "titolo_orig": "Key Starters and Tough Calls - Week 16 Winners Including Ashton Jeanty, Elic Ayomanor, Quentin Johnston",
       "riassunto": "Questa funzione Key Starters e Tough Calls per la settimana 16 della stagione 2026 ti aiuta a trovare gli artisti migliori su",
@@ -199,42 +196,51 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Guida alla settimana 16 del Fantasy Football: classifiche, inizio/seduta e tutto ciò di cui hai bisogno per vincere il tuo incontro",
       "titolo_orig": "Fantasy Football Week 16 Guide: Rankings, Start/Sit and Everything You Need To Win Your Matchup",
       "riassunto": "Lo sport illustrato",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tbVlKa2JISE9VVmhlblFhUTVodFB4WkhYUFRHU1pyTGltaEtKWEJUSnFiclkyTFBKYXE4LVRKMXQxYlREZkp0a2V5aVpaejEzalFibVpvSGZWT1ZWNm1tczJDSm83UlZDdmQ3MU5maU9Yd3BQcUZCWGxB?oc=5",
       "fonte": "Sports Illustrated",
       "categoria": "🏈 Fantasy NFL",
+=======
+      "titolo": "Brandon Ingram segna 19 punti sabato",
+      "titolo_orig": "Brandon Ingram scores 19 points Saturday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWxXQk53ODJRTXBVVERBZ2RUQy1HYlhxWTdBUExjb0JtNFZrM2I5eVhXdmlZOHdXVGk3UnRfcGRiU0xrdkg2a1VpdWd5T0VQQlItSlZ1RzVYVkxjM0pFczhaSE9wejdCN2ZCXzdEUDJYWklzR2pVV3dMeEVBV1dORmQ3djVrMzhPWk1aV2dqWUdKd9IBlwFBVV95cUxPNlkycEVjS0tucDRQVFhxdWpOdTN0eWFudVdsWmIwZkZQX3BNdWVRN09hcHM3bTlaOGxZc0FJeEhzYjFkdjhpeUtoc25WbUhDSUJfSTNPdW9Jd3ItWjJtRjB1Skl3aXFQbm1GRTk5VnNJNXpXT3UtNXJDWnhZVWt0REVHSS1MZGwxSFVGSGx1Ri12aXJ5X2NV?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
+>>>>>>> Stashed changes
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "06:25",
-      "ts": 1798349110,
+      "ora_str": "08:55",
+      "ts": 1798358158,
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Ted Hurst III - Pickup del cavo di rinuncia al Fantasy Football per la settimana 16 (2026) - NFL News",
-      "titolo_orig": "Ted Hurst III - Fantasy Football Waiver Wire Pickups for Week 16 (2026) - NFL News",
-      "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnZIcmdnenNmTkdjTjlEdU54QmFvYVFVVmhrR2FFSjlwN3JhcmdsUlZlSjZHa0F6OEVvU3YxV0FTSVB4WkRJaFlVZW54YzZDUmNLaVlpekthdk9pOXdjMkNZbzV5aXlEVV9MRENmd0hhLWxSSzhHZlZHUEItRkl3eXYzc1QwUUJlZVlUUGlMRmpPeWI3NTVDVFRWZk9Ock0ya1U0TExqQ3NwQQ?oc=5",
-      "fonte": "RotoBaller",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Terrence Shannon Jr. (polso) è stato escluso domenica",
+      "titolo_orig": "Terrence Shannon Jr. (wrist) ruled out Sunday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmRuU2hobjc2Nm9TVzlaNEhyZ0Q2eDRSTU9VOWpndU0xVEt3UFpNc0NvNE9seG14aS1ZdUNDajZ1T0lqQ2lpYS1NYVE2ZlIzOVoyWmFFWmxnN3Z5R3JuMDN4M0UzSWNjdnpCcXNUQ3lvSGNCeUZqSWRMb2g3MVFDdzVvVDU3b3haZ1RZYzc1NVB5YVZs0gGaAUFVX3lxTE9ianJJSzFpUFdfeGxYN1BjMTVQNUIwWW0ydFE4UEtRbVQ5S0JCTi15REpVTlRYTmpyWVdrS2NxT1ZObUJFTWVZQnpFS1Fza3JHWVBsOWdETXZRSkVyN29rdGlMZ0oyaTFGVjJxbENOSFJNZkdKWEJ6RG12ZUM2dWgxSHMwNVJvLVlPaEhmTGdsWlVRUmRkdGlYeUE?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "05:01",
-      "ts": 1798344092,
+      "ora_str": "03:13",
+      "ts": 1798337580,
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Proiezioni e classifiche finali del Fantasy Football della settimana 16: ultimi aggiornamenti per infortuni gravi",
-      "titolo_orig": "Final Full Week 16 Fantasy Football Projections & Rankings: Latest Updates for Key Injuries",
-      "riassunto": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSTBkd2U0eTFxaFZFYmU3NFE5MXJTa3ZRWmxGTjltVnZNeDRiSFFvcnVFb2ZpVndnbXFZelprVXBTM0NpMkRRVmNGSUhDelFlU2NVZG1RUGdab1BnalgtTG82XzlERjlVT2Z3RllPbUF1SXFVVU1Nai00M2VHelk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Sabato John Collins si è infortunato alla caviglia",
+      "titolo_orig": "John Collins suffers ankle injury Saturday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTVmc2N1YVlGRmJXaF9zNDMxQlBab3p2SlFfTExvMDk5SGpraGZWYW02ZjAtc2txQ1pYUkN5dVVjcTMyejY0THg5dEwwRTRuMEFDTWtlcGpid3NralExc2lYRVBEV2lzb3hyM0c3REVwNHhLbEpYWUFhWU9sazRmc1YwU0s4VFFhVW5FWmhEYTlQaUc20gGaAUFVX3lxTE5NMkk4R2NsUUNvT0xQMzJKVnJXNlI5bFgtME90eWthTlh4T0w4Tm5jbXFCN0lmV2pxY0l5Z252d3ZSS3dRLVpQcFBRVXFUdmc3MEVJa2wyalgzaFdaTkxqV3ZfWHdrSnpGc2pDU25sWDF5YnBReXZ6ZXo3VEFlYk84aldxbnJDZ3Q1VFpxYjE1VWpZMS1HQXctZEE?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "04:38",
-      "ts": 1798342680,
+      "ora_str": "03:04",
+      "ts": 1798337040,
       "lingua": "Tradotta IT"
     },
     {
@@ -264,6 +270,22 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
+=======
+      "titolo": "Shai Gilgeous-Alexander (caviglia) è stato escluso domenica",
+      "titolo_orig": "Shai Gilgeous-Alexander (ankle) ruled out Sunday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmtNY0VDTFNmeTAyUWJuY2Z4Qlg0Mnl3WUM4Rm1lOXRLSTF4dkVmeWlyS2hNLVRmdFc5bkFVckJwSWZVTGU0TEt6R2hsc2xlLUtlazdBeWJHRjJyTU1PRXZVN3hhbG9qVlZXeW0tZjFxR2tscXZ0UE5KRkRCaVpQSHNGNGllbk9NN0hkYTZlQ3lla3hoeDVKMWdB0gGfAUFVX3lxTFBXN3FGQXdldUp2Zm85TWFvLXlEZnFraHRIQllCcElSX3ZNZktPeGNBc2lMM3J3bzF6TVJ0UUl3OV81MzRKdTVDNEdmdGw3dDBUN0RJMWNDNDcxQ3ZDZ0hpUjBEeUpVWFp4UnA0WnlnV3NDaUlkRkw2RHlWS2lXX2ZuanlETkZIRVZ2OUE5eGI5Yzd1Z09vU0RNN01STldPdw?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "00:31",
+      "ts": 1798327890,
+      "lingua": "Tradotta IT"
+    },
+    {
+>>>>>>> Stashed changes
       "titolo": "5 pronostici audaci sul Fantasy Football: scelte di John Johnson per la settimana 16 (2026)",
       "titolo_orig": "5 Fantasy Football Bold Predictions - John Johnson's Week 16 Picks (2026)",
       "riassunto": "La settimana 16 è il secondo turno dei playoff per la maggior parte dei campionati di fantasy football. Per i manager a cui manca la chiave",
@@ -277,16 +299,29 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Rapporto sugli infortuni della NFL, settimana 16: ultime notizie, implicazioni sul fantasy football come Chase Brown, Bijan Robinson, Drake London e Bucky Irving escluse; La disponibilità di Amon-Ra St. Brown è incerta per lunedì sera",
-      "titolo_orig": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Chase Brown, Bijan Robinson, Drake London, Bucky Irving ruled out; Amon-Ra St. Brown's availability uncertain for Monday night",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQck5wQ1NWZjhGTVQ2Y1hUSnJndkZHMlBlRl9SOXo0UTFwRUE4djdrakZvMC04YXYybldwblk0YWs2VXZua1JqMmFERGExR01Oa3B3OFFZaF8zSDBQOHhyZXM5eVo1anJkQ0dTWHFaZEZYVGVZcW81U0FYcU9FRGtFVk1nZDdUNDlvNXFKUlN1blNHNWJwZkljcjQyYllIYzNUeE5FM3FPaWdhc2gzcFg2T3JNNDBreEk0MjFYWnFOdS1jZzNUbmt1QV9DaVFrRVlDc1Y3U2ZXSlc4WTE4UVYwdXYwcE03bjZzMnRQN1VmOEFrdVI4MzlTdV9hWWdjNER4WjJwMVRDbjByZ0VPMXVCaTcyYnQ5SlJGUHdNdUtocFlJS29CUU1MY2FOTi11MHBvd3JUREotWFBJeURqYkJDcnNHRVRPUXJ3bzBmSVp0ZkFZeV9zdEsxY2k3VGRNM3pBUEJ1bEZ3?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Cade Cunningham (ginocchio) sarà rivalutato tra due settimane",
+      "titolo_orig": "Cade Cunningham (knee) to be re-evaluated in two weeks",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2VuN2ZTUTZfOXd2OHZuSkZwakhMc0cwcER3VmE5Q21qQmJLa0pZT3pCM3VMM1ZCR2JEV0xpYTE3ZzdxbEt6c1F3Rjhvd1BsTDR5YTNnRzBXZkFmZEVqTVNrYklrbVlpMG43eUpSS0lhcUhnYnBtNVRzVTNuc2ttT3lpRWxoNnlNVktlVHlSMERnTW53MkREdkxHSmRFQdIBowFBVV95cUxOc014bkVkZlVkNW13QWdpekFiQkNmcjRsOFBnRkhzc0tpbEFZakZ3R1dFMDlDcTlXNDZWUFphVXF3a1c4Y3pTY0pObTJuMTFYdjgxeFpIWFJzLV9DSUhvQkJqeGtfQUJ6cjVhSWtJazVsNGVDdmt3Wk93emtjUzRNTkY0SGV3VDJBRWo4SnFWcmU4MEN6T0xWdEYzbUY0RkpoMVAw?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "26/12/2026",
-      "ora_str": "22:22",
-      "ts": 1798320129,
+      "ora_str": "23:19",
+      "ts": 1798323563,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Jusuf Nurkic (piede) è stato escluso sabato",
+      "titolo_orig": "Jusuf Nurkic (foot) ruled out Saturday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZE9qNG5EN1dSV0ExdWxUQXdteUlFREstekJfOU5rRkdaRzZfS2wxRUQ2YWVaaE1YVjRCNzNEcWN0Mnl2c2l0RVVSWS1OYlF1R3lyTkdDWGoxeVZHTmpwWThzNDNiZ0pqckotZ3FGcXNoUjE4ZzE0NU1nUG1sTHluckt1OG5GcldoWV9XSNIBkgFBVV95cUxQM0FPYnFURmFDQlYwQXYtOHV5TjMxeUtUZXRoa3pUTFlKWDRIRUFkZFBadDFSSDlhSUtQeFhJT1ZhejRFLVJtYXU2UWhCNWMwYmFXUkNKai00ZFZPSFM3SHJQNHFmX21Kc2phTVJFX3hIWlBQZ2tpYjJ0aTVXUjN4ZFVESHIzeWJxbHpZcVNOaEQxdw?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "22:45",
+      "ts": 1798321538,
       "lingua": "Tradotta IT"
     },
     {
@@ -355,6 +390,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Rapporto sugli infortuni nel fantasy football della settimana 16: gli ultimi aggiornamenti su Amon-Ra St. Brown, Chase Brown e molti altri",
       "titolo_orig": "Week 16 Fantasy Football Injury Report: The Latest Updates On Amon-Ra St. Brown, Chase Brown, And Many More",
       "riassunto": "Yahoo Sport",
@@ -368,6 +404,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Settimana 16 NFL, scommesse sul touchdown in qualsiasi momento e primo touchdown (2026)",
       "titolo_orig": "Week 16 NFL Anytime Touchdown Bets and First TD Props (2026)",
       "riassunto": "La stagione NFL 2026 si avvia verso la settimana 16 con un'altra serie completa di intriganti opportunità di touchdown. Piuttosto che inseguire il",
@@ -394,6 +432,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Grafico Start/Sit aggiornato - Incontri Fantasy Football della settimana 16 per tutti i giochi (2026)",
       "titolo_orig": "Updated Start/Sit Chart - Week 16 Fantasy Football Matchups for All Games (2026)",
       "riassunto": "RotoBalls",
@@ -472,6 +511,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "6 ritiri e sostituzioni di cavi di rinuncia al Fantasy Football (settimana 16)",
       "titolo_orig": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 16)",
       "riassunto": "Il fantasy football può essere un gioco estremamente divertente da giocare. A volte può anche essere molto frustrante. Non c'è niente di più fastidioso che dover fare una mossa di rinuncia all'ultimo minuto perché qualcuno nella tua formazione titolare è fuori per la settimana. Purtroppo, non c’è molto che puoi fare al riguardo. Tuttavia, cercherò di aiutare. Ogni settimana avrò sei giocatori che tu...",
@@ -485,6 +526,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -554,6 +596,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Consigli per iniziare/sedere della settimana 16 del Fantasy Football: 16 Sleepers & Duds",
       "titolo_orig": "Fantasy Football Week 16 Start/Sit Advice: 16 Sleepers & Duds",
       "riassunto": "Sleepers & Duds della Settimana 16 del Fantasy Football: consigli per iniziare/sedersi Gunnar Helm è il miglior sleeper del fantasy football della Settimana 16, nominato da quattro dei 12 esperti che abbiamo intervistato come un inizio fuori dai primi 100 nella classifica FantasyPros Flex. Il tight end dei Titans ha segnato 17 bersagli nelle ultime due partite e affronta una difesa dei Raiders che ha consentito il sesto miglior risultato...",
@@ -593,19 +637,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche del fantasy football dagli esperti più accurati (settimana 16)",
-      "titolo_orig": "Fantasy Football Rankings From the Most Accurate Experts (Week 16)",
-      "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObThRRmU4cGFtejUzc25GVmNpYm1LUnFYRlF5NGp1bDZ0b0lxeWpucEQ5dFVtVGtfbEI1LWtUZGZ6bTdlWUluU3JyMElGamZsTWFyR0I3bTMxdmRybWM3NmNOTThjbXNMczVOcE4zMkVJN2JXSmxqWmxlbEdsQ0ZibllwQU5RV0lNa01FSmJtcGdNRWtDTVhHNjhMWXlQa3ZMeHdYaWY1NTh1UdIBrwFBVV95cUxQS0gzMXMxSGFtbWc4a042bXBxQ1RpdmlscDVjRzFOV3prdkFSYnZJWjhqeTZnVEE3cFJCd1pYVDBOeDVlUUdqTGN1NFFEWkF3OWtzWnlDbk4taFg0NmJrVk5pUkMtNVZ2WFJkU0lwRk0xY280em1CaWswenhUdXBLYTRfSWlRbVctU1RvSjZEVkpveHAzMDlpZDBMOTVnNk1zTGhxWjVuaFZnczJjN1U0?oc=5",
-      "fonte": "FantasyPros",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Classifiche FLEX del Fantasy Football della settimana 16 di Justin Boone",
+      "titolo_orig": "Justin Boone's Week 16 Fantasy Football FLEX Rankings",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3Jkb1d2Sm9val80bWVfdUJGMlphNmdhZTBsRHlWU2M1cm9rRTlaZjR0MFpLQUt4ZnRZRm9HNmxiZE1jMnFPeFdnV2hUMW1LUkt0Y2NDRHg3a3pjLS1Jal82NkdvdmRBR21aZG5ia1preXlTYjlfUDh3anhYeVdBdTFITlhSMzBCRlZpOGc0WHFQV0VBNWphemQ5SmtoQ0M0NFR0V3pBT18xdmM?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "13:37",
-      "ts": 1798115839,
+      "ora_str": "19:09",
+      "ts": 1798135797,
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "titolo": "Rapporto sugli infortuni della settimana 16 della NFL: scommesse incontro per incontro e anteprima del Fantasy Football",
       "titolo_orig": "NFL Week 16 Injury Report: Matchup-by-Matchup Betting and Fantasy Football Preview",
@@ -613,10 +658,31 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2I3eGVjYkgyLWJTZktNUXM2MTNMUWJPcDM3OW9JeFI3MkpnRFhLOFhRbFNnQ0g1TUN5bWtBeFFkU3FYclRxdXpaNXBJa2FUd1VtdG5QS3ZlYXczdGNZOG5WZHE4bUZ6QWR4cXNDY3QxMGRKNGZZZGZ5N0ttZ0NZNHdVZkRiSXNjOXhLY1pPd3FKczdxSXNlNk9iS0thZGkwdFlRRnNKdWl2U00?oc=5",
       "fonte": "Sports Injury Central",
       "categoria": "🏈 Fantasy NFL",
+=======
+      "titolo": "Classifiche complete PPR Wide Receiver della settimana 16 del Fantasy Football",
+      "titolo_orig": "Week 16 Fantasy Football Full PPR Wide Receiver Rankings",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHIyMGFEVlprbDViM1N2STZxSGEwd1RjTnFHUFJBVVNVTE1kODBWY0lmLWt2b0V1cWlidFdkLVFQNDBWOHZGV2FDMUlZc1laemlvcGpSaUxFOG4zS3h3S2JYMGRBU1FoN1RYUUhUVmE2a1VoaHRyNVFfdmdEdDZVNGJ4ZHBkX18yaGltSDZKUk5RVUdmTGRwQkwxOXZFWVctaDVEcmRWbzFvcHd3cGhSSUZB?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+>>>>>>> Stashed changes
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "11:14",
-      "ts": 1798107265,
+      "ora_str": "19:05",
+      "ts": 1798135525,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Classifiche di difesa del Fantasy Football della settimana 16",
+      "titolo_orig": "Week 16 Fantasy Football Defense Rankings",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2ktYTJ1X19nZnVSd2dhYW82S1RySWc2NmtIS0hlSXQxeG1JcVl6R0NNWnkyUldZbi1scTZqVjRUcW1oV29UdXphYndKaGZWdVhMS096VTdiMXp2cjJ0bFdqby1HbEdKYnhzRG5mOU1LXzh0VE55NWZhUklsaGQyTTRoNVJ2ZndOZDNnbTZmSkpYb0otWmc1MmJzaE5fdw?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "18:36",
+      "ts": 1798133814,
       "lingua": "Tradotta IT"
     },
     {
@@ -639,6 +705,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
 =======
@@ -648,17 +715,22 @@
 >>>>>>> Stashed changes
       "titolo": "Inizio/Sedenza Fantasy Football: Anthony Richardson, Tyler Warren, Jordan Addison",
       "titolo_orig": "Fantasy Football Start/Sit: Anthony Richardson, Tyler Warren, Jordan Addison",
+=======
+      "titolo": "Aday Mara flirta con la tripla doppia martedì fuori dalla panchina",
+      "titolo_orig": "Aday Mara flirts with triple-double off bench Tuesday",
+>>>>>>> Stashed changes
       "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkxORUNENzR3eXV0VTZQMkZ4RnRGZVlCZFZrd09ieDNZUUJHUDctUS1qN3h1MThOQmY1Q0hSa29OLS1hS0dqTFVJa0x0ZGJROExoUFgxVkNfTlBSZ3NPZVZFRUJPTVhRbHZpRjVVaXlLdUhFNWFJUU1VSVpJN3BtVXlHaWVBR3NZNi1icERQZ3dQcmxBYzhJU2FsYkI2RXhQZ0JyN3g1Rk5NblpCV25HRlN5R1BlVnJ3cWNBX29EY1XSAcYBQVVfeXFMTXVLTlQ0SkpzQnJ1Q18tV3NkMk1qV0doVG9nYWZKMW10MEhyaU91OV9CYnF1MDJUQUVXZHRrNnJtQzdtaFRXbHY1RnFUbkdpQmlHX2RlZ3drRWM2UTROYzExTGVEaWRZWWNETEhDT0k5RGVKcV9GYko3d1ZRUVFRVXN3cEMxYzlwa2JBdDhLMm53ZUFfOWFFa2FCazNuVjlMcG4wY3BUSFF5MzRFbmdLTGl3ZDhVTFdMTWxzU3Y2aUdyNlAxUDR3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDRhTGk4dXdoaWpCQVdCRUtXNzlGc3VQZXVRWlNCTFFIbWt4MFVaT2pGOFZrdGFGUEpKaTFqdV8xQ2JXUWQ0eThSbjRQU0lxQXNQQVNfNExGdGR3N0NUZS1mR3IyN2g1dGgzSUY5eHVkb2Q1UlIzRlhFNk4xUFdFcXNoMWhoaGhFQnVuQlRYazExYkVHb1p0ODByMVR2eDUtclp30gGoAUFVX3lxTE5VN29ScXQzNTltTG1wX182UWxGUExLOVU3TENqMHdYcWsyd3RBSnpOa0tWbFRIRDlIamVjQUlPTmNJamVYb0FUUmwwTFFtNGJYNEdOQkhZcVNkSmJ6OUZSZ3gzd0dBWWtJeGZpRktJS0ZqZUM0Y1lLMmdaNS1LSGJPVWxXMldhZlB2dm9EaXVRNlJ0Sm9IaTRIblMtWkMxSTZyeHB4cmVjRA?oc=5",
       "fonte": "FantasyPros",
-      "categoria": "🏈 Fantasy NFL",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "09:56",
-      "ts": 1798102592,
+      "ora_str": "00:02",
+      "ts": 1798066966,
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
@@ -705,6 +777,8 @@
 >>>>>>> Stashed changes
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Statistiche, notizie, classifiche, proiezioni di Keegan Murray Fantasy",
       "titolo_orig": "Keegan Murray Fantasy Stats, News, Rankings, Projections",
       "riassunto": "RotoBalls",
@@ -719,20 +793,24 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
     },
     {
-      "titolo": "Consigli per la formazione iniziale/siedi del Fantasy Football: ricevitori larghi (settimana 16)",
-      "titolo_orig": "Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 16)",
-      "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJxNkZTcE1kRFVjeUlFUVBCaEE0SGhnUTI5Vlk2UEFjX3pkUENuc25Jc0dCZkhmLTgtdExEbEI5d0FGSjlzUHlNbFZoWWtJeHJqc0JTc3NvM1dYeVlxT1BpcWEta2N0SFhaTHFVaUR3UXlQMm94ZzVGdjFDUVFGZ0FyaW4yd0NlZDlHRGp0a0dhTGdmSnhhX2M4bzEteDU2QVQ3N3luTlbSAa4BQVVfeXFMTWNyNTlOR3BnX0E3c1RNM3dXRmNKc2QzOVRvRUZFZm1HdmJoR1cxbEVRNHNFYnctNTR2WlNzU0JnaXF3emdkTmVxWWQ4b3VtVHFfWGFxLWpEVU9XSmVmTU9nRTNUaENUOGVzVmU2VTBvZG53N2pxbldQM2NXR29sSzUtM0h2bXFmMGllQVFZWmJpdlRULW8ybDhrVDNYeEFmYVhKY3dwRS1YTm95b0Zn?oc=5",
-      "fonte": "FantasyPros",
-      "categoria": "🏈 Fantasy NFL",
+      "titolo": "Statistiche, notizie, classifiche, proiezioni di Day'Ron Sharpe Fantasy",
+      "titolo_orig": "Day'Ron Sharpe Fantasy Stats, News, Rankings, Projections",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81eTBNaURBd3haaldhY3MxMVpWQ2RLWEFpUk1pUHdaYm0zejJSM2ItalppZDNlQTZNLVhMSkhKZk1EWFdMUDJDeGJ4VHFVSm9xT0hQSmltdFcwWWhxbC1iNGhvLVNFR1ZRX0NrMnRn?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "🏀 Fantasy NBA",
       "italia": false,
       "data_str": "23/12/2026",
-      "ora_str": "17:06",
-      "ts": 1798041991,
+      "ora_str": "19:31",
+      "ts": 1798050689,
       "lingua": "Tradotta IT"
+<<<<<<< Updated upstream
     },
     {
       "titolo": "Inizia o siediti? 8 Prelievi tramite cavo di rinuncia al Fantasy Football della settimana 16",
@@ -746,6 +824,8 @@
       "ora_str": "13:16",
       "ts": 1798028202,
       "lingua": "Tradotta IT"
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes

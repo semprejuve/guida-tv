@@ -7,6 +7,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:44",
 =======
   "aggiornato": "27/12/2026 18:49",
@@ -31,6 +32,9 @@
 >>>>>>> Stashed changes
 =======
   "aggiornato": "27/12/2026 19:51",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 19:57",
 >>>>>>> Stashed changes
   "totale": 65,
   "notizie": [
@@ -191,6 +195,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
+      "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDUwbGlRNVl3Zk50cjZSOHJkZ05tNFp5YVNwUzhnOHpDY2ZDV2R4UTZxcjhwdGR0MjZybVpHU2tJeHNSdURLV3czZUg0RVZXa093YmVKeGxmYzd3b05CcDFha19maFFHRmtMU0hGaUJVc09EeUhMRDRUcXBHNmpDTC1vb2xSYjVLQmdDQ21YZVRiUnRRZTljLVNPNHVXVUIwcjRkUHBxY0k5QzhOQW9SempGNA?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "18:40",
+      "ts": 1798220402,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "\"Santa Claus & Co. KG\" porta valutazioni a doppia cifra Super RTL",
       "titolo_orig": "\"Weihnachtsmann & Co. KG\" beschert Super RTL zweistellige Werte",
       "riassunto": "Super RTL non ha potuto fare nulla in prima serata, ma ha fatto meglio in alcune parti del giorno. La sera prima «Santa Claus & Co. KG» aveva assegnato alla stazione quote di mercato a due cifre. Bene anche la Disney TV.",
@@ -299,6 +317,20 @@
         "DAZN"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
+      "titolo_orig": "",
+      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
+      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
+      "fonte": "Sporteconomy",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "14:09",
+      "ts": 1798117740,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
@@ -444,6 +476,7 @@
       "lingua": "IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
       "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
       "riassunto": "Orologio multimediale sportivo",
@@ -458,6 +491,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Diritti TV: perché OM, Rennes, Paris FC e Lens contestano l'accordo tra la LFP e beIN Sports",
       "titolo_orig": "Droits TV: pourquoi l'OM, Rennes, le Paris FC et Lens contestent l'accord entre la LFP et beIN Sports",
       "riassunto": "RMC Sport",
@@ -785,6 +820,7 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
       "titolo": "Cos'è 'Dakar Zone', la programmazione quotidiana del Rally Dakar su DAZN: orari e come vedere la diretta in TV e online",
       "titolo_orig": "Qué es 'Zona Dakar’ el programa diario del Rally Dakar en DAZN: horario y cómo ver en directo por TV y online",
       "riassunto": "DAZN",
@@ -801,6 +837,8 @@
       "lingua": "Tradotta IT"
     },
     {
+=======
+>>>>>>> Stashed changes
       "titolo": "Il programma del Six Kings Slam 2026 in diretta esclusiva su NETFLIX",
       "titolo_orig": "",
       "riassunto": "Il Six Kings Slam 2026 torna in diretta su Netflix per il secondo anno consecutivo e in programma a sfidarsi saranno Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Casper Ruud oltre a Lorenzo Musetti e Daniil Medvedev, per tre giorni di competizione di altissimo livello. Tutti i match, in programma domenica 27 dicembre (quarti di finale), […]...",
@@ -1019,8 +1057,8 @@
       "categoria": "IT",
       "italia": true,
       "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
+      "ora_str": "12:01",
+      "ts": 1797591676,
       "canali": [],
       "lingua": "IT"
     },
@@ -1035,6 +1073,22 @@
       "data_str": "18/12/2026",
       "ora_str": "09:00",
       "ts": 1797580800,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Netflix si aggiudica i diritti di trasmissione della Coppa del Mondo con un mega accordo da 4 miliardi di dollari - The Mirror US - Notizie, sport, celebrità e spettacolo",
+      "titolo_orig": "Netflix wins World Cup broadcast rights in mega $4 billion deal - The Mirror US - News, Sports, Celebrities and Showbiz",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmZBMkRtQlpCbzRYME9lcTRQSVl2SG5ESkJFSm1ablB4TmVvUE1tNzh1VFA5ZFc0dmNaSjNPOV9zcjBuUENpMTJobXZQdzVXMUE1UFN2eWRvcVVwLXJtTTREOWVMckJ0VWNnQXVudm05UmRGUUpEcWtPVl9mREc4MnhwUdIBiAFBVV95cUxPQWVFbHR0T2NQT0dqbjhvUl8tRmVacWRHM2d2cDBYWk1PZ3hwbFVDdFNHNjlnLTAwUERxeG9NRjhXTVlCSk9ZdHdwZ1lPSlNUSXc1X0NnaXpmMFIxd256UFM5d0xmQzhuN3laTkplbFRVSGJXZGQtS2tCRUNnRTRjcF9tNVVqb0ZR?oc=5",
+      "fonte": "The Mirror US - News, Sports, Celebrities and Showbiz",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "23:36",
+      "ts": 1797546960,
       "canali": [
         "Netflix"
       ],
