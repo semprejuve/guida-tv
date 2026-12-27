@@ -1,12 +1,16 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "aggiornato": "27/12/2026 18:45",
 =======
   "aggiornato": "27/12/2026 18:50",
 >>>>>>> Stashed changes
 =======
   "aggiornato": "27/12/2026 18:53",
+>>>>>>> Stashed changes
+=======
+  "aggiornato": "27/12/2026 19:17",
 >>>>>>> Stashed changes
   "totale": 45,
   "notizie": [
@@ -188,8 +192,8 @@
       "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "27/12/2026",
-      "ora_str": "04:58",
-      "ts": 1798343891,
+      "ora_str": "05:01",
+      "ts": 1798344092,
       "lingua": "Tradotta IT"
     },
     {
@@ -388,6 +392,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Fantasy Football Sleepers: iniziateli, sedetevi per la settimana 16 (scelti dallo staff di RotoBaller)",
+      "titolo_orig": "Fantasy Football Sleepers: Start 'Em, Sit 'Em for Week 16 (RotoBaller Staff Picks)",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWhTMU44TXJfMVVUZWVLR2R1RlItT2s5WGR4WUY3S1FsS0JkSThoOUgtNTR6LXJKdmFxUDNqYTY5cHhjbmoybkZveVcyNklLcmlVUDFRSUJVZ3VLQ241UmpZalZfaFRod3F3aGxpM09faW5vX0kyQjhsYmFIM2ozVkNsTlFTNjB6N1FtWnJ0aVhZZklZMnFDRDZ1WnBvTnlvbE8taHdnVGdiQnJHWlFYbzJWRQ?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "15:45",
+      "ts": 1798296300,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Classifiche Fantasy Football Defense (D/ST): streamer per le settimane 16, 17 (2026)",
       "titolo_orig": "Fantasy Football Defense (D/ST) Rankings: Streamers for Weeks 16, 17 (2026)",
       "riassunto": "RotoBalls",
@@ -440,6 +457,22 @@
       "lingua": "Tradotta IT"
     },
     {
+<<<<<<< Updated upstream
+=======
+      "titolo": "Draymond Green (core) fuori dal rapporto sugli infortuni venerdì",
+      "titolo_orig": "Draymond Green (core) off injury report Friday",
+      "riassunto": "FantasyPro",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWp6Vm10RFYwN2RiaHRFZTd0LUQzSHNWb01lUk5kcWRpd3pvZ2tDQUxoUXdOVEpQWV92NDVhcEJOaDJvRFROVzFGTTJGY01ZRTVadEoyeE9Ud1g5SWIteWE4cDdHU0NmY0VVZXptNmZiWFE5eXFSY3JXd3FWSkJOOGhIeVJoajlEbTl0YzR3TTl0TUhFMnpn0gGcAUFVX3lxTE40bHNPaWR6bHFwc2ttWG05WHB1VnNIU0E4YVJwQWV1TUxTd0JtSkk5dUR0VVViRGpZcE5pUzFjQWFMQkIxTDZRYWtYWFJzMElpdDR1V2Q1SktWdkMyNW1MelRqZHFFZkpiUGZCYWx1WmptUjVnQkZvRE4zT1FsM1RuUHVIRGZKMlpQdEk2N2dpQjJPemV1c2lHSWF2Sg?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏀 Fantasy NBA",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "03:53",
+      "ts": 1798253580,
+      "lingua": "Tradotta IT"
+    },
+    {
+>>>>>>> Stashed changes
       "titolo": "Classifiche kicker della settimana 16 del Fantasy Football: quale PK iniziare e sedersi?",
       "titolo_orig": "Fantasy Football Week 16 Kicker Rankings: Which PK to Start and Sit?",
       "riassunto": "Yahoo Sport",
@@ -544,19 +577,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Inizio/Sedenza Fantasy Football: Anthony Richardson, Tyler Warren, Jordan Addison",
-      "titolo_orig": "Fantasy Football Start/Sit: Anthony Richardson, Tyler Warren, Jordan Addison",
-      "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkxORUNENzR3eXV0VTZQMkZ4RnRGZVlCZFZrd09ieDNZUUJHUDctUS1qN3h1MThOQmY1Q0hSa29OLS1hS0dqTFVJa0x0ZGJROExoUFgxVkNfTlBSZ3NPZVZFRUJPTVhRbHZpRjVVaXlLdUhFNWFJUU1VSVpJN3BtVXlHaWVBR3NZNi1icERQZ3dQcmxBYzhJU2FsYkI2RXhQZ0JyN3g1Rk5NblpCV25HRlN5R1BlVnJ3cWNBX29EY1XSAcYBQVVfeXFMTXVLTlQ0SkpzQnJ1Q18tV3NkMk1qV0doVG9nYWZKMW10MEhyaU91OV9CYnF1MDJUQUVXZHRrNnJtQzdtaFRXbHY1RnFUbkdpQmlHX2RlZ3drRWM2UTROYzExTGVEaWRZWWNETEhDT0k5RGVKcV9GYko3d1ZRUVFRVXN3cEMxYzlwa2JBdDhLMm53ZUFfOWFFa2FCazNuVjlMcG4wY3BUSFF5MzRFbmdLTGl3ZDhVTFdMTWxzU3Y2aUdyNlAxUDR3?oc=5",
-      "fonte": "FantasyPros",
-      "categoria": "🏈 Fantasy NFL",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "09:56",
-      "ts": 1798102592,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Inizio/Sedenza Fantasy Football: Dalton Kincaid, DJ Moore, Jaylen Waddle",
       "titolo_orig": "Fantasy Football Start/Sit: Dalton Kincaid, DJ Moore, Jaylen Waddle",
       "riassunto": "FantasyPro",
@@ -580,19 +600,6 @@
       "data_str": "23/12/2026",
       "ora_str": "21:36",
       "ts": 1798058216,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Statistiche, notizie, classifiche, proiezioni di Day'Ron Sharpe Fantasy",
-      "titolo_orig": "Day'Ron Sharpe Fantasy Stats, News, Rankings, Projections",
-      "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81eTBNaURBd3haaldhY3MxMVpWQ2RLWEFpUk1pUHdaYm0zejJSM2ItalppZDNlQTZNLVhMSkhKZk1EWFdMUDJDeGJ4VHFVSm9xT0hQSmltdFcwWWhxbC1iNGhvLVNFR1ZRX0NrMnRn?oc=5",
-      "fonte": "RotoBaller",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "19:31",
-      "ts": 1798050689,
       "lingua": "Tradotta IT"
     }
   ]

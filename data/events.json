@@ -1,6 +1,7 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:50:44.604455Z",
@@ -13,6 +14,12 @@
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 181,
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:13:38.448929Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 192,
 >>>>>>> Stashed changes
   "events": [
     {
@@ -120,7 +127,11 @@
       "home": "",
       "away": "",
       "venue": "",
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -513,6 +524,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "germania_magentasport_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
           "tier": "free",
           "pre_game_min": 0,
@@ -644,11 +661,11 @@
       "time_rome": "06:01",
       "sport": "Bob & Skeleton",
       "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio femminile a Yanqing. Diretta streaming",
+      "title": "Slittino – Coppa del Mondo: Doppio femminile a Yanqing",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -667,11 +684,11 @@
       "time_rome": "07:44",
       "sport": "Bob & Skeleton",
       "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio maschile a Yanqing. Diretta streaming",
+      "title": "Slittino – Coppa del Mondo: Doppio maschile a Yanqing",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -719,11 +736,11 @@
       "time_rome": "09:32",
       "sport": "Bob & Skeleton",
       "competition": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Singolo femminile a Yanqing. Diretta streaming",
+      "title": "Slittino – Coppa del Mondo: Singolo femminile a Yanqing",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -746,7 +763,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -769,7 +786,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -792,7 +809,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -815,7 +832,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -838,7 +855,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -861,7 +878,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo FIS di Sci Alpino: in pista i big del Circo Bianco (Odermatt, Shiffrin, Brignone, Goggia, Paris, Vinatzer). Curiosità: tracciato tecnico ad altissima velocità, frazioni decisive sul muro finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -884,9 +901,19 @@
       "home": "Modena",
       "away": "Palermo",
       "venue": "Alberto Braglia",
+<<<<<<< Updated upstream
       "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena)",
+=======
+      "note": "Classifica: Modena 2ª (40 pt, +20) vs Palermo 1ª (42 pt, +22) • Sfida di vertice • Impianto: Alberto Braglia (Modena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
@@ -913,7 +940,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -936,7 +963,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -961,7 +988,11 @@
       "venue": "Tynecastle Park",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti. • Record: Hearts (12-2-5) vs Hibernian (5-3-11) • Impianto: Tynecastle Park (Edinburgh)",
+=======
+      "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
+>>>>>>> Stashed changes
 =======
       "note": "Derby di Edimburgo. • Classifica: Hearts 3ª (38 pt, +23) vs Hibernian 11ª (18 pt, -9) • Impianto: Tynecastle Park (Edinburgh)",
 >>>>>>> Stashed changes
@@ -1004,11 +1035,11 @@
       "time_rome": "13:15",
       "sport": "Salto con gli Sci",
       "competition": "Salto con gli Sci",
-      "title": "Salto con gli sci – Coppa del Mondo: HS140 femminile a Engelberg. Diretta streaming",
+      "title": "Salto con gli sci – Coppa del Mondo: HS140 femminile a Engelberg",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo FIS di Salto con gli Sci: sfide su trampolini storici dove contano stacco, volo e telemark; grande tradizione austro-tedesca, norvegese e polacca.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1031,7 +1062,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1056,7 +1087,11 @@
       "venue": "Lotto Park",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Record: Anderlecht (10-3-3) vs Sint-Truiden (4-6-6) • Impianto: Lotto Park (Brussels)",
+=======
+      "note": "Classifica: Anderlecht 3ª (32 pt, +9) vs Sint-Truiden 13ª (18 pt, +4) • Impianto: Lotto Park (Brussels)",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Anderlecht 3ª (32 pt, +9) vs Sint-Truiden 13ª (18 pt, +4) • Impianto: Lotto Park (Brussels)",
 >>>>>>> Stashed changes
@@ -1085,7 +1120,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Gara UCI di ciclismo/ciclocross: percorsi fangosi e tecnici tipici del periodo invernale europeo, sfida tra specialisti come Van der Poel, Van Aert e gli azzurri (Casasola).",
+      "note": "",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1180,7 +1215,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1275,6 +1310,32 @@
       ]
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "rugby:2026-12-27:pauvclermontauvergnetvchannelsandstarttime_",
+      "start_utc": "2026-12-27T13:00:00Z",
+      "end_utc_est": "2026-12-27T14:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:00",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Pau v Clermont Auvergne TV Channels and Start Time Pau v Clermont Auvergne French Top 14 13:00 Sun 27th December 2026 French Top 14 French Top 14 Pau v Clermont Auvergne Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+>>>>>>> Stashed changes
       "id": "cricket:2026-12-27:india-srilanka",
       "start_utc": "2026-12-27T13:30:00Z",
       "end_utc_est": "2026-12-27T18:30:00Z",
@@ -1298,6 +1359,75 @@
       ]
     },
     {
+      "id": "rugby:2026-12-27:benettontreviso-zebre",
+      "start_utc": "2026-12-27T13:30:00Z",
+      "end_utc_est": "2026-12-27T15:25:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "14:30",
+      "sport": "Rugby",
+      "competition": "United Rugby Championship",
+      "title": "Benetton Treviso - Zebre",
+      "home": "Benetton Treviso",
+      "away": "Zebre",
+      "venue": "Stadio Comunale di Monigo",
+      "note": "Derby italiano di United Rugby Championship. • Record: Benetton Treviso (WWTWL) vs Zebre (LLLLL) • Impianto: Stadio Comunale di Monigo (Treviso)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:arezzo-vicenza",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Arezzo - Vicenza",
+      "home": "Arezzo",
+      "away": "Vicenza",
+      "venue": "Stadio Città di Arezzo",
+      "note": "Classifica: Arezzo 13ª (23 pt, -14) vs Vicenza 20ª (13 pt, -16) • Impianto: Stadio Città di Arezzo • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:catanzaro-empoli",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Catanzaro - Empoli",
+      "home": "Catanzaro",
+      "away": "Empoli",
+      "venue": "Stadio Nicola Ceravolo",
+      "note": "Classifica: Catanzaro 15ª (21 pt, -6) vs Empoli 19ª (15 pt, -14) • Impianto: Stadio Nicola Ceravolo (Catanzaro) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-27:chelsea-coventry",
       "start_utc": "2026-12-27T14:00:00Z",
       "end_utc_est": "2026-12-27T16:00:00Z",
@@ -1311,7 +1441,11 @@
       "venue": "Coventry Building Society Arena",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "note": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti. • Record: Coventry City (5-1-11) vs Chelsea (8-2-7) • Impianto: Coventry Building Society Arena",
+=======
+      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
+>>>>>>> Stashed changes
 =======
       "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Chelsea 8ª (26 pt, +3) • Impianto: Coventry Building Society Arena",
 >>>>>>> Stashed changes
@@ -1383,6 +1517,98 @@
       ]
     },
     {
+      "id": "calcio:2026-12-27:ascoli-cremonese",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Cremonese - Ascoli",
+      "home": "Cremonese",
+      "away": "Ascoli",
+      "venue": "Stadio Giovanni Zini",
+      "note": "Classifica: Cremonese 12ª (23 pt, +1) vs Ascoli 6ª (28 pt, +6) • Impianto: Stadio Giovanni Zini (Cremona) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:mantova-padova",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Mantova - Padova",
+      "home": "Mantova",
+      "away": "Padova",
+      "venue": "Stadio Danilo Martelli",
+      "note": "Classifica: Mantova 3ª (36 pt, +11) vs Padova 16ª (20 pt, -7) • Impianto: Stadio Danilo Martelli (Mantova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:carrarese-sudtirol",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Sudtirol - Carrarese",
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "venue": "Stadio Druso",
+      "note": "Classifica: Sudtirol 7ª (28 pt, -2) vs Carrarese 5ª (30 pt, +6) • Scontro diretto • Impianto: Stadio Druso (Bolzano) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-27:benevento-virtusentella",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc_est": "2026-12-27T16:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "15:00",
+      "sport": "Calcio",
+      "competition": "Serie BKT",
+      "title": "Virtus Entella - Benevento",
+      "home": "Virtus Entella",
+      "away": "Benevento",
+      "venue": "Comunale Aldo Gastaldi",
+      "note": "Classifica: Virtus Entella 18ª (17 pt, -12) vs Benevento 8ª (26 pt, +7) • Impianto: Comunale Aldo Gastaldi (Chiavari) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "ciclismo:2026-12-27:coppa_del_mondo_di_ciclocross_namur_m",
       "start_utc": "2026-12-27T14:00:00Z",
       "end_utc_est": "2026-12-27T16:30:00Z",
@@ -1394,7 +1620,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Gara UCI di ciclismo/ciclocross: percorsi fangosi e tecnici tipici del periodo invernale europeo, sfida tra specialisti come Van der Poel, Van Aert e gli azzurri (Casasola).",
+      "note": "",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1477,7 +1703,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -1495,6 +1721,55 @@
       ]
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "rugby:2026-12-27:rugbyclubvannesvlarochelletvchannelsandsta_",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Rugby Club Vannes v La Rochelle TV Channels and Start Time Rugby Club Vannes v La Rochelle French Top 14 15:00 Sun 27th December 2026 French Top 14 French Top 14 Rugby Club Vannes v La Rochelle Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2026-12-27:sun27thdecember2026unitedrugbychampionship_",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "end_utc_est": "2026-12-27T16:55:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "16:00",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+>>>>>>> Stashed changes
       "id": "rugby:2026-12-27:larochelle-vannes",
       "start_utc": "2026-12-27T15:00:00Z",
       "end_utc_est": "2026-12-27T16:55:00Z",
@@ -1552,7 +1827,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1575,7 +1850,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1598,7 +1873,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1617,11 +1892,11 @@
       "time_rome": "17:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Napoli - Varese. Diretta streaming",
+      "title": "Napoli - Varese",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1644,7 +1919,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBSF su pista ghiacciata: partenze esplosive e velocità oltre i 130 km/h, dove ogni centesimo conta.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1656,47 +1931,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-27:alnassr-alwasl",
-      "start_utc": "2026-12-27T16:00:00Z",
-      "end_utc_est": "2026-12-27T18:00:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "17:00",
-      "sport": "Calcio",
-      "competition": "AFC Champions League Elite West",
-      "title": "Al Nassr FC - Al-Wasl",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_sportklub_6_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sportdigital1_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "pallavolo:2026-12-27:dazn-vallefogliabrescia",
       "start_utc": "2026-12-27T16:00:00Z",
       "end_utc_est": "2026-12-27T18:00:00Z",
@@ -1704,11 +1938,11 @@
       "time_rome": "17:00",
       "sport": "Pallavolo",
       "competition": "Serie A1 Femminile",
-      "title": "Vallefoglia-Brescia - DAZN",
+      "title": "Vallefoglia-Brescia",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
+      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1731,20 +1965,24 @@
       "home": "Cesena",
       "away": "Pisa",
       "venue": "Stadio Dino Manuzzi",
+<<<<<<< Updated upstream
       "note": "Classifica: Cesena 14ª (22 pt, -2) vs Pisa 9ª (24 pt, +0) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena)",
+=======
+      "note": "Classifica: Cesena 9ª (25 pt, +0) vs Pisa 10ª (24 pt, -2) • Scontro diretto • Impianto: Stadio Dino Manuzzi (Cesena) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
+          "channel_id": "italia_lab_channel_prime_video",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1776,6 +2014,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "croazia_arena_sport_1_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
           "tier": "free",
           "pre_game_min": 0,
@@ -1796,8 +2040,8 @@
         {
           "channel_id": "germania_sky_sport_premier_league",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "germania_sky_sport_top_event",
@@ -1820,8 +2064,8 @@
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -1908,7 +2152,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Grande evento internazionale di nuoto: gare ad alta velocità tra primati mondiali e protagonisti azzurri (Ceccon, Paltrinieri, Martinenghi, Quadarella, Pilato).",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -1927,6 +2171,7 @@
       "time_rome": "18:00",
       "sport": "Pallavolo",
       "competition": "Serie A1 Femminile",
+<<<<<<< Updated upstream
       "title": "Chieri-Cuneo - DAZN",
       "home": "",
       "away": "",
@@ -1934,11 +2179,49 @@
       "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
       "validation": "editorial_live",
       "broadcasts": [
+=======
+      "title": "Chieri-Cuneo",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
+      "validation": "editorial_live",
+      "broadcasts": [
         {
           "channel_id": "italia_lega_volley_femminile_youtube_it",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-27:milano-monza",
+      "start_utc": "2026-12-27T17:00:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Milano - Monza",
+      "home": "Milano",
+      "away": "Monza",
+      "venue": "",
+      "note": "SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+>>>>>>> Stashed changes
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -1977,7 +2260,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida internazionale di rugby a 15: battaglie in mischia, rimesse laterali e grande atmosfera.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2012,6 +2295,32 @@
       ]
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "rugby:2026-12-27:racing92vstadefrancaistvchannelsandstartti_",
+      "start_utc": "2026-12-27T17:05:00Z",
+      "end_utc_est": "2026-12-27T19:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "18:05",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Racing 92 v Stade Francais TV Channels and Start Time Racing 92 v Stade Francais French Top 14 17:05 Sun 27th December 2026 French Top 14 French Top 14 Racing 92 v Stade Francais Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+>>>>>>> Stashed changes
       "id": "calcio:2026-12-27:gent-royalantwerp",
       "start_utc": "2026-12-27T17:30:00Z",
       "end_utc_est": "2026-12-27T19:30:00Z",
@@ -2069,7 +2378,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2098,7 +2407,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2167,7 +2476,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2190,7 +2499,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2213,7 +2522,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Diretta NFL RedZone: tutti i touchdown e i momenti decisivi delle partite domenicali in contemporanea.",
+      "note": "Diretta NFL RedZone (tutti i touchdown della domenica).",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2459,6 +2768,32 @@
       ]
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "golf:2026-12-27:sun27thdecember2026tgl2027tgl2027tglbroadc_",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc_est": "2026-12-27T22:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "19:00",
+      "sport": "Golf",
+      "competition": "Golf",
+      "title": "Sun 27th December 2026 TGL 2027 TGL 2027 TGL Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_golf",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+>>>>>>> Stashed changes
       "id": "hockey_su_ghiaccio:2026-12-27:lettonia-repubblicaceca",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc_est": "2026-12-27T20:35:00Z",
@@ -2563,7 +2898,11 @@
       "home": "Sampdoria",
       "away": "Hellas Verona",
       "venue": "Stadio Luigi Ferraris",
+<<<<<<< Updated upstream
       "note": "Classifica: Sampdoria 10ª (23 pt, -7) vs Hellas Verona 13ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova)",
+=======
+      "note": "Classifica: Sampdoria 11ª (23 pt, -7) vs Hellas Verona 14ª (22 pt, +3) • Scontro diretto • Impianto: Stadio Luigi Ferraris (Genova) • In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.",
+>>>>>>> Stashed changes
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2571,6 +2910,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_lab_channel_prime_video",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
@@ -2588,11 +2933,11 @@
       "time_rome": "20:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Derthona - Scafati. Diretta streaming",
+      "title": "Derthona - Scafati",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2611,11 +2956,11 @@
       "time_rome": "20:00",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Udine - BC Roma. Diretta streaming",
+      "title": "Udine - BC Roma",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2698,26 +3043,26 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
@@ -2787,7 +3132,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2860,11 +3205,11 @@
       "time_rome": "20:30",
       "sport": "Basket",
       "competition": "Serie A Unipol (Basket)",
-      "title": "Cantu - Trento. Diretta streaming",
+      "title": "Cantu - Trento",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2887,7 +3232,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Serie A1 Tigotà Femminile: uno dei campionati più forti al mondo con campionesse olimpiche azzurre e internazionali (Egonu, Antropova, Haak). Streaming: gratis su YouTube Lega Volley (tutte all'estero, 3/giornata in Italia).",
+      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -2945,7 +3290,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2980,7 +3325,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -3050,6 +3395,32 @@
       ]
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "rugby:2026-12-27:toulousevtoulontvchannelsandstarttimetoulo_",
+      "start_utc": "2026-12-27T20:05:00Z",
+      "end_utc_est": "2026-12-27T22:00:00Z",
+      "date_rome": "2026-12-27",
+      "time_rome": "21:05",
+      "sport": "Rugby",
+      "competition": "Rugby",
+      "title": "Toulouse v Toulon TV Channels and Start Time Toulouse v Toulon French Top 14 20:05 Sun 27th December 2026 French Top 14 French Top 14 Toulouse v Toulon Broadcast on",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+>>>>>>> Stashed changes
       "id": "basket:2026-12-27:houstonrockets-oklahomathunder",
       "start_utc": "2026-12-27T20:30:00Z",
       "end_utc_est": "2026-12-27T22:35:00Z",
@@ -3061,7 +3432,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -3237,7 +3608,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Hockey su ghiaccio ad alta velocità: ritmi serrati, power-play e grandi parate in porta.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -3372,7 +3743,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -3831,7 +4202,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -3945,6 +4316,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_magentasport_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -4071,7 +4448,11 @@
       "home": "",
       "away": "",
       "venue": "",
+<<<<<<< Updated upstream
       "note": "Sfida del circuito internazionale di tennis: ritmo, servizi e punti chiave per il ranking (in Italia grande attesa sempre per Sinner, Musetti, Berrettini e Paolini).",
+=======
+      "note": "ANB Arena, Riad • Diretta esclusiva Netflix.",
+>>>>>>> Stashed changes
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4135,7 +4516,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4311,7 +4692,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida di pallavolo di alto livello: potenza in battuta, muro e difese acrobatiche.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -4468,7 +4849,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4608,6 +4989,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "croazia_arena_sport_5_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_bein_sports_1_fr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4644,7 +5037,19 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "serbia_arena_premium_2_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_sport_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4803,7 +5208,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Hockey su ghiaccio ad alta velocità: ritmi serrati, power-play e grandi parate in porta.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -4919,7 +5324,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -4948,7 +5353,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -5183,7 +5588,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5206,7 +5611,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -5329,7 +5734,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Gara UCI di ciclismo/ciclocross: percorsi fangosi e tecnici tipici del periodo invernale europeo, sfida tra specialisti come Van der Poel, Van Aert e gli azzurri (Casasola).",
+      "note": "",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -5382,7 +5787,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -5447,7 +5852,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Gara UCI di ciclismo/ciclocross: percorsi fangosi e tecnici tipici del periodo invernale europeo, sfida tra specialisti come Van der Poel, Van Aert e gli azzurri (Casasola).",
+      "note": "",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -5523,7 +5928,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5552,7 +5957,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5581,14 +5986,14 @@
         {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -5605,8 +6010,8 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "rep_ceca_nova_sport_3_cz",
@@ -5716,7 +6121,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -5739,7 +6144,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5791,7 +6196,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Mondiali PDC Darts all'Alexandra Palace di Londra: torneo simbolo delle feste, con star come Luke Littler, Luke Humphries e Michael van Gerwen.",
+      "note": "Alexandra Palace, Londra.",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -5874,7 +6279,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -5897,7 +6302,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5960,16 +6365,10 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "germania_sky_sport_1_de",
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_251",
@@ -5979,6 +6378,12 @@
         },
         {
           "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6022,8 +6427,8 @@
         {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "svezia_v_sport_1_se",
@@ -6069,8 +6474,8 @@
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
@@ -6116,6 +6521,12 @@
         },
         {
           "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6188,7 +6599,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Sfida di pallamano internazionale ad altissimo ritmo e tanti gol.",
+      "note": "",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -6211,7 +6622,11 @@
       "home": "Partizan",
       "away": "Zalgiris Kaunas",
       "venue": "",
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6257,7 +6672,11 @@
       "home": "Real Madrid",
       "away": "Dubai Basketball",
       "venue": "",
+<<<<<<< Updated upstream
       "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
+=======
+      "note": "",
+>>>>>>> Stashed changes
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6384,6 +6803,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_premier_league",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6391,6 +6816,12 @@
         },
         {
           "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6463,8 +6894,8 @@
         {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -6481,8 +6912,8 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "rep_ceca_nova_sport_3_cz",

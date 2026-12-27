@@ -1,6 +1,7 @@
 {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -8,168 +9,11 @@
 =======
   "generated_at_utc": "2026-12-27T17:50:44.604455Z",
 >>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:13:38.448929Z",
+>>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Manchester Utd - Nottingham Forest",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Manchester Utd - Nottingham Forest",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Tottenham - Brighton",
-      "channel": "Sky Sport Mix DE",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Everton - Manchester City",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Hull City - Leeds United",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Everton - Manchester City",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Wrexham - Blackburn Rovers",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Wrexham - Blackburn Rovers",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Southampton - West Ham United",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Hull City - Leeds United",
-      "channel": "DAZN 3 ES",
-      "country": "Spagna",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Al Nassr FC - Al-Wasl",
-      "channel": "Canal 11",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
     {
       "date": "2026-12-28",
       "time": "19:00",
@@ -178,7 +22,7 @@
       "channel": "Sport TV 2",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "same_day_repeat"
+      "reason": "epg_conflict"
     },
     {
       "date": "2026-12-28",
@@ -188,7 +32,7 @@
       "channel": "Sport TV 3",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "same_day_repeat"
+      "reason": "epg_conflict"
     },
     {
       "date": "2026-12-28",
@@ -208,27 +52,7 @@
       "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Wrexham - Blackburn Rovers",
-      "channel": "Sport TV 2",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Southampton - West Ham United",
-      "channel": "Sport TV 2",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
+      "reason": "epg_conflict"
     },
     {
       "date": "2026-12-29",
@@ -239,66 +63,6 @@
       "country": "Grecia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "Porto - Nacional",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "Porto - Nacional",
-      "channel": "Arena Sport 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Manchester Utd - Nottingham Forest",
-      "channel": "Arena Sport 1 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "Porto - Nacional",
-      "channel": "Arena Sport 3 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "Porto - Nacional",
-      "channel": "Arena Sport 5 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Tottenham - Brighton",
-      "channel": "TV3 MAX DK",
-      "country": "Danimarca",
-      "source": "fotmob_tv",
-      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -327,36 +91,6 @@
       "title": "Marítimo - Braga",
       "channel": "TV4 Sportkanalen",
       "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Hull City - Leeds United",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Tottenham - Brighton",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Everton - Manchester City",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -599,16 +333,6 @@
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:30",
-      "sport": "Rugby",
-      "title": "Rugby – United Rugby Championship: Zebre-Benetton",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-27",
@@ -1478,7 +1202,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-29",
@@ -1638,7 +1362,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -1708,7 +1432,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-28",
@@ -1828,7 +1552,7 @@
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-28",
@@ -4818,7 +4542,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-29",
@@ -4828,7 +4552,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-27",
@@ -5128,7 +4852,7 @@
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-28",
@@ -5312,16 +5036,6 @@
     },
     {
       "date": "2026-12-27",
-      "time": "14:25",
-      "sport": "Rugby",
-      "title": "Benetton Rugby - Zebre",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
       "time": "16:45",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
@@ -5368,7 +5082,7 @@
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-28",
@@ -6009,6 +5723,209 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
+=======
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:02",
+      "sport": "Motorsport",
+      "title": "MLMC - SPA",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:46",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:10",
+      "sport": "Motorsport",
+      "title": "Focus ACI Racing Weekend",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "05:08",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:16",
+      "sport": "Motorsport",
+      "title": "MONZA - GT3 - Gara 1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:22",
+      "sport": "Motorsport",
+      "title": "FREC - IMOLA - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:27",
+      "sport": "Motorsport",
+      "title": "Speciale Stage Karting 2026",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:38",
+      "sport": "Motorsport",
+      "title": "FREC - IMOLA - G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "10:36",
+      "sport": "Motorsport",
+      "title": "MONZA - GT3 - Gara 2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:04",
+      "sport": "Motorsport",
+      "title": "FIA KARTING - Viterbo",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:52",
+      "sport": "Motorsport",
+      "title": "GT Open - Barcellona - G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:39",
+      "sport": "Motorsport",
+      "title": "FREC - IMOLA - G3",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:20",
+      "sport": "Motorsport",
+      "title": "GT Open - Barcellona - G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:56",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:20",
+      "sport": "Motorsport",
+      "title": "Speciale Rally-Dentro la Direzione Gara",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+>>>>>>> Stashed changes
     }
   ]
 }
