@@ -6,6 +6,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -27,6 +28,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:46:21.841754Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T18:49:10.434494Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -77,16 +81,6 @@
       "title": "Hull City - Leeds United",
       "channel": "Nova Sports News",
       "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Manchester Utd - Nottingham Forest",
-      "channel": "V Sport Premium",
-      "country": "Svezia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
     },
@@ -343,6 +337,7 @@
     },
     {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "date": "2026-12-27",
 =======
 >>>>>>> Stashed changes
@@ -412,10 +407,15 @@
 <<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
       "date": "2026-12-28",
       "time": "00:30",
       "sport": "Cricket",
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -423,6 +423,7 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
     },
     {
@@ -448,6 +449,8 @@
       "country": "Francia",
       "source": "tvsports_fr",
       "reason": "strict_no_fixture"
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -734,6 +737,7 @@
       "reason": "strict_no_fixture"
     },
     {
+<<<<<<< Updated upstream
       "date": "2026-12-27",
       "time": "06:00",
       "sport": "Football Americano",
@@ -764,6 +768,8 @@
       "reason": "outside_fixture_window"
     },
     {
+=======
+>>>>>>> Stashed changes
       "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
@@ -5747,7 +5753,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -5959,8 +5968,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -5987,10 +5999,13 @@
       "reason": "venue_or_session_mismatch"
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -6164,8 +6179,51 @@
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:04",
+      "sport": "Motorsport",
+      "title": "Ruote nella Storia",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:26",
+      "sport": "Motorsport",
+      "title": "IMOLA - CI Sport Prototipi - G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:14",
+      "sport": "Motorsport",
+      "title": "Super Salita - Fasano G1",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:35",
+      "sport": "Motorsport",
+      "title": "Super Salita - Fasano G2",
+      "channel": "ACI Sport TV",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
 >>>>>>> Stashed changes
     }
   ]
