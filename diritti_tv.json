@@ -1,5 +1,5 @@
 {
-  "aggiornato": "27/12/2026 21:56",
+  "aggiornato": "27/12/2026 22:00",
   "totale": 65,
   "notizie": [
     {
@@ -155,6 +155,20 @@
       "data_str": "26/12/2026",
       "ora_str": "02:03",
       "ts": 1798247037,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
+      "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDUwbGlRNVl3Zk50cjZSOHJkZ05tNFp5YVNwUzhnOHpDY2ZDV2R4UTZxcjhwdGR0MjZybVpHU2tJeHNSdURLV3czZUg0RVZXa093YmVKeGxmYzd3b05CcDFha19maFFHRmtMU0hGaUJVc09EeUhMRDRUcXBHNmpDTC1vb2xSYjVLQmdDQ21YZVRiUnRRZTljLVNPNHVXVUIwcjRkUHBxY0k5QzhOQW9SempGNA?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "18:40",
+      "ts": 1798220402,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -531,6 +545,22 @@
       "ora_str": "15:00",
       "ts": 1798034400,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "FOX e NBC mettono due partite dell'ex ESPN al centro dei colloqui sui diritti dei media della NFL",
+      "titolo_orig": "FOX, NBC, get two of ex-ESPN games at center of NFL media rights talks",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEtMWjJzNmlTbmpGZVdMejBxVmFnZWhhUzVmc1RURHlyZ3VRYTI3eXNGbkhjTGQ2ZUFVVHo0T25RQnYwdzRtRVlMZHdYSEczVlM5QmFLOWhXNkxxcWlSc0JfTi1FeWpDbWhXLTdFOW1VZVFCa2l1eUJmU0UzWmxBdlpwamdyWHo2S2loRGQxOEtxQW0y?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "13:11",
+      "ts": 1798027897,
+      "canali": [
+        "ESPN"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -991,38 +1021,6 @@
         "Netflix"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il 2026 in rassegna: l'anno del business sportivo in affari",
-      "titolo_orig": "2026 in review: The sports business year in deals",
-      "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
-      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "11:05",
-      "ts": 1797501944,
-      "canali": [
-        "Disney+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
     }
   ]
 }

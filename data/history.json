@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27T20:54:05.550217Z",
+  "updated_at_utc": "2026-12-27T20:57:35.424027Z",
   "retention_days": 30,
-  "count": 194,
+  "count": 196,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -116,6 +116,10 @@
       "start_utc": "2026-12-27T12:00:00Z"
     },
     {
+      "sig": "basket|surnebilbaobasket-tenerife|",
+      "start_utc": "2026-12-27T12:00:00Z"
+    },
+    {
       "sig": "calcio|hearts-hibernian|",
       "start_utc": "2026-12-27T12:00:00Z"
     },
@@ -181,6 +185,10 @@
     },
     {
       "sig": "basket|milano-roma|",
+      "start_utc": "2026-12-27T15:00:00Z"
+    },
+    {
+      "sig": "basket|olimpiamilano-roma|",
       "start_utc": "2026-12-27T15:00:00Z"
     },
     {
