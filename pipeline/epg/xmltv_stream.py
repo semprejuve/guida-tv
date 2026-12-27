@@ -42,12 +42,24 @@ _HARD_ARCHIVE_RE = re.compile(
     r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص)\b)",
     re.I,
 )
+# Regex più stretta per la sola descrizione <desc>: evita di scartare vere dirette che citano "highlights al termine" o "pre-partita"
+_DESC_REPLAY_RE = re.compile(
+    r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:in\s+replica|replica\s+d[ei]|in\s+differita|differita\s+d[ei]|"
+    r"replay|re-?run|re-?air|re-?live|as-?live|delayed|zeitversetzt|wiederholung|wdh\.?|rediff\w*|"
+    r"en\s+diff[ée]r[ée]|diferido|repetici[óo]n|repeti[çc][ãa]o|powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|"
+    r"tekrar\w*|reluare|snimka|repriza|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|повтор|إعادة)\b)",
+    re.I,
+)
+_DESC_NOT_LIVE_RE = re.compile(r"\b(?:not\s+live|non\s+in\s+diretta|studio\s+live|live\s+from\s+the\s+studio)\b", re.I)
+_TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
 _QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 _REGION_TAIL_RE = re.compile(r"\s+(?:london|meridian|yorkshire|granada|central|scotland|wales|west|anglia|tyne\s*tees)\b.*$", re.I)
+_TRAILING_DIR_STREAM_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming)\s*$", re.I)
 
 
 def _norm_alias(text: str) -> str:
-    clean = re.sub(r"^\s*\[[^\]]+\]\s*", "", text or "")
+    clean = (text or "").replace("’", "'").replace("‘", "'").replace("´", "'")
+    clean = re.sub(r"^\s*\[[^\]]+\]\s*", "", clean)
     clean = re.sub(r"\s+", " ", clean.strip().lower())
     return clean
 
@@ -126,9 +138,18 @@ def _parse_feed_bytes(
             if elem.tag == "channel":
                 cid = (elem.attrib.get("id") or "").strip()
                 cid_low = cid.lower()
-                ch_found = ids_map.get(cid_low)
-                dns = [re.sub(r"\s+", " ", (dn.text or "")).strip() for dn in elem.findall("display-name") if (dn.text or "").strip()]
+                dns = [
+                    re.sub(r"\s+", " ", (dn.text or "")).strip()
+                    for dn in elem.findall("display-name")
+                    if (dn.text or "").strip()
+                ]
 
+                # Esclude esplicitamente canali timeshift (+1, plus 1, timeshift)
+                if _TIMESHIFT_CH_RE.search(cid_low) or any(_TIMESHIFT_CH_RE.search(dn) for dn in dns):
+                    _clear_elem(elem, root)
+                    continue
+
+                ch_found = ids_map.get(cid_low)
                 if ch_found is None:
                     for dn in dns:
                         na = _norm_alias(dn)
@@ -157,13 +178,13 @@ def _parse_feed_bytes(
                             break
 
                 if ch_found is not None and not cfg.is_channel_blocked(ch_found.name, ch_found.country):
-                    matched_ids[cid] = ch_found
+                    matched_ids[cid_low] = ch_found
                 _clear_elem(elem, root)
                 continue
 
             if elem.tag == "programme":
-                cid = (elem.attrib.get("channel") or "").strip()
-                ch = matched_ids.get(cid)
+                cid_low = (elem.attrib.get("channel") or "").strip().lower()
+                ch = matched_ids.get(cid_low)
                 if ch is None:
                     _clear_elem(elem, root)
                     continue
@@ -191,10 +212,17 @@ def _parse_feed_bytes(
                     _clear_elem(elem, root)
                     continue
 
-                full_txt = f"{title} {sub} {cats} {desc}".strip() if ch.sport_only else f"{title} {sub} {cats}".strip()
+                head_txt = f"{title} {sub} {cats}".strip()
+                full_txt = f"{head_txt} {desc}".strip() if ch.sport_only else head_txt
+                native_live = (
+                    elem.find("new") is not None
+                    or elem.find("premiere") is not None
+                    or bool(re.search(r"\blive\b", cats, re.I))
+                )
+
                 if (
-                    _HARD_ARCHIVE_RE.search(f"{title} {sub} {cats}")
-                    or _HARD_ARCHIVE_RE.search(full_txt)
+                    _HARD_ARCHIVE_RE.search(head_txt)
+                    or (ch.sport_only and desc and not native_live and _DESC_REPLAY_RE.search(desc))
                     or cfg.global_block_re.search(f"{title} {sub}")
                     or has_past_year(f"{title} {sub}", cfg.now_local)
                 ):
@@ -206,15 +234,18 @@ def _parse_feed_bytes(
                     _clear_elem(elem, root)
                     continue
 
+                desc_head = desc[:160]
                 has_live_tag = (
-                    elem.find("new") is not None
-                    or elem.find("premiere") is not None
-                    or bool(re.search(r"\blive\b", cats, re.I))
-                    or bool(cfg.global_live_re.search(f"{title} {sub} {desc[:200]}"))
+                    native_live
+                    or bool(cfg.global_live_re.search(f"{title} {sub}"))
+                    or (bool(cfg.global_live_re.search(desc_head)) and not _DESC_NOT_LIVE_RE.search(desc_head))
                 )
 
                 ev_raw = f"{title}: {sub}" if sub and sub.lower() not in title.lower() else title
-                ev_title = translate_text_it(ev_raw)
+                ev_title = _TRAILING_DIR_STREAM_RE.sub("", translate_text_it(ev_raw)).strip(" .,-–—:")
+                if not ev_title:
+                    _clear_elem(elem, root)
+                    continue
                 dt_loc = dt_utc.astimezone(cfg.display_tz)
 
                 sightings.append(
@@ -252,32 +283,38 @@ async def _fetch_one_feed(
     feed: EpgFeedConfig,
     cfg: AppConfig,
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    t0 = time.monotonic()
     urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
     errs: list[str] = []
+    total_ms = 0
     for url in urls:
         fname = url.split("/")[-1]
+        t_fetch = time.monotonic()
         raw_bytes = await client.get_bytes_cached(
             url,
-            timeout=max(float(feed.timeout_sec), 45.0),
+            timeout=max(float(feed.timeout_sec), 30.0),
             max_age_sec=14400,
             max_bytes=40_000_000,
             persist_blob=True,
         )
+        fetch_ms = int((time.monotonic() - t_fetch) * 1000)
+        total_ms += fetch_ms
         if not raw_bytes:
             why = client.last_errors.get(url, "vuoto/timeout")
             errs.append(f"{fname}: {why}")
             continue
         try:
-            sightings, matched_cnt, _ = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
+            t_parse = time.monotonic()
+            sightings, matched_cnt, skipped_prev = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
+            parse_ms = int((time.monotonic() - t_parse) * 1000)
+            total_ms += parse_ms
             if matched_cnt > 0:
                 return sightings, SourceReport(
                     key=f"epg:{feed.key}",
                     kind="epg",
                     raw_items=matched_cnt,
-                    latency_ms=int((time.monotonic() - t0) * 1000),
+                    latency_ms=total_ms,
                 )
-            errs.append(f"{fname}: 0 match")
+            errs.append(f"{fname}: 0 match (prev-shown:{skipped_prev})")
         except Exception as e:
             errs.append(f"{fname}: {type(e).__name__}: {e}")
 
@@ -286,7 +323,7 @@ async def _fetch_one_feed(
         key=f"epg:{feed.key}",
         kind="epg",
         raw_items=0,
-        latency_ms=int((time.monotonic() - t0) * 1000),
+        latency_ms=total_ms,
         error=summary_err if not all("0 match" in x for x in errs) else "",
     )
 
