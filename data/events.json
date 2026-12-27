@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T20:33:16.175115Z",
+  "generated_at_utc": "2026-12-27T20:38:00.351862Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 167,
@@ -2274,6 +2274,12 @@
       "note": "Record: Pittsburgh Steelers (8-5-1) vs Carolina Panthers (8-6) • Impianto: Acrisure Stadium (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "brasile_ge_tv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "danimarca_tv_2_sport_dk",
           "tier": "pay",
