@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T12:30:27.548240Z",
+=======
+  "generated_at_utc": "2026-12-27T12:36:20.122969Z",
+>>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
     {
@@ -327,6 +331,7 @@
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
+<<<<<<< Updated upstream
       "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
@@ -337,6 +342,8 @@
       "time": "16:30",
       "sport": "Calcio",
       "title": "Santa Clara - Estrela da Amadora",
+=======
+>>>>>>> Stashed changes
       "channel": "Arena Premium 2 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
@@ -354,6 +361,39 @@
     },
     {
       "date": "2026-12-27",
+<<<<<<< Updated upstream
+=======
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Santa Clara - Estrela da Amadora",
+      "channel": "Arena Sport 1 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 1 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+>>>>>>> Stashed changes
       "time": "13:00",
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
@@ -543,6 +583,16 @@
       "reason": "epg_conflict"
     },
     {
+      "date": "2026-12-28",
+      "time": "01:35",
+      "sport": "Calcio",
+      "title": "San Diego Sockers - Empire Strykers",
+      "channel": "CBS Sports Golazo",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
       "date": "2026-12-27",
       "time": "21:00",
       "sport": "Golf",
@@ -621,6 +671,16 @@
       "country": "USA",
       "source": "livesportsontv",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Basket",
+      "title": "Alba Berlin - Veolia Towers Hamburg",
+      "channel": "NBA TV",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "block_keyword"
     },
     {
       "date": "2026-12-29",
@@ -731,16 +791,6 @@
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Golf",
-      "title": "Judo – World Judo Masters, Final Block",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "history_replay"
     },
     {
       "date": "2026-12-27",
@@ -5283,16 +5333,6 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "Golf",
-      "title": "Dunshanbe 3a Giornata",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
       "date": "2026-12-28",
       "time": "01:00",
       "sport": "NBA",
@@ -5354,16 +5394,6 @@
     },
     {
       "date": "2026-12-28",
-      "time": "11:10",
-      "sport": "Golf",
-      "title": "Dunshanbe 2a Giornata",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
       "time": "14:30",
       "sport": "Calcio",
       "title": "Lippi",
@@ -5414,6 +5444,7 @@
     },
     {
       "date": "2026-12-29",
+<<<<<<< Updated upstream
       "time": "03:30",
       "sport": "Golf",
       "title": "Dunshanbe 2a Giornata",
@@ -5424,6 +5455,8 @@
     },
     {
       "date": "2026-12-29",
+=======
+>>>>>>> Stashed changes
       "time": "06:00",
       "sport": "Motorsport",
       "title": "Galà del Motomondiale",
@@ -5454,6 +5487,7 @@
     },
     {
       "date": "2026-12-29",
+<<<<<<< Updated upstream
       "time": "10:30",
       "sport": "Golf",
       "title": "Dunshanbe 3a Giornata",
@@ -5464,6 +5498,8 @@
     },
     {
       "date": "2026-12-29",
+=======
+>>>>>>> Stashed changes
       "time": "14:00",
       "sport": "Vela",
       "title": "Abu Dhabi Day 2",
@@ -6001,6 +6037,39 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
+=======
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:05",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:35",
+      "sport": "Calcio",
+      "title": "Femminile: 16a giornata: Firenze - Scandicci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Namur: Elite Donne",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+>>>>>>> Stashed changes
     }
   ]
 }

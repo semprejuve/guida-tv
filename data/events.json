@@ -1,8 +1,15 @@
 {
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T12:30:27.548240Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 160,
+=======
+  "generated_at_utc": "2026-12-27T12:36:20.122969Z",
+  "display_timezone": "Europe/Rome",
+  "window_days": 3,
+  "count": 158,
+>>>>>>> Stashed changes
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-27:canada-svizzera",
@@ -1210,29 +1217,6 @@
           "tier": "pay",
           "pre_game_min": 15,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-27:albaberlin-veoliatowershamburg",
-      "start_utc": "2026-12-27T14:00:00Z",
-      "end_utc_est": "2026-12-27T16:05:00Z",
-      "date_rome": "2026-12-27",
-      "time_rome": "15:00",
-      "sport": "Basket",
-      "competition": "Alba Berlin",
-      "title": "Alba Berlin - Veolia Towers Hamburg",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Sfida cestistica in diretta: intensità difensiva e tiro da tre punti determinanti nel finale.",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3374,6 +3358,7 @@
       ]
     },
     {
+<<<<<<< Updated upstream
       "id": "calcio:2026-12-28:empirestrykers-sandiegosockers",
       "start_utc": "2026-12-28T00:35:00Z",
       "end_utc_est": "2026-12-28T02:35:00Z",
@@ -3397,6 +3382,8 @@
       ]
     },
     {
+=======
+>>>>>>> Stashed changes
       "id": "hockey_su_ghiaccio:2026-12-28:anaheimducks-coloradoavalanche",
       "start_utc": "2026-12-28T01:00:00Z",
       "end_utc_est": "2026-12-28T03:35:00Z",
