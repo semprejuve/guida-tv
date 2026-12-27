@@ -18,54 +18,86 @@ from pipeline.text_utils import (
     translate_team_it,
 )
 
-ESPN_DAILY_LEAGUES: list[tuple[str, str, str, str]] = [
-    ("soccer/ita.1", "Calcio", "Serie A", ""),
-    ("soccer/ita.2", "Calcio", "Serie BKT", ""),
-    ("soccer/ita.3", "Calcio", "Serie C NOW", ""),
-    ("soccer/ita.coppa_italia", "Calcio", "Coppa Italia", ""),
-    ("soccer/eng.1", "Calcio", "Premier League", ""),
-    ("soccer/eng.2", "Calcio", "EFL Championship", ""),
-    ("soccer/eng.fa", "Calcio", "FA Cup", ""),
-    ("soccer/eng.league_cup", "Calcio", "Coppa di Lega Inglese", ""),
-    ("soccer/esp.1", "Calcio", "LaLiga", ""),
-    ("soccer/esp.copa_del_rey", "Calcio", "Coppa del Re", ""),
-    ("soccer/ger.1", "Calcio", "Bundesliga", ""),
-    ("soccer/ger.dfb_pokal", "Calcio", "Coppa di Germania", ""),
-    ("soccer/fra.1", "Calcio", "Ligue 1", ""),
-    ("soccer/fra.coupe_de_france", "Calcio", "Coppa di Francia", ""),
-    ("soccer/por.1", "Calcio", "Liga Portugal", ""),
-    ("soccer/ned.1", "Calcio", "Eredivisie", ""),
-    ("soccer/bel.1", "Calcio", "Jupiler Pro League", ""),
-    ("soccer/sco.1", "Calcio", "Scottish Premiership", ""),
-    ("soccer/tur.1", "Calcio", "Campionato Turco", ""),
-    ("soccer/tur.cup", "Calcio", "Coppa di Turchia", ""),
-    ("soccer/uefa.champions", "Calcio", "Champions League", ""),
-    ("soccer/uefa.wchampions", "Calcio", "Champions League Femminile", ""),
-    ("soccer/uefa.europa", "Calcio", "Europa League", ""),
-    ("soccer/uefa.europa.conf", "Calcio", "Conference League", ""),
-    ("soccer/uefa.nations", "Calcio", "Nations League", ""),
-    ("soccer/bra.1", "Calcio", "Brasileirão", ""),
-    ("soccer/arg.1", "Calcio", "Campionato Argentino", ""),
-    ("basketball/nba", "NBA", "NBA", ""),
-    ("basketball/mens-college-basketball", "Basket", "NCAA Basket", "&groups=50&limit=365"),
-    ("football/nfl", "Football Americano", "NFL", ""),
-    ("football/college-football", "Football Americano", "NCAA Football", "&groups=80&limit=200"),
-    ("hockey/nhl", "Hockey su ghiaccio", "NHL", ""),
-    ("baseball/mlb", "Baseball", "MLB", ""),
-    ("cricket/8044", "Cricket", "Big Bash League", ""),
-    ("rugby/270557", "Rugby", "United Rugby Championship", ""),
-    ("rugby/271937", "Rugby", "Champions Cup", ""),
-    ("rugby/272073", "Rugby", "Challenge Cup", ""),
-    ("rugby/270559", "Rugby", "Top 14", ""),
-    ("rugby/267979", "Rugby", "Premiership Rugby", ""),
-    ("rugby/180659", "Rugby", "Sei Nazioni", ""),
-    ("tennis/atp", "Tennis", "ATP", ""),
-    ("tennis/wta", "Tennis", "WTA", ""),
-    ("golf/pga", "Golf", "PGA Tour", ""),
-    ("golf/lpga", "Golf", "LPGA Tour", ""),
-    ("golf/eur", "Golf", "DP World Tour", ""),
-    ("mma/ufc", "UFC & MMA", "UFC", ""),
-]
+# Metadati (sport, etichetta competizione, query extra) per i path ESPN configurati in config/competitions.yaml
+_ESPN_META: dict[str, tuple[str, str, str]] = {
+    "soccer/ita.1": ("Calcio", "Serie A", ""),
+    "soccer/ita.2": ("Calcio", "Serie BKT", ""),
+    "soccer/ita.3": ("Calcio", "Serie C NOW", ""),
+    "soccer/ita.coppa_italia": ("Calcio", "Coppa Italia", ""),
+    "soccer/eng.1": ("Calcio", "Premier League", ""),
+    "soccer/eng.2": ("Calcio", "EFL Championship", ""),
+    "soccer/eng.fa": ("Calcio", "FA Cup", ""),
+    "soccer/eng.league_cup": ("Calcio", "Coppa di Lega Inglese", ""),
+    "soccer/esp.1": ("Calcio", "LaLiga", ""),
+    "soccer/esp.copa_del_rey": ("Calcio", "Coppa del Re", ""),
+    "soccer/ger.1": ("Calcio", "Bundesliga", ""),
+    "soccer/ger.dfb_pokal": ("Calcio", "Coppa di Germania", ""),
+    "soccer/fra.1": ("Calcio", "Ligue 1", ""),
+    "soccer/fra.coupe_de_france": ("Calcio", "Coppa di Francia", ""),
+    "soccer/por.1": ("Calcio", "Liga Portugal", ""),
+    "soccer/ned.1": ("Calcio", "Eredivisie", ""),
+    "soccer/bel.1": ("Calcio", "Jupiler Pro League", ""),
+    "soccer/sco.1": ("Calcio", "Scottish Premiership", ""),
+    "soccer/tur.1": ("Calcio", "Campionato Turco", ""),
+    "soccer/tur.cup": ("Calcio", "Coppa di Turchia", ""),
+    "soccer/uefa.champions": ("Calcio", "Champions League", ""),
+    "soccer/uefa.wchampions": ("Calcio", "Champions League Femminile", ""),
+    "soccer/uefa.europa": ("Calcio", "Europa League", ""),
+    "soccer/uefa.europa.conf": ("Calcio", "Conference League", ""),
+    "soccer/uefa.nations": ("Calcio", "Nations League", ""),
+    "soccer/bra.1": ("Calcio", "Brasileirão", ""),
+    "soccer/arg.1": ("Calcio", "Campionato Argentino", ""),
+    "basketball/nba": ("NBA", "NBA", ""),
+    "basketball/mens-college-basketball": ("Basket", "NCAA Basket", "&groups=50&limit=365"),
+    "basketball/womens-college-basketball": ("Basket", "NCAA Basket Femminile", "&groups=50&limit=200"),
+    "basketball/wnba": ("Basket", "WNBA", ""),
+    "football/nfl": ("Football Americano", "NFL", ""),
+    "football/college-football": ("Football Americano", "NCAA Football", "&groups=80&limit=200"),
+    "hockey/nhl": ("Hockey su ghiaccio", "NHL", ""),
+    "baseball/mlb": ("Baseball", "MLB", ""),
+    "cricket/8044": ("Cricket", "Big Bash League", ""),
+    "rugby-league/3": ("Rugby", "NRL", ""),
+    "rugby/270557": ("Rugby", "United Rugby Championship", ""),
+    "rugby/271937": ("Rugby", "Champions Cup", ""),
+    "rugby/272073": ("Rugby", "Challenge Cup", ""),
+    "rugby/270559": ("Rugby", "Top 14", ""),
+    "rugby/267979": ("Rugby", "Premiership Rugby", ""),
+    "rugby/180659": ("Rugby", "Sei Nazioni", ""),
+    "rugby/244293": ("Rugby", "The Rugby Championship", ""),
+    "rugby/242041": ("Rugby", "Super Rugby Pacific", ""),
+    "tennis/atp": ("Tennis", "ATP", ""),
+    "tennis/wta": ("Tennis", "WTA", ""),
+    "golf/pga": ("Golf", "PGA Tour", ""),
+    "golf/lpga": ("Golf", "LPGA Tour", ""),
+    "golf/eur": ("Golf", "DP World Tour", ""),
+    "mma/ufc": ("UFC & MMA", "UFC", ""),
+}
+
+# Rivalità e derby storici (senza dati che invecchiano: solo vere curiosità per match specifici!)
+_RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
+    tuple(sorted(("inter", "juventus"))): "Derby d'Italia: una delle rivalità più storiche e sentite del calcio europeo.",
+    tuple(sorted(("inter", "milan"))): "Derby della Madonnina: stracittadina di Milano tra due club che condividono lo stadio.",
+    tuple(sorted(("lazio", "roma"))): "Derby della Capitale: una delle stracittadine più accese d'Europa.",
+    tuple(sorted(("juventus", "torino"))): "Derby della Mole: sfida cittadina di Torino nata ai primi del Novecento.",
+    tuple(sorted(("genoa", "sampdoria"))): "Derby della Lanterna: storica stracittadina ligure.",
+    tuple(sorted(("barcellona", "realmadrid"))): "El Clásico: la rivalità sportiva più seguita al mondo.",
+    tuple(sorted(("atleticomadrid", "realmadrid"))): "Derby di Madrid.",
+    tuple(sorted(("arsenal", "tottenham"))): "North London Derby.",
+    tuple(sorted(("liverpool", "manutd"))): "North West Derby: storica rivalità tra le due club più titolate d'Inghilterra.",
+    tuple(sorted(("mancity", "manutd"))): "Derby di Manchester.",
+    tuple(sorted(("everton", "liverpool"))): "Merseyside Derby.",
+    tuple(sorted(("celtic", "rangers"))): "Old Firm: storica rivalità cittadina di Glasgow.",
+    tuple(sorted(("hearts", "hibernian"))): "Derby di Edimburgo.",
+    tuple(sorted(("benfica", "porto"))): "O Clássico: la sfida regina del calcio portoghese.",
+    tuple(sorted(("benfica", "sportinglisbona"))): "Derby di Lisbona.",
+    tuple(sorted(("bayernmonaco", "borussiadortmund"))): "Der Klassiker del calcio tedesco.",
+    tuple(sorted(("marsiglia", "psg"))): "Le Classique del calcio francese.",
+    tuple(sorted(("ajax", "feyenoord"))): "De Klassieker del calcio olandese.",
+    tuple(sorted(("benettontreviso", "zebre"))): "Derby italiano di United Rugby Championship.",
+    tuple(sorted(("leinster", "munster"))): "Classico derby d'Irlanda nel rugby.",
+    tuple(sorted(("bostonceltics", "losangeleslakers"))): "La rivalità più iconica della storia NBA.",
+    tuple(sorted(("olimpiamilano", "virtusbologna"))): "Il grande classico del basket italiano.",
+}
 
 _EXCLUDED_SOCCER_DIV_RE = re.compile(
     r"\b(?:primavera|under\s*(?:23|21|20|19|18|17)|u-?(?:23|21|20|19|18|17)|youth\s*league|"
@@ -74,47 +106,30 @@ _EXCLUDED_SOCCER_DIV_RE = re.compile(
     r"eerste\s+divisie|liga\s+portugal\s*2|challenger\s+pro\s+league|a-?league(?:\s+(?:men|women))?)\b",
     re.I,
 )
-
 _EXCLUDED_CRICKET_RE = re.compile(r"\b(?:indian\s+street\s+premier\s+league|ispl|street\s+premier)\b", re.I)
 
-_COMP_CONTEXT_IT: dict[str, str] = {
-    "Serie A": "Massimo campionato italiano di calcio: punti pesanti per la corsa scudetto, Europa e salvezza.",
-    "Serie BKT": "Campionato cadetto italiano, uno dei tornei più equilibrati d'Europa tra promozione diretta e playoff.",
-    "Serie C NOW": "Terza serie professionistica italiana, tra piazze storiche e giovani talenti in rampa di lancio.",
-    "Coppa Italia": "Sfida a eliminazione diretta del trofeo nazionale italiano.",
-    "Premier League": "Il campionato di calcio più seguito al mondo, ritmi altissimi e sfide in stadi sempre gremiti.",
-    "EFL Championship": "La combattutissima seconda divisione inglese, famosa per la tradizione del Boxing Day e la corsa alla Premier.",
-    "FA Cup": "La competizione calcistica più antica del mondo: eliminazione diretta e fascino delle sfide senza ritorno.",
-    "LaLiga": "Massimo campionato spagnolo, qualità tecnica e rivalità storiche.",
-    "Bundesliga": "Campionato tedesco ad alta intensità, media gol altissima e stadi sempre pieni.",
-    "Ligue 1": "Massimo campionato francese, fucina di giovani campioni.",
-    "Scottish Premiership": "Campionato scozzese, tra derby infuocati e grande atmosfera sugli spalti.",
-    "Campionato Belga": "Jupiler Pro League: torneo rapido e ricco di giovani prospetti europei.",
-    "Liga Portugal": "Massimo campionato portoghese, tecnica e scouting di livello mondiale.",
-    "Eredivisie": "Massimo campionato olandese, calcio offensivo e tradizione giovanile.",
-    "Champions League": "La massima competizione europea per club: incrocio ad altissimo livello continentale.",
-    "Europa League": "Seconda coppa europea per club: sfide decisive nel percorso verso la finale.",
-    "Conference League": "Coppa europea ricca di incroci internazionali tra club di tutta Europa.",
-    "NBA": "Regular season NBA: talento puro, stelle internazionali e corsa verso i playoff americani.",
-    "NCAA Basket": "College Basketball USA: intensità massima tra programmi universitari storici e futuri talenti NBA.",
-    "NFL": "NFL: ogni partita pesa enormemente nella corsa ai playoff e verso il Super Bowl.",
-    "NCAA Football": "NCAA College Football: tradizione universitaria americana davanti a decine di migliaia di spettatori.",
-    "NHL": "NHL: l'hockey su ghiaccio più veloce e spettacolare del mondo, verso i playoff di Stanley Cup.",
-    "MLB": "MLB: il grande baseball americano tra statistiche avanzate e duelli sul monte di lancio.",
-    "Eurolega": "La massima competizione europea di basket per club: palazzetti infuocati e basket tattico d'élite.",
-    "Eurocup": "Seconda coppa europea di basket, trampolino diretto verso l'Eurolega.",
-    "United Rugby Championship": "URC: il campionato celtico-sudafricano-italiano con Benetton Treviso e Zebre protagoniste.",
-    "Top 14": "Il campionato francese di rugby, considerato il più fisico e ricco al mondo.",
-    "Premiership Rugby": "Il massimo campionato inglese di rugby a 15.",
-    "Champions Cup": "La massima coppa europea per club di rugby.",
-    "Big Bash League": "BBL australiana: cricket T20 spettacolare ad alto punteggio e atmosfera estiva.",
-    "UFC": "Evento UFC: arti marziali miste al massimo livello mondiale.",
-    "ATP": "Circuito ATP di tennis maschile: sfide valide per il ranking mondiale.",
-    "WTA": "Circuito WTA di tennis femminile: sfide valide per il ranking mondiale.",
-    "PGA Tour": "Principale circuito professionistico mondiale di golf.",
-    "DP World Tour": "Massimo circuito europeo e internazionale di golf.",
-    "LPGA Tour": "Massimo circuito femminile mondiale di golf.",
-}
+
+def _active_espn_leagues(cfg: AppConfig) -> list[tuple[str, str, str, str]]:
+    """Usa config/competitions.yaml come single source of truth; salta MLB fuori stagione."""
+    out: list[tuple[str, str, str, str]] = []
+    seen: set[str] = set()
+    cur_month = cfg.now_local.month
+    for sp_cfg in cfg.sports.values():
+        for path in (sp_cfg.get("espn_leagues") or []):
+            p = str(path).strip()
+            if not p or p in seen or p not in _ESPN_META:
+                continue
+            if p == "baseball/mlb" and cur_month in (12, 1):
+                continue
+            seen.add(p)
+            sp, comp_lbl, eq = _ESPN_META[p]
+            out.append((p, sp, comp_lbl, eq))
+    if not out:
+        for p, (sp, comp_lbl, eq) in _ESPN_META.items():
+            if p == "baseball/mlb" and cur_month in (12, 1):
+                continue
+            out.append((p, sp, comp_lbl, eq))
+    return out
 
 
 def _parse_iso_utc(raw: str) -> datetime | None:
@@ -138,6 +153,15 @@ def _in_buffer(cfg: AppConfig, dt_utc: datetime) -> bool:
     return (cfg.window_start_utc - timedelta(hours=12)) <= dt_utc <= (cfg.window_end_utc + timedelta(hours=12))
 
 
+def _clean_venue(venue: str, comp_lbl: str) -> str:
+    v = (venue or "").strip()
+    if not v:
+        return ""
+    if comp_lbl in ("Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"):
+        v = re.sub(r"^Estadio\s+", "Stadio ", v, flags=re.I)
+    return v
+
+
 def _extract_espn_broadcasts(comp0: dict[str, Any]) -> set[str]:
     nets: set[str] = set()
     for br in comp0.get("broadcasts") or []:
@@ -158,11 +182,77 @@ def _rank_prefix(comp_entry: dict[str, Any]) -> str:
     return ""
 
 
+def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, int]]:
+    """Estrae {team_norm_key: {'rank': r, 'points': pt, 'played': pg, 'diff': gd, 'size': n}}."""
+    out: dict[str, dict[str, int]] = {}
+
+    def _walk(node: dict[str, Any]) -> None:
+        st = node.get("standings") or {}
+        entries = st.get("entries") or []
+        if entries:
+            n_teams = len(entries)
+            for idx, en in enumerate(entries, start=1):
+                team = en.get("team") or {}
+                stats = {str(s.get("name") or ""): s.get("value") for s in (en.get("stats") or [])}
+                rank = int(stats.get("rank") or idx)
+                pts = stats.get("points")
+                gp = stats.get("gamesPlayed")
+                gd = stats.get("pointDifferential")
+                if pts is None:
+                    continue
+                rec = {
+                    "rank": rank,
+                    "points": int(round(float(pts))),
+                    "played": int(round(float(gp or 0))),
+                    "diff": int(round(float(gd or 0))),
+                    "size": n_teams,
+                }
+                for nm in (team.get("displayName"), team.get("shortDisplayName"), team.get("name")):
+                    if nm:
+                        k = norm_team(str(nm))
+                        if k:
+                            out[k] = rec
+        for ch in node.get("children") or []:
+            if isinstance(ch, dict):
+                _walk(ch)
+
+    _walk(data)
+    return out
+
+
+def _format_soccer_standing_note(
+    t1_raw: str,
+    t2_raw: str,
+    t1_it: str,
+    t2_it: str,
+    standings: dict[str, dict[str, int]],
+) -> str:
+    s1 = standings.get(norm_team(t1_raw)) or standings.get(norm_team(t1_it))
+    s2 = standings.get(norm_team(t2_raw)) or standings.get(norm_team(t2_it))
+    if not s1 or not s2:
+        return ""
+    diff1 = f"{s1['diff']:+d}" if s1["played"] > 0 else "0"
+    diff2 = f"{s2['diff']:+d}" if s2["played"] > 0 else "0"
+    base = f"Classifica: {t1_it} {s1['rank']}ª ({s1['points']} pt, {diff1}) vs {t2_it} {s2['rank']}ª ({s2['points']} pt, {diff2})"
+    tag = ""
+    if s1["played"] >= 5 and s2["played"] >= 5:
+        if s1["rank"] <= 4 and s2["rank"] <= 4:
+            tag = "Sfida di vertice"
+        elif s1["size"] >= 14 and s1["rank"] >= s1["size"] - 3 and s2["rank"] >= s2["size"] - 3:
+            tag = "Scontro salvezza"
+        elif abs(s1["points"] - s2["points"]) <= 2:
+            tag = "Scontro diretto"
+    return f"{base} • {tag}" if tag else base
+
+
 def _build_rich_note(
     *,
+    sport: str,
     comp_lbl: str,
     rnd: str,
     headline: str,
+    t1_raw: str,
+    t2_raw: str,
     t1: str,
     t2: str,
     h_rec: str,
@@ -171,23 +261,29 @@ def _build_rich_note(
     a_rank: str,
     venue: str,
     city: str,
+    standings: dict[str, dict[str, int]] | None = None,
+    pair_key: tuple[str, str] | None = None,
 ) -> str:
     parts: list[str] = []
-    if comp_lbl == "NCAA Football" and rnd == "Bowl / Playoff":
-        lbl = f"{headline} — " if headline else ""
-        parts.append(
-            f"NCAA College Football ({lbl}Bowl/Playoff di fine stagione): sfida tra i migliori programmi universitari americani, spesso davanti a oltre 70.000 spettatori."
-        )
-    elif headline:
-        base = _COMP_CONTEXT_IT.get(comp_lbl, "")
-        parts.append(f"{headline}. {base}".strip())
-    elif comp_lbl in _COMP_CONTEXT_IT:
-        parts.append(_COMP_CONTEXT_IT[comp_lbl])
 
-    if h_rec and a_rec:
-        parts.append(f"Record: {h_rank}{t1} ({h_rec}) vs {a_rank}{t2} ({a_rec})")
-    elif h_rank or a_rank:
-        parts.append(f"Ranking: {h_rank}{t1} vs {a_rank}{t2}")
+    if pair_key and pair_key in _RIVALRY_TRIVIA:
+        parts.append(_RIVALRY_TRIVIA[pair_key])
+
+    if comp_lbl == "NCAA Football" and rnd == "Bowl / Playoff" and headline:
+        parts.append(f"Bowl/Playoff: {headline}")
+    elif headline:
+        parts.append(headline)
+
+    if sport == "Calcio":
+        if standings:
+            st_txt = _format_soccer_standing_note(t1_raw, t2_raw, t1, t2, standings)
+            if st_txt:
+                parts.append(st_txt)
+    else:
+        if h_rec and a_rec:
+            parts.append(f"Record: {h_rank}{t1} ({h_rec}) vs {a_rank}{t2} ({a_rec})")
+        elif h_rank or a_rank:
+            parts.append(f"Ranking: {h_rank}{t1} vs {a_rank}{t2}")
 
     if venue:
         v_txt = f"{venue} ({city})" if city and city.lower() not in venue.lower() else venue
@@ -210,6 +306,7 @@ def _parse_espn_payload(
     comp_lbl: str,
     fixtures_out: list[Fixture],
     slots_out: list[CalendarSlot],
+    standings: dict[str, dict[str, int]] | None = None,
 ) -> int:
     added = 0
     for ev in data.get("events") or []:
@@ -242,10 +339,11 @@ def _parse_espn_payload(
                     p2 = str((comps[1].get("athlete") or {}).get("displayName") or "").strip()
                     if not p1 or not p2 or "TBD" in (p1.upper(), p2.upper()):
                         continue
-                    keys = _ordered_unique_pairs([
-                        canon_pair(p1, p2),
-                        canon_pair(p1.split()[-1], p2.split()[-1]),
-                    ])
+                    s1, s2 = p1.split()[-1], p2.split()[-1]
+                    cands = [canon_pair(p1, p2)]
+                    if len(s1) >= 4 and len(s2) >= 4:
+                        cands.append(canon_pair(s1, s2))
+                    keys = _ordered_unique_pairs(cands)
                     if not keys:
                         continue
                     d_rome = dt_c.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -260,7 +358,6 @@ def _parse_espn_payload(
                             away=p2,
                             source="espn_tennis",
                             pair_keys=keys,
-                            extra_note=_COMP_CONTEXT_IT.get(comp_lbl, ""),
                         )
                     )
                     added += 1
@@ -304,7 +401,6 @@ def _parse_espn_payload(
         is_crk = sport == "Cricket"
         t1_it = translate_team_it(t1_raw, is_cricket=is_crk)
         t2_it = translate_team_it(t2_raw, is_cricket=is_crk)
-        # Lista ORDINATA: full_name sempre in posizione 0 (elimina ID diversi tra espn_api e nhl_api!)
         keys = _ordered_unique_pairs([
             canon_pair(t1_raw, t2_raw),
             canon_pair(t1_it, t2_it),
@@ -344,12 +440,15 @@ def _parse_espn_payload(
         h_rec = ((home.get("records") or [{}])[0] or {}).get("summary") or ""
         a_rec = ((away.get("records") or [{}])[0] or {}).get("summary") or ""
         v_obj = c0.get("venue") or {}
-        venue = str(v_obj.get("fullName") or "").strip()
+        venue = _clean_venue(str(v_obj.get("fullName") or ""), comp_lbl)
         city = str((v_obj.get("address") or {}).get("city") or "").strip()
         extra = _build_rich_note(
+            sport=sport,
             comp_lbl=comp_lbl,
             rnd=rnd,
             headline=headline,
+            t1_raw=t1_raw,
+            t2_raw=t2_raw,
             t1=t1_it,
             t2=t2_it,
             h_rec=h_rec,
@@ -358,6 +457,8 @@ def _parse_espn_payload(
             a_rank=_rank_prefix(away),
             venue=venue,
             city=city,
+            standings=standings if sport == "Calcio" else None,
+            pair_key=keys[0],
         )
 
         fixtures_out.append(
@@ -387,27 +488,50 @@ async def fetch_espn_all(
     t0 = time.monotonic()
     fixtures: list[Fixture] = []
     slots: list[CalendarSlot] = []
+    leagues = _active_espn_leagues(cfg)
     days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
     date_tokens = [
         (cfg.window_start_local + timedelta(days=d)).strftime("%Y%m%d")
         for d in range(-1, days_ahead + 1)
     ]
 
-    async def _one(path: str, sport: str, comp_lbl: str, extra_q: str, day_s: str) -> int:
+    # 1) Fetch scoreboard ESPN
+    payloads: list[tuple[str, str, str, dict[str, Any]]] = []
+    active_soccer_paths: set[str] = set()
+
+    async def _one(path: str, sport: str, comp_lbl: str, extra_q: str, day_s: str) -> None:
         q = f"dates={day_s}{extra_q}" if "limit=" in extra_q else f"dates={day_s}&limit=200{extra_q}"
         url = f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?{q}"
         data = await client.get_json(url, timeout=9.0)
-        if not isinstance(data, dict):
-            return 0
-        return _parse_espn_payload(data, cfg, sport, comp_lbl, fixtures, slots)
+        if not isinstance(data, dict) or not (data.get("events") or []):
+            return
+        payloads.append((path, sport, comp_lbl, data))
+        if sport == "Calcio" and "uefa." not in path and "coppa" not in comp_lbl.lower() and "cup" not in comp_lbl.lower() and "copa" not in comp_lbl.lower() and "pokal" not in comp_lbl.lower() and "coupe" not in comp_lbl.lower():
+            active_soccer_paths.add(path)
 
-    tasks = [
-        _one(p, s, c, eq, d_s)
-        for p, s, c, eq in ESPN_DAILY_LEAGUES
-        for d_s in date_tokens
-    ]
-    results = await asyncio.gather(*tasks, return_exceptions=True)
-    raw_ok = sum(r for r in results if isinstance(r, int))
+    await asyncio.gather(
+        *(_one(p, s, c, eq, d_s) for p, s, c, eq in leagues for d_s in date_tokens),
+        return_exceptions=True,
+    )
+
+    # 2) Fetch classifiche REALI solo per i campionati calcio che giocano davvero in questi 3 giorni!
+    standings_by_path: dict[str, dict[str, dict[str, int]]] = {}
+    if active_soccer_paths:
+        async def _st(path: str) -> None:
+            url = f"https://site.api.espn.com/apis/v2/sports/{path}/standings"
+            data = await client.get_json(url, timeout=8.0)
+            if isinstance(data, dict):
+                parsed = _parse_standings_entries(data)
+                if parsed:
+                    standings_by_path[path] = parsed
+
+        await asyncio.gather(*(_st(p) for p in active_soccer_paths), return_exceptions=True)
+
+    raw_ok = 0
+    for path, sport, comp_lbl, data in payloads:
+        raw_ok += _parse_espn_payload(
+            data, cfg, sport, comp_lbl, fixtures, slots, standings_by_path.get(path)
+        )
 
     crk_data = await client.get_json(
         "https://site.web.api.espn.com/apis/site/v2/sports/cricket/scorepanel",
@@ -455,11 +579,7 @@ async def fetch_espn_all(
                             venue=venue,
                             source="espn_cricket",
                             pair_keys=[pair],
-                            extra_note=_build_rich_note(
-                                comp_lbl=lg_name, rnd="", headline="",
-                                t1=t1, t2=t2, h_rec="", a_rec="",
-                                h_rank="", a_rank="", venue=venue, city="",
-                            ),
+                            extra_note=f"Impianto: {venue}" if venue else "",
                         )
                     )
                     raw_ok += 1
@@ -489,15 +609,20 @@ async def fetch_espn_all(
 async def fetch_nhl_official(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
+    """L'endpoint NHL restituisce già 7 giorni (gameWeek): 1 sola chiamata copre tutta la finestra!"""
     t0 = time.monotonic()
     out: list[Fixture] = []
-    days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
-    for d in range(-1, days_ahead + 1):
-        d_s = (cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d")
-        data = await client.get_json(f"https://api-web.nhle.com/v1/schedule/{d_s}", timeout=8.0)
-        if not isinstance(data, dict):
-            continue
+    seen_ids: set[str] = set()
+    start_s = (cfg.window_start_local - timedelta(days=1)).strftime("%Y-%m-%d")
+    url = f"https://api-web.nhle.com/v1/schedule/{start_s}"
+    data = await client.get_json(url, timeout=8.0)
+    err = "" if isinstance(data, dict) else client.last_errors.get(url, "")
+
+    covered_dates: set[str] = set()
+    if isinstance(data, dict):
         for week_blk in data.get("gameWeek") or []:
+            if week_blk.get("date"):
+                covered_dates.add(str(week_blk["date"]))
             for g in week_blk.get("games") or []:
                 dt_g = _parse_iso_utc(str(g.get("startTimeUTC") or ""))
                 if not dt_g or not _in_buffer(cfg, dt_g):
@@ -512,11 +637,15 @@ async def fetch_nhl_official(
                 if not keys:
                     continue
                 d_rome = dt_g.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                fx_id = f"hockey_su_ghiaccio:{d_rome}:{keys[0][0]}-{keys[0][1]}"
+                if fx_id in seen_ids:
+                    continue
+                seen_ids.add(fx_id)
                 venue = str((g.get("venue") or {}).get("default") or "")
                 nets = {str(b.get("network") or "").strip().upper() for b in (g.get("tvBroadcasts") or []) if b.get("network")}
                 out.append(
                     Fixture(
-                        id=f"hockey_su_ghiaccio:{d_rome}:{keys[0][0]}-{keys[0][1]}",
+                        id=fx_id,
                         sport="Hockey su ghiaccio",
                         competition="NHL",
                         start_utc=dt_g,
@@ -528,26 +657,24 @@ async def fetch_nhl_official(
                         source="nhl_api",
                         pair_keys=keys,
                         us_broadcasts=nets,
-                        extra_note=_build_rich_note(
-                            comp_lbl="NHL", rnd="Regular Season", headline="",
-                            t1=h_name, t2=a_name, h_rec="", a_rec="",
-                            h_rank="", a_rank="", venue=venue, city="",
-                        ),
+                        extra_note=f"Impianto: {venue}" if venue else "",
                     )
                 )
-    return out, SourceReport(key="nhl_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+    return out, SourceReport(key="nhl_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err if not out else "")
 
 
 async def fetch_mlb_official(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
     t0 = time.monotonic()
+    # MLB è completamente ferma a dicembre e gennaio (evita un falso warn)
+    if cfg.now_local.month in (12, 1):
+        return [], SourceReport(key="mlb_statsapi", kind="fixture", raw_items=0, latency_ms=0)
     s_d = (cfg.window_start_local - timedelta(days=1)).strftime("%Y-%m-%d")
     e_d = (cfg.window_end_local + timedelta(days=1)).strftime("%Y-%m-%d")
-    data = await client.get_json(
-        f"https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate={s_d}&endDate={e_d}",
-        timeout=8.0,
-    )
+    url = f"https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate={s_d}&endDate={e_d}"
+    data = await client.get_json(url, timeout=8.0)
+    err = "" if isinstance(data, dict) else client.last_errors.get(url, "")
     out: list[Fixture] = []
     if isinstance(data, dict):
         for date_blk in data.get("dates") or []:
@@ -572,14 +699,10 @@ async def fetch_mlb_official(
                             venue=venue,
                             source="mlb_statsapi",
                             pair_keys=[pair],
-                            extra_note=_build_rich_note(
-                                comp_lbl="MLB", rnd="", headline="",
-                                t1=h, t2=a, h_rec="", a_rec="",
-                                h_rank="", a_rank="", venue=venue, city="",
-                            ),
+                            extra_note=f"Impianto: {venue}" if venue else "",
                         )
                     )
-    return out, SourceReport(key="mlb_statsapi", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+    return out, SourceReport(key="mlb_statsapi", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err if not out else "")
 
 
 async def fetch_euroleague_api(
@@ -588,9 +711,13 @@ async def fetch_euroleague_api(
     t0 = time.monotonic()
     seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
     out: list[Fixture] = []
+    errs: list[str] = []
     for code, comp_lbl in (("E", "Eurolega"), ("U", "Eurocup")):
         url = f"https://api-live.euroleague.net/v2/competitions/{code}/seasons/{code}{seas_yr}/games?limit=500"
         data = await client.get_json(url, timeout=12.0)
+        if data is None and url in client.last_errors:
+            errs.append(f"{code}:{client.last_errors[url]}")
+            continue
         games = data.get("data", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
         for g in games:
             dt_s = str(g.get("utcDate") or g.get("date") or "").strip()
@@ -619,14 +746,10 @@ async def fetch_euroleague_api(
                         venue=venue,
                         source="euroleague_api",
                         pair_keys=keys,
-                        extra_note=_build_rich_note(
-                            comp_lbl=comp_lbl, rnd="", headline="",
-                            t1=h_it, t2=a_it, h_rec="", a_rec="",
-                            h_rank="", a_rank="", venue=venue, city="",
-                        ),
+                        extra_note=f"Impianto: {venue}" if venue else "",
                     )
                 )
-    return out, SourceReport(key="euroleague_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+    return out, SourceReport(key="euroleague_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error="; ".join(errs) if not out and errs else "")
 
 
 async def fetch_fotmob_fixtures(
@@ -634,6 +757,7 @@ async def fetch_fotmob_fixtures(
 ) -> tuple[list[Fixture], SourceReport]:
     t0 = time.monotonic()
     out: list[Fixture] = []
+    errs: list[str] = []
     days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
 
     async def _one_day(day_dt: datetime) -> list[Fixture]:
@@ -641,6 +765,8 @@ async def fetch_fotmob_fixtures(
         url = f"https://www.fotmob.com/api/data/matches?date={day_dt.strftime('%Y%m%d')}&timezone=UTC"
         data = await client.get_json(url, timeout=12.0, impersonate=True)
         if not isinstance(data, dict):
+            if url in client.last_errors:
+                errs.append(client.last_errors[url])
             return local
         for lg in data.get("leagues") or []:
             lg_name = str(lg.get("name") or "Calcio").strip()
@@ -659,6 +785,7 @@ async def fetch_fotmob_fixtures(
                 pair = canon_pair(h, a)
                 if dt_m and _in_buffer(cfg, dt_m) and pair:
                     d_rome = dt_m.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                    note = _RIVALRY_TRIVIA.get(pair, "")
                     local.append(
                         Fixture(
                             id=f"calcio:{d_rome}:{pair[0]}-{pair[1]}",
@@ -671,7 +798,7 @@ async def fetch_fotmob_fixtures(
                             source="fotmob_fixtures",
                             pair_keys=[pair],
                             excluded=is_excl,
-                            extra_note=_COMP_CONTEXT_IT.get(comp_lbl, ""),
+                            extra_note=note,
                         )
                     )
         return local
@@ -681,7 +808,8 @@ async def fetch_fotmob_fixtures(
     for ch in chunks:
         if isinstance(ch, list):
             out.extend(ch)
-    return out, SourceReport(key="fotmob_fixtures", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+    err = errs[0] if not out and errs else ""
+    return out, SourceReport(key="fotmob_fixtures", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err)
 
 
 async def fetch_jolpica_f1(
@@ -690,11 +818,9 @@ async def fetch_jolpica_f1(
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
     yr = cfg.now_local.year
-    data = await client.get_json(
-        f"https://api.jolpi.ca/ergast/f1/{yr}.json",
-        timeout=8.0,
-        headers={"User-Agent": "GuidaTVSportivaBot/2.0"},
-    )
+    url = f"https://api.jolpi.ca/ergast/f1/{yr}.json"
+    data = await client.get_json(url, timeout=8.0, headers={"User-Agent": "GuidaTVSportivaBot/2.0"})
+    err = "" if isinstance(data, dict) else client.last_errors.get(url, "")
     if isinstance(data, dict):
         races = (((data.get("MRData") or {}).get("RaceTable") or {}).get("Races")) or []
         win_start_s = cfg.window_start_local.strftime("%Y-%m-%d")
@@ -723,7 +849,7 @@ async def fetch_jolpica_f1(
                             raw=r_name,
                         )
                     )
-    return slots, SourceReport(key="jolpica_f1", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000))
+    return slots, SourceReport(key="jolpica_f1", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000), error=err if not slots else "")
 
 
 async def fetch_all_sport_apis(
