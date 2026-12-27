@@ -224,7 +224,11 @@ def test_sport_classification_regressions(cfg_christmas: AppConfig) -> None:
     assert classify_sport("Volley femminile, Serie A1: Firenze-Scandicci", "Serie A1", True, cfg_christmas.sports, "Rai Sport") == "Pallavolo"
     assert classify_sport("Tennis, Six Kings Slam: Lorenzo Musetti-Daniil Medvedev", "Six Kings Slam", True, cfg_christmas.sports, "Netflix") == "Tennis"
     assert classify_sport("ICEHL: Bozen - Salzburg", "ICE Hockey League", True, cfg_christmas.sports, "ORF SPORT +") == "Hockey su ghiaccio"
+    assert classify_sport("NBA Basketball", "NBA Basketball", True, cfg_christmas.sports, "NBC") == "NBA"
     assert infer_competition("Basket", 'Krepšinio Čempionų lyga. "Unicaja" - "Juventus"', "") == "Basketball Champions League"
+    assert infer_competition("Basket", "Buducnost - Trento", "") != "Serie A SisalClub"
+    assert infer_competition("Basket", "Umana Reyer Venezia - Tenerife", "") != "Serie A SisalClub"
+    assert infer_competition("Basket", "Olimpia Milano - Virtus Bologna", "") == "Serie A SisalClub"
 
 
 def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
@@ -238,12 +242,12 @@ def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
     assert cfg_christmas.is_channel_blocked("beIN_SPORTS1_DIGITAL_Mono_AR", "MENA") is True
     assert cfg_christmas.is_channel_blocked("logos-_beINSPORTS8_AR", "MENA") is True
 
-    # Svizzera: SOLO RSI
-    assert cfg_christmas.is_channel_blocked("RSI La 1", "Svizzera") is True
-    assert cfg_christmas.is_channel_blocked("RSI La 2", "Svizzera") is True
-    assert cfg_christmas.is_channel_blocked("RSI Play", "Svizzera") is True
-    assert cfg_christmas.is_channel_blocked("SRF zwei", "Svizzera") is True
-    assert cfg_christmas.is_channel_blocked("RTS Deux", "Svizzera") is True
+    # Svizzera: RSI, SRF e RTS
+    assert cfg_christmas.is_channel_blocked("RSI La 1", "Svizzera") is False
+    assert cfg_christmas.is_channel_blocked("RSI La 2", "Svizzera") is False
+    assert cfg_christmas.is_channel_blocked("RSI Play", "Svizzera") is False
+    assert cfg_christmas.is_channel_blocked("SRF zwei", "Svizzera") is False
+    assert cfg_christmas.is_channel_blocked("RTS Deux", "Svizzera") is False
 
     # Nuovi canali richiesti
     assert cfg_christmas.is_channel_blocked("Willow TV", "USA") is False
@@ -252,14 +256,18 @@ def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
     assert cfg_christmas.is_channel_blocked("V Sport Premium", "Svezia") is False
     assert cfg_christmas.is_channel_blocked("TV4 Hockey", "Svezia") is False
     assert cfg_christmas.is_channel_blocked("Canal+ Sport 2 CZ", "Rep. Ceca") is False
+    assert cfg_christmas.is_channel_blocked("ZEE5", "India") is False
     assert cfg_christmas.resolve_channel("Netflix", country="Italia") is not None
     assert cfg_christmas.resolve_channel("VBTV", country="Italia") is not None
     assert cfg_christmas.resolve_channel("LaB Channel (Prime Video)", country="Italia") is not None
+    assert cfg_christmas.resolve_channel("DAZN IT", country="Italia") is not None
+    assert cfg_christmas.resolve_channel("OneFootball TV", country="Italia") is not None
 
     # Tier free e fix link {i}
     assert cfg_christmas.infer_tier("ESPN Brasil (YouTube)", "Brasile") == "free"
     assert cfg_christmas.infer_tier("TNT Sports Brasil (YouTube)", "Brasile") == "free"
     assert cfg_christmas.infer_tier("Destination Calcio TV", "USA") == "free"
+    assert cfg_christmas.infer_tier("beIN SPORTS MENA FTA", "MENA") == "free"
     digi1 = cfg_christmas.resolve_channel("Digi Sport 1", country="Romania")
     assert digi1 is not None and digi1.link == "https://www.digisport.ro/live/digisport-1"
 
@@ -267,6 +275,8 @@ def test_channel_policies_and_team_norm(cfg_christmas: AppConfig) -> None:
     assert norm_team("Adelaide United") != norm_team("Adelaide Strikers")
     assert norm_team("Minnesota Golden Gophers") != norm_team("Minnesota Timberwolves")
     assert norm_team("BC Roma") != norm_team("Maxima Roma")
+    assert norm_team("Cardiff City", "Calcio") != norm_team("Cardiff", "Rugby")
+    assert norm_team("C.D. Nacional", "Calcio") == norm_team("Nacional", "Calcio")
 
 
 def test_pair_extraction_and_word_boundary() -> None:
