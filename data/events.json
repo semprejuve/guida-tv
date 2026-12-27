@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T20:27:44.029856Z",
+  "generated_at_utc": "2026-12-27T20:33:16.175115Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 167,
@@ -2093,12 +2093,6 @@
       "note": "Record: Atlanta Falcons (4-10) vs Tampa Bay Buccaneers (5-9) • Impianto: Mercedes-Benz Stadium (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
