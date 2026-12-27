@@ -43,6 +43,7 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("MAGENTASPORT DE", "MagentaSport DE", "Germania"),
     ("RAI SPORT", "Rai Sport", "Italia"),
     ("DAZN 1 IT", "DAZN 1 IT", "Italia"),
+    ("DAZN IT", "DAZN IT", "Italia"),
     ("VBTV", "VBTV", "Italia"),
     ("LVF YT IT", "Lega Volley Femminile (YouTube IT)", "Italia"),
     ("LBA TV", "LBA TV", "Italia"),
@@ -68,7 +69,20 @@ _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
 _INTL_CUP_RE = re.compile(r"\b(?:champions\s+league|bcl|krep[šs]inio\s+[čc]empion|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b", re.I)
-_TRAILING_NOISE_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming|dazn)\s*$", re.I)
+_TRAILING_NOISE_RE = re.compile(
+    r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming|dazn|nba\s+league\s+pass|m\+\s*basket\s*\d+|catalu[ñn]a)\s*$",
+    re.I,
+)
+_LEADING_NOISE_RE = re.compile(r"^(?:en\s+cours\s*|[\u2600-\u27bf\U0001f300-\U0001faff·•⭐✨⚽🏀🏈🏉🏒🎾🏁🏐]+\s*)+", re.I)
+
+
+def _clean_display_title(title: str, sport: str) -> str:
+    t = _LEADING_NOISE_RE.sub("", title or "")
+    t = re.sub(r"[\u2600-\u27bf\U0001f300-\U0001faff]+", " ", t)
+    t = re.sub(r"\s+·\s+", " • ", t)
+    t = translate_event_title_it(t, sport)
+    t = _TRAILING_NOISE_RE.sub("", t).strip(" -–—.,·")
+    return re.sub(r"\s+", " ", t).strip()
 
 
 def _winter_hour_ok(dt_utc: datetime, cfg: AppConfig, text: str) -> bool:
@@ -130,6 +144,8 @@ def _is_in_history(
 def _clean_comp_label(comp: str) -> str:
     if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga)\b", comp or "", re.I):
         return "Jupiler Pro League"
+    if re.search(r"\bserie\s*a\s+unipol\b", comp or "", re.I):
+        return "Serie A SisalClub"
     return comp
 
 
@@ -144,14 +160,13 @@ def _compose_fixture_note(fx: Fixture) -> str:
     elif fx.competition == "SuperLega":
         parts.append("SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.")
     elif fx.competition == "Serie BKT":
-        parts.append("In Italia: DAZN / LaB Channel • All'estero: 3 gare/turno gratis su Destination Calcio.")
+        parts.append("In Italia: DAZN / LaB Channel / OneFootball TV • All'estero: 3 gare/turno gratis su Destination Calcio.")
     return " • ".join(parts)
 
 
 def _enrich_missing_note(ev: ValidatedEvent) -> None:
     if ev.note:
         return
-    # Nessun testo filler generico: solo note reali/utili per competizioni note
     if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
         ev.note = "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF."
     elif ev.sport == "Pallavolo" and ev.competition == "SuperLega":
@@ -159,11 +174,13 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
     elif ev.sport == "Snooker & Darts" and "pdc" in f"{ev.competition} {ev.title}".lower():
         ev.note = "Alexandra Palace, Londra."
     elif ev.sport == "Tennis" and "six kings" in f"{ev.competition} {ev.title}".lower():
-        ev.note = "ANB Arena, Riad • Diretta esclusiva Netflix."
+        if set(ev.broadcasts.keys()) == {"italia_netflix"}:
+            ev.note = "ANB Arena, Riad • Diretta Netflix."
+        else:
+            ev.note = "ANB Arena, Riad."
 
 
 def _prune_unconfirmed_serbia_arena(ev: ValidatedEvent) -> None:
-    """Se l'EPG serba conferma almeno un canale Arena ... RS per questo match, elimina gli altri Arena ... RS solo tv_agg."""
     rs_arena = [
         (cid, ref)
         for cid, ref in ev.broadcasts.items()
@@ -221,9 +238,14 @@ def _seed_events_from_fixtures(
             if ch:
                 ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", pre_game_min=0, source_kind="fixture_api"))
         elif fx.competition == "Serie BKT":
-            ch = cfg.resolve_channel("LaB Channel (Prime Video)", country="Italia")
-            if ch:
-                ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", pre_game_min=0, source_kind="fixture_api"))
+            for ch_n in ("LaB Channel (Prime Video)", "DAZN IT", "OneFootball TV"):
+                ch = cfg.resolve_channel(ch_n, country="Italia")
+                if ch:
+                    ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", pre_game_min=0, source_kind="fixture_api"))
+        elif fx.competition in ("Serie A", "Bundesliga"):
+            ch_z = cfg.resolve_channel("ZEE5", country="India")
+            if ch_z:
+                ev.add_broadcast(BroadcastRef(channel_id=ch_z.id, tier="free", pre_game_min=0, source_kind="fixture_api"))
         elif fx.competition == "NHL" or (fx.competition == "NCAA Football" and (nets_u & _ESPN_DISNEY_IT_NETS)):
             ch = cfg.resolve_channel("Disney+ IT", country="Italia")
             if ch:
@@ -249,7 +271,7 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
     kept_meta: list[tuple[ValidatedEvent, tuple[str, str] | None, str]] = []
 
     for ev in ordered:
-        pair = extract_team_pair(ev.title)
+        pair = extract_team_pair(ev.title, ev.sport)
         t_norm = re.sub(r"[^a-z0-9]", "", ev.title.lower())
         merged_into: ValidatedEvent | None = None
         for k_ev, k_pair, k_tnorm in kept_meta:
@@ -257,7 +279,7 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
                 continue
             if abs((ev.start_utc - k_ev.start_utc).total_seconds()) > 25 * 60:
                 continue
-            if pair and k_pair and pair == k_pair:
+            if pair and k_pair and (pair == k_pair or fuzzy_find_pair(pair, [k_pair], threshold=88)):
                 merged_into = k_ev
                 break
             if t_norm and k_tnorm and t_norm == k_tnorm:
@@ -295,6 +317,12 @@ def match_and_validate(
     quorum_min_countries = int(cfg.defaults.get("quorum_min_countries", 2))
     quorum_win_min = int(cfg.defaults.get("quorum_window_min", 20))
 
+    # Normalizza ogni pair usando lo sport della segnalazione (risolve collisioni cross-sport)
+    for s in sightings:
+        sp_pair = extract_team_pair(s.title, s.sport)
+        if sp_pair is not None:
+            s.pair = sp_pair
+
     fx_by_sport_pair: dict[tuple[str, tuple[str, str]], list[Fixture]] = defaultdict(list)
     pair_list_by_sport: dict[str, list[tuple[str, str]]] = defaultdict(list)
     excluded_by_day_sport_pair: set[tuple[str, str, tuple[str, str]]] = set()
@@ -312,13 +340,11 @@ def match_and_validate(
             fx_by_sport_pair[(fx.sport, pk)].append(fx)
             pair_list_by_sport[fx.sport].append(pk)
 
-    # Indice occupazione EPG live verificata (richiede has_live_flag=True per evitare falsi conflitti da repliche o show!)
-    epg_live_busy: dict[str, list[tuple[datetime, str, tuple[str, str] | None]]] = defaultdict(list)
+    epg_live_busy: dict[str, list[tuple[datetime, str, tuple[str, str] | None, str]]] = defaultdict(list)
     for s in sightings:
         if s.source_kind == "epg_xmltv" and s.has_live_flag and not cfg.global_block_re.search(f"{s.competition} {s.title}"):
-            epg_live_busy[s.channel_id].append((s.start_utc, s.sport, s.pair))
+            epg_live_busy[s.channel_id].append((s.start_utc, s.sport, s.pair, s.title))
 
-    # Mappa temporale repliche in loop dello stesso match sullo stesso canale (tolleranza 90 min per pre-partita vs kick-off!)
     channel_pair_times: dict[tuple[str, str, tuple[str, str]], list[datetime]] = defaultdict(list)
     for s in sightings:
         if s.pair is not None:
@@ -336,10 +362,10 @@ def match_and_validate(
     rejected_log: list[dict[str, Any]] = []
     source_matched: dict[str, int] = defaultdict(int)
 
-    def _reject(s: BroadcastSighting, reason: str) -> None:
+    def _reject(s: BroadcastSighting, reason: str, detail: str = "") -> None:
         health.rejected_by_reason[reason] += 1
         if len(rejected_log) < 600:
-            rejected_log.append({
+            row = {
                 "date": s.date_local,
                 "time": s.time_local,
                 "sport": s.sport,
@@ -348,19 +374,22 @@ def match_and_validate(
                 "country": s.country,
                 "source": s.source_key,
                 "reason": reason,
-            })
+            }
+            if detail:
+                row["detail"] = detail
+            rejected_log.append(row)
 
-    def _has_epg_conflict(s: BroadcastSighting, target_sport: str, target_pairs: list[tuple[str, str]]) -> bool:
+    def _has_epg_conflict(s: BroadcastSighting, target_sport: str, target_pairs: list[tuple[str, str]]) -> str:
         if s.source_key != "fotmob_tv":
-            return False
+            return ""
         t_list = list(set(target_pairs))
-        for b_dt, b_sp, b_pair in epg_live_busy.get(s.channel_id, []):
-            if abs((s.start_utc - b_dt).total_seconds()) <= 35 * 60:
+        for b_dt, b_sp, b_pair, b_title in epg_live_busy.get(s.channel_id, []):
+            if abs((s.start_utc - b_dt).total_seconds()) <= 20 * 60:
                 if b_sp != target_sport:
-                    return True
-                if b_pair and t_list and not fuzzy_find_pair(b_pair, t_list, threshold=82):
-                    return True
-        return False
+                    return f"{b_sp}: {b_title}"
+                if b_pair and t_list and not fuzzy_find_pair(b_pair, t_list, threshold=75):
+                    return f"{b_sp}: {b_title}"
+        return ""
 
     def _find_fixture_match(s: BroadcastSighting) -> tuple[Fixture | None, int, str]:
         sp_cfg = cfg.sports.get(s.sport) or {}
@@ -465,14 +494,14 @@ def match_and_validate(
             _reject(s, "out_of_window")
             continue
 
-        # Prima controlla la fixture ufficiale (evita che un pre-partita EPG o una replica uccidano la diretta vera!)
         fx_hit, pre_min, fx_err = _find_fixture_match(s)
         if fx_hit is not None:
             if s.channel_name in ("Sportitalia", "SoloCalcio") and fx_hit.competition in _IT_PRO_SOCCER_COMPS:
                 _reject(s, "studio_show_channel")
                 continue
-            if _has_epg_conflict(s, fx_hit.sport, fx_hit.pair_keys):
-                _reject(s, "epg_conflict")
+            conflict = _has_epg_conflict(s, fx_hit.sport, fx_hit.pair_keys)
+            if conflict:
+                _reject(s, "epg_conflict", conflict)
                 continue
             _attach_to_fixture(fx_hit, s, pre_min)
             continue
@@ -480,7 +509,6 @@ def match_and_validate(
             _reject(s, fx_err)
             continue
 
-        # Senza fixture ufficiale: scarta repliche sullo stesso canale a distanza >= 90 minuti nello stesso giorno
         if s.pair is not None:
             all_t = channel_pair_times.get((s.date_local, s.channel_id, s.pair), [])
             if len(all_t) > 1 and (s.start_utc - min(all_t)).total_seconds() >= 90 * 60:
@@ -497,7 +525,9 @@ def match_and_validate(
         if policy == "strict":
             allow_specials = [x.lower() for x in (sp_cfg.get("allow_special_titles") or [])]
             if any(sp_t in low_all for sp_t in allow_specials) and s.start_utc.astimezone(cfg.display_tz).weekday() == 6:
-                ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:special_{re.sub(r'[^a-z0-9]+', '_', s.title.lower())[:20]}"
+                is_rz = bool(re.search(r"\bred\s*zone\b", low_all))
+                spec_slug = "nfl_redzone" if is_rz else re.sub(r"[^a-z0-9]+", "_", s.title.lower())[:20]
+                ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:special_{spec_slug}"
                 ev = events_map.setdefault(
                     ev_id,
                     ValidatedEvent(
@@ -507,9 +537,9 @@ def match_and_validate(
                         date_rome=s.date_local,
                         time_rome=s.time_local,
                         sport=s.sport,
-                        competition=s.competition,
-                        title=s.title,
-                        note="Diretta NFL RedZone (tutti i touchdown della domenica).",
+                        competition="NFL • RedZone" if is_rz else s.competition,
+                        title="NFL RedZone" if is_rz else _clean_display_title(s.title, s.sport),
+                        note="Diretta NFL RedZone (tutti i touchdown della domenica)." if is_rz else "",
                         validation="quorum_live",
                     ),
                 )
@@ -529,8 +559,9 @@ def match_and_validate(
 
             trusted = set(sp_cfg.get("trusted_tv_sources") or [])
             if s.source_kind == "api_trusted" and s.source_key in ("fotmob_tv", "livesportsontv", "liveonsat") and ("fotmob" in trusted or "livesportsontv" in trusted) and s.pair:
-                if _has_epg_conflict(s, s.sport, [s.pair]):
-                    _reject(s, "epg_conflict")
+                conflict = _has_epg_conflict(s, s.sport, [s.pair])
+                if conflict:
+                    _reject(s, "epg_conflict", conflict)
                     continue
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
                 if _is_in_history(sig, s.start_utc, history_index, replay_after_min):
@@ -547,7 +578,7 @@ def match_and_validate(
                         time_rome=s.time_local,
                         sport=s.sport,
                         competition=_clean_comp_label(s.competition),
-                        title=translate_event_title_it(s.title, s.sport),
+                        title=_clean_display_title(s.title, s.sport),
                         validation="quorum_live",
                     ),
                 )
@@ -596,7 +627,7 @@ def match_and_validate(
                             time_rome=s.time_local,
                             sport=s.sport,
                             competition=_clean_comp_label(s.competition),
-                            title=_TRAILING_NOISE_RE.sub("", s.title).strip(" -–—.,"),
+                            title=_clean_display_title(s.title, s.sport),
                             validation="editorial_live",
                         ),
                     )
@@ -660,7 +691,7 @@ def match_and_validate(
                     time_rome=dt_loc.strftime("%H:%M"),
                     sport=s.sport,
                     competition=matched_slot.competition,
-                    title=matched_slot.title or s.title,
+                    title=matched_slot.title or _clean_display_title(s.title, s.sport),
                     validation="calendar_venue",
                 ),
             )
@@ -704,7 +735,7 @@ def match_and_validate(
         clean_comp = infer_competition(sp, rep.title, f"{rep.competition} {rep.raw_text}")
         if clean_comp == sp and rep.competition and rep.competition != sp:
             clean_comp = _clean_comp_label(rep.competition)
-        clean_title = _TRAILING_NOISE_RE.sub("", translate_event_title_it(rep.title, sp)).strip(" -–—.,")
+        clean_title = _clean_display_title(rep.title, sp)
         ev = events_map.setdefault(
             ev_id,
             ValidatedEvent(
@@ -741,7 +772,7 @@ def match_and_validate(
             name=ch_name, country=country, tz=str(cfg.display_tz), tier=str(m.get("tipo") or "free"),
             sport_only=True, link=str(m.get("link") or ""), xmltv_id=f"manual:{ch_name.lower()}",
         )
-        pair = extract_team_pair(tit)
+        pair = extract_team_pair(tit, sp)
         ev_id = f"manual:{d_s}:{pair[0] + '-' + pair[1] if pair else re.sub(r'[^a-z0-9]+', '_', tit.lower())[:32]}"
         dur_m = int((cfg.sports.get(sp) or {}).get("default_duration_min", 120))
         ev = events_map.setdefault(
@@ -755,7 +786,7 @@ def match_and_validate(
                 sport=sp,
                 competition=_clean_comp_label(str(m.get("competizione") or sp)),
                 title=tit,
-                note=str(m.get("descrizione") or ""),
+                note=str(m.get("descrizione") or m.get("note") or ""),
                 validation="manual",
             ),
         )
