@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import concurrent.futures
 import hashlib
 import json
 import os
@@ -21,7 +22,7 @@ except ImportError:
 DEFAULT_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
 }
@@ -30,7 +31,7 @@ META_FILE = CACHE_DIR / "http_meta.json"
 BLOBS_DIR = CACHE_DIR / "blobs"
 BLOBS_DIR.mkdir(parents=True, exist_ok=True)
 
-MAX_CACHE_BLOB_BYTES = 12_000_000  # 12 MB: permette la cache ETag anche dei feed XMLTV grandi (es. CH1, IT1, DE1, UK1)
+MAX_CACHE_BLOB_BYTES = 12_000_000
 
 
 def _url_hash(url: str) -> str:
@@ -60,6 +61,9 @@ class AsyncHttpClient:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
         self._client: httpx.AsyncClient | None = None
         self._global_sem = asyncio.Semaphore(max_connections)
+        self._cffi_executor = concurrent.futures.ThreadPoolExecutor(
+            max_workers=8, thread_name_prefix="cffi"
+        )
         self._host_sems: dict[str, asyncio.Semaphore] = {
             "epgshare01.online": asyncio.Semaphore(max_epgshare),
             "www.open-epg.com": asyncio.Semaphore(2),
@@ -73,6 +77,7 @@ class AsyncHttpClient:
         }
         self._meta: dict[str, dict[str, Any]] = self._load_meta()
         self.last_errors: dict[str, str] = {}
+        self.last_latency_ms: dict[str, int] = {}
 
     def _load_meta(self) -> dict[str, dict[str, Any]]:
         if not META_FILE.exists():
@@ -102,7 +107,6 @@ class AsyncHttpClient:
             pass
 
     async def __aenter__(self) -> AsyncHttpClient:
-        # local_address="0.0.0.0" forza IPv4 ed evita ConnectTimeout IPv6 su GitHub Runners
         transport = httpx.AsyncHTTPTransport(local_address="0.0.0.0", retries=2)
         self._client = httpx.AsyncClient(
             headers=DEFAULT_HEADERS,
@@ -115,6 +119,7 @@ class AsyncHttpClient:
 
     async def __aexit__(self, *_: Any) -> None:
         self.save_meta_and_prune()
+        self._cffi_executor.shutdown(wait=False, cancel_futures=True)
         if self._client is not None:
             await self._client.aclose()
             self._client = None
@@ -134,22 +139,29 @@ class AsyncHttpClient:
         impersonate: bool = False,
         retries: int = 1,
     ) -> str | None:
-        """Scarica testo HTML/JSON/XML. Se impersonate=True prova prima curl_cffi per siti anti-bot."""
+        """Scarica testo HTML/JSON/XML. Se impersonate=True prova curl_cffi dentro i semafori per host."""
         self.last_errors.pop(url, None)
         last_reason = ""
+        host_sem = self._sem_for(url)
 
         if impersonate and cffi_requests is not None:
-            txt, cffi_err = await self._cffi_get_text(url, timeout=timeout, headers=headers)
+            async with self._global_sem, host_sem:
+                t_cffi = time.monotonic()
+                txt, cffi_err = await self._cffi_get_text(url, timeout=timeout, headers=headers)
+                self.last_latency_ms[url] = int((time.monotonic() - t_cffi) * 1000)
             if txt is not None:
                 return txt
             if cffi_err:
-                last_reason = f"cffi:{cffi_err}"
+                last_reason = cffi_err
+                if cffi_err in ("Cloudflare", "HTTP 401", "HTTP 403", "HTTP 404"):
+                    self.last_errors[url] = cffi_err
+                    return None
 
         assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
-        host_sem = self._sem_for(url)
         for attempt in range(retries + 1):
             try:
                 async with self._global_sem, host_sem:
+                    t_req = time.monotonic()
                     resp = await asyncio.wait_for(
                         self._client.get(
                             url,
@@ -158,6 +170,7 @@ class AsyncHttpClient:
                         ),
                         timeout=timeout + 8.0,
                     )
+                    self.last_latency_ms[url] = int((time.monotonic() - t_req) * 1000)
                 if resp.status_code == 200:
                     if not _is_cf_block(resp.text):
                         self.last_errors.pop(url, None)
@@ -212,7 +225,7 @@ class AsyncHttpClient:
         persist_blob: bool = False,
         retries: int = 2,
     ) -> bytes | None:
-        """Scarica binari (.xml.gz) con retry, ETag/Last-Modified e tracking errore esatto."""
+        """Scarica binari (.xml.gz / JSON) con retry, ETag/Last-Modified e latenza reale."""
         key = _url_hash(url)
         blob_path = BLOBS_DIR / f"{key}.bin"
         meta = self._meta.get(key) or {}
@@ -225,6 +238,7 @@ class AsyncHttpClient:
             and (time.time() - blob_path.stat().st_mtime) < max_age_sec
         ):
             try:
+                self.last_latency_ms[url] = 0
                 return blob_path.read_bytes()
             except OSError:
                 pass
@@ -243,6 +257,7 @@ class AsyncHttpClient:
         for attempt in range(retries + 1):
             try:
                 async with self._global_sem, host_sem:
+                    t_req = time.monotonic()
                     async with asyncio.timeout(timeout + 15.0):
                         async with self._client.stream(
                             "GET",
@@ -251,15 +266,18 @@ class AsyncHttpClient:
                             timeout=httpx.Timeout(connect=15.0, read=timeout, write=5.0, pool=25.0),
                         ) as resp:
                             if resp.status_code == 304 and blob_path.exists():
+                                self.last_latency_ms[url] = int((time.monotonic() - t_req) * 1000)
                                 blob_path.touch(exist_ok=True)
                                 return blob_path.read_bytes()
                             if resp.status_code in (429, 500, 502, 503, 504):
+                                self.last_latency_ms[url] = int((time.monotonic() - t_req) * 1000)
                                 last_reason = f"HTTP {resp.status_code}"
                                 if attempt < retries:
                                     await asyncio.sleep(1.5 * (attempt + 1))
                                     continue
                                 break
                             if resp.status_code != 200:
+                                self.last_latency_ms[url] = int((time.monotonic() - t_req) * 1000)
                                 last_reason = f"HTTP {resp.status_code}"
                                 break
                             buf = bytearray()
@@ -269,6 +287,7 @@ class AsyncHttpClient:
                                 if len(buf) > max_bytes:
                                     too_big = True
                                     break
+                            self.last_latency_ms[url] = int((time.monotonic() - t_req) * 1000)
                             if too_big:
                                 last_reason = f">{max_bytes // 1_000_000}MB"
                                 break
@@ -291,6 +310,7 @@ class AsyncHttpClient:
 
         if persist_blob and blob_path.exists():
             try:
+                print(f"⚠️ Cache scaduta usata per {url} ({last_reason})")
                 return blob_path.read_bytes()
             except OSError:
                 pass
@@ -315,6 +335,10 @@ class AsyncHttpClient:
                 return None, type(e).__name__
 
         try:
-            return await asyncio.wait_for(asyncio.to_thread(_run), timeout=timeout + 3.0)
+            loop = asyncio.get_running_loop()
+            return await asyncio.wait_for(
+                loop.run_in_executor(self._cffi_executor, _run),
+                timeout=timeout + 3.0,
+            )
         except Exception as e:
             return None, type(e).__name__
