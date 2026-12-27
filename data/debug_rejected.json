@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T22:07:59.414515Z",
+  "generated_at_utc": "2026-12-27T01:43:04.027990Z",
   "sample_count": 600,
   "rejected": [
     {
@@ -83,6 +83,26 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Tottenham - Brighton",
+      "channel": "Sky Sport Mix DE",
+      "country": "Germania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Calcio",
+      "title": "Everton - Manchester City",
+      "channel": "Sky Sport Premier League",
+      "country": "Germania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
       "date": "2026-12-27",
       "time": "15:00",
       "sport": "Calcio",
@@ -97,7 +117,7 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sports Main Event",
+      "channel": "Sky Sports Premier League",
       "country": "Inghilterra",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
@@ -107,7 +127,7 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Crystal Palace - Arsenal",
-      "channel": "Sky Sports Premier League",
+      "channel": "Sky Sports Main Event",
       "country": "Inghilterra",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
@@ -128,6 +148,56 @@
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
       "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Hull City - Leeds United",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Calcio",
+      "title": "Everton - Manchester City",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Wrexham - Blackburn Rovers",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Wrexham - Blackburn Rovers",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Calcio",
+      "title": "Southampton - West Ham United",
+      "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "fotmob_tv",
       "reason": "same_day_repeat"
@@ -203,6 +273,16 @@
       "reason": "epg_conflict"
     },
     {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Hull City - Leeds United",
+      "channel": "Nova Sports News",
+      "country": "Grecia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
       "date": "2026-12-27",
       "time": "16:30",
       "sport": "Calcio",
@@ -247,26 +327,6 @@
       "time": "13:00",
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
-      "channel": "Arena Sport 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "Calcio",
-      "title": "Hearts - Hibernian",
       "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
@@ -278,6 +338,26 @@
       "sport": "Calcio",
       "title": "Hearts - Hibernian",
       "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Premium 2 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "Hearts - Hibernian",
+      "channel": "Arena Sport 2 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -337,7 +417,7 @@
       "time": "21:45",
       "sport": "Calcio",
       "title": "Porto - Nacional",
-      "channel": "Arena Sport 3 HR",
+      "channel": "Arena Sport 5 HR",
       "country": "Croazia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -347,7 +427,7 @@
       "time": "21:45",
       "sport": "Calcio",
       "title": "Porto - Nacional",
-      "channel": "Arena Sport 5 HR",
+      "channel": "Arena Sport 3 HR",
       "country": "Croazia",
       "source": "fotmob_tv",
       "reason": "epg_conflict"
@@ -357,6 +437,36 @@
       "time": "15:00",
       "sport": "Calcio",
       "title": "Coventry City - Chelsea",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Hull City - Leeds United",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Tottenham - Brighton",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Calcio",
+      "title": "Everton - Manchester City",
       "channel": "Go3 Sport 1 LT",
       "country": "Lituania",
       "source": "fotmob_tv",
@@ -403,6 +513,36 @@
       "reason": "no_calendar_slot_today"
     },
     {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Slalom (Women) - Race 1",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:30",
+      "sport": "Sci Alpino",
+      "title": "Super G (Men)",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Slalom (Women) - Race 2",
+      "channel": "Peacock",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
       "date": "2026-12-27",
       "time": "19:00",
       "sport": "Golf",
@@ -411,6 +551,16 @@
       "country": "USA",
       "source": "livesportsontv",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:30",
+      "sport": "Basket",
+      "title": "Melbourne United - Sydney Kings",
+      "channel": "NBA TV",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "block_keyword"
     },
     {
       "date": "2026-12-28",
@@ -443,147 +593,27 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Aston Villa-Leeds",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
+      "date": "2026-12-29",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Slalom (Women) - Race 1",
+      "channel": "CBC Gem",
+      "country": "Canada",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Aston Villa-Leeds",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
+      "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Slalom (Women) - Race 2",
+      "channel": "CBC Gem",
+      "country": "Canada",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Championship inglese) – Sheffield United-Middlesbrough",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Tottenham-Bournemouth",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Championship inglese) – Blackburn-Birmingham",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Hull-Liverpool",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "CALCIO (Premiership scozzese) – Kilmarnock-Glasgow Rangers",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "BASKET (Serie A) – Virtus Bologna-Tortona",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "BASKET (Serie A) – Virtus Bologna-Tortona",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "BASKET (Serie A) – Virtus Bologna-Tortona",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "BASKET (Serie A) – Verona-Venezia",
-      "channel": "LBA TV",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "CALCIO (Premier League inglese) – Newcastle-Manchester City",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "oasport_rss",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:01",
-      "sport": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio femminile a Yanqing. Diretta streaming",
-      "channel": "Discovery+",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:44",
-      "sport": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Doppio maschile a Yanqing. Diretta streaming",
-      "channel": "Discovery+",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "09:00",
       "sport": "Biathlon & Fondo",
       "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, prova di salto. Diretta streaming",
@@ -593,17 +623,7 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "09:32",
-      "sport": "Bob & Skeleton",
-      "title": "Slittino – Coppa del Mondo: Singolo femminile a Yanqing. Diretta streaming",
-      "channel": "Discovery+",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "10:00",
       "sport": "Biathlon & Fondo",
       "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, prova di salto. Diretta streaming",
@@ -613,17 +633,27 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "10:00",
-      "sport": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara maschile a Cortina d’Ampezzo",
+      "date": "2026-12-27",
+      "time": "10:30",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: SuperG femminile a St. Moritz",
+      "channel": "Rai 2",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
+      "reason": "history_replay"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "12:00",
       "sport": "Sci Alpino",
       "title": "Sci alpino – Coppa del Mondo: Discesa libera maschile in Val Gardena",
@@ -633,7 +663,17 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Golf",
+      "title": "Judo – World Judo Masters, Final Block",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-27",
       "time": "13:00",
       "sport": "Calcio",
       "title": "Calcio – 2. Bundesliga: St. Pauli-Hertha Berlino",
@@ -643,17 +683,17 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Bob & Skeleton",
-      "title": "Bob – Coppa del Mondo: Bob a 2 maschile a Cortina d’Ampezzo",
-      "channel": "Rai Sport",
+      "date": "2026-12-27",
+      "time": "13:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci – Coppa del Mondo: HS140 femminile a Engelberg. Diretta streaming",
+      "channel": "Discovery+",
       "country": "Italia",
       "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
+      "reason": "history_replay"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "13:30",
       "sport": "Calcio",
       "title": "Calcio – Premier League: Brentford-Newcastle",
@@ -663,7 +703,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "13:30",
       "sport": "Calcio",
       "title": "Calcio – Championship: Birmingham-West Ham. Diretta streaming",
@@ -673,17 +713,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "14:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker – Scottish Open, semifinali. Diretta streaming",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "14:30",
       "sport": "Calcio",
       "title": "Calcio – Serie C: Sorrento-Potenza",
@@ -693,7 +723,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "14:30",
       "sport": "Calcio",
       "title": "Rugby – United Rugby Championship: Zebre-Benetton",
@@ -703,7 +733,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "14:45",
       "sport": "Biathlon & Fondo",
       "title": "Combinata nordica – Coppa del Mondo: Gundersen maschile a Ramsau, 10 km. Diretta streaming",
@@ -713,7 +743,7 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "15:30",
       "sport": "Biathlon & Fondo",
       "title": "Combinata nordica – Coppa del Mondo: Gundersen femminile a Ramsau, 5 km. Diretta streaming",
@@ -723,7 +753,7 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "15:30",
       "sport": "Calcio",
       "title": "Calcio – Bundesliga: Bayer Leverkusen-Eintracht Francoforte",
@@ -733,7 +763,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "16:00",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli sci – Coppa del Mondo: HS140 maschile a Engelberg. Diretta streaming",
@@ -743,7 +773,7 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Calcio – Premier League: Bournemouth-Coventry",
@@ -753,7 +783,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Calcio – Premier League: Manchester City-Hull City",
@@ -763,7 +793,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Calcio – Campionato inglese: Southampton-Blackburn. Diretta streaming",
@@ -773,17 +803,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "17:00",
-      "sport": "Bob & Skeleton",
-      "title": "Skeleton – Coppa del Mondo: Gara a coppie miste a Cortina d’Ampezzo",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "17:00",
       "sport": "Calcio",
       "title": "Basket – Serie A: Napoli-Varese. Diretta streaming",
@@ -793,7 +813,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "17:00",
       "sport": "Calcio",
       "title": "Calcio – Supercoppa araba: Al Qadsiah-Al Ahli. Diretta streaming",
@@ -803,7 +823,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "17:30",
       "sport": "Calcio",
       "title": "Calcio – Serie C: Audace Cerignola-Bari",
@@ -813,7 +833,17 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Nuoto",
+      "title": "Nuoto – ISL All Star Match a Londra",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-27",
       "time": "18:30",
       "sport": "Calcio",
       "title": "Calcio – Premier League: Liverpool-Tottenham",
@@ -823,7 +853,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "18:30",
       "sport": "Calcio",
       "title": "Calcio – Bundesliga: Lipsia-Borussia Dortmund",
@@ -833,7 +863,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "20:00",
       "sport": "Calcio",
       "title": "Basket – Serie A: Tortona-Scafati. Diretta streaming",
@@ -843,7 +873,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "20:00",
       "sport": "Calcio",
       "title": "Basket – Serie A: Udine-BC Roma. Diretta streaming",
@@ -853,7 +883,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "20:30",
       "sport": "Calcio",
       "title": "Basket – Serie A: Cantù-Trento. Diretta streaming",
@@ -863,7 +893,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "20:45",
       "sport": "Calcio",
       "title": "Calcio – Serie A: Roma-Juventus",
@@ -873,37 +903,7 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Sat 26th December 2026 Scottish Premiership Scottish Premiership Boxing Day Football Kilmarnock v Rangers Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2026-12-27",
-      "time": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Sat 26th December 2026 NHL NHL Florida Panthers v Tampa Bay Lightning Broadcast on",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "00:30",
-      "sport": "Cricket",
-      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 2 23:30 Sat 26th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 2 Australia v New Zealand Broadcast on",
-      "channel": "TNT Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
       "time": "01:00",
       "sport": "Hockey su ghiaccio",
       "title": "Sun 27th December 2026 NHL NHL Montreal Canadiens v Toronto Maple Leafs Broadcast on",
@@ -913,11 +913,131 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "21:40",
-      "sport": "NBA",
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Sun 27th December 2026 NHL NHL Calgary Flames v Vancouver Canucks Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Snooker & Darts",
+      "title": "Pool Taom Pro Cup TV Channels and Start Time Pool Taom Pro Cup Day 1 - Newcastle Under-Lyme 11:00 Sun 27th December 2026 Ultimate Pool Professional Ultimate Pool Professional Pool Taom Pro Cup Broadcast on",
+      "channel": "TNT Sports 3",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Edinburgh v Glasgow Warriors Broadcast on",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Ulster v Connacht Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL New York Jets v New England Patriots Broadcast on",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL Pittsburgh Steelers v Carolina Panthers Broadcast on",
+      "channel": "Sky Sports NFL",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "Sun 27th December 2026 United Rugby Championship United Rugby Championship Munster v Leinster Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:05",
+      "sport": "Football Americano",
+      "title": "Sun 27th December 2026 NFL NFL Las Vegas Raiders v Tennessee Titans Broadcast on",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Sun 27th December 2026 NHL NHL Columbus Blue Jackets v Edmonton Oilers Broadcast on",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:30",
+      "sport": "Cricket",
+      "title": "Australia v New Zealand TV Channels and Start Time Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Sun 27th December 2026 Test Match Cricket Test Match Cricket 3rd Test Day 3 Australia v New Zealand Broadcast on",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Mon 28th December 2026 NHL NHL New Jersey Devils v Boston Bruins Broadcast on",
+      "channel": "Premier Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:25",
+      "sport": "Calcio",
+      "title": "⭐",
+      "channel": "Canal+ Foot",
+      "country": "Francia",
+      "source": "tvsports_fr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:55",
+      "sport": "Calcio",
       "title": "✨",
-      "channel": "beIN SPORTS 1 FR",
+      "channel": "Canal+ Foot",
       "country": "Francia",
       "source": "tvsports_fr",
       "reason": "strict_no_fixture"
@@ -1043,140 +1163,40 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "02:00",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Minnesota Timberwolves Minnesota Timberwolves Oklahoma C. Thunder Oklahoma C. Thunder NBA League Pass )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:30",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Golden State Warriors Golden State Warriors Denver Nuggets Denver Nuggets NBA League Pass )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Basket",
-      "title": "Süper Ligi Liga Regular Denizli Basket Denizli Basket Fenerbahce Istanbul Fenerbahce Istanbul )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Basket",
-      "title": "Süper Ligi Liga Regular Galatasaray Istanbul Galatasaray Istanbul Türk Telekom Ankara Türk Telekom Ankara )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
+      "date": "2026-12-29",
+      "time": "12:00",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Aston Villa Aston Villa Leeds Utd Leeds Utd )",
+      "title": "Semifinales )",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:30",
+      "date": "2026-12-29",
+      "time": "12:45",
       "sport": "Calcio",
-      "title": "Fútbol Jupiler Pro League Club Brugge Club Brugge Charleroi Charleroi )",
+      "title": "Semifinales )",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Basket",
-      "title": "Süper Ligi Liga Regular Besiktas JK Istanbul Besiktas JK Istanbul Manisa BBSK Manisa BBSK )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
+      "date": "2026-12-29",
+      "time": "19:30",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Tottenham Tottenham Bournemouth Bournemouth )",
+      "title": "3er Puesto )",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "16:00",
+      "date": "2026-12-29",
+      "time": "20:00",
       "sport": "Calcio",
-      "title": "Fútbol Premier League Everton Everton Sunderland Sunderland )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Fútbol Premier League Fulham Fulham Brighton Brighton )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Fútbol Premier League Ipswich Town Ipswich Town Brentford Brentford )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Fútbol Premier League Hull City Hull City Liverpool Liverpool )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Washington Wizards Washington Wizards Portland Trail Blazers Portland Trail Blazers NBA League Pass )",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Fútbol Premier League Newcastle Newcastle Manchester City Manchester City )",
+      "title": "Final",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -1413,114 +1433,94 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:30",
+      "date": "2026-12-29",
+      "time": "02:00",
       "sport": "NBA",
-      "title": "Nba Christmas Day",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
+      "title": "NBA Liga Regular Boston Celtics Boston Celtics Cleveland Cavaliers Cleveland Cavaliers NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Motorsport",
-      "title": "Pregara e Sprint",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:30",
-      "sport": "Nuoto",
-      "title": "Nicolo' Martinenghi, Oltre L'oro",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "Sky Calcio Club - La Visione Di Orsato",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:55",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:55",
-      "sport": "Calcio",
-      "title": "17ga Diretta Gol",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:50",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:15",
+      "date": "2026-12-29",
+      "time": "04:30",
       "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
+      "title": "NBA Liga Regular Denver Nuggets Denver Nuggets Minnesota Timberwolves Minnesota Timberwolves NBA League Pass )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Vela",
-      "title": "Mascalzone Latino 26/12/2026",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "block_keyword"
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Semifinales )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:45",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Semifinales )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures 3er Puesto )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Fútbol LaLiga Futures Final",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Tottenham Tottenham Brighton Brighton )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Hull City Hull City Leeds Utd Leeds Utd )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "Calcio",
+      "title": "Fútbol Premier League Everton Everton Manchester City Manchester City )",
+      "channel": "DAZN App Gratis (ES)",
+      "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -1530,7 +1530,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -1540,7 +1540,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -1873,104 +1873,34 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-26",
-      "time": "00:55",
-      "sport": "Calcio",
-      "title": "Forti come un leone",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:45",
-      "sport": "Calcio",
-      "title": "Ep.2",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:30",
-      "sport": "Calcio",
-      "title": "Ep.3",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:15",
-      "sport": "Calcio",
-      "title": "Kakà: tutti i gol in Champions League",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "Paris - Inter",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "Ep.8",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:30",
+      "date": "2026-12-29",
+      "time": "00:00",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Calcio",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "20:30",
+      "date": "2026-12-29",
+      "time": "00:25",
       "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "23:55",
-      "sport": "Calcio",
-      "title": "Hull City - Liverpool",
-      "channel": "Sky Sport Calcio",
+      "date": "2026-12-29",
+      "time": "01:10",
+      "sport": "NBA",
+      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -2333,104 +2263,34 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "00:40",
-      "sport": "Tennis",
-      "title": "Finale",
-      "channel": "Sky Sport Tennis",
+      "date": "2026-12-29",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "03:15",
-      "sport": "Tennis",
-      "title": "Sinner - Fritz",
-      "channel": "Sky Sport Tennis",
+      "date": "2026-12-29",
+      "time": "00:30",
+      "sport": "Calcio",
+      "title": "Milan - Inter",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Tennis",
-      "title": "Sinner - Berrettini",
-      "channel": "Sky Sport Tennis",
+      "date": "2026-12-29",
+      "time": "02:15",
+      "sport": "Calcio",
+      "title": "Roma - Juventus",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:05",
-      "sport": "Tennis",
-      "title": "Finale Doppio",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:30",
-      "sport": "Tennis",
-      "title": "Sinner - Zverev Finale Singolare Maschile",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:45",
-      "sport": "Tennis",
-      "title": "Sinner - Fritz",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Primo Per Sempre",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:55",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: C'e' Posto Per Uno Solo",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:55",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Senza Rivali",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:45",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -2663,111 +2523,21 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-29",
       "time": "00:10",
-      "sport": "Golf",
-      "title": "Giorno 4",
-      "channel": "Sky Sport Golf",
+      "sport": "Tennis",
+      "title": "Wimbledon Official Film 2026",
+      "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "03:15",
-      "sport": "Golf",
-      "title": "Nedbank Golf Challenge: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Golf",
-      "title": "AfrAsia Bank Mauritius Open: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "09:50",
-      "sport": "Calcio",
-      "title": "Abu Dhabi Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:25",
-      "sport": "Calcio",
-      "title": "Alfred Dunhill Links Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:20",
-      "sport": "Golf",
-      "title": "Alps Tour Grand Final 2026",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:50",
-      "sport": "Golf",
-      "title": "Rolex Grand Final: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:55",
-      "sport": "Golf",
-      "title": "Speciale Golf European Buccellati",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:25",
-      "sport": "Golf",
-      "title": "Mauritius Open",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:45",
-      "sport": "Golf",
-      "title": "Nedbank Golf Challenge",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Golf",
-      "title": "Giorno 4",
-      "channel": "Sky Sport Golf",
+      "date": "2026-12-29",
+      "time": "01:05",
+      "sport": "Tennis",
+      "title": "Zverev - Shelton Finale Maschile",
+      "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -2963,91 +2733,11 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:25",
-      "sport": "Motorsport",
-      "title": "Speciale Natale",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "04:40",
-      "sport": "Motorsport",
-      "title": "Kampione: L'intervista",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:25",
-      "sport": "Motorsport",
-      "title": "Speciale Natale",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:40",
-      "sport": "Motorsport",
-      "title": "Kampione: L'intervista",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "13:30",
-      "sport": "Motorsport",
-      "title": "Speciale Natale",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:45",
-      "sport": "Motorsport",
-      "title": "Kampione: L'intervista",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Motorsport",
-      "title": "Le origini",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:25",
-      "sport": "Motorsport",
-      "title": "Rookie",
-      "channel": "Sky Sport F1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:40",
-      "sport": "Motorsport",
-      "title": "F2 - Andrea Kimi Antonelli",
-      "channel": "Sky Sport F1",
+      "date": "2026-12-29",
+      "time": "00:10",
+      "sport": "Golf",
+      "title": "Nedbank Golf Challenge: Giorno 4",
+      "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -3293,151 +2983,31 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "00:25",
+      "date": "2026-12-29",
+      "time": "02:45",
+      "sport": "Calcio",
+      "title": "Ep.15",
+      "channel": "Sky Sport F1",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "03:00",
       "sport": "Motorsport",
-      "title": "Un Anno Di Moto2 & Moto3 2026",
-      "channel": "Sky Sport MotoGP",
+      "title": "Speciale Natale",
+      "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "04:45",
+      "date": "2026-12-29",
+      "time": "04:15",
       "sport": "Motorsport",
-      "title": "Un anno di MotoGP",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:10",
-      "sport": "Motorsport",
-      "title": "Marquez 10",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Motorsport",
-      "title": "Road To Dakar 2026",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:25",
-      "sport": "Motorsport",
-      "title": "Un Anno Di Moto2 & Moto3 2026",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:30",
-      "sport": "Motorsport",
-      "title": "Un anno di MotoGP",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:00",
-      "sport": "Motorsport",
-      "title": "Marquez 10",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Motorsport",
-      "title": "Road To Dakar 2026",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:30",
-      "sport": "Motorsport",
-      "title": "Un Anno Di Moto2 & Moto3 2026",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:40",
-      "sport": "Motorsport",
-      "title": "Un anno di MotoGP",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:10",
-      "sport": "Motorsport",
-      "title": "Marquez 10",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:55",
-      "sport": "Motorsport",
-      "title": "Vado Al Maximo",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Motorsport",
-      "title": "Pregara e Sprint",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Motorsport",
-      "title": "Un anno di MotoGP",
-      "channel": "Sky Sport MotoGP",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:00",
-      "sport": "Motorsport",
-      "title": "Marquez 10",
-      "channel": "Sky Sport MotoGP",
+      "title": "Kampione: L'intervista",
+      "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -3813,124 +3383,64 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:30",
-      "sport": "NBA",
-      "title": "Nba Christmas Day",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "00:25",
+      "sport": "Motorsport",
+      "title": "Marquez 10",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "07:30",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "01:45",
+      "sport": "Motorsport",
+      "title": "Moreira: Rookie Of The Year",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "07:55",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "Motorsport",
+      "title": "Road To Dakar 2026",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "08:45",
-      "sport": "NBA",
-      "title": "New York Knicks - San Antonio Spurs",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "02:25",
+      "sport": "Motorsport",
+      "title": "World Ducati Week 2026",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "11:10",
-      "sport": "NBA",
-      "title": "Boston Celtics - Miami Heat",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "02:40",
+      "sport": "Motorsport",
+      "title": "Bastianini Riflettori Accesi",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "13:15",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
+      "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "Motorsport",
+      "title": "Vado Al Maximo",
+      "channel": "Sky Sport MotoGP",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:00",
-      "sport": "NBA",
-      "title": "Los Angeles Lakers - Philadelphia 76ers",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:55",
-      "sport": "NBA",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:25",
-      "sport": "NBA",
-      "title": "Minnesota Timberwolves - Oklahoma City Thunder",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:40",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:50",
-      "sport": "Calcio",
-      "title": "Virtus Bologna - Derthona Basket",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:45",
-      "sport": "NBA",
-      "title": "New York Knicks - San Antonio Spurs",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-27",
@@ -3950,7 +3460,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -3980,7 +3490,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -3990,7 +3500,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4020,7 +3530,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-27",
@@ -4140,7 +3650,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -4170,7 +3680,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -4190,7 +3700,7 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",
@@ -4230,134 +3740,14 @@
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "02:10",
-      "sport": "Calcio",
-      "title": "Lens - Como",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "04:00",
-      "sport": "Calcio",
-      "title": "Enzo Ferrari",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:00",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:35",
-      "sport": "Motorsport",
-      "title": "Pregara e Sprint",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:05",
-      "sport": "Motorsport",
-      "title": "Pregara e Sprint",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Motorsport",
-      "title": "Road To Dakar 2026",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "17:05",
-      "sport": "Motorsport",
-      "title": "Speciale Natale",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:05",
-      "sport": "Motorsport",
-      "title": "Toyota: a casa dei Campioni del Mondo Rally",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:25",
-      "sport": "Atletica",
-      "title": "Speciale Il 2026 Atletica Leggera",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:45",
-      "sport": "Vela",
-      "title": "Mascalzone Latino 26/12/2026",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Motorsport",
-      "title": "Road To Dakar 2026",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:55",
-      "sport": "Motorsport",
-      "title": "Toyota: a casa dei Campioni del Mondo Rally",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "23:45",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Max",
+      "date": "2026-12-29",
+      "time": "01:30",
+      "sport": "NBA",
+      "title": "Ep.10",
+      "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
@@ -4673,181 +4063,41 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "00:10",
-      "sport": "Nuoto",
-      "title": "Nicolo' Martinenghi, Oltre L'oro",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "00:40",
-      "sport": "Nuoto",
-      "title": "Simona Quadarella, La Forza Dell'acqua",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:10",
+      "date": "2026-12-29",
+      "time": "00:55",
       "sport": "Motorsport",
-      "title": "Toyota: a casa dei Campioni del Mondo Rally",
-      "channel": "Sky Sport Arena",
+      "title": "Road To Dakar 2026",
+      "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:55",
+      "date": "2026-12-29",
+      "time": "01:25",
       "sport": "Atletica",
       "title": "Speciale Il 2026 Atletica Leggera",
-      "channel": "Sky Sport Arena",
+      "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "02:20",
+      "date": "2026-12-29",
+      "time": "02:00",
       "sport": "Calcio",
-      "title": "Italia - Fiji",
-      "channel": "Sky Sport Arena",
+      "title": "Como - RB Lipsia",
+      "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-26",
-      "time": "04:05",
-      "sport": "Atletica",
-      "title": "Rome Half Marathon",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Vela",
-      "title": "Preliminari Napoli: 3a Giornata",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:25",
-      "sport": "Rugby",
-      "title": "Zebre - Benetton Rugby",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "10:40",
-      "sport": "Atletica",
-      "title": "Speciale Il 2026 Atletica Leggera",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:10",
-      "sport": "NBA",
-      "title": "Los Angeles Lakers - Philadelphia 76ers",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:35",
-      "sport": "Atletica",
-      "title": "Larissa, Una Stagione Da",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:10",
-      "sport": "Ciclismo",
-      "title": "Pogi Is Back",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:25",
-      "sport": "Nuoto",
-      "title": "Nicolo' Martinenghi, Oltre L'oro",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:55",
-      "sport": "Nuoto",
-      "title": "Simona Quadarella, La Forza Dell'acqua",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:10",
+      "date": "2026-12-29",
+      "time": "04:25",
       "sport": "Motorsport",
-      "title": "Speciale Natale",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:10",
-      "sport": "Vela",
-      "title": "Mascalzone Latino 26/12/2026",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:55",
-      "sport": "NBA",
-      "title": "Los Angeles Lakers - Philadelphia 76ers",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:50",
-      "sport": "Atletica",
-      "title": "Speciale Il 2026 Atletica Leggera",
-      "channel": "Sky Sport Arena",
+      "title": "Pregara e Sprint",
+      "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -5063,141 +4313,31 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "00:25",
-      "sport": "Calcio",
-      "title": "Lippi",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:25",
-      "sport": "NBA",
-      "title": "Glasgow Warriors - Benetton Rugby",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "03:20",
-      "sport": "Golf",
-      "title": "Dunshanbe 3a Giornata",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:20",
-      "sport": "Atletica",
-      "title": "Maratona Valencia",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:05",
-      "sport": "NBA",
-      "title": "Messina 2a Parte",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Atletica",
-      "title": "Hl Maratona Reggio Emilia 2026",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:00",
-      "sport": "Calcio",
-      "title": "Cremonini",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:00",
-      "sport": "Atletica",
-      "title": "Buffa&Tortu Ricordano Livio Berruti",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "16:00",
-      "sport": "Rugby",
-      "title": "Zebre - Benetton Rugby",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Il Toro Di Mondonico",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:45",
-      "sport": "Calcio",
-      "title": "Ep.32",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Lippi",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:00",
-      "sport": "Golf",
-      "title": "Dunshanbe 2a Giornata",
-      "channel": "Sky Sport Mix",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:15",
+      "date": "2026-12-29",
+      "time": "00:30",
       "sport": "Vela",
-      "title": "Abu Dhabi Day 2",
-      "channel": "Sky Sport Mix",
+      "title": "Mascalzone Latino 26/12/2026",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:15",
+      "sport": "Ciclismo",
+      "title": "Pogi Is Back",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "Atletica",
+      "title": "Rome Half Marathon",
+      "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -5403,71 +4543,21 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:37",
-      "sport": "Motorsport",
-      "title": "MLMC - Road to le Mans",
-      "channel": "ACI Sport TV",
+      "date": "2026-12-29",
+      "time": "00:15",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 1",
+      "channel": "Sky Sport Mix",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "08:27",
-      "sport": "Calcio",
-      "title": "FREC - Paul Ricard - G1",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "11:36",
-      "sport": "Motorsport",
-      "title": "FIA KARTING - Le Mans",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:42",
-      "sport": "Calcio",
-      "title": "FREC - Paul Ricard - G2",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:42",
-      "sport": "Motorsport",
-      "title": "Un anno di motorsport italiano",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:38",
-      "sport": "Motorsport",
-      "title": "CIAR - Rallye Sanremo - SS11",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:40",
-      "sport": "Motorsport",
-      "title": "CI Esport Hyper GT - Le Mans",
-      "channel": "ACI Sport TV",
+      "date": "2026-12-29",
+      "time": "01:45",
+      "sport": "Vela",
+      "title": "Dubai: Giorno 2",
+      "channel": "Sky Sport Mix",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -5553,121 +4643,11 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "23:52",
-      "sport": "Sci Alpino",
-      "title": "Il Ggg Il Grande Gigante Gentile",
-      "channel": "Italia 1",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
       "date": "2026-12-28",
       "time": "11:15",
       "sport": "Sci Alpino",
       "title": "Sci Alpino: Coppa del Mondo maschile 2026",
       "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "01:40",
-      "sport": "Snowboard",
-      "title": "Stag. 2026 - Snowboard",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:10",
-      "sport": "Salto con gli Sci",
-      "title": "Stag. 2026 - Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:15",
-      "sport": "Salto con gli Sci",
-      "title": "Stag. 2026 - Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:20",
-      "sport": "Snowboard",
-      "title": "Stag. 2026 - Snowboard",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Bob & Skeleton",
-      "title": "Stag. 2026 - Skeleton",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:50",
-      "sport": "Pattinaggio",
-      "title": "Stag. 2026 - Pattinaggio di Figura",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "18:30",
-      "sport": "Calcio",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "21:00",
-      "sport": "Ciclismo",
-      "title": "Stag. 2026 - Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "22:30",
-      "sport": "Nuoto",
-      "title": "Stag. 2026 - Nuoto",
-      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -5830,7 +4810,7 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -5883,6 +4863,16 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-29",
+      "time": "01:10",
+      "sport": "Calcio",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-27",
       "time": "06:10",
       "sport": "Sci Alpino",
@@ -5903,104 +4893,1114 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-26",
-      "time": "01:40",
-      "sport": "Snowboard",
-      "title": "Snowboard: Copper Mountain: Half Pipe",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 1",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "05:30",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 2",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross: Antwerp: Elite Donne",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:15",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 1",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "07:50",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Engelberg: gara 2",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "08:20",
-      "sport": "Snowboard",
-      "title": "Snowboard: Copper Mountain: Half Pipe",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "sport": "Bob & Skeleton",
-      "title": "Skeleton: Cortina: Mixed Team",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "14:50",
-      "sport": "Pattinaggio",
-      "title": "Pattinaggio di Figura: 3a giornata: Programma libero uomini",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-26",
-      "time": "15:50",
+      "date": "2026-12-27",
+      "time": "03:00",
       "sport": "Calcio",
-      "title": "Femminile: 16a giornata: Macerata - Consolini",
+      "title": "Maschile: 2a giornata: Civitanova - Verona",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:20",
+      "sport": "Snowboard",
+      "title": "Snowboard: Copper Mountain: Half Pipe",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:20",
+      "sport": "Calcio",
+      "title": "Femminile: 16a giornata: Firenze - Scandicci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:55",
+      "sport": "Calcio",
+      "title": "Maschile: 12a giornata: Milano - Monza",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:30",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Namur: Elite Uomini",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:05",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:35",
+      "sport": "Calcio",
+      "title": "Femminile: 16a giornata: Firenze - Scandicci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Namur: Elite Donne",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "04:20",
+      "sport": "Ciclismo",
+      "title": "Ciclocross: Namur: Elite Uomini",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:35",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:50",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:10",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:55",
+      "sport": "Bob & Skeleton",
+      "title": "Bob",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "16:25",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:30",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:55",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:20",
+      "sport": "Sci Alpino",
+      "title": "Mississippi - Il gigante d'acqua: St. Ep",
+      "channel": "Nove",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Nottingham Forest-Manchester City",
+      "channel": "SoloCalcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:30",
+      "sport": "Calcio",
+      "title": "Manchester City-Leeds United",
+      "channel": "SoloCalcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "Fiorentina - Bologna",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Lecce - Inter - Stag. 2026 Ep. 16a g. - Lecce - Inter",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Day 14 Session 1",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:03",
+      "sport": "Calcio",
+      "title": "Atalanta - Napoli",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:41",
+      "sport": "Calcio",
+      "title": "La visione di Spalletti",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Day 14 Session 2",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:36",
+      "sport": "Calcio",
+      "title": "Bordocam Inter - Napoli 2026/27",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "Sassuolo - Parma",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:28",
+      "sport": "Calcio",
+      "title": "Fiorentina - Bologna",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:01",
+      "sport": "Calcio",
+      "title": "Franco Mastantuono",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Day 15 Session 1",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:03",
+      "sport": "Calcio",
+      "title": "Bordocam Inter - Monza 2026/27",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:15",
+      "sport": "Calcio",
+      "title": "Bordocam Napoli - Como 2026/27",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:33",
+      "sport": "Calcio",
+      "title": "Atalanta - Napoli",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:24",
+      "sport": "Calcio",
+      "title": "La visione di Spalletti",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Day 15 Session 2",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:37",
+      "sport": "Calcio",
+      "title": "Bordocam Inter - Napoli 2026/27",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Nessun evento in onda",
+      "channel": "DAZN 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:15",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:45",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:30",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Alta Badia, Uomini, Slalom gigante: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Gavere: Uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:50",
+      "sport": "Ciclismo",
+      "title": "Cycling Show",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:30",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:00",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:00",
+      "sport": "Ciclismo",
+      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "01:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "01:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: English Open - Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:30",
+      "sport": "Ciclismo",
+      "title": "Ciclismo",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:30",
+      "sport": "Ciclismo",
+      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:30",
+      "sport": "Calcio",
+      "title": "World Snooker Tour: UK Championship: Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:45",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:15",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:15",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: HS137 uomini: Qualificazioni",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:50",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "19:30",
+      "sport": "Vela",
+      "title": "Vela",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: English Open - Finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "22:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "23:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:00",
+      "sport": "Ciclismo",
+      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "03:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "04:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "05:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "07:00",
+      "sport": "Motorsport",
+      "title": "Mondiale Endurance: 24 Ore di Le Mans : Gara (1a parte)",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "10:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: 5km Freestyle uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:30",
+      "sport": "NBA",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Heat-Massenstart: donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "sport": "Ciclismo",
+      "title": "Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Namur: Donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:00",
+      "sport": "Snooker & Darts",
+      "title": "World Snooker Tour: Scottish Open: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "00:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "World Snooker Tour: UK Championship: Finale",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "05:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:00",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "sport": "Ciclismo",
+      "title": "Tour de France: Episodio 62",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "12:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:25",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: Donne HS 137",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
     }
   ]
 }

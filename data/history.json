@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T22:07:59.414515Z",
+  "updated_at_utc": "2026-12-27T01:43:04.027990Z",
   "retention_days": 30,
-  "count": 150,
+  "count": 197,
   "entries": [
     {
       "sig": "cricket|australia-nuovazelanda|",
@@ -272,8 +272,24 @@
       "start_utc": "2026-12-27T03:30:00Z"
     },
     {
+      "sig": "bob & skeleton|slittinocoppadelmondodoppiofemminileayanqi|w",
+      "start_utc": "2026-12-27T05:01:00Z"
+    },
+    {
+      "sig": "bob & skeleton|slittinocoppadelmondodoppiomaschileayanqin|m",
+      "start_utc": "2026-12-27T06:44:00Z"
+    },
+    {
       "sig": "cricket|melbournerenegades-sydneythunder|",
       "start_utc": "2026-12-27T08:15:00Z"
+    },
+    {
+      "sig": "bob & skeleton|slittinocoppadelmondosingolofemminileayanq|w",
+      "start_utc": "2026-12-27T08:32:00Z"
+    },
+    {
+      "sig": "bob & skeleton|skeletoncoppadelmondogaramaschileacortinad|m",
+      "start_utc": "2026-12-27T09:00:00Z"
     },
     {
       "sig": "basket|ligaendesaligaregularbaskoniabaskoniarobre|",
@@ -300,6 +316,10 @@
       "start_utc": "2026-12-27T12:00:00Z"
     },
     {
+      "sig": "bob & skeleton|bobcoppadelmondoboba2maschileacortinadampe|m",
+      "start_utc": "2026-12-27T12:30:00Z"
+    },
+    {
       "sig": "calcio|anderlecht-sinttruiden|",
       "start_utc": "2026-12-27T12:30:00Z"
     },
@@ -313,6 +333,10 @@
     },
     {
       "sig": "rugby|clermont-pau|",
+      "start_utc": "2026-12-27T13:00:00Z"
+    },
+    {
+      "sig": "rugby|pauvclermontauvergnetvchannelsandstarttime|",
       "start_utc": "2026-12-27T13:00:00Z"
     },
     {
@@ -348,6 +372,10 @@
       "start_utc": "2026-12-27T15:00:00Z"
     },
     {
+      "sig": "rugby|rugbyclubvannesvlarochelletvchannelsandsta|",
+      "start_utc": "2026-12-27T15:00:00Z"
+    },
+    {
       "sig": "basket|ligaendesaligaregularbsquetcoruabsquetcoru|",
       "start_utc": "2026-12-27T15:30:00Z"
     },
@@ -364,6 +392,10 @@
       "start_utc": "2026-12-27T16:00:00Z"
     },
     {
+      "sig": "bob & skeleton|skeletoncoppadelmondogaraacoppiemisteacort|",
+      "start_utc": "2026-12-27T16:00:00Z"
+    },
+    {
       "sig": "calcio|alnassr-alwasl|",
       "start_utc": "2026-12-27T16:00:00Z"
     },
@@ -374,6 +406,14 @@
     {
       "sig": "calcio|manutd-nottinghamforest|",
       "start_utc": "2026-12-27T16:30:00Z"
+    },
+    {
+      "sig": "rugby||",
+      "start_utc": "2026-12-27T17:00:00Z"
+    },
+    {
+      "sig": "rugby|racing92vstadefrancaistvchannelsandstartti|",
+      "start_utc": "2026-12-27T17:05:00Z"
     },
     {
       "sig": "calcio|gent-royalantwerp|",
@@ -420,6 +460,10 @@
       "start_utc": "2026-12-27T18:00:00Z"
     },
     {
+      "sig": "golf|sun27thdecember2026tgl2027tgl2027tglbroadc|",
+      "start_utc": "2026-12-27T18:00:00Z"
+    },
+    {
       "sig": "hockey su ghiaccio|lettonia-repubblicaceca|",
       "start_utc": "2026-12-27T18:00:00Z"
     },
@@ -457,6 +501,10 @@
     },
     {
       "sig": "rugby|stadetoulousain-toulon|",
+      "start_utc": "2026-12-27T20:05:00Z"
+    },
+    {
+      "sig": "rugby|toulousevtoulontvchannelsandstarttimetoulo|",
       "start_utc": "2026-12-27T20:05:00Z"
     },
     {
@@ -602,6 +650,146 @@
     {
       "sig": "calcio|cdnacional-porto|",
       "start_utc": "2026-12-28T20:45:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|canada-lettonia|",
+      "start_utc": "2026-12-28T23:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|buffalosabres-detroitredwings|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|carolinahurricanes-tampabaylightning|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|detroitclutch-torontosceptres|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|edmontonoilers-washingtoncapitals|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|floridapanthers-nashvillepredators|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|sanjosesharks-winnipegjets|",
+      "start_utc": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sig": "nba|neworleanspelicans-torontoraptors|",
+      "start_utc": "2026-12-29T00:30:00Z"
+    },
+    {
+      "sig": "nba|bostonceltics-clevelandcavaliers|",
+      "start_utc": "2026-12-29T01:00:00Z"
+    },
+    {
+      "sig": "football americano|detroitlions-newyorkgiants|",
+      "start_utc": "2026-12-29T01:15:00Z"
+    },
+    {
+      "sig": "nba|goldenstatewarriors-phoenixsuns|",
+      "start_utc": "2026-12-29T02:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|losangeleskings-vancouvercanucks|",
+      "start_utc": "2026-12-29T02:30:00Z"
+    },
+    {
+      "sig": "nba|denvernuggets-minnesotatimberwolves|",
+      "start_utc": "2026-12-29T03:30:00Z"
+    },
+    {
+      "sig": "cricket|hobarthurricanes-melbournestars|",
+      "start_utc": "2026-12-29T08:15:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossdonnelitebesanon|w",
+      "start_utc": "2026-12-29T12:30:00Z"
+    },
+    {
+      "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
+      "start_utc": "2026-12-29T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossuominilitebesanon|m",
+      "start_utc": "2026-12-29T14:00:00Z"
+    },
+    {
+      "sig": "basket|clemsontigers-virginiacavaliers|",
+      "start_utc": "2026-12-29T17:00:00Z"
+    },
+    {
+      "sig": "calcio|blackburn-wrexham|",
+      "start_utc": "2026-12-29T18:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|repubblicaceca-svizzera|",
+      "start_utc": "2026-12-29T18:00:00Z"
+    },
+    {
+      "sig": "calcio|casapia-famalicao|",
+      "start_utc": "2026-12-29T18:45:00Z"
+    },
+    {
+      "sig": "basket|ligafemeninaendesaligaregularspargironaspa|men",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "football americano|eastcarolinapirates-southcarolinagamecocks|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|mondialipdcsessioneserale|eve",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "basket|ligaregularkidsusmanresakidsusmanresabcbal|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "calcio|brighton-tottenham|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "calcio|hull-leeds|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|partizan-zalgiriskaunas|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|coleraine-linfield|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|birmingham-cardiffrugby|",
+      "start_utc": "2026-12-29T20:00:00Z"
+    },
+    {
+      "sig": "calcio|everton-mancity|",
+      "start_utc": "2026-12-29T20:15:00Z"
+    },
+    {
+      "sig": "calcio|southampton-westham|",
+      "start_utc": "2026-12-29T20:15:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|finlandia-statiuniti|",
+      "start_utc": "2026-12-29T20:30:00Z"
+    },
+    {
+      "sig": "calcio|benfica-sportinglisbona|",
+      "start_utc": "2026-12-29T20:45:00Z"
+    },
+    {
+      "sig": "football americano|clemsontigers-oklahomastatecowboys|",
+      "start_utc": "2026-12-29T22:30:00Z"
     }
   ]
 }
