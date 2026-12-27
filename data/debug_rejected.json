@@ -8,6 +8,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated_at_utc": "2026-12-27T17:41:53.036360Z",
 =======
   "generated_at_utc": "2026-12-27T17:46:25.802731Z",
@@ -35,6 +36,9 @@
 >>>>>>> Stashed changes
 =======
   "generated_at_utc": "2026-12-27T18:54:12.567541Z",
+>>>>>>> Stashed changes
+=======
+  "generated_at_utc": "2026-12-27T19:03:09.216353Z",
 >>>>>>> Stashed changes
   "sample_count": 600,
   "rejected": [
@@ -282,6 +286,7 @@
       "date": "2026-12-27",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "time": "15:00",
       "sport": "Calcio",
       "title": "Premier League",
@@ -344,6 +349,8 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
       "date": "2026-12-27",
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -413,6 +420,7 @@
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 =======
@@ -422,6 +430,8 @@
       "sport": "Cricket",
       "title": "Australia v New Zealand Test Match Cricket 3rd Test Day 3 23:30 Test Match Cricket 3rd Test Day 3",
 <<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
@@ -433,6 +443,7 @@
       "country": "Inghilterra",
       "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -468,6 +479,11 @@
     {
       "date": "2026-12-27",
 =======
+>>>>>>> Stashed changes
+=======
+    },
+    {
+      "date": "2026-12-27",
 >>>>>>> Stashed changes
 =======
     },
@@ -755,6 +771,7 @@
     {
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "date": "2026-12-27",
       "time": "06:00",
       "sport": "Football Americano",
@@ -785,6 +802,8 @@
       "reason": "outside_fixture_window"
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -5774,7 +5793,10 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -5992,8 +6014,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -6026,10 +6051,13 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -6209,10 +6237,13 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -6256,6 +6287,9 @@
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
