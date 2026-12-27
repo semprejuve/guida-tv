@@ -21,11 +21,14 @@ _SOURCE_PRIORITY = {
     "nhl_api": 0,
     "mlb_statsapi": 0,
     "iihf_u20": 0,
+    "six_kings_slam": 1,
     "espn_api": 1,
     "espn_cricket": 1,
     "espn_tennis": 1,
     "euroleague_api": 1,
     "superlega_ics": 1,
+    "lvf_a1_html": 1,
+    "lba_italy": 1,
     "bbc_epcr": 2,
     "fotmob_fixtures": 3,
 }
@@ -58,10 +61,11 @@ def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
         prev = by_id.get(fx.id)
         if prev is None:
             p_set = set(fx.pair_keys)
-            for cand in by_sport.get(fx.sport, []):
-                if abs((fx.start_utc - cand.start_utc).total_seconds()) <= 25 * 60 and (p_set & set(cand.pair_keys)):
-                    prev = cand
-                    break
+            if p_set:
+                for cand in by_sport.get(fx.sport, []):
+                    if abs((fx.start_utc - cand.start_utc).total_seconds()) <= 25 * 60 and (p_set & set(cand.pair_keys)):
+                        prev = cand
+                        break
         if prev is not None:
             _absorb_fixture(prev, fx)
         else:
@@ -129,12 +133,20 @@ async def run_pipeline() -> int:
     save_history(cfg, history_index, validated_events)
     save_outputs(cfg, validated_events, health, rejected_log)
 
+    dead = [f"{k} ({v.error})" for k, v in sorted(health.sources.items()) if v.status == "dead"]
+    warn = [k for k, v in sorted(health.sources.items()) if v.status == "warn"]
     print(
         f"✅ Completato in {health.duration_sec:.1f}s | "
         f"Eventi diretti verificati: {len(validated_events)} | "
         f"Scarti anti-replica: {sum(health.rejected_by_reason.values())} "
         f"({dict(health.rejected_by_reason.most_common(6))})"
     )
+    if health.events_by_sport:
+        print(f"🏅 Per sport: {dict(health.events_by_sport.most_common())}")
+    if dead:
+        print(f"⚠️ Fonti DEAD: {', '.join(dead)}")
+    if warn:
+        print(f"🟡 Fonti WARN (0 item): {', '.join(warn)}")
     return 0 if validated_events else 1
 
 
