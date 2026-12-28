@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T20:25:56.092587Z",
+  "generated_at_utc": "2026-12-28T20:29:30.516111Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 140,
+  "count": 139,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -632,119 +632,6 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:coppa_del_mondo_dachstein_west_gosau",
-      "start_utc": "2026-12-28T09:00:00Z",
-      "end_utc_est": "2026-12-28T10:30:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "10:00",
-      "sport": "Sci Alpino",
-      "competition": "Coppa del Mondo • Dachstein West / Gosau",
-      "title": "Sci Alpino - Dachstein West / Gosau",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_2_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_1_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_2_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rsi_la_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_srf_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "sci_alpino:2026-12-28:coppa_del_mondo_bormio",
       "start_utc": "2026-12-28T10:30:00Z",
       "end_utc_est": "2026-12-28T12:00:00Z",
@@ -935,6 +822,125 @@
         {
           "channel_id": "polonia_eurosport_2_pl",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2026-12-28:coppa_del_mondo_dachstein_west_gosau",
+      "start_utc": "2026-12-28T12:00:00Z",
+      "end_utc_est": "2026-12-28T13:30:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "13:00",
+      "sport": "Sci Alpino",
+      "competition": "Coppa del Mondo • Dachstein West / Gosau",
+      "title": "Sci Alpino - Dachstein West / Gosau",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "canada_cbc_gem",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -1177,29 +1183,6 @@
       ]
     },
     {
-      "id": "tennis:2026-12-28:djokovic-zverev_semifi",
-      "start_utc": "2026-12-28T16:30:00Z",
-      "end_utc_est": "2026-12-28T19:30:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "17:30",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "Djokovic - Zverev",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_netflix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "pallanuoto:2026-12-28:pallanuotosardiniacupitaliaungheria",
       "start_utc": "2026-12-28T17:00:00Z",
       "end_utc_est": "2026-12-28T18:20:00Z",
@@ -1267,18 +1250,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "francia_bein_sports_max_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "grecia_magenta_sport_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1287,14 +1258,8 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_tv4_fotboll",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 11,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2393,10 +2358,10 @@
     },
     {
       "id": "sci_alpino:2026-12-29:coppa_del_mondo_dachstein_west_gosau",
-      "start_utc": "2026-12-29T08:45:00Z",
-      "end_utc_est": "2026-12-29T10:15:00Z",
+      "start_utc": "2026-12-29T09:00:00Z",
+      "end_utc_est": "2026-12-29T10:30:00Z",
       "date_rome": "2026-12-29",
-      "time_rome": "09:45",
+      "time_rome": "10:00",
       "sport": "Sci Alpino",
       "competition": "Coppa del Mondo • Dachstein West / Gosau",
       "title": "Sci Alpino - Dachstein West / Gosau",
@@ -2420,6 +2385,12 @@
         },
         {
           "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_cbc_gem",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -2537,15 +2508,21 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_peacock",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
       "id": "sci_alpino:2026-12-29:coppa_del_mondo_bormio",
-      "start_utc": "2026-12-29T10:15:00Z",
-      "end_utc_est": "2026-12-29T11:45:00Z",
+      "start_utc": "2026-12-29T10:30:00Z",
+      "end_utc_est": "2026-12-29T12:00:00Z",
       "date_rome": "2026-12-29",
-      "time_rome": "11:15",
+      "time_rome": "11:30",
       "sport": "Sci Alpino",
       "competition": "Coppa del Mondo • Bormio",
       "title": "Sci Alpino - Bormio",
@@ -2558,6 +2535,12 @@
         {
           "channel_id": "austria_eurosport_2_at",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_cbc_gem",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -2650,6 +2633,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_peacock",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2683,6 +2672,12 @@
         {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },

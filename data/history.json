@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T20:25:56.092587Z",
+  "updated_at_utc": "2026-12-28T20:29:30.516111Z",
   "retention_days": 30,
-  "count": 287,
+  "count": 290,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -580,6 +580,10 @@
       "start_utc": "2026-12-28T11:45:00Z"
     },
     {
+      "sig": "sci alpino|dachsteinwestgosau-scialpino|",
+      "start_utc": "2026-12-28T12:00:00Z"
+    },
+    {
       "sig": "salto con gli sci|skijumpingworldcupwomenshs137qualifyingobe|qual_w",
       "start_utc": "2026-12-28T12:15:00Z"
     },
@@ -792,8 +796,16 @@
       "start_utc": "2026-12-29T08:45:00Z"
     },
     {
+      "sig": "sci alpino|dachsteinwestgosau-scialpino|",
+      "start_utc": "2026-12-29T09:00:00Z"
+    },
+    {
       "sig": "sci alpino|bormio-scialpino|",
       "start_utc": "2026-12-29T10:15:00Z"
+    },
+    {
+      "sig": "sci alpino|bormio-scialpino|",
+      "start_utc": "2026-12-29T10:30:00Z"
     },
     {
       "sig": "ciclismo|ciclocrossdonnelitebesanon|w",

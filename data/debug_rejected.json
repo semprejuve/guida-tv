@@ -1,48 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T20:25:56.092587Z",
-  "sample_count": 157,
+  "generated_at_utc": "2026-12-28T20:29:30.516111Z",
+  "sample_count": 144,
   "rejected": [
-    {
-      "date": "2026-12-28",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Marítimo - Braga",
-      "channel": "TV4 Sportkanalen",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Hockey su ghiaccio: Ishockey: SHL"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:00",
-      "sport": "Sci Alpino",
-      "title": "Slalom (Women) - Race 1",
-      "channel": "Peacock",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:30",
-      "sport": "Sci Alpino",
-      "title": "Super G (Men)",
-      "channel": "Peacock",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Slalom (Women) - Race 2",
-      "channel": "Peacock",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
     {
       "date": "2026-12-29",
       "time": "09:30",
@@ -52,46 +11,6 @@
       "country": "USA",
       "source": "livesportsontv",
       "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Giant Slalom (Women) - Race 2",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:00",
-      "sport": "Sci Alpino",
-      "title": "Slalom (Women) - Race 1",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:30",
-      "sport": "Sci Alpino",
-      "title": "Super G (Men)",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Slalom (Women) - Race 2",
-      "channel": "CBC Gem",
-      "country": "Canada",
-      "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -1384,60 +1303,10 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-28",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "09:45",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
       "date": "2026-12-29",
       "time": "14:10",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "15:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
