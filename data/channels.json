@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T17:00:09.679055+00:00",
+  "generated_at_utc": "2026-12-28T17:50:54.517611+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -5630,6 +5630,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.willow.tv/"
+    },
+    {
+      "id": "usa_yes_network",
+      "name": "YES Network",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.yesnetwork.com/"
     },
     {
       "id": "usa_bein_sports_xtra",

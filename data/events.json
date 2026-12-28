@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T17:00:09.679055Z",
+  "generated_at_utc": "2026-12-28T17:50:54.517611Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 142,
+  "count": 141,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -407,6 +407,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "germania_rtl",
           "tier": "free",
           "pre_game_min": 20,
@@ -678,29 +684,6 @@
         {
           "channel_id": "italia_rai_2",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "sci_alpino:2026-12-28:alpineskiingworldcupwomensgiantslalomrun2g_w",
-      "start_utc": "2026-12-28T11:45:00Z",
-      "end_utc_est": "2026-12-28T13:15:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "12:45",
-      "sport": "Sci Alpino",
-      "competition": "Sci Alpino",
-      "title": "Alpine Skiing World Cup Women's Giant Slalom Run 2 - Gosau, Austria 11:45 Alpine Skiing World Cup",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }

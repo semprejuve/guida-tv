@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T17:00:09.679055Z",
-  "sample_count": 172,
+  "generated_at_utc": "2026-12-28T17:50:54.517611Z",
+  "sample_count": 174,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -140,10 +140,40 @@
       "time": "13:00",
       "sport": "Sci Alpino",
       "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
       "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "oasport_rss",
       "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "HBO Max IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
     },
     {
       "date": "2026-12-28",
@@ -1711,16 +1741,6 @@
       "sport": "Motorsport",
       "title": "Super Salita - Vallecamonica G2",
       "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "23:30",
-      "sport": "Pallavolo",
-      "title": "Femminile: 16a giornata: Firenze - Scandicci",
-      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
