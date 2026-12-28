@@ -33,9 +33,24 @@ _REPLAY_GUARD_RE = re.compile(
     r"(?:\(\s*[rRdDeEΜμ]\s*\)|\[\s*[rRdDeE]\s*\]|\b(?:replic[ah]e?|differita|replay|re-?run|re-?air|"
     r"as-?live|delayed|encore|highlights?|sintesi|recap|rediff\w*|en\s+diff[ée]r[ée]|wiederholung|wdh\.?|"
     r"diferido|repetici[óo]n|repeti[çc][ãa]o|compacto|resumo|resumen|magazine|studio|preview|days\s+ago|"
-    r"sport\s+in\s+replay|επαν[άα]ληψη|μαγνητοσκ[όο]πηση)\b)",
+    r"sport\s+in\s+replay|επαν[άα]ληψη|μαγνητοσκ[όο]\w*|αρχε[ίι]ο|ντοκιμαντ[έε]ρ)\b)",
     re.I,
 )
+
+_WEEKDAY_PREFIX_RE = re.compile(
+    r"(?:segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo|"
+    r"mon(?:day)?|tue(?:sday)?|wed(?:nesday)?|thu(?:rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?|"
+    r"luned[ìi]|marted[ìi]|mercoled[ìi]|gioved[ìi]|venerd[ìi]|sabato|"
+    r"lunes|martes|mi[ée]rcoles|jueves|viernes|"
+    r"lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|hoje|amanh[ãa]|today|tomorrow|oggi|domani|·)",
+    re.I,
+)
+
+_PAY_ES_OVERRIDE_RE = re.compile(
+    r"\b(?:dazn\s*[1-4]|m\+\s*\w+|movistar|nba\s+league\s+pass|eurosport|laliga\s*tv)\b",
+    re.I,
+)
+_FREE_ES_EXPLICIT_RE = re.compile(r"\b(?:gratis|gratuito|en\s+abierto|free|ver\s+gratis)\b", re.I)
 
 _MESI_MULTI: dict[str, int] = {
     "jan": 1, "january": 1, "janvier": 1, "enero": 1, "janeiro": 1, "gennaio": 1, "gen": 1,
@@ -72,7 +87,6 @@ def _row_channel_text(el: Tag) -> str:
 
 
 def _has_meaningful_title(title: str) -> bool:
-    """Scarta emoji isolate (es. '⭐', '✨') o residui di punteggiatura."""
     return len(re.sub(r"[^a-zA-Z0-9À-ÿα-ωΑ-Ωа-яА-Я]", "", title or "")) >= 4
 
 
@@ -96,7 +110,10 @@ def _make_ed_sighting(
     raw_txt: str,
 ) -> BroadcastSighting:
     dt_loc = dt_utc.astimezone(cfg.display_tz)
-    t_clean = translate_text_it(_clean_unbalanced_parens(re.sub(r"\s+", " ", title).strip()))
+    t_raw_clean = _clean_unbalanced_parens(re.sub(r"\s+", " ", title).strip())
+    # Estrae pair PRIMA della traduzione passando anche sport (risolve collisioni nomi!)
+    pair = extract_team_pair(t_raw_clean, sport)
+    t_clean = translate_text_it(t_raw_clean)
     return BroadcastSighting(
         channel_id=ch.id,
         channel_name=ch.name,
@@ -116,9 +133,9 @@ def _make_ed_sighting(
         raw_text=raw_txt[:280],
         xmltv_previously_shown=False,
         has_live_flag=True,
-        session_tag=extract_session_tag(f"{comp} {t_clean} {raw_txt}", cfg.multi_session_tokens),
-        pair=extract_team_pair(t_clean),
-        venue_tokens=extract_venue_tokens(f"{comp} {t_clean} {raw_txt}", sport),
+        session_tag=extract_session_tag(f"{comp} {t_raw_clean} {t_clean} {raw_txt}", cfg.multi_session_tokens),
+        pair=pair,
+        venue_tokens=extract_venue_tokens(f"{comp} {t_raw_clean} {t_clean} {raw_txt}", sport),
     )
 
 
@@ -136,16 +153,29 @@ def _match_hints(cfg: AppConfig, text_low: str, hints: list[tuple[str, str, str]
 
 def _parse_date_line(low: str, ref_date: date) -> date | None:
     if re.search(r"\b(?:today|oggi|aujourd'hui|hoy|hoje|σήμερα)\b", low):
-        return ref_date
+        if not re.search(r"\b(\d{1,2})[/.](\d{1,2})\b", low):
+            return ref_date
     if re.search(r"\b(?:tomorrow|domani|demain|mañana|manana|amanhã|amanha|αύριο)\b", low):
-        return ref_date + timedelta(days=1)
-    # Supporta sia dd/mm/yyyy sia dd.mm.yyyy (Svizzera/Germania!)
+        if not re.search(r"\b(\d{1,2})[/.](\d{1,2})\b", low):
+            return ref_date + timedelta(days=1)
+    # Data completa dd/mm/yyyy o dd.mm.yyyy
     m_num_d = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](202\d)\b", low)
     if m_num_d:
         try:
             return date(int(m_num_d.group(3)), int(m_num_d.group(2)), int(m_num_d.group(1)))
         except ValueError:
             pass
+    # Data breve dd/mm o dd.mm (es. bolanatv "Segunda · 28/12"), evitando "1/4 de Final"
+    if len(low) <= 44 and ("final" not in low) and _WEEKDAY_PREFIX_RE.search(low):
+        m_short = re.search(r"\b(\d{1,2})[/.](\d{1,2})\b", low)
+        if m_short:
+            dy, mo = int(m_short.group(1)), int(m_short.group(2))
+            if 1 <= dy <= 31 and 1 <= mo <= 12:
+                yr = ref_date.year + (1 if ref_date.month == 12 and mo == 1 else (-1 if ref_date.month == 1 and mo == 12 else 0))
+                try:
+                    return date(yr, mo, dy)
+                except ValueError:
+                    pass
     pat_m = "|".join(_MESI_MULTI.keys())
     m_txt = re.search(rf"\b(\d{{1,2}})(?:st|nd|rd|th|°|º)?\s+(?:de\s+)?({pat_m})(?:\s+(?:de\s+)?(202\d))?\b", low)
     if m_txt:
@@ -225,7 +255,6 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
         if d_hit and not re.search(r"\b\d{1,2}:\d{2}\b", txt_plain):
             cur_date = d_hit
             continue
-        # Usa la data della riga stessa se presente (risolve bug "Sun 27th December" salvato come 26/12!)
         row_date = d_hit or cur_date
         mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt_plain)
         if not mt:
@@ -247,7 +276,9 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
         title_clean = re.sub(r"\b(?:mon|tue|wed|thu|fri|sat|sun)(?:day)?\s+\d{1,2}(?:st|nd|rd|th)?\s+[a-z]+\s+202\d\b", "", txt_plain, flags=re.I)
         title_clean = re.sub(r"\b(?:broadcast\s+on|tv\s+channels?\s+and\s+start\s+time)\b.*", "", title_clean, flags=re.I)
         title_clean = re.sub(r"\b(?:bbc|itv|s4c|sky\s*sports|tnt\s*sports|premier\s*sports|channel\s*[45]|iplayer|red\s*button).*", "", title_clean, flags=re.I)
-        title_clean = re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", title_clean).strip(" -|•:")
+        title_clean = re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", title_clean)
+        # Taglia la ripetizione "08:00 Test Match Cricket Day 3" / "08:45 Alpine Skiing World Cup"
+        title_clean = re.sub(r"\s+\d{1,2}:\d{2}\b.*$", "", title_clean).strip(" -|•:")
         title_clean = _clean_unbalanced_parens(title_clean)
         if not _has_meaningful_title(title_clean):
             continue
@@ -257,7 +288,7 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
-# ── 2. TV-SPORTS.fr / MediaSportif (Francia: L'Équipe, France.tv, Canal+, beIN MAX 4–10) ─────
+# ── 2. TV-SPORTS.fr / MediaSportif (Francia) ─────────────────────────────────
 _TVSFR_HINTS: list[tuple[str, str, str]] = [
     ("L'Équipe", "Francia", r"l['’]?[eé]quipe|chaine\s+l['’]?[eé]quipe"),
     ("France 2", "Francia", r"france\s*2\b"),
@@ -330,6 +361,7 @@ async def fetch_tvsports_fr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
             ev_t = re.sub(r"^\D*\d{1,2}[:h]\d{2}\s*", "", txt_plain, flags=re.I)
+            ev_t = re.sub(r"^(?:en\s+cours|à\s+suivre|a\s+suivre|direct)\s*[-–—:·•]?\s*", "", ev_t, flags=re.I)
             ev_t = re.sub(r"\b(?:direct|streaming|en\s+direct|canal\s*\+.*|bein\s*sports.*|l['’]?[eé]quipe.*|france\s*[2-4].*|eurosport.*)\b", "", ev_t, flags=re.I)
             ev_t = _clean_unbalanced_parens(ev_t)
             if not _has_meaningful_title(ev_t):
@@ -398,8 +430,10 @@ async def fetch_rtve_spain_guides(client: AsyncHttpClient, cfg: AppConfig) -> tu
             if _REPLAY_GUARD_RE.search(txt_plain) or cfg.global_block_re.search(txt_plain) or has_past_year(txt_plain, cfg.now_local):
                 continue
             chs = _match_hints(cfg, txt_ch.lower(), _ES_HINTS)
+            # Non forza "DAZN App Gratis (ES)" su righe chiaramente pay (es. NBA League Pass, M+ Basket, DAZN 1-4)
             if is_dazn_free_page and dazn_free_ch and dazn_free_ch not in chs:
-                chs.append(dazn_free_ch)
+                if _FREE_ES_EXPLICIT_RE.search(txt_ch) or not _PAY_ES_OVERRIDE_RE.search(txt_ch):
+                    chs.append(dazn_free_ch)
             if not chs:
                 continue
             sport = classify_sport(txt_plain, txt_plain, any(c.sport_only for c in chs), cfg.sports, chs[0].name)
@@ -408,10 +442,9 @@ async def fetch_rtve_spain_guides(client: AsyncHttpClient, cfg: AppConfig) -> tu
             dt_utc = datetime(row_date.year, row_date.month, row_date.day, hh, mm, tzinfo=ES_TZ).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
-            # Pulizia titolo SENZA img[alt] duplicati e senza residue parentesi/canali!
             ev_t = re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", txt_plain)
             ev_t = re.sub(r"\(\s*(?:ver\s+gratis|ver\s+en\s+directo|m\d+|o\d+|[\s,;/]+)*\)", "", ev_t, flags=re.I)
-            ev_t = re.sub(r"\b(?:rtve\s*play|teledeporte|la\s*[12]\s*tve|cuatro|be\s*mad|gol\s*play|esport\s*3|dazn.*|ver\s+gratis|ver\s+partido|en\s+directo)\b", "", ev_t, flags=re.I)
+            ev_t = re.sub(r"\b(?:rtve\s*play|teledeporte|la\s*[12]\s*tve|cuatro|be\s*mad|gol\s*play|esport\s*3|dazn.*|m\+\s*basket\s*\d*|nba\s+league\s+pass|ver\s+gratis|ver\s+partido|en\s+directo)\b", "", ev_t, flags=re.I)
             ev_t = _clean_unbalanced_parens(ev_t)
             if not _has_meaningful_title(ev_t):
                 continue
@@ -424,7 +457,7 @@ async def fetch_rtve_spain_guides(client: AsyncHttpClient, cfg: AppConfig) -> tu
     return out, SourceReport(key="futbolenlatv_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-# ── 4. Bola na TV / A Bola (Portogallo) ──────────────────────────────────────
+# ── 4. Bola na TV (Portogallo — URL ufficiali verificati live!) ──────────────
 _PT_HINTS: list[tuple[str, str, str]] = [
     ("RTP 1", "Portogallo", r"\brtp\s*1\b"),
     ("RTP 2", "Portogallo", r"\brtp\s*2\b"),
@@ -443,11 +476,10 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     out: list[BroadcastSighting] = []
     ref_pt = cfg.now_local.astimezone(PT_TZ).date()
     urls = (
-        "https://www.bolanatv.pt/jogos-de-hoje-na-tv/",
-        "https://www.bolanatv.pt/canal-aberto/",
-        "https://www.abola.pt/jogos-na-tv",
+        "https://www.bolanatv.pt/",
+        "https://www.bolanatv.pt/canais",
     )
-    pages = await asyncio.gather(*(client.get_text(u, timeout=8.0, impersonate=True) for u in urls), return_exceptions=True)
+    pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
     for html in pages:
@@ -455,16 +487,17 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             continue
         sp = BeautifulSoup(html, "html.parser")
         cur_date = ref_pt
-        for el in sp.find_all(["tr", "li", "article", "p"]):
-            if el.name == "article" and el.find(["li", "tr", "p"]):
+        for el in sp.find_all(["h2", "h3", "h4", "tr", "li", "article", "a", "p"]):
+            if el.name in ("article", "a") and el.find(["li", "tr", "p"]):
                 continue
             txt_plain = _row_text_plain(el)
             if not txt_plain or len(txt_plain) > 300:
                 continue
             txt_ch = _row_channel_text(el)
             d_hit = _parse_date_line(txt_plain.lower(), ref_pt)
-            if d_hit and not re.search(r"\b\d{1,2}[:h]\d{2}\b", txt_plain.lower()):
-                cur_date = d_hit
+            if el.name in ("h2", "h3", "h4") or (d_hit and not re.search(r"\b\d{1,2}[:h]\d{2}\b", txt_plain.lower())):
+                if d_hit:
+                    cur_date = d_hit
                 continue
             row_date = d_hit or cur_date
             mt = re.search(r"\b(\d{1,2})[:h](\d{2})\b", txt_plain.lower())
@@ -485,7 +518,9 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
             ev_t = re.sub(r"^\D*\d{1,2}[:h]\d{2}\s*", "", txt_plain, flags=re.I)
-            ev_t = re.sub(r"\b(?:rtp\s*(?:1|2|play)|canal\s*11|sport\s*tv\s*(?:nba|\d+)|dazn\s*\d+|direto|gr[áa]tis)\b", "", ev_t, flags=re.I)
+            ev_t = re.sub(r"\b(?:rtp\s*(?:1|2|play)|canal\s*11|sport\s*tv\s*(?:nba|\d+)|dazn\s*\d*|benfica\s*tv|direto|ao\s*vivo|gr[áa]tis)\b", "", ev_t, flags=re.I)
+            ev_t = re.sub(r"\b(?:liga\s+portugal|premier\s+league|la\s+liga|serie\s+a|bundesliga|ligue\s+1|ta[çc]a\s+de\s+portugal|ta[çc]a\s+da\s+liga)\s*$", "", ev_t, flags=re.I)
+            ev_t = re.sub(r"\s+x\s+", " - ", ev_t)
             ev_t = _clean_unbalanced_parens(ev_t)
             if not _has_meaningful_title(ev_t):
                 continue
@@ -498,79 +533,90 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     return out, SourceReport(key="bolanatv_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-# ── 5. ERT.gr (Grecia: ERT 2, ERT Sports 1, Nova Sports) ─────────────────────
+# ── 5. ERT.gr (Grecia — URL ufficiale verificato live!) ────────────────────
 _ERT_HINTS: list[tuple[str, str, str]] = [
-    ("ERT Sports 1", "Grecia", r"ertflix|ert\s*sports|ερτ\s*sports"),
-    ("ERT 2", "Grecia", r"ert\s*2|ερτ\s*2"),
+    ("ERT Sports 1", "Grecia", r"ertflix|ert\s*sports\s*1|ερτ\s*sports\s*1"),
+    ("ERT 2", "Grecia", r"ert\s*2(?:\s*spor)?|ερτ\s*2(?:\s*σπορ)?"),
     ("Nova Sports Prime", "Grecia", r"novasports?\s*prime"),
     ("Nova Sports Start", "Grecia", r"novasports?\s*start"),
     *[(f"Nova Sports {i}", "Grecia", rf"novasports?\s*{i}\b") for i in range(1, 7)],
 ]
+_ERT_OTHER_CH_HDR_RE = re.compile(r"^(?:ερτ\s*1|ερτ\s*3|ερτ\s*news|ert\s*cosmos|βουλ[ηή]|ερτ\s*sports\s*[2-4]|ert\s*sports\s*[2-4])$", re.I)
 
 
 async def fetch_ert_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ref_gr = cfg.now_local.astimezone(GR_TZ).date()
-    urls = (
-        "https://www.ert.gr/ert2-programma/",
-        "https://www.ert.gr/tv/programma/",
-        "https://www.gazzetta.gr/tv-program",
-    )
-    pages = await asyncio.gather(*(client.get_text(u, timeout=8.0, impersonate=True) for u in urls), return_exceptions=True)
+    url = "https://www.ert.gr/tv/program/"
+    html = await client.get_text(url, timeout=10.0, impersonate=True)
+    if not html or len(html) < 400:
+        return out, SourceReport(
+            key="ert_gr",
+            kind="tv_source",
+            raw_items=0,
+            latency_ms=int((time.monotonic() - t0) * 1000),
+            error=client.last_errors.get(url, "nessuna risposta"),
+        )
+
+    sp = BeautifulSoup(html, "html.parser")
     seen_sig: set[tuple[str, str, str]] = set()
-    errs = [client.last_errors[u] for u in urls if u in client.last_errors]
-    for url, html in zip(urls, pages):
-        if not isinstance(html, str) or len(html) < 400:
+    cur_date = ref_gr
+    cur_ch: ChannelConfig | None = None
+
+    for el in sp.find_all(["h2", "h3", "h4", "div", "li", "tr", "article", "p"]):
+        if el.name in ("div", "article") and el.find(["tr", "li", "article", "h3", "h4"]):
             continue
-        sp = BeautifulSoup(html, "html.parser")
-        cur_date = ref_gr
-        for el in sp.find_all(["div", "li", "tr", "article", "p"]):
-            if el.name in ("div", "article") and el.find(["tr", "li", "article"]):
+        txt_plain = _row_text_plain(el)
+        if not txt_plain or len(txt_plain) > 340:
+            continue
+        # Traccia la sezione canale nella griglia ERT
+        if len(txt_plain) <= 36 and not re.search(r"\b\d{1,2}:\d{2}\b", txt_plain):
+            if _ERT_OTHER_CH_HDR_RE.match(txt_plain.strip()):
+                cur_ch = None
                 continue
-            txt_plain = _row_text_plain(el)
-            if not txt_plain or len(txt_plain) > 340:
+            hdr_chs = _match_hints(cfg, txt_plain.lower(), _ERT_HINTS)
+            if hdr_chs:
+                cur_ch = hdr_chs[0]
                 continue
-            txt_ch = _row_channel_text(el)
             d_hit = _parse_date_line(txt_plain.lower(), ref_gr)
-            if d_hit and not re.search(r"\b\d{1,2}:\d{2}\b", txt_plain):
+            if d_hit:
                 cur_date = d_hit
-                continue
-            row_date = d_hit or cur_date
-            mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt_plain)
-            if not mt:
-                continue
-            hh, mm = int(mt.group(1)), int(mt.group(2))
-            if not (0 <= hh <= 23 and 0 <= mm <= 59):
-                continue
-            if "(e)" in txt_plain.lower() or "(ε)" in txt_plain.lower() or _REPLAY_GUARD_RE.search(txt_plain) or cfg.global_block_re.search(txt_plain):
-                continue
-            chs = _match_hints(cfg, txt_ch.lower(), _ERT_HINTS)
-            if not chs and "ert2-programma" in url:
-                c2 = cfg.resolve_channel("ERT 2", country="Grecia")
-                if c2:
-                    chs = [c2]
-            if not chs:
-                continue
-            sport = classify_sport(txt_plain, txt_plain, False, cfg.sports, chs[0].name)
-            if not sport:
-                continue
-            dt_utc = datetime(row_date.year, row_date.month, row_date.day, hh, mm, tzinfo=GR_TZ).astimezone(timezone.utc)
-            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            ev_t = _clean_unbalanced_parens(re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", txt_plain))
-            if not _has_meaningful_title(ev_t):
-                continue
-            for ch in chs:
-                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ed_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ert_gr", txt_plain))
+            continue
+        if "περισσότερη αθλητική δράση έρχεται σύντομα" in txt_plain.lower():
+            continue
+        mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt_plain)
+        if not mt:
+            continue
+        hh, mm = int(mt.group(1)), int(mt.group(2))
+        if not (0 <= hh <= 23 and 0 <= mm <= 59):
+            continue
+        if "(e)" in txt_plain.lower() or "(ε)" in txt_plain.lower() or _REPLAY_GUARD_RE.search(txt_plain) or cfg.global_block_re.search(txt_plain):
+            continue
+        chs = _match_hints(cfg, _row_channel_text(el).lower(), _ERT_HINTS)
+        if not chs and cur_ch is not None:
+            chs = [cur_ch]
+        if not chs:
+            continue
+        sport = classify_sport(txt_plain, txt_plain, False, cfg.sports, chs[0].name)
+        if not sport:
+            continue
+        dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=GR_TZ).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+        ev_t = _clean_unbalanced_parens(re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", txt_plain))
+        if not _has_meaningful_title(ev_t):
+            continue
+        for ch in chs:
+            k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+            if k not in seen_sig:
+                seen_sig.add(k)
+                out.append(_make_ed_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ert_gr", txt_plain))
 
-    return out, SourceReport(key="ert_gr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key="ert_gr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
-# ── 6. Play RSI (Svizzera: SOLO dirette sportive RSI Play) ───────────────────
+# ── 6. Play RSI (Svizzera — URL ufficiali verificati live!) ──────────────────
 async def fetch_rsi_play_ch(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
@@ -578,51 +624,50 @@ async def fetch_rsi_play_ch(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     if not ch or cfg.is_channel_blocked(ch.name, ch.country):
         return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=0, latency_ms=0)
 
-    url = "https://www.rsi.ch/play/tv/sport"
-    html = await client.get_text(url, timeout=10.0, impersonate=True)
-    if not html:
-        return out, SourceReport(
-            key="rsi_play_ch",
-            kind="tv_source",
-            raw_items=0,
-            latency_ms=int((time.monotonic() - t0) * 1000),
-            error=client.last_errors.get(url, ""),
-        )
-
-    sp = BeautifulSoup(html, "html.parser")
+    urls = (
+        "https://www.rsi.ch/play/tv/live",
+        "https://www.rsi.ch/play/tv",
+    )
+    pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     ref_ch = cfg.now_local.astimezone(CH_TZ).date()
     seen_sig: set[tuple[str, str]] = set()
-    for el in sp.find_all(["a", "li", "article", "tr"]):
-        if el.name == "article" and el.find(["a", "li"]):
-            continue
-        txt_plain = _row_text_plain(el)
-        if not txt_plain or len(txt_plain) > 240:
-            continue
-        if _REPLAY_GUARD_RE.search(txt_plain) or cfg.global_block_re.search(txt_plain):
-            continue
-        d_hit = _parse_date_line(txt_plain.lower(), ref_ch)
-        mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt_plain)
-        if not d_hit or not mt:
-            continue
-        hh, mm = int(mt.group(1)), int(mt.group(2))
-        if not (0 <= hh <= 23 and 0 <= mm <= 59):
-            continue
-        dt_utc = datetime(d_hit.year, d_hit.month, d_hit.day, hh, mm, tzinfo=CH_TZ).astimezone(timezone.utc)
-        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-            continue
-        sport = classify_sport(txt_plain, txt_plain, True, cfg.sports, ch.name)
-        if not sport:
-            continue
-        ev_t = re.sub(r"\b(?:oggi|domani|\d{1,2}[/.]\d{1,2}[/.]202\d),?\s*\d{1,2}:\d{2}\b", "", txt_plain, flags=re.I)
-        ev_t = _clean_unbalanced_parens(ev_t)
-        if not _has_meaningful_title(ev_t):
-            continue
-        k = (dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-        if k not in seen_sig:
-            seen_sig.add(k)
-            out.append(_make_ed_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rsi_play_ch", txt_plain))
+    errs = [client.last_errors[u] for u in urls if u in client.last_errors]
 
-    return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+    for html in pages:
+        if not isinstance(html, str) or len(html) < 400:
+            continue
+        sp = BeautifulSoup(html, "html.parser")
+        for el in sp.find_all(["a", "li", "article", "tr"]):
+            if el.name == "article" and el.find(["a", "li"]):
+                continue
+            txt_plain = _row_text_plain(el)
+            if not txt_plain or len(txt_plain) > 240:
+                continue
+            if _REPLAY_GUARD_RE.search(txt_plain) or cfg.global_block_re.search(txt_plain):
+                continue
+            d_hit = _parse_date_line(txt_plain.lower(), ref_ch)
+            mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt_plain)
+            if not d_hit or not mt:
+                continue
+            hh, mm = int(mt.group(1)), int(mt.group(2))
+            if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                continue
+            dt_utc = datetime(d_hit.year, d_hit.month, d_hit.day, hh, mm, tzinfo=CH_TZ).astimezone(timezone.utc)
+            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+                continue
+            sport = classify_sport(txt_plain, txt_plain, True, cfg.sports, ch.name)
+            if not sport:
+                continue
+            ev_t = re.sub(r"\b(?:oggi|domani|\d{1,2}[/.]\d{1,2}[/.]202\d),?\s*\d{1,2}:\d{2}\b", "", txt_plain, flags=re.I)
+            ev_t = _clean_unbalanced_parens(ev_t)
+            if not _has_meaningful_title(ev_t):
+                continue
+            k = (dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+            if k not in seen_sig:
+                seen_sig.add(k)
+                out.append(_make_ed_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rsi_play_ch", txt_plain))
+
+    return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
 # ── 7. TVNZ+ (Nuova Zelanda: NFL, Cricket, Football) ─────────────────────────
