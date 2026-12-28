@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T19:33:25.469410Z",
-  "sample_count": 158,
+  "generated_at_utc": "2026-12-28T19:43:45.198401Z",
+  "sample_count": 159,
   "rejected": [
     {
       "date": "2026-12-28",
@@ -92,6 +92,16 @@
       "country": "Canada",
       "source": "livesportsontv",
       "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "02:20",
+      "sport": "Football Americano",
+      "title": "Football americano",
+      "channel": "DAZN IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2026-12-28",

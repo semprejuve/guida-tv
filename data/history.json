@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T19:33:25.469410Z",
+  "updated_at_utc": "2026-12-28T19:43:45.198401Z",
   "retention_days": 30,
-  "count": 282,
+  "count": 285,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -628,11 +628,19 @@
       "start_utc": "2026-12-28T16:30:00Z"
     },
     {
+      "sig": "tennis|tennis|",
+      "start_utc": "2026-12-28T16:30:00Z"
+    },
+    {
       "sig": "salto con gli sci|saltocongliscitournedei4trampoliniqualific|qual",
       "start_utc": "2026-12-28T16:45:00Z"
     },
     {
       "sig": "pallanuoto|pallanuotosardiniacupitaliaungheria|",
+      "start_utc": "2026-12-28T17:00:00Z"
+    },
+    {
+      "sig": "pallanuoto|pallanuoto|",
       "start_utc": "2026-12-28T17:00:00Z"
     },
     {
@@ -642,6 +650,10 @@
     {
       "sig": "basket|asvel-betclicelitechalon|",
       "start_utc": "2026-12-28T17:27:00Z"
+    },
+    {
+      "sig": "basket|asvel-betclicelitechalon|",
+      "start_utc": "2026-12-28T17:30:00Z"
     },
     {
       "sig": "calcio|braga-maritimo|",

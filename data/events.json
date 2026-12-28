@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T19:33:25.469410Z",
+  "generated_at_utc": "2026-12-28T19:43:45.198401Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 141,
+  "count": 143,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -420,7 +420,7 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "italia_dazn_1_it",
+          "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -653,7 +653,13 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "italia_dazn_1_it",
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -796,7 +802,13 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "italia_dazn_1_it",
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -980,7 +992,13 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "italia_dazn_1_it",
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1090,6 +1108,12 @@
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "editorial"
         },
         {
@@ -1188,6 +1212,58 @@
       ]
     },
     {
+      "id": "tennis:2026-12-28:tennis_finale_semifi",
+      "start_utc": "2026-12-28T16:30:00Z",
+      "end_utc_est": "2026-12-28T19:30:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "17:30",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "Tennis",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallanuoto:2026-12-28:pallanuoto",
+      "start_utc": "2026-12-28T17:00:00Z",
+      "end_utc_est": "2026-12-28T18:20:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "18:00",
+      "sport": "Pallanuoto",
+      "competition": "Pallanuoto",
+      "title": "Pallanuoto",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_prime_video_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "pallanuoto:2026-12-28:pallanuotosardiniacupitaliaungheria",
       "start_utc": "2026-12-28T17:00:00Z",
       "end_utc_est": "2026-12-28T18:20:00Z",
@@ -1241,10 +1317,10 @@
     },
     {
       "id": "basket:2026-12-28:asvel-betclicelitechalon",
-      "start_utc": "2026-12-28T17:27:00Z",
-      "end_utc_est": "2026-12-28T19:32:00Z",
+      "start_utc": "2026-12-28T17:30:00Z",
+      "end_utc_est": "2026-12-28T19:35:00Z",
       "date_rome": "2026-12-28",
-      "time_rome": "18:27",
+      "time_rome": "18:30",
       "sport": "Basket",
       "competition": "LNB Pro A (Francia)",
       "title": "Betclic Elite Chalon - Asvel",
@@ -1255,8 +1331,8 @@
       "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "francia_l_equipe",
-          "tier": "free",
+          "channel_id": "francia_dazn_1_fr",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -1520,6 +1596,12 @@
         },
         {
           "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -2180,6 +2262,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "germania_sky_sport_mix_de",
