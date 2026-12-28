@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T20:41:07.842294Z",
+  "generated_at_utc": "2026-12-28T20:59:32.649730Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 147,
@@ -1380,14 +1380,14 @@
       "home": "Gil Vicente",
       "away": "Arouca",
       "venue": "Estádio Cidade de Barcelos",
-      "note": "Classifica: Gil Vicente 6ª (24 pt, +1) vs Arouca 7ª (23 pt, +4) • Scontro diretto • Impianto: Estádio Cidade de Barcelos",
+      "note": "Classifica: Gil Vicente 6ª (25 pt, +1) vs Arouca 7ª (24 pt, +4) • Scontro diretto • Impianto: Estádio Cidade de Barcelos",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 12,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1740,7 +1740,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 13,
           "source_kind": "tv_agg"
         },
         {
@@ -3171,13 +3171,13 @@
         {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
@@ -3195,7 +3195,7 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -3289,7 +3289,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 12,
           "source_kind": "tv_agg"
         }
       ]
@@ -3582,13 +3582,13 @@
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_251",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
@@ -3612,7 +3612,7 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -3648,7 +3648,7 @@
         {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -3695,7 +3695,7 @@
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -3731,7 +3731,7 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
@@ -3761,7 +3761,7 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -3797,7 +3797,7 @@
         {
           "channel_id": "spagna_dazn_2_es",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -4072,7 +4072,7 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -4143,7 +4143,7 @@
         {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 15,
           "source_kind": "tv_agg"
         },
         {
@@ -4161,7 +4161,7 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -5954,7 +5954,7 @@
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -6067,7 +6067,7 @@
         {
           "channel_id": "danimarca_tv3_plus_dk",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -6133,7 +6133,7 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -6264,7 +6264,7 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -6300,7 +6300,7 @@
         {
           "channel_id": "spagna_dazn_4_es",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -6466,7 +6466,7 @@
         {
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -6684,7 +6684,7 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -6714,7 +6714,7 @@
         {
           "channel_id": "spagna_dazn_2_es",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -6749,7 +6749,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 12,
           "source_kind": "tv_agg"
         }
       ]
@@ -6874,7 +6874,7 @@
         {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
