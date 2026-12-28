@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T18:17:31.183356Z",
+  "generated_at_utc": "2026-12-28T18:53:03.064982Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -764,22 +764,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_darts",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -1808,6 +1796,12 @@
           "tier": "free",
           "pre_game_min": 15,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "germania_rtl",

@@ -1,7 +1,19 @@
 {
-  "aggiornato": "28/12/2026 19:20",
+  "aggiornato": "28/12/2026 19:56",
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "EuroLeague ed EuroCup su Sky e NOW: il programma del 29 e 30 dicembre",
+      "riassunto": "Il basket europeo torna su Sky e in streaming su NOW martedì 29 e mercoledì 30 dicembre, con il Round 20 di EuroLeague e il Round 12 di EuroCup. Al centro del programma il derby Virtus Bologna-Olimpia Milano, mercoledì alle 20.30 su Sky Sport Uno e Sky Sport Basket. Data Ora Competizione Partita Canali Sky Sport 29 dicembre 18.45...",
+      "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "19:30",
+      "ts": 1798482600
+    },
     {
       "titolo": "Basket femminile, Venezia in finale di Supercoppa. Tortona sfiora l’impresa",
       "riassunto": "Una prima semifinale emozionante quella della Supercoppa 2026 di basket femminile, in corso di svolgimento a Schio. La Reyer Venezia riesce a staccare il biglietto per l’ultimo atto dopo una vittoria soffertissima contro l’Autosped Derthona Tortona per 73-69. Un successo che mantiene l’imbattibilità in Italia della squadra veneta, che...",
@@ -111,18 +123,6 @@
       "ts": 1798474500
     },
     {
-      "titolo": "EuroLeague Round 20 | Il programma completo",
-      "riassunto": "Al via il girone di ritorno di EuroLeague con dieci partite tra martedì 29 e mercoledì 30 dicembre. Martedì 29 dicembre 2026 18.45 – Fenerbahce Tarfin Istanbul-Panathinaikos AKTOR Atene 20.00 – Hapoel IBI Tel Aviv-Maccabi Rapyd Tel Aviv 20.30 – Kosner Baskonia-Valencia Basket 20.45 – Partizan Mozzart Bet Belgrado-Zalgiris Kaunas 21.00...",
-      "url": "https://sportando.basketball/euroleague-round-20-il-programma-completo/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "17:00",
-      "ts": 1798473600
-    },
-    {
       "titolo": "Basket, i migliori italiani della tredicesima giornata di Serie A. Calzavara non evita la sconfitta di Udine, Mannion decisivo",
       "riassunto": "Si è conclusa ieri con una ricca domenica la tredicesima giornata della Serie A di basket 2026-2027. Continua il suo percorso in testa alla classifica la Virtus Bologna a cui è servito un supplementare per battere Derthona nella sfida di Santo Stefano. Vince ancora Napoli in trasferta ad Udine mentre l’Olimpia Milano fatica ma nel...",
       "url": "https://www.oasport.it/2026/12/basket-i-migliori-italiani-della-tredicesima-giornata-di-serie-a-calzavara-non-evita-la-sconfitta-di-udine-mannion-decisivo/",
@@ -195,18 +195,6 @@
       "ts": 1798439905
     },
     {
-      "titolo": "dettaglio gare - LBA",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9naHdTdFRMajBORWV3OFlFRTBmRXR1UUhNUERhNW9CaHVSbGRWZFhsd3NYRXJZT0FwNGYtY3dlYy1VMU9RZGNpeDJFZTRPNnBSdE1NSDBXMUo1ZjRVWXhaVURwYy1XcnFXQXR4UjlpRXl1LVN2?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "02:21",
-      "ts": 1798420892
-    },
-    {
       "titolo": "Video - Openjobmetis Varese - Nutribullet Treviso Basket | Highlights Serie A SisalClub 2026/27",
       "riassunto": "Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTXlhU05MeTNORjNEc205azhfYXF0SWlNaDdyRnRaa3AtRDhNSldqXzR5V05MRzFidTJWQzAzVmFwWGQzT0JicW9xTURSdzYwUHVGaDZLbk1pMVlsOEkwQVYxN0JfaklWazZLTmNNeHJPN24yR1VNclpMWmVUVGk3MjIwUnMtemloM0FXRlNjVnJHUkgwYkxlWUhhX0F5bHExY1Y4UDNhYmtmeFdmbVNmeTg1MHNfSm5YZHI2b0dTSm5vYWo3RkdJ?oc=5",
@@ -233,7 +221,7 @@
     {
       "titolo": "Video - 🔥 Finale al cardiopalma tra Milano e Maxima Roma!",
       "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmxfVlpWb04yOVBmOXhTT2RTWGR3TjBwUFdEV2xNamVSeEdLeDRGZGtqVkZkSXVCWENkUWFsLW4xQkJfQmhkdXVuNjhKZ1JlaWt4TEFUZXFvbmNCZWxqMmJ5eVV1RVlEaXR6SUZTMEhUc3dKVGNySy10RHpsRlJselVwMmJjMGpFaDhOVHdqbWJLQTEta2ZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3RpaGlFYW01ZEVLSGJ6NjY0REtjeU9NTUhFZHJuZzFiU19YZjI4OW53TWdOMVV0c0N5MzdYY0JkaEhzYTNFcUNrVkdhTlduaHVaQTlESEo4Qk1CWkdpeEk3TDhwMUZ6SUxwc0ZOdVpZd1Z5b2RSRlhNMkl6c3RBWGtpbHhwQ2tVQm1tS3FENWdSOHYt?oc=5",
       "fonte": "Lega Basket Serie A",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
@@ -277,18 +265,6 @@
       "data_str": "27/12/2026",
       "ora_str": "20:45",
       "ts": 1798400709
-    },
-    {
-      "titolo": "La UNA Hotels Reggio Emilia vince all'overtime contro la Longobardi Scafati Basket con i decisivi Caupain e Rossato (104-106)",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saDRwZkJjdUlXSERrMDBNX2dfLTVWdlRoN3JMaGExaXRtMkU4YlA3RTVoMXg1dDB4eGlkYXFSWS1sRFNsWmgtUVBfQi1wdEF6TXBBb3E5WXBEUVpVN2lmSDZKcTdiTEFCZ0dOWF80bV8tQ3lab0x4eDBR?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "20:30",
-      "ts": 1798399800
     },
     {
       "titolo": "Team Lead Longobardi Scafati Basket vs UNA Hotels Reggio Emilia 13° Giornata",
@@ -351,16 +327,16 @@
       "ts": 1798397040
     },
     {
-      "titolo": "Team Lead Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
+      "titolo": "Cronaca Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
       "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWMtU251QXVCajFFd1pkR1hJV1B3U1NVUDNPT2J0dlJKUU5UU1MtdzVnRHFQSEExNzhpcm9sRHBRWm5KNWFlN3ZiaWFBZ1dtNVBkaTR4SUpSZmZPM1FRRWVCMldxbDBxS193akVSeE8zaUJlYVA5WUg1M0ZrYmN4bEp2aE9GTnk4cUpSN19lV1BLU3VnMElwSS13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFVWeGpLYUZYMnMzT3BzLS00NDE2bnFrbEE2eUVKMFIwenlXUkVIQ01zVU1XMkFqeEtLVkljZl9jMXV6ejRTVWxzdUpBVnVOc2tQVkUtbXdMVzRqVkU3V0NrNXpPVlpzcm5YTUlKREpOc0dvRXNjV3Q2c2J6dEZMTTQySjVTRi1Ja0w2UTFORTJueS1ldUpVWF9MQXh2Zw?oc=5",
       "fonte": "Lega Basket Serie A",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "27/12/2026",
       "ora_str": "19:43",
-      "ts": 1798396982
+      "ts": 1798397016
     },
     {
       "titolo": "Cronaca Openjobmetis Varese vs Nutribullet Treviso Basket 13° Giornata",
@@ -421,6 +397,30 @@
       "data_str": "27/12/2026",
       "ora_str": "18:10",
       "ts": 1798391400
+    },
+    {
+      "titolo": "L'Armani Olimpia Milano è la quinta squadra aritmeticamente qualificata alla Frecciarossa Final Eight 2027",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZVhVSkE1V1EzdzVVdl9WWlh4eTlXQzdzZWp4LURoSWdqR3hxVXk1SWFaNmpEcDhWQ3lqTjRQZXExTXd1MmktdHkydUFMLVFFUXVxNlcwQWQySVkxRnZKcG5rZG1vLXE5UHhNcnN3?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "18:00",
+      "ts": 1798390800
+    },
+    {
+      "titolo": "Cronaca APU Old Wild West Udine vs Napoli Basketball 13° Giornata",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUkyMjI4LUx0TFN5eXNOTVQ5LUZXTm03ZkxzZndTaWpKanIwN0Q2bkZmd3JzS2d0Qko1Zms5MlR2X0hkQ2lGNkZRZENRaC1QbG5raW9yYmdDUkw0c3dNNVk4b0I2VGktUGJ6QTRrQUJLQU1MbEh0SVJhNjBYdXNMSUtiQTJoajFYc1Z6UnpyTk10ZnVGelE?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "15:27",
+      "ts": 1798381642
     }
   ]
 }
