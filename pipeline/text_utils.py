@@ -85,9 +85,9 @@ _PROTECTED_COMPOUNDS: list[tuple[str, str]] = [
     (r"\bmelbourne\s+victory\b", "melbournevictory"),
     (r"\bnew\s+york\s+city\b", "nycity"),
     (r"\bnew\s+york\s+red\s+bulls\b", "nyredbulls"),
-    (r"\bwest\s+ham\s+united\b", "westham"),
-    (r"\bnewcastle\s+united\b", "newcastle"),
-    (r"\bleeds\s+united\b", "leeds"),
+    (r"\bwest\s+ham\s+(?:utd|united)\b", "westham"),
+    (r"\bnewcastle\s+(?:utd|united)\b", "newcastle"),
+    (r"\bleeds\s+(?:utd|united)\b", "leeds"),
     (r"\bbirmingham\s+city\b", "birmingham"),
     (r"\bcoventry\s+city\b", "coventry"),
     (r"\bhull\s+city\b", "hull"),
@@ -450,6 +450,7 @@ WINTER_KNOWN_VENUES: tuple[str, ...] = (
     "park city", "whistler", "yanqing", "zhangjiakou", "chongli", "pyeongchang", "crans-montana", "carezza",
     "seefeld", "villach", "hinzenbach", "ljubno", "zauchensee", "st. anton", "st anton",
     "tarvisio", "la thuile", "soldeu", "are", "åre",
+    "vierschanzentournee", "four hills", "4 trampolini",
 )
 
 _VENUE_ALIAS_MAP: dict[str, str] = {
@@ -481,6 +482,8 @@ _VENUE_ALIAS_MAP: dict[str, str] = {
     "tofane": "cortina",
     "st anton": "st. anton",
     "åre": "are",
+    "vierschanzentournee": "4 trampolini",
+    "four hills": "4 trampolini",
 }
 
 CYCLOCROSS_KNOWN_VENUES: tuple[str, ...] = (
@@ -626,7 +629,7 @@ def norm_team(raw: str, sport: str = "") -> str:
     for pat, repl in _PROTECTED_COMPOUNDS:
         s = re.sub(pat, repl, s)
     s = re.sub(r"\b(?:c\.d\.|f\.c\.|a\.c\.|a\.s\.|u\.s\.|s\.s\.|s\.c\.|s\.l\.|c\.a\.|e\.c\.)\s*", " ", s)
-    s = re.sub(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|rfc|rovers|city|united|town|wanderers|rb|1)\b", " ", s)
+    s = re.sub(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|ec|cr|ud|sd|sv|vfb|vfl|tsg|fsv|sk|sl|bk|hk|rfc|rovers|city|united|utd|town|wanderers|rb|1)\b", " ", s)
     s = re.sub(r"\b(?:05|07|96|98|18\d{2}|19\d{2})\b", " ", s)
     key = re.sub(r"[^a-z0-9]", "", s)
     if sport and sport in _SPORT_TEAM_OVERRIDES and key in _SPORT_TEAM_OVERRIDES[sport]:
