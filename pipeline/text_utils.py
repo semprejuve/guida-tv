@@ -784,15 +784,11 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
         if re.search(r"\b(?:denizli|merkezefendi|bahcesehir|trabzonspor|turk\s*telekom|tofas|karsiyaka|bursaspor|petkim|darussafaka|bsl|türkiye\s+sigorta|turkiye\s+sigorta|basketbol\s+süper\s+ligi)\b", low):
             return "BSL Turchia (Basket)"
         has_it_club = bool(re.search(r"\b(?:lba\b|legabasket|serie\s*a\s+(?:sisalclub|unipol|basket)|olimpia\s+milano|virtus\s+bologna|venezia|reyer|napoli|brescia|trento|sassari|tortona|derthona|varese|trieste|trapani|cremona|reggio\s+emilia|treviso|scafati|pistoia|cant[uù]|udine|bc\s+roma|maxima\s+roma)\b", low))
-        explicit_lba = bool(re.search(r"\b(?:lba\b|legabasket|serie\s*a\s+(?:sisalclub|unipol|basket)|sisalclub)\b", low))
         if has_it_club:
-            if explicit_lba:
-                return "Serie A SisalClub"
-            if _FOREIGN_EURO_BASKET_CLUBS_RE.search(title.lower()):
+            if _FOREIGN_EURO_BASKET_CLUBS_RE.search(title.lower()) and not re.search(r"\b(?:lba\b|legabasket|serie\s*a\s+(?:sisalclub|unipol|basket)|sisalclub)\b", low):
                 return "Coppe Europee Basket"
-            # Non presumere Serie A senza tag esplicito (es. Milano-Virtus in Eurolega)
-            return "Basket"
-        if len(_NON_IT_EUROLEAGUE_CLUBS_RE.findall(title.lower())) >= 2:
+            return "Serie A SisalClub"
+        if len(_NON_IT_EUROLEAGUE_CLUBS_RE.findall(title.lower())) >= 2 and not re.search(r"\b(?:acb|endesa|liga\s+endesa|lnb|pro\s*a|super\s+ligi|bsl|bbl)\b", low):
             return "Eurolega"
         if re.search(r"\b(?:zaragoza|real\s+madrid|barcellona|barcelona|bartselona|valencia|tenerife|tenerifi|unicaja|baskonia|murcia|gran\s+canaria|joventut|manresa|bilbao\s+basket|surne\s+bilbao|breogan|coruna|lleida|girona|acb|endesa)\b", low):
             return "Liga Endesa ACB"
