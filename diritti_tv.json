@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 19:56",
+  "aggiornato": "28/12/2026 20:01",
   "totale": 65,
   "notizie": [
     {
@@ -748,22 +748,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "La NFL affronta il mercato giapponese con un accordo in chiaro con Abema prima del Super Bowl",
-      "titolo_orig": "NFL tackles Japanese market with Abema free-to-air deal ahead of Super Bowl",
-      "riassunto": "Sportcal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHJPemRXM2d1cmN1ejFTWnl1Si1KSzMwWEVQTFV4S1l2MmsyUXkzeS1xc2hVRUlIMkZhVVpEOUt2OWI4LXNoeU5LOW1xSmt5S05mSUMzVVNrcGlXcVVFbUp6bkktQ3ZyUkxEYmhaUlY2MFdEV3ByS0hxM3MwSXItbnV5VG5ZdnZQMU14YlBObFZlS2ViZFl2YmpBREI5QkI0YzdjbFM2aDE4Zw?oc=5",
-      "fonte": "Sportcal",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "15:49",
-      "ts": 1797950969,
-      "canali": [
-        "ABEMA (JP)"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "NFL gratis: come vedere la partita della settimana su DAZN",
       "titolo_orig": "NFL gratis: cómo ver el partido de la semana en DAZN",
       "riassunto": "DAZN",
@@ -1020,6 +1004,22 @@
         "Canal+"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Milan-Como in chiaro e in esclusiva: Dazn prepara un altro weekend di grande calcio",
+      "titolo_orig": "",
+      "riassunto": "La Gazzetta dello Sport",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd19LODZlbkxLczJSX1d0cGcxUVppOU5MWHpFa002YkI5YlY4Z1dZU3hzSG5TZlF4blhaYTRsaVAzSWRGdkI1RDhRd0RVaDUtOUJwSnJTU0FVUC1xXzZ1dnc3aTRaVFYwUnhYVXFuTFN1ZFNidzJucm0wZVZCNFNlWXljOWJQelpTMHdfbXR5eXNvVkNxN1VQS2NxeWJOdE42czd1b0V1bUUwMkxIbEZrblczemVsbTZoZzBVWkhOS1BqajRXRDc0a3dHUUl3Xzd1VVhXWE9YaEZwSTVM0gHiAUFVX3lxTE1oVWoxVldtZEVuYlV0eWFPVWN6MVJCT0VFNVNoSERwNVpWU2tqb29IcEFkQmtVc2FZc21JdExDV2xNRHhlYjdsQlJKbmF2VXViX2JuSEl3ZWlDcEpHSXdUcHB5c0RuemZUNEUwbThHcndMWDFVM1gyNGNzS3dFUmdoeFhQNS0zVFFUMHFRTGRkRjBwZHQyWmNGUVVNSGFldWxFQ1NWUTF0WERzRWZrSUhnb2tNQ05GVHNRaEtrMFlaWUw3Z2JmUERpZWxBYkxGazd0eXNqQUpmNFhtQTBJbU91VlE?oc=5",
+      "fonte": "La Gazzetta dello Sport",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "18/12/2026",
+      "ora_str": "17:18",
+      "ts": 1797610703,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
     }
   ]
 }

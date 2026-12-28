@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T18:53:03.064982+00:00",
+  "generated_at_utc": "2026-12-28T18:57:55.046533+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -1100,6 +1100,176 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "finlandia_eurosport_1_fi",
+      "name": "Eurosport 1 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.fi/"
+    },
+    {
+      "id": "finlandia_eurosport_2_fi",
+      "name": "Eurosport 2 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.fi/"
+    },
+    {
+      "id": "finlandia_mtv_urheilu_1",
+      "name": "MTV Urheilu 1",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mtv.fi/"
+    },
+    {
+      "id": "finlandia_mtv_urheilu_2",
+      "name": "MTV Urheilu 2",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mtv.fi/"
+    },
+    {
+      "id": "finlandia_mtv_urheilu_3",
+      "name": "MTV Urheilu 3",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mtv.fi/"
+    },
+    {
+      "id": "finlandia_v_sport_1_fi",
+      "name": "V Sport 1 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_football_fi",
+      "name": "V Sport Football FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_golf_fi",
+      "name": "V Sport Golf FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_live_1_fi",
+      "name": "V Sport Live 1 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_live_2_fi",
+      "name": "V Sport Live 2 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_live_3_fi",
+      "name": "V Sport Live 3 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_live_4_fi",
+      "name": "V Sport Live 4 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_live_5_fi",
+      "name": "V Sport Live 5 FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_premium_fi",
+      "name": "V Sport Premium FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_ultra_hd_fi",
+      "name": "V Sport Ultra HD FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_v_sport_vinter_fi",
+      "name": "V Sport Vinter FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_yle_tv1",
+      "name": "Yle TV1",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://areena.yle.fi/tv/ohjelmat/yle-tv1"
     },
     {
       "id": "finlandia_yle_tv2",
@@ -3602,6 +3772,66 @@
       "link": "https://www.tvnz.co.nz/livetv"
     },
     {
+      "id": "olanda_espn_1_nl",
+      "name": "ESPN 1 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.espn.nl/"
+    },
+    {
+      "id": "olanda_espn_2_nl",
+      "name": "ESPN 2 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.espn.nl/"
+    },
+    {
+      "id": "olanda_espn_3_nl",
+      "name": "ESPN 3 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.espn.nl/"
+    },
+    {
+      "id": "olanda_espn_4_nl",
+      "name": "ESPN 4 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.espn.nl/"
+    },
+    {
+      "id": "olanda_eurosport_1_nl",
+      "name": "Eurosport 1 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.nl/"
+    },
+    {
+      "id": "olanda_eurosport_2_nl",
+      "name": "Eurosport 2 NL",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": true,
+      "link": "https://www.eurosport.nl/"
+    },
+    {
       "id": "olanda_nos_nl",
       "name": "NOS.nl",
       "country": "Olanda",
@@ -3622,6 +3852,16 @@
       "link": "https://npo.nl/start/live/npo-1"
     },
     {
+      "id": "olanda_npo_2",
+      "name": "NPO 2",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://npo.nl/start/live/npo-2"
+    },
+    {
       "id": "olanda_npo_3",
       "name": "NPO 3",
       "country": "Olanda",
@@ -3630,6 +3870,76 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://npo.nl/start/live/npo-3"
+    },
+    {
+      "id": "olanda_ziggo_sport_1",
+      "name": "Ziggo Sport 1",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_2",
+      "name": "Ziggo Sport 2",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_3",
+      "name": "Ziggo Sport 3",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_4",
+      "name": "Ziggo Sport 4",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_5",
+      "name": "Ziggo Sport 5",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_6",
+      "name": "Ziggo Sport 6",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
+    },
+    {
+      "id": "olanda_ziggo_sport_free",
+      "name": "Ziggo Sport Free",
+      "country": "Olanda",
+      "tz": "Europe/Amsterdam",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ziggosport.nl/"
     },
     {
       "id": "polonia_canal_plus_sport_2_pl",

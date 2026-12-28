@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T18:53:03.064982Z",
+  "generated_at_utc": "2026-12-28T18:57:55.046533Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -430,6 +430,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_3_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -1164,6 +1170,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_espn",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1221,6 +1233,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_4",
@@ -1413,6 +1431,12 @@
         },
         {
           "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "olanda_ziggo_sport_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1840,6 +1864,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "olanda_espn_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_nova_sport_5_cz",
           "tier": "pay",
           "pre_game_min": 5,
@@ -1969,6 +1999,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "olanda_espn_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 1,
@@ -2075,6 +2111,12 @@
         },
         {
           "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -2194,6 +2236,12 @@
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -2490,6 +2538,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_espn",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2660,6 +2714,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "finlandia_v_sport_1_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_canal_plus_live_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2799,6 +2859,12 @@
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_v_sport_premium_fi",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3092,6 +3158,18 @@
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_v_sport_football_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_v_sport_ultra_hd_fi",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3393,6 +3471,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "olanda_ziggo_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "romania_digi_sport_1",
           "tier": "free",
           "pre_game_min": 0,
@@ -3462,6 +3546,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_espn",
@@ -4004,6 +4094,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_espn",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4272,6 +4368,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "olanda_espn_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "rep_ceca_nova_sport_6_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4428,6 +4530,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_espn",
@@ -5045,6 +5153,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "finlandia_v_sport_premium_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5525,6 +5639,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_espn",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5568,6 +5688,18 @@
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_v_sport_football_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_v_sport_ultra_hd_fi",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5732,6 +5864,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "finlandia_v_sport_1_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_canal_plus_live_4",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5849,6 +5987,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
