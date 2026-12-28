@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:47:16.549215Z",
+  "generated_at_utc": "2026-12-28T19:57:27.569417Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 143,
@@ -1350,7 +1350,7 @@
       "home": "Maritimo",
       "away": "Braga",
       "venue": "Estádio do Marítimo",
-      "note": "Classifica: Maritimo 17ª (9 pt, -15) vs Braga 6ª (24 pt, +3) • Impianto: Estádio do Marítimo (Funchal)",
+      "note": "Classifica: Maritimo 17ª (9 pt, -17) vs Braga 5ª (27 pt, +5) • Impianto: Estádio do Marítimo (Funchal)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1426,7 +1426,7 @@
       "home": "Gil Vicente",
       "away": "Arouca",
       "venue": "Estádio Cidade de Barcelos",
-      "note": "Classifica: Gil Vicente 5ª (24 pt, +1) vs Arouca 7ª (23 pt, +4) • Scontro diretto • Impianto: Estádio Cidade de Barcelos",
+      "note": "Classifica: Gil Vicente 6ª (24 pt, +1) vs Arouca 7ª (23 pt, +4) • Scontro diretto • Impianto: Estádio Cidade de Barcelos",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2796,6 +2796,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2920,6 +2926,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },

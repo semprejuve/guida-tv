@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:47:16.549215Z",
+  "generated_at_utc": "2026-12-28T19:57:27.569417Z",
   "sample_count": 159,
   "rejected": [
     {
@@ -288,6 +288,16 @@
       "time": "18:30",
       "sport": "Calcio",
       "title": "LaLiga Futures 1/4 de Final Juventus Academy At. Madrid Academy",
+      "channel": "Teledeporte",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "LaLiga Futures 1/4 de Final Juventus Academy At. Madrid Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -348,8 +358,28 @@
       "time": "12:00",
       "sport": "Calcio",
       "title": "LaLiga Futures Semifinales Juventus Academy Real Madrid Academy",
+      "channel": "Teledeporte",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "LaLiga Futures Semifinales Juventus Academy Real Madrid Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:45",
+      "sport": "Calcio",
+      "title": "LaLiga Futures Semifinales PSG Academy TBD",
+      "channel": "Teledeporte",
+      "country": "Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
@@ -365,39 +395,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "19:30",
-      "sport": "Calcio",
-      "title": "LaLiga Futures 3er Puesto",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "LaLiga Futures Final",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Premier League Tottenham Brighton",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
-      "title": "Live & Upcoming Cricket",
+      "title": "Auckland Aces v Northern Brave M",
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
