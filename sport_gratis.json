@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 21:24",
+  "aggiornato": "28/12/2026 21:27",
   "totale": 60,
   "notizie": [
     {
@@ -128,22 +128,6 @@
       "data_str": "28/12/2026",
       "ora_str": "11:26",
       "ts": 1798453601,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN Freemium Il programma di distribuzione gratuita di questa settimana, i programmi consigliati e come registrarsi",
-      "titolo_orig": "DAZN Freemium(フリーミアム)今週の無料配信予定・おすすめ番組・登録方法",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFd1eVhPMUtyMWlYVXhqLXhySjBkS0dob0dHdHBCT3htc3p2bmhPR20xbjFFTGVxbGVnVktlUWpYY2doeDd5RnRtNWJqN2k3dFMyaE9LRlNZSlhFelJqMDRILVlyWXFyZjdaVGstekpvQUJoUXBoc21wem45eXQxd3hZUmR3WWlZeXNOUG1aMW5oMGtwT0d5UU5tLUU2Zy1VMjBMQVptdWpSZw?oc=5",
-      "fonte": "DAZN",
-      "categoria": "🇯🇵 DAZN JP",
-      "canali": [
-        "DAZN JP Free"
-      ],
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "09:48",
-      "ts": 1798447737,
       "lingua": "Tradotta IT"
     },
     {
@@ -440,9 +424,9 @@
       "riassunto": "Costante",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CRXFGOGJwNWpjWUpPNVhRUVJ0aHZpMW84YkFYcnBXbW1jMmtlR3hhXzB3Sk5TLWotelE0WEhFM2ZzekNobGNZNXdnT0QyZjhlTGN4Q2ZTY1FPWUpGdzRRZ194MlZFOUtxY3hBVGdGRzVLTDdlR21XaC13ZTk?oc=5",
       "fonte": "Steady",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "27/12/2026",
@@ -744,9 +728,9 @@
       "riassunto": "DAZN",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "24/12/2026",
@@ -960,6 +944,22 @@
       "data_str": "23/12/2026",
       "ora_str": "12:44",
       "ts": 1798026252,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN sorprende questo Natale: sette giorni di calcio, basket e tanto altro completamente gratuiti",
+      "titolo_orig": "DAZN da la sorpresa esta Navidad: siete días de fútbol, baloncesto y mucho más completamente gratis",
+      "riassunto": "SEGNO",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWENMLXh5SS1lcFJ4cWtKNXk4TzlrYlBjM25KaUJITjNaRkpyamY3RnJWU1lhYWF0M3g0dkJLYXVVUFUzYzdILWJlT25WYkRvM0xxNG9wcEwyVzRqRDNqckRQTXRraDdpR2NnUjZMOUdBZTd4ZXhDNU83aGlPdmM4RURLTW5XUExSdWk1YzcyN0J6RWk3QUNZNWE5bVbSAZwBQVVfeXFMT3BlY0ZlNTZWWDQ4YWx0Z2hJbXhER1NqemYtUkNia2wwdVNTWFZwWEZpSTJzVzFnazI3bVhWR3FmTTM4VEVCTjdiaW1RNWU5U0FfczVCMExJeWZBQUp2QTBOOTA4dVE1NnpMcUZkZ1UtRW5zVHd1ZHFGSk4xT0NjM0NQRmY3YzlyWDdsaGpRLWxLSi1GTlgtS05RU3FY?oc=5",
+      "fonte": "MARCA",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "12:19",
+      "ts": 1798024744,
       "lingua": "Tradotta IT"
     }
   ]
