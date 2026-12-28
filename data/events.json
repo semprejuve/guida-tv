@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:23:34.462466Z",
+  "generated_at_utc": "2026-12-28T19:28:18.251660Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -1277,6 +1277,12 @@
       "note": "Classifica: Maritimo 17ª (9 pt, -15) vs Braga 6ª (24 pt, +3) • Impianto: Estádio do Marítimo (Funchal)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "francia_bein_sports_max_4",
           "tier": "pay",
