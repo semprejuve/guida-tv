@@ -318,7 +318,6 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
             if t_norm and k_tnorm and t_norm == k_tnorm:
                 merged_into = k_ev
                 break
-            # Fonde card senza separatore (es. "Liga Endesa ... UCAM Murcia CB Joventut Badalona") con "Mourthia - Badalona"
             if (pair and not k_pair and _fuzzy_title_matches_pair(ev, k_ev)) or (
                 k_pair and not pair and _fuzzy_title_matches_pair(k_ev, ev)
             ):
@@ -334,6 +333,11 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
             if not merged_into.home and ev.home:
                 merged_into.home = ev.home
                 merged_into.away = ev.away
+        elif ev.validation == "editorial_live" and ev.sport == "Tennis" and set(ev.broadcasts.keys()) == {"italia_netflix"} and any(
+            k_ev.sport == "Tennis" and k_ev.validation == "fixture_exact" and "six kings" in k_ev.competition.lower() and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 15 * 60
+            for k_ev, _, _ in kept_meta
+        ):
+            continue
         else:
             kept.append(ev)
             kept_meta.append((ev, pair, t_norm))
@@ -421,7 +425,6 @@ def match_and_validate(
         if s.source_key != "fotmob_tv":
             return ""
         t_list = list(set(target_pairs))
-        # Tollera traslitterazioni fonetiche dal greco (es. "Chal - Lids", "Kovedri - bredford")
         thr = 40 if s.country == "Grecia" else 75
         for b_dt, b_sp, b_pair, b_title in epg_live_busy.get(s.channel_id, []):
             if abs((s.start_utc - b_dt).total_seconds()) <= 20 * 60:
@@ -707,6 +710,29 @@ def match_and_validate(
                     time_dist = 0.0
                 sess_penalty = 0 if (not sl.session_tag or not s.session_tag or sl.session_tag == s.session_tag) else 1
                 scored_slots.append((sess_penalty, time_dist, sl))
+
+            # Fallback sicuro per titoli EPG generici (es. Rai 2 "Sci Alpino maschile", Peacock/CBC "Slalom (Women)")
+            if not scored_slots and not s.venue_tokens and s.sport in _WINTER_SPORTS | {"Ciclismo"} and s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem", "Eurosport 1 IT", "Eurosport 2 IT", "ORF 1", "RSI La 2", "SRF 2", "RTS 2"):
+                gen_ok = [
+                    sl for sl in active_slots
+                    if (not sl.subdisc or not s_subdisc or sl.subdisc == s_subdisc)
+                    and (not sl.start_utc or -60.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 90.0)
+                    and _winter_hour_ok(s.start_utc, cfg, low_all)
+                    and (s.has_live_flag or s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem"))
+                    and re.search(r"\b(?:coppa\s+del\s+mondo|world\s+cup|slalom|downhill|super[\s-]?g|discesa|gigante|salto|ski\s+jumping|ciclocross|tour\s+de\s+ski)\b", low_all)
+                ]
+                uniq_venues = {sl.competition for sl in gen_ok}
+                if len(uniq_venues) == 1:
+                    scored_slots = [(0, 0.0, gen_ok[0])]
+                elif len(gen_ok) > 1:
+                    if re.search(r"\b(?:donne|femminile|women|ladies)\b", low_all):
+                        w_hits = [sl for sl in gen_ok if re.search(r"\b(?:gosau|semering|kranjska|donne|women)\b", f"{sl.competition} {sl.raw}".lower())]
+                        if len({sl.competition for sl in w_hits}) == 1:
+                            scored_slots = [(0, 0.0, w_hits[0])]
+                    elif re.search(r"\b(?:uomini|maschile|men)\b", low_all):
+                        m_hits = [sl for sl in gen_ok if re.search(r"\b(?:bormio|adelboden|wengen|uomini|men)\b", f"{sl.competition} {sl.raw}".lower())]
+                        if len({sl.competition for sl in m_hits}) == 1:
+                            scored_slots = [(0, 0.0, m_hits[0])]
 
             if not scored_slots:
                 _reject(s, "venue_or_session_mismatch")
