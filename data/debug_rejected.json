@@ -1,29 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T17:59:41.339008Z",
-  "sample_count": 159,
+  "generated_at_utc": "2026-12-28T18:03:44.750848Z",
+  "sample_count": 157,
   "rejected": [
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Hull City - Leeds United",
-      "channel": "Nova Sports News",
-      "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Calcio: Chal - Lids"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Coventry City - Brentford",
-      "channel": "Nova Sports News",
-      "country": "Grecia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Calcio: Kovedri - bredford"
-    },
     {
       "date": "2026-12-28",
       "time": "19:00",

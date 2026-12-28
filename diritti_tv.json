@@ -1,7 +1,23 @@
 {
-  "aggiornato": "28/12/2026 19:02",
+  "aggiornato": "28/12/2026 19:06",
   "totale": 65,
   "notizie": [
+    {
+      "titolo": "ARD e ZDF con programmi speciali sull'attacco statunitense a Cuba",
+      "titolo_orig": "ARD & ZDF mit Sondersendungen zum US-Angriff auf Kuba",
+      "riassunto": "Sia Das Erste che ZDF riferiranno stasera in brevi programmi speciali sull'attacco militare statunitense a Cuba. Ciò si ripercuote sull'inizio della messa in onda di altri programmi in prima serata.",
+      "url": "https://www.dwdl.de/nachrichten/109102/ard__zdf_mit_sondersendungen_zum_usangriff_auf_kuba/",
+      "fonte": "DWDL.de",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "17:21",
+      "ts": 1798474860,
+      "canali": [
+        "RTL / ARD / ZDF"
+      ],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
       "titolo_orig": "",
@@ -13,6 +29,22 @@
       "data_str": "28/12/2026",
       "ora_str": "16:21",
       "ts": 1798471260,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "La Serie A su DAZN fino al 2031? Lotito ha chiesto di prorogare i diritti TV senza una nuova gara",
+      "titolo_orig": "",
+      "riassunto": "Tre ordini del giorno alla manovra propongono anche diritti sui dati delle partite e un’apertura alla pubblicità indiretta delle scommesse. Per ora sono solo richieste al Governo... Leggi tutto",
+      "url": "https://www.dday.it/redazione/60035/la-serie-a-su-dazn-fino-al-2031-lotito-ha-chiesto-di-prorogare-i-diritti-tv-senza-una-nuova-gara",
+      "fonte": "DDay.it",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "14:44",
+      "ts": 1798465440,
       "canali": [
         "DAZN"
       ],
@@ -175,6 +207,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Helene Fischer vince davanti alla coppia ARD e Jauch",
+      "titolo_orig": "Helene Fischer siegt vor ARD-Zweiteiler und Jauch",
+      "riassunto": "Helene Fischer ha riportato la ZDF alla vittoria in prima serata il giorno di Natale dopo la pausa dell'anno scorso. Le due parti dell'ARD \"Un posto che si chiama casa\" e \"Chi vuol essere milionario?\" si sono sistemati dietro di esso.",
+      "url": "https://www.dwdl.de/zahlenzentrale/109083/helene_fischer_siegt_vor_ardzweiteiler_und_jauch_/",
+      "fonte": "DWDL.de",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "08:56",
+      "ts": 1798271760,
+      "canali": [
+        "RTL / ARD / ZDF"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "LaLiga e OneFootball portano LALIGA TV in Sud Africa",
       "titolo_orig": "LaLiga, OneFootball bring LALIGA TV to South Africa",
       "riassunto": "OneFootball e LaLiga hanno annunciato una nuova partnership per portare LALIGA TV in Sud Africa attraverso OneFootball TV, distribuito in collaborazione con Vodacom, con PM Connect che supporta marketing, distribuzione e fatturazione degli abbonamenti. Dalla diciottesima giornata (2 gennaio 2027) in poi, gli appassionati di calcio sudafricani potranno guardare tutte le partite della Liga in diretta...",
@@ -200,6 +248,38 @@
       "ora_str": "18:40",
       "ts": 1798220402,
       "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "\"Santa Claus & Co. KG\" porta valutazioni a doppia cifra Super RTL",
+      "titolo_orig": "\"Weihnachtsmann & Co. KG\" beschert Super RTL zweistellige Werte",
+      "riassunto": "Super RTL non ha potuto fare nulla in prima serata, ma ha fatto meglio in alcune parti del giorno. La sera prima «Santa Claus & Co. KG» aveva assegnato alla stazione quote di mercato a due cifre. Bene anche la Disney TV.",
+      "url": "https://www.dwdl.de/zahlenzentrale/109082/weihnachtsmann__co_kg_beschert_super_rtl_zweistellige_werte/",
+      "fonte": "DWDL.de",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:41",
+      "ts": 1798188060,
+      "canali": [
+        "RTL / ARD / ZDF"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "I classici su ARD e ZDF sono forti, ma Horst Lichter è debole",
+      "titolo_orig": "Klassiker bei ARD und ZDF stark, aber Horst Lichter schwächelt",
+      "riassunto": "I classici di Natale hanno attirato ancora una volta ARD e ZDF, ma entrambi i canali hanno faticato in prima serata. Le cose sono andate male per il Magonza, che non ha potuto fare nulla con Horst Lichter e \"Bares für Rares\".",
+      "url": "https://www.dwdl.de/zahlenzentrale/109081/klassiker_bei_ard_und_zdf_stark_aber_horst_lichter_schwaechelt/",
+      "fonte": "DWDL.de",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:23",
+      "ts": 1798186980,
+      "canali": [
+        "RTL / ARD / ZDF"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -310,6 +390,22 @@
         "beIN Sports"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Opzioni strategiche: DAZN sarebbe in trattativa con Disney",
+      "titolo_orig": "Strategische Optionen: DAZN spricht offenbar mit Disney",
+      "riassunto": "DAZN starebbe esaminando diverse opzioni strategiche per il futuro. Oltre ad una possibile vendita o IPO, sul tavolo ci sono anche delle partnership. Secondo un rapporto dovrebbero esserci discussioni anche con la Disney.",
+      "url": "https://www.dwdl.de/nachrichten/109077/strategische_optionen_dazn_spricht_offenbar_mit_disney/",
+      "fonte": "DWDL.de",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "11:26",
+      "ts": 1798107960,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "DAZN esplora una potenziale vendita e tiene colloqui con Disney",
@@ -668,7 +764,7 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cos'è 'Dakar Zone', la programmazione quotidiana del Rally Dakar su DAZN: orari e come vedere la diretta in TV e online",
+      "titolo": "Cos'è 'Zona Dakar', la programmazione quotidiana del Rally Dakar su DAZN: orari e come vedere la diretta in TV e online",
       "titolo_orig": "Qué es 'Zona Dakar’ el programa diario del Rally Dakar en DAZN: horario y cómo ver en directo por TV y online",
       "riassunto": "DAZN",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUEZUa3NRb3VKZ0pqLVlFMk9IYjk3cjNkcUNfZDA5WFlHQmRFdU01U1JucmMzTmYxSUtYMllYS2xqcy1QNkVoTGt6aVBvbng4bUdkekd0REpPcjFTNHBqN2VZeVpSYVlKTE9uVExVUF9qUzRIZ1AzY0FfdzRsSmZxLTNlZ0hHaVhHWFU0TTluVVRsTUlFeWxpLW83RU9UbnRfd0NmdXNRU09QeEg5ZEM3dF9GWFB2RWdHSjlnLWE4SWFKMk5RZGtNYUFMSXlQVWlXcThhZjBNbWlLbWpHbHFoZ19yWFVaVUk?oc=5",
@@ -920,100 +1016,6 @@
       "data_str": "18/12/2026",
       "ora_str": "17:18",
       "ts": 1797610703,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "FC Bayern-Werder Brema è in TV gratuita oggi?",
-      "titolo_orig": "Läuft FC Bayern vs. Werder Bremen heute im Free-TV?",
-      "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbWJuTzJNbS1xUjZZck5VYmNZOXBZWHFTZDZ0VW9KYTJaQU1NbWNVVlF3QmlTYW1MUVNueDhwWTczMnl1cUFURlBMSm9WUkFBcGZ0T3Y1Q2RPVk12LWVXelEwbXZWeWw3d0YxSXRVVWV0NHVKelFlMU9JT1FrYmQ0dXo4UkdXMmprRzNscVFoaVA2OERKb0tsLXROU1VEUHhrTV93Y3Vub2FvY2hmSmMxX3FxWElNcDhO?oc=5",
-      "fonte": "DAZN",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Netflix si assicura i diritti di trasmissione negli Stati Uniti per i Mondiali maschili del 2030 e del 2034",
-      "titolo_orig": "Netflix secures US broadcast rights for 2030 and 2034 Men's World Cups",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWhBWDU3RWR1VThPSGl1ZnNLNGZXdk8zMTdxYTE3OF9jcFJPZHJic2xjcThHVHlLUExReWgySTV1dXFXV2ZqT2ZqRzNhTVlWQ0VaTXBEYkQ0WGIyS21lT0J4dkYtZ1pvS3RQSnh6b1FmMFZBU3AxQ3RxOXhpajdyMkZGZC1qQUJHWE5RZHVXSWs0eDREZEE?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Netflix si aggiudica i diritti di trasmissione della Coppa del Mondo con un mega accordo da 4 miliardi di dollari - The Mirror US - Notizie, sport, celebrità e spettacolo",
-      "titolo_orig": "Netflix wins World Cup broadcast rights in mega $4 billion deal - The Mirror US - News, Sports, Celebrities and Showbiz",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmZBMkRtQlpCbzRYME9lcTRQSVl2SG5ESkJFSm1ablB4TmVvUE1tNzh1VFA5ZFc0dmNaSjNPOV9zcjBuUENpMTJobXZQdzVXMUE1UFN2eWRvcVVwLXJtTTREOWVMckJ0VWNnQXVudm05UmRGUUpEcWtPVl9mREc4MnhwUdIBiAFBVV95cUxPQWVFbHR0T2NQT0dqbjhvUl8tRmVacWRHM2d2cDBYWk1PZ3hwbFVDdFNHNjlnLTAwUERxeG9NRjhXTVlCSk9ZdHdwZ1lPSlNUSXc1X0NnaXpmMFIxd256UFM5d0xmQzhuN3laTkplbFRVSGJXZGQtS2tCRUNnRTRjcF9tNVVqb0ZR?oc=5",
-      "fonte": "The Mirror US - News, Sports, Celebrities and Showbiz",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "23:36",
-      "ts": 1797546960,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il 2026 in rassegna: l'anno del business sportivo in affari",
-      "titolo_orig": "2026 in review: The sports business year in deals",
-      "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
-      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "11:05",
-      "ts": 1797501944,
-      "canali": [
-        "Disney+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
       "canali": [
         "DAZN"
       ],

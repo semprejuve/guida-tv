@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T17:59:41.339008Z",
+  "generated_at_utc": "2026-12-28T18:03:44.750848Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 144,
+  "count": 141,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -365,29 +365,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-28:juventus-krepsiniocempionulygaunicaja",
-      "start_utc": "2026-12-28T01:20:00Z",
-      "end_utc_est": "2026-12-28T03:25:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "02:20",
-      "sport": "Basket",
-      "competition": "Basketball Champions League",
-      "title": "Krepšinio Čempionų lyga. \"Unicaja\" - \"Juventus\"",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1704,9 +1681,9 @@
       ]
     },
     {
-      "id": "cricket:2026-12-29:new_zealand_tour_of_australia_2026_27_test_day_4",
+      "id": "cricket:2026-12-29:australia_nuova_zelanda_test_day_4",
       "start_utc": "2026-12-28T23:00:00Z",
-      "end_utc_est": "2026-12-29T04:00:00Z",
+      "end_utc_est": "2026-12-29T06:30:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "00:00",
       "sport": "Cricket",
@@ -1842,29 +1819,6 @@
         },
         {
           "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-29:detroitclutch-torontosceptres",
-      "start_utc": "2026-12-29T00:00:00Z",
-      "end_utc_est": "2026-12-29T02:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "01:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Hockey su ghiaccio",
-      "title": "Toronto Sceptres - Detroit Clutch",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3271,6 +3225,12 @@
         },
         {
           "channel_id": "francia_canal_plus_live_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "grecia_nova_sports_news",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5423,6 +5383,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "grecia_nova_sports_news",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_tennis",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6063,6 +6029,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "grecia_magenta_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -6086,29 +6058,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:badalona-mourthia",
-      "start_utc": "2026-12-30T20:00:00Z",
-      "end_utc_est": "2026-12-30T22:05:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "21:00",
-      "sport": "Basket",
-      "competition": "Liga Endesa ACB",
-      "title": "Mourthia - Badalona",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_magenta_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
