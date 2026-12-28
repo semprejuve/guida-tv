@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 21:33",
+  "aggiornato": "28/12/2026 21:39",
   "totale": 35,
   "notizie": [
     {
@@ -97,18 +97,6 @@
       "data_str": "28/12/2026",
       "ora_str": "19:00",
       "ts": 1798480817
-    },
-    {
-      "titolo": "ASVEL, interesse per Patrick Baldwin Jr. della Stella Rossa",
-      "riassunto": "L’ ASVEL Villeurbanne è interessato a Patrick Baldwin Jr., attualmente alla Stella Rossa Belgrado. Lo riferisce il giornalista Chema de Lucas. Il club francese vorrebbe completare l’eventuale operazione prima della scadenza per i trasferimenti tra squadre di EuroLeague. Al momento viene segnalato un interesse, senza indicazioni su un...",
-      "url": "https://sportando.basketball/asvel-interesse-per-patrick-baldwin-jr-della-stella-rossa/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "18:40",
-      "ts": 1798479621
     },
     {
       "titolo": "Niccolò Mannion è lo Spotlight ITA of the Week by Fastweb della LBA Serie A SisalClub 2026/27",
@@ -421,6 +409,18 @@
       "data_str": "27/12/2026",
       "ora_str": "18:00",
       "ts": 1798390800
+    },
+    {
+      "titolo": "Cronaca APU Old Wild West Udine vs Napoli Basketball 13° Giornata",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUkyMjI4LUx0TFN5eXNOTVQ5LUZXTm03ZkxzZndTaWpKanIwN0Q2bkZmd3JzS2d0Qko1Zms5MlR2X0hkQ2lGNkZRZENRaC1QbG5raW9yYmdDUkw0c3dNNVk4b0I2VGktUGJ6QTRrQUJLQU1MbEh0SVJhNjBYdXNMSUtiQTJoajFYc1Z6UnpyTk10ZnVGelE?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "15:27",
+      "ts": 1798381642
     }
   ]
 }

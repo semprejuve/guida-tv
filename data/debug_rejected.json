@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T20:29:30.516111Z",
-  "sample_count": 144,
+  "generated_at_utc": "2026-12-28T20:36:31.030504Z",
+  "sample_count": 147,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -1303,6 +1303,26 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-28",
+      "time": "20:30",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2026-12-29",
       "time": "14:10",
       "sport": "Salto con gli Sci",
@@ -1374,6 +1394,26 @@
     },
     {
       "date": "2026-12-28",
+      "time": "20:30",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile: Gosau: Slalom gigante (1a manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:55",
+      "sport": "Sci Alpino",
+      "title": "Sci Alpino: Coppa del Mondo femminile: Gosau: Slalom gigante (2a manche)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-28",
       "time": "23:30",
       "sport": "Pallavolo",
       "title": "Femminile: 16a giornata: Firenze - Scandicci",
@@ -1391,16 +1431,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:30",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "history_replay"
     },
     {
       "date": "2026-12-30",

@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T20:29:30.516111Z",
+  "updated_at_utc": "2026-12-28T20:36:31.030504Z",
   "retention_days": 30,
-  "count": 290,
+  "count": 299,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -556,6 +556,10 @@
       "start_utc": "2026-12-28T09:00:00Z"
     },
     {
+      "sig": "sci alpino|gigantefemminile1manchedachsteinwestgosau|r1_w",
+      "start_utc": "2026-12-28T09:00:00Z"
+    },
+    {
       "sig": "sci alpino|scialpinocoppadelmondogigantefemminilegosa|w",
       "start_utc": "2026-12-28T09:00:00Z"
     },
@@ -565,6 +569,10 @@
     },
     {
       "sig": "sci alpino|bormio-scialpino|",
+      "start_utc": "2026-12-28T10:30:00Z"
+    },
+    {
+      "sig": "sci alpino|discesaliberamaschilebormio|m",
       "start_utc": "2026-12-28T10:30:00Z"
     },
     {
@@ -584,6 +592,10 @@
       "start_utc": "2026-12-28T12:00:00Z"
     },
     {
+      "sig": "sci alpino|gigantefemminile2manchedachsteinwestgosau|r2_w",
+      "start_utc": "2026-12-28T12:00:00Z"
+    },
+    {
       "sig": "salto con gli sci|skijumpingworldcupwomenshs137qualifyingobe|qual_w",
       "start_utc": "2026-12-28T12:15:00Z"
     },
@@ -598,6 +610,10 @@
     {
       "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
       "start_utc": "2026-12-28T12:30:00Z"
+    },
+    {
+      "sig": "salto con gli sci|garafemminilehs137-oberstdorf|w",
+      "start_utc": "2026-12-28T13:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|kupa-spengler|",
@@ -638,6 +654,10 @@
     {
       "sig": "tennis|tennis|",
       "start_utc": "2026-12-28T16:30:00Z"
+    },
+    {
+      "sig": "salto con gli sci|oberstdorf-qualificazionimaschilihs137|m_qual",
+      "start_utc": "2026-12-28T16:45:00Z"
     },
     {
       "sig": "salto con gli sci|saltocongliscitournedei4trampoliniqualific|qual",
@@ -800,12 +820,24 @@
       "start_utc": "2026-12-29T09:00:00Z"
     },
     {
+      "sig": "sci alpino|slalomfemminile1manchedachsteinwestgosau|r1_w",
+      "start_utc": "2026-12-29T09:00:00Z"
+    },
+    {
       "sig": "sci alpino|bormio-scialpino|",
       "start_utc": "2026-12-29T10:15:00Z"
     },
     {
       "sig": "sci alpino|bormio-scialpino|",
       "start_utc": "2026-12-29T10:30:00Z"
+    },
+    {
+      "sig": "sci alpino|gmaschilebormio-super|m",
+      "start_utc": "2026-12-29T10:30:00Z"
+    },
+    {
+      "sig": "sci alpino|slalomfemminile2manchedachsteinwestgosau|r2_w",
+      "start_utc": "2026-12-29T12:00:00Z"
     },
     {
       "sig": "ciclismo|ciclocrossdonnelitebesanon|w",
@@ -818,6 +850,10 @@
     {
       "sig": "ciclismo|ciclocrossuominilitebesanon|m",
       "start_utc": "2026-12-29T14:00:00Z"
+    },
+    {
+      "sig": "salto con gli sci|garamaschilehs137-oberstdorf|m",
+      "start_utc": "2026-12-29T15:30:00Z"
     },
     {
       "sig": "salto con gli sci|saltocongliscioberstdorf|",
