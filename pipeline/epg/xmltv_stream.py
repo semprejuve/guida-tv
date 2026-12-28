@@ -50,6 +50,11 @@ _DESC_REPLAY_RE = re.compile(
     re.I,
 )
 _DESC_NOT_LIVE_RE = re.compile(r"\b(?:not\s+live|non\s+in\s+diretta|studio\s+live|live\s+from\s+the\s+studio)\b", re.I)
+_EXTRA_LIVE_WORDS_RE = re.compile(
+    r"\b(?:suora\s+l[äa]hetys|suora|direkts[äa]ndning|direkt|tie[šs]raide|tiesiogiai|"
+    r"canl[ıi]|élő|на\s+живо|пряко|во\s+живо|наживо|ζωνταν[άα])\b",
+    re.I,
+)
 _TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
 _QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 _REGION_TAIL_RE = re.compile(r"\s+(?:london|meridian|yorkshire|granada|central|scotland|wales|west|anglia|tyne\s*tees)\b.*$", re.I)
@@ -107,8 +112,8 @@ def _parse_feed_bytes(
     raw_bytes: bytes,
     feed: EpgFeedConfig,
     cfg: AppConfig,
-) -> tuple[list[BroadcastSighting], int, int]:
-    """Ritorna (sightings, matched_count, skipped_prev_shown)."""
+) -> tuple[list[BroadcastSighting], int, int, int]:
+    """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count)."""
     ids_map: dict[str, ChannelConfig] = {}
     alias_map: dict[str, ChannelConfig] = {}
     for ch in feed.channels:
@@ -127,6 +132,7 @@ def _parse_feed_bytes(
 
     matched_ids: dict[str, ChannelConfig] = {}
     sightings: list[BroadcastSighting] = []
+    seen_idx: dict[tuple[str, str, str], int] = {}
     skipped_prev = 0
     root = None
 
@@ -252,11 +258,14 @@ def _parse_feed_bytes(
                 has_live_tag = (
                     native_live
                     or bool(cfg.global_live_re.search(f"{title} {sub}"))
-                    or (bool(cfg.global_live_re.search(desc_head)) and not _DESC_NOT_LIVE_RE.search(desc_head))
+                    or bool(_EXTRA_LIVE_WORDS_RE.search(f"{title} {sub}"))
+                    or (
+                        (bool(cfg.global_live_re.search(desc_head)) or bool(_EXTRA_LIVE_WORDS_RE.search(desc_head)))
+                        and not _DESC_NOT_LIVE_RE.search(desc_head)
+                    )
                 )
 
                 ev_raw = f"{title}: {sub}" if sub and sub.lower() not in title.lower() else title
-                # Estrai coppia PRIMA di tradurre, così la traduzione non altera mai nomi esteri!
                 orig_pair = extract_team_pair(ev_raw, sport)
                 ev_title = _TRAILING_DIR_STREAM_RE.sub("", translate_text_it(ev_raw)).strip(" .,-–—:")
                 if not ev_title:
@@ -265,40 +274,53 @@ def _parse_feed_bytes(
                 pair = orig_pair or extract_team_pair(ev_title, sport)
                 dt_loc = dt_utc.astimezone(cfg.display_tz)
 
-                sightings.append(
-                    BroadcastSighting(
-                        channel_id=ch.id,
-                        channel_name=ch.name,
-                        country=ch.country,
-                        tier=ch.tier,
-                        sport_only=ch.sport_only,
-                        eurosport_strict=ch.eurosport_strict,
-                        link=ch.link,
-                        start_utc=dt_utc,
-                        date_local=dt_loc.strftime("%Y-%m-%d"),
-                        time_local=dt_loc.strftime("%H:%M"),
-                        sport=sport,
-                        competition=sport,
-                        title=ev_title,
-                        source_key=f"epg:{feed.key}",
-                        source_kind="epg_xmltv",
-                        raw_text=full_txt[:280],
-                        xmltv_previously_shown=False,
-                        has_live_flag=has_live_tag,
-                        session_tag=extract_session_tag(full_txt, cfg.multi_session_tokens),
-                        pair=pair,
-                        venue_tokens=extract_venue_tokens(full_txt, sport),
-                    )
+                item = BroadcastSighting(
+                    channel_id=ch.id,
+                    channel_name=ch.name,
+                    country=ch.country,
+                    tier=ch.tier,
+                    sport_only=ch.sport_only,
+                    eurosport_strict=ch.eurosport_strict,
+                    link=ch.link,
+                    start_utc=dt_utc,
+                    date_local=dt_loc.strftime("%Y-%m-%d"),
+                    time_local=dt_loc.strftime("%H:%M"),
+                    sport=sport,
+                    competition=sport,
+                    title=ev_title,
+                    source_key=f"epg:{feed.key}",
+                    source_kind="epg_xmltv",
+                    raw_text=full_txt[:280],
+                    xmltv_previously_shown=False,
+                    has_live_flag=has_live_tag,
+                    session_tag=extract_session_tag(full_txt, cfg.multi_session_tokens),
+                    pair=pair,
+                    venue_tokens=extract_venue_tokens(full_txt, sport),
                 )
+
+                # Deduplica doppioni interni (es. RaiSport + RaiSportHD sullo stesso ch.id)
+                dedup_k = (ch.id, dt_utc.isoformat(), ev_title.lower()[:48])
+                prev_i = seen_idx.get(dedup_k)
+                if prev_i is None:
+                    seen_idx[dedup_k] = len(sightings)
+                    sightings.append(item)
+                else:
+                    prev_it = sightings[prev_i]
+                    if (item.has_live_flag and not prev_it.has_live_flag) or (
+                        item.has_live_flag == prev_it.has_live_flag and len(item.raw_text) > len(prev_it.raw_text)
+                    ):
+                        sightings[prev_i] = item
+
                 _clear_elem(elem, root)
 
-    return sightings, len(sightings), skipped_prev
+    return sightings, len(sightings), skipped_prev, len(matched_ids)
 
 
 async def _fetch_one_feed(
     client: AsyncHttpClient,
     feed: EpgFeedConfig,
     cfg: AppConfig,
+    parse_sem: asyncio.Semaphore,
 ) -> tuple[list[BroadcastSighting], SourceReport]:
     urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
     errs: list[str] = []
@@ -322,9 +344,10 @@ async def _fetch_one_feed(
             errs.append(f"{fname}: {why}")
             continue
         try:
-            t_parse = time.monotonic()
-            sightings, matched_cnt, skipped_prev = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
-            parse_ms = int((time.monotonic() - t_parse) * 1000)
+            async with parse_sem:
+                t_parse = time.monotonic()
+                sightings, matched_cnt, skipped_prev, ch_cnt = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
+                parse_ms = int((time.monotonic() - t_parse) * 1000)
             total_ms += parse_ms
             if matched_cnt > len(best_sightings):
                 best_sightings = sightings
@@ -335,7 +358,7 @@ async def _fetch_one_feed(
                     raw_items=len(best_sightings),
                     latency_ms=total_ms,
                 )
-            errs.append(f"{fname}: {matched_cnt} match (prev-shown:{skipped_prev})")
+            errs.append(f"{fname}: {matched_cnt} match (ch:{ch_cnt}, prev-shown:{skipped_prev})")
         except Exception as e:
             errs.append(f"{fname}: {type(e).__name__}: {e}")
 
@@ -362,7 +385,9 @@ async def _fetch_one_feed(
 async def fetch_all_xmltv_feeds(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
-    tasks = [_fetch_one_feed(client, feed, cfg) for feed in cfg.epg_feeds]
+    # Limita la concorrenza del parsing XML a 2 thread (evita thrashing GIL/RAM su runner 2 vCPU)
+    parse_sem = asyncio.Semaphore(2)
+    tasks = [_fetch_one_feed(client, feed, cfg, parse_sem) for feed in cfg.epg_feeds]
     results = await asyncio.gather(*tasks, return_exceptions=True)
 
     all_sightings: list[BroadcastSighting] = []
