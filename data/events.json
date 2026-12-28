@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T21:40:18.360270Z",
+  "generated_at_utc": "2026-12-28T21:46:32.065844Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 158,
+  "count": 159,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -919,6 +919,12 @@
       "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
       "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "germania_eurosport_2_de",
           "tier": "pay",
@@ -3063,6 +3069,18 @@
       "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
       "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "germania_zdf",
           "tier": "free",
@@ -5346,6 +5364,53 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci:2026-12-30:coppa_del_mondo_fis_four_hills_tournament",
+      "start_utc": "2026-12-30T12:30:00Z",
+      "end_utc_est": "2026-12-30T14:10:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "13:30",
+      "sport": "Salto con gli Sci",
+      "competition": "Coppa del Mondo • FIS Four Hills Tournament",
+      "title": "Salto con gli Sci - FIS Four Hills Tournament",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo FIS di Salto con gli Sci • Coppa del Mondo • FIS Four Hills Tournament.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]

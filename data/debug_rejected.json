@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T21:40:18.360270Z",
-  "sample_count": 232,
+  "generated_at_utc": "2026-12-28T21:46:32.065844Z",
+  "sample_count": 236,
   "rejected": [
     {
       "date": "2026-12-28",
@@ -444,39 +444,9 @@
     },
     {
       "date": "2026-12-28",
-      "time": "17:30",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini Qualifikation (HS 137)",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-28",
       "time": "20:30",
       "sport": "Snooker & Darts",
       "title": "Snooker: English Open: Finale: Ali Carter – Mark Williams",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:00",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini (HS 137)",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini (HS 137)",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -498,6 +468,36 @@
       "sport": "Ciclismo",
       "title": "Cyclocross: Weltcup: Rennen der donne",
       "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "sport": "Ciclismo",
+      "title": "Cyclocross: Weltcup: Rennen der uomini",
+      "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:55",
+      "sport": "Ciclismo",
+      "title": "Cyclocross: Superprestige: Rennen der uomini",
+      "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "14:30",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: UK Championship: Finale",
+      "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "eurosport_unverified"
@@ -623,16 +623,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Hull City - Leeds Utd",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2026-12-28",
       "time": "02:30",
       "sport": "NBA",
@@ -747,6 +737,16 @@
       "time": "00:45",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:15",
+      "sport": "Calcio",
+      "title": "Tutti i gol di Del Piero in Champions",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2321,6 +2321,46 @@
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini (HS 137)",
+      "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "05:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini (HS 137)",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Vierschanzentournee",
+      "channel": "Eurosport 1 AT",
+      "country": "Austria",
+      "source": "epg:Austria",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "05:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: Vierschanzentournee",
+      "channel": "Eurosport 2 AT",
+      "country": "Austria",
+      "source": "epg:Austria",
+      "reason": "winter_off_hours"
     }
   ]
 }
