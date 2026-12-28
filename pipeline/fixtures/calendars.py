@@ -23,11 +23,6 @@ from pipeline.text_utils import (
     translate_team_it,
 )
 
-try:
-    import biathlonresults
-except ImportError:
-    biathlonresults = None
-
 LONDON_TZ = ZoneInfo("Europe/London")
 ET_TZ = ZoneInfo("America/New_York")
 MESI_EN = {
@@ -101,7 +96,6 @@ SIX_KINGS_SLAM_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
 ]
 
 # (start, end, sport, competition, venues, subdisc)
-# NB: Six Kings Slam NON è ripetuto qui perché ha già fixture esatte con orario Netflix (evita repliche mattutine su Sky!).
 VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str], str]] = [
     (date(2026, 12, 27), date(2026, 12, 28), "Snooker & Darts", "British Seniors Open", {"british seniors", "british seniors open", "derby snooker"}, "snooker"),
     (date(2027, 1, 9), date(2027, 1, 23), "Motorsport", "Dakar 2027", {"dakar", "rally raid"}, "dakar"),
@@ -397,59 +391,83 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
     return slots
 
 
-async def fetch_ibu_biathlon(cfg: AppConfig) -> tuple[list[CalendarSlot], SourceReport]:
+async def fetch_biathlon_ics(
+    client: AsyncHttpClient, cfg: AppConfig
+) -> tuple[list[CalendarSlot], SourceReport]:
+    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics (sostituisce biathlonresults in Timeout)."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
-    if biathlonresults is None:
-        return slots, SourceReport(key="ibu_biathlon", kind="fixture", error="biathlonresults non installato")
+    url = "https://biathlonpredictor.eu/kalender.ics"
+    raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
+    if not raw_b:
+        return slots, SourceReport(
+            key="biathlon_ics",
+            kind="fixture",
+            raw_items=0,
+            latency_ms=int((time.monotonic() - t0) * 1000),
+            error=client.last_errors.get(url, "nessuna risposta"),
+        )
 
-    def _run() -> list[CalendarSlot]:
-        out: list[CalendarSlot] = []
-        yr0 = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
-        season = f"{yr0 % 100:02d}{(yr0 + 1) % 100:02d}"
-        win_s = cfg.window_start_local.strftime("%Y-%m-%d")
-        win_e = cfg.window_end_local.strftime("%Y-%m-%d")
-        for ev in (biathlonresults.events(season, level=1) or []):
-            ev_id = ev.get("EventId")
-            s_d = str(ev.get("StartDate") or "")[:10]
-            e_d = str(ev.get("EndDate") or "")[:10]
-            if not ev_id or (e_d and e_d < win_s) or (s_d and s_d > win_e):
-                continue
-            venue = str(ev.get("ShortDescription") or ev.get("Organizer") or "").strip()
-            for comp in (biathlonresults.competitions(ev_id) or []):
-                st_raw = str(comp.get("StartTime") or "").strip()
-                if not st_raw:
-                    continue
-                try:
-                    dt_utc = datetime.fromisoformat(st_raw.replace("Z", "+00:00")).astimezone(timezone.utc)
-                except ValueError:
-                    continue
-                d_loc = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-                if not (win_s <= d_loc <= win_e):
-                    continue
-                desc = str(comp.get("ShortDescription") or "").strip()
-                out.append(
-                    CalendarSlot(
-                        sport="Biathlon & Fondo",
-                        competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon",
-                        date_local=d_loc,
-                        source="ibu_biathlon",
-                        venues=extract_venue_tokens(venue, "Biathlon & Fondo") | {venue.lower()},
-                        subdisc="biathlon",
-                        session_tag=extract_session_tag(desc),
-                        start_utc=dt_utc,
-                        title=f"Biathlon {desc} - {venue}".strip(" -"),
-                        raw=f"Biathlon {desc} {venue}",
-                    )
-                )
-        return out
+    ics = raw_b.decode("utf-8", errors="replace")
+    if "BEGIN:VCALENDAR" not in ics:
+        return slots, SourceReport(
+            key="biathlon_ics",
+            kind="fixture",
+            raw_items=0,
+            latency_ms=int((time.monotonic() - t0) * 1000),
+            error="formato .ics non valido",
+        )
 
-    err = ""
-    try:
-        slots = await asyncio.wait_for(asyncio.to_thread(_run), timeout=20.0)
-    except Exception as e:
-        err = f"{type(e).__name__}: {e}".strip()
-    return slots, SourceReport(key="ibu_biathlon", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000), error=err)
+    win_s = cfg.window_start_local.strftime("%Y-%m-%d")
+    win_e = cfg.window_end_local.strftime("%Y-%m-%d")
+    unfolded = re.sub(r"\r?\n[ \t]", "", ics)
+    for blk in unfolded.split("BEGIN:VEVENT")[1:]:
+        body = blk.split("END:VEVENT")[0]
+        m_dt = re.search(r"DTSTART(?:;([^:\r\n]+))?:([0-9]{8}T[0-9]{6}Z?)", body)
+        m_sum = re.search(r"SUMMARY(?:;[^:\r\n]+)?:([^\r\n]+)", body)
+        if not m_dt or not m_sum:
+            continue
+        raw_dt, params = m_dt.group(2), m_dt.group(1) or ""
+        try:
+            if raw_dt.endswith("Z"):
+                dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+            else:
+                m_tz = re.search(r"TZID=([^;:]+)", params)
+                tz_src = ZoneInfo(m_tz.group(1)) if m_tz else cfg.display_tz
+                dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%S").replace(tzinfo=tz_src).astimezone(timezone.utc)
+        except Exception:
+            continue
+        d_loc = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        if not (win_s <= d_loc <= win_e):
+            continue
+        summary = m_sum.group(1).replace("\\,", ",").strip()
+        m_loc = re.search(r"LOCATION(?:;[^:\r\n]+)?:([^\r\n]+)", body)
+        venue = (m_loc.group(1).replace("\\,", ",").strip() if m_loc else "")
+        v_txt = f"{venue} {summary}".strip()
+        v_toks = extract_venue_tokens(v_txt, "Biathlon & Fondo")
+        if venue:
+            v_toks.add(venue.lower())
+        slots.append(
+            CalendarSlot(
+                sport="Biathlon & Fondo",
+                competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon",
+                date_local=d_loc,
+                source="biathlon_ics",
+                venues=v_toks,
+                subdisc="biathlon",
+                session_tag=extract_session_tag(summary),
+                start_utc=dt_utc,
+                title=f"Biathlon {summary}",
+                raw=f"Biathlon {summary} {venue}".strip(),
+            )
+        )
+
+    return slots, SourceReport(
+        key="biathlon_ics",
+        kind="fixture",
+        raw_items=len(slots),
+        latency_ms=int((time.monotonic() - t0) * 1000),
+    )
 
 
 async def fetch_fisi_db(
@@ -478,7 +496,6 @@ async def fetch_fisi_db(
             if d_fin < win_ini or d_ini > win_fin:
                 continue
             denom, liv, sett, spec, loc = cols[3], cols[4].lower(), cols[5].lower(), cols[6], cols[7]
-            # Alcune righe FISI saltano "Specifica settore": cols[6] è la località e cols[7] è "00118 - SC BORMIO"
             if re.match(r"^(?:\d{4,6}\s*-|\()", loc) and spec and spec.lower() not in _FISI_SECTOR_MAP:
                 loc = spec
             dl_low = f"{denom} {liv} {spec} {loc}".lower()
@@ -731,7 +748,6 @@ async def fetch_lvf_a1_html(
             continue
         seen_ids.add(fx_id)
         venue = cols[-2] if len(cols) >= 5 else ""
-        # LVF A1 Fineco 2026/27: tutte su DAZN IT (streaming app), selezioni Rai Sport / YouTube LVF (NO VBTV!)
         tv_tags = _extract_it_tv_tags(note_col or row_txt, allow_vbtv=False, allow_lvf_yt=True) | {"DAZN IT"}
         out.append(
             Fixture(
@@ -853,7 +869,6 @@ async def fetch_lba_italy(
     seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
     errs: list[str] = []
 
-    # 1) Auto-discovery championship ID stagione corrente (fallback 602 = Regular Season 2026/27)
     champ_id = 602
     cs_url = "https://www.legabasket.it/api/v1/championships?items=50&cs_id=1&page=1"
     cs_txt = await client.get_text(cs_url, timeout=10.0, headers=api_headers)
@@ -870,8 +885,7 @@ async def fetch_lba_italy(
                 cid = ch.get("id") or ch.get("championship_id")
                 if not str(cid).isdigit():
                     continue
-                yr_val = ch.get("year")
-                yr_match = (str(yr_val) == str(seas_yr))
+                yr_match = str(ch.get("year")) == str(seas_yr)
                 focus = bool(ch.get("focus_on"))
                 is_rs = str(ch.get("ctype_code") or "").upper() == "RS" or "regular season" in str(ch.get("full_name") or "").lower()
                 is_po = str(ch.get("ctype_code") or "").upper() == "PO" or "play off" in str(ch.get("full_name") or "").lower()
@@ -882,7 +896,6 @@ async def fetch_lba_italy(
         except json.JSONDecodeError:
             pass
 
-    # 2) Giornata corrente (senza param d) + giornate adiacenti per coprire l'intera finestra di 3 giorni
     cal_base = f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={champ_id}"
     cur_txt = await client.get_text(cal_base, timeout=12.0, headers=api_headers)
     cur_day: int | None = None
@@ -947,7 +960,6 @@ async def fetch_lba_italy(
     elif cal_base in client.last_errors:
         errs.append(client.last_errors[cal_base])
 
-    # 3) Fallback HTML __NEXT_DATA__ solo se l'API non ha risposto/ha fallito
     if not out and errs:
         html_url = "https://www.legabasket.it/calendario"
         html = await client.get_text(html_url, timeout=12.0, impersonate=True)
@@ -1076,19 +1088,19 @@ async def fetch_all_calendars(
     static_slots = build_verified_static_slots(cfg)
     wjc_fx = build_world_juniors_fixtures(cfg)
     sks_fx = build_six_kings_slam_fixtures(cfg)
-    (ibu_slots, ibu_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (lvf_fx, lvf_rep), (lba_fx, lba_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
-        fetch_ibu_biathlon(cfg),
+    (bio_slots, bio_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (lvf_fx, lvf_rep), (lba_fx, lba_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
+        fetch_biathlon_ics(client, cfg),
         fetch_fisi_db(client, cfg),
         fetch_superlega_ics(client, cfg),
         fetch_lvf_a1_html(client, cfg),
         fetch_lba_italy(client, cfg),
         fetch_epcr_rugby_bbc(client, cfg),
     )
-    return wjc_fx + sks_fx + sl_fx + lvf_fx + lba_fx + epcr_fx, static_slots + ibu_slots + fisi_slots, [
+    return wjc_fx + sks_fx + sl_fx + lvf_fx + lba_fx + epcr_fx, static_slots + bio_slots + fisi_slots, [
         SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots)),
         SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
         SourceReport(key="six_kings_slam", kind="fixture", raw_items=len(sks_fx)),
-        ibu_rep,
+        bio_rep,
         fisi_rep,
         sl_rep,
         lvf_rep,
