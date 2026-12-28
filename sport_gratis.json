@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 22:47",
+  "aggiornato": "28/12/2026 22:51",
   "totale": 60,
   "notizie": [
     {
@@ -675,22 +675,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
-      "titolo_orig": "",
-      "riassunto": "Pianeta Serie B",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
-      "fonte": "Pianeta Serie B",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798185600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione",
       "titolo_orig": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
       "riassunto": "Gigantes del Basket",
@@ -701,6 +685,22 @@
         "DAZN App Gratis (ES)"
       ],
       "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798185600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
+      "titolo_orig": "",
+      "riassunto": "Pianeta Serie B",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
+      "fonte": "Pianeta Serie B",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
       "data_str": "25/12/2026",
       "ora_str": "09:00",
       "ts": 1798185600,
