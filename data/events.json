@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T17:55:52.632871Z",
+  "generated_at_utc": "2026-12-28T17:59:41.339008Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 141,
+  "count": 144,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -597,6 +597,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-28:inghilterra-sudafrica",
+      "start_utc": "2026-12-28T08:00:00Z",
+      "end_utc_est": "2026-12-28T15:30:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "09:00",
+      "sport": "Cricket",
+      "competition": "England tour of South Africa 2026/27 • Day 3",
+      "title": "Sudafrica - Inghilterra",
+      "home": "Sudafrica",
+      "away": "Inghilterra",
+      "venue": "SuperSport Park, Centurion",
+      "note": "Impianto: SuperSport Park, Centurion",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-28:adelaidestrikers-brisbaneheat",
       "start_utc": "2026-12-28T08:15:00Z",
       "end_utc_est": "2026-12-28T13:15:00Z",
@@ -620,25 +649,43 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:scialpinocoppadelmondogigantefemminilegosa_w",
+      "id": "sci_alpino:2026-12-28:coppa_del_mondo_dachstein_west_gosau",
       "start_utc": "2026-12-28T09:00:00Z",
       "end_utc_est": "2026-12-28T10:30:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "10:00",
       "sport": "Sci Alpino",
-      "competition": "Sci Alpino",
-      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, prima manche",
+      "competition": "Coppa del Mondo • Dachstein West / Gosau",
+      "title": "Sci Alpino - Dachstein West / Gosau",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "editorial_live",
+      "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_hbo_max_it",
@@ -651,29 +698,137 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:scialpinocoppadelmondodiscesamaschilebormi_m",
+      "id": "sci_alpino:2026-12-28:coppa_del_mondo_bormio",
       "start_utc": "2026-12-28T10:30:00Z",
       "end_utc_est": "2026-12-28T12:00:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "11:30",
       "sport": "Sci Alpino",
-      "competition": "Sci Alpino",
-      "title": "Sci alpino, Coppa del Mondo: discesa maschile Bormio",
+      "competition": "Coppa del Mondo • Bormio",
+      "title": "Sci Alpino - Bormio",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "editorial_live",
+      "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_hbo_max_it",
@@ -686,49 +841,169 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:skijumpingworldcupwomenshs137qualifyingobe_qual_w",
-      "start_utc": "2026-12-28T12:15:00Z",
-      "end_utc_est": "2026-12-28T13:55:00Z",
+      "id": "salto_con_gli_sci:2026-12-28:coppa_del_mondo_engelberg",
+      "start_utc": "2026-12-28T11:30:00Z",
+      "end_utc_est": "2026-12-28T13:10:00Z",
       "date_rome": "2026-12-28",
-      "time_rome": "13:15",
+      "time_rome": "12:30",
       "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Ski Jumping World Cup Women's HS137 Qualifying - Oberstdorf, Germany 12:15 Ski Jumping World Cup",
+      "competition": "Coppa del Mondo • Engelberg",
+      "title": "Salto con gli Sci - Engelberg",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "editorial_live",
+      "validation": "calendar_venue",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_tnt_sports_4",
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_eurosport_2_at",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:saltocongliscifemminiletournedei4trampolin_qual_w",
+      "id": "salto_con_gli_sci:2026-12-28:coppa_del_mondo_oberstdorf",
       "start_utc": "2026-12-28T12:30:00Z",
       "end_utc_est": "2026-12-28T14:10:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "13:30",
       "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Salto con gli sci femminile, Tournée dei 4 Trampolini: qualificazione Oberstdorf",
+      "competition": "Coppa del Mondo • Oberstdorf",
+      "title": "Salto con gli Sci - Oberstdorf",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "editorial_live",
+      "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -738,6 +1013,36 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -854,81 +1159,6 @@
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:oberstdorf-skijumpingworldcupwomenshs137_w",
-      "start_utc": "2026-12-28T14:00:00Z",
-      "end_utc_est": "2026-12-28T15:40:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "15:00",
-      "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Ski Jumping World Cup Women's HS137 - Oberstdorf, Germany 14:00 Ski Jumping World Cup",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2026-12-28:saltocongliscifemminiletournedei4trampolin_w",
-      "start_utc": "2026-12-28T14:15:00Z",
-      "end_utc_est": "2026-12-28T15:55:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "15:15",
-      "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Salto con gli sci femminile, Tournée dei 4 Trampolini: gara Oberstdorf",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2026-12-28:skijumpingworldcupmenshs137qualifyingobers_m_qual",
-      "start_utc": "2026-12-28T16:30:00Z",
-      "end_utc_est": "2026-12-28T18:10:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "17:30",
-      "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Ski Jumping World Cup Men's HS137 Qualifying - Oberstdorf, Germany 16:30 Ski Jumping World Cup",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "tennis:2026-12-28:sks_carlosalcaraz-vincentemusettimedvedev",
       "start_utc": "2026-12-28T16:30:00Z",
       "end_utc_est": "2026-12-28T18:30:00Z",
@@ -968,35 +1198,6 @@
       "broadcasts": [
         {
           "channel_id": "italia_netflix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2026-12-28:saltocongliscitournedei4trampoliniqualific_qual",
-      "start_utc": "2026-12-28T16:45:00Z",
-      "end_utc_est": "2026-12-28T18:25:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "17:45",
-      "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Salto con gli sci, Tournée dei 4 Trampolini: qualificazione Oberstdorf",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1499,6 +1700,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-29:new_zealand_tour_of_australia_2026_27_test_day_4",
+      "start_utc": "2026-12-28T23:00:00Z",
+      "end_utc_est": "2026-12-29T04:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "00:00",
+      "sport": "Cricket",
+      "competition": "New Zealand tour of Australia 2026/27 • Test Day 4",
+      "title": "Australia - Nuova Zelanda (Test Day 4)",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2018,6 +2242,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-29:inghilterra-sudafrica",
+      "start_utc": "2026-12-29T08:00:00Z",
+      "end_utc_est": "2026-12-29T15:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "09:00",
+      "sport": "Cricket",
+      "competition": "England tour of South Africa 2026/27 • Day 4",
+      "title": "Sudafrica - Inghilterra",
+      "home": "Sudafrica",
+      "away": "Inghilterra",
+      "venue": "SuperSport Park, Centurion",
+      "note": "Impianto: SuperSport Park, Centurion",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-29:hobarthurricanes-melbournestars",
       "start_utc": "2026-12-29T08:15:00Z",
       "end_utc_est": "2026-12-29T13:15:00Z",
@@ -2036,6 +2289,244 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2026-12-29:coppa_del_mondo_dachstein_west_gosau",
+      "start_utc": "2026-12-29T08:45:00Z",
+      "end_utc_est": "2026-12-29T10:15:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "09:45",
+      "sport": "Sci Alpino",
+      "competition": "Coppa del Mondo • Dachstein West / Gosau",
+      "title": "Sci Alpino - Dachstein West / Gosau",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2026-12-29:coppa_del_mondo_bormio",
+      "start_utc": "2026-12-29T10:15:00Z",
+      "end_utc_est": "2026-12-29T11:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "11:15",
+      "sport": "Sci Alpino",
+      "competition": "Coppa del Mondo • Bormio",
+      "title": "Sci Alpino - Bormio",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_joj_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -2205,6 +2696,125 @@
         },
         {
           "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci:2026-12-29:coppa_del_mondo_oberstdorf",
+      "start_utc": "2026-12-29T15:30:00Z",
+      "end_utc_est": "2026-12-29T17:10:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "16:30",
+      "sport": "Salto con gli Sci",
+      "competition": "Coppa del Mondo • Oberstdorf",
+      "title": "Salto con gli Sci - Oberstdorf",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_eurosport_2_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_info",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4280,6 +4890,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-30:inghilterra-sudafrica",
+      "start_utc": "2026-12-30T08:00:00Z",
+      "end_utc_est": "2026-12-30T15:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "09:00",
+      "sport": "Cricket",
+      "competition": "England tour of South Africa 2026/27 • Day 5",
+      "title": "Sudafrica - Inghilterra",
+      "home": "Sudafrica",
+      "away": "Inghilterra",
+      "venue": "SuperSport Park, Centurion",
+      "note": "Impianto: SuperSport Park, Centurion",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-30:perthscorchers-sydneythunder",
       "start_utc": "2026-12-30T08:15:00Z",
       "end_utc_est": "2026-12-30T13:15:00Z",
@@ -5345,7 +5984,7 @@
       "home": "Dundee United",
       "away": "Celtic",
       "venue": "Tannadice Park",
-      "note": "Classifica: Dundee United 6ª (23 pt, -12) vs Celtic 2ª (44 pt, +28) • Impianto: Tannadice Park (Dundee)",
+      "note": "Classifica: Dundee United 4ª (29 pt, -3) vs Celtic 2ª (44 pt, +28) • Sfida di vertice • Impianto: Tannadice Park (Dundee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
