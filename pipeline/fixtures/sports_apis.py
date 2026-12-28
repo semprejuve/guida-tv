@@ -878,7 +878,6 @@ async def fetch_openligadb(
         return out, SourceReport(key="openligadb", kind="fixture", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error="JSONDecodeError")
 
     seas_yr = cfg.now_local.year if cfg.now_local.month >= 7 else cfg.now_local.year - 1
-    # Sceglie la stagione più recente valida per ciascuna competizione target
     chosen: dict[str, tuple[str, str, str, str]] = {}
     for lg in (all_leagues if isinstance(all_leagues, list) else []):
         if not isinstance(lg, dict):
@@ -936,7 +935,8 @@ async def fetch_openligadb(
             loc = mt.get("location") or {}
             venue = str(loc.get("locationStadium") or "").strip()
             city = str(loc.get("locationCity") or "").strip()
-            rnd = str((mt.get("group") or {}).get("groupName") or "").strip()
+            rnd_raw = str((mt.get("group") or {}).get("groupName") or "").strip()
+            rnd = re.sub(r"^(\d+)\.\s*Spieltag$", r"Giornata \1", rnd_raw, flags=re.I)
             note_parts = []
             if keys[0] in _RIVALRY_TRIVIA:
                 note_parts.append(_RIVALRY_TRIVIA[keys[0]])
