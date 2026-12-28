@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:07:25.563903Z",
+  "generated_at_utc": "2026-12-28T19:23:34.462466Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -5707,6 +5707,12 @@
         {
           "channel_id": "danimarca_tv3_plus_dk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
