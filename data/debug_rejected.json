@@ -1,18 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T19:57:27.569417Z",
-  "sample_count": 159,
+  "generated_at_utc": "2026-12-28T20:04:24.542959Z",
+  "sample_count": 157,
   "rejected": [
-    {
-      "date": "2026-12-28",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Marítimo - Braga",
-      "channel": "TV4 Sportkanalen",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Hockey su ghiaccio: Ishockey: SHL"
-    },
     {
       "date": "2026-12-29",
       "time": "10:00",
@@ -135,16 +124,6 @@
     },
     {
       "date": "2026-12-28",
-      "time": "18:55",
-      "sport": "Calcio",
-      "title": "Foot · Liga Portugal Maritimo – Sporting Braga",
-      "channel": "beIN SPORTS MAX 4",
-      "country": "Francia",
-      "source": "tvsports_fr",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-28",
       "time": "18:30",
       "sport": "Calcio",
       "title": "1/4 de Final Juventus Academy At. Madrid Academy",
@@ -217,7 +196,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Semifinales PSG Academy TBD",
+      "title": "Semifinales PSG Academy Real Betis Academy",
       "channel": "Teledeporte",
       "country": "Spagna",
       "source": "futbolenlatv_es",
@@ -227,7 +206,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Semifinales PSG Academy TBD",
+      "title": "Semifinales PSG Academy Real Betis Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
