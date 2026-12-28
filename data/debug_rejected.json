@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T17:50:54.517611Z",
-  "sample_count": 174,
+  "generated_at_utc": "2026-12-28T17:55:52.632871Z",
+  "sample_count": 155,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -553,7 +553,7 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1083,7 +1083,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1093,7 +1093,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1103,7 +1103,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1113,7 +1113,17 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:10",
+      "sport": "Tennis",
+      "title": "Zverev - Alcaraz Singolare: Finale",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1123,7 +1133,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1133,7 +1143,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1143,7 +1153,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1153,7 +1163,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1163,7 +1173,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1173,7 +1183,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1183,7 +1193,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1193,7 +1203,7 @@
       "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -1231,246 +1241,6 @@
       "sport": "Tennis",
       "title": "Sinner - Zverev Finale Singolare Maschile",
       "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:15",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:00",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "12:00",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "15:30",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:30",
-      "sport": "Tennis",
-      "title": "Finale Doppio",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:45",
-      "sport": "Tennis",
-      "title": "Finale",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "22:45",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "23:45",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud, Finale Singolare",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:00",
-      "sport": "Tennis",
-      "title": "Zverev - Alcaraz Singolare: Finale",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "08:30",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:30",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:15",
-      "sport": "Tennis",
-      "title": "Sinner - Berrettini",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "15:00",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "15:45",
-      "sport": "Tennis",
-      "title": "Sinner - Fritz",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "19:45",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Tennis",
-      "title": "Finale, Cobolli - Tiafoe",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "22:45",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "23:45",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "00:05",
-      "sport": "Golf",
-      "title": "Nedbank Golf Challenge: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "03:00",
-      "sport": "Golf",
-      "title": "Nexo Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "06:00",
-      "sport": "Golf",
-      "title": "DP World India Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "09:55",
-      "sport": "Golf",
-      "title": "DP World Tour Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "13:00",
-      "sport": "Golf",
-      "title": "Speciale Golf European Buccellati",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "13:25",
-      "sport": "Golf",
-      "title": "AfrAsia Bank Mauritius Open: Giorno 4",
-      "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -1687,26 +1457,6 @@
     },
     {
       "date": "2026-12-28",
-      "time": "14:30",
-      "sport": "Tennis",
-      "title": "Infinitamente Sinner: Ancora Wimbledon",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "15:30",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-28",
       "time": "18:55",
       "sport": "Rugby",
       "title": "Benetton Rugby - Zebre",
@@ -1724,6 +1474,26 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:15",
+      "sport": "Ciclismo",
+      "title": "Pogi Is Back",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "17:30",
+      "sport": "Ciclismo",
+      "title": "Pogi Is Back",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-28",
@@ -1744,6 +1514,46 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "01:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "02:20",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "06:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
     }
   ]
 }
