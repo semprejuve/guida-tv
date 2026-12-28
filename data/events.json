@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T21:07:25.501664Z",
+  "generated_at_utc": "2026-12-28T21:11:32.977533Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 148,
@@ -1398,8 +1398,8 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 32,
-          "source_kind": "epg_live"
+          "pre_game_min": 12,
+          "source_kind": "tv_agg"
         }
       ]
     },
