@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T18:03:44.750848Z",
+  "updated_at_utc": "2026-12-28T18:07:49.492048Z",
   "retention_days": 30,
-  "count": 280,
+  "count": 281,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -725,6 +725,10 @@
     },
     {
       "sig": "basket|nbaligaregularbostoncelticsclevelandcavali|",
+      "start_utc": "2026-12-29T01:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|sanjosesharks-winnipegjets|",
       "start_utc": "2026-12-29T01:00:00Z"
     },
     {

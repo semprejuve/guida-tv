@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T18:03:44.750848Z",
-  "sample_count": 157,
+  "generated_at_utc": "2026-12-28T18:07:49.492048Z",
+  "sample_count": 153,
   "rejected": [
     {
       "date": "2026-12-28",
@@ -21,7 +21,7 @@
       "channel": "Peacock",
       "country": "USA",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -31,7 +31,7 @@
       "channel": "Peacock",
       "country": "USA",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -41,7 +41,7 @@
       "channel": "Peacock",
       "country": "USA",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -61,7 +61,7 @@
       "channel": "CBC Gem",
       "country": "Canada",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -71,7 +71,7 @@
       "channel": "CBC Gem",
       "country": "Canada",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -81,7 +81,7 @@
       "channel": "CBC Gem",
       "country": "Canada",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -91,7 +91,97 @@
       "channel": "CBC Gem",
       "country": "Canada",
       "source": "livesportsontv",
-      "reason": "venue_or_session_mismatch"
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, prima manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: discesa maschile Bormio",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino, Coppa del Mondo: gigante femminile Gosau, seconda manche",
+      "channel": "HBO Max IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:30",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci femminile, Tournée dei 4 Trampolini: qualificazione Oberstdorf",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci femminile, Tournée dei 4 Trampolini: gara Oberstdorf",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:45",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Tournée dei 4 Trampolini: qualificazione Oberstdorf",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-28",
@@ -1394,70 +1484,10 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-28",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:15",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo maschile 2026",
-      "channel": "Rai 2",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "09:45",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "sport": "Sci Alpino",
-      "title": "Sci Alpino: Coppa del Mondo femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "14:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
       "date": "2026-12-29",
       "time": "15:00",
       "sport": "Ciclismo",
       "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:30",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1485,29 +1515,9 @@
     },
     {
       "date": "2026-12-30",
-      "time": "03:50",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
       "time": "06:00",
       "sport": "Ciclismo",
       "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "16:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1522,56 +1532,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "14:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:20",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "03:50",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "16:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
     }
   ]
 }
