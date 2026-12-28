@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T21:34:52.115072Z",
+  "generated_at_utc": "2026-12-28T21:37:24.418816Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 157,
+  "count": 158,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -5575,14 +5575,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:ligaendesaligaregularbilbaobasketilernalle",
+      "id": "basket:2026-12-30:basquetcoruna-riobreogan",
       "start_utc": "2026-12-30T17:00:00Z",
       "end_utc_est": "2026-12-30T19:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "18:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Bilbao Basket iLERNA Lleida",
+      "title": "Río Breogán - Básquet Coruña",
       "home": "",
       "away": "",
       "venue": "",
@@ -5598,14 +5598,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:ligaendesaligaregularrobreognbsquetcorua",
+      "id": "basket:2026-12-30:ilernalleida-surnebilbaobasket",
       "start_utc": "2026-12-30T17:00:00Z",
       "end_utc_est": "2026-12-30T19:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "18:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Río Breogán Básquet Coruña",
+      "title": "Surne Bilbao Basket - iLERNA Lleida",
       "home": "",
       "away": "",
       "venue": "",
@@ -5754,14 +5754,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:ligaendesaligaregularbasquetgironamorabanc",
+      "id": "basket:2026-12-30:basquetgirona-morabancandorra",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:35:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "19:30",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Basquet Girona MoraBanc Andorra",
+      "title": "Basquet Girona - MoraBanc Andorra",
       "home": "",
       "away": "",
       "venue": "",
@@ -6810,14 +6810,37 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:ligaendesaligaregularucammurciacbjoventutb",
+      "id": "basket:2026-12-30:badalona-mourthia",
       "start_utc": "2026-12-30T20:00:00Z",
       "end_utc_est": "2026-12-30T22:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "UCAM Murcia CB Joventut Badalona",
+      "title": "Mourthia - Badalona",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_magenta_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:joventutbadalona-ucammurciacb",
+      "start_utc": "2026-12-30T20:00:00Z",
+      "end_utc_est": "2026-12-30T22:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "21:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "UCAM Murcia CB - Joventut Badalona",
       "home": "",
       "away": "",
       "venue": "",
@@ -6829,24 +6852,18 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "grecia_magenta_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
     {
-      "id": "basket:2026-12-30:ligaendesaligaregularunicajamlagamonbusobr",
+      "id": "basket:2026-12-30:monbusobradoiro-unicajamalaga",
       "start_utc": "2026-12-30T20:00:00Z",
       "end_utc_est": "2026-12-30T22:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Unicaja Málaga Monbus Obradoiro",
+      "title": "Unicaja Málaga - Monbus Obradoiro",
       "home": "",
       "away": "",
       "venue": "",
