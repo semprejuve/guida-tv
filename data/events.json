@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T20:04:24.542959Z",
+  "generated_at_utc": "2026-12-28T20:10:36.639599Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -1314,6 +1314,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "francia_bein_sports_max_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "germania_sportdigital",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "grecia_magenta_sport_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1322,8 +1334,14 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 11,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "svezia_tv4_fotboll",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },

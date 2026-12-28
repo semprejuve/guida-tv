@@ -1,7 +1,18 @@
 {
-  "generated_at_utc": "2026-12-28T20:04:24.542959Z",
-  "sample_count": 157,
+  "generated_at_utc": "2026-12-28T20:10:36.639599Z",
+  "sample_count": 158,
   "rejected": [
+    {
+      "date": "2026-12-28",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Marítimo - Braga",
+      "channel": "TV4 Sportkanalen",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Hockey su ghiaccio: Ishockey: SHL"
+    },
     {
       "date": "2026-12-29",
       "time": "10:00",
@@ -196,7 +207,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Semifinales PSG Academy Real Betis Academy",
+      "title": "Semifinales PSG Academy TBD",
       "channel": "Teledeporte",
       "country": "Spagna",
       "source": "futbolenlatv_es",
@@ -206,7 +217,7 @@
       "date": "2026-12-29",
       "time": "12:45",
       "sport": "Calcio",
-      "title": "Semifinales PSG Academy Real Betis Academy",
+      "title": "Semifinales PSG Academy TBD",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
