@@ -31,7 +31,7 @@ _SOURCE_PRIORITY = {
     "lvf_a1_html": 1,
     "lba_italy": 1,
     "bbc_epcr": 2,
-    "fotmob_fixtures": 3,
+    "openligadb": 2,
 }
 
 
