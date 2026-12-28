@@ -77,7 +77,6 @@ DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
 }
 
 _FREE_RSS_SOURCES: list[tuple[str, str]] = [
-    # ── DAZN News ufficiali (indicizzati via Google News RSS: zero anti-bot!) ──
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/it-IT/news (gratis OR gratuita OR "in chiaro" OR FreeZone OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("ES", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/es-ES/news (gratis OR "ver gratis" OR "en abierto" OR "App Gratis") when:10d') + "&hl=es&gl=ES&ceid=ES:es"),
     ("PT", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/pt-PT/news (grátis OR gratis OR gratuito OR gratuitamente OR "Boxing Week") when:10d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150"),
@@ -86,7 +85,6 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("FR", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/fr-FR/news (gratuit OR "en clair" OR free) when:10d') + "&hl=fr&gl=FR&ceid=FR:fr"),
     ("GB", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/en-GB/news (free OR "free-to-air" OR "watch free") when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
     ("CA", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/en-CA/news (free OR "watch free" OR gratis) when:10d') + "&hl=en-CA&gl=CA&ceid=CA:en"),
-    # ── Stampa e portali TV pubblici (conferme e programmi settimanali) ──
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR "modalità gratuita" OR freemium OR "B Free" OR "FreeZone") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('site:digital-news.it DAZN ("modalità gratuita" OR gratis OR "in chiaro" OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN ("Serie B" OR "Serie BKT") (gratis OR "in chiaro" OR gratuita OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
@@ -102,9 +100,10 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
 ]
 
-# RSS aggiuntivi per canali specifici (gratuiti non-DAZN + NBA su Prime Video IT)
 _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Italia", "Lega Volley Femminile (YouTube IT)", "https://news.google.com/rss/search?q=" + quote_plus('("Serie A1" OR "Lega Volley Femminile") (YouTube OR gratis OR "in chiaro") when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|gratis|in\s+chiaro", "free"),
+    ("Italia", "Rai Sport", "https://news.google.com/rss/search?q=" + quote_plus('("Coppa Italia SuperLega" OR "SuperLega") ("Rai Sport" OR RaiSport) when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"rai\s*sport", "free"),
+    ("Italia", "PallamanoTV", "https://news.google.com/rss/search?q=" + quote_plus('(PallamanoTV OR "Pallamano TV" OR FIGH) (diretta OR gratis OR YouTube) when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"pallamano\s*tv|figh|diretta|youtube", "free"),
     ("Italia", "Corriere dello Sport TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('"Corriere dello Sport" (YouTube OR diretta OR Supercoppa) when:14d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|diretta|supercoppa", "free"),
     ("Italia", "Prime Video IT", "https://news.google.com/rss/search?q=" + quote_plus('"Prime Video" NBA (diretta OR "prima serata" OR orari OR Rockets OR Lakers OR Thunder OR Knicks OR Celtics) when:10d') + "&hl=it&gl=IT&ceid=IT:it", r"prime\s*video|amazon", "pay"),
     ("Spagna", "CayoTV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('(CayoTV OR "Cayo TV") NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cayo\s*tv|nfl", "free"),
@@ -132,7 +131,6 @@ _FREE_NEG_RE = re.compile(
     r"solo\s+con\s+abbonamento|apenas\s+subscritores|solo\s+suscriptores|paid\s+only|niet\s+gratis)\b",
     re.I,
 )
-# Solo frasi esplicite di intera giornata/torneo (niente Boxing Day / Christmas Day / Navidad nudi!)
 _WHOLE_SLATE_RE = re.compile(
     r"\b(?:todos\s+los\s+partidos|toda\s+la\s+jornada|todos\s+os\s+jogos|toda\s+a\s+jornada|"
     r"duas\s+jornadas\s+completas|dos\s+jornadas\s+completas|jornada\s+completa|"
@@ -143,13 +141,18 @@ _WHOLE_SLATE_RE = re.compile(
 
 _COMP_KEYWORDS_FOR_SLATE: list[tuple[str, str, str]] = [
     ("NBA", "NBA", r"\bnba\b"),
+    ("Football Americano", "NFL", r"\bnfl\b"),
     ("Calcio", "Premier League", r"\bpremier\s+league\b"),
     ("Calcio", "FA Cup", r"\bfa\s+cup\b"),
     ("Calcio", "LaLiga", r"\blaliga\b|\bla\s+liga\b"),
+    ("Calcio", "Liga Portugal", r"\bliga\s+portugal\b"),
     ("Calcio", "Serie A", r"\bserie\s*a\b"),
     ("Calcio", "Serie BKT", r"\bserie\s*b\b"),
     ("Calcio", "Coppa Italia", r"\bcoppa\s+italia\b"),
     ("Basket", "Liga Endesa", r"\bliga\s+endesa\b|\bacb\b"),
+    ("Pallavolo", "Serie A1 Femminile", r"\bserie\s*a1\b"),
+    ("Pallavolo", "SuperLega", r"\bsuperlega\b"),
+    ("Pallavolo", "Coppa Italia SuperLega", r"\bcoppa\s+italia\s+superlega\b"),
 ]
 
 _STRUCTURAL_FREEMIUM: list[tuple[str, str, set[str]]] = [
@@ -209,7 +212,6 @@ def _to_sighting(
 
 
 def _team_match_tokens(fx: Fixture) -> list[tuple[str, str]]:
-    """Costruisce coppie (home_spaced, away_spaced) sicure per il matching con word boundary."""
     h = norm_text_spaced(fx.home)
     a = norm_text_spaced(fx.away)
     out: list[tuple[str, str]] = []
@@ -218,12 +220,16 @@ def _team_match_tokens(fx: Fixture) -> list[tuple[str, str]]:
     h_short = (
         h.replace("manchester ", "man ").replace("nottingham ", "")
         .replace(" city", "").replace(" town", "").replace(" united", "")
-        .replace(" rovers", "").replace(" wanderers", "").strip()
+        .replace(" rovers", "").replace(" wanderers", "")
+        .replace("tottenham", "spurs").replace("wolverhampton", "wolves")
+        .replace("c d ", "").strip()
     )
     a_short = (
         a.replace("manchester ", "man ").replace("nottingham ", "")
         .replace(" city", "").replace(" town", "").replace(" united", "")
-        .replace(" rovers", "").replace(" wanderers", "").strip()
+        .replace(" rovers", "").replace(" wanderers", "")
+        .replace("tottenham", "spurs").replace("wolverhampton", "wolves")
+        .replace("c d ", "").strip()
     )
     if len(h_short) >= 4 and len(a_short) >= 4 and (h_short, a_short) not in out:
         out.append((h_short, a_short))
@@ -269,7 +275,6 @@ async def fetch_free_promos(
     def _emit(region_code: str, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
         _emit_ch(_ensure_free_channel(cfg, region_code), dt_utc, sport, comp, title, raw, kind, tier="free")
 
-    # Regole strutturali pubbliche sicure (FA Cup/Coppa Italia/DFB-Pokal su DAZN BE, LVF YouTube Mondo)
     for fx in active_fx:
         for reg_code, sp_req, comps_req in _STRUCTURAL_FREEMIUM:
             if fx.sport == sp_req and fx.competition in comps_req:
@@ -328,12 +333,10 @@ async def fetch_free_promos(
     for reg, texts in by_region_texts.items():
         for txt in texts:
             spaced_txt = norm_text_spaced(txt)
-            # Match puntuale per singola partita con word boundary (zero collisioni roma/programma, inter/international!)
             for fx in active_fx:
                 if _pair_in_spaced_text(spaced_txt, fx_tokens_map[fx.id]):
                     _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
 
-            # Match intera giornata SOLO se nella STESSA frase c'è parola "gratis" + espressione esplicita "tutti i match"
             for sent in re.split(r"[.!?\n]+", txt):
                 sent_low = sent.lower()
                 if not _FREE_KW_RE.search(sent_low) or _FREE_NEG_RE.search(sent_low):
