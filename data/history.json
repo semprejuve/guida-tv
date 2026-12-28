@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T20:59:32.649730Z",
+  "updated_at_utc": "2026-12-28T21:07:25.501664Z",
   "retention_days": 30,
-  "count": 305,
+  "count": 316,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -668,11 +668,19 @@
       "start_utc": "2026-12-28T16:45:00Z"
     },
     {
+      "sig": "pallanuoto|italia-ungheria|",
+      "start_utc": "2026-12-28T17:00:00Z"
+    },
+    {
       "sig": "pallanuoto|pallanuotosardiniacupitaliaungheria|",
       "start_utc": "2026-12-28T17:00:00Z"
     },
     {
       "sig": "pallanuoto|pallanuoto|",
+      "start_utc": "2026-12-28T17:00:00Z"
+    },
+    {
+      "sig": "rugby|gallagherpremrugby|",
       "start_utc": "2026-12-28T17:00:00Z"
     },
     {
@@ -912,6 +920,10 @@
       "start_utc": "2026-12-29T19:15:00Z"
     },
     {
+      "sig": "basket|balkanbotevgrad-kidsmanresa|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
       "sig": "basket|bcsiauliai-roma|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
@@ -921,6 +933,10 @@
     },
     {
       "sig": "basket|ligaregularkidsusmanresabcbalkanbotevgrad|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|roma-siauliaibasketball|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
@@ -1100,6 +1116,10 @@
       "start_utc": "2026-12-30T14:10:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|1gruppocattinivincentepresemifinale1|finale_semifi",
+      "start_utc": "2026-12-30T14:10:00Z"
+    },
+    {
       "sig": "football americano|auburntigers-louisvillecardinals|",
       "start_utc": "2026-12-30T16:30:00Z"
     },
@@ -1108,11 +1128,19 @@
       "start_utc": "2026-12-30T16:30:00Z"
     },
     {
+      "sig": "basket|bilbaobasketilernalleida|",
+      "start_utc": "2026-12-30T17:00:00Z"
+    },
+    {
       "sig": "basket|ligaendesaligaregularbilbaobasketilernalle|",
       "start_utc": "2026-12-30T17:00:00Z"
     },
     {
       "sig": "basket|ligaendesaligaregularrobreognbsquetcorua|",
+      "start_utc": "2026-12-30T17:00:00Z"
+    },
+    {
+      "sig": "basket|robreognbsquetcorua|",
       "start_utc": "2026-12-30T17:00:00Z"
     },
     {
@@ -1126,6 +1154,10 @@
     {
       "sig": "tennis|finale12postosixkingsslam|finale",
       "start_utc": "2026-12-30T18:00:00Z"
+    },
+    {
+      "sig": "basket|basquetgironamorabancandorra|",
+      "start_utc": "2026-12-30T18:30:00Z"
     },
     {
       "sig": "basket|ligaendesaligaregularbasquetgironamorabanc|",
@@ -1153,6 +1185,10 @@
     },
     {
       "sig": "hockey su ghiaccio|scltigers-vincentepresemifinale2|finale_semifi",
+      "start_utc": "2026-12-30T19:15:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|scltigersvincentepresemifinale2|finale_semifi",
       "start_utc": "2026-12-30T19:15:00Z"
     },
     {
@@ -1197,6 +1233,14 @@
     },
     {
       "sig": "basket|ligaendesaligaregularunicajamlagamonbusobr|",
+      "start_utc": "2026-12-30T20:00:00Z"
+    },
+    {
+      "sig": "basket|ucammurciacbjoventutbadalona|",
+      "start_utc": "2026-12-30T20:00:00Z"
+    },
+    {
+      "sig": "basket|unicajamlagamonbusobradoiro|",
       "start_utc": "2026-12-30T20:00:00Z"
     },
     {
