@@ -29,7 +29,6 @@ from pipeline.tv_sources.eu_guides import fetch_all_eu_guides
 ET_TZ = ZoneInfo("America/New_York")
 UK_TZ = ZoneInfo("Europe/London")
 
-# Rimossi i paesi bloccati/non configurati per snellire e velocizzare FotMob TV Guide
 FOTMOB_COUNTRIES: list[tuple[str, str]] = [
     ("it", "Italia"), ("ch", "Svizzera"), ("de", "Germania"), ("fr", "Francia"), ("gb", "Inghilterra"),
     ("es", "Spagna"), ("pt", "Portogallo"), ("be", "Belgio"), ("pl", "Polonia"),
@@ -171,7 +170,9 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("Sky Sport Golf", "Italia", r"sky\s*sport\s*golf"),
     ("Eurosport 1 IT", "Italia", r"eurosport\s*1\b"),
     ("Eurosport 2 IT", "Italia", r"eurosport\s*2\b"),
-    ("DAZN 1 IT", "Italia", r"dazn\s*1\b|zona\s+dazn\b|\bdazn\b(?![^.,;]{0,20}(?:gratis|free|chiaro|nfl))"),
+    # Lineare DAZN 1 IT separato dallo streaming generico DAZN IT
+    ("DAZN 1 IT", "Italia", r"dazn\s*1\b|zona\s+dazn\b"),
+    ("DAZN IT", "Italia", r"\bdazn\b(?![\s_]*[1-3]\b)(?![^.,;]{0,20}(?:gratis|free|chiaro|nfl))"),
     ("DAZN 2 IT", "Italia", r"dazn\s*2\b"),
     ("DAZN 3 IT", "Italia", r"dazn\s*3\b"),
     ("DAZN App Gratis (IT)", "DAZN Free Italia", r"dazn[^.,;]{0,20}(?:gratis|free|chiaro)"),
@@ -216,7 +217,7 @@ def _make_sighting(
         xmltv_previously_shown=False,
         has_live_flag=has_live_flag,
         session_tag=extract_session_tag(f"{competition} {t_clean} {raw_text}", cfg.multi_session_tokens),
-        pair=extract_team_pair(t_clean),
+        pair=extract_team_pair(t_clean, sport),
         venue_tokens=extract_venue_tokens(f"{competition} {t_clean} {raw_text}", sport),
     )
 
@@ -605,12 +606,10 @@ async def fetch_livesportsontv(
 
 
 def _split_oa_event_and_channels(rest: str) -> tuple[str, str]:
-    """Separa pulitamente 'Evento – Rai Sport HD, DAZN, VBTV' senza lasciare '- DAZN' nel titolo!"""
     m_par = re.search(r"\(([^)]+)\)\s*\.?$", rest)
     if m_par and any(re.search(pat, m_par.group(1), re.I) for _, _, pat in _OA_CHANNEL_HINTS):
         return rest[:m_par.start()].strip(), m_par.group(1).strip()
 
-    # Controlla l'en-dash/em-dash tipico di OA Sport prima della lista canali
     m_dash = re.search(r"\s+[–—]\s+([^–—]+)$", rest)
     if m_dash and any(re.search(pat, m_dash.group(1), re.I) for _, _, pat in _OA_CHANNEL_HINTS):
         return rest[:m_dash.start()].strip(), m_dash.group(1).strip()
@@ -621,7 +620,6 @@ def _split_oa_event_and_channels(rest: str) -> tuple[str, str]:
 
     parts = [p.strip(" .") for p in rest.split(",")]
     if len(parts) >= 2 and any(re.search(pat, parts[-1], re.I) for _, _, pat in _OA_CHANNEL_HINTS):
-        # Risale anche eventuali altri canali separati da virgola (es. "Vallefoglia-Brescia, DAZN, YouTube")
         split_at = len(parts) - 1
         while split_at > 1 and any(re.search(pat, parts[split_at - 1], re.I) for _, _, pat in _OA_CHANNEL_HINTS):
             split_at -= 1
@@ -746,7 +744,7 @@ async def fetch_oasport_rss(
 async def fetch_it_extra_guides(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    """Fonti italiane complementari (Sportface.it + VolleyNews.it): RISPETTANO pubDate e data nel titolo!"""
+    """Fonti italiane complementari (Sportface.it + VolleyNews.it): scansiona fino a 30 item rispettando pubDate."""
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
@@ -765,7 +763,7 @@ async def fetch_it_extra_guides(
             root = ET.fromstring(xml_txt.encode("utf-8", errors="ignore"))
         except ET.ParseError:
             continue
-        for it in root.findall("./channel/item")[:12]:
+        for it in root.findall("./channel/item")[:30]:
             tit = html_lib.unescape(it.findtext("title") or "")
             link = (it.findtext("link") or "").strip()
             if not link or link in seen_u:
@@ -776,7 +774,6 @@ async def fetch_it_extra_guides(
                 pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(cfg.display_tz)
             except Exception:
                 continue
-            # Scarta articoli più vecchi di 1 giorno (risolve Bob & Skeleton e Roma-Juventus di date sbagliate!)
             if (cfg.now_local.date() - pub_dt.date()).days > 1:
                 continue
             m_d = _IT_DATE_RE.search(tit.lower())
@@ -788,7 +785,6 @@ async def fetch_it_extra_guides(
                     art_date = date(yr, m_num, int(m_d.group(1)))
                 except ValueError:
                     pass
-            # Non processare articoli riferiti esplicitamente a giorni fuori dalla finestra!
             if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()):
                 continue
             seen_u.add(link)
@@ -801,76 +797,21 @@ async def fetch_it_extra_guides(
             return art_date, body
         return art_date, (await client.get_text(link, timeout=8.0, impersonate=True)) or body
 
-    filled = await asyncio.gather(*(_fill(a) for a in articles[:5]), return_exceptions=True)
+    filled = await asyncio.gather(*(_fill(a) for a in articles[:8]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
             out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "it_extra_guides"))
     return out, SourceReport(key="it_extra_guides", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-async def fetch_liveonsat(
-    client: AsyncHttpClient, cfg: AppConfig
-) -> tuple[list[BroadcastSighting], SourceReport]:
-    """Scraper opzionale LiveOnSat per catturare canali africani/asiatici/OTT."""
-    t0 = time.monotonic()
-    out: list[BroadcastSighting] = []
-    url = "https://liveonsat.com/quickindex.html"
-    html = await client.get_text(
-        url,
-        timeout=7.0,
-        headers={"Accept-Language": "en-GB,en;q=0.9"},
-        impersonate=True,
-    )
-    if not html or "liveonsat" not in html.lower():
-        return out, SourceReport(key="liveonsat", kind="tv_source", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, ""))
-
-    sp = BeautifulSoup(html, "html.parser")
-    lines = [re.sub(r"\s+", " ", ln).strip() for ln in sp.get_text("\n").splitlines() if ln.strip()]
-    today_uk = cfg.now_local.astimezone(UK_TZ).date()
-    cur_date = today_uk
-    cur_pair_title = ""
-    cur_dt_utc: datetime | None = None
-
-    for ln in lines:
-        md = re.search(r"\b(\d{1,2})\s+(january|february|march|april|may|june|july|august|september|october|november|december)\b", ln.lower())
-        if md and len(ln) < 40:
-            m_num = MESI_EN[md.group(2)]
-            yr = today_uk.year + (1 if today_uk.month == 12 and m_num == 1 else 0)
-            try:
-                cur_date = date(yr, m_num, int(md.group(1)))
-            except ValueError:
-                pass
-            continue
-        mt = re.match(r"^(\d{1,2}):(\d{2})\s+(.+)$", ln)
-        if mt:
-            hh, mm, rest = int(mt.group(1)), int(mt.group(2)), mt.group(3)
-            if 0 <= hh <= 23 and 0 <= mm <= 59 and extract_team_pair(rest):
-                cur_dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=UK_TZ).astimezone(timezone.utc)
-                cur_pair_title = rest
-                continue
-        if cur_pair_title and cur_dt_utc and (cfg.window_start_utc <= cur_dt_utc <= cfg.window_end_utc):
-            if _ARCHIVE_RE.search(ln):
-                continue
-            ch = None
-            for hint_c in ("Africa", "Italia", "Francia", "Rep. Ceca", "Bulgaria", "Olanda", "Danimarca", "Svezia", "Svizzera", "Turchia", "Grecia", "Setanta Eurasia"):
-                ch = _resolve_loose_channel(cfg, ln, hint_c)
-                if ch:
-                    break
-            if ch and not cfg.is_channel_blocked(ch.name, ch.country):
-                out.append(_make_sighting(cfg, ch, cur_dt_utc, "Calcio", "Calcio", cur_pair_title, "liveonsat", "api_trusted", ln, True))
-
-    return out, SourceReport(key="liveonsat", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
-
-
 async def fetch_all_tv_aggregators(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
-    (fm, fm_rep), (ls, ls_rep), (oa, oa_rep), (ex, ex_rep), (los, los_rep), (eu_s, eu_reps) = await asyncio.gather(
+    (fm, fm_rep), (ls, ls_rep), (oa, oa_rep), (ex, ex_rep), (eu_s, eu_reps) = await asyncio.gather(
         fetch_fotmob_tv_guide(client, cfg),
         fetch_livesportsontv(client, cfg),
         fetch_oasport_rss(client, cfg),
         fetch_it_extra_guides(client, cfg),
-        fetch_liveonsat(client, cfg),
         fetch_all_eu_guides(client, cfg),
     )
-    return fm + ls + oa + ex + los + eu_s, [fm_rep, ls_rep, oa_rep, ex_rep, los_rep, *eu_reps]
+    return fm + ls + oa + ex + eu_s, [fm_rep, ls_rep, oa_rep, ex_rep, *eu_reps]
