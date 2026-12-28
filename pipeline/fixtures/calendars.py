@@ -85,6 +85,17 @@ WORLD_JUNIORS_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
     (2026, 12, 31, 20, 30, "Stati Uniti", "Svezia", "Marchant Crane Centrium, Red Deer", "Girone A"),
 ]
 
+# 98ª Coppa Spengler Davos 2026 (26-31 dic, Eisstadion Davos, orari CET, free su RSI La 2 / SRF 2 / RTS 2)
+SPENGLER_CUP_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
+    (2026, 12, 28, 15, 10, "SCL Tigers", "Ilves Tampere", "Gruppo Torriani"),
+    (2026, 12, 28, 20, 15, "Frölunda HC", "HC Davos", "Gruppo Cattini"),
+    (2026, 12, 29, 15, 10, "Ilves Tampere", "3ª Gruppo Cattini", "Pre-Semifinale"),
+    (2026, 12, 29, 20, 15, "2ª Gruppo Cattini", "Adler Mannheim", "Pre-Semifinale"),
+    (2026, 12, 30, 15, 10, "1ª Gruppo Cattini", "Vincente Pre-Semifinale 1", "Semifinale"),
+    (2026, 12, 30, 20, 15, "SCL Tigers", "Vincente Pre-Semifinale 2", "Semifinale"),
+    (2026, 12, 31, 12, 10, "Finale 98ª Coppa Spengler", "Davos", "Finale"),
+]
+
 # Six Kings Slam 2026 (Riad, 27-30 dicembre 2026, diretta esclusiva Netflix, orari IT)
 SIX_KINGS_SLAM_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
     (2026, 12, 27, 17, 30, "Lorenzo Musetti", "Daniil Medvedev", "Quarti di finale"),
@@ -93,6 +104,21 @@ SIX_KINGS_SLAM_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
     (2026, 12, 28, 19, 0, "Novak Djokovic", "Vincente Zverev/Ruud", "Semifinale"),
     (2026, 12, 30, 17, 30, "Finale 3°/4° posto", "Six Kings Slam", "Finali"),
     (2026, 12, 30, 19, 0, "Finale 1°/2° posto", "Six Kings Slam", "Finali"),
+]
+
+# Orari ufficiali FIS Coppa del Mondo & 4 Trampolini (28-31 dic 2026, ora IT):
+# evita che una replica mattutina rubi la card e separa 1ª/2ª manche + specialità esatte!
+VERIFIED_WINTER_SLOTS: list[tuple[int, int, int, int, int, str, str, str, set[str], str]] = [
+    (2026, 12, 28, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run1"),
+    (2026, 12, 28, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run2"),
+    (2026, 12, 28, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Discesa Libera Maschile - Bormio", {"bormio", "stelvio", "downhill", "discesa"}, "m"),
+    (2026, 12, 28, 14, 0, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Femminile HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "w"),
+    (2026, 12, 28, 17, 45, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Qualificazioni Maschili HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m_qual"),
+    (2026, 12, 29, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run1"),
+    (2026, 12, 29, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run2"),
+    (2026, 12, 29, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Super-G Maschile - Bormio", {"bormio", "stelvio", "super-g", "super g"}, "m"),
+    (2026, 12, 29, 16, 30, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Maschile HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m"),
+    (2026, 12, 31, 14, 0, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Maschili HS142 - Garmisch", {"garmisch", "partenkirchen", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual"),
 ]
 
 # (start, end, sport, competition, venues, subdisc)
@@ -128,8 +154,10 @@ _FISI_WC_EXPLICIT_RE = re.compile(
     r"\b(?:coppa\s+del\s+mondo|world\s+cup|tour\s+de\s+ski|quattro\s+trampolini|four\s+hills|ibu\s+world\s+cup|ibsf[\s_]*wc|\bwc\b)\b",
     re.I,
 )
+# Blocca Continental Cup (es. Engelberg 27-28 dic!), Coppa Europa, FIS Cup, Alpen Cup, FESA, Junior, ecc.
 _FISI_MINOR_RE = re.compile(
     r"\b(?:prova|training|ricognizion|coppa\s+europa|europa\s+cup|europe\s+cup|"
+    r"continental(?:\s+cup)?|\bcoc\b|fis\s+cup|alpen\s+cup|\bfesa\b|\bopa\b|far\s+east|nor-am|"
     r"ibsf[\s_]*ec|north\s+american\s+cup|ibsf[\s_]*nac|junior|njr|eyof|universiad|"
     r"citizen|masters|gran\s+premio\s+italia|allenament)\b",
     re.I,
@@ -281,6 +309,35 @@ def build_world_juniors_fixtures(cfg: AppConfig) -> list[Fixture]:
     return out
 
 
+def build_spengler_cup_fixtures(cfg: AppConfig) -> list[Fixture]:
+    out: list[Fixture] = []
+    for yr, mo, dy, hh, mm, home, away, rnd in SPENGLER_CUP_2026:
+        dt_utc = datetime(yr, mo, dy, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        pair = canon_pair(home, away)
+        slug = f"{pair[0]}-{pair[1]}" if pair else re.sub(r"[^a-z0-9]+", "", home.lower())[:24]
+        out.append(
+            Fixture(
+                id=f"hockey_su_ghiaccio:{d_rome}:spengler_{slug}_{hh:02d}{mm:02d}",
+                sport="Hockey su ghiaccio",
+                competition="Coppa Spengler (Davos)",
+                start_utc=dt_utc,
+                duration_min=155,
+                home=home,
+                away=away,
+                venue="Eisstadion Davos",
+                round_label=rnd,
+                source="spengler_cup",
+                pair_keys=[pair] if pair else [],
+                us_broadcasts={"RSI LA 2", "SRF 2", "RTS 2", "SPORTEUROPE.TV"},
+                extra_note="98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+            )
+        )
+    return out
+
+
 def build_six_kings_slam_fixtures(cfg: AppConfig) -> list[Fixture]:
     out: list[Fixture] = []
     for yr, mo, dy, hh, mm, p1, p2, rnd in SIX_KINGS_SLAM_2026:
@@ -312,6 +369,28 @@ def build_six_kings_slam_fixtures(cfg: AppConfig) -> list[Fixture]:
 
 def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
     slots: list[CalendarSlot] = []
+    active_d_strs = {d.strftime("%Y-%m-%d") for d in _active_dates(cfg)}
+
+    for yr, mo, dy, hh, mm, sp, comp, tit, v_toks, s_tag in VERIFIED_WINTER_SLOTS:
+        dt_w = datetime(yr, mo, dy, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+        d_s = f"{yr:04d}-{mo:02d}-{dy:02d}"
+        if d_s not in active_d_strs:
+            continue
+        slots.append(
+            CalendarSlot(
+                sport=sp,
+                competition=comp,
+                date_local=d_s,
+                source="verified_winter",
+                venues=set(v_toks),
+                subdisc="",
+                session_tag=s_tag,
+                start_utc=dt_w,
+                title=tit,
+                raw=f"{comp} {tit}",
+            )
+        )
+
     for d in _active_dates(cfg):
         d_s = d.strftime("%Y-%m-%d")
 
@@ -394,7 +473,7 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
 async def fetch_biathlon_ics(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
-    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics (sostituisce biathlonresults in Timeout)."""
+    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
     url = "https://biathlonpredictor.eu/kalender.ics"
@@ -507,11 +586,15 @@ async def fetch_fisi_db(
             sport_f = _FISI_SECTOR_MAP.get(sett) or _FISI_SECTOR_MAP.get(spec.lower())
             if not sport_f:
                 continue
-            sdisc = (
-                "biathlon" if "biathlon" in sett
-                else ("nordic_combined" if "combinata" in sett
-                      else ("cross_country" if "fondo" in sett else spec.lower()))
-            )
+            # Usa subdisc SOLO per distinguere biathlon/fondo/combinata (evita nomi località che bloccano il matching!)
+            if "biathlon" in sett:
+                sdisc = "biathlon"
+            elif "combinata" in sett:
+                sdisc = "nordic_combined"
+            elif "fondo" in sett:
+                sdisc = "cross_country"
+            else:
+                sdisc = ""
             loc_clean = re.sub(r"\s*\([^)]*\)\s*", " ", loc).strip(" -")
             v_toks = extract_venue_tokens(loc_clean, sport_f) | ({loc_clean.lower()} if len(loc_clean) >= 3 else set())
             cur_d = max(d_ini, win_ini)
@@ -1087,6 +1170,7 @@ async def fetch_all_calendars(
 ) -> tuple[list[Fixture], list[CalendarSlot], list[SourceReport]]:
     static_slots = build_verified_static_slots(cfg)
     wjc_fx = build_world_juniors_fixtures(cfg)
+    sp_fx = build_spengler_cup_fixtures(cfg)
     sks_fx = build_six_kings_slam_fixtures(cfg)
     (bio_slots, bio_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (lvf_fx, lvf_rep), (lba_fx, lba_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
         fetch_biathlon_ics(client, cfg),
@@ -1096,8 +1180,11 @@ async def fetch_all_calendars(
         fetch_lba_italy(client, cfg),
         fetch_epcr_rugby_bbc(client, cfg),
     )
-    return wjc_fx + sks_fx + sl_fx + lvf_fx + lba_fx + epcr_fx, static_slots + bio_slots + fisi_slots, [
-        SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots)),
+    # Non aggiunge slot FISI generici (senza ora) su sport+giorno già coperti da slot invernali con ora esatta
+    covered_winter = {(sl.sport, sl.date_local) for sl in static_slots if sl.source == "verified_winter"}
+    fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.date_local) not in covered_winter]
+    return wjc_fx + sp_fx + sks_fx + sl_fx + lvf_fx + lba_fx + epcr_fx, static_slots + bio_slots + fisi_filtered, [
+        SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots) + len(sp_fx)),
         SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
         SourceReport(key="six_kings_slam", kind="fixture", raw_items=len(sks_fx)),
         bio_rep,
