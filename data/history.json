@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T18:57:55.046533Z",
+  "updated_at_utc": "2026-12-28T19:02:54.196600Z",
   "retention_days": 30,
-  "count": 281,
+  "count": 282,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -758,6 +758,10 @@
     {
       "sig": "nba|denvernuggets-minnesotatimberwolves|",
       "start_utc": "2026-12-29T03:30:00Z"
+    },
+    {
+      "sig": "salto con gli sci|saltocongliscioberstdorf|",
+      "start_utc": "2026-12-29T07:30:00Z"
     },
     {
       "sig": "cricket|inghilterra-sudafrica|d4",
