@@ -465,9 +465,18 @@ countries:
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz"
     epg_fallback_url: "https://www.open-epg.com/files/netherlands.xml.gz"
     channels:
-      "NPO 1": {tier: free, link: "https://npo.nl/start/live/npo-1"}
-      "NPO 3": {tier: free, link: "https://npo.nl/start/live/npo-3"}
+      "NPO 1": {tier: free, link: "https://npo.nl/start/live/npo-1", ids: ["NPO.1.nl", "npo.1.nl"]}
+      "NPO 2": {tier: free, link: "https://npo.nl/start/live/npo-2", ids: ["NPO.2.nl", "npo.2.nl"]}
+      "NPO 3": {tier: free, link: "https://npo.nl/start/live/npo-3", ids: ["NPO.3.nl", "npo.3.nl"]}
       "NOS.nl": {tier: free, sport_only: true, link: "https://nos.nl/sport", ids: ["nos.nl", "nos.sport.nl"]}
+      "Ziggo Sport Free": {tier: free, sport_only: true, link: "https://www.ziggosport.nl/", aliases: ["ziggo sport free nl"]}
+      "Ziggo Sport 1": {tier: pay, sport_only: true, link: "https://www.ziggosport.nl/", aliases: ["ziggo sport", "ziggo sport select", "ziggo sport 1 nl"], ids: ["Ziggo.Sport.1.nl", "ziggo.sport.1.nl"]}
+      "ESPN 1 NL": {tier: pay, sport_only: true, link: "https://www.espn.nl/", aliases: ["espn nl", "espn 1 nl"], ids: ["ESPN.nl", "espn.nl"]}
+      "Eurosport 1 NL": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.nl/", aliases: ["eurosport 1"], ids: ["Eurosport.1.nl", "eurosport.1.nl"]}
+      "Eurosport 2 NL": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.nl/", aliases: ["eurosport 2"], ids: ["Eurosport.2.nl", "eurosport.2.nl"]}
+    series:
+      - {name: "Ziggo Sport {i}", start: 2, end: 6, tier: pay, sport_only: true, link: "https://www.ziggosport.nl/", aliases: ["ziggo sport {i} nl"], ids: ["Ziggo.Sport.{i}.nl", "ziggo.sport.{i}.nl"]}
+      - {name: "ESPN {i} NL", start: 2, end: 4, tier: pay, sport_only: true, link: "https://www.espn.nl/", aliases: ["espn {i} nl"], ids: ["ESPN.{i}.nl", "espn.{i}.nl"]}
 
   Norvegia:
     tz: "Europe/Oslo"
@@ -525,7 +534,21 @@ countries:
     tz: "Europe/Helsinki"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz"
     channels:
-      "Yle TV2": {tier: free, link: "https://areena.yle.fi/tv/ohjelmat/yle-tv2"}
+      "Yle TV1": {tier: free, link: "https://areena.yle.fi/tv/ohjelmat/yle-tv1", ids: ["YLE.TV1.fi", "yle.tv1.fi"]}
+      "Yle TV2": {tier: free, link: "https://areena.yle.fi/tv/ohjelmat/yle-tv2", ids: ["YLE.TV2.fi", "yle.tv2.fi"]}
+      "Eurosport 1 FI": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.fi/", aliases: ["eurosport 1"], ids: ["Eurosport.1.fi", "eurosport.1.fi"]}
+      "Eurosport 2 FI": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.fi/", aliases: ["eurosport 2"], ids: ["Eurosport.2.fi", "eurosport.2.fi"]}
+      "MTV Urheilu 1": {tier: pay, sport_only: true, link: "https://www.mtv.fi/", aliases: ["mtv urheilu"], ids: ["MTV.Urheilu.fi", "mtv.urheilu.fi"]}
+      "MTV Urheilu 2": {tier: pay, sport_only: true, link: "https://www.mtv.fi/", ids: ["MTV.Urheilu.2.fi", "mtv.urheilu.2.fi"]}
+      "MTV Urheilu 3": {tier: pay, sport_only: true, link: "https://www.mtv.fi/", ids: ["MTV.Urheilu.3.fi", "mtv.urheilu.3.fi"]}
+      "V Sport 1 FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", aliases: ["v sport 1 fi"], ids: ["V.Sport.1.fi", "v.sport.1.fi"]}
+      "V Sport Football FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Football.fi", "v.sport.football.fi"]}
+      "V Sport Golf FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Golf.fi", "v.sport.golf.fi"]}
+      "V Sport Premium FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Premium.fi", "v.sport.premium.fi"]}
+      "V Sport Ultra HD FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Ultra.HD.fi", "v.sport.ultra.hd.fi"]}
+      "V Sport Vinter FI": {tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Vinter.fi", "v.sport.vinter.fi"]}
+    series:
+      - {name: "V Sport Live {i} FI", start: 1, end: 5, tier: pay, sport_only: true, link: "https://viaplay.fi/urheilu", ids: ["V.Sport.Live.{i}.fi", "v.sport.live.{i}.fi"]}
 
   Irlanda:
     tz: "Europe/Dublin"
