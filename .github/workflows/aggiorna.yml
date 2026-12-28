@@ -39,11 +39,6 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -168,7 +163,6 @@ jobs:
               print("❌ Errore critico: 0 eventi validati in data/events.json")
               sys.exit(1)
 
-          # Controllo sicurezza anche sui JSON extra: se corrotti vengono azzerati in sicurezza
           EXTRA_NEWS = [
               "diritti_tv.json",
               "notizie_sport.json",
@@ -346,6 +340,21 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: '_site'
+
+  deploy:
+    needs: build_and_deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Attendi propagazione artifact Pages
+        run: sleep 10
 
       - name: Pubblica sito online
         id: deployment
