@@ -130,10 +130,23 @@ class ValidatedEvent:
         if prev is None:
             self.broadcasts[ref.channel_id] = ref
             return
-        # Priorità alla fonte più affidabile e al pre_game_min più vicino al calcio d'inizio
+        # Priorità alla fonte più affidabile, ma preserva sempre pre_game_min reale dall'EPG
         prio = {"manual": 0, "fixture_api": 1, "tv_agg": 2, "editorial": 3, "epg_live": 4}
-        if prio.get(ref.source_kind, 9) < prio.get(prev.source_kind, 9):
-            self.broadcasts[ref.channel_id] = ref
+        ref_wins = prio.get(ref.source_kind, 9) < prio.get(prev.source_kind, 9)
+        best_src = ref.source_kind if ref_wins else prev.source_kind
+        best_tier = ref.tier if ref_wins else prev.tier
+        if prev.source_kind == "epg_live" and prev.pre_game_min > 0:
+            best_pre = prev.pre_game_min
+        elif ref.source_kind == "epg_live" and ref.pre_game_min > 0:
+            best_pre = ref.pre_game_min
+        else:
+            best_pre = max(prev.pre_game_min, ref.pre_game_min)
+        self.broadcasts[ref.channel_id] = BroadcastRef(
+            channel_id=ref.channel_id,
+            tier=best_tier,
+            pre_game_min=best_pre,
+            source_kind=best_src,
+        )
 
     def to_dict(self) -> dict[str, Any]:
         return {
