@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T21:11:32.977533Z",
+  "generated_at_utc": "2026-12-28T21:19:07.023183Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 148,
+  "count": 155,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -917,6 +917,77 @@
       ]
     },
     {
+      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_qualificazioni_femminili_hs137_oberstdorf_w_qual",
+      "start_utc": "2026-12-28T12:30:00Z",
+      "end_utc_est": "2026-12-28T14:10:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "13:30",
+      "sport": "Salto con gli Sci",
+      "competition": "4 Trampolini • Oberstdorf",
+      "title": "4 Trampolini: Qualificazioni Femminili HS137 - Oberstdorf",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "snooker_darts:2026-12-28:mondiali_pdc_darts_aft",
       "start_utc": "2026-12-28T12:30:00Z",
       "end_utc_est": "2026-12-28T16:00:00Z",
@@ -1000,119 +1071,6 @@
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_gara_femminile_hs137_oberstdorf_w",
-      "start_utc": "2026-12-28T13:00:00Z",
-      "end_utc_est": "2026-12-28T14:40:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "14:00",
-      "sport": "Salto con gli Sci",
-      "competition": "4 Trampolini • Oberstdorf",
-      "title": "4 Trampolini: Gara Femminile HS137 - Oberstdorf",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_eurosport_1_at",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_zdf",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_eurosport_1_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-28:spengler_ilvestampere-scltigers_1510",
       "start_utc": "2026-12-28T14:10:00Z",
       "end_utc_est": "2026-12-28T16:45:00Z",
@@ -1154,16 +1112,105 @@
       ]
     },
     {
-      "id": "tennis:2026-12-28:sks_carlosalcaraz-vincentemusettimedvedev",
+      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_gara_femminile_hs137_oberstdorf_w",
+      "start_utc": "2026-12-28T14:15:00Z",
+      "end_utc_est": "2026-12-28T15:55:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "15:15",
+      "sport": "Salto con gli Sci",
+      "competition": "4 Trampolini • Oberstdorf",
+      "title": "4 Trampolini: Gara Femminile HS137 - Oberstdorf",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_zdf",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-28:sks_carlosalcaraz-lorenzomusetti",
       "start_utc": "2026-12-28T16:30:00Z",
       "end_utc_est": "2026-12-28T18:30:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "17:30",
       "sport": "Tennis",
       "competition": "Six Kings Slam • Semifinale",
-      "title": "Carlos Alcaraz - Vincente Musetti/Medvedev",
+      "title": "Carlos Alcaraz - Lorenzo Musetti",
       "home": "Carlos Alcaraz",
-      "away": "Vincente Musetti/Medvedev",
+      "away": "Lorenzo Musetti",
       "venue": "ANB Arena, Riad",
       "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
       "validation": "fixture_exact",
@@ -1358,16 +1405,16 @@
       ]
     },
     {
-      "id": "tennis:2026-12-28:sks_novakdjokovic-vincentezverevruud",
+      "id": "tennis:2026-12-28:sks_alexanderzverev-novakdjokovic",
       "start_utc": "2026-12-28T18:00:00Z",
       "end_utc_est": "2026-12-28T20:00:00Z",
       "date_rome": "2026-12-28",
       "time_rome": "19:00",
       "sport": "Tennis",
       "competition": "Six Kings Slam • Semifinale",
-      "title": "Novak Djokovic - Vincente Zverev/Ruud",
+      "title": "Novak Djokovic - Alexander Zverev",
       "home": "Novak Djokovic",
-      "away": "Vincente Zverev/Ruud",
+      "away": "Alexander Zverev",
       "venue": "ANB Arena, Riad",
       "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
       "validation": "fixture_exact",
@@ -1398,8 +1445,8 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 12,
-          "source_kind": "tv_agg"
+          "pre_game_min": 32,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3914,6 +3961,35 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-29:modena-piacenza",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia SuperLega • Quarti di Finale",
+      "title": "Piacenza - Modena",
+      "home": "Piacenza",
+      "away": "Modena",
+      "venue": "PalabancaSport, Piacenza",
+      "note": "49ª Del Monte® Coppa Italia SuperLega (gara unica) • Impianto: PalabancaSport, Piacenza",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-29:dubaibasketball-realmadrid",
       "start_utc": "2026-12-29T20:00:00Z",
       "end_utc_est": "2026-12-29T22:05:00Z",
@@ -5471,16 +5547,16 @@
       ]
     },
     {
-      "id": "tennis:2026-12-30:sks_finale34posto",
+      "id": "tennis:2026-12-30:sks_alexanderzverev-carlosalcaraz",
       "start_utc": "2026-12-30T16:30:00Z",
       "end_utc_est": "2026-12-30T18:30:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "17:30",
       "sport": "Tennis",
-      "competition": "Six Kings Slam • Finali",
-      "title": "Finale 3°/4° posto - Six Kings Slam",
-      "home": "Finale 3°/4° posto",
-      "away": "Six Kings Slam",
+      "competition": "Six Kings Slam • Finale 3°/4° posto",
+      "title": "Alexander Zverev - Carlos Alcaraz",
+      "home": "Alexander Zverev",
+      "away": "Carlos Alcaraz",
       "venue": "ANB Arena, Riad",
       "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
       "validation": "fixture_exact",
@@ -5490,6 +5566,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_polsat_sport_premium_5",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5563,6 +5645,41 @@
       ]
     },
     {
+      "id": "biathlon_fondo:2026-12-30:biathlon_world_team_challenge_mass_start_gelsenkirchen_wtc_ms",
+      "start_utc": "2026-12-30T17:15:00Z",
+      "end_utc_est": "2026-12-30T18:45:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "18:15",
+      "sport": "Biathlon & Fondo",
+      "competition": "World Team Challenge • Schalke",
+      "title": "Biathlon World Team Challenge: Mass Start - Gelsenkirchen",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • World Team Challenge • Schalke.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "danimarca_tv3_max_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_das_erste",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:anadoluefes-barcellona",
       "start_utc": "2026-12-30T17:30:00Z",
       "end_utc_est": "2026-12-30T19:35:00Z",
@@ -5586,16 +5703,16 @@
       ]
     },
     {
-      "id": "tennis:2026-12-30:sks_finale12posto",
+      "id": "tennis:2026-12-30:sks_lorenzomusetti-novakdjokovic",
       "start_utc": "2026-12-30T18:00:00Z",
       "end_utc_est": "2026-12-30T20:00:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "19:00",
       "sport": "Tennis",
-      "competition": "Six Kings Slam • Finali",
-      "title": "Finale 1°/2° posto - Six Kings Slam",
-      "home": "Finale 1°/2° posto",
-      "away": "Six Kings Slam",
+      "competition": "Six Kings Slam • Finale 1°/2° posto",
+      "title": "Lorenzo Musetti - Novak Djokovic",
+      "home": "Lorenzo Musetti",
+      "away": "Novak Djokovic",
       "venue": "ANB Arena, Riad",
       "note": "Impianto: ANB Arena, Riad • Diretta esclusiva Netflix",
       "validation": "fixture_exact",
@@ -5605,6 +5722,35 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "biathlon_fondo:2026-12-30:biathlon_world_team_challenge_pursuit_gelsenkirchen_wtc_pu",
+      "start_utc": "2026-12-30T18:12:00Z",
+      "end_utc_est": "2026-12-30T19:42:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:12",
+      "sport": "Biathlon & Fondo",
+      "competition": "World Team Challenge • Schalke",
+      "title": "Biathlon World Team Challenge: Pursuit - Gelsenkirchen",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • World Team Challenge • Schalke.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "danimarca_tv3_max_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_das_erste",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -5689,6 +5835,29 @@
         },
         {
           "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-30:monza-perugia",
+      "start_utc": "2026-12-30T19:00:00Z",
+      "end_utc_est": "2026-12-30T21:00:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:00",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia SuperLega • Quarti di Finale",
+      "title": "Perugia - Monza",
+      "home": "Perugia",
+      "away": "Monza",
+      "venue": "Pala Barton Energy, Perugia",
+      "note": "49ª Del Monte® Coppa Italia SuperLega (gara unica) • Impianto: Pala Barton Energy, Perugia",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -6466,6 +6635,58 @@
         },
         {
           "channel_id": "usa_peacock",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-30:cisterna-civitanova",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc_est": "2026-12-30T21:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia SuperLega • Quarti di Finale",
+      "title": "Civitanova - Cisterna",
+      "home": "Civitanova",
+      "away": "Cisterna",
+      "venue": "Eurosuole Forum, Civitanova Marche",
+      "note": "49ª Del Monte® Coppa Italia SuperLega (gara unica) • Impianto: Eurosuole Forum, Civitanova Marche",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-30:trento-verona",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc_est": "2026-12-30T21:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia SuperLega • Quarti di Finale",
+      "title": "Trento - Verona",
+      "home": "Trento",
+      "away": "Verona",
+      "venue": "Il T quotidiano Arena, Trento",
+      "note": "49ª Del Monte® Coppa Italia SuperLega (gara unica) • Impianto: Il T quotidiano Arena, Trento",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
