@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:43:45.198401Z",
+  "generated_at_utc": "2026-12-28T19:47:16.549215Z",
   "sample_count": 159,
   "rejected": [
     {
@@ -148,6 +148,16 @@
       "time": "18:30",
       "sport": "Calcio",
       "title": "1/4 de Final Juventus Academy At. Madrid Academy",
+      "channel": "Teledeporte",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "1/4 de Final Juventus Academy At. Madrid Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -188,8 +198,28 @@
       "time": "12:00",
       "sport": "Calcio",
       "title": "Semifinales Juventus Academy Real Madrid Academy",
+      "channel": "Teledeporte",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Semifinales Juventus Academy Real Madrid Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:45",
+      "sport": "Calcio",
+      "title": "Semifinales PSG Academy TBD",
+      "channel": "Teledeporte",
+      "country": "Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
@@ -365,39 +395,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Premier League Hull City Leeds Utd",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Premier League Everton Manchester City",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "04:30",
-      "sport": "NBA",
-      "title": "NBA Liga Regular Los Angeles Lakers Houston Rockets",
-      "channel": "DAZN App Gratis (ES)",
-      "country": "DAZN Free Spagna",
-      "source": "futbolenlatv_es",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
-      "title": "Auckland Aces v Northern Brave M",
+      "title": "Live & Upcoming Cricket",
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
