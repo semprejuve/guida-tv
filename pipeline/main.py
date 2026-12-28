@@ -24,6 +24,7 @@ _SOURCE_PRIORITY = {
     "six_kings_slam": 1,
     "espn_api": 1,
     "espn_cricket": 1,
+    "espn_cricket_test": 1,
     "espn_tennis": 1,
     "euroleague_api": 1,
     "superlega_ics": 1,
@@ -91,11 +92,11 @@ async def run_pipeline() -> int:
     manual_added, manual_hidden = load_manual_events(cfg)
 
     async with AsyncHttpClient(max_connections=24, max_epgshare=2) as client:
-        (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps), (epg_sightings, epg_reps) = await asyncio.gather(
+        # Fase 1: API ufficiali, calendari e guide leggere (zero XMLTV in parallelo -> niente timeout su NHL/LBA/FISI/IBU!)
+        (api_fx, api_slots, api_reps), (cal_fx, cal_slots, cal_reps), (agg_sightings, agg_reps) = await asyncio.gather(
             fetch_all_sport_apis(client, cfg),
             fetch_all_calendars(client, cfg),
             fetch_all_tv_aggregators(client, cfg),
-            fetch_all_xmltv_feeds(client, cfg),
         )
 
         fixtures = _merge_fixtures(api_fx + cal_fx)
@@ -103,6 +104,9 @@ async def run_pipeline() -> int:
             enrich_nfl_tv_from_506sports(client, fixtures),
             fetch_free_promos(client, cfg, fixtures),
         )
+
+        # Fase 2: Feed XMLTV isolati per non saturare la banda delle API
+        epg_sightings, epg_reps = await fetch_all_xmltv_feeds(client, cfg)
 
     for rep in api_reps + cal_reps + [nfl_rep, free_rep] + agg_reps + epg_reps:
         health.record_source(rep)
