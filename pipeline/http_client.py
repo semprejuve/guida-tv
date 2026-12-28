@@ -55,9 +55,9 @@ def _atomic_write_bytes(path: Any, data: bytes) -> None:
 
 
 class AsyncHttpClient:
-    """Client HTTP asincrono condiviso con limiti per host, IPv4 forzato, retry e cache ETag."""
+    """Client HTTP asincrono condiviso con limiti per host (senza head-of-line blocking), IPv4, retry e cache ETag."""
 
-    def __init__(self, max_connections: int = 24, max_epgshare: int = 2) -> None:
+    def __init__(self, max_connections: int = 32, max_epgshare: int = 3) -> None:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
         self._client: httpx.AsyncClient | None = None
         self._global_sem = asyncio.Semaphore(max_connections)
@@ -68,12 +68,15 @@ class AsyncHttpClient:
             "epgshare01.online": asyncio.Semaphore(max_epgshare),
             "www.open-epg.com": asyncio.Semaphore(2),
             "site.api.espn.com": asyncio.Semaphore(10),
+            "site.web.api.espn.com": asyncio.Semaphore(4),
             "www.fotmob.com": asyncio.Semaphore(4),
             "www.livesportsontv.com": asyncio.Semaphore(4),
             "www.legavolley.it": asyncio.Semaphore(3),
             "www.legavolleyfemminile.it": asyncio.Semaphore(3),
             "www.legabasket.it": asyncio.Semaphore(3),
             "www.rsi.ch": asyncio.Semaphore(3),
+            "onlinepubblico.fisi.org": asyncio.Semaphore(2),
+            "biathlonresults.com": asyncio.Semaphore(3),
         }
         self._meta: dict[str, dict[str, Any]] = self._load_meta()
         self.last_errors: dict[str, str] = {}
@@ -113,7 +116,7 @@ class AsyncHttpClient:
             follow_redirects=True,
             http2=False,
             transport=transport,
-            limits=httpx.Limits(max_connections=32, max_keepalive_connections=16),
+            limits=httpx.Limits(max_connections=40, max_keepalive_connections=20),
         )
         return self
 
@@ -139,13 +142,13 @@ class AsyncHttpClient:
         impersonate: bool = False,
         retries: int = 1,
     ) -> str | None:
-        """Scarica testo HTML/JSON/XML. Se impersonate=True prova curl_cffi dentro i semafori per host."""
+        """Scarica testo HTML/JSON/XML. Acquisisce PRIMA host_sem, POI _global_sem per evitare saturazione globale."""
         self.last_errors.pop(url, None)
         last_reason = ""
         host_sem = self._sem_for(url)
 
         if impersonate and cffi_requests is not None:
-            async with self._global_sem, host_sem:
+            async with host_sem, self._global_sem:
                 t_cffi = time.monotonic()
                 txt, cffi_err = await self._cffi_get_text(url, timeout=timeout, headers=headers)
                 self.last_latency_ms[url] = int((time.monotonic() - t_cffi) * 1000)
@@ -160,7 +163,7 @@ class AsyncHttpClient:
         assert self._client is not None, "Usa AsyncHttpClient con 'async with'"
         for attempt in range(retries + 1):
             try:
-                async with self._global_sem, host_sem:
+                async with host_sem, self._global_sem:
                     t_req = time.monotonic()
                     resp = await asyncio.wait_for(
                         self._client.get(
@@ -256,7 +259,7 @@ class AsyncHttpClient:
 
         for attempt in range(retries + 1):
             try:
-                async with self._global_sem, host_sem:
+                async with host_sem, self._global_sem:
                     t_req = time.monotonic()
                     async with asyncio.timeout(timeout + 15.0):
                         async with self._client.stream(
