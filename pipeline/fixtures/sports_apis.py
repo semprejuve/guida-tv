@@ -110,8 +110,65 @@ _RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
     tuple(sorted(("olimpiamilano", "virtusbologna"))): "Il grande classico del basket italiano.",
 }
 
+# Nomi ufficiali API Eurolega/Eurocup v2 -> nome canonico italiano
+_EUROLEAGUE_TEAM_PATTERNS: list[tuple[str, str]] = [
+    (r"ea7|emporio\s+armani|olimpia\s+milan", "Olimpia Milano"),
+    (r"virtus.*bologna", "Virtus Bologna"),
+    (r"fenerbah", "Fenerbahçe"),
+    (r"panathinaikos", "Panathinaikos"),
+    (r"olympiacos", "Olympiacos"),
+    (r"anadolu\s+efes|\befes\b", "Anadolu Efes"),
+    (r"crvena\s+zvezda|red\s+star", "Stella Rossa"),
+    (r"\bpartizan\b", "Partizan"),
+    (r"zalgiris", "Zalgiris Kaunas"),
+    (r"real\s+madrid", "Real Madrid"),
+    (r"\bbarcel", "Barcellona"),
+    (r"baskonia", "Baskonia"),
+    (r"valencia", "Valencia"),
+    (r"\bbayern\b", "Bayern Monaco"),
+    (r"\basvel\b|villeurbanne", "ASVEL"),
+    (r"as\s+monaco|\bmonaco\b", "Monaco"),
+    (r"paris\s+basket", "Paris Basketball"),
+    (r"maccabi", "Maccabi Tel Aviv"),
+    (r"hapoel.*tel\s+aviv", "Hapoel Tel Aviv"),
+    (r"\bdubai\b", "Dubai Basketball"),
+    (r"umana\s+reyer|\breyer\b|venice", "Reyer Venezia"),
+    (r"dolomiti\s+energia|aquila.*trent|\btrento\b", "Trento"),
+    (r"napoli\s+basket", "Napoli"),
+    (r"buducnost|budu[ćc]nost", "Buducnost"),
+    (r"la\s+laguna\s+tenerife|cb\s+canarias|\btenerife\b", "Tenerife"),
+    (r"siauliai|[šs]iauliai", "BC Siauliai"),
+    (r"neptunas", "Neptunas Klaipeda"),
+    (r"tofas", "Tofas Bursa"),
+    (r"slask", "Slask Wroclaw"),
+    (r"cedevita", "Cedevita Olimpija"),
+    (r"turk\s*telekom", "Turk Telekom"),
+    (r"bahcesehir", "Bahcesehir"),
+    (r"besiktas", "Besiktas"),
+    (r"u-?bt\s+cluj|\bcluj\b", "U-BT Cluj"),
+    (r"\bbourg\b", "JL Bourg"),
+    (r"london\s+lions", "London Lions"),
+    (r"\bulm\b", "Ratiopharm Ulm"),
+    (r"chemnitz", "Niners Chemnitz"),
+    (r"rostock", "Rostock Seawolves"),
+    (r"derthona|tortona", "Derthona"),
+    (r"maxima\s+roma|bc\s+roma", "Maxima Roma"),
+    (r"\bbosna\b", "Bosna Sarajevo"),
+]
+
+# Reti nordamericane da NON mappare mai automaticamente su Italia (es. Prime Video CA/US NHL)
+_SKIP_NA_PRIME_NETS = {"PRIME VIDEO", "AMAZON PRIME VIDEO", "AMAZON", "PRIME"}
+
 _EXCLUDED_CRICKET_RE = re.compile(r"\b(?:indian\s+street\s+premier\s+league|ispl|street\s+premier)\b", re.I)
 _COMMON_SURNAMES = {"wang", "chen", "zhang", "zhao", "liu", "wu", "yang", "li", "kim", "park", "lee", "garcia", "lopez", "perez", "diaz", "martinez", "gomez", "silva"}
+
+
+def _canon_euroleague_name(raw_name: str) -> str:
+    low = (raw_name or "").lower().strip()
+    for pat, label in _EUROLEAGUE_TEAM_PATTERNS:
+        if re.search(pat, low, re.I):
+            return label
+    return translate_team_it(raw_name)
 
 
 def _active_espn_leagues(cfg: AppConfig) -> list[tuple[str, str, str, str]]:
@@ -166,16 +223,26 @@ def _clean_venue(venue: str, comp_lbl: str) -> str:
     return v
 
 
-def _extract_espn_broadcasts(comp0: dict[str, Any]) -> set[str]:
+def _extract_espn_broadcasts(comp0: dict[str, Any], sport: str = "") -> set[str]:
     nets: set[str] = set()
+    skip_prime = sport in ("Hockey su ghiaccio", "NBA", "Football Americano", "Basket", "Baseball")
     for br in comp0.get("broadcasts") or []:
+        market = str(br.get("market") or "").strip().lower()
         for nm in br.get("names") or []:
-            if nm:
-                nets.add(str(nm).strip().upper())
+            if not nm:
+                continue
+            u = str(nm).strip().upper()
+            if skip_prime and any(p in u for p in _SKIP_NA_PRIME_NETS) and market != "it":
+                continue
+            nets.add(u)
     for gb in comp0.get("geoBroadcasts") or []:
         short_nm = ((gb.get("media") or {}).get("shortName") or "").strip().upper()
-        if short_nm:
-            nets.add(short_nm)
+        if not short_nm:
+            continue
+        mkt_type = str(((gb.get("market") or {}).get("type") or "")).strip().lower()
+        if skip_prime and any(p in short_nm for p in _SKIP_NA_PRIME_NETS) and mkt_type != "it":
+            continue
+        nets.add(short_nm)
     return nets
 
 
@@ -307,7 +374,9 @@ def _build_rich_note(
                 parts.append(st_txt)
     else:
         if h_rec and a_rec:
-            parts.append(f"Record: {h_rank}{t1} ({h_rec}) vs {a_rank}{t2} ({a_rec})")
+            is_form = bool(re.fullmatch(r"[WLTD]{3,6}", h_rec.strip().upper()))
+            lbl = "Forma" if is_form else "Record"
+            parts.append(f"{lbl}: {h_rank}{t1} ({h_rec}) vs {a_rank}{t2} ({a_rec})")
         elif h_rank or a_rank:
             parts.append(f"Ranking: {h_rank}{t1} vs {a_rank}{t2}")
 
@@ -500,7 +569,7 @@ def _parse_espn_payload(
                 round_label=rnd,
                 source="espn_api",
                 pair_keys=keys,
-                us_broadcasts=_extract_espn_broadcasts(c0),
+                us_broadcasts=_extract_espn_broadcasts(c0, sport=sport),
                 extra_note=extra,
             )
         )
@@ -734,7 +803,16 @@ async def fetch_nhl_official(
                     continue
                 seen_ids.add(fx_id)
                 venue = str((g.get("venue") or {}).get("default") or "")
-                nets = {str(b.get("network") or "").strip().upper() for b in (g.get("tvBroadcasts") or []) if b.get("network")}
+                # Evita che Prime Video CA/US finisca mappato su italia_prime_video_it
+                nets: set[str] = set()
+                for b in (g.get("tvBroadcasts") or []):
+                    nm = str(b.get("network") or "").strip().upper()
+                    cc = str(b.get("countryCode") or "").strip().upper()
+                    if not nm:
+                        continue
+                    if any(p in nm for p in _SKIP_NA_PRIME_NETS) and cc != "IT":
+                        continue
+                    nets.add(nm)
                 out.append(
                     Fixture(
                         id=fx_id,
@@ -804,7 +882,7 @@ async def fetch_euroleague_api(
     out: list[Fixture] = []
     errs: list[str] = []
     for code, comp_lbl in (("E", "Eurolega"), ("U", "Eurocup")):
-        url = f"https://api-live.euroleague.net/v2/competitions/{code}/seasons/{code}{seas_yr}/games?limit=500"
+        url = f"https://api-live.euroleague.net/v2/competitions/{code}/seasons/{code}{seas_yr}/games?limit=600"
         raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
         if not raw_b:
             if url in client.last_errors:
@@ -824,16 +902,33 @@ async def fetch_euroleague_api(
                     dt_g = datetime.fromisoformat(dt_s[:19]).replace(tzinfo=cfg.display_tz).astimezone(timezone.utc)
                 except ValueError:
                     dt_g = None
-            h_raw = str(((g.get("local") or {}).get("club") or {}).get("name") or "").strip()
-            a_raw = str(((g.get("road") or {}).get("club") or {}).get("name") or "").strip()
-            h_it, a_it = translate_team_it(h_raw), translate_team_it(a_raw)
+            local_obj = g.get("local") or {}
+            road_obj = g.get("road") or {}
+            local_club = local_obj.get("club") or {}
+            road_club = road_obj.get("club") or {}
+            h_raw = str(local_club.get("name") or "").strip()
+            a_raw = str(road_club.get("name") or "").strip()
+            h_editorial = str(local_club.get("editorialName") or "").strip()
+            a_editorial = str(road_club.get("editorialName") or "").strip()
+            h_it = _canon_euroleague_name(h_raw or h_editorial)
+            a_it = _canon_euroleague_name(a_raw or a_editorial)
             keys = _ordered_unique_pairs([
                 canon_pair(h_it, a_it, "Basket"),
                 canon_pair(h_raw, a_raw, "Basket"),
+                canon_pair(h_editorial, a_editorial, "Basket"),
             ])
             if dt_g and _in_buffer(cfg, dt_g) and keys:
                 d_rome = dt_g.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-                venue = str((g.get("arena") or {}).get("name") or "").strip()
+                v_obj = g.get("venue") or g.get("arena") or local_club.get("arena") or {}
+                venue = str(v_obj.get("name") or "") if isinstance(v_obj, dict) else str(v_obj or "")
+                venue = venue.strip()
+                rnd_raw = g.get("round")
+                if isinstance(rnd_raw, dict):
+                    rnd_lbl = str(rnd_raw.get("name") or "").strip()
+                elif rnd_raw not in (None, ""):
+                    rnd_lbl = f"Giornata {rnd_raw}"
+                else:
+                    rnd_lbl = ""
                 out.append(
                     Fixture(
                         id=f"basket:{d_rome}:{keys[0][0]}-{keys[0][1]}",
@@ -844,6 +939,7 @@ async def fetch_euroleague_api(
                         home=h_it,
                         away=a_it,
                         venue=venue,
+                        round_label=rnd_lbl,
                         source="euroleague_api",
                         pair_keys=keys,
                         extra_note=f"Impianto: {venue}" if venue else "",
