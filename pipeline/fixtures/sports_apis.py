@@ -181,8 +181,8 @@ def _rank_prefix(comp_entry: dict[str, Any]) -> str:
     return ""
 
 
-def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, int]]:
-    out: dict[str, dict[str, int]] = {}
+def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    out: dict[str, dict[str, Any]] = {}
 
     def _walk(node: dict[str, Any]) -> None:
         st = node.get("standings") or {}
@@ -198,18 +198,30 @@ def _parse_standings_entries(data: dict[str, Any]) -> dict[str, dict[str, int]]:
                 gd = stats.get("pointDifferential")
                 if pts is None:
                     continue
-                rec = {
+                team_id = str(team.get("id") or team.get("displayName") or idx)
+                rec: dict[str, Any] = {
                     "rank": rank,
                     "points": int(round(float(pts))),
                     "played": int(round(float(gp or 0))),
                     "diff": int(round(float(gd or 0))),
                     "size": n_teams,
+                    "team_id": team_id,
                 }
                 for nm in (team.get("displayName"), team.get("shortDisplayName"), team.get("name")):
-                    if nm:
-                        k = norm_team(str(nm), "Calcio")
-                        if k:
-                            out[k] = rec
+                    if not nm:
+                        continue
+                    ex = re.sub(r"[^a-z0-9]+", "", str(nm).lower())
+                    if ex:
+                        out[f"__ex__:{ex}"] = rec
+                    k = norm_team(str(nm), "Calcio")
+                    if k:
+                        nk = f"__nm__:{k}"
+                        prev = out.get(nk)
+                        if prev is not None and prev.get("rank", -1) >= 0 and prev.get("team_id") != team_id:
+                            # Collisione (es. Dundee vs Dundee United): disabilita fallback fuzzy per questa chiave
+                            out[nk] = {"rank": -1, "points": 0, "played": 0, "diff": 0, "size": n_teams, "team_id": ""}
+                        elif prev is None:
+                            out[nk] = rec
         for ch in node.get("children") or []:
             if isinstance(ch, dict):
                 _walk(ch)
@@ -223,10 +235,22 @@ def _format_soccer_standing_note(
     t2_raw: str,
     t1_it: str,
     t2_it: str,
-    standings: dict[str, dict[str, int]],
+    standings: dict[str, dict[str, Any]],
 ) -> str:
-    s1 = standings.get(norm_team(t1_raw, "Calcio")) or standings.get(norm_team(t1_it, "Calcio"))
-    s2 = standings.get(norm_team(t2_raw, "Calcio")) or standings.get(norm_team(t2_it, "Calcio"))
+    def _lookup(raw: str, it: str) -> dict[str, Any] | None:
+        for nm in (raw, it):
+            ex = re.sub(r"[^a-z0-9]+", "", (nm or "").lower())
+            if ex and f"__ex__:{ex}" in standings:
+                return standings[f"__ex__:{ex}"]
+        for nm in (raw, it):
+            nk = norm_team(nm or "", "Calcio")
+            rec = standings.get(f"__nm__:{nk}")
+            if rec and rec.get("rank", -1) >= 0:
+                return rec
+        return None
+
+    s1 = _lookup(t1_raw, t1_it)
+    s2 = _lookup(t2_raw, t2_it)
     if not s1 or not s2:
         return ""
     diff1 = f"{s1['diff']:+d}" if s1["played"] > 0 else "0"
@@ -259,7 +283,7 @@ def _build_rich_note(
     a_rank: str,
     venue: str,
     city: str,
-    standings: dict[str, dict[str, int]] | None = None,
+    standings: dict[str, dict[str, Any]] | None = None,
     pair_key: tuple[str, str] | None = None,
 ) -> str:
     parts: list[str] = []
@@ -304,7 +328,7 @@ def _parse_espn_payload(
     comp_lbl: str,
     fixtures_out: list[Fixture],
     slots_out: list[CalendarSlot],
-    standings: dict[str, dict[str, int]] | None = None,
+    standings: dict[str, dict[str, Any]] | None = None,
 ) -> int:
     added = 0
     for ev in data.get("events") or []:
@@ -516,7 +540,7 @@ async def fetch_espn_all(
         return_exceptions=True,
     )
 
-    standings_by_path: dict[str, dict[str, dict[str, int]]] = {}
+    standings_by_path: dict[str, dict[str, dict[str, Any]]] = {}
     if active_soccer_paths:
         async def _st(path: str) -> None:
             url = f"https://site.api.espn.com/apis/v2/sports/{path}/standings"
@@ -534,26 +558,90 @@ async def fetch_espn_all(
             data, cfg, sport, comp_lbl, fixtures, slots, standings_by_path.get(path)
         )
 
+    # Cricket internazionale + Test Series multi-giorno (espande Day 1..5 così non si perdono Day 3/4/5!)
     crk_data = await client.get_json(
         "https://site.web.api.espn.com/apis/site/v2/sports/cricket/scorepanel",
         timeout=10.0,
     )
+    if not isinstance(crk_data, dict):
+        crk_data = await client.get_json(
+            "https://site.api.espn.com/apis/site/v2/sports/cricket/scorepanel",
+            timeout=10.0,
+        )
     if isinstance(crk_data, dict):
+        now_utc = cfg.now_local.astimezone(timezone.utc)
         for sc in crk_data.get("scores") or []:
             lg_name = str(((sc.get("leagues") or [{}])[0]).get("name") or "Cricket").strip()
             if _EXCLUDED_CRICKET_RE.search(lg_name):
                 continue
             for ev in sc.get("events") or []:
-                dt_c = _parse_iso_utc(str(ev.get("date") or ""))
                 c0 = (ev.get("competitions") or [{}])[0]
+                dt_c = _parse_iso_utc(str(ev.get("date") or c0.get("date") or ""))
+                dt_end = _parse_iso_utc(str(ev.get("endDate") or c0.get("endDate") or ""))
                 comps = c0.get("competitors") or []
-                if not dt_c or not _in_buffer(cfg, dt_c) or len(comps) < 2:
+                if not dt_c or len(comps) < 2:
                     continue
-                t1 = translate_team_it(str((comps[0].get("team") or {}).get("displayName") or ""), is_cricket=True)
-                t2 = translate_team_it(str((comps[1].get("team") or {}).get("displayName") or ""), is_cricket=True)
+                t1_raw = str((comps[0].get("team") or {}).get("displayName") or "").strip()
+                t2_raw = str((comps[1].get("team") or {}).get("displayName") or "").strip()
+                if not t1_raw or not t2_raw:
+                    continue
+                t1 = translate_team_it(t1_raw, is_cricket=True)
+                t2 = translate_team_it(t2_raw, is_cricket=True)
                 pair = canon_pair(t1, t2, "Cricket")
-                d_rome = dt_c.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                 venue = str((c0.get("venue") or {}).get("fullName") or "").strip()
+                ev_meta_txt = f"{lg_name} {ev.get('name') or ''} {ev.get('shortName') or ''} {c0.get('description') or ''} {(c0.get('type') or {}).get('text') or ''}"
+                is_test = bool(re.search(r"\btest\b", ev_meta_txt, re.I)) or (
+                    dt_end is not None and (dt_end - dt_c).total_seconds() >= 20 * 3600
+                )
+                state = str(((c0.get("status") or {}).get("type") or {}).get("state") or "").lower()
+
+                if is_test:
+                    num_days = min(5, max(1, (dt_end.date() - dt_c.date()).days + 1)) if dt_end else 5
+                    g1 = "|".join(sorted({t1_raw.lower(), t1.lower()}))
+                    g2 = "|".join(sorted({t2_raw.lower(), t2.lower()}))
+                    for day_off in range(num_days):
+                        dt_day = dt_c + timedelta(days=day_off)
+                        if not _in_buffer(cfg, dt_day):
+                            continue
+                        if state == "post" and dt_day > now_utc:
+                            continue
+                        d_rome = dt_day.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                        day_lbl = f"Test Day {day_off + 1}"
+                        slots.append(
+                            CalendarSlot(
+                                sport="Cricket",
+                                competition=f"{lg_name} • {day_lbl}" if "test" not in lg_name.lower() else f"{lg_name} • Day {day_off + 1}",
+                                date_local=d_rome,
+                                source="espn_cricket_test",
+                                venues={g1, g2},
+                                start_utc=dt_day,
+                                title=f"{t1} - {t2} ({day_lbl})",
+                                raw=f"{lg_name} {t1_raw} {t2_raw} {day_lbl}",
+                            )
+                        )
+                        if pair:
+                            fixtures.append(
+                                Fixture(
+                                    id=f"cricket:{d_rome}:{pair[0]}-{pair[1]}",
+                                    sport="Cricket",
+                                    competition=lg_name,
+                                    start_utc=dt_day,
+                                    duration_min=450,
+                                    home=t1,
+                                    away=t2,
+                                    venue=venue,
+                                    round_label=f"Day {day_off + 1}",
+                                    source="espn_cricket_test",
+                                    pair_keys=[pair],
+                                    extra_note=f"Impianto: {venue}" if venue else "",
+                                )
+                            )
+                            raw_ok += 1
+                    continue
+
+                if not _in_buffer(cfg, dt_c):
+                    continue
+                d_rome = dt_c.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                 slots.append(
                     CalendarSlot(
                         sport="Cricket",
