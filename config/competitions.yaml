@@ -362,9 +362,9 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api", "iihf_u20"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler"]
 
   Baseball:
     policy: "strict"
