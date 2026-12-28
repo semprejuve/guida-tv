@@ -6,6 +6,8 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+from rapidfuzz import fuzz
+
 from pipeline.config import AppConfig
 from pipeline.models import (
     BroadcastRef,
@@ -68,7 +70,16 @@ _CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "Sky Sports Main Eve
 _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
-_INTL_CUP_RE = re.compile(r"\b(?:champions\s+league|bcl|krep[šs]inio\s+[čc]empion|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b", re.I)
+_INTL_CUP_RE = re.compile(
+    r"\b(?:champions\s+league|basketball\s+champions|fiba\s+champions|bcl|"
+    r"krep[šs]inio\s+[čc]empion\w*|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b",
+    re.I,
+)
+_GENERIC_TEAM_TOK = {
+    "united", "city", "real", "sport", "club", "athletic", "inter", "racing",
+    "basket", "volley", "rugby", "liga", "regular", "cup", "final", "finale",
+    "endesa", "serie", "super", "league", "women", "men", "femminile", "fc", "bc", "cb",
+}
 _TRAILING_NOISE_RE = re.compile(
     r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming|dazn|nba\s+league\s+pass|m\+\s*basket\s*\d+|catalu[ñn]a)\s*$",
     re.I,
@@ -261,6 +272,28 @@ def _seed_events_from_fixtures(
     return events
 
 
+def _fuzzy_title_matches_pair(pair_ev: ValidatedEvent, other_ev: ValidatedEvent) -> bool:
+    if pair_ev.home and pair_ev.away:
+        t1, t2 = pair_ev.home.strip().lower(), pair_ev.away.strip().lower()
+    else:
+        p_split = re.split(r"\s+[-–—]\s+|\s+vs\.?\s+", pair_ev.title, maxsplit=1, flags=re.I)
+        if len(p_split) != 2:
+            return False
+        t1, t2 = p_split[0].strip().lower(), p_split[1].strip().lower()
+
+    def _core(name: str) -> str:
+        toks = [w for w in re.findall(r"[a-z0-9]+", name) if len(w) >= 4 and w not in _GENERIC_TEAM_TOK]
+        return " ".join(toks) if toks else name
+
+    c1, c2 = _core(t1), _core(t2)
+    other_l = re.sub(r"\s+", " ", other_ev.title.lower())
+    if len(c1) < 4 or len(c2) < 4:
+        return False
+    s1 = fuzz.partial_ratio(c1, other_l)
+    s2 = fuzz.partial_ratio(c2, other_l)
+    return max(s1, s2) >= 88 and min(s1, s2) >= 55
+
+
 def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
     val_prio = {"manual": 0, "fixture_exact": 1, "editorial_live": 2, "calendar_venue": 3, "quorum_live": 4}
     ordered = sorted(
@@ -283,6 +316,12 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
                 merged_into = k_ev
                 break
             if t_norm and k_tnorm and t_norm == k_tnorm:
+                merged_into = k_ev
+                break
+            # Fonde card senza separatore (es. "Liga Endesa ... UCAM Murcia CB Joventut Badalona") con "Mourthia - Badalona"
+            if (pair and not k_pair and _fuzzy_title_matches_pair(ev, k_ev)) or (
+                k_pair and not pair and _fuzzy_title_matches_pair(k_ev, ev)
+            ):
                 merged_into = k_ev
                 break
         if merged_into is not None:
@@ -317,7 +356,6 @@ def match_and_validate(
     quorum_min_countries = int(cfg.defaults.get("quorum_min_countries", 2))
     quorum_win_min = int(cfg.defaults.get("quorum_window_min", 20))
 
-    # Normalizza ogni pair usando lo sport della segnalazione (risolve collisioni cross-sport)
     for s in sightings:
         sp_pair = extract_team_pair(s.title, s.sport)
         if sp_pair is not None:
@@ -383,11 +421,13 @@ def match_and_validate(
         if s.source_key != "fotmob_tv":
             return ""
         t_list = list(set(target_pairs))
+        # Tollera traslitterazioni fonetiche dal greco (es. "Chal - Lids", "Kovedri - bredford")
+        thr = 40 if s.country == "Grecia" else 75
         for b_dt, b_sp, b_pair, b_title in epg_live_busy.get(s.channel_id, []):
             if abs((s.start_utc - b_dt).total_seconds()) <= 20 * 60:
                 if b_sp != target_sport:
                     return f"{b_sp}: {b_title}"
-                if b_pair and t_list and not fuzzy_find_pair(b_pair, t_list, threshold=75):
+                if b_pair and t_list and not fuzzy_find_pair(b_pair, t_list, threshold=thr):
                     return f"{b_sp}: {b_title}"
         return ""
 
@@ -645,7 +685,12 @@ def match_and_validate(
             for sl in active_slots:
                 if sl.subdisc and s_subdisc and sl.subdisc != s_subdisc:
                     continue
-                if s.venue_tokens:
+                if sl.source == "espn_cricket_test":
+                    venue_ok = all(
+                        any(alias in low_all for alias in grp.split("|") if len(alias) >= 4)
+                        for grp in sl.venues
+                    )
+                elif s.venue_tokens:
                     venue_ok = bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
                 else:
                     venue_ok = any(v in low_all for v in sl.venues if len(v) >= 4)
@@ -653,8 +698,9 @@ def match_and_validate(
                     continue
                 if sl.start_utc is not None:
                     delta_m = (s.start_utc - sl.start_utc).total_seconds() / 60.0
-                    max_after = 55.0 if sl.subdisc == "cyclocross" else 90.0
-                    if not (-60.0 <= delta_m <= max_after):
+                    max_before = 90.0 if sl.source == "espn_cricket_test" else 60.0
+                    max_after = 55.0 if sl.subdisc == "cyclocross" else (120.0 if sl.source == "espn_cricket_test" else 90.0)
+                    if not (-max_before <= delta_m <= max_after):
                         continue
                     time_dist = abs(delta_m)
                 else:
@@ -680,13 +726,14 @@ def match_and_validate(
 
             ev_dt = matched_slot.start_utc or s.start_utc
             dt_loc = ev_dt.astimezone(cfg.display_tz)
-            ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:{re.sub(r'[^a-z0-9]+', '_', (matched_slot.competition + '_' + matched_slot.session_tag).lower()).strip('_')}"
+            id_seed = matched_slot.title if matched_slot.source == "espn_cricket_test" else f"{matched_slot.competition}_{matched_slot.session_tag}"
+            ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:{re.sub(r'[^a-z0-9]+', '_', id_seed.lower()).strip('_')}"
             ev = events_map.setdefault(
                 ev_id,
                 ValidatedEvent(
                     id=ev_id,
                     start_utc=ev_dt,
-                    end_utc_est=ev_dt + timedelta(minutes=int(sp_cfg.get("default_duration_min", 150))),
+                    end_utc_est=ev_dt + timedelta(minutes=450 if matched_slot.source == "espn_cricket_test" else int(sp_cfg.get("default_duration_min", 150))),
                     date_rome=dt_loc.strftime("%Y-%m-%d"),
                     time_rome=dt_loc.strftime("%H:%M"),
                     sport=s.sport,
@@ -714,11 +761,14 @@ def match_and_validate(
         rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
 
         is_intl_cup = bool(_INTL_CUP_RE.search(f"{rep.competition} {rep.title} {rep.raw_text}"))
+        rep_hour_it = rep.start_utc.astimezone(cfg.display_tz).hour
+        is_eu_night_replay = (sp != "Cricket") and (1 <= rep_hour_it <= 9)
         known_domestic_live = (
             rep.has_live_flag
             and rep.sport_only
             and rep.pair is not None
             and not is_intl_cup
+            and not is_eu_night_replay
             and sp in ("Basket", "Pallavolo", "Hockey su ghiaccio", "Pallamano", "Pallanuoto", "Cricket")
         )
         if not has_trusted and not known_domestic_live and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
