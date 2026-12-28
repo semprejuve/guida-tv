@@ -57,7 +57,7 @@ def _atomic_write_bytes(path: Any, data: bytes) -> None:
 class AsyncHttpClient:
     """Client HTTP asincrono condiviso con limiti per host (senza head-of-line blocking), IPv4, retry e cache ETag."""
 
-    def __init__(self, max_connections: int = 32, max_epgshare: int = 3) -> None:
+    def __init__(self, max_connections: int = 32, max_epgshare: int = 2) -> None:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
         self._client: httpx.AsyncClient | None = None
         self._global_sem = asyncio.Semaphore(max_connections)
