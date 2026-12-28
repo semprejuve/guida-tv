@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:02:54.196600Z",
+  "generated_at_utc": "2026-12-28T19:07:25.563903Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 141,
@@ -3334,8 +3334,8 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_5_cz",
@@ -3483,8 +3483,8 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_4_cz",
@@ -3794,8 +3794,8 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
@@ -5767,8 +5767,8 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
@@ -5898,8 +5898,8 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_2_cz",
@@ -6318,8 +6318,8 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_3_cz",
