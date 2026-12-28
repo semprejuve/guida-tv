@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T20:36:31.030504Z",
+  "generated_at_utc": "2026-12-28T20:41:07.842294Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 141,
+  "count": 147,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -632,7 +632,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:coppa_del_mondo_gosau_run1",
+      "id": "sci_alpino:2026-12-28:gigante_femminile_1_manche_dachstein_west_gosau_run1",
       "start_utc": "2026-12-28T09:00:00Z",
       "end_utc_est": "2026-12-28T10:30:00Z",
       "date_rome": "2026-12-28",
@@ -643,7 +643,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -721,7 +721,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:coppa_del_mondo_bormio_m",
+      "id": "sci_alpino:2026-12-28:discesa_libera_maschile_bormio_m",
       "start_utc": "2026-12-28T10:30:00Z",
       "end_utc_est": "2026-12-28T12:00:00Z",
       "date_rome": "2026-12-28",
@@ -732,7 +732,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -816,7 +816,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-28:coppa_del_mondo_gosau_run2",
+      "id": "sci_alpino:2026-12-28:gigante_femminile_2_manche_dachstein_west_gosau_run2",
       "start_utc": "2026-12-28T12:00:00Z",
       "end_utc_est": "2026-12-28T13:30:00Z",
       "date_rome": "2026-12-28",
@@ -827,7 +827,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -994,7 +994,7 @@
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_oberstdorf_w",
+      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_gara_femminile_hs137_oberstdorf_w",
       "start_utc": "2026-12-28T13:00:00Z",
       "end_utc_est": "2026-12-28T14:40:00Z",
       "date_rome": "2026-12-28",
@@ -1005,7 +1005,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1130,6 +1130,47 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-28:spengler_ilvestampere-scltigers_1510",
+      "start_utc": "2026-12-28T14:10:00Z",
+      "end_utc_est": "2026-12-28T16:45:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "15:10",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Gruppo Torriani",
+      "title": "SCL Tigers - Ilves Tampere",
+      "home": "SCL Tigers",
+      "away": "Ilves Tampere",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "tennis:2026-12-28:sks_carlosalcaraz-vincentemusettimedvedev",
       "start_utc": "2026-12-28T16:30:00Z",
       "end_utc_est": "2026-12-28T18:30:00Z",
@@ -1153,7 +1194,7 @@
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_oberstdorf_m_qual",
+      "id": "salto_con_gli_sci:2026-12-28:4_trampolini_qualificazioni_maschili_hs137_oberstdorf_m_qual",
       "start_utc": "2026-12-28T16:45:00Z",
       "end_utc_est": "2026-12-28T18:25:00Z",
       "date_rome": "2026-12-28",
@@ -1164,7 +1205,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -1536,6 +1577,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-28:spengler_frolundahc-hcdavos_2015",
+      "start_utc": "2026-12-28T19:15:00Z",
+      "end_utc_est": "2026-12-28T21:50:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Gruppo Cattini",
+      "title": "Frölunda HC - HC Davos",
+      "home": "Frölunda HC",
+      "away": "HC Davos",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -2303,7 +2385,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-29:coppa_del_mondo_gosau_run1",
+      "id": "sci_alpino:2026-12-29:slalom_femminile_1_manche_dachstein_west_gosau_run1",
       "start_utc": "2026-12-29T09:00:00Z",
       "end_utc_est": "2026-12-29T10:30:00Z",
       "date_rome": "2026-12-29",
@@ -2314,7 +2396,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2440,7 +2522,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-29:coppa_del_mondo_bormio_m",
+      "id": "sci_alpino:2026-12-29:super_g_maschile_bormio_m",
       "start_utc": "2026-12-29T10:30:00Z",
       "end_utc_est": "2026-12-29T12:00:00Z",
       "date_rome": "2026-12-29",
@@ -2451,7 +2533,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2541,7 +2623,7 @@
       ]
     },
     {
-      "id": "sci_alpino:2026-12-29:coppa_del_mondo_gosau_run2",
+      "id": "sci_alpino:2026-12-29:slalom_femminile_2_manche_dachstein_west_gosau_run2",
       "start_utc": "2026-12-29T12:00:00Z",
       "end_utc_est": "2026-12-29T13:30:00Z",
       "date_rome": "2026-12-29",
@@ -2552,7 +2634,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2677,7 +2759,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo UCI di Ciclocross • Coppa del Mondo di Ciclocross • Besançon (categoria Élite).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2695,12 +2777,6 @@
         {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -2813,7 +2889,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Coppa del Mondo UCI di Ciclocross • Coppa del Mondo di Ciclocross • Besançon (categoria Élite).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2867,7 +2943,48 @@
       ]
     },
     {
-      "id": "salto_con_gli_sci:2026-12-29:4_trampolini_oberstdorf_m",
+      "id": "hockey_su_ghiaccio:2026-12-29:spengler_3agruppocattini-ilvestampere_1510",
+      "start_utc": "2026-12-29T14:10:00Z",
+      "end_utc_est": "2026-12-29T16:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "15:10",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Pre-Semifinale",
+      "title": "Ilves Tampere - 3ª Gruppo Cattini",
+      "home": "Ilves Tampere",
+      "away": "3ª Gruppo Cattini",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "salto_con_gli_sci:2026-12-29:4_trampolini_gara_maschile_hs137_oberstdorf_m",
       "start_utc": "2026-12-29T15:30:00Z",
       "end_utc_est": "2026-12-29T17:10:00Z",
       "date_rome": "2026-12-29",
@@ -2878,7 +2995,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania).",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -3315,6 +3432,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-29:spengler_2agruppocattini-adlermannheim_2015",
+      "start_utc": "2026-12-29T19:15:00Z",
+      "end_utc_est": "2026-12-29T21:50:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Pre-Semifinale",
+      "title": "2ª Gruppo Cattini - Adler Mannheim",
+      "home": "2ª Gruppo Cattini",
+      "away": "Adler Mannheim",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -5195,6 +5353,47 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-30:spengler_1agruppocattini-vincentepresemifinale_1510",
+      "start_utc": "2026-12-30T14:10:00Z",
+      "end_utc_est": "2026-12-30T16:45:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "15:10",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Semifinale",
+      "title": "1ª Gruppo Cattini - Vincente Pre-Semifinale 1",
+      "home": "1ª Gruppo Cattini",
+      "away": "Vincente Pre-Semifinale 1",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-30:auburntigers-louisvillecardinals",
       "start_utc": "2026-12-30T16:30:00Z",
       "end_utc_est": "2026-12-30T19:50:00Z",
@@ -5551,6 +5750,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-30:spengler_scltigers-vincentepresemifinale2_2015",
+      "start_utc": "2026-12-30T19:15:00Z",
+      "end_utc_est": "2026-12-30T21:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Coppa Spengler (Davos) • Semifinale",
+      "title": "SCL Tigers - Vincente Pre-Semifinale 2",
+      "home": "SCL Tigers",
+      "away": "Vincente Pre-Semifinale 2",
+      "venue": "Eisstadion Davos",
+      "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sporteurope_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
