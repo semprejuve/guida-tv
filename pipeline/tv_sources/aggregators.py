@@ -662,12 +662,19 @@ def _parse_italian_guide_html(cfg: AppConfig, art_date: date, body: str, source_
                 continue
 
             ev_desc, ch_txt = _split_oa_event_and_channels(rest)
-            ev_desc = _TRAILING_IT_NOISE_RE.sub("", ev_desc).strip(" -–—.,")
+            ev_desc = _TRAILING_IT_NOISE_RE.sub("", ev_desc).strip(" -–—.,:()")
+            if ev_desc.count(")") > ev_desc.count("("):
+                ev_desc = ev_desc.replace(")", "").strip()
+            if ev_desc.count("(") > ev_desc.count(")"):
+                ev_desc = ev_desc.replace("(", "").strip()
             ch_low = ch_txt.lower()
             if not ev_desc or _ARCHIVE_RE.search(ev_desc) or cfg.global_block_re.search(ev_desc) or has_past_year(ev_desc, cfg.now_local):
                 continue
             sport = classify_sport(ev_desc, ev_desc, False, cfg.sports)
             if not sport:
+                continue
+            # Scarta righe editoriali generiche (es. "Tennis", "Pallanuoto", "Football americano")
+            if ev_desc.lower() == sport.lower() or len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", ev_desc)) < 2:
                 continue
             dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
