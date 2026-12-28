@@ -43,6 +43,10 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("PRIME VIDEO", "Prime Video IT", "Italia"),
     ("AMAZON", "Prime Video IT", "Italia"),
     ("MAGENTASPORT DE", "MagentaSport DE", "Germania"),
+    ("RSI LA 2", "RSI La 2", "Svizzera"),
+    ("SRF 2", "SRF 2", "Svizzera"),
+    ("RTS 2", "RTS 2", "Svizzera"),
+    ("SPORTEUROPE.TV", "Sporteurope.TV", "Austria"),
     ("RAI SPORT", "Rai Sport", "Italia"),
     ("DAZN 1 IT", "DAZN 1 IT", "Italia"),
     ("DAZN IT", "DAZN IT", "Italia"),
@@ -178,17 +182,40 @@ def _compose_fixture_note(fx: Fixture) -> str:
 def _enrich_missing_note(ev: ValidatedEvent) -> None:
     if ev.note:
         return
+    low_all = f"{ev.competition} {ev.title}".lower()
     if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
         ev.note = "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF."
     elif ev.sport == "Pallavolo" and ev.competition == "SuperLega":
         ev.note = "SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN."
-    elif ev.sport == "Snooker & Darts" and "pdc" in f"{ev.competition} {ev.title}".lower():
+    elif ev.sport == "Snooker & Darts" and "pdc" in low_all:
         ev.note = "Alexandra Palace, Londra."
-    elif ev.sport == "Tennis" and "six kings" in f"{ev.competition} {ev.title}".lower():
-        if set(ev.broadcasts.keys()) == {"italia_netflix"}:
-            ev.note = "ANB Arena, Riad • Diretta Netflix."
+    elif ev.sport == "Tennis" and "six kings" in low_all:
+        ev.note = "ANB Arena, Riad • Diretta Netflix." if set(ev.broadcasts.keys()) == {"italia_netflix"} else "ANB Arena, Riad."
+    elif ev.sport == "Sci Alpino":
+        if "bormio" in low_all:
+            ev.note = "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia)."
+        elif "gosau" in low_all or "dachstein" in low_all:
+            ev.note = "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria)."
         else:
-            ev.note = "ANB Arena, Riad."
+            ev.note = f"Coppa del Mondo di Sci Alpino FIS • {ev.competition}."
+    elif ev.sport == "Salto con gli Sci":
+        if "oberstdorf" in low_all:
+            ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania)."
+        elif "garmisch" in low_all:
+            ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Große Olympiaschanze HS142, Garmisch-Partenkirchen (Germania)."
+        elif "innsbruck" in low_all or "bischofshofen" in low_all:
+            ev.note = f"75° Torneo dei 4 Trampolini (Vierschanzentournee) • {ev.competition}."
+        else:
+            ev.note = f"Coppa del Mondo FIS di Salto con gli Sci • {ev.competition}."
+    elif ev.sport == "Biathlon & Fondo":
+        if "biathlon" in low_all:
+            ev.note = f"Coppa del Mondo IBU di Biathlon • {ev.competition}."
+        else:
+            ev.note = f"Coppa del Mondo FIS di Sci di Fondo • {ev.competition}."
+    elif ev.sport == "Ciclismo" and "ciclocross" in low_all:
+        ev.note = f"Coppa del Mondo UCI di Ciclocross • {ev.competition} (categoria Élite)."
+    elif ev.sport in _WINTER_SPORTS:
+        ev.note = f"Coppa del Mondo FIS • {ev.competition}."
 
 
 def _prune_unconfirmed_serbia_arena(ev: ValidatedEvent) -> None:
@@ -334,7 +361,7 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
                 merged_into.home = ev.home
                 merged_into.away = ev.away
         elif ev.validation == "editorial_live" and ev.sport == "Tennis" and set(ev.broadcasts.keys()) == {"italia_netflix"} and any(
-            k_ev.sport == "Tennis" and k_ev.validation == "fixture_exact" and "six kings" in k_ev.competition.lower() and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 15 * 60
+            k_ev.sport == "Tennis" and k_ev.validation == "fixture_exact" and "six kings" in k_ev.competition.lower() and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 120 * 60
             for k_ev, _, _ in kept_meta
         ):
             continue
@@ -711,7 +738,7 @@ def match_and_validate(
                 sess_penalty = 0 if (not sl.session_tag or not s.session_tag or sl.session_tag == s.session_tag) else 1
                 scored_slots.append((sess_penalty, time_dist, sl))
 
-            # Fallback sicuro per titoli EPG generici (es. Rai 2 "Sci Alpino maschile", Peacock/CBC "Slalom (Women)")
+            # Fallback sicuro per titoli EPG generici (es. Rai 2, Rai Sport, Peacock, CBC Gem senza nome località)
             if not scored_slots and not s.venue_tokens and s.sport in _WINTER_SPORTS | {"Ciclismo"} and s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem", "Eurosport 1 IT", "Eurosport 2 IT", "ORF 1", "RSI La 2", "SRF 2", "RTS 2"):
                 gen_ok = [
                     sl for sl in active_slots
@@ -721,18 +748,25 @@ def match_and_validate(
                     and (s.has_live_flag or s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem"))
                     and re.search(r"\b(?:coppa\s+del\s+mondo|world\s+cup|slalom|downhill|super[\s-]?g|discesa|gigante|salto|ski\s+jumping|ciclocross|tour\s+de\s+ski)\b", low_all)
                 ]
-                uniq_venues = {sl.competition for sl in gen_ok}
-                if len(uniq_venues) == 1:
-                    scored_slots = [(0, 0.0, gen_ok[0])]
-                elif len(gen_ok) > 1:
+                # Disambigua uomini/donne e 1ª/2ª manche prima di valutare unicità località
+                if len(gen_ok) > 1:
                     if re.search(r"\b(?:donne|femminile|women|ladies)\b", low_all):
-                        w_hits = [sl for sl in gen_ok if re.search(r"\b(?:gosau|semering|kranjska|donne|women)\b", f"{sl.competition} {sl.raw}".lower())]
-                        if len({sl.competition for sl in w_hits}) == 1:
-                            scored_slots = [(0, 0.0, w_hits[0])]
+                        w_sub = [sl for sl in gen_ok if sl.session_tag in ("w", "run1", "run2") or re.search(r"\b(?:gosau|semering|kranjska|donne|women|femminile)\b", f"{sl.competition} {sl.title} {sl.raw}".lower())]
+                        if w_sub:
+                            gen_ok = w_sub
                     elif re.search(r"\b(?:uomini|maschile|men)\b", low_all):
-                        m_hits = [sl for sl in gen_ok if re.search(r"\b(?:bormio|adelboden|wengen|uomini|men)\b", f"{sl.competition} {sl.raw}".lower())]
-                        if len({sl.competition for sl in m_hits}) == 1:
-                            scored_slots = [(0, 0.0, m_hits[0])]
+                        m_sub = [sl for sl in gen_ok if sl.session_tag in ("m", "m_qual") or re.search(r"\b(?:bormio|adelboden|wengen|uomini|men|maschile)\b", f"{sl.competition} {sl.title} {sl.raw}".lower())]
+                        if m_sub:
+                            gen_ok = m_sub
+                if len({sl.competition for sl in gen_ok}) == 1 and gen_ok:
+                    best_g = min(
+                        gen_ok,
+                        key=lambda sl: (
+                            0 if (not sl.session_tag or not s.session_tag or sl.session_tag == s.session_tag) else 1,
+                            abs((s.start_utc - sl.start_utc).total_seconds()) if sl.start_utc else 0.0,
+                        ),
+                    )
+                    scored_slots = [(0, 0.0, best_g)]
 
             if not scored_slots:
                 _reject(s, "venue_or_session_mismatch")
@@ -752,7 +786,10 @@ def match_and_validate(
 
             ev_dt = matched_slot.start_utc or s.start_utc
             dt_loc = ev_dt.astimezone(cfg.display_tz)
-            id_seed = matched_slot.title if matched_slot.source == "espn_cricket_test" else f"{matched_slot.competition}_{matched_slot.session_tag}"
+            if matched_slot.source in ("espn_cricket_test", "verified_winter"):
+                id_seed = f"{matched_slot.title}_{matched_slot.session_tag}"
+            else:
+                id_seed = f"{matched_slot.competition}_{matched_slot.session_tag}"
             ev_id = f"{s.sport.lower().replace(' ', '_')}:{s.date_local}:{re.sub(r'[^a-z0-9]+', '_', id_seed.lower()).strip('_')}"
             ev = events_map.setdefault(
                 ev_id,
