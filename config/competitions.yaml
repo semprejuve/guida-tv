@@ -362,9 +362,9 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api", "iihf_u20"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
 
   Baseball:
     policy: "strict"
@@ -455,28 +455,28 @@ sports:
   Sci Alpino:
     policy: "calendar_venue"
     default_duration_min: 90
-    official_feeds: ["fis_alpine"]
+    official_feeds: ["fis_official", "fis_alpine"]
     trusted_tv_sources: ["oasport"]
     epg_keywords: ["sci alpino", "alpine ski", "ski alpin", "ski-alpin", "esquí alpino", "slalom", "discesa libera", "downhill", "super-g", "super g", "gigante"]
 
   Biathlon & Fondo:
     policy: "calendar_venue"
     default_duration_min: 90
-    official_feeds: ["ibu_biathlon", "fis_cross_country", "fis_nordic_combined"]
+    official_feeds: ["ibu_api", "ibu_biathlon", "fis_official", "fis_cross_country", "fis_nordic_combined"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["biathlon", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski"]
+    epg_keywords: ["biathlon", "world team challenge", "biathlon auf schalke", "schalke", "gelsenkirchen", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski"]
 
   Salto con gli Sci:
     policy: "calendar_venue"
     default_duration_min: 100
-    official_feeds: ["fis_ski_jumping"]
+    official_feeds: ["fis_official", "fis_ski_jumping"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["salto con gli sci", "ski jumping", "skoki narciarskie", "skispringen", "saut à ski", "4 trampolini", "four hills"]
+    epg_keywords: ["salto con gli sci", "ski jumping", "skoki narciarskie", "skispringen", "saut à ski", "4 trampolini", "four hills", "vierschanzentournee"]
 
   Snowboard:
     policy: "calendar_venue"
     default_duration_min: 90
-    official_feeds: ["fis_snowboard"]
+    official_feeds: ["fis_official", "fis_snowboard"]
     trusted_tv_sources: ["oasport"]
     epg_keywords: ["snowboard", "halfpipe", "slopestyle", "big air", "snowboard cross"]
 
@@ -499,7 +499,7 @@ sports:
     default_duration_min: 150
     official_feeds: ["uci_calendar"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["ciclismo", "cycling", "cyclisme", "radsport", "ciclocross", "cyclocross", "veldrijden", "tour de france", "giro d'italia", "vuelta", "superprestige"]
+    epg_keywords: ["ciclismo", "cycling", "cyclisme", "radsport", "ciclocross", "cyclocross", "veldrijden", "tour de france", "giro d'italia", "vuelta", "superprestige", "x2o", "exact cross", "azencross"]
 
   Snooker & Darts:
     policy: "calendar_venue"
@@ -513,7 +513,7 @@ sports:
     default_duration_min: 120
     official_feeds: ["superlega_ics", "lvf_a1_html"]
     trusted_tv_sources: ["oasport", "volleynews"]
-    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf", "cev", "champions league volley", "volley champions league"]
+    epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "del monte", "coppa italia superlega", "coppa italia a1", "coppa italia volley", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf", "vbtv", "cev", "cev cup", "challenge cup volley", "champions league volley", "volley champions league"]
 
   Pallamano:
     policy: "quorum_only"
