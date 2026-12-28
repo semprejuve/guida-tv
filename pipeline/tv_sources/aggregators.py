@@ -152,6 +152,7 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("LBA TV", "Italia", r"lba\s*tv"),
     ("LaB Channel (Prime Video)", "Italia", r"lab\s*channel"),
     ("VBTV", "Italia", r"\bvbtv\b|volleyball\s*world"),
+    ("PallamanoTV", "Italia", r"pallamano\s*tv|youtube[^.,;]{0,20}(?:figh|pallamano)"),
     ("Netflix", "Italia", r"\bnetflix\b"),
     ("RSI La 2", "Svizzera", r"rsi\s*la\s*2"),
     ("RSI La 1", "Svizzera", r"rsi\s*la\s*1"),
@@ -170,7 +171,6 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("Sky Sport Golf", "Italia", r"sky\s*sport\s*golf"),
     ("Eurosport 1 IT", "Italia", r"eurosport\s*1\b"),
     ("Eurosport 2 IT", "Italia", r"eurosport\s*2\b"),
-    # Lineare DAZN 1 IT separato dallo streaming generico DAZN IT
     ("DAZN 1 IT", "Italia", r"dazn\s*1\b|zona\s+dazn\b"),
     ("DAZN IT", "Italia", r"\bdazn\b(?![\s_]*[1-3]\b)(?![^.,;]{0,20}(?:gratis|free|chiaro|nfl))"),
     ("DAZN 2 IT", "Italia", r"dazn\s*2\b"),
@@ -231,12 +231,17 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
 
     low = (raw_name or "").lower()
 
+    # Non collassare "Setanta Sports" generico/OTT su "Setanta Sports 1 Eurasia" lineare
     if "setanta" in low:
         if country != "Setanta Eurasia" or re.search(r"\b(?:kz|kazakh\w*)\b", low):
             return None
-        m_st = re.search(r"setanta\s*(?:sports?)?\s*([12])?", low)
-        num = m_st.group(1) if (m_st and m_st.group(1)) else "1"
-        return cfg.resolve_channel(f"Setanta Sports {num} Eurasia", country="Setanta Eurasia")
+        m_st = re.search(r"setanta\s*(?:sports?)?\s*\b([12])\b", low)
+        if not m_st:
+            return None
+        return cfg.resolve_channel(f"Setanta Sports {m_st.group(1)} Eurasia", country="Setanta Eurasia")
+
+    if country == "Portogallo" and re.search(r"\bbtv(?:\s*1)?\b|benfica\s*tv", low):
+        return cfg.resolve_channel("BTV", country="Portogallo") or cfg.resolve_channel("Benfica TV", country="Portogallo")
 
     if country == "Africa" and "sporty" in low:
         return cfg.resolve_channel("SportyTV (Africa)", country="Africa")
@@ -358,12 +363,14 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             if re.search(pat, low):
                 return cfg.resolve_channel(name, country="Svezia")
 
+    # Non collassare Go3 Sport non numerato/Extra su Go3 Sport 1 lineare
     if country in ("Lettonia", "Lituania"):
-        m_go = re.search(r"(?:go3\s*(?:extra\s*)?sport|tv3\s*sport)\s*([1-3])?", low)
-        if m_go:
-            n = m_go.group(1) or "1"
-            nm = f"Go3 Sport {n}" if country == "Lettonia" else "Go3 Sport 1 LT"
-            return cfg.resolve_channel(nm, country=country)
+        m_go = re.search(r"(?:go3\s*sport|tv3\s*sport)\s*\b([1-3])\b", low)
+        if not m_go:
+            return None
+        n = m_go.group(1)
+        nm = f"Go3 Sport {n}" if country == "Lettonia" else ("Go3 Sport 1 LT" if n == "1" else "")
+        return cfg.resolve_channel(nm, country=country) if nm else None
 
     if country == "Albania":
         m_a = re.search(r"(?:art\s*sport|artmotion(?:\s*sport)?)\s*([1-6])|sport\s*([1-6])\s*ks", low)
@@ -671,9 +678,10 @@ def _parse_italian_guide_html(cfg: AppConfig, art_date: date, body: str, source_
             if not ev_desc or _ARCHIVE_RE.search(ev_desc) or cfg.global_block_re.search(ev_desc) or has_past_year(ev_desc, cfg.now_local):
                 continue
             sport = classify_sport(ev_desc, ev_desc, False, cfg.sports)
+            if not sport and re.search(r"\bvbtv\b|volleyball\s*world|lega\s+volley", ch_low):
+                sport = classify_sport(f"Volley {ev_desc}", f"Volley {ev_desc}", False, cfg.sports)
             if not sport:
                 continue
-            # Scarta righe editoriali generiche (es. "Tennis", "Pallanuoto", "Football americano")
             if ev_desc.lower() == sport.lower() or len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", ev_desc)) < 2:
                 continue
             dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
@@ -710,7 +718,7 @@ async def fetch_oasport_rss(
             root = ET.fromstring(xml_txt.encode("utf-8", errors="ignore"))
         except ET.ParseError:
             continue
-        for it in root.findall("./channel/item")[:8]:
+        for it in root.findall("./channel/item")[:12]:
             link = (it.findtext("link") or "").strip().split("#")[0]
             tit = html_lib.unescape(it.findtext("title") or "")
             if not link or link in seen_urls or not _OA_TITLE_RE.search(tit) or _OA_SKIP_RE.search(tit):
@@ -720,7 +728,7 @@ async def fetch_oasport_rss(
                 pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(cfg.display_tz)
             except Exception:
                 continue
-            if (cfg.now_local.date() - pub_dt.date()).days > 1:
+            if (cfg.now_local.date() - pub_dt.date()).days > 2:
                 continue
             m_d = _IT_DATE_RE.search(tit.lower())
             art_date = pub_dt.date()
@@ -740,7 +748,7 @@ async def fetch_oasport_rss(
             return art_date, body
         return art_date, (await client.get_text(link, timeout=8.0, impersonate=True)) or body
 
-    filled = await asyncio.gather(*(_fill(a) for a in articles[:6]), return_exceptions=True)
+    filled = await asyncio.gather(*(_fill(a) for a in articles[:10]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
             out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "oasport_rss"))
@@ -751,7 +759,7 @@ async def fetch_oasport_rss(
 async def fetch_it_extra_guides(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    """Fonti italiane complementari (Sportface.it + VolleyNews.it): scansiona fino a 30 item rispettando pubDate."""
+    """Fonti italiane complementari (Sportface.it + VolleyNews.it)."""
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
@@ -781,7 +789,8 @@ async def fetch_it_extra_guides(
                 pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(cfg.display_tz)
             except Exception:
                 continue
-            if (cfg.now_local.date() - pub_dt.date()).days > 1:
+            max_age_days = 4 if "volleynews.it" in link.lower() else 2
+            if (cfg.now_local.date() - pub_dt.date()).days > max_age_days:
                 continue
             m_d = _IT_DATE_RE.search(tit.lower())
             art_date = pub_dt.date()
@@ -792,7 +801,7 @@ async def fetch_it_extra_guides(
                     art_date = date(yr, m_num, int(m_d.group(1)))
                 except ValueError:
                     pass
-            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()):
+            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()) and "volleynews.it" not in link.lower():
                 continue
             seen_u.add(link)
             body = it.findtext("c:encoded", namespaces=ns) or ""
@@ -804,7 +813,7 @@ async def fetch_it_extra_guides(
             return art_date, body
         return art_date, (await client.get_text(link, timeout=8.0, impersonate=True)) or body
 
-    filled = await asyncio.gather(*(_fill(a) for a in articles[:8]), return_exceptions=True)
+    filled = await asyncio.gather(*(_fill(a) for a in articles[:10]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
             out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "it_extra_guides"))
