@@ -7,6 +7,7 @@ on:
     paths-ignore:
       - 'data/**'
       - 'diritti_tv.json'
+      - 'sport_gratis.json'
       - 'notizie_sport.json'
       - 'basket_italia.json'
       - 'calciomercato.json'
@@ -85,6 +86,7 @@ jobs:
           CONFLICT_RE = re.compile(r"^(?:<<<<<<< |>>>>>>> )", re.M)
           EXTRA_NEWS = [
               "diritti_tv.json",
+              "sport_gratis.json",
               "notizie_sport.json",
               "basket_italia.json",
               "calciomercato.json",
@@ -165,6 +167,7 @@ jobs:
 
           EXTRA_NEWS = [
               "diritti_tv.json",
+              "sport_gratis.json",
               "notizie_sport.json",
               "basket_italia.json",
               "calciomercato.json",
@@ -240,6 +243,7 @@ jobs:
           )
           EXTRA_FILES=(
             "diritti_tv.json"
+            "sport_gratis.json"
             "notizie_sport.json"
             "basket_italia.json"
             "calciomercato.json"
@@ -303,7 +307,7 @@ jobs:
           for f in data/events.json data/channels.json data/health.json; do
             [ -f "$f" ] && cp -f "$f" _site/data/
           done
-          for f in diritti_tv.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json manual_events.json; do
+          for f in diritti_tv.json sport_gratis.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json manual_events.json; do
             [ -f "$f" ] && cp -f "$f" _site/
           done
 
