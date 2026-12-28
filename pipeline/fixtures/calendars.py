@@ -7,6 +7,7 @@ import re
 import time
 from datetime import date, datetime, timedelta, timezone
 from typing import Any
+from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
@@ -46,7 +47,7 @@ _IT_SPONSOR_CLEAN_RE = re.compile(
     r"cbf\s+balducci(?:\s+hr)?|honda\s+olivero|omag(?:-?mt)?|numia\s+vero\s+volley|vero\s+volley|"
     r"gas\s+sales(?:\s+bluenergy)?|cucine\s+lube|sir\s+susa(?:\s+scai|\s+vim)?|itas|valsa\s+group|"
     r"sonepar|ma\s+acqua\s+s\.?\s*bernardo|acqua\s+sant['’]?anna|tinet|prata\s+di\s+pordenone|"
-    r"virtus\s+(?:costa|olidata|segafredo)|armani|ea7\s+emporio\s+armani|emporio\s+armani|"
+    r"rana|mint|virtus\s+(?:costa|olidata|segafredo)|armani|ea7\s+emporio\s+armani|emporio\s+armani|"
     r"longobardi|openjobmetis|nutribullet|una\s*hotels|apu\s+old\s+wild\s+west|bertram|dolomiti\s+energia|"
     r"umana\s+reyer|acqua\s+s\.?\s*bernardo|basket|pallacanestro|volley)\b|'76",
     re.I,
@@ -100,25 +101,47 @@ SPENGLER_CUP_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
 SIX_KINGS_SLAM_2026: list[tuple[int, int, int, int, int, str, str, str]] = [
     (2026, 12, 27, 17, 30, "Lorenzo Musetti", "Daniil Medvedev", "Quarti di finale"),
     (2026, 12, 27, 19, 0, "Alexander Zverev", "Casper Ruud", "Quarti di finale"),
-    (2026, 12, 28, 17, 30, "Carlos Alcaraz", "Vincente Musetti/Medvedev", "Semifinale"),
-    (2026, 12, 28, 19, 0, "Novak Djokovic", "Vincente Zverev/Ruud", "Semifinale"),
-    (2026, 12, 30, 17, 30, "Finale 3°/4° posto", "Six Kings Slam", "Finali"),
-    (2026, 12, 30, 19, 0, "Finale 1°/2° posto", "Six Kings Slam", "Finali"),
+    (2026, 12, 28, 17, 30, "Carlos Alcaraz", "Lorenzo Musetti", "Semifinale"),
+    (2026, 12, 28, 19, 0, "Novak Djokovic", "Alexander Zverev", "Semifinale"),
+    (2026, 12, 30, 17, 30, "Alexander Zverev", "Carlos Alcaraz", "Finale 3°/4° posto"),
+    (2026, 12, 30, 19, 0, "Lorenzo Musetti", "Novak Djokovic", "Finale 1°/2° posto"),
 ]
 
-# Orari ufficiali FIS Coppa del Mondo & 4 Trampolini (28-31 dic 2026, ora IT):
-# evita che una replica mattutina rubi la card e separa 1ª/2ª manche + specialità esatte!
-VERIFIED_WINTER_SLOTS: list[tuple[int, int, int, int, int, str, str, str, set[str], str]] = [
-    (2026, 12, 28, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run1"),
-    (2026, 12, 28, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run2"),
-    (2026, 12, 28, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Discesa Libera Maschile - Bormio", {"bormio", "stelvio", "downhill", "discesa"}, "m"),
-    (2026, 12, 28, 14, 0, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Femminile HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "w"),
-    (2026, 12, 28, 17, 45, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Qualificazioni Maschili HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m_qual"),
-    (2026, 12, 29, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run1"),
-    (2026, 12, 29, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run2"),
-    (2026, 12, 29, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Super-G Maschile - Bormio", {"bormio", "stelvio", "super-g", "super g"}, "m"),
-    (2026, 12, 29, 16, 30, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Maschile HS137 - Oberstdorf", {"oberstdorf", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m"),
-    (2026, 12, 31, 14, 0, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Maschili HS142 - Garmisch", {"garmisch", "partenkirchen", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual"),
+# Del Monte® Coppa Italia SuperLega 2026/27 — Quarti di Finale (orari CET ufficiali legavolley.it)
+VERIFIED_VOLLEY_CUPS_2026: list[tuple[int, int, int, int, int, str, str, str, str, str, set[str]]] = [
+    (2026, 12, 29, 20, 45, "Coppa Italia SuperLega", "Quarti di Finale", "Piacenza", "Modena", "PalabancaSport, Piacenza", {"RAI SPORT", "VBTV"}),
+    (2026, 12, 30, 20, 0, "Coppa Italia SuperLega", "Quarti di Finale", "Perugia", "Monza", "Pala Barton Energy, Perugia", {"VBTV"}),
+    (2026, 12, 30, 20, 30, "Coppa Italia SuperLega", "Quarti di Finale", "Civitanova", "Cisterna", "Eurosuole Forum, Civitanova Marche", {"VBTV"}),
+    (2026, 12, 30, 20, 30, "Coppa Italia SuperLega", "Quarti di Finale", "Trento", "Verona", "Il T quotidiano Arena, Trento", {"RAI SPORT", "VBTV"}),
+]
+
+# Orari ufficiali FIS Coppa del Mondo, 75° 4 Trampolini & Biathlon World Team Challenge (ora IT)
+# (anno, mese, giorno, ora, min, sport, competition, title, venue_tokens, session_tag, subdisc)
+VERIFIED_WINTER_SLOTS: list[tuple[int, int, int, int, int, str, str, str, set[str], str, str]] = [
+    (2026, 12, 28, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run1", ""),
+    (2026, 12, 28, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Discesa Libera Maschile - Bormio", {"bormio", "stelvio", "downhill", "discesa"}, "m", ""),
+    (2026, 12, 28, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Gigante Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "giant slalom", "gigante"}, "run2", ""),
+    (2026, 12, 28, 13, 30, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Qualificazioni Femminili HS137 - Oberstdorf", {"oberstdorf", "schattenberg", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "w_qual", ""),
+    (2026, 12, 28, 15, 15, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Femminile HS137 - Oberstdorf", {"oberstdorf", "schattenberg", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "w", ""),
+    (2026, 12, 28, 17, 45, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Qualificazioni Maschili HS137 - Oberstdorf", {"oberstdorf", "schattenberg", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m_qual", ""),
+    (2026, 12, 29, 10, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (1ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run1", ""),
+    (2026, 12, 29, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Super-G Maschile - Bormio", {"bormio", "stelvio", "super-g", "super g"}, "m", ""),
+    (2026, 12, 29, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run2", ""),
+    (2026, 12, 29, 16, 30, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Maschile HS137 - Oberstdorf", {"oberstdorf", "schattenberg", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m", ""),
+    (2026, 12, 30, 18, 15, "Biathlon & Fondo", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Mass Start - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_ms", "biathlon"),
+    (2026, 12, 30, 19, 12, "Biathlon & Fondo", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Pursuit - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_pu", "biathlon"),
+    (2026, 12, 31, 12, 15, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Femminili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
+    (2026, 12, 31, 14, 0, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Femminile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
+    (2026, 12, 31, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Maschili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
+    (2027, 1, 1, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Maschile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
+    (2027, 1, 2, 13, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Femminili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
+    (2027, 1, 2, 15, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Femminile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
+    (2027, 1, 2, 17, 45, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Maschili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
+    (2027, 1, 3, 16, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Maschile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
+    (2027, 1, 5, 12, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Femminili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
+    (2027, 1, 5, 14, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Femminile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
+    (2027, 1, 5, 16, 40, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Maschili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
+    (2027, 1, 6, 16, 30, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Maschile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
 ]
 
 # (start, end, sport, competition, venues, subdisc)
@@ -135,6 +158,14 @@ VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str], str]] = [
     (date(2027, 2, 17), date(2027, 2, 22), "Motorsport", "WRC • Rally Sweden", {"wrc", "rally sweden", "svezia"}, "wrc"),
     (date(2027, 3, 17), date(2027, 3, 22), "Motorsport", "WRC • Safari Rally Kenya", {"wrc", "safari", "kenya"}, "wrc"),
 ]
+
+_FIS_WC_SECTORS: tuple[tuple[str, str, str], ...] = (
+    ("AL", "Sci Alpino", ""),
+    ("CC", "Biathlon & Fondo", "cross_country"),
+    ("JP", "Salto con gli Sci", ""),
+    ("NK", "Biathlon & Fondo", "nordic_combined"),
+    ("SB", "Snowboard", ""),
+)
 
 _FISI_SECTOR_MAP = {
     "sci alpino": "Sci Alpino",
@@ -154,7 +185,6 @@ _FISI_WC_EXPLICIT_RE = re.compile(
     r"\b(?:coppa\s+del\s+mondo|world\s+cup|tour\s+de\s+ski|quattro\s+trampolini|four\s+hills|ibu\s+world\s+cup|ibsf[\s_]*wc|\bwc\b)\b",
     re.I,
 )
-# Blocca Continental Cup (es. Engelberg 27-28 dic!), Coppa Europa, FIS Cup, Alpen Cup, FESA, Junior, ecc.
 _FISI_MINOR_RE = re.compile(
     r"\b(?:prova|training|ricognizion|coppa\s+europa|europa\s+cup|europe\s+cup|"
     r"continental(?:\s+cup)?|\bcoc\b|fis\s+cup|alpen\s+cup|\bfesa\b|\bopa\b|far\s+east|nor-am|"
@@ -240,6 +270,14 @@ def _parse_it_date_str(text: str, ref_year: int) -> date | None:
             return date(int(m_num.group(3)), int(m_num.group(2)), int(m_num.group(1)))
         except ValueError:
             pass
+    m_short = re.search(r"\b(\d{1,2})/(\d{1,2})\b", low)
+    if m_short and not re.search(r"\b\d{1,2}:\d{2}\b", m_short.group(0)):
+        mo, dy = int(m_short.group(2)), int(m_short.group(1))
+        if 1 <= mo <= 12 and 1 <= dy <= 31:
+            try:
+                return date(ref_year, mo, dy)
+            except ValueError:
+                pass
     m_txt = re.search(rf"\b(\d{{1,2}})\s+({_MESI_IT_PAT})(?:\s+(202\d))?\b", low)
     if m_txt:
         m_n = MESI_IT[m_txt.group(2)]
@@ -367,11 +405,42 @@ def build_six_kings_slam_fixtures(cfg: AppConfig) -> list[Fixture]:
     return out
 
 
+def build_verified_volley_cups_fixtures(cfg: AppConfig) -> list[Fixture]:
+    out: list[Fixture] = []
+    for yr, mo, dy, hh, mm, comp, rnd, home, away, venue, nets in VERIFIED_VOLLEY_CUPS_2026:
+        dt_utc = datetime(yr, mo, dy, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+        pair = canon_pair(home, away, "Pallavolo")
+        if not pair:
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        note = f"49ª Del Monte® Coppa Italia SuperLega (gara unica) • Impianto: {venue}"
+        out.append(
+            Fixture(
+                id=f"pallavolo:{d_rome}:{pair[0]}-{pair[1]}",
+                sport="Pallavolo",
+                competition=comp,
+                start_utc=dt_utc,
+                duration_min=120,
+                home=home,
+                away=away,
+                venue=venue,
+                round_label=rnd,
+                source="verified_volley_cups",
+                pair_keys=[pair],
+                us_broadcasts=set(nets),
+                extra_note=note,
+            )
+        )
+    return out
+
+
 def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
     slots: list[CalendarSlot] = []
     active_d_strs = {d.strftime("%Y-%m-%d") for d in _active_dates(cfg)}
 
-    for yr, mo, dy, hh, mm, sp, comp, tit, v_toks, s_tag in VERIFIED_WINTER_SLOTS:
+    for yr, mo, dy, hh, mm, sp, comp, tit, v_toks, s_tag, sdisc in VERIFIED_WINTER_SLOTS:
         dt_w = datetime(yr, mo, dy, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
         d_s = f"{yr:04d}-{mo:02d}-{dy:02d}"
         if d_s not in active_d_strs:
@@ -383,7 +452,7 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
                 date_local=d_s,
                 source="verified_winter",
                 venues=set(v_toks),
-                subdisc="",
+                subdisc=sdisc,
                 session_tag=s_tag,
                 start_utc=dt_w,
                 title=tit,
@@ -470,82 +539,258 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
     return slots
 
 
+def _parse_iso_dt(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
+    s = (raw or "").strip()
+    if not s or "T" not in s:
+        return None
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=fallback_tz)
+        return dt.astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+
 async def fetch_biathlon_ics(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
-    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics."""
+    """Biathlon Coppa del Mondo: primario API ufficiale IBU (api.biathlonresults.com) + fallback .ics."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
-    url = "https://biathlonpredictor.eu/kalender.ics"
-    raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
-    if not raw_b:
-        return slots, SourceReport(
-            key="biathlon_ics",
-            kind="fixture",
-            raw_items=0,
-            latency_ms=int((time.monotonic() - t0) * 1000),
-            error=client.last_errors.get(url, "nessuna risposta"),
-        )
-
-    ics = raw_b.decode("utf-8", errors="replace")
-    if "BEGIN:VCALENDAR" not in ics:
-        return slots, SourceReport(
-            key="biathlon_ics",
-            kind="fixture",
-            raw_items=0,
-            latency_ms=int((time.monotonic() - t0) * 1000),
-            error="formato .ics non valido",
-        )
-
     win_s = cfg.window_start_local.strftime("%Y-%m-%d")
     win_e = cfg.window_end_local.strftime("%Y-%m-%d")
-    unfolded = re.sub(r"\r?\n[ \t]", "", ics)
-    for blk in unfolded.split("BEGIN:VEVENT")[1:]:
-        body = blk.split("END:VEVENT")[0]
-        m_dt = re.search(r"DTSTART(?:;([^:\r\n]+))?:([0-9]{8}T[0-9]{6}Z?)", body)
-        m_sum = re.search(r"SUMMARY(?:;[^:\r\n]+)?:([^\r\n]+)", body)
-        if not m_dt or not m_sum:
-            continue
-        raw_dt, params = m_dt.group(2), m_dt.group(1) or ""
+    win_d_ini, win_d_fin = cfg.window_start_local.date(), cfg.window_end_local.date()
+    seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
+    season_id = f"{seas_yr % 100:02d}{(seas_yr + 1) % 100:02d}"
+    errs: list[str] = []
+
+    # 1) API JSON ufficiale IBU / Siwidata (zero auth)
+    ev_url = f"https://api.biathlonresults.com/modules/sportapi/api/Events?SeasonId={season_id}&Level=1"
+    ev_raw = await client.get_bytes_cached(ev_url, timeout=10.0, max_age_sec=21600, persist_blob=True)
+    if ev_raw:
         try:
-            if raw_dt.endswith("Z"):
-                dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
-            else:
-                m_tz = re.search(r"TZID=([^;:]+)", params)
-                tz_src = ZoneInfo(m_tz.group(1)) if m_tz else cfg.display_tz
-                dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%S").replace(tzinfo=tz_src).astimezone(timezone.utc)
-        except Exception:
-            continue
-        d_loc = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-        if not (win_s <= d_loc <= win_e):
-            continue
-        summary = m_sum.group(1).replace("\\,", ",").strip()
-        m_loc = re.search(r"LOCATION(?:;[^:\r\n]+)?:([^\r\n]+)", body)
-        venue = (m_loc.group(1).replace("\\,", ",").strip() if m_loc else "")
-        v_txt = f"{venue} {summary}".strip()
-        v_toks = extract_venue_tokens(v_txt, "Biathlon & Fondo")
-        if venue:
-            v_toks.add(venue.lower())
-        slots.append(
-            CalendarSlot(
-                sport="Biathlon & Fondo",
-                competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon",
-                date_local=d_loc,
-                source="biathlon_ics",
-                venues=v_toks,
-                subdisc="biathlon",
-                session_tag=extract_session_tag(summary),
-                start_utc=dt_utc,
-                title=f"Biathlon {summary}",
-                raw=f"Biathlon {summary} {venue}".strip(),
-            )
-        )
+            ev_list = json.loads(ev_raw.decode("utf-8", errors="replace"))
+            active_events: list[tuple[str, str]] = []
+            for ev in (ev_list if isinstance(ev_list, list) else []):
+                if not isinstance(ev, dict):
+                    continue
+                ev_id = str(ev.get("EventId") or "").strip()
+                sd = str(ev.get("StartDate") or "")[:10]
+                ed = str(ev.get("EndDate") or "")[:10]
+                if not ev_id or not sd:
+                    continue
+                try:
+                    d1 = date.fromisoformat(sd)
+                    d2 = date.fromisoformat(ed) if ed else d1
+                except ValueError:
+                    continue
+                if d2 < win_d_ini or d1 > win_d_fin:
+                    continue
+                place = str(ev.get("ShortDescription") or ev.get("Organizer") or ev.get("Description") or "").strip()
+                active_events.append((ev_id, place))
+
+            async def _load_comps(ev_id: str, place: str) -> None:
+                c_url = f"https://api.biathlonresults.com/modules/sportapi/api/Competitions?EventId={ev_id}"
+                c_raw = await client.get_bytes_cached(c_url, timeout=10.0, max_age_sec=7200, persist_blob=True)
+                if not c_raw:
+                    return
+                try:
+                    comps = json.loads(c_raw.decode("utf-8", errors="replace"))
+                except Exception:
+                    return
+                for comp in (comps if isinstance(comps, list) else []):
+                    if not isinstance(comp, dict):
+                        continue
+                    dt_utc = _parse_iso_dt(str(comp.get("StartTime") or ""), timezone.utc)
+                    if not dt_utc:
+                        continue
+                    d_loc = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                    if not (win_s <= d_loc <= win_e):
+                        continue
+                    desc = str(comp.get("ShortDescription") or comp.get("Description") or "Gara").strip()
+                    loc_lbl = str(comp.get("Location") or place).strip()
+                    v_toks = extract_venue_tokens(f"{loc_lbl} {desc}", "Biathlon & Fondo")
+                    if loc_lbl:
+                        v_toks.add(loc_lbl.lower())
+                    slots.append(
+                        CalendarSlot(
+                            sport="Biathlon & Fondo",
+                            competition=f"Coppa del Mondo Biathlon • {loc_lbl}" if loc_lbl else "Coppa del Mondo Biathlon",
+                            date_local=d_loc,
+                            source="ibu_api",
+                            venues=v_toks,
+                            subdisc="biathlon",
+                            session_tag=extract_session_tag(desc),
+                            start_utc=dt_utc,
+                            title=f"Biathlon {desc} - {loc_lbl}" if loc_lbl else f"Biathlon {desc}",
+                            raw=f"Biathlon {desc} {loc_lbl}".strip(),
+                        )
+                    )
+
+            if active_events:
+                await asyncio.gather(*(_load_comps(eid, plc) for eid, plc in active_events), return_exceptions=True)
+        except Exception as e:
+            errs.append(f"ibu_api:{type(e).__name__}")
+    elif ev_url in client.last_errors:
+        errs.append(f"ibu_api:{client.last_errors[ev_url]}")
+
+    # 2) Fallback: calendario pubblico .ics
+    if not slots:
+        url = "https://biathlonpredictor.eu/kalender.ics"
+        raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
+        if raw_b:
+            ics = raw_b.decode("utf-8", errors="replace")
+            if "BEGIN:VCALENDAR" in ics:
+                unfolded = re.sub(r"\r?\n[ \t]", "", ics)
+                for blk in unfolded.split("BEGIN:VEVENT")[1:]:
+                    body = blk.split("END:VEVENT")[0]
+                    m_dt = re.search(r"DTSTART(?:;([^:\r\n]+))?:([0-9]{8}T[0-9]{6}Z?)", body)
+                    m_sum = re.search(r"SUMMARY(?:;[^:\r\n]+)?:([^\r\n]+)", body)
+                    if not m_dt or not m_sum:
+                        continue
+                    raw_dt, params = m_dt.group(2), m_dt.group(1) or ""
+                    try:
+                        if raw_dt.endswith("Z"):
+                            dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+                        else:
+                            m_tz = re.search(r"TZID=([^;:]+)", params)
+                            tz_src = ZoneInfo(m_tz.group(1)) if m_tz else cfg.display_tz
+                            dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%S").replace(tzinfo=tz_src).astimezone(timezone.utc)
+                    except Exception:
+                        continue
+                    d_loc = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                    if not (win_s <= d_loc <= win_e):
+                        continue
+                    summary = m_sum.group(1).replace("\\,", ",").strip()
+                    m_loc = re.search(r"LOCATION(?:;[^:\r\n]+)?:([^\r\n]+)", body)
+                    venue = m_loc.group(1).replace("\\,", ",").strip() if m_loc else ""
+                    v_toks = extract_venue_tokens(f"{venue} {summary}", "Biathlon & Fondo")
+                    if venue:
+                        v_toks.add(venue.lower())
+                    slots.append(
+                        CalendarSlot(
+                            sport="Biathlon & Fondo",
+                            competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon",
+                            date_local=d_loc,
+                            source="biathlon_ics",
+                            venues=v_toks,
+                            subdisc="biathlon",
+                            session_tag=extract_session_tag(summary),
+                            start_utc=dt_utc,
+                            title=f"Biathlon {summary}",
+                            raw=f"Biathlon {summary} {venue}".strip(),
+                        )
+                    )
+        elif url in client.last_errors:
+            errs.append(f"ics:{client.last_errors[url]}")
 
     return slots, SourceReport(
         key="biathlon_ics",
         kind="fixture",
         raw_items=len(slots),
         latency_ms=int((time.monotonic() - t0) * 1000),
+        error="; ".join(errs) if not slots and errs else "",
+    )
+
+
+def _parse_fis_date_range(txt: str, default_yr: int) -> tuple[date, date] | None:
+    s = re.sub(r"\s+", " ", (txt or "").strip().lower())
+    m_rng = re.search(r"\b(\d{1,2})\s*[-–]\s*(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s+(202\d)\b", s)
+    if m_rng:
+        mo, yr = MESI_EN[m_rng.group(3)], int(m_rng.group(4))
+        try:
+            return date(yr, mo, int(m_rng.group(1))), date(yr, mo, int(m_rng.group(2)))
+        except ValueError:
+            return None
+    m_rng2 = re.search(r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s*[-–]\s*(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s+(202\d)\b", s)
+    if m_rng2:
+        yr = int(m_rng2.group(5))
+        m1, m2 = MESI_EN[m_rng2.group(2)], MESI_EN[m_rng2.group(4)]
+        try:
+            return date(yr - (1 if m1 > m2 else 0), m1, int(m_rng2.group(1))), date(yr, m2, int(m_rng2.group(3)))
+        except ValueError:
+            return None
+    m_one = re.search(r"\b(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)(?:\s+(202\d))?\b", s)
+    if m_one:
+        mo = MESI_EN[m_one.group(2)]
+        yr = int(m_one.group(3)) if m_one.group(3) else default_yr
+        try:
+            d1 = date(yr, mo, int(m_one.group(1)))
+            return d1, d1
+        except ValueError:
+            return None
+    return None
+
+
+async def fetch_fis_official(
+    client: AsyncHttpClient, cfg: AppConfig
+) -> tuple[list[CalendarSlot], SourceReport]:
+    """Calendario ufficiale Coppa del Mondo FIS (AL, CC, JP, NK, SB) da fis-ski.com."""
+    t0 = time.monotonic()
+    slots: list[CalendarSlot] = []
+    seen_slots: set[tuple[str, str, str, str]] = set()
+    win_ini, win_fin = cfg.window_start_local.date(), cfg.window_end_local.date()
+    season_code = cfg.now_local.year + (1 if cfg.now_local.month >= 7 else 0)
+    errs: list[str] = []
+
+    async def _one_sector(sec_code: str, sport: str, sdisc: str) -> None:
+        url = (
+            f"https://www.fis-ski.com/DB/general/calendar-results.html"
+            f"?eventselection=&place=&sectorcode={sec_code}&seasoncode={season_code}&categorycode=WC"
+        )
+        raw_b = await client.get_bytes_cached(url, timeout=12.0, max_age_sec=21600, persist_blob=True)
+        if not raw_b:
+            if url in client.last_errors:
+                errs.append(f"{sec_code}:{client.last_errors[url]}")
+            return
+        sp = BeautifulSoup(raw_b.decode("utf-8", errors="replace"), "html.parser")
+        for row in sp.select(".table-row, a.table-row"):
+            row_txt = re.sub(r"\s+", " ", row.get_text(" ", strip=True)).strip()
+            if not row_txt or len(row_txt) < 8:
+                continue
+            rng = _parse_fis_date_range(row_txt, cfg.now_local.year)
+            if not rng:
+                continue
+            d_ini, d_fin = rng
+            if d_fin < win_ini or d_ini > win_fin:
+                continue
+            place_el = row.select_one(".clip-xs, .g-md-5, .g-lg-5, [class*='place']")
+            place = re.sub(r"\s+", " ", place_el.get_text(" ", strip=True)).strip() if place_el else ""
+            if not place:
+                continue
+            place_clean = re.sub(r"\b(?:WC|QUA|TRA|IND|DH|SG|GS|SL|AC|SP|MS|PU|RL)\b.*$", "", place).strip(" •-,/")
+            if len(place_clean) < 3:
+                continue
+            v_toks = extract_venue_tokens(place_clean, sport) | {place_clean.lower()}
+            cur_d = max(d_ini, win_ini)
+            while cur_d <= min(d_fin, win_fin):
+                d_s = cur_d.strftime("%Y-%m-%d")
+                sig = (sport, d_s, sdisc, place_clean.lower())
+                if sig not in seen_slots:
+                    seen_slots.add(sig)
+                    slots.append(
+                        CalendarSlot(
+                            sport=sport,
+                            competition=f"Coppa del Mondo • {place_clean}",
+                            date_local=d_s,
+                            source="fis_official",
+                            venues=v_toks,
+                            subdisc=sdisc,
+                            title=f"{sport} - {place_clean}",
+                            raw=f"{row_txt[:140]}",
+                        )
+                    )
+                cur_d += timedelta(days=1)
+
+    await asyncio.gather(*(_one_sector(sc, sp, sd) for sc, sp, sd in _FIS_WC_SECTORS), return_exceptions=True)
+
+    return slots, SourceReport(
+        key="fis_official",
+        kind="fixture",
+        raw_items=len(slots),
+        latency_ms=int((time.monotonic() - t0) * 1000),
+        error="; ".join(errs) if not slots and errs else "",
     )
 
 
@@ -586,7 +831,6 @@ async def fetch_fisi_db(
             sport_f = _FISI_SECTOR_MAP.get(sett) or _FISI_SECTOR_MAP.get(spec.lower())
             if not sport_f:
                 continue
-            # Usa subdisc SOLO per distinguere biathlon/fondo/combinata (evita nomi località che bloccano il matching!)
             if "biathlon" in sett:
                 sdisc = "biathlon"
             elif "combinata" in sett:
@@ -622,10 +866,83 @@ async def fetch_fisi_db(
     return slots, SourceReport(key="fisi_db", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
+def _parse_legavolley_html(
+    html: str,
+    cfg: AppConfig,
+    comp_lbl: str,
+    out: list[Fixture],
+    seen_ids: set[str],
+) -> None:
+    sp = BeautifulSoup(html, "html.parser")
+    cur_date: date | None = None
+    cur_time: tuple[int, int] | None = None
+    for el in sp.find_all(["h2", "h3", "h4", "th", "tr"]):
+        row_txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+        if not row_txt:
+            continue
+        if el.name in ("h2", "h3", "h4", "th"):
+            dh = _parse_it_date_str(row_txt, cfg.now_local.year)
+            if dh:
+                cur_date = dh
+                th = _parse_it_time_str(row_txt)
+                if th:
+                    cur_time = th
+            continue
+        cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip() for td in el.find_all("td")]
+        if len(cols) < 4:
+            dh = _parse_it_date_str(row_txt, cfg.now_local.year)
+            if dh and len(cols) <= 2:
+                cur_date = dh
+                cur_time = _parse_it_time_str(row_txt) or cur_time
+            continue
+        row_date = _parse_it_date_str(row_txt, cfg.now_local.year) or cur_date
+        row_time = _parse_it_time_str(cols[-1]) or _parse_it_time_str(row_txt) or cur_time
+        if not row_date or not row_time:
+            continue
+        dt_utc = datetime(row_date.year, row_date.month, row_date.day, row_time[0], row_time[1], tzinfo=cfg.display_tz).astimezone(timezone.utc)
+        if not (cfg.window_start_utc - timedelta(hours=6) <= dt_utc <= cfg.window_end_utc + timedelta(hours=6)):
+            continue
+        res_idx = next((idx for idx, c in enumerate(cols) if re.match(r"^\d+-\d+$", c) or c in ("-", "")), -1)
+        if res_idx >= 1 and res_idx + 1 < len(cols) and len(cols[res_idx - 1]) >= 3 and len(cols[res_idx + 1]) >= 3:
+            h_raw, a_raw = cols[res_idx - 1], cols[res_idx + 1]
+        else:
+            pair_raw = _split_match_safe(" - ".join(cols[:3]))
+            if not pair_raw:
+                continue
+            h_raw, a_raw = pair_raw
+        t1, t2 = _clean_it_club_display(h_raw), _clean_it_club_display(a_raw)
+        pair = canon_pair(t1, t2, "Pallavolo")
+        if not pair:
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        fx_id = f"pallavolo:{d_rome}:{pair[0]}-{pair[1]}"
+        if fx_id in seen_ids:
+            continue
+        seen_ids.add(fx_id)
+        venue = cols[-2] if len(cols) >= 6 else ""
+        tv_tags = _extract_it_tv_tags(row_txt, allow_vbtv=True) | {"VBTV"}
+        out.append(
+            Fixture(
+                id=fx_id,
+                sport="Pallavolo",
+                competition=comp_lbl,
+                start_utc=dt_utc,
+                duration_min=120,
+                home=t1,
+                away=t2,
+                venue=venue,
+                source="superlega_ics",
+                pair_keys=[pair],
+                us_broadcasts=tv_tags,
+                extra_note=f"Impianto: {venue}" if venue else "",
+            )
+        )
+
+
 async def fetch_superlega_ics(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
-    """SuperLega Maschile: primario ufficiale legavolley.it/calendario/ + fallback Google Calendar .ics."""
+    """SuperLega + Coppa Italia + Supercoppa da legavolley.it (scoperta dinamica IdCampionato) + fallback .ics."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
@@ -633,73 +950,54 @@ async def fetch_superlega_ics(
 
     lv_url = "https://www.legavolley.it/calendario/"
     html = await client.get_text(lv_url, timeout=12.0, impersonate=True)
+    extra_pages: list[tuple[str, str]] = []
+
     if html:
+        _parse_legavolley_html(html, cfg, "SuperLega", out, seen_ids)
         sp = BeautifulSoup(html, "html.parser")
-        cur_date: date | None = None
-        cur_time: tuple[int, int] | None = None
-        for el in sp.find_all(["h2", "h3", "h4", "th", "tr"]):
-            row_txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
-            if not row_txt:
+        seen_urls: set[str] = {lv_url}
+        seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
+        # Scopri dinamicamente Coppa Italia SuperLega e Supercoppa dalle <option> o <a>
+        for opt in sp.find_all("option"):
+            txt = re.sub(r"\s+", " ", opt.get_text(" ", strip=True)).strip()
+            val = str(opt.get("value") or "").strip()
+            if not val.isdigit():
                 continue
-            if el.name in ("h2", "h3", "h4", "th"):
-                dh = _parse_it_date_str(row_txt, cfg.now_local.year)
-                if dh:
-                    cur_date = dh
-                    th = _parse_it_time_str(row_txt)
-                    if th:
-                        cur_time = th
-                continue
-            cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip() for td in el.find_all("td")]
-            if len(cols) < 4:
-                dh = _parse_it_date_str(row_txt, cfg.now_local.year)
-                if dh and len(cols) <= 2:
-                    cur_date = dh
-                    cur_time = _parse_it_time_str(row_txt) or cur_time
-                continue
-            row_date = _parse_it_date_str(row_txt, cfg.now_local.year) or cur_date
-            row_time = _parse_it_time_str(cols[-1]) or _parse_it_time_str(row_txt) or cur_time
-            if not row_date or not row_time:
-                continue
-            dt_utc = datetime(row_date.year, row_date.month, row_date.day, row_time[0], row_time[1], tzinfo=cfg.display_tz).astimezone(timezone.utc)
-            if not (cfg.window_start_utc - timedelta(hours=6) <= dt_utc <= cfg.window_end_utc + timedelta(hours=6)):
-                continue
-            res_idx = next((idx for idx, c in enumerate(cols) if re.match(r"^\d+-\d+$", c) or c in ("-", "")), -1)
-            if res_idx >= 1 and res_idx + 1 < len(cols) and len(cols[res_idx - 1]) >= 3 and len(cols[res_idx + 1]) >= 3:
-                h_raw, a_raw = cols[res_idx - 1], cols[res_idx + 1]
-            else:
-                pair_raw = _split_match_safe(" - ".join(cols[:3]))
-                if not pair_raw:
-                    continue
-                h_raw, a_raw = pair_raw
-            t1, t2 = _clean_it_club_display(h_raw), _clean_it_club_display(a_raw)
-            pair = canon_pair(t1, t2)
-            if not pair:
-                continue
-            d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-            fx_id = f"pallavolo:{d_rome}:{pair[0]}-{pair[1]}"
-            if fx_id in seen_ids:
-                continue
-            seen_ids.add(fx_id)
-            venue = cols[-2] if len(cols) >= 6 else ""
-            tv_tags = _extract_it_tv_tags(row_txt, allow_vbtv=True) | {"VBTV"}
-            out.append(
-                Fixture(
-                    id=fx_id,
-                    sport="Pallavolo",
-                    competition="SuperLega",
-                    start_utc=dt_utc,
-                    duration_min=120,
-                    home=t1,
-                    away=t2,
-                    venue=venue,
-                    source="superlega_ics",
-                    pair_keys=[pair],
-                    us_broadcasts=tv_tags,
-                    extra_note=f"Impianto: {venue}" if venue else "",
-                )
-            )
+            if re.search(r"coppa\s+italia\s+superlega", txt, re.I):
+                u = f"https://www.legavolley.it/calendario/?Anno={seas_yr}&IdCampionato={val}"
+                if u not in seen_urls:
+                    seen_urls.add(u)
+                    extra_pages.append((u, "Coppa Italia SuperLega"))
+            elif re.search(r"supercoppa", txt, re.I) and not re.search(r"\ba[23]\b", txt, re.I):
+                u = f"https://www.legavolley.it/calendario/?Anno={seas_yr}&IdCampionato={val}"
+                if u not in seen_urls:
+                    seen_urls.add(u)
+                    extra_pages.append((u, "Supercoppa SuperLega"))
+        for a_el in sp.find_all("a", href=True):
+            href = urljoin(lv_url, str(a_el["href"]))
+            txt = re.sub(r"\s+", " ", a_el.get_text(" ", strip=True)).strip()
+            if "IdCampionato=" in href and href not in seen_urls:
+                if re.search(r"coppa\s+italia\s+superlega", txt, re.I):
+                    seen_urls.add(href)
+                    extra_pages.append((href, "Coppa Italia SuperLega"))
+                elif re.search(r"supercoppa", txt, re.I) and not re.search(r"\ba[23]\b", txt, re.I):
+                    seen_urls.add(href)
+                    extra_pages.append((href, "Supercoppa SuperLega"))
+        # Fallback URL ufficiale Coppa Italia SuperLega 2026/27 verificato su legavolley.it
+        if seas_yr == 2026:
+            ci_26 = "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1015"
+            if ci_26 not in seen_urls:
+                extra_pages.append((ci_26, "Coppa Italia SuperLega"))
     elif lv_url in client.last_errors:
         errs.append(f"legavolley:{client.last_errors[lv_url]}")
+
+    if extra_pages:
+        async def _load_extra(u: str, c_lbl: str) -> None:
+            h_ex = await client.get_text(u, timeout=12.0, impersonate=True)
+            if h_ex:
+                _parse_legavolley_html(h_ex, cfg, c_lbl, out, seen_ids)
+
+        await asyncio.gather(*(_load_extra(u, c) for u, c in extra_pages[:4]), return_exceptions=True)
 
     ics_url = "https://calendar.google.com/calendar/ical/7nqd1t2thot1erft82077v19ac@group.calendar.google.com/public/basic.ics"
     if not out:
@@ -728,7 +1026,7 @@ async def fetch_superlega_ics(
                 if not parts:
                     continue
                 t1, t2 = _clean_it_club_display(parts[0]), _clean_it_club_display(parts[1])
-                pair = canon_pair(t1, t2)
+                pair = canon_pair(t1, t2, "Pallavolo")
                 if not pair:
                     continue
                 d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -762,29 +1060,18 @@ async def fetch_superlega_ics(
     )
 
 
-async def fetch_lvf_a1_html(
-    client: AsyncHttpClient, cfg: AppConfig
-) -> tuple[list[Fixture], SourceReport]:
-    """Lega Volley Femminile Serie A1 Fineco 2026/27 (legavolleyfemminile.it)."""
-    t0 = time.monotonic()
-    out: list[Fixture] = []
-    seen_ids: set[str] = set()
-    seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
-    url = f"https://www.legavolleyfemminile.it/calendario/?serie=1&stagione={seas_yr}"
-    html = await client.get_text(url, timeout=12.0, impersonate=True)
-    if not html:
-        return out, SourceReport(
-            key="lvf_a1_html",
-            kind="fixture",
-            raw_items=0,
-            latency_ms=int((time.monotonic() - t0) * 1000),
-            error=client.last_errors.get(url, "nessuna risposta"),
-        )
-
+def _parse_lvf_html(
+    html: str,
+    cfg: AppConfig,
+    comp_lbl: str,
+    out: list[Fixture],
+    seen_ids: set[str],
+) -> None:
     sp = BeautifulSoup(html, "html.parser")
     cur_date: date | None = None
     cur_time: tuple[int, int] | None = None
 
+    # Parser 1: tabelle classiche <tr><td>
     for el in sp.find_all(["h2", "h3", "h4", "th", "tr"]):
         row_txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
         if not row_txt:
@@ -822,7 +1109,7 @@ async def fetch_lvf_a1_html(
         if not match_pair:
             continue
         t1, t2 = _clean_it_club_display(match_pair[0]), _clean_it_club_display(match_pair[1])
-        pair = canon_pair(t1, t2)
+        pair = canon_pair(t1, t2, "Pallavolo")
         if not pair:
             continue
         d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
@@ -836,7 +1123,7 @@ async def fetch_lvf_a1_html(
             Fixture(
                 id=fx_id,
                 sport="Pallavolo",
-                competition="Serie A1 Femminile",
+                competition=comp_lbl,
                 start_utc=dt_utc,
                 duration_min=120,
                 home=t1,
@@ -848,6 +1135,88 @@ async def fetch_lvf_a1_html(
                 extra_note=f"Impianto: {venue}" if venue else "",
             )
         )
+
+    # Parser 2 (fallback per layout moderni a card/div)
+    if not out:
+        for blk in sp.select("article, .match-row, .card-match, [class*='calendar-item'], [class*='gara']"):
+            txt = re.sub(r"\s+", " ", blk.get_text(" ", strip=True)).strip()
+            if len(txt) < 12 or len(txt) > 260:
+                continue
+            d_p = _parse_it_date_str(txt, cfg.now_local.year)
+            t_p = _parse_it_time_str(txt)
+            if not d_p or not t_p:
+                continue
+            dt_utc = datetime(d_p.year, d_p.month, d_p.day, t_p[0], t_p[1], tzinfo=cfg.display_tz).astimezone(timezone.utc)
+            if not (cfg.window_start_utc - timedelta(hours=6) <= dt_utc <= cfg.window_end_utc + timedelta(hours=6)):
+                continue
+            pair_raw = _split_match_safe(txt)
+            if not pair_raw:
+                continue
+            t1, t2 = _clean_it_club_display(pair_raw[0]), _clean_it_club_display(pair_raw[1])
+            pair = canon_pair(t1, t2, "Pallavolo")
+            if not pair:
+                continue
+            d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+            fx_id = f"pallavolo:{d_rome}:a1f_{pair[0]}-{pair[1]}"
+            if fx_id in seen_ids:
+                continue
+            seen_ids.add(fx_id)
+            tv_tags = _extract_it_tv_tags(txt, allow_vbtv=False, allow_lvf_yt=True) | {"DAZN IT"}
+            out.append(
+                Fixture(
+                    id=fx_id,
+                    sport="Pallavolo",
+                    competition=comp_lbl,
+                    start_utc=dt_utc,
+                    duration_min=120,
+                    home=t1,
+                    away=t2,
+                    source="lvf_a1_html",
+                    pair_keys=[pair],
+                    us_broadcasts=tv_tags,
+                )
+            )
+
+
+async def fetch_lvf_a1_html(
+    client: AsyncHttpClient, cfg: AppConfig
+) -> tuple[list[Fixture], SourceReport]:
+    """Lega Volley Femminile Serie A1 Fineco + Coppa Italia A1 (legavolleyfemminile.it)."""
+    t0 = time.monotonic()
+    out: list[Fixture] = []
+    seen_ids: set[str] = set()
+    seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
+    url = f"https://www.legavolleyfemminile.it/calendario/?serie=1&stagione={seas_yr}"
+    html = await client.get_text(url, timeout=12.0, impersonate=True)
+    if not html:
+        return out, SourceReport(
+            key="lvf_a1_html",
+            kind="fixture",
+            raw_items=0,
+            latency_ms=int((time.monotonic() - t0) * 1000),
+            error=client.last_errors.get(url, "nessuna risposta"),
+        )
+
+    _parse_lvf_html(html, cfg, "Serie A1 Femminile", out, seen_ids)
+
+    # Scopri dinamicamente il calendario Coppa Italia A1 dal menu
+    sp = BeautifulSoup(html, "html.parser")
+    extra_urls: list[str] = []
+    for a_el in sp.find_all("a", href=True):
+        href = urljoin(url, str(a_el["href"]))
+        txt = re.sub(r"\s+", " ", a_el.get_text(" ", strip=True)).strip()
+        if "calendario" in href.lower() and href != url:
+            if re.search(r"coppa\s+italia\s+a1", f"{txt} {href}", re.I) or ("campionato=" in href.lower() and "coppa" in txt.lower() and "a2" not in txt.lower()):
+                if href not in extra_urls:
+                    extra_urls.append(href)
+    if extra_urls:
+        extras = await asyncio.gather(
+            *(client.get_text(u, timeout=12.0, impersonate=True) for u in extra_urls[:2]),
+            return_exceptions=True,
+        )
+        for h_ex in extras:
+            if isinstance(h_ex, str) and h_ex:
+                _parse_lvf_html(h_ex, cfg, "Coppa Italia A1 Femminile", out, seen_ids)
 
     return out, SourceReport(
         key="lvf_a1_html",
@@ -883,15 +1252,7 @@ def _parse_lba_match_dict(g: dict[str, Any], cfg: AppConfig) -> Fixture | None:
         g.get("match_datetime") or g.get("matchDate") or g.get("gameDate")
         or g.get("utcDate") or g.get("datetime") or g.get("date") or ""
     ).strip()
-    dt_utc: datetime | None = None
-    if "T" in raw_dt:
-        try:
-            dt_utc = datetime.fromisoformat(raw_dt.replace("Z", "+00:00"))
-            if dt_utc.tzinfo is None:
-                dt_utc = dt_utc.replace(tzinfo=cfg.display_tz)
-            dt_utc = dt_utc.astimezone(timezone.utc)
-        except ValueError:
-            dt_utc = None
+    dt_utc: datetime | None = _parse_iso_dt(raw_dt, cfg.display_tz)
     if not dt_utc:
         d_p = _parse_it_date_str(raw_dt, cfg.now_local.year)
         t_p = _parse_it_time_str(raw_dt)
@@ -1137,7 +1498,6 @@ async def enrich_nfl_tv_from_506sports(
         ("ESPN", r"\bespn\b(?![\s+]*(?:2|deportes|\+|news|u))"),
         ("ABC", r"\babc\b"),
         ("NFL NETWORK", r"\bnfl\s*net(?:work)?\b"),
-        ("PRIME VIDEO", r"\bprime\s*video\b|\bamazon\b"),
         ("CBS", r"\bcbs\b"),
         ("FOX", r"\bfox\b(?!\s+deportes)"),
         ("NBC", r"\bnbc\b|\bpeacock\b"),
@@ -1172,25 +1532,49 @@ async def fetch_all_calendars(
     wjc_fx = build_world_juniors_fixtures(cfg)
     sp_fx = build_spengler_cup_fixtures(cfg)
     sks_fx = build_six_kings_slam_fixtures(cfg)
-    (bio_slots, bio_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (lvf_fx, lvf_rep), (lba_fx, lba_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
+    vc_fx = build_verified_volley_cups_fixtures(cfg)
+
+    (
+        (bio_slots, bio_rep),
+        (fis_slots, fis_rep),
+        (fisi_slots, fisi_rep),
+        (sl_fx, sl_rep),
+        (lvf_fx, lvf_rep),
+        (lba_fx, lba_rep),
+        (epcr_fx, epcr_rep),
+    ) = await asyncio.gather(
         fetch_biathlon_ics(client, cfg),
+        fetch_fis_official(client, cfg),
         fetch_fisi_db(client, cfg),
         fetch_superlega_ics(client, cfg),
         fetch_lvf_a1_html(client, cfg),
         fetch_lba_italy(client, cfg),
         fetch_epcr_rugby_bbc(client, cfg),
     )
-    # Non aggiunge slot FISI generici (senza ora) su sport+giorno già coperti da slot invernali con ora esatta
+
+    # Deduplica Coppa Italia SuperLega: se lo scraper live l'ha presa, mantiene la versione live
+    sl_ids = {fx.id for fx in sl_fx}
+    volley_fx = sl_fx + [fx for fx in vc_fx if fx.id not in sl_ids] + lvf_fx
+
+    # Non aggiunge slot FIS/FISI generici (senza ora) su sport+giorno già coperti da slot con ora esatta
     covered_winter = {(sl.sport, sl.date_local) for sl in static_slots if sl.source == "verified_winter"}
-    fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.date_local) not in covered_winter]
-    return wjc_fx + sp_fx + sks_fx + sl_fx + lvf_fx + lba_fx + epcr_fx, static_slots + bio_slots + fisi_filtered, [
-        SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots) + len(sp_fx)),
-        SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
-        SourceReport(key="six_kings_slam", kind="fixture", raw_items=len(sks_fx)),
-        bio_rep,
-        fisi_rep,
-        sl_rep,
-        lvf_rep,
-        lba_rep,
-        epcr_rep,
-    ]
+    fis_filtered = [sl for sl in fis_slots if (sl.sport, sl.date_local) not in covered_winter]
+    covered_fis = covered_winter | {(sl.sport, sl.date_local) for sl in fis_filtered}
+    fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.date_local) not in covered_fis]
+
+    return (
+        wjc_fx + sp_fx + sks_fx + volley_fx + lba_fx + epcr_fx,
+        static_slots + bio_slots + fis_filtered + fisi_filtered,
+        [
+            SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots) + len(sp_fx) + len(vc_fx)),
+            SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
+            SourceReport(key="six_kings_slam", kind="fixture", raw_items=len(sks_fx)),
+            bio_rep,
+            fis_rep,
+            fisi_rep,
+            sl_rep,
+            lvf_rep,
+            lba_rep,
+            epcr_rep,
+        ],
+    )
