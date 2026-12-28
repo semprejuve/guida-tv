@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 22:30",
+  "aggiornato": "28/12/2026 22:33",
   "totale": 35,
   "notizie": [
     {
@@ -195,18 +195,6 @@
       "ts": 1798444800
     },
     {
-      "titolo": "Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTBBc3F0SlNrNlhzZ29kRThJUnJ5YlJxX21DNjloSDg4Q1JjQkMyRWpmTVpMZU83bTNGbTRJVXhJT2RCdEVqdzRuVTlxcUFtb3N0OXhfeUhNM2RGX1lZaV84bnFBZnk2U3VLQk9IdjdPbDVUQ0dlSXhWSU90TXp0VHRGbHVMZE5YVUZUSg?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "08:22",
-      "ts": 1798442528
-    },
-    {
       "titolo": "BC Roma - Acqua S.Bernardo Cantù domenica alle 12.00 (live su LBATV)",
       "riassunto": "Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQWNXeVQ5dnlDSWRwc1loNTlxZGNNSWJpejM1NVNtSlBfckF2bTFEN2VNQnVIVnJVRzE1aEFxcUVka0tlRG5LUjJOUjJkYmwyVEtwRmNTSXJuN0xJTnRyMGdUSzVBb3BCbGVV?oc=5",
@@ -349,6 +337,18 @@
       "data_str": "27/12/2026",
       "ora_str": "19:44",
       "ts": 1798397040
+    },
+    {
+      "titolo": "Team Lead Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWMtU251QXVCajFFd1pkR1hJV1B3U1NVUDNPT2J0dlJKUU5UU1MtdzVnRHFQSEExNzhpcm9sRHBRWm5KNWFlN3ZiaWFBZ1dtNVBkaTR4SUpSZmZPM1FRRWVCMldxbDBxS193akVSeE8zaUJlYVA5WUg1M0ZrYmN4bEp2aE9GTnk4cUpSN19lV1BLU3VnMElwSS13?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "19:43",
+      "ts": 1798396982
     },
     {
       "titolo": "Cronaca Openjobmetis Varese vs Nutribullet Treviso Basket 13° Giornata",

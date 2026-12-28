@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T21:28:06.931816Z",
+  "generated_at_utc": "2026-12-28T21:31:47.401261Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 157,
@@ -3072,12 +3072,6 @@
         {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
