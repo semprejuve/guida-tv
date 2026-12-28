@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T00:04:22.025859Z",
+  "updated_at_utc": "2026-12-28T17:00:09.679055Z",
   "retention_days": 30,
-  "count": 260,
+  "count": 268,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -548,8 +548,16 @@
       "start_utc": "2026-12-28T08:45:00Z"
     },
     {
+      "sig": "sci alpino|scialpinocoppadelmondogigantefemminilegosa|w",
+      "start_utc": "2026-12-28T09:00:00Z"
+    },
+    {
       "sig": "sci alpino|alpineskiingworldcup|",
       "start_utc": "2026-12-28T10:15:00Z"
+    },
+    {
+      "sig": "sci alpino|scialpinocoppadelmondodiscesamaschilebormi|m",
+      "start_utc": "2026-12-28T10:30:00Z"
     },
     {
       "sig": "sci alpino|alpineskiingworldcupwomensgiantslalomrun2g|w",
@@ -558,6 +566,10 @@
     {
       "sig": "salto con gli sci|skijumpingworldcupwomenshs137qualifyingobe|qual_w",
       "start_utc": "2026-12-28T12:15:00Z"
+    },
+    {
+      "sig": "salto con gli sci|saltocongliscifemminiletournedei4trampolin|qual_w",
+      "start_utc": "2026-12-28T12:30:00Z"
     },
     {
       "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
@@ -572,6 +584,10 @@
       "start_utc": "2026-12-28T14:00:00Z"
     },
     {
+      "sig": "salto con gli sci|saltocongliscifemminiletournedei4trampolin|w",
+      "start_utc": "2026-12-28T14:15:00Z"
+    },
+    {
       "sig": "salto con gli sci|skijumpingworldcupmenshs137qualifyingobers|m_qual",
       "start_utc": "2026-12-28T16:30:00Z"
     },
@@ -584,8 +600,24 @@
       "start_utc": "2026-12-28T16:30:00Z"
     },
     {
+      "sig": "tennis|sixkingsslam|",
+      "start_utc": "2026-12-28T16:30:00Z"
+    },
+    {
+      "sig": "salto con gli sci|saltocongliscitournedei4trampoliniqualific|qual",
+      "start_utc": "2026-12-28T16:45:00Z"
+    },
+    {
+      "sig": "pallanuoto|pallanuotosardiniacupitaliaungheria|",
+      "start_utc": "2026-12-28T17:00:00Z"
+    },
+    {
       "sig": "rugby|harlequins-northamptonsaints|",
       "start_utc": "2026-12-28T17:00:00Z"
+    },
+    {
+      "sig": "basket|asvel-betclicelitechalon|",
+      "start_utc": "2026-12-28T17:27:00Z"
     },
     {
       "sig": "calcio|braga-maritimo|",
