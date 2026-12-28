@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T21:37:24.418816Z",
+  "generated_at_utc": "2026-12-28T21:40:18.360270Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 158,
@@ -1485,7 +1485,7 @@
       "home": "Minnesota Wild",
       "away": "Vegas Golden Knights",
       "venue": "Grand Casino Arena",
-      "note": "Record: Minnesota Wild (24-9-7) vs Vegas Golden Knights (20-9-10) • Impianto: Grand Casino Arena (Saint Paul)",
+      "note": "Record: Minnesota Wild (25-9-7) vs Vegas Golden Knights (20-9-11) • Impianto: Grand Casino Arena (Saint Paul)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3680,18 +3680,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_3_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3723,12 +3711,6 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3835,18 +3817,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3872,12 +3842,6 @@
         },
         {
           "channel_id": "serbia_arena_premium_5_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4181,18 +4145,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4212,12 +4164,6 @@
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4856,7 +4802,7 @@
       "home": "Chicago Blackhawks",
       "away": "Vegas Golden Knights",
       "venue": "United Center",
-      "note": "Record: Chicago Blackhawks (14-21-2) vs Vegas Golden Knights (20-9-10) • Impianto: United Center (Chicago)",
+      "note": "Record: Chicago Blackhawks (14-21-2) vs Vegas Golden Knights (20-9-11) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6108,18 +6054,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_7_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6139,12 +6073,6 @@
         },
         {
           "channel_id": "serbia_arena_sport_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6215,18 +6143,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_6_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6246,12 +6162,6 @@
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6352,18 +6262,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6389,12 +6287,6 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6483,18 +6375,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_4_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6520,12 +6400,6 @@
         },
         {
           "channel_id": "serbia_arena_premium_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6609,18 +6483,6 @@
         },
         {
           "channel_id": "italia_sky_sport_253",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6995,18 +6857,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7032,12 +6882,6 @@
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -7155,18 +6999,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "lituania_go3_sport_1_lt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "mena_bein_sports_2_english",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7192,12 +7024,6 @@
         },
         {
           "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
