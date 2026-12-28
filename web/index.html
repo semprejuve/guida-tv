@@ -78,13 +78,13 @@
     .bot-status { color:var(--blue-light); background:var(--blue-bg); border:1px solid var(--blue-border); }
 
     .container { max-width:1240px; margin:0 auto; padding:12px 14px; }
-    .main-tabs { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; margin-bottom:10px; background:var(--surface); padding:5px; border-radius:13px; border:1px solid var(--border-strong); }
-    .main-tab-btn { background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:9px 6px; font-size:.79rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; white-space:nowrap; }
+    .main-tabs { display:grid; grid-template-columns:repeat(8,1fr); gap:6px; margin-bottom:10px; background:var(--surface); padding:5px; border-radius:13px; border:1px solid var(--border-strong); }
+    .main-tab-btn { background:transparent; color:var(--text-dim); border:1px solid transparent; border-radius:9px; padding:9px 5px; font-size:.77rem; font-weight:800; cursor:pointer; transition:all .15s; text-align:center; white-space:nowrap; }
     .main-tab-btn:hover { background:var(--surface-alt); color:var(--title-color); }
     .main-tab-btn.active { background:var(--btn-grad); color:#fff; border-color:var(--blue-border); box-shadow:0 3px 10px rgba(0,0,0,.25); }
-    .tab-cnt-pill { display:inline-block; margin-left:4px; padding:0 6px; border-radius:999px; font-size:.68rem; background:rgba(255,255,255,.18); }
-    @media (max-width:1040px) { .main-tabs { grid-template-columns:repeat(4,1fr); } }
-    @media (max-width:560px) { .main-tabs { grid-template-columns:repeat(2,1fr); } .main-tab-btn { font-size:.76rem; padding:8px 5px; } }
+    .tab-cnt-pill { display:inline-block; margin-left:4px; padding:0 6px; border-radius:999px; font-size:.66rem; background:rgba(255,255,255,.18); }
+    @media (max-width:1180px) { .main-tabs { grid-template-columns:repeat(4,1fr); } }
+    @media (max-width:560px) { .main-tabs { grid-template-columns:repeat(2,1fr); } .main-tab-btn { font-size:.75rem; padding:8px 5px; } }
     .tab-section { display:none; }
     .tab-section.active { display:block; }
 
@@ -240,6 +240,7 @@
     .news-scope .search-box, .news-scope .toolbar-row, .news-scope .empty-msg { background:var(--n-surface); border-color:var(--n-border); color:var(--n-dim); }
     .news-ticker { display:flex; align-items:center; gap:10px; overflow:hidden; background:var(--n-surface); border:1px solid var(--n-border); border-radius:11px; padding:8px 12px; margin-bottom:10px; font-size:.82rem; }
     .news-ticker-badge { background:var(--n-warm-bg); color:var(--n-warm); border:1px solid var(--n-warm-border); font-weight:800; font-size:.7rem; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+    .news-ticker-badge.free-b { background:var(--free-bg); color:var(--free); border-color:var(--free-border); }
     .news-ticker-wrap { overflow:hidden; flex:1; }
     .news-ticker-track { display:inline-block; white-space:nowrap; color:var(--n-dim); font-weight:600; animation:newsTicker 38s linear infinite; }
     .news-ticker:hover .news-ticker-track { animation-play-state:paused; }
@@ -331,6 +332,7 @@
     <nav class="main-tabs">
       <button type="button" class="main-tab-btn active" data-section="tabGuida">📺 Palinsesto TV</button>
       <button type="button" class="main-tab-btn" data-section="tabDiritti">📡 Diritti Sportivi</button>
+      <button type="button" class="main-tab-btn" data-section="tabGratis">🆓 Sport Gratis</button>
       <button type="button" class="main-tab-btn" data-section="tabNotizie">🏆 Notizie Sportive</button>
       <button type="button" class="main-tab-btn" data-section="tabMercato">🔁 Calciomercato</button>
       <button type="button" class="main-tab-btn" data-section="tabUsa">🇺🇸 Sport USA</button>
@@ -499,6 +501,28 @@
       <div id="dirittiContainer"></div>
     </section>
 
+    <section id="tabGratis" class="tab-section news-scope">
+      <div class="style-bar" data-style-host></div>
+      <div class="news-ticker" id="gratisTickerBox" style="display:none;"><span class="news-ticker-badge free-b">🆓 SPORT GRATIS</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="gratisTickerTrack"></div></div></div>
+      <div class="search-wrap"><input type="text" id="gratisSearch" class="search-box" placeholder="🔍 Cerca partite gratis (es. Liga Endesa, Premier League, FA Cup, NBA, NFL, ABEMA, ZEE5)..." /><button type="button" id="gratisSearchClear" class="search-clear">✕</button></div>
+      <div class="news-chips" id="gratisFilters">
+        <button type="button" class="news-chip active" data-gcat="Tutti">🌍 Tutte</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇪🇸 DAZN ES">🇪🇸 DAZN ES</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇵🇹 DAZN PT">🇵🇹 DAZN PT</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇧🇪 DAZN BE">🇧🇪 DAZN BE</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇩🇪 DAZN DE">🇩🇪 DAZN DE</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇫🇷 DAZN FR">🇫🇷 DAZN FR</button>
+        <button type="button" class="news-chip ita-chip" data-gcat="🇮🇹 DAZN IT">🇮🇹 DAZN IT</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇨🇦 DAZN CA">🇨🇦 DAZN CA</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇯🇵 DAZN JP">🇯🇵 DAZN JP</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇯🇵 ABEMA JP">🇯🇵 ABEMA JP</button>
+        <button type="button" class="news-chip dazn-chip" data-gcat="🇬🇧 DAZN UK">🇬🇧 DAZN UK</button>
+        <button type="button" class="news-chip" data-gcat="🌍 Altri Free">🌍 Altri Free</button>
+      </div>
+      <div class="toolbar-row"><span id="gratisStatus">Seleziona questa sezione per caricare la programmazione gratuita...</span></div>
+      <div id="gratisContainer"></div>
+    </section>
+
     <section id="tabNotizie" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="notizieTickerBox" style="display:none;"><span class="news-ticker-badge">🏆 NOTIZIE SPORTIVE</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="notizieTickerTrack"></div></div></div>
@@ -526,6 +550,7 @@
         <button type="button" class="news-chip" data-mcat="Nicolò Schira">Nicolò Schira</button>
         <button type="button" class="news-chip" data-mcat="Fabrizio Romano">Fabrizio Romano</button>
         <button type="button" class="news-chip" data-mcat="🇮🇹 Serie A">🇮🇹 Serie A</button>
+        <button type="button" class="news-chip" data-mcat="🇮🇹 Serie B">🇮🇹 Serie B</button>
         <button type="button" class="news-chip" data-mcat="🌍 Estero & Altri">🌍 Estero &amp; Altri</button>
       </div>
       <div class="toolbar-row"><span id="mercatoStatus">Seleziona questa sezione per caricare il Calciomercato...</span></div>
@@ -571,6 +596,7 @@
       <div class="news-chips" id="savedFilters">
         <button type="button" class="news-chip active" data-scat="Tutti">🌍 Tutti</button>
         <button type="button" class="news-chip" data-scat="Diritti">📡 Diritti</button>
+        <button type="button" class="news-chip" data-scat="Gratis">🆓 Sport Gratis</button>
         <button type="button" class="news-chip" data-scat="Notizie">🏆 Notizie Sportive</button>
         <button type="button" class="news-chip" data-scat="Mercato">🔁 Mercato</button>
         <button type="button" class="news-chip" data-scat="USA">🇺🇸 Sport USA</button>
@@ -1185,7 +1211,8 @@
     };
 
     // ===== SEZIONI NOTIZIE =====
-    let dirittiData=null, dirittiCat="Tutti", dirittiQ="", notizieData=null, notizieCat="Tutti", notizieSub="Tutti", notizieQ="";
+    let dirittiData=null, dirittiCat="Tutti", dirittiQ="", gratisData=null, gratisCat="Tutti", gratisQ="";
+    let notizieData=null, notizieCat="Tutti", notizieSub="Tutti", notizieQ="";
     let mercatoData=null, mercatoCat="Tutti", mercatoQ="", usaData=null, usaCat="Tutti", usaQ="", fantasyData=null, fantasyCat="Tutti", fantasyQ="", savedCat="Tutti", savedQ="";
     const NEWS_MESI_IT=["GEN","FEB","MAR","APR","MAG","GIU","LUG","AGO","SET","OTT","NOV","DIC"];
 
@@ -1212,7 +1239,7 @@
       box.querySelectorAll(".news-bm-btn").forEach(b=>b.onclick=()=>{ const it=map.get(b.dataset.bmKey); if(!it) return; const on=toggleBookmark(it,secLbl); if(secKey==="saved") renderSaved(); else { b.classList.toggle("saved",on); b.textContent=on?"🔖 Salvato":"🔖 Salva"; } });
     }
     function renderTicker(bId,tId,items){ const b=document.getElementById(bId), t=document.getElementById(tId); if(b&&t&&items.length){ t.innerHTML=items.slice(0,6).map(x=>`<a href="${escapeHtml(safeUrl(x.url||x.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.titolo)}</a>`).join(" &nbsp;•&nbsp; "); b.style.display="flex"; } }
-    function rerenderAllLoadedNews(){ if(dirittiData) renderDiritti(); if(notizieData) renderNotizie(); if(mercatoData) renderMercato(); if(usaData) renderUsa(); if(fantasyData) renderFantasy(); renderSaved(); }
+    function rerenderAllLoadedNews(){ if(dirittiData) renderDiritti(); if(gratisData) renderGratis(); if(notizieData) renderNotizie(); if(mercatoData) renderMercato(); if(usaData) renderUsa(); if(fantasyData) renderFantasy(); renderSaved(); }
 
     async function fetchNewsFeed(file, statusId, containerId, onDone){
       const st=document.getElementById(statusId), box=document.getElementById(containerId);
@@ -1235,6 +1262,7 @@
       document.querySelectorAll(".main-tab-btn").forEach(x=>x.classList.toggle("active",x.dataset.section===id));
       document.querySelectorAll(".tab-section").forEach(s=>s.classList.toggle("active",s.id===id));
       if(id==="tabDiritti"&&!dirittiData) fetchNewsFeed("diritti_tv.json","dirittiStatus","dirittiContainer",d=>{dirittiData=d;renderDiritti();});
+      if(id==="tabGratis"&&!gratisData) fetchNewsFeed("sport_gratis.json","gratisStatus","gratisContainer",d=>{gratisData=d;renderGratis();});
       if(id==="tabNotizie"&&!notizieData) fetchNewsFeed("notizie_sport.json","notizieStatus","notizieContainer",d=>{notizieData=d;renderNotizie();});
       if(id==="tabMercato"&&!mercatoData) fetchNewsFeed("calciomercato.json","mercatoStatus","mercatoContainer",d=>{mercatoData=d;renderMercato();});
       if(id==="tabUsa"&&!usaData) fetchNewsFeed("sport_usa.json","usaStatus","usaContainer",d=>{usaData=d;renderUsa();});
@@ -1283,6 +1311,23 @@
       }));
     }
     bindNewsControls("#dirittiFilters","data-dcat","dirittiSearch","dirittiSearchClear",v=>{dirittiCat=v;},v=>{dirittiQ=v;},renderDiritti);
+
+    function renderGratis(){
+      if(!gratisData) return;
+      const q=normSearch(gratisQ.trim()), all=gratisData.notizie||[];
+      renderTicker("gratisTickerBox","gratisTickerTrack",all);
+      const cnt={};
+      all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; });
+      document.querySelectorAll("#gratisFilters [data-gcat]").forEach(b=>{
+        const c=b.dataset.gcat;
+        if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`;
+        else b.textContent=`${c} (${cnt[c]||0})`;
+      });
+      const items=all.filter(x=>(gratisCat==="Tutti"||x.categoria===gratisCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x.categoria} ${(x.canali||[]).join(" ")}`).includes(q)));
+      document.getElementById("gratisStatus").textContent=`🆓 ${items.length} news programmazione gratuita • ${gratisData.aggiornato||""}`;
+      renderNewsInto("gratisContainer",items,"gratis","Gratis",x=>({label:x.categoria,cls:x.categoria==="🇮🇹 DAZN IT"?"it":"da"}));
+    }
+    bindNewsControls("#gratisFilters","data-gcat","gratisSearch","gratisSearchClear",v=>{gratisCat=v;},v=>{gratisQ=v;},renderGratis);
 
     function renderNotizie(){ if(!notizieData) return; const q=normSearch(notizieQ.trim()), all=notizieData.notizie||[]; renderTicker("notizieTickerBox","notizieTickerTrack",all); const cnt={}; all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; }); document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>{ const c=b.dataset.ncat; if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`; else if(c==="ITA_ONLY") b.textContent=`🇮🇹 Italia / Azzurri (${all.filter(x=>x.italia).length})`; else b.textContent=`${c} (${cnt[c]||0})`; }); const subRow=document.getElementById("notizieSubFilters"); if(["🏅 Sport Individuali","🏎️ Motori","🤝 Sport di Squadra"].includes(notizieCat)){ const subs=[...new Set(all.filter(x=>x.categoria===notizieCat&&x.sotto_categoria).map(x=>x.sotto_categoria))].sort(); subRow.style.display=subs.length?"flex":"none"; subRow.innerHTML=`<button type="button" class="news-chip sub ${notizieSub==="Tutti"?"active":""}" data-nsub="Tutti">Tutte</button>`+subs.map(s=>`<button type="button" class="news-chip sub ${notizieSub===s?"active":""}" data-nsub="${escapeHtml(s)}">${escapeHtml(s)}</button>`).join(""); subRow.querySelectorAll("[data-nsub]").forEach(sb=>sb.onclick=()=>{ notizieSub=sb.dataset.nsub; renderNotizie(); }); } else { subRow.style.display="none"; notizieSub="Tutti"; } const items=all.filter(x=>(notizieCat==="Tutti"||(notizieCat==="ITA_ONLY"?x.italia:x.categoria===notizieCat))&&(notizieSub==="Tutti"||x.sotto_categoria===notizieSub)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.sotto_categoria} ${x.fonte}`).includes(q))); document.getElementById("notizieStatus").textContent=`🏆 ${items.length} notizie sportive • ${notizieData.aggiornato||""}`; renderNewsInto("notizieContainer",items,"notizie","Notizie",x=>({label:x.sotto_categoria||x.categoria,cls:"it"})); }
     bindNewsControls("#notizieFilters","data-ncat","notizieSearch","notizieSearchClear",v=>{notizieCat=v;notizieSub="Tutti";},v=>{notizieQ=v;},renderNotizie);
