@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T21:19:07.023183Z",
+  "generated_at_utc": "2026-12-28T21:23:05.848557Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 155,
+  "count": 157,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -209,12 +209,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -333,12 +327,6 @@
       "broadcasts": [
         {
           "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -1358,7 +1346,7 @@
       "home": "Harlequins",
       "away": "Northampton Saints",
       "venue": "Allianz Stadium",
-      "note": "Record: Harlequins (LLLLW) vs Northampton Saints (TWLLW) • Impianto: Allianz Stadium (London)",
+      "note": "Forma: Harlequins (LLLLW) vs Northampton Saints (TWLLW) • Impianto: Allianz Stadium (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3167,13 +3155,13 @@
       "date_rome": "2026-12-29",
       "time_rome": "18:45",
       "sport": "Basket",
-      "competition": "Basket",
+      "competition": "Eurolega • Giornata 20",
       "title": "Fenerbahçe - Panathinaikos",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Fenerbahçe",
+      "away": "Panathinaikos",
+      "venue": "ULKER SPORTS AND EVENT HALL",
+      "note": "Impianto: ULKER SPORTS AND EVENT HALL",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "grecia_nova_sports_prime",
@@ -3192,6 +3180,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_3",
+          "tier": "pay",
+          "pre_game_min": 6,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3202,13 +3196,13 @@
       "date_rome": "2026-12-29",
       "time_rome": "19:00",
       "sport": "Basket",
-      "competition": "Coppe Europee Basket",
+      "competition": "Eurocup • Giornata 12",
       "title": "Buducnost - Trento",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Buducnost",
+      "away": "Trento",
+      "venue": "M:TEL DVORANA MORACA",
+      "note": "Impianto: M:TEL DVORANA MORACA",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "italia_sky_sport_basket",
@@ -3366,19 +3360,42 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:hapoeltelaviv-maccabitelaviv",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Eurolega • Giornata 20",
+      "title": "Hapoel Tel Aviv - Maccabi Tel Aviv",
+      "home": "Hapoel Tel Aviv",
+      "away": "Maccabi Tel Aviv",
+      "venue": "ARENA 8888 SOFIA",
+      "note": "Impianto: ARENA 8888 SOFIA",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_nova_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-29:tenerife-venezia",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T21:05:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "Coppe Europee Basket",
-      "title": "Umana Reyer Venezia - Tenerife",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "competition": "Eurocup • Giornata 12",
+      "title": "Reyer Venezia - Tenerife",
+      "home": "Reyer Venezia",
+      "away": "Tenerife",
+      "venue": "PALASPORT TALIERCIO",
+      "note": "Impianto: PALASPORT TALIERCIO",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "italia_sky_sport_mix",
@@ -3554,12 +3571,12 @@
       "date_rome": "2026-12-29",
       "time_rome": "20:30",
       "sport": "Basket",
-      "competition": "Eurocup",
+      "competition": "Eurocup • Giornata 12",
       "title": "Kids&Us Manresa - Balkan Botevgrad",
       "home": "Kids&Us Manresa",
       "away": "Balkan Botevgrad",
-      "venue": "",
-      "note": "",
+      "venue": "PAVELLO NOU CONGOST",
+      "note": "Impianto: PAVELLO NOU CONGOST",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3571,18 +3588,18 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:roma-siauliaibasketball",
+      "id": "basket:2026-12-29:bcsiauliai-roma",
       "start_utc": "2026-12-29T19:30:00Z",
       "end_utc_est": "2026-12-29T21:35:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "20:30",
       "sport": "Basket",
-      "competition": "Eurocup",
-      "title": "Maxima Roma - Siauliai Basketball",
+      "competition": "Eurocup • Giornata 12",
+      "title": "Maxima Roma - BC Siauliai",
       "home": "Maxima Roma",
-      "away": "Siauliai Basketball",
-      "venue": "",
-      "note": "",
+      "away": "BC Siauliai",
+      "venue": "PALAZZETTO DELLO SPORT",
+      "note": "Impianto: PALAZZETTO DELLO SPORT",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3921,12 +3938,12 @@
       "date_rome": "2026-12-29",
       "time_rome": "20:45",
       "sport": "Basket",
-      "competition": "Eurolega",
+      "competition": "Eurolega • Giornata 20",
       "title": "Partizan - Zalgiris Kaunas",
       "home": "Partizan",
       "away": "Zalgiris Kaunas",
-      "venue": "",
-      "note": "",
+      "venue": "BELGRADE ARENA",
+      "note": "Impianto: BELGRADE ARENA",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3996,12 +4013,12 @@
       "date_rome": "2026-12-29",
       "time_rome": "21:00",
       "sport": "Basket",
-      "competition": "Eurolega",
+      "competition": "Eurolega • Giornata 20",
       "title": "Real Madrid - Dubai Basketball",
       "home": "Real Madrid",
       "away": "Dubai Basketball",
-      "venue": "",
-      "note": "",
+      "venue": "MOVISTAR ARENA",
+      "note": "Impianto: MOVISTAR ARENA",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4657,12 +4674,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -5133,12 +5144,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -5188,12 +5193,6 @@
         },
         {
           "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_prime_video_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -5628,12 +5627,12 @@
       "date_rome": "2026-12-30",
       "time_rome": "18:00",
       "sport": "Basket",
-      "competition": "Eurocup",
+      "competition": "Eurocup • Giornata 12",
       "title": "Tofas Bursa - Slask Wroclaw",
       "home": "Tofas Bursa",
       "away": "Slask Wroclaw",
-      "venue": "",
-      "note": "",
+      "venue": "TOFAS SPOR SALONU",
+      "note": "Impianto: TOFAS SPOR SALONU",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5686,12 +5685,12 @@
       "date_rome": "2026-12-30",
       "time_rome": "18:30",
       "sport": "Basket",
-      "competition": "Eurolega",
+      "competition": "Eurolega • Giornata 20",
       "title": "Anadolu Efes - Barcellona",
       "home": "Anadolu Efes",
       "away": "Barcellona",
-      "venue": "",
-      "note": "",
+      "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+      "note": "Impianto: TURKCELL BASKETBALL DEVELOPMENT CENTER",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5778,18 +5777,41 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:bayernmonaco-besiktas",
+      "start_utc": "2026-12-30T19:00:00Z",
+      "end_utc_est": "2026-12-30T21:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Eurolega • Giornata 20",
+      "title": "Bayern Monaco - Besiktas",
+      "home": "Bayern Monaco",
+      "away": "Besiktas",
+      "venue": "SAP GARDEN",
+      "note": "Impianto: SAP GARDEN",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_nova_sports_start",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:napoli-neptunasklaipeda",
       "start_utc": "2026-12-30T19:00:00Z",
       "end_utc_est": "2026-12-30T21:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "Eurocup",
+      "competition": "Eurocup • Giornata 12",
       "title": "Napoli - Neptunas Klaipeda",
       "home": "Napoli",
       "away": "Neptunas Klaipeda",
-      "venue": "",
-      "note": "",
+      "venue": "ALCOTT ARENA",
+      "note": "Impianto: ALCOTT ARENA",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6012,13 +6034,13 @@
       "date_rome": "2026-12-30",
       "time_rome": "20:30",
       "sport": "Basket",
-      "competition": "Serie A SisalClub",
+      "competition": "Eurolega • Giornata 20",
       "title": "Virtus Bologna - Olimpia Milano",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
+      "home": "Virtus Bologna",
+      "away": "Olimpia Milano",
+      "venue": "UNIPOL HALL",
+      "note": "Impianto: UNIPOL HALL",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "italia_sky_sport_basket",

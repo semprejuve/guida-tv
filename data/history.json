@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T21:19:07.023183Z",
+  "updated_at_utc": "2026-12-28T21:23:05.848557Z",
   "retention_days": 30,
-  "count": 328,
+  "count": 330,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -920,6 +920,10 @@
       "start_utc": "2026-12-29T18:45:00Z"
     },
     {
+      "sig": "basket|hapoeltelaviv-maccabitelaviv|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
       "sig": "basket|tenerife-venezia|",
       "start_utc": "2026-12-29T19:00:00Z"
     },
@@ -1198,6 +1202,10 @@
     {
       "sig": "basket|ligaendesaligaregularbasquetgironamorabanc|",
       "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "basket|bayernmonaco-besiktas|",
+      "start_utc": "2026-12-30T19:00:00Z"
     },
     {
       "sig": "basket|napoli-neptunasklaipeda|",
