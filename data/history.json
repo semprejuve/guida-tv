@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T20:10:36.639599Z",
+  "updated_at_utc": "2026-12-28T20:18:26.727541Z",
   "retention_days": 30,
-  "count": 285,
+  "count": 287,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -596,6 +596,10 @@
       "start_utc": "2026-12-28T12:30:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|kupa-spengler|",
+      "start_utc": "2026-12-28T14:00:00Z"
+    },
+    {
       "sig": "rugby|premiershipwomensrugby|w",
       "start_utc": "2026-12-28T14:00:00Z"
     },
@@ -1073,6 +1077,10 @@
     },
     {
       "sig": "hockey su ghiaccio|belfast-glasgow|",
+      "start_utc": "2026-12-30T19:15:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|kupa-spengler|",
       "start_utc": "2026-12-30T19:15:00Z"
     },
     {

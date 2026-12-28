@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T20:10:36.639599Z",
+  "generated_at_utc": "2026-12-28T20:18:26.727541Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 141,
+  "count": 143,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -1143,6 +1143,29 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-28:kupa-spengler",
+      "start_utc": "2026-12-28T14:00:00Z",
+      "end_utc_est": "2026-12-28T16:35:00Z",
+      "date_rome": "2026-12-28",
+      "time_rome": "15:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Hockey su ghiaccio",
+      "title": "Spengler - Kupa",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "ungheria_sport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "tennis:2026-12-28:sks_carlosalcaraz-vincentemusettimedvedev",
       "start_utc": "2026-12-28T16:30:00Z",
       "end_utc_est": "2026-12-28T18:30:00Z",
@@ -1307,12 +1330,6 @@
       "note": "Classifica: Maritimo 17ª (9 pt, -17) vs Braga 5ª (27 pt, +5) • Impianto: Estádio do Marítimo (Funchal)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "francia_bein_sports_max_4",
           "tier": "pay",
@@ -5494,6 +5511,29 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-30:kupa-spengler",
+      "start_utc": "2026-12-30T19:15:00Z",
+      "end_utc_est": "2026-12-30T21:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "Hockey su ghiaccio",
+      "title": "Spengler - Kupa",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "ungheria_sport_2_hu",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
