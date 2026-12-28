@@ -1,4 +1,4 @@
-# pipeline/matcher.p
+# pipeline/matcher.py
 from __future__ import annotations
 
 import re
