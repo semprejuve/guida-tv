@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T18:12:04.120957Z",
+  "generated_at_utc": "2026-12-28T18:17:31.183356Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 142,
+  "count": 141,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-28:columbusbluejackets-edmontonoilers",
@@ -690,29 +690,6 @@
         {
           "channel_id": "italia_rai_2",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2026-12-28:skijumpingworldcupwomenshs137qualifyingobe_qual_w",
-      "start_utc": "2026-12-28T12:15:00Z",
-      "end_utc_est": "2026-12-28T13:55:00Z",
-      "date_rome": "2026-12-28",
-      "time_rome": "13:15",
-      "sport": "Salto con gli Sci",
-      "competition": "Salto con gli Sci",
-      "title": "Ski Jumping World Cup Women's HS137 Qualifying - Oberstdorf, Germany 12:15 Ski Jumping World Cup",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_4",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
