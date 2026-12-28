@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T21:31:47.401261Z",
+  "generated_at_utc": "2026-12-28T21:34:52.115072Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 157,
@@ -1751,6 +1751,12 @@
         {
           "channel_id": "croazia_arena_sport_5_hr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },

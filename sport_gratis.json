@@ -1,5 +1,5 @@
 {
-  "aggiornato": "28/12/2026 22:33",
+  "aggiornato": "28/12/2026 22:35",
   "totale": 60,
   "notizie": [
     {
@@ -424,9 +424,9 @@
       "riassunto": "Steady",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CRXFGOGJwNWpjWUpPNVhRUVJ0aHZpMW84YkFYcnBXbW1jMmtlR3hhXzB3Sk5TLWotelE0WEhFM2ZzekNobGNZNXdnT0QyZjhlTGN4Q2ZTY1FPWUpGdzRRZ194MlZFOUtxY3hBVGdGRzVLTDdlR21XaC13ZTk?oc=5",
       "fonte": "Steady",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "27/12/2026",
@@ -675,22 +675,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
-      "titolo_orig": "",
-      "riassunto": "Pianeta Serie B",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
-      "fonte": "Pianeta Serie B",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "25/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798185600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione",
       "titolo_orig": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
       "riassunto": "Gigantes del Basket",
@@ -701,6 +685,22 @@
         "DAZN App Gratis (ES)"
       ],
       "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798185600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
+      "titolo_orig": "",
+      "riassunto": "Pianeta Serie B",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
+      "fonte": "Pianeta Serie B",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
       "data_str": "25/12/2026",
       "ora_str": "09:00",
       "ts": 1798185600,
@@ -728,9 +728,9 @@
       "riassunto": "DAZN",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "24/12/2026",
