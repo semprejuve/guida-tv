@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T20:48:06.156781Z",
+  "updated_at_utc": "2026-12-29T20:50:31.233597Z",
   "retention_days": 30,
-  "count": 434,
+  "count": 435,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1633,6 +1633,10 @@
     },
     {
       "sig": "hockey su ghiaccio|finale98coppaspenglerdavos|finale",
+      "start_utc": "2026-12-31T11:10:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|vincentesemifinale1vincentesemifinale2|finale_semifi",
       "start_utc": "2026-12-31T11:10:00Z"
     },
     {

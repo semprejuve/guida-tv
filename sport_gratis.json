@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 21:49",
+  "aggiornato": "29/12/2026 21:52",
   "totale": 60,
   "notizie": [
     {
@@ -113,22 +113,6 @@
       "ora_str": "06:03",
       "ts": 1798520603,
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Serie A, oggi Lazio-Roma: orario, probabili formazioni e dove vederla gratis in chiaro",
-      "titolo_orig": "",
-      "riassunto": "Retesport",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMndVZmJScTFjeFN1S3JTYTVpQm1vMk12VlVXYVN6eFREUHhpaUpFNVE0Mm54Q0VfbEx1aHNvY2k1T00zLUg3S2Mtbno4M3ctcmFxRGU0RndFUmZTSWNsejFHTm53ekpiQmV3elVBQXVReWJGcjNXZm4tRU9ZbjI3aEo3N1c0MVZiaXljejROMFlqUDRIUDQxMVp1NXZ5UlY0YW5WRVdaQkMwdXBEME8yVW1Oc2t1b0dmVFlV?oc=5",
-      "fonte": "Retesport",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "05:29",
-      "ts": 1798518553,
-      "lingua": "IT"
     },
     {
       "titolo": "Denver Nuggets-Minnesota Timberwolves: programma e dove vedere gratis oggi in TV e online via DAZN la NBA 2026/27",
@@ -472,9 +456,9 @@
       "riassunto": "Costante",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oZzZpcGUxbHM0OUhtbk5wcWlEenU1dXVFNzFhWlFOb0l0ZmdjSk0xZDZIYzhKTzZETVB2blBTa0Y4aWNVZkxiWGV3OHhFbkVzNEo0S0o2UGFJd0NLTzRuU25WdmphVmtYM19fVC16cEtGYjZCbTdMSw?oc=5",
       "fonte": "Steady",
-      "categoria": "🇨🇦 DAZN CA",
+      "categoria": "🇬🇧 DAZN UK",
       "canali": [
-        "DAZN App Gratis (CA)"
+        "DAZN Free UK"
       ],
       "italia": false,
       "data_str": "27/12/2026",
@@ -867,22 +851,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Barça e Real Madrid si incontrano gratuitamente questa domenica: dove guardare il Basketball Classic",
-      "titolo_orig": "Barça y Real Madrid se ven las caras gratis este domingo: dónde ver el Clásico de baloncesto",
-      "riassunto": "estenerife.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMERXRWRoV0I1TFJlbGFCemY4SGhkSTF0S2UtOFlPOHNQVlRKelpqajJiQWFuZnRPNkVsaThIVVBLS1dDNTNPZGRGaUJZOUVKTnh0bmFFNlgxc0JISkRRNi02REs3cUpIMGwyV0VFWFhaYXlHWHY3My1B?oc=5",
-      "fonte": "estenerife.com",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "23:23",
-      "ts": 1798064634,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "NFL Week 16 in TV: il grande spettacolo di Natale su Netflix e cinque partite gratis",
       "titolo_orig": "",
       "riassunto": "www.footballr.at",
@@ -947,6 +915,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Endesa League gratis a Natale: gli orari delle 14 partite aperte, con un Clásico tra due serie perfette",
+      "titolo_orig": "Liga Endesa gratis en Navidad: horarios de los 14 partidos en abierto, con un Clásico entre dos rachas perfectas",
+      "riassunto": "Solobasket",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0ZhUmY3LWJCMGZveU50VnhMS1NrVTdGcDlLSFU4aXduVUlvdlZfc2NDakEtVDMtcG85NGQyRXh3eU1OSWcxeUc4NjZrZ09VZHpzN3JLYXRUMWFIRUt0WDFHRWZENjhncFlRQzY2bTk3d2J6cUdxN0d1S2d6d0xKVk1HYUNzekJ5bWxQck9sQU1SUQ?oc=5",
+      "fonte": "Solobasket",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "17:33",
+      "ts": 1798043580,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Guarda DAZN gratis: programmazione gratuita di DAZN Spagna, guida TV e come guardare lo sport online nel 2026",
       "titolo_orig": "Ver DAZN gratis: programación DAZN España gratuita, guía de TV y cómo ver deporte online en 2026",
       "riassunto": "DAZN",
@@ -960,6 +944,22 @@
       "data_str": "23/12/2026",
       "ora_str": "16:39",
       "ts": 1798040361,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN apre gratuitamente 20 partite di Premier, Santo Stefano compreso, e 14 partite di Endesa League",
+      "titolo_orig": "DAZN abre gratis 20 partidos de Premier, Boxing Day incluido, y 14 de Liga Endesa",
+      "riassunto": "roams.es",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEE2ZnlVTHdGX2F2M1RNWXpYZFFkY0ZZMUx6M3F2TjBZbTJsVXUxNnNCcEw0REt2R2o5M25nTVBndnRmMlluUnM0UVRnbk9SUGVZbGlXQ0pDMjVkeVU4ZU1abmFSSnZwdjVZU2FDWnlYVkg0MEpoeFZDaTVwWnpGMVBLTW9DanVOSGgxak9tYmg0amRNY3FqeDAwLVkybDdtMzRB?oc=5",
+      "fonte": "roams.es",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:36",
+      "ts": 1798033018,
       "lingua": "Tradotta IT"
     }
   ]
