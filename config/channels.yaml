@@ -460,17 +460,18 @@ countries:
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz"
     timeout_sec: 18
     channels:
-      "TV Pública": {tier: free, link: "https://www.tvpublica.com.ar/vivo/", aliases: ["tv publica", "tv publica hd"]}
-      "DeporTV": {tier: free, sport_only: true, link: "https://deportv.gob.ar/", aliases: ["deportv hd"]}
-      "Telefe": {tier: free, link: "https://mitelefe.com/vivo", aliases: ["telefe hd"]}
+      "TV Pública": {tier: free, link: "https://www.tvpublica.com.ar/vivo/", aliases: ["tv publica", "tv publica hd", "television publica"], ids: ["Canal.Televisión.Pública.(Argentina).ar"]}
+      "DeporTV": {tier: free, sport_only: true, link: "https://deportv.gob.ar/", aliases: ["deportv hd", "depor tv"]}
+      "Telefe": {tier: free, link: "https://mitelefe.com/vivo", aliases: ["telefe hd", "telefé"], ids: ["Canal.Telefé.(Argentina).ar"]}
 
   Messico:
     tz: "America/Mexico_City"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
     timeout_sec: 18
     channels:
-      "Azteca 7": {tier: free, link: "https://www.tvazteca.com/azteca7/envivo", aliases: ["azteca 7 hd"]}
-      "Las Estrellas": {tier: free, link: "https://www.lasestrellas.tv/en-vivo", aliases: ["canal de las estrellas"]}
+      "Azteca 7": {tier: free, link: "https://www.tvazteca.com/azteca7/envivo", aliases: ["azteca 7 hd"], ids: ["Azteca.7.(XHLAT).Nuevo.Laredo.MX.mx"]}
+      "Las Estrellas": {tier: free, link: "https://www.lasestrellas.tv/en-vivo", aliases: ["canal de las estrellas", "canal 2"], ids: ["Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx", "Canal.de.las.Estrellas.-2.Horas.-.México.(XEW).mx"]}
+      "FOX (Tubi MX)": {tier: free, sport_only: true, link: "https://tubitv.com/es-mx", aliases: ["fox en tubi", "fox deportes tubi", "tubi mexico"]}
 
   Africa:
     tz: "Africa/Lagos"
@@ -853,14 +854,13 @@ countries:
 
   Giappone:
     tz: "Asia/Tokyo"
-    epg_url: "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz"
-    epg_fallback_url: "https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz"
+    epg_url: "https://www.open-epg.com/files/japan.xml.gz"
     timeout_sec: 18
     channels:
       "ABEMA": {tier: free, sport_only: true, link: "https://abema.tv/video/genre/sports", aliases: ["abema tv", "abema sports"]}
       "DAZN App Gratis (JP)": {tier: free, sport_only: true, country_override: "DAZN Free Giappone", link: "https://www.dazn.com/ja-JP/home", aliases: ["dazn freemium jp", "dazn free jp", "dazn app gratis jp"]}
       "TVer": {tier: free, sport_only: true, link: "https://tver.jp/", aliases: ["tver live", "tver jp"]}
-      "NHK General": {tier: free, link: "https://www.nhk.or.jp/", aliases: ["nhk", "nhk g", "nhk-g"]}
+      "NHK General": {tier: free, link: "https://www.nhk.or.jp/", aliases: ["nhk", "nhk g", "nhk-g", "nhk総合", "nhk総合1", "nhk総合1・東京"]}
 
   Corea del Sud:
     tz: "Asia/Seoul"
