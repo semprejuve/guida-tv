@@ -709,7 +709,6 @@ countries:
   Bosnia:
     tz: "Europe/Sarajevo"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz"
-    epg_fallback_url: "https://www.open-epg.com/files/bosnia1.xml.gz"
     timeout_sec: 18
     channels:
       "BHT 1": {tier: free, link: "https://www.bhrt.ba/", ids: ["bht.1.hd.ba", "bht.1.ba"]}
