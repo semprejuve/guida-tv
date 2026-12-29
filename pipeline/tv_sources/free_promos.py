@@ -100,6 +100,7 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
 ]
 
+# Solo promo/RSS non coperti dagli scraper diretti di eu_guides.py e ott_streams.py
 _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Italia", "Lega Volley Femminile (YouTube IT)", "https://news.google.com/rss/search?q=" + quote_plus('("Serie A1" OR "Lega Volley Femminile") (YouTube OR gratis OR "in chiaro") when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|gratis|in\s+chiaro", "free"),
     ("Italia", "Rai Sport", "https://news.google.com/rss/search?q=" + quote_plus('("Coppa Italia SuperLega" OR "SuperLega") ("Rai Sport" OR RaiSport) when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"rai\s*sport", "free"),
@@ -111,12 +112,6 @@ _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Spagna", "Be Mad", "https://news.google.com/rss/search?q=" + quote_plus('"Be Mad" NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"be\s*mad|nfl", "free"),
     ("Brasile", "GE TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GE TV" OR CazéTV OR CazeTV) NFL when:7d') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419", r"ge\s*tv|nfl", "free"),
     ("Giappone", "ABEMA", "https://news.google.com/rss/search?q=" + quote_plus('ABEMA (NFL OR "Sunday Night Football" OR "Serie A" OR "Jupiler" OR "Liga Portugal") when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"abema|nfl|serie\s*a|jupiler|portugal", "free"),
-    ("Nuova Zelanda", "TVNZ+", "https://news.google.com/rss/search?q=" + quote_plus('("TVNZ+" OR TVNZ) NFL free when:10d') + "&hl=en-NZ&gl=NZ&ceid=NZ:en", r"tvnz|nfl", "free"),
-    ("Inghilterra", "BBC iPlayer", "https://news.google.com/rss/search?q=" + quote_plus('"BBC iPlayer" URC rugby when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"iplayer|urc|rugby", "free"),
-    ("Inghilterra", "S4C", "https://news.google.com/rss/search?q=" + quote_plus('S4C URC rugby live when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"s4c|urc|rugby", "free"),
-    ("Grecia", "ERT 2", "https://news.google.com/rss/search?q=" + quote_plus('(ERT2 OR ERT) NFL when:10d') + "&hl=en&gl=GR&ceid=GR:en", r"ert|nfl", "free"),
-    ("Francia", "L'Équipe", "https://news.google.com/rss/search?q=" + quote_plus('"L\'Équipe" NFL direct gratuit when:10d') + "&hl=fr&gl=FR&ceid=FR:fr", r"equipe|nfl", "free"),
-    ("Rep. Ceca", "ČT sport Plus (iVysílání)", "https://news.google.com/rss/search?q=" + quote_plus('("iVysílání" OR "ČT sport Plus") (MS U20 OR hokej) when:10d') + "&hl=cs&gl=CZ&ceid=CZ:cs", r"ivys|čt\s*sport|u20|hokej", "free"),
 ]
 
 _FREE_KW_RE = re.compile(
