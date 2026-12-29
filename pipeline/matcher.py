@@ -1040,4 +1040,4 @@ def match_and_validate(
     for rows in rejected_per_reason.values():
         rejected_log.extend(rows)
 
-    return final_events, rejected_lo
+    return final_events, rejected_log
