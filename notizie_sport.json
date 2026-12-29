@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 22:47",
+  "aggiornato": "29/12/2026 22:50",
   "totale": 90,
   "notizie": [
     {
@@ -25,6 +25,18 @@
       "data_str": "29/12/2026",
       "ora_str": "22:35",
       "ts": 1798580136
+    },
+    {
+      "titolo": "Pallamano: l’Italia batte la Croazia a Porec. Amichevole di lusso vinta verso i Mondiali 2027",
+      "riassunto": "OA Sport",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3pXLS1sb0pSNXE1U2xSX2ZPVU5PMEo3N3VOTW10ZTVWWC16bXN1ejJtaFZlTjVfckVpa1cwc010bWZPWmpnbld4TkNkdnRLeTJMYTJYUVFTX0dFeDlpR3Vvd0hLZkRtNWdnazNDUUdGbDdvY0ZrWUNmdEh2UXhNM05QMy10S1RMOEYwVXloR0pISjNCLU9PRjZMT1M1dUlFRnNmZzBzWVdISnJ4NjNQdXFmZkNOWEZtVDVjVTJKWdIBxAFBVV95cUxQUERLTllyb0VreFdjcmdyalhzZUlrSm1qR3YxczBTYzRCWHVlVGZzVUpsLTA4eXJnS0o4WWNMZzY1bV9SeWRQUG9rNzI2MkwxYkY1LWhGaHVnTkZUR1ItVC04Qkt3c2ZaNDk3ZGZXdGRhaHhudEpUdmd3N3YwVU83VkNLb1BqTFlJc3dlTG1iTGRPT2h4WE5mUG5uZnFqRldsOFJlYUh1VzlhUVNVMzFpRGZVV1hOUHprMGhHS1ltU2VFWWRy?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "22:31",
+      "ts": 1798579889
     },
     {
       "titolo": "Basket: Tortona domina a Rostock e fa un bel passo avanti in EuroCup",
@@ -1069,18 +1081,6 @@
       "data_str": "29/12/2026",
       "ora_str": "09:12",
       "ts": 1798531940
-    },
-    {
-      "titolo": "F1 | Simone Resta racconta le scelte, i dubbi e le strategie della Mercedes iridata",
-      "riassunto": "Una delle chiavi di lettura del successo della Mercedes nel mondiale 2026 è stata la capacità di presentarsi al via della stagione con una monoposto già molto competitiva. In occasione di un cambio regolamentare di tale portata, partire con il piede giusto ha un valore ancora maggiore rispetto al passato, considerando i vincoli...",
-      "url": "https://it.motorsport.com/f1/news/f1-simone-resta-racconta-le-scelte-i-dubbi-e-le-strategie-della-mercedes-iridata/10885310/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
-      "fonte": "Motorsport IT",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Formula 1",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798531204
     }
   ]
 }

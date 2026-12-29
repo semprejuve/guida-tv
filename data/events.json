@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T21:45:10.795211Z",
+  "generated_at_utc": "2026-12-29T21:48:40.755802Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 182,
+  "count": 184,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1679,13 +1679,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -2645,6 +2645,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2668,6 +2674,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2690,6 +2702,12 @@
       "note": "Classifica: Derby County 21ª (21 pt, -17) vs Sheffield United 8ª (36 pt, +8) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2737,6 +2755,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2759,6 +2783,12 @@
       "note": "Classifica: Millwall 15ª (30 pt, -3) vs Portsmouth 16ª (30 pt, -3) • Scontro diretto • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2783,10 +2813,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:queensparkrangers-swansea",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "EFL Championship",
+      "title": "Swansea City - Queens Park Rangers",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "venue": "Swansea.com Stadium",
+      "note": "Classifica: Swansea City 6ª (37 pt, +7) vs Queens Park Rangers 12ª (34 pt, +5) • Impianto: Swansea.com Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2806,10 +2865,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:prestonnorthend-westbrom",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "Championship",
+      "title": "West Brom - Preston North End",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2933,6 +3021,12 @@
       "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 17ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -6658,29 +6752,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-30T23:00:00Z",
-      "end_utc_est": "2026-12-31T01:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "00:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
       "end_utc_est": "2026-12-31T02:35:00Z",
@@ -7742,6 +7813,29 @@
         },
         {
           "channel_id": "usa_nba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc_est": "2026-12-31T21:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
