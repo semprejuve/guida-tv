@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T19:38:20.788928Z",
+  "generated_at_utc": "2026-12-29T20:29:53.771572Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 180,
+  "count": 176,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1611,52 +1611,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:hapoelironikiryatshmona-hapoeljerusalem",
-      "start_utc": "2026-12-29T17:30:00Z",
-      "end_utc_est": "2026-12-29T19:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:30",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Ironi Kiryat Shmona - Hapoel Jerusalem FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_live",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-29:ironitiberias-maccabipetachtikva",
-      "start_utc": "2026-12-29T17:30:00Z",
-      "end_utc_est": "2026-12-29T19:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:30",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Ironi Tiberias - Maccabi Petach Tikva",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "pallavolo:2026-12-29:foinikassyrou-panionios",
       "start_utc": "2026-12-29T17:30:00Z",
       "end_utc_est": "2026-12-29T19:30:00Z",
@@ -1733,29 +1687,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:hapoelpetahtikva-maccabihaifa",
-      "start_utc": "2026-12-29T17:45:00Z",
-      "end_utc_est": "2026-12-29T19:45:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:45",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Petah Tikva - Maccabi Haifa",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:buducnost-trento",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:05:00Z",
@@ -1785,29 +1716,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:beitarjerusalem-bneisakhnin",
-      "start_utc": "2026-12-29T18:00:00Z",
-      "end_utc_est": "2026-12-29T20:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "19:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Beitar Jerusalem - Bnei Sakhnin",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_2_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-29:blackburn-wrexham",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:00:00Z",
@@ -1819,20 +1727,14 @@
       "home": "Wrexham",
       "away": "Blackburn Rovers",
       "venue": "STōK Cae Ras",
-      "note": "Classifica: Wrexham 10ª (35 pt, +3) vs Blackburn Rovers 15ª (29 pt, -5) • Impianto: STōK Cae Ras (Wrexham)",
+      "note": "Classifica: Wrexham 10ª (35 pt, +2) vs Blackburn Rovers 14ª (32 pt, -4) • Impianto: STōK Cae Ras (Wrexham)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_4_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "indonesia_vidio",
@@ -1844,67 +1746,19 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_english",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_5_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_2_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_3_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_3_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2475,7 +2329,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_1_fi",
@@ -3030,7 +2884,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_football_fi",
@@ -3093,6 +2947,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_sky_sport_4k",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 5,
@@ -3114,7 +2974,7 @@
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
@@ -5275,7 +5135,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "francia_canal_plus_live_7",
@@ -5406,7 +5266,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "francia_canal_plus_live_6",
@@ -5531,7 +5391,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_premium_fi",
@@ -5592,6 +5452,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sky_sport_4k",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "mena_bein_sports_1_mena",
@@ -5710,7 +5576,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "francia_canal_plus_live_2",
@@ -5871,7 +5737,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "francia_canal_plus_live_5",
@@ -6230,7 +6096,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_football_fi",
@@ -6420,7 +6286,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_1_fi",

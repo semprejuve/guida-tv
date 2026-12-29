@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T19:38:20.788928+00:00",
+  "generated_at_utc": "2026-12-29T20:29:53.771572+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -420,6 +420,26 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://sporteurope.tv/"
+    },
+    {
+      "id": "bangladesh_t_sports_youtube",
+      "name": "T Sports (YouTube)",
+      "country": "Bangladesh",
+      "tz": "Asia/Dhaka",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@TSportsbd"
+    },
+    {
+      "id": "bangladesh_t_sports_football_youtube",
+      "name": "T Sports Football (YouTube)",
+      "country": "Bangladesh",
+      "tz": "Asia/Dhaka",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@TSportsFootball"
     },
     {
       "id": "belgio_dazn_belgium",
@@ -922,6 +942,66 @@
       "link": "https://www.tsn.ca/live"
     },
     {
+      "id": "corea_del_sud_chzzk",
+      "name": "CHZZK",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://chzzk.naver.com/"
+    },
+    {
+      "id": "corea_del_sud_jtbc",
+      "name": "JTBC",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://tv.jtbc.co.kr/"
+    },
+    {
+      "id": "corea_del_sud_kbs2",
+      "name": "KBS2",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://onair.kbs.co.kr/"
+    },
+    {
+      "id": "corea_del_sud_mbc",
+      "name": "MBC",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://onair.imbc.com/"
+    },
+    {
+      "id": "corea_del_sud_naver_sports",
+      "name": "NAVER Sports",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://sports.news.naver.com/"
+    },
+    {
+      "id": "corea_del_sud_sbs",
+      "name": "SBS",
+      "country": "Corea del Sud",
+      "tz": "Asia/Seoul",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.sbs.co.kr/live"
+    },
+    {
       "id": "croazia_arena_sport_1_hr",
       "name": "Arena Sport 1 HR",
       "country": "Croazia",
@@ -1110,6 +1190,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.dazn.com/de-DE/home"
+    },
+    {
+      "id": "dazn_free_giappone_dazn_app_gratis_jp",
+      "name": "DAZN App Gratis (JP)",
+      "country": "DAZN Free Giappone",
+      "tz": "Asia/Tokyo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dazn.com/ja-JP/home"
     },
     {
       "id": "dazn_free_italia_dazn_app_gratis_it",
@@ -1310,6 +1400,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://go3.tv/sport"
+    },
+    {
+      "id": "europa_eurovision_sport",
+      "name": "Eurovision Sport",
+      "country": "Europa",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://eurovisionsport.com/"
     },
     {
       "id": "finlandia_eurosport_1_fi",
@@ -2252,6 +2352,26 @@
       "link": "https://abema.tv/video/genre/sports"
     },
     {
+      "id": "giappone_nhk_general",
+      "name": "NHK General",
+      "country": "Giappone",
+      "tz": "Asia/Tokyo",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.nhk.or.jp/"
+    },
+    {
+      "id": "giappone_tver",
+      "name": "TVer",
+      "country": "Giappone",
+      "tz": "Asia/Tokyo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tver.jp/"
+    },
+    {
       "id": "grecia_ert_2",
       "name": "ERT 2",
       "country": "Grecia",
@@ -2452,6 +2572,56 @@
       "link": "https://www.novasports.gr/"
     },
     {
+      "id": "hong_kong_hoy_tv",
+      "name": "HOY TV",
+      "country": "Hong Kong",
+      "tz": "Asia/Hong_Kong",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://hoy.tv/"
+    },
+    {
+      "id": "hong_kong_rthk_tv_32",
+      "name": "RTHK TV 32",
+      "country": "Hong Kong",
+      "tz": "Asia/Hong_Kong",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.rthk.hk/tv"
+    },
+    {
+      "id": "hong_kong_viutv",
+      "name": "ViuTV",
+      "country": "Hong Kong",
+      "tz": "Asia/Hong_Kong",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://viu.tv/ch/99"
+    },
+    {
+      "id": "india_dd_sports",
+      "name": "DD Sports",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.wavespb.com/"
+    },
+    {
+      "id": "india_waves_ott",
+      "name": "WAVES OTT",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.wavespb.com/"
+    },
+    {
       "id": "india_zee5",
       "name": "ZEE5",
       "country": "India",
@@ -2460,6 +2630,36 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.zee5.com/"
+    },
+    {
+      "id": "indonesia_antv",
+      "name": "ANTV",
+      "country": "Indonesia",
+      "tz": "Asia/Jakarta",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.antvklik.com/"
+    },
+    {
+      "id": "indonesia_gtv",
+      "name": "GTV",
+      "country": "Indonesia",
+      "tz": "Asia/Jakarta",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rctiplus.com/"
+    },
+    {
+      "id": "indonesia_gtv_sports_youtube",
+      "name": "GTV Sports (YouTube)",
+      "country": "Indonesia",
+      "tz": "Asia/Jakarta",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@GTVSportsOfficial"
     },
     {
       "id": "indonesia_indihome",
@@ -2480,6 +2680,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.vidio.com/live/205-indosiar"
+    },
+    {
+      "id": "indonesia_kompas_tv",
+      "name": "Kompas TV",
+      "country": "Indonesia",
+      "tz": "Asia/Jakarta",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.kompas.tv/"
     },
     {
       "id": "indonesia_moji",
@@ -2532,6 +2742,16 @@
       "link": "https://www.vidio.com/categories/sports"
     },
     {
+      "id": "indonesia_inews",
+      "name": "iNews",
+      "country": "Indonesia",
+      "tz": "Asia/Jakarta",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.rctiplus.com/"
+    },
+    {
       "id": "inghilterra_bbc_one",
       "name": "BBC One",
       "country": "Inghilterra",
@@ -2580,6 +2800,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.bbc.co.uk/iplayer/categories/sport/featured"
+    },
+    {
+      "id": "inghilterra_bundesliga_youtube_uk",
+      "name": "Bundesliga (YouTube UK)",
+      "country": "Inghilterra",
+      "tz": "Europe/London",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@bundesliga"
     },
     {
       "id": "inghilterra_channel_4",
@@ -2820,6 +3050,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.tntsports.co.uk/"
+    },
+    {
+      "id": "irlanda_bundesliga_youtube_ie",
+      "name": "Bundesliga (YouTube IE)",
+      "country": "Irlanda",
+      "tz": "Europe/Dublin",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@bundesliga"
     },
     {
       "id": "irlanda_premier_sports_1_ie",
@@ -3602,6 +3842,16 @@
       "link": "https://sport.sky.it/"
     },
     {
+      "id": "italia_sky_sport_4k",
+      "name": "Sky Sport 4K",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://sport.sky.it/"
+    },
+    {
       "id": "italia_sky_sport_arena",
       "name": "Sky Sport Arena",
       "country": "Italia",
@@ -3760,6 +4010,26 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tv.volleyballworld.com/"
+    },
+    {
+      "id": "kazakistan_qazaqstan",
+      "name": "Qazaqstan",
+      "country": "Kazakistan",
+      "tz": "Asia/Almaty",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://qazaqstan.tv/live"
+    },
+    {
+      "id": "kazakistan_qazsport",
+      "name": "Qazsport",
+      "country": "Kazakistan",
+      "tz": "Asia/Almaty",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://qazsporttv.kz/en/live/"
     },
     {
       "id": "lettonia_go3_sport_1",
@@ -4352,6 +4622,36 @@
       "link": "https://www.beinsports.com/en-mena/tv-guide"
     },
     {
+      "id": "malesia_sukan_rtm",
+      "name": "Sukan RTM",
+      "country": "Malesia",
+      "tz": "Asia/Kuala_Lumpur",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://rtmklik.rtm.gov.my/"
+    },
+    {
+      "id": "malesia_tv_okey",
+      "name": "TV Okey",
+      "country": "Malesia",
+      "tz": "Asia/Kuala_Lumpur",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://rtmklik.rtm.gov.my/"
+    },
+    {
+      "id": "malesia_tv2_my",
+      "name": "TV2 (MY)",
+      "country": "Malesia",
+      "tz": "Asia/Kuala_Lumpur",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://rtmklik.rtm.gov.my/"
+    },
+    {
       "id": "malta_tvmsport_plus",
       "name": "TVMsport+",
       "country": "Malta",
@@ -4360,6 +4660,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tvmi.mt/live/2"
+    },
+    {
+      "id": "myanmar_bundesliga_youtube_mm",
+      "name": "Bundesliga (YouTube MM)",
+      "country": "Myanmar",
+      "tz": "Asia/Yangon",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@bundesliga"
     },
     {
       "id": "norvegia_eurosport_1_no",
@@ -4762,6 +5072,46 @@
       "link": "https://www.ziggosport.nl/"
     },
     {
+      "id": "pakistan_a_sports",
+      "name": "A Sports",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://a-sports.tv/"
+    },
+    {
+      "id": "pakistan_ptv_sports",
+      "name": "PTV Sports",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://sports.ptv.com.pk/"
+    },
+    {
+      "id": "pakistan_tamasha",
+      "name": "Tamasha",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tamashaweb.com/"
+    },
+    {
+      "id": "pakistan_tapmad",
+      "name": "tapmad",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tapmad.com/"
+    },
+    {
       "id": "polonia_canal_plus_sport_2_pl",
       "name": "Canal+ Sport 2 PL",
       "country": "Polonia",
@@ -5100,6 +5450,16 @@
       "sport_only": true,
       "eurosport_strict": true,
       "link": "https://www.eurosport.pt/"
+    },
+    {
+      "id": "portogallo_livemodetv_youtube",
+      "name": "LiveModeTV (YouTube)",
+      "country": "Portogallo",
+      "tz": "Europe/Lisbon",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@LiveModeTV"
     },
     {
       "id": "portogallo_rtp_1",
@@ -5752,6 +6112,16 @@
       "link": "https://app.setantasports.com/"
     },
     {
+      "id": "singapore_mewatch",
+      "name": "mewatch",
+      "country": "Singapore",
+      "tz": "Asia/Singapore",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mewatch.sg/sports"
+    },
+    {
       "id": "slovacchia_eurosport_1_sk",
       "name": "Eurosport 1 SK",
       "country": "Slovacchia",
@@ -6272,6 +6642,16 @@
       "link": "https://www.rtve.es/play/videos/directo/teledeporte/"
     },
     {
+      "id": "sri_lanka_channel_eye_rupavahini",
+      "name": "Channel Eye (Rupavahini)",
+      "country": "Sri Lanka",
+      "tz": "Asia/Colombo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@channeleyerupavahini"
+    },
+    {
       "id": "svezia_eurosport_1_se",
       "name": "Eurosport 1 SE",
       "country": "Svezia",
@@ -6592,6 +6972,46 @@
       "link": "https://www.srf.ch/play/tv"
     },
     {
+      "id": "tagikistan_tv_football_tj",
+      "name": "TV Football (TJ)",
+      "country": "Tagikistan",
+      "tz": "Asia/Dushanbe",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://fft.tj/"
+    },
+    {
+      "id": "tagikistan_varzish_tv",
+      "name": "Varzish TV",
+      "country": "Tagikistan",
+      "tz": "Asia/Dushanbe",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://varzishtv.tj/"
+    },
+    {
+      "id": "thailandia_pptv_hd_36",
+      "name": "PPTV HD 36",
+      "country": "Thailandia",
+      "tz": "Asia/Bangkok",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.pptvhd36.com/live"
+    },
+    {
+      "id": "thailandia_thairath_tv",
+      "name": "Thairath TV",
+      "country": "Thailandia",
+      "tz": "Asia/Bangkok",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.thairath.co.th/tv/live"
+    },
+    {
       "id": "turchia_a_spor",
       "name": "A Spor",
       "country": "Turchia",
@@ -6822,6 +7242,16 @@
       "link": "https://www.foxsports.com/"
     },
     {
+      "id": "usa_fandango_at_home",
+      "name": "Fandango at Home",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://athome.fandango.com/"
+    },
+    {
       "id": "usa_mlb_network",
       "name": "MLB Network",
       "country": "USA",
@@ -6890,6 +7320,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.tntdrama.com/"
+    },
+    {
+      "id": "usa_telemundo_deportes_ahora",
+      "name": "Telemundo Deportes Ahora",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.telemundodeportes.com/"
     },
     {
       "id": "usa_tennis_channel",
@@ -7040,6 +7480,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.sport1tv.hu/"
+    },
+    {
+      "id": "uzbekistan_zo_r_tv",
+      "name": "Zo'r TV",
+      "country": "Uzbekistan",
+      "tz": "Asia/Tashkent",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://zortv.uz/"
     }
   ]
 }
