@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T20:32:50.402161Z",
+  "updated_at_utc": "2026-12-29T20:35:53.625432Z",
   "retention_days": 30,
-  "count": 424,
+  "count": 431,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1120,7 +1120,35 @@
       "start_utc": "2026-12-29T19:45:00Z"
     },
     {
+      "sig": "calcio|bolton-middlesbrough|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|bristolcity-stoke|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|burnley-lincoln|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|charltonathletic-norwich|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
       "sig": "calcio|coleraine-linfield|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|derbycounty-sheffieldutd|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|millwall-portsmouth|",
+      "start_utc": "2026-12-29T19:45:00Z"
+    },
+    {
+      "sig": "calcio|watford-wolverhampton|",
       "start_utc": "2026-12-29T19:45:00Z"
     },
     {
