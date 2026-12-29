@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T21:41:34.183196Z",
+  "generated_at_utc": "2026-12-29T21:45:10.795211Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 184,
+  "count": 182,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1679,13 +1679,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -2641,15 +2641,9 @@
       "home": "Bristol City",
       "away": "Stoke City",
       "venue": "Ashton Gate",
-      "note": "Classifica: Bristol City 22ª (20 pt, -21) vs Stoke City 4ª (42 pt, +6) • Impianto: Ashton Gate (Bristol)",
+      "note": "Classifica: Bristol City 23ª (20 pt, -24) vs Stoke City 2ª (45 pt, +9) • Impianto: Ashton Gate (Bristol)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2670,15 +2664,9 @@
       "home": "Burnley",
       "away": "Lincoln City",
       "venue": "Turf Moor",
-      "note": "Classifica: Burnley 23ª (17 pt, -14) vs Lincoln City 19ª (22 pt, -15) • Impianto: Turf Moor (Burnley)",
+      "note": "Classifica: Burnley 22ª (20 pt, -13) vs Lincoln City 20ª (22 pt, -16) • Scontro diretto • Impianto: Turf Moor (Burnley)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2699,15 +2687,9 @@
       "home": "Derby County",
       "away": "Sheffield United",
       "venue": "Pride Park",
-      "note": "Classifica: Derby County 21ª (20 pt, -17) vs Sheffield United 10ª (35 pt, +8) • Impianto: Pride Park (Derby)",
+      "note": "Classifica: Derby County 21ª (21 pt, -17) vs Sheffield United 8ª (36 pt, +8) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2751,15 +2733,9 @@
       "home": "Middlesbrough",
       "away": "Bolton Wanderers",
       "venue": "Riverside Stadium",
-      "note": "Classifica: Middlesbrough 1ª (45 pt, +16) vs Bolton Wanderers 13ª (33 pt, -5) • Impianto: Riverside Stadium (Middlesbrough)",
+      "note": "Classifica: Middlesbrough 1ª (48 pt, +17) vs Bolton Wanderers 13ª (33 pt, -6) • Impianto: Riverside Stadium (Middlesbrough)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2780,15 +2756,9 @@
       "home": "Millwall",
       "away": "Portsmouth",
       "venue": "The Den",
-      "note": "Classifica: Millwall 18ª (27 pt, -5) vs Portsmouth 15ª (30 pt, -1) • Impianto: The Den (London)",
+      "note": "Classifica: Millwall 15ª (30 pt, -3) vs Portsmouth 16ª (30 pt, -3) • Scontro diretto • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2809,43 +2779,14 @@
       "home": "Norwich City",
       "away": "Charlton Athletic",
       "venue": "Carrow Road",
-      "note": "Classifica: Norwich City 6ª (36 pt, +12) vs Charlton Athletic 17ª (28 pt, -9) • Impianto: Carrow Road (Norwich)",
+      "note": "Classifica: Norwich City 7ª (36 pt, +12) vs Charlton Athletic 18ª (28 pt, -9) • Impianto: Carrow Road (Norwich)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-29:queensparkrangers-swansea",
-      "start_utc": "2026-12-29T19:45:00Z",
-      "end_utc_est": "2026-12-29T21:45:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:45",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Swansea City - Queens Park Rangers",
-      "home": "Swansea City",
-      "away": "Queens Park Rangers",
-      "venue": "Swansea.com Stadium",
-      "note": "Classifica: Swansea City 7ª (36 pt, +7) vs Queens Park Rangers 12ª (33 pt, +5) • Impianto: Swansea.com Stadium",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2861,43 +2802,14 @@
       "home": "Watford",
       "away": "Wolverhampton",
       "venue": "Vicarage Road",
-      "note": "Classifica: Watford 20ª (21 pt, -16) vs Wolverhampton 2ª (43 pt, +14) • Impianto: Vicarage Road (Watford)",
+      "note": "Classifica: Watford 19ª (22 pt, -16) vs Wolverhampton 3ª (44 pt, +14) • Impianto: Vicarage Road (Watford)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-29:prestonnorthend-westbrom",
-      "start_utc": "2026-12-29T19:45:00Z",
-      "end_utc_est": "2026-12-29T21:45:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:45",
-      "sport": "Calcio",
-      "competition": "Championship",
-      "title": "West Brom - Preston North End",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3018,15 +2930,9 @@
       "home": "Birmingham City",
       "away": "Cardiff City",
       "venue": "St. Andrew's Stadium",
-      "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 16ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
+      "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 17ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -3244,7 +3150,7 @@
       "home": "Southampton",
       "away": "West Ham United",
       "venue": "St. Mary's Stadium",
-      "note": "Classifica: Southampton 9ª (35 pt, +12) vs West Ham United 8ª (35 pt, +16) • Scontro diretto • Impianto: St. Mary's Stadium (Southampton)",
+      "note": "Classifica: Southampton 10ª (35 pt, +12) vs West Ham United 9ª (35 pt, +16) • Scontro diretto • Impianto: St. Mary's Stadium (Southampton)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6752,6 +6658,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
       "end_utc_est": "2026-12-31T02:35:00Z",
@@ -7813,29 +7742,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
