@@ -91,6 +91,7 @@ _EXCLUDED_DIV_RE = re.compile(
 _CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "Sky Sports Main Event", "Willow TV", "Willow 2", "7mate", "TVNZ Duke", "TVNZ+", "TNT Sports 1"}
 _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
+_EUROLEAGUE_GENERIC_RE = re.compile(r"\b(?:eurolega|euroleague|evroliga|euroliga|ευρωλίγκα)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
 _INTL_CUP_RE = re.compile(
     r"\b(?:champions\s+league|basketball\s+champions|fiba\s+champions|bcl|"
@@ -149,7 +150,6 @@ def _team_needles(name: str) -> list[str]:
     sp = norm_text_spaced(name)
     if len(sp) >= 4:
         needles.add(sp)
-    # Non togliamo city/united/utd per evitare collisioni Manchester City vs Utd
     sp_clean = norm_text_spaced(_TEAM_NEEDLE_STRIP_RE.sub(" ", SPONSOR_STRIP_RE.sub(" ", sp)))
     if len(sp_clean) >= 4 and sp_clean not in _GENERIC_TEAM_TOK:
         needles.add(sp_clean)
@@ -283,7 +283,7 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
 
 
 def _prune_unconfirmed_arena_clusters(ev: ValidatedEvent) -> None:
-    for prefix in ("serbia_arena_", "croazia_arena_sport_"):
+    for prefix in ("serbia_arena_", "croazia_arena_sport_", "bosnia_arena_", "slovenia_arena_sport_"):
         cluster = [
             (cid, ref)
             for cid, ref in ev.broadcasts.items()
@@ -570,6 +570,16 @@ def match_and_validate(
                 if hits:
                     delta_best, fx_best = min(hits, key=lambda x: abs(x[0]))
                     return fx_best, max(0, -delta_best), ""
+            # Fallback sicuro per EPG esteri con solo nome lega (es. "Evroliga", "Euroleague", "PRYAKO, Evroliga")
+            if s.sport == "Basket" and _EUROLEAGUE_GENERIC_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+                el_hits = [
+                    (int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)), fx)
+                    for fx in fx_by_sport.get("Basket", [])
+                    if fx.competition == "Eurolega"
+                    and -30 <= (s.start_utc - fx.start_utc).total_seconds() / 60.0 <= 20
+                ]
+                if len(el_hits) == 1:
+                    return el_hits[0][1], max(0, -el_hits[0][0]), ""
             fx_t, pre_t = _match_fixture_in_title(s, win_b, win_a)
             if fx_t is not None:
                 return fx_t, pre_t, ""
@@ -841,7 +851,6 @@ def match_and_validate(
                 sess_penalty = 0 if (not sl.session_tag or not s.session_tag or sl.session_tag == s.session_tag) else 1
                 scored_slots.append((sess_penalty, time_dist, sl))
 
-            # Fallback sicuro per titoli EPG generici (senza nome località)
             if not scored_slots and not s.venue_tokens and s.sport in _WINTER_SPORTS | {"Ciclismo"} and s.channel_name in _WINTER_GENERIC_FALLBACK_CHANS:
                 gen_ok = [
                     sl for sl in active_slots
@@ -1031,4 +1040,4 @@ def match_and_validate(
     for rows in rejected_per_reason.values():
         rejected_log.extend(rows)
 
-    return final_events, rejected_log
+    return final_events, rejected_lo
