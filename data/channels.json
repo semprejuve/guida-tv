@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T21:17:28.705268+00:00",
+  "generated_at_utc": "2026-12-29T21:21:10.801447+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -230,6 +230,56 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tring.al/"
+    },
+    {
+      "id": "algeria_algerie_3",
+      "name": "Algérie 3",
+      "country": "Algeria",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.entv.dz/"
+    },
+    {
+      "id": "algeria_algerie_6",
+      "name": "Algérie 6",
+      "country": "Algeria",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.entv.dz/"
+    },
+    {
+      "id": "argentina_deportv",
+      "name": "DeporTV",
+      "country": "Argentina",
+      "tz": "America/Argentina/Buenos_Aires",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://deportv.gob.ar/"
+    },
+    {
+      "id": "argentina_tv_publica",
+      "name": "TV Pública",
+      "country": "Argentina",
+      "tz": "America/Argentina/Buenos_Aires",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.tvpublica.com.ar/vivo/"
+    },
+    {
+      "id": "argentina_telefe",
+      "name": "Telefe",
+      "country": "Argentina",
+      "tz": "America/Argentina/Buenos_Aires",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://mitelefe.com/vivo"
     },
     {
       "id": "australia_7mate",
@@ -672,6 +722,16 @@
       "link": "https://www.rtrs.tv/"
     },
     {
+      "id": "brasile_canal_goat_youtube",
+      "name": "Canal GOAT (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@canalgoatbr"
+    },
+    {
       "id": "brasile_cazetv_youtube",
       "name": "CazéTV (YouTube)",
       "country": "Brasile",
@@ -740,6 +800,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.youtube.com/@TNTSportsBR"
+    },
+    {
+      "id": "brasile_xsports_youtube",
+      "name": "Xsports (YouTube)",
+      "country": "Brasile",
+      "tz": "America/Sao_Paulo",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.youtube.com/@xsports.brasil"
     },
     {
       "id": "bulgaria_bnt_3",
@@ -1350,6 +1420,76 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://viaplay.dk/"
+    },
+    {
+      "id": "egitto_on_sport_1_eg",
+      "name": "ON Sport 1 (EG)",
+      "country": "Egitto",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ontimesports.com/"
+    },
+    {
+      "id": "egitto_on_sport_2_eg",
+      "name": "ON Sport 2 (EG)",
+      "country": "Egitto",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.ontimesports.com/"
+    },
+    {
+      "id": "emirati_arabi_abu_dhabi_sports_1",
+      "name": "Abu Dhabi Sports 1",
+      "country": "Emirati Arabi",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://adtv.ae/"
+    },
+    {
+      "id": "emirati_arabi_abu_dhabi_sports_2",
+      "name": "Abu Dhabi Sports 2",
+      "country": "Emirati Arabi",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://adtv.ae/"
+    },
+    {
+      "id": "emirati_arabi_dubai_sports_1",
+      "name": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dubaisports.ae/"
+    },
+    {
+      "id": "emirati_arabi_dubai_sports_2",
+      "name": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.dubaisports.ae/"
+    },
+    {
+      "id": "emirati_arabi_sharjah_sports",
+      "name": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://sba.net.ae/"
     },
     {
       "id": "estonia_etv",
@@ -3052,6 +3192,16 @@
       "link": "https://www.tntsports.co.uk/"
     },
     {
+      "id": "iraq_al_iraqiya_sport",
+      "name": "Al Iraqiya Sport",
+      "country": "Iraq",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://imn.iq/"
+    },
+    {
       "id": "irlanda_bundesliga_youtube_ie",
       "name": "Bundesliga (YouTube IE)",
       "country": "Irlanda",
@@ -4032,6 +4182,16 @@
       "link": "https://qazsporttv.kz/en/live/"
     },
     {
+      "id": "kuwait_kuwait_sport",
+      "name": "Kuwait Sport",
+      "country": "Kuwait",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.media.gov.kw/"
+    },
+    {
       "id": "lettonia_go3_sport_1",
       "name": "Go3 Sport 1",
       "country": "Lettonia",
@@ -4660,6 +4820,46 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tvmi.mt/live/2"
+    },
+    {
+      "id": "marocco_al_aoula",
+      "name": "Al Aoula",
+      "country": "Marocco",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.snrtlive.ma/"
+    },
+    {
+      "id": "marocco_arryadia",
+      "name": "Arryadia",
+      "country": "Marocco",
+      "tz": "Europe/Paris",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.snrtlive.ma/"
+    },
+    {
+      "id": "messico_azteca_7",
+      "name": "Azteca 7",
+      "country": "Messico",
+      "tz": "America/Mexico_City",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.tvazteca.com/azteca7/envivo"
+    },
+    {
+      "id": "messico_las_estrellas",
+      "name": "Las Estrellas",
+      "country": "Messico",
+      "tz": "America/Mexico_City",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.lasestrellas.tv/en-vivo"
     },
     {
       "id": "myanmar_bundesliga_youtube_mm",
@@ -5590,6 +5790,46 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.sporttv.pt/"
+    },
+    {
+      "id": "qatar_alkass_four",
+      "name": "Alkass Four",
+      "country": "Qatar",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.alkass.net/"
+    },
+    {
+      "id": "qatar_alkass_one",
+      "name": "Alkass One",
+      "country": "Qatar",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.alkass.net/"
+    },
+    {
+      "id": "qatar_alkass_three",
+      "name": "Alkass Three",
+      "country": "Qatar",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.alkass.net/"
+    },
+    {
+      "id": "qatar_alkass_two",
+      "name": "Alkass Two",
+      "country": "Qatar",
+      "tz": "Asia/Dubai",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.alkass.net/"
     },
     {
       "id": "rep_ceca_canal_plus_sport_2_cz",
@@ -6652,6 +6892,46 @@
       "link": "https://www.youtube.com/@channeleyerupavahini"
     },
     {
+      "id": "sudafrica_sabc_1",
+      "name": "SABC 1",
+      "country": "Sudafrica",
+      "tz": "Africa/Johannesburg",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.sabc-plus.com/"
+    },
+    {
+      "id": "sudafrica_sabc_2",
+      "name": "SABC 2",
+      "country": "Sudafrica",
+      "tz": "Africa/Johannesburg",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.sabc-plus.com/"
+    },
+    {
+      "id": "sudafrica_sabc_3",
+      "name": "SABC 3",
+      "country": "Sudafrica",
+      "tz": "Africa/Johannesburg",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.sabc-plus.com/"
+    },
+    {
+      "id": "sudafrica_sabc_sport",
+      "name": "SABC Sport",
+      "country": "Sudafrica",
+      "tz": "Africa/Johannesburg",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.sabc-plus.com/"
+    },
+    {
       "id": "svezia_eurosport_1_se",
       "name": "Eurosport 1 SE",
       "country": "Svezia",
@@ -7202,6 +7482,16 @@
       "link": "https://www.espn.com/watch/"
     },
     {
+      "id": "usa_fifa_plus",
+      "name": "FIFA+",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.plus.fifa.com/"
+    },
+    {
       "id": "usa_fox",
       "name": "FOX",
       "country": "USA",
@@ -7312,6 +7602,16 @@
       "link": "https://www.peacocktv.com/sports"
     },
     {
+      "id": "usa_pluto_tv_sports",
+      "name": "Pluto TV Sports",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://pluto.tv/"
+    },
+    {
       "id": "usa_tnt",
       "name": "TNT",
       "country": "USA",
@@ -7350,6 +7650,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.cwtv.com/"
+    },
+    {
+      "id": "usa_the_roku_sports_channel",
+      "name": "The Roku Sports Channel",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://therokuchannel.roku.com/"
     },
     {
       "id": "usa_tubi_fox_fast",
@@ -7410,6 +7720,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.yesnetwork.com/"
+    },
+    {
+      "id": "usa_yahoo_sports_network",
+      "name": "Yahoo Sports Network",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://yahoosports.tv/"
     },
     {
       "id": "usa_bein_sports_xtra",

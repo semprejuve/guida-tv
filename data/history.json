@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T21:17:28.705268Z",
+  "updated_at_utc": "2026-12-29T21:21:10.801447Z",
   "retention_days": 30,
-  "count": 437,
+  "count": 439,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -880,6 +880,10 @@
       "start_utc": "2026-12-29T10:30:00Z"
     },
     {
+      "sig": "basket|fibaworldbasketball|",
+      "start_utc": "2026-12-29T12:00:00Z"
+    },
+    {
       "sig": "sci alpino|slalomfemminile2manchedachsteinwestgosau|r2_w",
       "start_utc": "2026-12-29T12:00:00Z"
     },
@@ -1666,6 +1670,10 @@
     {
       "sig": "calcio|alettifaq-alfayha|",
       "start_utc": "2026-12-31T13:10:00Z"
+    },
+    {
+      "sig": "basket|fibaworldbasketball|",
+      "start_utc": "2026-12-31T13:15:00Z"
     },
     {
       "sig": "hockey su ghiaccio|dundee-glasgow|",

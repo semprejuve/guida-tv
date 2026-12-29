@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T21:17:28.705268Z",
-  "sample_count": 277,
+  "generated_at_utc": "2026-12-29T21:21:10.801447Z",
+  "sample_count": 282,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -766,7 +766,7 @@
       "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
-      "title": "Auckland Aces v Northern Brave M",
+      "title": "Live & Upcoming Cricket",
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
@@ -1234,6 +1234,26 @@
     },
     {
       "date": "2026-12-29",
+      "time": "06:15",
+      "sport": "Calcio",
+      "title": "UAE Pro-League U-23",
+      "channel": "Abu Dhabi Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "Calcio",
+      "title": "FIFA U-17 World Cup",
+      "channel": "Alkass One",
+      "country": "Qatar",
+      "source": "epg:Emirati Arabi",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-29",
       "time": "12:00",
       "sport": "Calcio",
       "title": "Fußball: 2. Bundesliga: Karlsruher SC – Hinrunde 26-27",
@@ -1434,26 +1454,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "06:30",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: Hertha BSC – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:15",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: Dein Spieltags-Sprint (34)",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
       "time": "02:05",
       "sport": "Calcio",
       "title": "Kansas City Comets - St. Louis Ambush",
@@ -1520,6 +1520,56 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "(Melbourne Victory vs Wellington Phoenix )Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "(Melbourne Victory vs Wellington Phoenix )Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:30",
+      "sport": "Calcio",
+      "title": "Brisbane Roar vs Perth Glory (Australian Football League – R10) 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "09:00",
+      "sport": "Calcio",
+      "title": "Central Coast Mariners vs Melbourne City (Australian Football League) 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:00",
+      "sport": "Calcio",
+      "title": "Western Sydney Wanderers vs Newcastle Jets (Australian Football League – R10) 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "block_keyword"
     },
     {
@@ -1963,23 +2013,23 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-29",
-      "time": "14:00",
-      "sport": "NBA",
-      "title": "NBA korvpall: Timberwolves - Nuggets",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
+      "date": "2026-12-30",
+      "time": "09:00",
+      "sport": "Cricket",
+      "title": "Test Series: South Africa vs England",
+      "channel": "SABC 2",
+      "country": "Sudafrica",
+      "source": "epg:Sudafrica",
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-29",
-      "time": "16:40",
-      "sport": "Basket",
-      "title": "Korvpall: NCAA: Gardner-Webb - Kentucky",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "sport": "Cricket",
+      "title": "Test Series Wrap Up: South Africa vs England",
+      "channel": "SABC 2",
+      "country": "Sudafrica",
+      "source": "epg:Sudafrica",
       "reason": "outside_fixture_window"
     },
     {
@@ -2373,6 +2423,46 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-30",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Corinthians vs Flamengo (Brazilian Football League – R8)",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "22:30",
+      "sport": "Calcio",
+      "title": "Argentinian Apertura Football League 2026 – R3) Boca Juniors vs Newell's Old Boys",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Fluminense vs Corinthians (Brazilian Football League – R9) 2026: Ep 20",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Argentinian Apertura Football League 2026 – R3) Rosario Central vs River Plate",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2026-12-29",
       "time": "09:00",
       "sport": "NBA",
@@ -2438,46 +2528,6 @@
       "sport": "Snooker & Darts",
       "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
       "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:05",
-      "sport": "Calcio",
-      "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:55",
-      "sport": "Calcio",
-      "title": "Fußball: Premier League: 17. Spieltag: Hull City – Liverpool FC",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "14:00",
-      "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
-      "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "same_day_repeat"
