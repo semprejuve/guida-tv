@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T20:57:03.757311Z",
+  "generated_at_utc": "2026-12-29T21:17:28.705268Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 181,
+  "count": 182,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -228,6 +228,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "grecia_magenta_sport_4",
           "tier": "pay",
           "pre_game_min": 0,
@@ -432,6 +438,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "estonia_go3_sport_2_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "francia_dazn_1_fr",
@@ -684,6 +696,12 @@
         {
           "channel_id": "slovacchia_eurosport_2_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovenia_tv_slo_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -958,6 +976,12 @@
         {
           "channel_id": "slovacchia_eurosport_1_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovenia_tv_slo_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -1344,7 +1368,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -1522,6 +1546,12 @@
       "note": "Impianto: ULKER SPORTS AND EVENT HALL",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_2_ee",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "francia_bein_sports_1_fr",
           "tier": "pay",
@@ -2550,6 +2580,12 @@
       "note": "Impianto: BELGRADE ARENA",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "grecia_nova_sports_start",
           "tier": "pay",
@@ -3897,6 +3933,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_sky_sport_top_event",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4291,6 +4333,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "estonia_go3_sport_2_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_mix_de",
@@ -4744,6 +4792,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "grecia_nova_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4782,6 +4836,29 @@
           "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:lietkabelispanevezys-ratiopharmulm",
+      "start_utc": "2026-12-30T18:00:00Z",
+      "end_utc_est": "2026-12-30T20:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:00",
+      "sport": "Basket",
+      "competition": "Eurocup • Giornata 12",
+      "title": "Ratiopharm Ulm - Lietkabelis Panevezys",
+      "home": "Ratiopharm Ulm",
+      "away": "Lietkabelis Panevezys",
+      "venue": "RATIOPHARM ARENA",
+      "note": "Impianto: RATIOPHARM ARENA",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_2_ee",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "epg_live"
         }
       ]
@@ -6938,6 +7015,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "grecia_magenta_sport_4",

@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T20:57:03.757311Z",
+  "updated_at_utc": "2026-12-29T21:17:28.705268Z",
   "retention_days": 30,
-  "count": 436,
+  "count": 437,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1390,6 +1390,10 @@
     {
       "sig": "basket|aristhessaloniki-cedevitaolimpija|",
       "start_utc": "2026-12-30T17:30:00Z"
+    },
+    {
+      "sig": "basket|lietkabelispanevezys-ratiopharmulm|",
+      "start_utc": "2026-12-30T18:00:00Z"
     },
     {
       "sig": "calcio|hapoelramatgan-hapoeltelaviv|",

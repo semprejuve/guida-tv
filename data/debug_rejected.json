@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:57:03.757311Z",
+  "generated_at_utc": "2026-12-29T21:17:28.705268Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -1964,22 +1964,22 @@
     },
     {
       "date": "2026-12-29",
-      "time": "00:00",
+      "time": "14:00",
       "sport": "NBA",
-      "title": "NBA. Cavaliers - Celtics",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
+      "title": "NBA korvpall: Timberwolves - Nuggets",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "outside_fixture_window"
     },
     {
       "date": "2026-12-29",
-      "time": "21:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "NHL. Golden Knights - Wild",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
+      "time": "16:40",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Gardner-Webb - Kentucky",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "outside_fixture_window"
     },
     {
@@ -2374,6 +2374,26 @@
     },
     {
       "date": "2026-12-29",
+      "time": "09:00",
+      "sport": "NBA",
+      "title": "IBSF-i skeletoni maailmakarikas: Cortina d'Ampezzo: M Heat 2",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:40",
+      "sport": "Calcio",
+      "title": "Jalgpall: Scottish Premiership: Hearts - Hibernian",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
       "time": "15:00",
       "sport": "Sci Alpino",
       "title": "Ski alpin: Weltcup: Super-G uomini",
@@ -2458,26 +2478,6 @@
       "sport": "Calcio",
       "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
       "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:00",
-      "sport": "Motorsport",
-      "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
-      "channel": "Sky Sport F1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "sport": "Motorsport",
-      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
-      "channel": "Sky Sport F1 DE",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "same_day_repeat"
