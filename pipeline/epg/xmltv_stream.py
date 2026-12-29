@@ -6,6 +6,7 @@ import gzip
 import io
 import re
 import time
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -58,13 +59,20 @@ _EXTRA_LIVE_WORDS_RE = re.compile(
 _TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
 _QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 _REGION_TAIL_RE = re.compile(r"\s+(?:london|meridian|yorkshire|granada|central|scotland|wales|west|anglia|tyne\s*tees)\b.*$", re.I)
+_CC_TAIL_RE = re.compile(r"\.[a-z]{2,3}$", re.I)
+_COMPACT_RE = re.compile(r"[^a-z0-9]+")
 _TRAILING_DIR_STREAM_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming)\s*$", re.I)
 
 
 def _norm_alias(text: str) -> str:
-    clean = (text or "").replace("’", "'").replace("‘", "'").replace("´", "'")
+    clean = unicodedata.normalize("NFKC", text or "")
+    clean = clean.replace("’", "'").replace("‘", "'").replace("´", "'")
     clean = re.sub(r"^\s*\[[^\]]+\]\s*", "", clean)
     return re.sub(r"\s+", " ", clean.strip().lower())
+
+
+def _compact_key(text: str) -> str:
+    return _COMPACT_RE.sub("", _norm_alias(text))
 
 
 def _clean_dynamic_channel_name(disp: str) -> str:
@@ -119,6 +127,7 @@ def _parse_feed_bytes(
 
     ids_map: dict[str, ChannelConfig] = {}
     alias_map: dict[str, ChannelConfig] = {}
+    compact_map: dict[str, ChannelConfig | None] = {}
     for ch in feed.channels:
         for xid in ch.ids:
             ids_map[xid.strip().lower()] = ch
@@ -128,6 +137,14 @@ def _parse_feed_bytes(
             nq = _QUALITY_TAIL_RE.sub("", na).strip()
             if nq:
                 alias_map[nq] = ch
+            for cand in (na, nq):
+                ck = _compact_key(cand)
+                if len(ck) >= 6:
+                    prev_c = compact_map.get(ck)
+                    if ck not in compact_map:
+                        compact_map[ck] = ch
+                    elif prev_c is not None and prev_c.id != ch.id:
+                        compact_map[ck] = None  # ambiguo: ignora
 
     stream_obj: io.BufferedIOBase | io.BytesIO = io.BytesIO(raw_bytes)
     if raw_bytes[:2] == b"\x1f\x8b":
@@ -176,11 +193,27 @@ def _parse_feed_bytes(
                 if ch_found is None:
                     for dn in dns:
                         na = _norm_alias(dn)
-                        nq = _QUALITY_TAIL_RE.sub("", na).strip()
-                        nr = _REGION_TAIL_RE.sub("", nq).strip()
-                        ch_found = alias_map.get(na) or alias_map.get(nq) or alias_map.get(nr)
+                        na_nocc = _CC_TAIL_RE.sub("", na).strip()
+                        for cand in (na, na_nocc):
+                            if not cand:
+                                continue
+                            nq = _QUALITY_TAIL_RE.sub("", cand).strip()
+                            nr = _REGION_TAIL_RE.sub("", nq).strip()
+                            ch_found = alias_map.get(cand) or alias_map.get(nq) or alias_map.get(nr)
+                            if ch_found:
+                                break
                         if ch_found:
                             break
+
+                if ch_found is None:
+                    for cand in (cid_low, *dns):
+                        cand_nocc = _CC_TAIL_RE.sub("", _norm_alias(cand)).strip()
+                        ck = _compact_key(_QUALITY_TAIL_RE.sub("", cand_nocc).strip())
+                        if len(ck) >= 6:
+                            c_hit = compact_map.get(ck)
+                            if c_hit is not None:
+                                ch_found = c_hit
+                                break
 
                 if ch_found is None and feed.auto_match_rules:
                     joined = f"{cid} {' '.join(dns)}"
@@ -327,7 +360,7 @@ async def _fetch_one_feed(
     cfg: AppConfig,
     parse_sem: asyncio.Semaphore,
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    urls = [u for u in (feed.epg_url, feed.epg_fallback_url) if u]
+    urls = list(dict.fromkeys(u for u in (feed.epg_url, feed.epg_fallback_url) if u))
     errs: list[str] = []
     total_ms = 0
     best_sightings: list[BroadcastSighting] = []
