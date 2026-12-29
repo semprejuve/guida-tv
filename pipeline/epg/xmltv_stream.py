@@ -69,7 +69,6 @@ def _norm_alias(text: str) -> str:
 
 
 def _clean_dynamic_channel_name(disp: str) -> str:
-    """Pulisce nomi auto-matchati tipo 'Alkass_1_AR' o 'beIN_SPORTS_XTRA_04_bein.com_AR'."""
     s = (disp or "").strip()
     if "_" not in s and ".com" not in s.lower():
         return s
@@ -114,6 +113,11 @@ def _parse_feed_bytes(
     cfg: AppConfig,
 ) -> tuple[list[BroadcastSighting], int, int, int]:
     """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count)."""
+    if raw_bytes[:2] != b"\x1f\x8b":
+        head = raw_bytes[:300].decode("utf-8", errors="ignore").lstrip()
+        if "<tv" not in head.lower() and "<?xml" not in head.lower():
+            raise ValueError(f"non-XML ({head[:60].strip()})")
+
     ids_map: dict[str, ChannelConfig] = {}
     alias_map: dict[str, ChannelConfig] = {}
     for ch in feed.channels:
@@ -298,7 +302,6 @@ def _parse_feed_bytes(
                     venue_tokens=extract_venue_tokens(full_txt, sport),
                 )
 
-                # Deduplica doppioni interni (es. RaiSport + RaiSportHD sullo stesso ch.id)
                 dedup_k = (ch.id, dt_utc.isoformat(), ev_title.lower()[:48])
                 prev_i = seen_idx.get(dedup_k)
                 if prev_i is None:
@@ -378,14 +381,13 @@ async def _fetch_one_feed(
         kind="epg",
         raw_items=0,
         latency_ms=total_ms,
-        error=summary_err if not all("0 match" in x for x in errs) else "",
+        error=summary_err if not all("0 match" in x for x in errs) and "non-XML" not in summary_err else "",
     )
 
 
 async def fetch_all_xmltv_feeds(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
-    # Limita la concorrenza del parsing XML a 2 thread (evita thrashing GIL/RAM su runner 2 vCPU)
     parse_sem = asyncio.Semaphore(2)
     tasks = [_fetch_one_feed(client, feed, cfg, parse_sem) for feed in cfg.epg_feeds]
     results = await asyncio.gather(*tasks, return_exceptions=True)
