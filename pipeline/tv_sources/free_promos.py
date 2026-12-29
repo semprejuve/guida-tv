@@ -6,8 +6,9 @@ import html as html_lib
 import re
 import time
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from urllib.parse import quote_plus
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
@@ -16,7 +17,9 @@ from pipeline.http_client import AsyncHttpClient
 from pipeline.models import BroadcastSighting, Fixture, SourceReport
 from pipeline.text_utils import extract_team_pair, norm_text_spaced
 
-# Paesi monitorati per DAZN Freemium / "en abierto" / "vê grátis" / "B Free!"
+JP_TZ = ZoneInfo("Asia/Tokyo")
+
+# Paesi monitorati per DAZN Freemium / "en abierto" / "vê grátis" / "B Free!" / "無料配信"
 DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
     "IT": {
         "country": "DAZN Free Italia",
@@ -74,7 +77,104 @@ DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
         "link": "https://www.dazn.com/en-GB/home",
         "explore_url": "https://www.dazn.com/en-GB/home",
     },
+    "JP": {
+        "country": "DAZN Free Giappone",
+        "channel": "DAZN App Gratis (JP)",
+        "tz": "Asia/Tokyo",
+        "link": "https://www.dazn.com/ja-JP/home",
+        "explore_url": "https://www.dazn.com/ja-JP/home",
+    },
 }
+
+# Mappa katakana/kanji -> nomi latini per agganciare gli eventi DAZN Freemium Giappone
+_JP_TEAM_MAP: list[tuple[str, str]] = [
+    ("スポルティングCP", "Sporting Lisbona"),
+    ("スポルティング", "Sporting"),
+    ("ベンフィカ", "Benfica"),
+    ("ポルト", "Porto"),
+    ("ブラガ", "Braga"),
+    ("インテル", "Inter"),
+    ("ミラン", "Milan"),
+    ("ユヴェントス", "Juventus"),
+    ("ユベントス", "Juventus"),
+    ("ナポリ", "Napoli"),
+    ("ローマ", "Roma"),
+    ("ラツィオ", "Lazio"),
+    ("アタランタ", "Atalanta"),
+    ("フィオレンティーナ", "Fiorentina"),
+    ("ボローニャ", "Bologna"),
+    ("トリノ", "Torino"),
+    ("ウディネーゼ", "Udinese"),
+    ("ジェノア", "Genoa"),
+    ("カリアリ", "Cagliari"),
+    ("サッスオーロ", "Sassuolo"),
+    ("ヴェローナ", "Verona"),
+    ("エラス・ヴェローナ", "Verona"),
+    ("パルマ", "Parma"),
+    ("コモ", "Como"),
+    ("レッチェ", "Lecce"),
+    ("エンポリ", "Empoli"),
+    ("ヴェネツィア", "Venezia"),
+    ("モンツァ", "Monza"),
+    ("ピサ", "Pisa"),
+    ("クレモネーゼ", "Cremonese"),
+    ("パリ・サンジェルマン", "PSG"),
+    ("パリSG", "PSG"),
+    ("マルセイユ", "Marseille"),
+    ("リヨン", "Lyon"),
+    ("ル・マン", "Le Mans"),
+    ("モナコ", "Monaco"),
+    ("リール", "Lille"),
+    ("ニース", "Nice"),
+    ("ランス", "Lens"),
+    ("レンヌ", "Rennes"),
+    ("ストラスブール", "Strasbourg"),
+    ("トゥールーズ", "Toulouse"),
+    ("ナント", "Nantes"),
+    ("ブレスト", "Brest"),
+    ("オセール", "Auxerre"),
+    ("アンジェ", "Angers"),
+    ("ロリアン", "Lorient"),
+    ("ヘンク", "Genk"),
+    ("ヘント", "Gent"),
+    ("アントワープ", "Antwerp"),
+    ("ロンメル", "Lommel"),
+    ("クルブ・ブルッヘ", "Club Brugge"),
+    ("アンデルレヒト", "Anderlecht"),
+    ("ユニオンSG", "Union SG"),
+    ("レアル・マドリード", "Real Madrid"),
+    ("レアル・ソシエダ", "Real Sociedad"),
+    ("バルセロナ", "Barcelona"),
+    ("アトレティコ", "Atletico Madrid"),
+    ("セビージャ", "Sevilla"),
+    ("バレンシア", "Valencia"),
+    ("ビジャレアル", "Villarreal"),
+    ("アスレティック", "Athletic"),
+    ("ベティス", "Betis"),
+    ("バイエルン", "Bayern"),
+    ("ドルトムント", "Dortmund"),
+    ("レバークーゼン", "Leverkusen"),
+    ("ライプツィヒ", "RB Leipzig"),
+    ("フランクフルト", "Frankfurt"),
+    ("シュトゥットガルト", "Stuttgart"),
+    ("アーセナル", "Arsenal"),
+    ("リヴァプール", "Liverpool"),
+    ("リバプール", "Liverpool"),
+    ("マンチェスター・シティ", "Manchester City"),
+    ("マンチェスター・ユナイテッド", "Manchester United"),
+    ("チェルシー", "Chelsea"),
+    ("トッテナム", "Tottenham"),
+    ("アストン・ヴィラ", "Aston Villa"),
+    ("ニューカッスル", "Newcastle"),
+    ("ブライトン", "Brighton"),
+    ("セリエA", "Serie A"),
+    ("リーグ・アン", "Ligue 1"),
+    ("ポルトガルリーグ", "Liga Portugal"),
+    ("ベルギーリーグ", "Pro League"),
+    ("ラ・リーガ", "LaLiga"),
+    ("ブンデスリーガ", "Bundesliga"),
+    ("プレミアリーグ", "Premier League"),
+]
 
 _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/it-IT/news (gratis OR gratuita OR "in chiaro" OR FreeZone OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
@@ -85,6 +185,7 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("FR", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/fr-FR/news (gratuit OR "en clair" OR free) when:10d') + "&hl=fr&gl=FR&ceid=FR:fr"),
     ("GB", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/en-GB/news (free OR "free-to-air" OR "watch free") when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
     ("CA", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/en-CA/news (free OR "watch free" OR gratis) when:10d') + "&hl=en-CA&gl=CA&ceid=CA:en"),
+    ("JP", "https://news.google.com/rss/search?q=" + quote_plus('site:dazn.com/ja-JP/news ("DAZN Freemium" OR "フリーミアム" OR "無料配信予定" OR "無料") when:10d') + "&hl=ja&gl=JP&ceid=JP:ja"),
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratis OR "in chiaro" OR "modalità gratuita" OR freemium OR "B Free" OR "FreeZone") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('site:digital-news.it DAZN ("modalità gratuita" OR gratis OR "in chiaro" OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
     ("IT", "https://news.google.com/rss/search?q=" + quote_plus('DAZN ("Serie B" OR "Serie BKT") (gratis OR "in chiaro" OR gratuita OR "B Free") when:10d') + "&hl=it&gl=IT&ceid=IT:it"),
@@ -98,9 +199,10 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("CA", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR gratis) (NCAA OR "college football" OR bowl OR NFL) when:7d') + "&hl=en-CA&gl=CA&ceid=CA:en"),
     ("FR", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (gratuit OR "en clair" OR free) (Ligue OR NFL OR NBA OR Serie) when:7d') + "&hl=fr&gl=FR&ceid=FR:fr"),
     ("GB", "https://news.google.com/rss/search?q=" + quote_plus('DAZN (free OR "free-to-air") (Serie OR NFL OR NBA OR boxing OR football) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+    ("JP", "https://news.google.com/rss/search?q=" + quote_plus('DAZN ("フリーミアム" OR "無料配信" OR "無料ライブ配信") (セリエA OR リーグ・アン OR ポルトガル OR ベルギー OR Jリーグ) when:10d') + "&hl=ja&gl=JP&ceid=JP:ja"),
 ]
 
-# Solo promo/RSS non coperti dagli scraper diretti di eu_guides.py e ott_streams.py
+# Promo/RSS dedicati (inclusi FREE asiatici verificati e YouTube ufficiali)
 _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Italia", "Lega Volley Femminile (YouTube IT)", "https://news.google.com/rss/search?q=" + quote_plus('("Serie A1" OR "Lega Volley Femminile") (YouTube OR gratis OR "in chiaro") when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|gratis|in\s+chiaro", "free"),
     ("Italia", "Rai Sport", "https://news.google.com/rss/search?q=" + quote_plus('("Coppa Italia SuperLega" OR "SuperLega") ("Rai Sport" OR RaiSport) when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"rai\s*sport", "free"),
@@ -110,20 +212,41 @@ _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Spagna", "CayoTV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('(CayoTV OR "Cayo TV") NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cayo\s*tv|nfl", "free"),
     ("Spagna", "Cuatro", "https://news.google.com/rss/search?q=" + quote_plus('(Cuatro OR "Be Mad" OR Mediaset) NFL "en abierto" when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"cuatro|be\s*mad|nfl", "free"),
     ("Spagna", "Be Mad", "https://news.google.com/rss/search?q=" + quote_plus('"Be Mad" NFL when:10d') + "&hl=es&gl=ES&ceid=ES:es", r"be\s*mad|nfl", "free"),
+    ("Portogallo", "LiveModeTV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('LiveModeTV (YouTube OR "Premier League" OR Champions OR grátis OR gratis) when:14d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150", r"livemode|youtube|premier|champions", "free"),
+    ("Inghilterra", "Bundesliga (YouTube UK)", "https://news.google.com/rss/search?q=" + quote_plus('Bundesliga YouTube ("UK" OR Britain OR Friday) free when:10d') + "&hl=en-GB&gl=GB&ceid=GB:en", r"youtube|free|friday", "free"),
+    ("Irlanda", "Bundesliga (YouTube IE)", "https://news.google.com/rss/search?q=" + quote_plus('Bundesliga YouTube (Ireland OR free OR Friday) when:10d') + "&hl=en-IE&gl=IE&ceid=IE:en", r"youtube|free|ireland|friday", "free"),
+    ("USA", "Fandango at Home", "https://news.google.com/rss/search?q=" + quote_plus('"Fandango at Home" Bundesliga free when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"fandango|bundesliga|free", "free"),
+    ("USA", "Telemundo Deportes Ahora", "https://news.google.com/rss/search?q=" + quote_plus('"Telemundo Deportes Ahora" (Bundesliga OR "Premier League") when:14d') + "&hl=es-419&gl=US&ceid=US:es-419", r"telemundo|bundesliga|premier", "free"),
     ("Brasile", "GE TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GE TV" OR CazéTV OR CazeTV) NFL when:7d') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419", r"ge\s*tv|nfl", "free"),
+    ("Europa", "Eurovision Sport", "https://news.google.com/rss/search?q=" + quote_plus('"Eurovision Sport" (biathlon OR swimming OR athletics OR ski OR free OR live) when:10d') + "&hl=en-US&gl=US&ceid=US:en", r"eurovision\s*sport|biathlon|free|live", "free"),
+    # ── ASIA FREE ─────────────────────────────────────────────────────────────
     ("Giappone", "ABEMA", "https://news.google.com/rss/search?q=" + quote_plus('ABEMA (NFL OR "Sunday Night Football" OR "Serie A" OR "Jupiler" OR "Liga Portugal") when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"abema|nfl|serie\s*a|jupiler|portugal", "free"),
+    ("Indonesia", "GTV Sports (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GTV Sports" OR GTV) (Bundesliga OR "Shopee Cup") (live OR YouTube OR gratis) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"gtv|bundesliga|shopee|youtube|live|gratis", "free"),
+    ("Indonesia", "ANTV", "https://news.google.com/rss/search?q=" + quote_plus('ANTV ("Serie A" OR "Liga Italia") (live OR "siaran langsung" OR jadwal) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"antv|serie\s*a|italia|siaran|jadwal", "free"),
+    ("Indonesia", "iNews", "https://news.google.com/rss/search?q=" + quote_plus('iNews (Bundesliga OR "Nations League" OR "Shopee Cup") (live OR "siaran langsung" OR jadwal) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"inews|bundesliga|nations|siaran|jadwal", "free"),
+    ("Indonesia", "Kompas TV", "https://news.google.com/rss/search?q=" + quote_plus('"Kompas TV" Eredivisie (live OR "siaran langsung" OR jadwal) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"kompas|eredivisie|siaran|jadwal", "free"),
+    ("Pakistan", "Tamasha", "https://news.google.com/rss/search?q=" + quote_plus('Tamasha (Bundesliga OR cricket OR PSL OR squash OR "live free") when:10d') + "&hl=en-PK&gl=PK&ceid=PK:en", r"tamasha|bundesliga|cricket|live|free", "free"),
+    ("Pakistan", "PTV Sports", "https://news.google.com/rss/search?q=" + quote_plus('"PTV Sports" live (cricket OR football OR hockey) when:10d') + "&hl=en-PK&gl=PK&ceid=PK:en", r"ptv\s*sports|live", "free"),
+    ("Pakistan", "A Sports", "https://news.google.com/rss/search?q=" + quote_plus('"A Sports" live (cricket OR football OR Bundesliga) when:10d') + "&hl=en-PK&gl=PK&ceid=PK:en", r"a\s*sports|live", "free"),
+    ("Bangladesh", "T Sports (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('"T Sports" YouTube live (cricket OR football OR BFL) when:10d') + "&hl=en-BD&gl=BD&ceid=BD:en", r"t\s*sports|youtube|live", "free"),
+    ("Thailandia", "PPTV HD 36", "https://news.google.com/rss/search?q=" + quote_plus('"PPTV HD 36" (Bundesliga OR LaLiga OR "ถ่ายทอดสด") when:10d') + "&hl=th&gl=TH&ceid=TH:th", r"pptv|bundesliga|laliga|ถ่ายทอดสด", "free"),
+    ("Singapore", "mewatch", "https://news.google.com/rss/search?q=" + quote_plus('mewatch (free OR live) ("ACL" OR "Shopee Cup" OR "Carabao" OR football) when:10d') + "&hl=en-SG&gl=SG&ceid=SG:en", r"mewatch|live|free", "free"),
+    ("India", "DD Sports", "https://news.google.com/rss/search?q=" + quote_plus('"DD Sports" live (free OR WAVES OR cricket OR hockey OR football) when:10d') + "&hl=en-IN&gl=IN&ceid=IN:en", r"dd\s*sports|waves|live|free", "free"),
+    ("Myanmar", "Bundesliga (YouTube MM)", "https://news.google.com/rss/search?q=" + quote_plus('Bundesliga YouTube Myanmar free when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"bundesliga|myanmar|youtube|free", "free"),
+    ("Kazakistan", "Qazsport", "https://news.google.com/rss/search?q=" + quote_plus('Qazsport (Champions OR Europa OR Conference OR NHL OR hockey OR live) when:10d') + "&hl=en-US&gl=US&ceid=US:en", r"qazsport|live|champions|europa|hockey", "free"),
+    ("Tagikistan", "Varzish TV", "https://news.google.com/rss/search?q=" + quote_plus('"Varzish TV" (live OR football OR Champions OR Premier OR LaLiga) when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"varzish|live|football", "free"),
 ]
 
 _FREE_KW_RE = re.compile(
     r"\b(?:gratis|gr[áa]tis|gratuitamente|gratuit\w*|modalit[àa]\s+gratuit\w*|a\s+titolo\s+gratuito|"
     r"in\s+chiaro|en\s+abierto|ver\s+gratis|v[êe]\s+gr[áa]tis|b\s+free|aberto|app\s+gratis|"
     r"free\s+on\s+dazn|free\s+game\s+of\s+the\s+week|free-to-air|freemium|kostenlos|sin\s+coste|"
-    r"senza\s+abbonamento|solo\s+registr\w*|\bfree\b)\b",
+    r"senza\s+abbonamento|solo\s+registr\w*|siaran\s+langsung|\bfree\b)\b|無料|フリーミアム|ถ่ายทอดสด|ดูฟรี",
     re.I,
 )
 _FREE_NEG_RE = re.compile(
     r"\b(?:non\s+(?:è|sono)\s+gratis|no\s+(?:es|son)\s+gratis|n[ãa]o\s+(?:é|s[ãa]o)\s+gr[áa]tis|"
-    r"solo\s+con\s+abbonamento|apenas\s+subscritores|solo\s+suscriptores|paid\s+only|niet\s+gratis)\b",
+    r"solo\s+con\s+abbonamento|apenas\s+subscritores|solo\s+suscriptores|paid\s+only|niet\s+gratis)\b|有料のみ",
     re.I,
 )
 _WHOLE_SLATE_RE = re.compile(
@@ -153,6 +276,14 @@ _COMP_KEYWORDS_FOR_SLATE: list[tuple[str, str, str]] = [
 _STRUCTURAL_FREEMIUM: list[tuple[str, str, set[str]]] = [
     ("BE", "Calcio", {"FA Cup", "Coppa Italia", "Coppa di Germania"}),
 ]
+
+
+def _normalize_multilang_text(txt: str) -> str:
+    s = txt or ""
+    for jp, lat in _JP_TEAM_MAP:
+        if jp in s:
+            s = s.replace(jp, f" {lat} ")
+    return s
 
 
 def _ensure_free_channel(cfg: AppConfig, region_code: str) -> ChannelConfig:
@@ -216,6 +347,7 @@ def _team_match_tokens(fx: Fixture) -> list[tuple[str, str]]:
         h.replace("manchester ", "man ").replace("nottingham ", "")
         .replace(" city", "").replace(" town", "").replace(" united", "")
         .replace(" rovers", "").replace(" wanderers", "")
+        .replace(" lisbona", "").replace(" cp", "")
         .replace("tottenham", "spurs").replace("wolverhampton", "wolves")
         .replace("c d ", "").strip()
     )
@@ -223,6 +355,7 @@ def _team_match_tokens(fx: Fixture) -> list[tuple[str, str]]:
         a.replace("manchester ", "man ").replace("nottingham ", "")
         .replace(" city", "").replace(" town", "").replace(" united", "")
         .replace(" rovers", "").replace(" wanderers", "")
+        .replace(" lisbona", "").replace(" cp", "")
         .replace("tottenham", "spurs").replace("wolverhampton", "wolves")
         .replace("c d ", "").strip()
     )
@@ -236,6 +369,39 @@ def _pair_in_spaced_text(spaced_txt: str, fx_tokens: list[tuple[str, str]]) -> b
         if re.search(rf"\b{re.escape(h_tok)}\b", spaced_txt) and re.search(rf"\b{re.escape(a_tok)}\b", spaced_txt):
             return True
     return False
+
+
+def _extract_jp_schedule_sightings(cfg: AppConfig, ch: ChannelConfig, texts: list[str], seen_keys: set[tuple[str, str, str]], out: list[BroadcastSighting]) -> None:
+    """Estrae righe esplicite tipo '12/30(水) 5:45 ... ベンフィカ vs スポルティングCP' in JST -> UTC."""
+    ref_jp = cfg.now_local.astimezone(JP_TZ).date()
+    row_re = re.compile(
+        r"(\d{1,2})/(\d{1,2})\s*(?:\([^)]*\))?\s*(\d{1,2}):(\d{2})[^0-9A-Za-z\u3040-\u30ff\u4e00-\u9fff]{0,8}(.{4,90}?)(?:vs\.?|対)(.{2,45})",
+        re.I,
+    )
+    for raw in texts:
+        norm_raw = _normalize_multilang_text(raw)
+        for m in row_re.finditer(norm_raw):
+            mo, dy, hh, mm = int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4))
+            if not (1 <= mo <= 12 and 1 <= dy <= 31 and 0 <= hh <= 23 and 0 <= mm <= 59):
+                continue
+            yr = ref_jp.year + (1 if ref_jp.month == 12 and mo == 1 else (-1 if ref_jp.month == 1 and mo == 12 else 0))
+            try:
+                dt_utc = datetime(yr, mo, dy, hh, mm, tzinfo=JP_TZ).astimezone(timezone.utc)
+            except ValueError:
+                continue
+            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+                continue
+            left = re.split(r"[,|、。\n:]", m.group(5))[-1].strip(" -–—:・")
+            right = re.split(r"[,|、。\n:：(（解説実況第]", m.group(6))[0].strip(" -–—:・")
+            if not left or not right:
+                continue
+            if any(ord(c) > 0x3000 for c in left + right):
+                continue
+            title = f"{left} - {right}"
+            k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), title.lower())
+            if k not in seen_keys:
+                seen_keys.add(k)
+                out.append(_to_sighting(cfg, ch, dt_utc, "Calcio", "Calcio", title, raw, kind="api_trusted", tier="free"))
 
 
 async def fetch_free_promos(
@@ -305,7 +471,11 @@ async def fetch_free_promos(
         if not html:
             return region, []
         snippets: list[str] = []
-        for m in re.finditer(r"(?:free\s+on\s+dazn|ver\s+gratis|gratis\s+en\s+dazn|v[êe]\s+gr[áa]tis|gratis\s+su\s+dazn|gratuit\s+sur\s+dazn|gr[áa]tis\s+na\s+dazn|b\s+free|freemium)", html, re.I):
+        for m in re.finditer(
+            r"(?:free\s+on\s+dazn|ver\s+gratis|gratis\s+en\s+dazn|v[êe]\s+gr[áa]tis|gratis\s+su\s+dazn|gratuit\s+sur\s+dazn|gr[áa]tis\s+na\s+dazn|b\s+free|freemium|無料で視聴|無料配信)",
+            html,
+            re.I,
+        ):
             chunk = html[max(0, m.start() - 200):min(len(html), m.end() + 4000)]
             snippets.append(BeautifulSoup(chunk, "html.parser").get_text(" ", strip=True))
         return region, snippets
@@ -326,11 +496,18 @@ async def fetch_free_promos(
             by_region_texts.setdefault(reg, []).extend(txts)
 
     for reg, texts in by_region_texts.items():
+        if reg == "JP":
+            _extract_jp_schedule_sightings(cfg, _ensure_free_channel(cfg, "JP"), texts, seen_keys, out)
         for txt in texts:
-            spaced_txt = norm_text_spaced(txt)
+            norm_txt = _normalize_multilang_text(txt) if reg == "JP" else txt
+            spaced_txt = norm_text_spaced(norm_txt)
             for fx in active_fx:
                 if _pair_in_spaced_text(spaced_txt, fx_tokens_map[fx.id]):
                     _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
+
+            # In Giappone DAZN Freemium apre solo gare selezionate, mai tutta la giornata
+            if reg == "JP":
+                continue
 
             for sent in re.split(r"[.!?\n]+", txt):
                 sent_low = sent.lower()
@@ -355,7 +532,7 @@ async def fetch_free_promos(
         if not ch:
             continue
         for txt in txts:
-            spaced_txt = norm_text_spaced(txt)
+            spaced_txt = norm_text_spaced(_normalize_multilang_text(txt))
             for fx in active_fx:
                 if _pair_in_spaced_text(spaced_txt, fx_tokens_map[fx.id]):
                     _emit_ch(ch, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt, kind="editorial", tier=tier_s)
