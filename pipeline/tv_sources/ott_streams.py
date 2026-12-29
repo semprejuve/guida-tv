@@ -337,12 +337,12 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
     if not rtve_ch:
         return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=0, latency_ms=0)
 
-   urls = (
-     "https://www.futbolenlatv.es/canal/rtve-play",
-     "https://www.rtve.es/play/directos/",
-     "https://www.rtve.es/play/videos/directo/teledeporte/",
-     "https://www.rtve.es/play/guiatv/",
- )
+    urls = (
+        "https://www.futbolenlatv.es/canal/rtve-play",
+        "https://www.rtve.es/play/directos/",
+        "https://www.rtve.es/play/videos/directo/teledeporte/",
+        "https://www.rtve.es/play/guiatv/",
+    )
     pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     ref_es = cfg.now_local.astimezone(ES_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
