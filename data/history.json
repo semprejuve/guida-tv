@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T19:25:12.633268Z",
+  "updated_at_utc": "2026-12-29T19:27:44.208136Z",
   "retention_days": 30,
-  "count": 422,
+  "count": 423,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -945,6 +945,10 @@
     },
     {
       "sig": "basket|femminile|w",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "basket|supercoppaitalianaaschiofinale|finale",
       "start_utc": "2026-12-29T17:30:00Z"
     },
     {

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T19:25:12.633268Z",
+  "generated_at_utc": "2026-12-29T19:27:44.208136Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 195,
+  "count": 183,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -826,7 +826,7 @@
           "channel_id": "italia_rai_2",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_rai_sport",
@@ -1501,29 +1501,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:eurolegadubaipanathinaikosskysportarena",
-      "start_utc": "2026-12-29T16:00:00Z",
-      "end_utc_est": "2026-12-29T18:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "17:00",
-      "sport": "Basket",
-      "competition": "Eurolega",
-      "title": "Dubai-Panathinaikos Sky Sport Arena",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_arena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "cricket:2026-12-29:indiawomen-southafricawomen",
       "start_utc": "2026-12-29T16:00:00Z",
       "end_utc_est": "2026-12-29T23:30:00Z",
@@ -1546,29 +1523,6 @@
         },
         {
           "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2026-12-29:sixkingsslamsemifinalelorenzomusetticarlos_finale_semifi",
-      "start_utc": "2026-12-29T16:30:00Z",
-      "end_utc_est": "2026-12-29T19:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "17:30",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "Semifinale Lorenzo Musetti-Carlos Alcaraz",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_netflix",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1599,37 +1553,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:napoliskysportuno-tofas",
-      "start_utc": "2026-12-29T17:00:00Z",
-      "end_utc_est": "2026-12-29T19:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:00",
-      "sport": "Basket",
-      "competition": "Eurocup",
-      "title": "Tofas - Napoli Sky Sport Uno",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_uno",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:basketfemminile",
+      "id": "basket:2026-12-29:supercoppaitalianaaschiofinale",
       "start_utc": "2026-12-29T17:30:00Z",
       "end_utc_est": "2026-12-29T19:35:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "18:30",
       "sport": "Basket",
       "competition": "Basket",
-      "title": "femminile",
+      "title": "Supercoppa italiana a Schio: finale",
       "home": "",
       "away": "",
       "venue": "",
@@ -1651,14 +1582,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:basketfemminilesupercoppaitalianaaschiofin",
+      "id": "basket:2026-12-29:basketfemminile",
       "start_utc": "2026-12-29T17:30:00Z",
       "end_utc_est": "2026-12-29T19:35:00Z",
       "date_rome": "2026-12-29",
       "time_rome": "18:30",
       "sport": "Basket",
       "competition": "Basket",
-      "title": "femminile, Supercoppa italiana a Schio: finale",
+      "title": "femminile",
       "home": "",
       "away": "",
       "venue": "",
@@ -2129,29 +2060,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:roma-venezia",
-      "start_utc": "2026-12-29T19:00:00Z",
-      "end_utc_est": "2026-12-29T21:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "Serie A SisalClub",
-      "title": "Reyer Venezia - Maxima Roma",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_arena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:tenerife-venezia",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T21:05:00Z",
@@ -2210,29 +2118,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:eurocupveneziaromaskysportarena",
-      "start_utc": "2026-12-29T19:00:00Z",
-      "end_utc_est": "2026-12-29T21:05:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "Eurocup",
-      "title": "Venezia-Roma Sky Sport Arena",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_arena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "football_americano:2026-12-29:eastcarolinapirates-southcarolinagamecocks",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T22:20:00Z",
@@ -2287,58 +2172,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:chieri-novara",
-      "start_utc": "2026-12-29T19:00:00Z",
-      "end_utc_est": "2026-12-29T21:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:00",
-      "sport": "Pallavolo",
-      "competition": "Serie A1 Femminile",
-      "title": "Chieri - Novara",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_lega_volley_femminile_youtube_it",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:bergamodazn-milanovolley",
-      "start_utc": "2026-12-29T19:00:00Z",
-      "end_utc_est": "2026-12-29T21:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:00",
-      "sport": "Pallavolo",
-      "competition": "Coppa Italia A1 Femminile",
-      "title": "Milano - Bergamo",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -2583,29 +2416,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-29:olimpiamilano-parisskysportuno",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc_est": "2026-12-29T21:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:30",
-      "sport": "Basket",
-      "competition": "Eurolega",
-      "title": "Milano - Paris Sky Sport Uno",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_uno",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:londonlions-newcastleeagles",
       "start_utc": "2026-12-29T19:30:00Z",
       "end_utc_est": "2026-12-29T21:35:00Z",
@@ -2614,58 +2424,6 @@
       "sport": "Basket",
       "competition": "Basket",
       "title": "Newcastle Eagles - London Lions",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:olimpiamilano-paris",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc_est": "2026-12-29T21:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:30",
-      "sport": "Basket",
-      "competition": "Serie A SisalClub",
-      "title": "Olimpia Milano - Paris",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_basket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_sky_sport_uno",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:pardubice-reggioemiliadazn",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc_est": "2026-12-29T21:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:30",
-      "sport": "Basket",
-      "competition": "Serie A SisalClub",
-      "title": "Pardubice - Reggio Emilia",
       "home": "",
       "away": "",
       "venue": "",
@@ -3037,52 +2795,6 @@
       "broadcasts": [
         {
           "channel_id": "italia_sky_sport_max",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:conegliano-consolinidazn",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc_est": "2026-12-29T21:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "Coppa Italia A1 Femminile",
-      "title": "Conegliano - Consolini",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:scandiccidazn-vallefoglia",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc_est": "2026-12-29T21:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "Coppa Italia A1 Femminile",
-      "title": "Vallefoglia - Scandicci",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
