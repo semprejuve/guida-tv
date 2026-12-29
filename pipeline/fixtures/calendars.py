@@ -713,71 +713,112 @@ def _parse_lba_match_dict(g: dict[str, Any], cfg: AppConfig) -> Fixture | None:
 
 
 async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], SourceReport]:
-    """LBA Serie A: timeout corti su legabasket.it + fallback veloci TheSportsDB (id=4433) e Sofascore (ut=262)."""
+    """LBA Serie A: endpoint ufficiale get-championships / calendar-by-id + fallback TheSportsDB (4433) e Sofascore (262)."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
     api_headers = {"Accept": "application/json"}
     seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
+    season_end_yr = seas_yr + 1
     errs: list[str] = []
+    any_ok = False
 
-    # 1) Probe veloce su TheSportsDB (idLeague=4433 = Italian Lega Basket, gratis keyless!) e Sofascore (ut=262)
-    #    in parallelo con legabasket.it (timeout 5s così non mangia mai più 27 secondi!)
-    tsdb_url = f"https://www.thesportsdb.com/api/v1/json/3/eventsseason.php?id=4433&s={seas_yr}-{seas_yr + 1}"
+    # 1) Endpoint ufficiale aggiornato (s = anno fine stagione, es. 2027 per 2026/27)
+    lba_cs_url = f"https://www.legabasket.it/api/championships/get-championships?cs_id=1&items=1000&s={season_end_yr}"
+    tsdb_url = f"https://www.thesportsdb.com/api/v1/json/3/eventsseason.php?id=4433&s={seas_yr}-{season_end_yr}"
     tsdb_next_url = "https://www.thesportsdb.com/api/v1/json/3/eventsnextleague.php?id=4433"
     sofa_url = "https://api.sofascore.com/api/v1/unique-tournament/262/events/next/0"
-    lba_cs_url = "https://www.legabasket.it/api/v1/championships?items=50&cs_id=1&page=1"
 
     cs_txt, tsdb_txt, tsdb_next_txt, sofa_txt = await asyncio.gather(
-        client.get_text(lba_cs_url, timeout=5.0, headers=api_headers),
+        client.get_text(lba_cs_url, timeout=6.0, headers=api_headers),
         client.get_text(tsdb_url, timeout=6.0, headers=api_headers),
         client.get_text(tsdb_next_url, timeout=6.0, headers=api_headers),
         client.get_text(sofa_url, timeout=6.0, impersonate=True),
         return_exceptions=True,
     )
 
-    # 1a) Se legabasket.it risponde entro 5s, è la fonte più completa (include broadcaster TV!)
-    if isinstance(cs_txt, str) and cs_txt:
-        champ_id = 602
+    # 1a) Determina championship_id da legabasket.it (default 602 = RS 2026/27)
+    champ_id = 602 if seas_yr == 2026 else 0
+    if isinstance(cs_txt, str) and cs_txt.strip().startswith(("{", "[")):
         try:
             cs_payload = json.loads(cs_txt)
-            items = cs_payload.get("data") or cs_payload.get("championships") or []
+            any_ok = True
+            items = cs_payload.get("data") or cs_payload.get("championships") or [] if isinstance(cs_payload, dict) else cs_payload
             if isinstance(items, dict):
                 items = items.get("championships") or items.get("data") or []
             best_score = -1
             for ch in (items if isinstance(items, list) else []):
-                if not isinstance(ch, dict) or not str(ch.get("id") or ch.get("championship_id")).isdigit():
+                if not isinstance(ch, dict):
                     continue
-                yr_m = str(ch.get("year")) == str(seas_yr)
+                raw_cid = ch.get("id") or ch.get("championship_id")
+                if not str(raw_cid or "").isdigit():
+                    continue
+                yr_m = str(ch.get("year")) == str(seas_yr) or str(ch.get("season")) == str(season_end_yr)
                 sc = (10 if yr_m else 0) + (5 if ch.get("focus_on") else 0) + (3 if str(ch.get("ctype_code") or "").upper() == "RS" else 0)
                 if sc > best_score and (yr_m or ch.get("focus_on")):
                     best_score = sc
-                    champ_id = int(ch.get("id") or ch.get("championship_id"))
+                    champ_id = int(raw_cid)
         except Exception:
             pass
-        cal_txt = await client.get_text(f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={champ_id}", timeout=5.0, headers=api_headers)
-        if cal_txt:
+    elif lba_cs_url in client.last_errors:
+        errs.append(f"lba:{client.last_errors[lba_cs_url]}")
+
+    def _extract_lba_matches(raw_json_txt: str) -> tuple[list[dict[str, Any]], int]:
+        p = json.loads(raw_json_txt)
+        d_obj = p.get("data") if isinstance(p, dict) else None
+        if isinstance(d_obj, dict) and isinstance(d_obj.get("matches"), list):
+            ms = d_obj["matches"]
+        elif isinstance(p, dict) and isinstance(p.get("matches"), list):
+            ms = p["matches"]
+        elif isinstance(d_obj, list):
+            ms = d_obj
+        else:
+            ms = []
+        rnd_num = 0
+        for g in ms:
+            if isinstance(g, dict):
+                cand_r = g.get("number") or g.get("day_serial")
+                if str(cand_r or "").isdigit():
+                    rnd_num = max(rnd_num, int(cand_r))
+        return ms, rnd_num
+
+    if champ_id:
+        cal_url = f"https://www.legabasket.it/api/championships/get-championships-calendar-by-id?id={champ_id}"
+        cal_txt = await client.get_text(cal_url, timeout=6.0, headers=api_headers)
+        if isinstance(cal_txt, str) and cal_txt.strip().startswith("{"):
             try:
-                p = json.loads(cal_txt)
-                d_obj = p.get("data") if isinstance(p, dict) else None
-                matches = d_obj["matches"] if isinstance(d_obj, dict) and isinstance(d_obj.get("matches"), list) else (p.get("matches") if isinstance(p, dict) and isinstance(p.get("matches"), list) else (d_obj if isinstance(d_obj, list) else []))
+                matches, cur_round = _extract_lba_matches(cal_txt)
+                any_ok = True
                 for g in matches:
                     fx = _parse_lba_match_dict(g, cfg) if isinstance(g, dict) else None
                     if fx and fx.id not in seen_ids:
                         seen_ids.add(fx.id)
                         out.append(fx)
+                if cur_round > 0:
+                    next_url = f"{cal_url}&d={cur_round + 1}"
+                    next_txt = await client.get_text(next_url, timeout=5.0, headers=api_headers)
+                    if isinstance(next_txt, str) and next_txt.strip().startswith("{"):
+                        n_matches, _ = _extract_lba_matches(next_txt)
+                        for g in n_matches:
+                            fx = _parse_lba_match_dict(g, cfg) if isinstance(g, dict) else None
+                            if fx and fx.id not in seen_ids:
+                                seen_ids.add(fx.id)
+                                out.append(fx)
             except Exception:
                 pass
-    elif lba_cs_url in client.last_errors:
-        errs.append(f"lba:{client.last_errors[lba_cs_url]}")
+        elif cal_url in client.last_errors:
+            errs.append(f"lba_cal:{client.last_errors[cal_url]}")
 
-    # 1b) Fallback TheSportsDB (id=4433)
+    # 1b) Fallback TheSportsDB (id=4433 = Italian Lega Basket)
     if not out:
         for raw_t in (tsdb_next_txt, tsdb_txt):
-            if not isinstance(raw_t, str) or not raw_t.strip():
+            if not isinstance(raw_t, str) or not raw_t.strip().startswith("{"):
                 continue
             try:
-                evs = (json.loads(raw_t) or {}).get("events") or []
+                payload = json.loads(raw_t)
+                if isinstance(payload, dict):
+                    any_ok = True
+                evs = (payload or {}).get("events") or []
             except Exception:
                 continue
             for ev in evs:
@@ -804,7 +845,10 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
     # 1c) Fallback Sofascore (unique-tournament/262)
     if not out and isinstance(sofa_txt, str) and sofa_txt.strip().startswith("{"):
         try:
-            for ev in (json.loads(sofa_txt).get("events") or []):
+            payload = json.loads(sofa_txt)
+            if isinstance(payload, dict):
+                any_ok = True
+            for ev in (payload.get("events") or []):
                 ts = ev.get("startTimestamp")
                 if not ts:
                     continue
@@ -824,7 +868,13 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
         except Exception:
             pass
 
-    return out, SourceReport(key="lba_italy", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error="; ".join(errs) if (not out and errs) else "")
+    return out, SourceReport(
+        key="lba_italy",
+        kind="fixture",
+        raw_items=len(out),
+        latency_ms=int((time.monotonic() - t0) * 1000),
+        error="; ".join(errs) if (not out and errs and not any_ok) else "",
+    )
 
 
 async def fetch_epcr_rugby_bbc(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], SourceReport]:
