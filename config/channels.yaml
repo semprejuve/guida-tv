@@ -8,7 +8,7 @@ defaults:
 
 blocked_patterns:
   - "^(?:espnu|espn\\s*u|cbs\\s*sports?\\s*hq|nfl\\s*channel|f1\\s*channel|pga\\s*tour|uefa\\s*champions\\s+league|mlb(?:\\s*channel)?|nba(?:\\s*fast)?(?:\\s*channel)?|nhl(?:\\s*channel)?|fox\\s*sports?(?:\\s*now)?|si\\s*tv|tennis\\+|pfl(?:\\s+mma)?|team\\s+usa\\s+tv|azteca\\s+deportes\\s+network|canela(?:\\.tv)?\\s*deportes?|estrella(?:\\s*tv)?\\s*deportes?|fuel\\s*tv|ryz\\b.*|hbcugo\\b.*|acc\\s*(?:digital|network)\\b.*|big\\s*12\\b.*|speed\\s*sport\\b.*|racing\\s*america\\b.*|floracing\\b.*|scripps\\s*sports?\\b.*|one\\s+championship\\s+tv|vix\\s+premium|fast\\s*sports?|outside(?:\\s*(?:tv|\\+))?|canal\\s*5\\s*mx|masl\\+?|ketnet|band(?:\\s*tv|\\s*sp)?|rptv|tv5\\s*ph|ptv\\s*4)$"
-  - "\\b(?:viaplay\\s*tv|a\\s*bola\\s*tv|tudn|ayozat\\w*|claro\\s*sports?|v[ôo]lei\\s*brasil|arena\\s*fight(?:\\s+(?:rs|hr|ba))?|lmc(?:\\s*\\d+)?|movies?\\s*action|action\\s*movies?|bbc\\s*(?:r\\d+\\w*|radio)|radiocronaca|inter\\s*tv|mutv|lfctv|gallop\\s*tv|btv\\d*|sporting\\s*tv|porto\\s*canal|one\\s*soccer|fox\\s*(?:cricket|soccer)|monumental\\s*sports|gulf\\s*coast|nhl\\s*cent(?:re|er)\\s*ice|rds\\d*|msg\\w*|chsn|altitude|nesn|masn|marquee|bally\\s*sports|fanduel\\s*sports\\s*network|spectrum\\s*sports|espn\\s*(?:mx|\\+)|espn\\s*brasil(?!\\s*\\(youtube\\))|cnbc|nbc\\s*sports\\s*now|cosmote|magenta\\s*sports?\\s*[6-9]|sportsgrid|qello|unbeaten|on\\s*patrol|sports\\s+illustrated|paramount|diema\\s*sport|cytavision|cablenet|primetel|rik\\s*[12]|sport\\s*tv\\s*\\+|m\\+\\s*golf|movistar\\s+golf|match!\\s*(?:football|premier|arena|game|strana)|spotv\\w*|one\\s*sports\\+?|esporte\\s+na\\s+band|n\\s*sports|vtv\\s*(?:[12356]|c[aầ]n\\s*th[oơ])|tyc\\s*sports?\\s*play|unite8\\w*|jio\\s*hotstar|hotstar|sony\\s*liv|fancode|tabii\\s*spor|cctv\\s*\\d*|migu|qq\\s*sports?|iqiyi|zhibo|huya|douyu|bilibili|pptv|tencent\\s*sports?|sina\\s*sports?)\\b"
+  - "\\b(?:viaplay\\s*tv|a\\s*bola\\s*tv|tudn|ayozat\\w*|claro\\s*sports?|v[ôo]lei\\s*brasil|arena\\s*fight(?:\\s+(?:rs|hr|ba))?|lmc(?:\\s*\\d+)?|movies?\\s*action|action\\s*movies?|bbc\\s*(?:r\\d+\\w*|radio)|radiocronaca|inter\\s*tv|mutv|lfctv|gallop\\s*tv|btv\\d*|sporting\\s*tv|porto\\s*canal|one\\s*soccer|fox\\s*(?:cricket|soccer)|monumental\\s*sports|gulf\\s*coast|nhl\\s*cent(?:re|er)\\s*ice|rds\\d*|msg\\w*|chsn|altitude|nesn|masn|marquee|bally\\s*sports|fanduel\\s*sports\\s*network|spectrum\\s*sports|espn\\s*(?:mx|\\+)|espn\\s*brasil(?!\\s*\\(youtube\\))|cnbc|nbc\\s*sports\\s*now|cosmote|magenta\\s*sports?\\s*[6-9]|sportsgrid|qello|unbeaten|on\\s*patrol|sports\\s+illustrated|paramount|diema\\s*sport|cytavision|cablenet|primetel|rik\\s*[12]|sport\\s*tv\\s*\\+|m\\+\\s*golf|movistar\\s+golf|match!\\s*(?:football|premier|arena|game|strana)|spotv\\w*|one\\s*sports\\+?|esporte\\s+na\\s+band|n\\s*sports|vtv\\s*(?:[12356]|c[aầ]n\\s*th[oơ])|tyc\\s*sports?\\s*play|unite8\\w*|jio\\s*hotstar|hotstar|sony\\s*liv|fancode|tabii\\s*spor|cctv\\s*\\d*|migu|qq\\s*sports?|iqiyi|zhibo|huya|douyu|bilibili|pptv(?!\\s*hd\\s*36)|tencent\\s*sports?|sina\\s*sports?)\\b"
   - "(?:^|[\\s_\\-])(?:4k[\\s_\\-]*)?digital[\\s_\\-]*mono(?:$|[\\s_\\-])"
   - "(?:^|[\\s_\\-])logos?-[\\w-]+"
 
@@ -87,12 +87,19 @@ countries:
       "Sky Sport Max": {tier: pay, sport_only: true, link: "https://sport.sky.it/", aliases: ["sky sport max hd"], ids: ["sky.sport.max.it"]}
       "Sky Sport Mix": {tier: pay, sport_only: true, link: "https://sport.sky.it/", aliases: ["sky sport mix hd"], ids: ["sky.sport.mix.it"]}
       "Sky Sport Golf": {tier: pay, sport_only: true, link: "https://sport.sky.it/", aliases: ["sky sport golf hd"], ids: ["sky.sport.golf.it"]}
+      "Sky Sport 4K": {tier: pay, sport_only: true, link: "https://sport.sky.it/", aliases: ["sky sport 4k", "sky sport 213"], ids: ["sky.sport.4k.it"]}
       "Eurosport 1 IT": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.discoveryplus.com/it/sport", aliases: ["eurosport 1", "eurosport 1 italia", "eurosport"], ids: ["eurosport.italia.it", "eurosport.1.it", "eurosport.1.italia.it"]}
       "Eurosport 2 IT": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.discoveryplus.com/it/sport", aliases: ["eurosport 2", "eurosport 2 italia"], ids: ["eurosport.2.italia.it", "eurosport.2.it"]}
     series:
       - {name: "Sky Sport {i}", start: 251, end: 259, tier: pay, sport_only: true, link: "https://sport.sky.it/", aliases: ["sky sport {i} hd"], ids: ["sky.sport..{i}.it", "sky.sport.{i}.it"]}
       - {name: "DAZN {i} IT", start: 1, end: 3, tier: pay, sport_only: true, link: "https://www.dazn.com/it-IT/home", aliases: ["dazn {i}", "dazn {i} hd", "zona dazn {i}"], ids: ["dazn.{i}.it.it", "dazn.{i}.it", "dazn{i}.it"]}
       - {name: "Eurosport {i} IT", start: 3, end: 6, tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.discoveryplus.com/it/sport", aliases: ["eurosport {i}", "eurosport {i} italia"], ids: ["eurosport.{i}.it", "eurosport.{i}.italia.it"]}
+
+  Europa:
+    tz: "Europe/Rome"
+    epg_url: ""
+    channels:
+      "Eurovision Sport": {tier: free, sport_only: true, link: "https://eurovisionsport.com/", aliases: ["eurovision sport", "eurovisionsport", "ebu sport"]}
 
   Svizzera:
     tz: "Europe/Zurich"
@@ -127,8 +134,9 @@ countries:
 
   Estonia:
     tz: "Europe/Tallinn"
-    epg_url: "https://www.open-epg.com/files/estonia.xml.gz"
-    timeout_sec: 18
+    epg_url: "https://www.open-epg.com/files/estonia.xml"
+    epg_fallback_url: "https://www.open-epg.com/files/estonia.xml.gz"
+    timeout_sec: 20
     channels:
       "ETV": {tier: free, link: "https://jupiter.err.ee/otse/etv", aliases: ["etv ee", "etv hd"]}
       "ETV2": {tier: free, link: "https://jupiter.err.ee/otse/etv2", aliases: ["etv 2", "etv2 hd"]}
@@ -138,7 +146,8 @@ countries:
   Lettonia:
     tz: "Europe/Riga"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz"
-    timeout_sec: 15
+    epg_fallback_url: "https://epg.lat/files/lv.xml.gz"
+    timeout_sec: 18
     channels:
       "LTV1": {tier: free, link: "https://replay.lsm.lv/lv/tiesraide/ltv1", aliases: ["ltv 1", "ltv1 hd"]}
       "LTV7": {tier: free, link: "https://replay.lsm.lv/lv/tiesraide/ltv7", aliases: ["ltv 7", "ltv7 hd"]}
@@ -149,7 +158,8 @@ countries:
   Lituania:
     tz: "Europe/Vilnius"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz"
-    timeout_sec: 15
+    epg_fallback_url: "https://epg.lat/files/lt.xml.gz"
+    timeout_sec: 18
     channels:
       "Go3 Sport 1 LT": {tier: pay, sport_only: true, link: "https://go3.lt/sport", aliases: ["go3 sport 1", "go3 sport 1 lt", "go3 sport1"]}
 
@@ -248,6 +258,7 @@ countries:
       "Channel 4": {tier: free, link: "https://www.channel4.com/"}
       "Channel 5": {tier: free, link: "https://www.channel5.com/"}
       "S4C": {tier: free, link: "https://www.s4c.cymru/clic/", aliases: ["s4c hd", "s4c clic"]}
+      "Bundesliga (YouTube UK)": {tier: free, sport_only: true, link: "https://www.youtube.com/@bundesliga", aliases: ["bundesliga youtube uk", "bundesliga youtube"]}
       "Sky Sports Main Event": {tier: pay, sport_only: true, link: "https://www.skysports.com/", aliases: ["skysp main ev", "sky sports me"], ids: ["sky.sports.main.event.uk", "sky.sports.main.event.hd.uk", "skyspmainevhd.uk"]}
       "Sky Sports Premier League": {tier: pay, sport_only: true, link: "https://www.skysports.com/", aliases: ["sky sports pl", "skysp pl"], ids: ["sky.sports.premier.league.uk", "skysp.pl.hd.uk"]}
       "Sky Sports Football": {tier: pay, sport_only: true, link: "https://www.skysports.com/", aliases: ["skysp fball", "skysp football"], ids: ["sky.sports.football.uk", "skysp.fball.hd.uk"]}
@@ -308,6 +319,7 @@ countries:
       "RTP Desporto 1": {tier: free, sport_only: true, link: "https://www.rtp.pt/play/direto/rtp-desporto-1", aliases: ["rtp desporto 1"]}
       "RTP Desporto 2": {tier: free, sport_only: true, link: "https://www.rtp.pt/play/direto/rtp-desporto-2", aliases: ["rtp desporto 2"]}
       "Canal 11": {tier: free, sport_only: true, link: "https://www.canal11.pt/", ids: ["canal.11.pt"]}
+      "LiveModeTV (YouTube)": {tier: free, sport_only: true, link: "https://www.youtube.com/@LiveModeTV", aliases: ["livemodetv", "livemode tv", "live mode tv"]}
       "Benfica TV": {tier: pay, sport_only: true, link: "https://www.slbenfica.pt/btv", aliases: ["benfica tv", "benfica tv 1", "benfica tv hd"], ids: ["benfica.tv.pt", "btv.1.pt", "btv.pt"]}
       "DAZN App Gratis (PT)": {tier: free, sport_only: true, country_override: "DAZN Free Portogallo", link: "https://www.dazn.com/pt-PT/home", aliases: ["dazn free", "dazn free pt", "dazn app gratis"]}
       "Eurosport 1 PT": {tier: pay, sport_only: true, eurosport_strict: true, link: "https://www.eurosport.pt/", aliases: ["eurosport 1"], ids: ["eurosport.1.pt", "eurosport.1.hd.pt", "eurosport.1.portugal.lu"]}
@@ -349,6 +361,8 @@ countries:
       "ABC": {tier: free, link: "https://abc.com/", ids: ["abc.us2", "abc.east.us2", "abc.us"]}
       "The CW": {tier: free, link: "https://www.cwtv.com/", ids: ["cw.us2", "the.cw.us2"]}
       "Tubi (FOX FAST)": {tier: free, sport_only: true, link: "https://tubitv.com/live", aliases: ["tubi", "tubi sports", "fox on tubi"]}
+      "Fandango at Home": {tier: free, sport_only: true, link: "https://athome.fandango.com/", aliases: ["fandango at home", "fandango sports", "vudu"]}
+      "Telemundo Deportes Ahora": {tier: free, sport_only: true, link: "https://www.telemundodeportes.com/", aliases: ["telemundo deportes ahora"]}
       "CBS Sports Golazo": {tier: free, sport_only: true, link: "https://www.cbssports.com/watch/cbs-sports-golazo-network/", aliases: ["golazo", "golazo network"], ids: ["cbs.sports.golazo.network.us2"]}
       "Destination Calcio TV": {tier: free, sport_only: true, link: "https://tv.destinationcalcio.com/", aliases: ["destination calcio", "dctv"]}
       "beIN SPORTS XTRA": {tier: free, sport_only: true, link: "https://www.beinsports.com/en-us/bein-sports-xtra", ids: ["bein.sports.xtra.us2"]}
@@ -524,6 +538,7 @@ countries:
   Norvegia:
     tz: "Europe/Oslo"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/no.xml.gz"
     channels:
       "NRK 1": {tier: free, link: "https://tv.nrk.no/direkte/nrk1"}
       "NRK 2": {tier: free, link: "https://tv.nrk.no/direkte/nrk2"}
@@ -611,6 +626,7 @@ countries:
       "TG4": {tier: free, link: "https://www.tg4.ie/en/player/watch-live/"}
       "Virgin Media One": {tier: free, link: "https://play.virginmediatelevision.ie/", aliases: ["virgin media 1", "tv3 ie"]}
       "Virgin Media Two": {tier: free, link: "https://play.virginmediatelevision.ie/", aliases: ["virgin media 2"]}
+      "Bundesliga (YouTube IE)": {tier: free, sport_only: true, link: "https://www.youtube.com/@bundesliga", aliases: ["bundesliga youtube ie"]}
       "Premier Sports 1 IE": {tier: pay, sport_only: true, link: "https://www.premiersports.ie/", aliases: ["premier sports 1 ie", "premier sports 1"]}
       "Premier Sports 2 IE": {tier: pay, sport_only: true, link: "https://www.premiersports.ie/", aliases: ["premier sports 2 ie", "premier sports 2"]}
 
@@ -648,6 +664,7 @@ countries:
   Israele:
     tz: "Asia/Jerusalem"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/il.xml.gz"
     timeout_sec: 18
     channels:
       "Kan 11": {tier: free, link: "https://www.kan.org.il/live/", aliases: ["kan 11", "kan 11 hd"], ids: ["kan.11.il"]}
@@ -664,6 +681,7 @@ countries:
   Bulgaria:
     tz: "Europe/Sofia"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/bg.xml.gz"
     channels:
       "BNT 3": {tier: free, sport_only: true, link: "https://tv.bnt.bg/bnt3"}
       "RING BG": {tier: pay, sport_only: true, link: "https://btvplus.bg/", ids: ["ring.bg", "ring.hd.bg"]}
@@ -709,6 +727,7 @@ countries:
   Bosnia:
     tz: "Europe/Sarajevo"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/ba.xml.gz"
     timeout_sec: 18
     channels:
       "BHT 1": {tier: free, link: "https://www.bhrt.ba/", ids: ["bht.1.hd.ba", "bht.1.ba"]}
@@ -720,6 +739,7 @@ countries:
   Albania:
     tz: "Europe/Tirane"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/al.xml.gz"
     channels:
       "RTSH Sport": {tier: free, sport_only: true, link: "https://tvsh.rtsh.al/", ids: ["rtsh.sport.al", "rtsh.sport.hd.al"]}
       "RTK 1": {tier: free, link: "https://www.rtklive.com/", aliases: ["rtk1", "rtk 1 kosovo"]}
@@ -731,6 +751,7 @@ countries:
   Malta:
     tz: "Europe/Malta"
     epg_url: "https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz"
+    epg_fallback_url: "https://epg.lat/files/mt.xml.gz"
     channels:
       "TVMsport+": {tier: free, sport_only: true, link: "https://tvmi.mt/live/2"}
 
@@ -765,17 +786,120 @@ countries:
       "Indosiar": {tier: free, link: "https://www.vidio.com/live/205-indosiar", aliases: ["indosiar hd"]}
       "Moji": {tier: free, link: "https://www.vidio.com/live/206-moji", aliases: ["moji hd", "o channel"]}
       "RCTI": {tier: free, link: "https://www.rctiplus.com/", aliases: ["rcti hd"]}
+      "ANTV": {tier: free, link: "https://www.antvklik.com/", aliases: ["antv hd", "antv id"]}
+      "GTV": {tier: free, link: "https://www.rctiplus.com/", aliases: ["gtv id", "gtv hd", "global tv"]}
+      "GTV Sports (YouTube)": {tier: free, sport_only: true, link: "https://www.youtube.com/@GTVSportsOfficial", aliases: ["gtv sports", "gtv sports youtube", "gtv official"]}
+      "iNews": {tier: free, link: "https://www.rctiplus.com/", aliases: ["inews tv", "inews id", "inews hd"]}
+      "Kompas TV": {tier: free, link: "https://www.kompas.tv/", aliases: ["kompas tv hd", "kompastv"]}
       "Vidio": {tier: pay, sport_only: true, link: "https://www.vidio.com/categories/sports", aliases: ["vidio", "champions tv 1", "champions tv 2"]}
       "IndiHome": {tier: pay, sport_only: true, link: "https://www.indihometv.com/", aliases: ["useetv", "indihome tv"]}
 
   Giappone:
     tz: "Asia/Tokyo"
-    epg_url: ""
+    epg_url: "https://www.open-epg.com/files/japan.xml.gz"
+    timeout_sec: 18
     channels:
       "ABEMA": {tier: free, sport_only: true, link: "https://abema.tv/video/genre/sports", aliases: ["abema tv", "abema sports"]}
+      "DAZN App Gratis (JP)": {tier: free, sport_only: true, country_override: "DAZN Free Giappone", link: "https://www.dazn.com/ja-JP/home", aliases: ["dazn freemium jp", "dazn free jp", "dazn app gratis jp"]}
+      "TVer": {tier: free, sport_only: true, link: "https://tver.jp/", aliases: ["tver live", "tver jp"]}
+      "NHK General": {tier: free, link: "https://www.nhk.or.jp/", aliases: ["nhk", "nhk g", "nhk-g"]}
+
+  Corea del Sud:
+    tz: "Asia/Seoul"
+    epg_url: "https://www.open-epg.com/files/korea.xml.gz"
+    timeout_sec: 18
+    channels:
+      "NAVER Sports": {tier: free, sport_only: true, link: "https://sports.news.naver.com/", aliases: ["naver sports", "naver tv"]}
+      "CHZZK": {tier: free, sport_only: true, link: "https://chzzk.naver.com/", aliases: ["chzzk"]}
+      "JTBC": {tier: free, link: "https://tv.jtbc.co.kr/", aliases: ["jtbc hd"]}
+      "KBS2": {tier: free, link: "https://onair.kbs.co.kr/", aliases: ["kbs 2", "kbs2 hd"]}
+      "MBC": {tier: free, link: "https://onair.imbc.com/", aliases: ["mbc kr", "mbc hd"]}
+      "SBS": {tier: free, link: "https://www.sbs.co.kr/live", aliases: ["sbs kr", "sbs hd"]}
+
+  Hong Kong:
+    tz: "Asia/Hong_Kong"
+    epg_url: "https://www.open-epg.com/files/hongkong.xml.gz"
+    timeout_sec: 18
+    channels:
+      "ViuTV": {tier: free, link: "https://viu.tv/ch/99", aliases: ["viutv 99", "viu tv"]}
+      "HOY TV": {tier: free, link: "https://hoy.tv/", aliases: ["hoy tv", "hoy 77", "open tv"]}
+      "RTHK TV 32": {tier: free, sport_only: true, link: "https://www.rthk.hk/tv", aliases: ["rthk 32", "rthk tv32"]}
 
   India:
     tz: "Asia/Kolkata"
+    epg_url: "https://www.open-epg.com/files/india.xml.gz"
+    timeout_sec: 22
+    channels:
+      "DD Sports": {tier: free, sport_only: true, link: "https://www.wavespb.com/", aliases: ["dd sports hd", "doordarshan sports"]}
+      "WAVES OTT": {tier: free, sport_only: true, link: "https://www.wavespb.com/", aliases: ["waves", "waves pb", "prasar bharati waves"]}
+      "ZEE5": {tier: free, sport_only: true, link: "https://www.zee5.com/", aliases: ["zee5", "zee 5", "zee5 india"]}
+
+  Pakistan:
+    tz: "Asia/Karachi"
     epg_url: ""
     channels:
-      "ZEE5": {tier: free, sport_only: true, link: "https://www.zee5.com/", aliases: ["zee5", "zee 5", "zee5 india"]}
+      "PTV Sports": {tier: free, sport_only: true, link: "https://sports.ptv.com.pk/", aliases: ["ptv sports hd", "ptv sport"]}
+      "A Sports": {tier: free, sport_only: true, link: "https://a-sports.tv/", aliases: ["a sports hd", "ary a sports"]}
+      "Tamasha": {tier: free, sport_only: true, link: "https://tamashaweb.com/", aliases: ["tamasha", "tamasha web", "tamasha pk"]}
+      "tapmad": {tier: free, sport_only: true, link: "https://www.tapmad.com/", aliases: ["tapmad", "tapmad pk"]}
+
+  Bangladesh:
+    tz: "Asia/Dhaka"
+    epg_url: ""
+    channels:
+      "T Sports (YouTube)": {tier: free, sport_only: true, link: "https://www.youtube.com/@TSportsbd", aliases: ["t sports", "t sports youtube", "tsports"]}
+      "T Sports Football (YouTube)": {tier: free, sport_only: true, link: "https://www.youtube.com/@TSportsFootball", aliases: ["t sports football", "tsports football"]}
+
+  Sri Lanka:
+    tz: "Asia/Colombo"
+    epg_url: ""
+    channels:
+      "Channel Eye (Rupavahini)": {tier: free, sport_only: true, link: "https://www.youtube.com/@channeleyerupavahini", aliases: ["channel eye", "rupavahini channel eye"]}
+
+  Thailandia:
+    tz: "Asia/Bangkok"
+    epg_url: ""
+    channels:
+      "PPTV HD 36": {tier: free, link: "https://www.pptvhd36.com/live", aliases: ["pptv hd 36", "pptv 36", "pptv hd"]}
+      "Thairath TV": {tier: free, link: "https://www.thairath.co.th/tv/live", aliases: ["thairath tv 32", "thairath"]}
+
+  Malesia:
+    tz: "Asia/Kuala_Lumpur"
+    epg_url: ""
+    channels:
+      "Sukan RTM": {tier: free, sport_only: true, link: "https://rtmklik.rtm.gov.my/", aliases: ["sukan rtm", "rtm sukan"]}
+      "TV2 (MY)": {tier: free, link: "https://rtmklik.rtm.gov.my/", aliases: ["tv2 my", "rtm tv2"]}
+      "TV Okey": {tier: free, link: "https://rtmklik.rtm.gov.my/", aliases: ["tv okey", "okey"]}
+
+  Singapore:
+    tz: "Asia/Singapore"
+    epg_url: ""
+    channels:
+      "Channel 5 (SG)": {tier: free, link: "https://www.mewatch.sg/channels/channel-5", aliases: ["channel 5 sg", "mediacorp channel 5"]}
+      "mewatch": {tier: free, sport_only: true, link: "https://www.mewatch.sg/sports", aliases: ["mewatch", "mediacorp mewatch"]}
+
+  Myanmar:
+    tz: "Asia/Yangon"
+    epg_url: ""
+    channels:
+      "Bundesliga (YouTube MM)": {tier: free, sport_only: true, link: "https://www.youtube.com/@bundesliga", aliases: ["bundesliga youtube mm", "bundesliga myanmar"]}
+
+  Kazakistan:
+    tz: "Asia/Almaty"
+    epg_url: ""
+    channels:
+      "Qazsport": {tier: free, sport_only: true, link: "https://qazsporttv.kz/en/live/", aliases: ["qazsport", "qazsport tv", "kazsport"]}
+      "Qazaqstan": {tier: free, link: "https://qazaqstan.tv/live", aliases: ["qazaqstan tv"]}
+
+  Tagikistan:
+    tz: "Asia/Dushanbe"
+    epg_url: ""
+    channels:
+      "Varzish TV": {tier: free, sport_only: true, link: "https://varzishtv.tj/", aliases: ["varzish tv", "tv varzish", "varzish"]}
+      "TV Football (TJ)": {tier: free, sport_only: true, link: "https://fft.tj/", aliases: ["tv football tj", "football tj"]}
+
+  Uzbekistan:
+    tz: "Asia/Tashkent"
+    epg_url: ""
+    channels:
+      "Zo'r TV": {tier: free, link: "https://zortv.uz/", aliases: ["zor tv", "zo'r tv"]}
