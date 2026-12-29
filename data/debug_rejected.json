@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T20:50:31.233597Z",
-  "sample_count": 273,
+  "generated_at_utc": "2026-12-29T20:54:25.769292Z",
+  "sample_count": 277,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -164,29 +164,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "07:00",
-      "sport": "Pallavolo",
-      "title": "Femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
       "time": "11:10",
       "sport": "Pallanuoto",
       "title": "Pallanuoto",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:40",
-      "sport": "Pallavolo",
-      "title": "Maschile",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -197,26 +177,6 @@
       "time": "09:20",
       "sport": "Pallanuoto",
       "title": "Pallanuoto",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:00",
-      "sport": "Pallavolo",
-      "title": "Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Pallavolo",
-      "title": "Maschile",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -248,6 +208,46 @@
       "sport": "Pallavolo",
       "title": "Femminile: 16a giornata: Firenze - Scandicci",
       "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:30",
+      "sport": "Pallavolo",
+      "title": "Supercoppa - Finalissima",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:46",
+      "sport": "Pallavolo",
+      "title": "Mai Molar - Stag. 2026 Ep. 3",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:15",
+      "sport": "Pallavolo",
+      "title": "Mai Molar - Stag. 2026 Ep. 4",
+      "channel": "DAZN 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:00",
+      "sport": "Basket",
+      "title": "Post partita basket Eurocup",
+      "channel": "Sportitalia",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "low_quorum"
@@ -564,16 +564,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "West Brom - Preston North End",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "live_footballontv_uk",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "21:45",
       "sport": "Calcio",
       "title": "Foot · Liga Portugal Benfica Lisbonne – Sporting Club Portugal",
@@ -747,6 +737,16 @@
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "sport": "Calcio",
+      "title": "Liverpool, Football and Music",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1480,6 +1480,46 @@
       "channel": "NBA TV",
       "country": "USA",
       "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:00",
+      "sport": "Pallavolo",
+      "title": "Femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:40",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "11:00",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "block_keyword"
     },
     {
