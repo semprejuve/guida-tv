@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T18:25:47.340883Z",
+  "generated_at_utc": "2026-12-29T18:32:06.014771Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 197,
@@ -1174,22 +1174,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_darts",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -1833,6 +1821,12 @@
       "note": "Impianto: ULKER SPORTS AND EVENT HALL",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "francia_bein_sports_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "grecia_nova_sports_prime",
           "tier": "pay",
