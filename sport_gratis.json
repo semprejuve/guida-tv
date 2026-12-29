@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 21:42",
+  "aggiornato": "29/12/2026 21:45",
   "totale": 60,
   "notizie": [
     {
@@ -113,22 +113,6 @@
       "ora_str": "06:03",
       "ts": 1798520603,
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Serie A, oggi Lazio-Roma: orario, probabili formazioni e dove vederla gratis in chiaro",
-      "titolo_orig": "",
-      "riassunto": "Retesport",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMndVZmJScTFjeFN1S3JTYTVpQm1vMk12VlVXYVN6eFREUHhpaUpFNVE0Mm54Q0VfbEx1aHNvY2k1T00zLUg3S2Mtbno4M3ctcmFxRGU0RndFUmZTSWNsejFHTm53ekpiQmV3elVBQXVReWJGcjNXZm4tRU9ZbjI3aEo3N1c0MVZiaXljejROMFlqUDRIUDQxMVp1NXZ5UlY0YW5WRVdaQkMwdXBEME8yVW1Oc2t1b0dmVFlV?oc=5",
-      "fonte": "Retesport",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "05:29",
-      "ts": 1798518553,
-      "lingua": "IT"
     },
     {
       "titolo": "Denver Nuggets-Minnesota Timberwolves: programma e dove vedere gratis oggi in TV e online via DAZN la NBA 2026/27",
@@ -320,6 +304,22 @@
       "data_str": "27/12/2026",
       "ora_str": "19:20",
       "ts": 1798395600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Trasmissione della Bundesliga 26/27 in diretta TV e streaming: quali partite sono in TV gratuita?",
+      "titolo_orig": "Übertragung der Bundesliga 26/27 live im TV und Stream: Welche Spiele laufen im Free-TV?",
+      "riassunto": "Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGp2eDVwWkJWX0FXUUloclljUTlnQmxGSlpLRFdlb2VxS2JUQjlrOVdEUm15bFpFbDczT09tUjJGRWZoN196ZWFSdWp5cGlSOVBzaUtfMWZQUUxqMWQweWhQZzhUT0dpM05MVGJjREo0ZERBdUVtTWNaazZjTzhDUmhqNDQyMGdJd3FRZmIzM0kwSXYyMlRMM0p0LUs5NExBaGtXY0RqNXZmTko2ZDBMeWZCdm9aTzFacDBfOTNWUWczQXJuVkVodElCYWo?oc=5",
+      "fonte": "Augsburger Allgemeine",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "16:59",
+      "ts": 1798387175,
       "lingua": "Tradotta IT"
     },
     {
@@ -806,11 +806,11 @@
       "titolo": "Posso guardare Jake Paul contro Cedric Doumbe gratuitamente?",
       "titolo_orig": "Can I watch Jake Paul vs. Cedric Doumbe for free?",
       "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblVCQTZOMnFLWE1Qa2hyZUJsY2h3aTEtQ0hXNUJpZk12M1ZPOVRpdzc2Tm50V05rSE9FNFhobVlDUGFHb3E5MWtBMnVZT2sweHNuNEhMU3dIQ1dKS2VVRE5wT2o0SXUwMG52YXM4RkRTb2tpVEpHN2tueDJXQWYwVkpvV2xhRVlveXp5M2tER1hjVldRS21HMnl0ZXB4RUZt?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇨🇦 DAZN CA",
+      "categoria": "🇬🇧 DAZN UK",
       "canali": [
-        "DAZN App Gratis (CA)"
+        "DAZN Free UK"
       ],
       "italia": false,
       "data_str": "24/12/2026",
@@ -849,6 +849,22 @@
       "ora_str": "08:06",
       "ts": 1798095995,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Barça e Real Madrid si incontrano gratuitamente questa domenica: dove guardare il Basketball Classic",
+      "titolo_orig": "Barça y Real Madrid se ven las caras gratis este domingo: dónde ver el Clásico de baloncesto",
+      "riassunto": "estenerife.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMERXRWRoV0I1TFJlbGFCemY4SGhkSTF0S2UtOFlPOHNQVlRKelpqajJiQWFuZnRPNkVsaThIVVBLS1dDNTNPZGRGaUJZOUVKTnh0bmFFNlgxc0JISkRRNi02REs3cUpIMGwyV0VFWFhaYXlHWHY3My1B?oc=5",
+      "fonte": "estenerife.com",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:23",
+      "ts": 1798064634,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "NFL Week 16 in TV: il grande spettacolo di Natale su Netflix e cinque partite gratis",
@@ -944,22 +960,6 @@
       "data_str": "23/12/2026",
       "ora_str": "16:39",
       "ts": 1798040361,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN apre gratuitamente 20 partite di Premier, Santo Stefano compreso, e 14 partite di Endesa League",
-      "titolo_orig": "DAZN abre gratis 20 partidos de Premier, Boxing Day incluido, y 14 de Liga Endesa",
-      "riassunto": "roams.es",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEE2ZnlVTHdGX2F2M1RNWXpYZFFkY0ZZMUx6M3F2TjBZbTJsVXUxNnNCcEw0REt2R2o5M25nTVBndnRmMlluUnM0UVRnbk9SUGVZbGlXQ0pDMjVkeVU4ZU1abmFSSnZwdjVZU2FDWnlYVkg0MEpoeFZDaTVwWnpGMVBLTW9DanVOSGgxak9tYmg0amRNY3FqeDAwLVkybDdtMzRB?oc=5",
-      "fonte": "roams.es",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "14:36",
-      "ts": 1798033018,
       "lingua": "Tradotta IT"
     }
   ]

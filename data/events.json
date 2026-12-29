@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T20:41:16.096434Z",
+  "generated_at_utc": "2026-12-29T20:43:57.407490Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 178,
+  "count": 179,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1081,6 +1081,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "spagna_teledeporte",
           "tier": "free",
           "pre_game_min": 0,
@@ -1245,6 +1251,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "spagna_teledeporte",
@@ -1637,13 +1649,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -1770,7 +1782,7 @@
       "home": "Casa Pia",
       "away": "FC Famalicão",
       "venue": "Estádio Municipal de Rio Maior",
-      "note": "Classifica: Casa Pia 16ª (11 pt, -15) vs FC Famalicão 10ª (17 pt, -2) • Impianto: Estádio Municipal de Rio Maior",
+      "note": "Classifica: Casa Pia 15ª (12 pt, -15) vs FC Famalicão 10ª (18 pt, -2) • Impianto: Estádio Municipal de Rio Maior",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2597,6 +2609,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2620,6 +2638,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2642,6 +2666,12 @@
       "note": "Classifica: Derby County 21ª (20 pt, -17) vs Sheffield United 9ª (35 pt, +8) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2689,6 +2719,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2711,6 +2747,12 @@
       "note": "Classifica: Millwall 18ª (27 pt, -5) vs Portsmouth 15ª (30 pt, -1) • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2735,10 +2777,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:queensparkrangers-swansea",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "EFL Championship",
+      "title": "Swansea City - Queens Park Rangers",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "venue": "Swansea.com Stadium",
+      "note": "Classifica: Swansea City 6ª (36 pt, +7) vs Queens Park Rangers 12ª (33 pt, +5) • Impianto: Swansea.com Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2757,6 +2828,12 @@
       "note": "Classifica: Watford 20ª (21 pt, -16) vs Wolverhampton 2ª (43 pt, +14) • Impianto: Vicarage Road (Watford)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2879,6 +2956,12 @@
       "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 16ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",

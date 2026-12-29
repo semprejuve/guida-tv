@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:41:16.096434Z",
+  "generated_at_utc": "2026-12-29T20:43:57.407490Z",
   "sample_count": 273,
   "rejected": [
     {
@@ -564,6 +564,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "West Brom - Preston North End",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "live_footballontv_uk",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
       "time": "21:45",
       "sport": "Calcio",
       "title": "Foot · Liga Portugal Benfica Lisbonne – Sporting Club Portugal",
@@ -587,6 +597,16 @@
       "time": "12:00",
       "sport": "Calcio",
       "title": "Juventus Academy - Real Madrid Academy",
+      "channel": "RTVE Play",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00",
+      "sport": "Calcio",
+      "title": "Juventus Academy - Real Madrid Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -607,6 +627,16 @@
       "time": "12:45",
       "sport": "Calcio",
       "title": "PSG Academy - Real Betis Academy",
+      "channel": "RTVE Play",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:45",
+      "sport": "Calcio",
+      "title": "PSG Academy - Real Betis Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -617,8 +647,28 @@
       "time": "19:30",
       "sport": "Calcio",
       "title": "Juventus Academy - PSG Academy",
+      "channel": "RTVE Play",
+      "country": "Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:30",
+      "sport": "Calcio",
+      "title": "Juventus Academy - PSG Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
+      "source": "futbolenlatv_es",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Real Madrid Academy - Real Betis Academy",
+      "channel": "RTVE Play",
+      "country": "Spagna",
       "source": "futbolenlatv_es",
       "reason": "strict_no_fixture"
     },
@@ -698,56 +748,6 @@
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
       "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Champions League: Messi tutti i gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
-      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"

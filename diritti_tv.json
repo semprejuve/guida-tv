@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 21:42",
+  "aggiornato": "29/12/2026 21:45",
   "totale": 65,
   "notizie": [
     {
@@ -161,20 +161,6 @@
       "data_str": "26/12/2026",
       "ora_str": "02:03",
       "ts": 1798247037,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
-      "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
-      "riassunto": "Orologio multimediale sportivo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDUwbGlRNVl3Zk50cjZSOHJkZ05tNFp5YVNwUzhnOHpDY2ZDV2R4UTZxcjhwdGR0MjZybVpHU2tJeHNSdURLV3czZUg0RVZXa093YmVKeGxmYzd3b05CcDFha19maFFHRmtMU0hGaUJVc09EeUhMRDRUcXBHNmpDTC1vb2xSYjVLQmdDQ21YZVRiUnRRZTljLVNPNHVXVUIwcjRkUHBxY0k5QzhOQW9SempGNA?oc=5",
-      "fonte": "Sports Media Watch",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "18:40",
-      "ts": 1798220402,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -932,6 +918,20 @@
       "canali": [
         "beIN Sports"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "\"Tutto questo è stato deciso da un piccolo gruppo di persone\": il contrasto del Paris FC su Vincent Labrune sui diritti TV della Ligue 1",
+      "titolo_orig": "\"Tout ça a été décidé par un petit groupe de personnes\": le tacle du Paris FC à Vincent Labrune sur les droits TV de la Ligue 1",
+      "riassunto": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVW9WbzBDQ1lyQXFSb0dHWFpUZmpYWDFvSmR2VHRFZ0hQb1huR3d1M2owVFY0UkpiTjJTLVFnRlBYSDdETmVNbzUwa1hhXzRjVm9Cd0ZscVlEQnJEYW42OExEZmk3ek9fbmc1aVdIOHR6ZVNKMDVvWFRPUlR4eEoxWlQ3VFZjdlJOR25Kdl85OVM4YlZ5S3Z0dzJtTWlSUG44ZTBOVTF5ZmN6TzEyZHNGZzBDV2FRSUJFc091WU1CcEx4VFFQZHN1QWd6ZkFaZC1mYVlhbW5BSUFBdkFlN2NWV3FINWRzbEJFUkRIejBuTmpRdWdXblNlQTRKQ2pCZUtSemk3SzZXVjJYdDZ0WmpLQ1F3bVZETmdD?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": true,
+      "data_str": "10/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796889600,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
