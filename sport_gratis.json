@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 23:05",
+  "aggiornato": "29/12/2026 23:19",
   "totale": 100,
   "notizie": [
     {
@@ -600,9 +600,9 @@
       "riassunto": "Costante",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oZzZpcGUxbHM0OUhtbk5wcWlEenU1dXVFNzFhWlFOb0l0ZmdjSk0xZDZIYzhKTzZETVB2blBTa0Y4aWNVZkxiWGV3OHhFbkVzNEo0S0o2UGFJd0NLTzRuU25WdmphVmtYM19fVC16cEtGYjZCbTdMSw?oc=5",
       "fonte": "Steady",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "27/12/2026",
@@ -851,6 +851,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Diretta streaming Amburgo vs St. Pauli 2025: guarda la Bundesliga dal vivo gratuitamente",
+      "titolo_orig": "Hamburg vs. St. Pauli 2025 livestream: Watch Bundesliga live for free",
+      "riassunto": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3Rfeld3TXU4ZVZ6WXF3RmRtX21zUFVxQzExQi1RMW5WNVpKQ1pxOGx4dXVKYWNOM1J6YTJTQVRMYnNmc0NGMFlFNkU2d1pDSmNZRXBieWM5UVZUOERRbF9LVWlZdnl1NnFpMDVtcE1Ha3EyMFdScG9lOHYxVkMtbzBPQkRxUmxKVkE?oc=5",
+      "fonte": "Mashable",
+      "categoria": "🇲🇲 Myanmar Free",
+      "canali": [
+        "Bundesliga YT (MM)"
+      ],
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "00:00",
+      "ts": 1798239600,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Golden State Warriors-Denver Nuggets: programma e dove vedere gratis oggi in TV e online via DAZN la partita di Natale NBA 2026/27",
       "titolo_orig": "Golden State Warriors vs Denver Nuggets: horario y dónde ver gratis hoy por TV y online el partido de Navidad de la NBA 2026/27 a través de DAZN",
       "riassunto": "DAZN",
@@ -1014,32 +1030,16 @@
       "titolo": "Posso guardare Jake Paul contro Cedric Doumbe gratuitamente?",
       "titolo_orig": "Can I watch Jake Paul vs. Cedric Doumbe for free?",
       "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblVCQTZOMnFLWE1Qa2hyZUJsY2h3aTEtQ0hXNUJpZk12M1ZPOVRpdzc2Tm50V05rSE9FNFhobVlDUGFHb3E5MWtBMnVZT2sweHNuNEhMU3dIQ1dKS2VVRE5wT2o0SXUwMG52YXM4RkRTb2tpVEpHN2tueDJXQWYwVkpvV2xhRVlveXp5M2tER1hjVldRS21HMnl0ZXB4RUZt?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "24/12/2026",
       "ora_str": "21:29",
       "ts": 1798144140,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dove guardare gratis Philadelphia Eagles-Houston Texans in Spagna: quando si gioca, orario e canale TV della NFL 2026",
-      "titolo_orig": "Dónde ver el Philadelphia Eagles vs Houston Texans gratis en España: cuándo se juega, horario y canal de TV de la NFL 2026",
-      "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUWNMNFEyWXVtck1yQWxEbEdYRHZma2tQZ1hYMjNyRWVwdk5GMFJNME1UZHpOdzdHRU9aV0Y4TDRMRVVLcHpmdm1VTXRaZzlxQWJSOVNteVUyRXBhZkpPdTUtMDhhelowTmdaOEs2b3NhS0M0VkNnU1BkeE80VDd3MXdZVENqd1ZwaDJOSkNEZUlxSFhpU3hXdW55NldVN25rRVlhX3BGcFVxWGJ3YTFPSFhrWTdTM3ZtSVNwWHNFYnFRdUticnJGYTVPREtfd2ZDT0liaHVEdnZtX0h5MjhQcm9CUWRQNjNoRTlOZjZjSjFqR0l0b19VaXdpX0JIemFxdTlueHhfQQ?oc=5",
-      "fonte": "DAZN",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "18:15",
-      "ts": 1798132500,
       "lingua": "Tradotta IT"
     },
     {
@@ -1088,6 +1088,22 @@
       "data_str": "24/12/2026",
       "ora_str": "03:57",
       "ts": 1798081020,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Barça e Real Madrid si incontrano gratuitamente questa domenica: dove guardare il Basketball Classic",
+      "titolo_orig": "Barça y Real Madrid se ven las caras gratis este domingo: dónde ver el Clásico de baloncesto",
+      "riassunto": "estenerife.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMERXRWRoV0I1TFJlbGFCemY4SGhkSTF0S2UtOFlPOHNQVlRKelpqajJiQWFuZnRPNkVsaThIVVBLS1dDNTNPZGRGaUJZOUVKTnh0bmFFNlgxc0JISkRRNi02REs3cUpIMGwyV0VFWFhaYXlHWHY3My1B?oc=5",
+      "fonte": "estenerife.com",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:23",
+      "ts": 1798064634,
       "lingua": "Tradotta IT"
     },
     {
@@ -1187,22 +1203,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Guarda DAZN gratis: programmazione gratuita di DAZN Spagna, guida TV e come guardare lo sport online nel 2026",
-      "titolo_orig": "Ver DAZN gratis: programación DAZN España gratuita, guía de TV y cómo ver deporte online en 2026",
-      "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZHFNQUh6RXZWY3RmQ0RCd09PWkhjRG0tQ3lsYXJUeTNzX01Ja0xCTy1Zak9tS2xjWnRyUG55b1dCZkJYeDNKUlBpclBzc3dmc25pRW5IbFBvNW9hU09IWC1JV190akE4TDhuWjMzaG81ZTVFZVA1aXNNczNwRGRTYU1MWm9DRWpnNmRtYkptSlZUbkVkSzVVT24wUDdTU1N4WDZZVWVTX1dhemtIZkZLZQ?oc=5",
-      "fonte": "DAZN",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "16:39",
-      "ts": 1798040361,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN apre gratuitamente 20 partite di Premier, Santo Stefano compreso, e 14 partite di Endesa League",
       "titolo_orig": "DAZN abre gratis 20 partidos de Premier, Boxing Day incluido, y 14 de Liga Endesa",
       "riassunto": "roams.es",
@@ -1216,6 +1216,22 @@
       "data_str": "23/12/2026",
       "ora_str": "14:36",
       "ts": 1798033018,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Domani KAI sostiene il trasporto gratuito delle moto per le festività natalizie",
+      "titolo_orig": "Besok KAI Dukung Angkutan Motor Gratis untuk Libur Nataru",
+      "riassunto": "Notizie TVRI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3ZwclN4QU1fNkJSTG10cUNLSTJRYl9xemZETVdBaFdmNVJjRzh6YW5ZSWNHWUNsaS0xUXg5X0t2WUVBQi1YRllGQW96ZHk4WUhGWFBFNDRPdnRTSk9BVzFyS1pvRHNNR29YaU11ZllodTNsa2Vnblk0b2hrUU5WeDdJVGpFMFJkNmo3c0oxWllfMWIwYlBnQVBySHRHaTk4OXBiNg?oc=5",
+      "fonte": "TVRI News",
+      "categoria": "🇮🇩 Indonesia Free",
+      "canali": [
+        "Free Indonesia"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:34",
+      "ts": 1798032840,
       "lingua": "Tradotta IT"
     },
     {
@@ -1363,22 +1379,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "DAZN regala a Natale il meglio dello sport: più di 100 eventi totalmente gratuiti da vivere comodamente seduti sul divano",
-      "titolo_orig": "DAZN regala el mejor deporte por Navidad: más de 100 eventos totalmente gratis para disfrutar desde el sofá",
-      "riassunto": "AS Diario",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wMDcxSGJiUThHdjlGNzg1TkIwSVVFdlU5b0w3THowUUY0UXRnYU5rRTFSU2pxZFJxcHdlZ0ZJUWVkZkdoMGdQcHp4N1pBQ3c2ako5Y0RnYzhBZVA0NFZGV3FNRlVXUXN3Mm1kcTgtdWFya3d00gGIAUFVX3lxTE42ZXllS0tqb1RkUUpTR1FqX0xySzM1RjEwMGtONDMtdng0REEyWGhhVmRKMGlpa2lLQXFicEJUSi1UaFdWQkZLMGlSRXk0MlJtVWRiT004cDZrdGJVS09FZmIyUXdKWXVRbHIwSE5lRU9Ha0owdWNrRlZFRkhhZ202dDU0WXgtNTY?oc=5",
-      "fonte": "Diario AS",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "09:20",
-      "ts": 1798014000,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Il Ministero dei trasporti lascia 2.895 persone tornate a casa gratuite per Nataru",
       "titolo_orig": "Kemenhub Berangkatkan 2.895 Pemudik Gratis Nataru",
       "riassunto": "Notizie TVRI",
@@ -1387,6 +1387,22 @@
       "categoria": "🇮🇩 Indonesia Free",
       "canali": [
         "Free Indonesia"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:20",
+      "ts": 1798014000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN regala a Natale il meglio dello sport: più di 100 eventi totalmente gratuiti da vivere comodamente seduti sul divano",
+      "titolo_orig": "DAZN regala el mejor deporte por Navidad: más de 100 eventos totalmente gratis para disfrutar desde el sofá",
+      "riassunto": "AS Diario",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wMDcxSGJiUThHdjlGNzg1TkIwSVVFdlU5b0w3THowUUY0UXRnYU5rRTFSU2pxZFJxcHdlZ0ZJUWVkZkdoMGdQcHp4N1pBQ3c2ako5Y0RnYzhBZVA0NFZGV3FNRlVXUXN3Mm1kcTgtdWFya3d00gGIAUFVX3lxTE42ZXllS0tqb1RkUUpTR1FqX0xySzM1RjEwMGtONDMtdng0REEyWGhhVmRKMGlpa2lLQXFicEJUSi1UaFdWQkZLMGlSRXk0MlJtVWRiT004cDZrdGJVS09FZmIyUXdKWXVRbHIwSE5lRU9Ha0owdWNrRlZFRkhhZ202dDU0WXgtNTY?oc=5",
+      "fonte": "Diario AS",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
       ],
       "italia": false,
       "data_str": "23/12/2026",
@@ -1496,9 +1512,9 @@
       "riassunto": "DAZN",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnhXM1FmaWE1VzB0MVo1ZTk5anQ4QjVPTkxYWU1qYzIybGc1RFlwOXAwOUZwbkZudTVrWnp0UjNKR2hWbm1fMkgybGZzdm5DZVFiVkhqcEh2OG5YUGttWjZwZ2RZajZQNFRVUk5IbzE5THBjS2RORU5hdVJxLUwzSnE1Y05DSGlQZkpv?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇧🇪 DAZN BE",
+      "categoria": "🇫🇷 DAZN FR",
       "canali": [
-        "DAZN App Gratis (BE)"
+        "DAZN Free FR"
       ],
       "italia": false,
       "data_str": "22/12/2026",
@@ -1585,22 +1601,6 @@
       "ora_str": "15:25",
       "ts": 1797863100,
       "lingua": "IT"
-    },
-    {
-      "titolo": "Milan-Como gratis su DAZN: come vederla senza abbonamento, orario e telecronisti",
-      "titolo_orig": "",
-      "riassunto": "SPORTinMEDIA",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcVp2N1NYREJGd2x1LXJ1UVkwblpiY3lHOFdpemd2c1JtZ3k5UEhiWElEUC1WM0tOZlgwSUs0bFhpbmlvZS1tNE1obkFmc1ZRQ01NWElQTTVXdVA5a1JGekNaOW9tT1JvWm05SHFta01ZODFmS2NzZmtKMFg3QQ?oc=5",
-      "fonte": "SPORTinMEDIA",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "12:16",
-      "ts": 1797851801,
-      "lingua": "Tradotta IT"
     }
   ]
 }

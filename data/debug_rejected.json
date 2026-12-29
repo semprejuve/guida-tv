@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T22:03:58.417602Z",
+  "generated_at_utc": "2026-12-29T22:17:44.161681Z",
   "sample_count": 281,
   "rejected": [
     {
@@ -694,9 +694,19 @@
     },
     {
       "date": "2026-12-29",
+      "time": "23:12",
+      "sport": "Calcio",
+      "title": "Manchester City v anglické Premier League remizoval na hřišti Evertonu 0:0. Trenér hostů Maresca po chybách nepostavil brankáře Donnarummu",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
       "time": "22:31",
       "sport": "Calcio",
-      "title": "Tottenham v 18. kole Premier League doma remizoval s Brightonem 1:1. Hosté ztratili body po sérii tří výher",
+      "title": "Tottenham v 18. kole Premier League doma remizoval s Brightonem 1:1. Hosté ztratili body po sérii tří výher. Více v článku Tottenham ukončil vítěznou sérii Brightonu, remizoval s ním 1:1",
       "channel": "ČT sport Plus (iVysílání)",
       "country": "Rep. Ceca",
       "source": "ct_ivysilani_cz",
@@ -737,16 +747,6 @@
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
