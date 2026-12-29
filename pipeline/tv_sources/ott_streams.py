@@ -58,7 +58,17 @@ _MESI_MULTI: dict[str, int] = {
 _WEEKDAY_RE = re.compile(
     r"(?:segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo|"
     r"mon(?:day)?|tue(?:sday)?|wed(?:nesday)?|thu(?:rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?|"
+    r"δε[υύ]τ[εέ]ρα|τρ[ίι]τη|τετ[άα]ρτη|π[έε]μπτη|παρασκευ[ήη]|σ[άα]ββατο|κυριακ[ήη]|"
+    r"deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
     r"oggi|domani|hoje|amanh[ãa]|hoy|ma[ñn]ana|today|tomorrow)",
+    re.I,
+)
+
+_ONLY_WEEKDAY_DATE_RE = re.compile(
+    r"^(?:deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
+    r"lunedi|lunedì|martedi|martedì|mercoledi|mercoledì|giovedi|giovedì|venerdi|venerdì|sabato|domenica|"
+    r"lunes|martes|miercoles|miércoles|jueves|viernes|sabado|sábado|domingo|"
+    r"monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+\d{1,2}(?:[/.]\d{1,2})?$",
     re.I,
 )
 
@@ -89,6 +99,8 @@ def _clean_title(text: str) -> str:
 
 
 def _meaningful(title: str) -> bool:
+    if _ONLY_WEEKDAY_DATE_RE.match((title or "").strip()):
+        return False
     return len(re.sub(r"[^a-zA-Z0-9À-ÿα-ωΑ-Ωа-яА-Я]", "", title or "")) >= 4
 
 
@@ -271,6 +283,7 @@ async def fetch_rtp_play_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     ref_pt = cfg.now_local.astimezone(PT_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u, _ in urls if u in client.last_errors]
+    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
 
     for (_u, fallback_ch), html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
@@ -318,7 +331,7 @@ async def fetch_rtp_play_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
                     seen_sig.add(k)
                     out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rtp_play_pt", txt))
 
-    return out, SourceReport(key="rtp_play_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key="rtp_play_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
 # ── 2. RTVE Play / TDP Play (Spagna) ─────────────────────────────────────────
@@ -338,7 +351,6 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
         return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=0, latency_ms=0)
 
     urls = (
-        "https://www.futbolenlatv.es/canal/rtve-play",
         "https://www.rtve.es/play/directos/",
         "https://www.rtve.es/play/videos/directo/teledeporte/",
         "https://www.rtve.es/play/guiatv/",
@@ -347,11 +359,12 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
     ref_es = cfg.now_local.astimezone(ES_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
+    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
 
     for url, html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
             continue
-        is_rtve_play_page = "canal/rtve-play" in url or "directo" in url
+        is_rtve_play_page = "directo" in url
         sp = BeautifulSoup(html, "html.parser")
         _collect_json_sightings(cfg, sp, rtve_ch, ES_TZ, "rtve_play_es", seen_sig, out)
 
@@ -404,7 +417,7 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
                     seen_sig.add(k)
                     out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rtve_play_es", txt))
 
-    return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
 # ── 3. ERTFLIX / ERT2 ΣΠΟΡ / ERT Sports 1-4 (Grecia) ─────────────────────────
@@ -434,6 +447,7 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
     ref_gr = cfg.now_local.astimezone(GR_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
+    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
 
     for html in pages:
         if not isinstance(html, str) or len(html) < 400:
@@ -483,7 +497,8 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
             ev_t = _clean_title(re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", txt))
-            if not _meaningful(ev_t):
+            ev_t_tr = translate_text_it(ev_t)
+            if not _meaningful(ev_t) or not _meaningful(ev_t_tr):
                 continue
             for ch in chs:
                 k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
@@ -491,7 +506,7 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
                     seen_sig.add(k)
                     out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ertflix_gr", txt))
 
-    return out, SourceReport(key="ertflix_gr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key="ertflix_gr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
 # ── 4. Generic single-channel public OTT helper (Play RSI, iVysílání, SVT Play, ORF ON) ──
@@ -515,6 +530,7 @@ async def _fetch_generic_public_ott(
     ref_d = cfg.now_local.astimezone(local_tz).date()
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
+    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
 
     for html in pages:
         if not isinstance(html, str) or len(html) < 400:
@@ -558,7 +574,7 @@ async def _fetch_generic_public_ott(
                 seen_sig.add(k)
                 out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, source_key, txt))
 
-    return out, SourceReport(key=source_key, kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key=source_key, kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
 # ── 5. TVNZ+ (Nuova Zelanda) ──────────────────────────────────────────────────
@@ -579,6 +595,7 @@ async def fetch_tvnz_nz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[B
     pat_m = "|".join(_MESI_MULTI.keys())
     seen_sig: set[tuple[str, str]] = set()
     errs = [client.last_errors[u] for u, _, _ in urls if u in client.last_errors]
+    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
 
     for (_u, sp_name, comp_name), html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
@@ -614,7 +631,7 @@ async def fetch_tvnz_nz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[B
                 seen_sig.add(k)
                 out.append(_make_ott_sighting(cfg, ch, dt_utc, sp_name, comp_name, title, "tvnz_nz", full_blk))
 
-    return out, SourceReport(key="tvnz_nz", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+    return out, SourceReport(key="tvnz_nz", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
 async def fetch_all_ott_streams(
