@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 20:34",
+  "aggiornato": "29/12/2026 20:36",
   "totale": 65,
   "notizie": [
     {
@@ -582,20 +582,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Sportitalia si assicura i diritti tv per la Coppa d'Africa 2027",
       "titolo_orig": "",
       "riassunto": "Calcio e Finanza",
@@ -609,6 +595,20 @@
       "canali": [
         "Sportitalia"
       ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
+      "titolo_orig": "",
+      "riassunto": "Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "18/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797580800,
+      "canali": [],
       "lingua": "IT"
     },
     {
@@ -797,22 +797,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV: TV francese con beIN Sports?",
-      "titolo_orig": "Droits TV: France TV avec beIN Sports?",
-      "riassunto": "Sports.fr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVNtVUtSUkphRG1fbzhZV0ZaTU1zaHpUYXJrd1RsWmZWNXIyRF84WllrNFNna2hEZE5aVlVwWUdvNHd6Y1BfUS1ZSGJ4OTBmemlMcVRhbnIyUW9xUWhrdWNDS3cwREFxelpZWTRzd2FoVXRTVExraUo5aUlJUUxLRUhHZk4?oc=5",
-      "fonte": "Sports.fr",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "La moda F1 sponsorizza le tendenze; scena sportiva universitaria da 5,5 miliardi di dollari; La presa L1 da 300 milioni di euro di beIN",
       "titolo_orig": "F1 fashions sponsor trends; $5.5bn college sports scene; beIN’s €300m L1 grab",
       "riassunto": "Questa settimana su The SportBusiness Podcast, notizie sulla \"partnership commerciale più significativa nel rugby\" e uno sguardo ai fattori commerciali che influenzeranno la stagione di F1 2027 quando Matthew Williams si unisce a Martin Ros...",
@@ -993,6 +977,22 @@
         "ESPN"
       ],
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Ligue 1, beIN Sports si aggiudica i diritti TV in Francia fino al 2032: accordo da 1,5 miliardi",
+      "titolo_orig": "",
+      "riassunto": "Digital-News.it",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcVpZZHlPcWt4Rnd1ZWxTRzktN056aXRuMTJJeHBBdEVTa3lXQ1I1bHV0RjFuWjZLVXQzMXJuMUJaWllIWU5lSXpTS1pRd1ZpU1RTVFhlU1FHRE5aOVpLc0NUbnBiUVd0d2xRUkt4b0MteVduT3lEVXZ1ekRRQ3FGbzdVS21ZZDMzOXhYcGVwWUFYM0pzUnRLMkVLQzl6eHlFdmJoRUJqOTVpV05RUkMtODBhakRBYlplWHd1V1pxVGRkVTN0YW1qbDQtaFpyaFpVX0pEekJGNkNubmpBeWtTS2FXbw?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "22:56",
+      "ts": 1796766960,
+      "canali": [
+        "beIN Sports"
+      ],
+      "lingua": "IT"
     }
   ]
 }
