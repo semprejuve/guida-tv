@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T21:54:51.308208Z",
+  "generated_at_utc": "2026-12-29T21:57:27.979636Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 181,
+  "count": 183,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1679,13 +1679,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -2262,7 +2262,7 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_251",
@@ -2357,7 +2357,7 @@
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
@@ -2465,6 +2465,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2487,6 +2493,12 @@
       "note": "Classifica: Burnley 22ª (20 pt, -13) vs Lincoln City 20ª (22 pt, -16) • Scontro diretto • Impianto: Turf Moor (Burnley)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2511,6 +2523,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2533,6 +2551,12 @@
       "note": "Classifica: Middlesbrough 1ª (48 pt, +17) vs Bolton Wanderers 13ª (33 pt, -6) • Impianto: Riverside Stadium (Middlesbrough)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2557,6 +2581,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2580,10 +2610,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:queensparkrangers-swansea",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "EFL Championship",
+      "title": "Swansea City - Queens Park Rangers",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "venue": "Swansea.com Stadium",
+      "note": "Classifica: Swansea City 6ª (37 pt, +7) vs Queens Park Rangers 12ª (34 pt, +5) • Impianto: Swansea.com Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2603,10 +2662,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:prestonnorthend-westbrom",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "Championship",
+      "title": "West Brom - Preston North End",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2730,6 +2818,12 @@
       "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 17ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -3030,12 +3124,6 @@
         },
         {
           "channel_id": "svezia_v_sport_extra",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
