@@ -102,6 +102,7 @@ def _make_ed_sighting(
     title: str,
     source_key: str,
     raw_txt: str,
+    source_kind: str = "editorial",
 ) -> BroadcastSighting:
     dt_loc = dt_utc.astimezone(cfg.display_tz)
     t_raw_clean = _clean_unbalanced_parens(re.sub(r"\s+", " ", title).strip())
@@ -122,7 +123,7 @@ def _make_ed_sighting(
         competition=comp or sport,
         title=t_clean,
         source_key=source_key,
-        source_kind="editorial",
+        source_kind=source_kind,  # type: ignore[arg-type]
         raw_text=raw_txt[:280],
         xmltv_previously_shown=False,
         has_live_flag=True,
@@ -177,7 +178,7 @@ def _parse_date_line(low: str, ref_date: date) -> date | None:
     return None
 
 
-# ── 1. WherestheMatch (UK multi-sport + BBC iPlayer / Red Button / S4C) ──────
+# ── 1. WherestheMatch (UK multi-sport) ───────────────────────────────────────
 _WTM_HINTS: list[tuple[str, str, str]] = [
     ("BBC iPlayer", "Inghilterra", r"bbc\s*iplayer|iplayer"),
     ("BBC Red Button", "Inghilterra", r"bbc\s*red\s*button|red\s*button"),
@@ -215,20 +216,9 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     url = "https://www.wheresthematch.com/live-sport-on-tv/"
-    html = await client.get_text(
-        url,
-        timeout=10.0,
-        headers={"Accept-Language": "en-GB,en;q=0.9"},
-        impersonate=True,
-    )
+    html = await client.get_text(url, timeout=10.0, headers={"Accept-Language": "en-GB,en;q=0.9"}, impersonate=True)
     if not html or "wheresthematch" not in html.lower():
-        return out, SourceReport(
-            key="wheresthematch",
-            kind="tv_source",
-            raw_items=0,
-            latency_ms=int((time.monotonic() - t0) * 1000),
-            error=client.last_errors.get(url, ""),
-        )
+        return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, ""))
 
     sp = BeautifulSoup(html, "html.parser")
     ref_uk = cfg.now_local.astimezone(UK_TZ).date()
@@ -276,6 +266,71 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
+# ── 1b. Live-FootballOnTV (risolve Championship + Sky Sports+ con squadre reali!) ──
+async def fetch_live_footballontv_uk(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
+    t0 = time.monotonic()
+    out: list[BroadcastSighting] = []
+    urls = (
+        ("https://www.live-footballontv.com/live-championship-football-on-tv.html", "EFL Championship"),
+        ("https://www.live-footballontv.com/live-football-on-sky-sports.html", "Calcio"),
+    )
+    pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u, _ in urls), return_exceptions=True)
+    ref_uk = cfg.now_local.astimezone(UK_TZ).date()
+    seen_sig: set[tuple[str, str, str]] = set()
+    errs = [client.last_errors[u] for u, _ in urls if u in client.last_errors]
+
+    for (_u, default_comp), html in zip(urls, pages):
+        if not isinstance(html, str) or len(html) < 400:
+            continue
+        sp = BeautifulSoup(html, "html.parser")
+        cur_date = ref_uk
+        for el in sp.find_all(["div", "li", "tr"], class_=re.compile(r"(?:match-group__header|match-group|fixture|match)", re.I)):
+            cls = " ".join(el.get("class") or []).lower()
+            txt = _row_text_plain(el)
+            if not txt or len(txt) > 360:
+                continue
+            if "header" in cls or (len(txt) <= 45 and not re.search(r"\b\d{1,2}:\d{2}\b", txt)):
+                d_hit = _parse_date_line(txt.lower(), ref_uk)
+                if d_hit:
+                    cur_date = d_hit
+                continue
+            if el.find(class_=re.compile(r"fixture__teams|match__teams", re.I)) is None and " v " not in txt.lower():
+                continue
+            mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
+            if not mt:
+                continue
+            hh, mm = int(mt.group(1)), int(mt.group(2))
+            if not (0 <= hh <= 23 and 0 <= mm <= 59):
+                continue
+            teams_el = el.select_one(".fixture__teams, .match__teams")
+            comp_el = el.select_one(".fixture__competition, .match__competition")
+            ch_el = el.select_one(".fixture__channel, .match__channel")
+            comp_name = _row_text_plain(comp_el) if comp_el else default_comp
+            if re.search(r"\b(?:league\s+one|league\s+two|national\s+league|wsl|u-?21)\b", comp_name, re.I):
+                continue
+            ev_t = _row_text_plain(teams_el) if teams_el else ""
+            if not ev_t:
+                ev_t = re.sub(r"\b(?:sky\s*sports|tnt\s*sports|bbc|itv|premier\s*sports).*", "", txt, flags=re.I)
+                ev_t = re.sub(r"^\D*\d{1,2}:\d{2}\s*", "", ev_t)
+            ev_t = _clean_unbalanced_parens(re.sub(r"\s+[vV]\.?\s+", " - ", ev_t))
+            if not _has_meaningful_title(ev_t) or " - " not in ev_t:
+                continue
+            ch_txt = _row_channel_text(ch_el) if ch_el else _row_channel_text(el)
+            chs = _match_hints(cfg, ch_txt.lower(), _WTM_HINTS)
+            if not chs:
+                continue
+            dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=UK_TZ).astimezone(timezone.utc)
+            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+                continue
+            for ch in chs:
+                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+                if k not in seen_sig:
+                    seen_sig.add(k)
+                    out.append(_make_ed_sighting(cfg, ch, dt_utc, "Calcio", comp_name or default_comp, ev_t, "live_footballontv_uk", txt, source_kind="api_trusted"))
+
+    return out, SourceReport(key="live_footballontv_uk", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
+
+
 # ── 2. TV-SPORTS.fr / MediaSportif (Francia) ─────────────────────────────────
 _TVSFR_HINTS: list[tuple[str, str, str]] = [
     ("L'Équipe", "Francia", r"l['’]?[eé]quipe|chaine\s+l['’]?[eé]quipe"),
@@ -307,11 +362,7 @@ async def fetch_tvsports_fr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ref_fr = cfg.now_local.astimezone(FR_TZ).date()
-    urls = (
-        "https://tv-sports.fr/direct",
-        "https://tv-sports.fr/",
-        "https://www.mediasportif.fr/programme-tv-sport/",
-    )
+    urls = ("https://tv-sports.fr/direct", "https://tv-sports.fr/", "https://www.mediasportif.fr/programme-tv-sport/")
     pages = await asyncio.gather(*(client.get_text(u, timeout=9.0, impersonate=True) for u in urls), return_exceptions=True)
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
@@ -357,9 +408,7 @@ async def fetch_tvsports_fr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             ev_t = re.sub(
                 r"\b(?:direct|streaming|en\s+direct|canal\s*\+\s*(?:foot|sport(?:\s*360)?|live\s*\d+)?|"
                 r"bein\s*sports?\s*(?:max\s*)?\d*|l['’]?[eé]quipe|france\s*[2-4]|france\.?\s*tv|eurosport\s*[12]?|rmc\s*sport\s*[12]?)\b",
-                "",
-                ev_t,
-                flags=re.I,
+                "", ev_t, flags=re.I,
             )
             ev_t = _clean_unbalanced_parens(ev_t)
             if not _has_meaningful_title(ev_t):
@@ -373,9 +422,10 @@ async def fetch_tvsports_fr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     return out, SourceReport(key="tvsports_fr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-# ── 3. FutbolEnLaTV / DAZN App Gratis (Spagna — RTVE Play ora in ott_streams.py) ──
+# ── 3. FutbolEnLaTV / DAZN App Gratis (Spagna) ───────────────────────────────
 _ES_HINTS: list[tuple[str, str, str]] = [
     ("Teledeporte", "Spagna", r"teledeporte|\btdp\b"),
+    ("RTVE Play", "Spagna", r"rtve\s*play|tdp\s*play"),
     ("La 1", "Spagna", r"\bla\s*1(?:\s*tve)?\b"),
     ("La 2", "Spagna", r"\bla\s*2(?:\s*tve)?\b"),
     ("Cuatro", "Spagna", r"\bcuatro\b"),
@@ -394,16 +444,19 @@ async def fetch_futbolenlatv_es(client: AsyncHttpClient, cfg: AppConfig) -> tupl
         "https://www.futbolenlatv.es/",
         "https://www.futbolenlatv.es/deporte",
         "https://www.futbolenlatv.es/canal/dazn-app-gratis",
+        "https://www.futbolenlatv.es/canal/rtve-play",
     )
     pages = await asyncio.gather(*(client.get_text(u, timeout=8.0, impersonate=True) for u in urls), return_exceptions=True)
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
     dazn_free_ch = cfg.resolve_channel("DAZN App Gratis (ES)", country="DAZN Free Spagna")
+    rtve_play_ch = cfg.resolve_channel("RTVE Play", country="Spagna")
 
     for url, html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
             continue
         is_dazn_free_page = "dazn-app-gratis" in url
+        is_rtve_play_page = "rtve-play" in url
         sp = BeautifulSoup(html, "html.parser")
         cur_date = ref_es
         for el in sp.find_all(["tr", "li", "article", "div", "p"]):
@@ -432,6 +485,8 @@ async def fetch_futbolenlatv_es(client: AsyncHttpClient, cfg: AppConfig) -> tupl
             if is_dazn_free_page and dazn_free_ch and dazn_free_ch not in chs:
                 if _FREE_ES_EXPLICIT_RE.search(txt_ch) or not _PAY_ES_OVERRIDE_RE.search(txt_ch):
                     chs.append(dazn_free_ch)
+            if is_rtve_play_page and rtve_play_ch and rtve_play_ch not in chs:
+                chs.append(rtve_play_ch)
             if not chs:
                 continue
             sport = classify_sport(txt_plain, txt_plain, any(c.sport_only for c in chs), cfg.sports, chs[0].name)
@@ -440,11 +495,9 @@ async def fetch_futbolenlatv_es(client: AsyncHttpClient, cfg: AppConfig) -> tupl
             dt_utc = datetime(row_date.year, row_date.month, row_date.day, hh, mm, tzinfo=ES_TZ).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
-
             team_els = el.select(".equipo, .team, td.local, td.visitante")
             if len(team_els) == 2:
-                t1_dom = _row_text_plain(team_els[0])
-                t2_dom = _row_text_plain(team_els[1])
+                t1_dom, t2_dom = _row_text_plain(team_els[0]), _row_text_plain(team_els[1])
                 ev_t = f"{t1_dom} - {t2_dom}" if t1_dom and t2_dom else ""
             else:
                 ev_t = ""
@@ -453,11 +506,9 @@ async def fetch_futbolenlatv_es(client: AsyncHttpClient, cfg: AppConfig) -> tupl
                 ev_t = re.sub(r"\(\s*(?:ver\s+gratis|ver\s+en\s+directo|m\d+|o\d+|[\s,;/]+)*\)", "", ev_t, flags=re.I)
                 ev_t = re.sub(r"^(?:nba\s+liga\s+regular|nfl\s+liga\s+regular|liga\s+endesa\s+liga\s+regular|laliga\s+futures)\s+", "", ev_t, flags=re.I)
                 ev_t = re.sub(
-                    r"\b(?:teledeporte|la\s*[12]\s*tve|cuatro|be\s*mad|gol\s*play|esport\s*3|"
+                    r"\b(?:teledeporte|rtve\s*play|la\s*[12]\s*tve|cuatro|be\s*mad|gol\s*play|esport\s*3|"
                     r"dazn\s*(?:app\s*gratis|\d+|es)?|m\+\s*(?:basket\s*\d*|vamos|laliga)|nba\s+league\s+pass|ver\s+gratis|ver\s+partido|en\s+directo)\b",
-                    "",
-                    ev_t,
-                    flags=re.I,
+                    "", ev_t, flags=re.I,
                 )
             ev_t = _clean_unbalanced_parens(ev_t)
             if not _has_meaningful_title(ev_t):
@@ -471,11 +522,12 @@ async def fetch_futbolenlatv_es(client: AsyncHttpClient, cfg: AppConfig) -> tupl
     return out, SourceReport(key="futbolenlatv_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-# ── 4. Bola na TV (Portogallo — Benfica TV sbloccato, RTP Play in ott_streams.py) ──
+# ── 4. Bola na TV (Portogallo) ───────────────────────────────────────────────
 _PT_HINTS: list[tuple[str, str, str]] = [
     ("RTP 1", "Portogallo", r"\brtp\s*1\b"),
     ("RTP 2", "Portogallo", r"\brtp\s*2\b"),
     ("Canal 11", "Portogallo", r"canal\s*11\b"),
+    ("LiveModeTV (YouTube)", "Portogallo", r"livemode\s*tv|live\s*mode\s*tv"),
     ("Benfica TV", "Portogallo", r"\bbtv(?:\s*1)?\b|benfica\s*tv"),
     ("DAZN App Gratis (PT)", "DAZN Free Portogallo", r"dazn\s*(?:gratis|gr[áa]tis|v[êe]\s+gr[áa]tis|free|app\s*gratis)"),
     ("Eurosport 1 PT", "Portogallo", r"eurosport\s*1\b"),
@@ -490,10 +542,7 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ref_pt = cfg.now_local.astimezone(PT_TZ).date()
-    urls = (
-        "https://www.bolanatv.pt/",
-        "https://www.bolanatv.pt/canais",
-    )
+    urls = ("https://www.bolanatv.pt/", "https://www.bolanatv.pt/canais")
     pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
@@ -537,8 +586,7 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             ev_t = re.sub(r"^\D*\d{1,2}[:h]\d{2}\s*", "", txt_plain, flags=re.I)
             ev_t = re.sub(r"\b(?:rtp\s*(?:1|2|play)|canal\s*11|sport\s*tv\s*(?:nba|\d+)|dazn\s*\d*|btv\s*1?|benfica\s*tv|direto|ao\s*vivo|gr[áa]tis)\b", "", ev_t, flags=re.I)
             ev_t = re.sub(r"\b(?:liga\s+portugal|premier\s+league|la\s+liga|serie\s+a|bundesliga|ligue\s+1|ta[çc]a\s+de\s+portugal|ta[çc]a\s+da\s+liga)\s*$", "", ev_t, flags=re.I)
-            ev_t = re.sub(r"\s+x\s+", " - ", ev_t)
-            ev_t = _clean_unbalanced_parens(ev_t)
+            ev_t = _clean_unbalanced_parens(re.sub(r"\s+x\s+", " - ", ev_t))
             if not _has_meaningful_title(ev_t):
                 continue
             for ch in chs:
@@ -555,6 +603,7 @@ async def fetch_all_eu_guides(
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
     res = await asyncio.gather(
         fetch_wheresthematch(client, cfg),
+        fetch_live_footballontv_uk(client, cfg),
         fetch_tvsports_fr(client, cfg),
         fetch_futbolenlatv_es(client, cfg),
         fetch_bolanatv_pt(client, cfg),
