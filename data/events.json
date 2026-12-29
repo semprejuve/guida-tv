@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T19:15:22.873124Z",
+  "generated_at_utc": "2026-12-29T19:18:14.284490Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 197,
@@ -146,18 +146,6 @@
       "note": "Record: Washington Capitals (21-15-0) vs Edmonton Oilers (28-9-4) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",

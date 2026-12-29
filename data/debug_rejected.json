@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T19:15:22.873124Z",
-  "sample_count": 271,
+  "generated_at_utc": "2026-12-29T19:18:14.284490Z",
+  "sample_count": 269,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -806,7 +806,7 @@
       "date": "2026-12-29",
       "time": "12:50",
       "sport": "Cricket",
-      "title": "Live & Upcoming Cricket",
+      "title": "Auckland Aces v Northern Brave M",
       "channel": "TVNZ+",
       "country": "Nuova Zelanda",
       "source": "tvnz_nz",
@@ -1073,16 +1073,6 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-29",
-      "time": "05:15",
-      "sport": "Boxe",
-      "title": "Kick-boxing: K1 World Max",
-      "channel": "FightKlub PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
       "date": "2026-12-30",
       "time": "02:00",
       "sport": "Boxe",
@@ -1118,16 +1108,6 @@
       "sport": "Boxe",
       "title": "Kick-boxing: K-1 Dontaku",
       "channel": "FightKlub PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "03:05",
-      "sport": "Boxe",
-      "title": "Boks: Gala w Hermosillo - waga superlekka: Jose Luis Hernandez Lopez - Luis Carlo Armenta Cota",
-      "channel": "TVP Sport",
       "country": "Polonia",
       "source": "epg:Polonia",
       "reason": "missing_live_tag"
@@ -1554,6 +1534,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Basket",
+      "title": "mężczyzn: EuroCup - mecz: WKS Śląsk Wrocław - NINERS Chemnitz",
+      "channel": "Polsat Sport 2",
+      "country": "Polonia",
+      "source": "epg:Polonia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
       "time": "15:50",
       "sport": "Calcio",
       "title": "Calcio: Mistrzostwa świata 2026 - mecz półfinałowy: Anglia - Argentyna",
@@ -1610,16 +1600,6 @@
       "channel": "NBA TV",
       "country": "USA",
       "source": "epg:USA",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Basket",
-      "title": "Türkiye Sigorta Basket Süper Ligi",
-      "channel": "beIN Sports Haber",
-      "country": "Turchia",
-      "source": "epg:Turchia",
       "reason": "block_keyword"
     },
     {
@@ -2304,16 +2284,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "10:45",
-      "sport": "Hockey su ghiaccio",
-      "title": "Eishockey: Svenska Hockeyligan: 25. Spieltag: Skelleftea AIK – Lulea Hockey",
-      "channel": "Sportdigital1+",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
       "time": "15:00",
       "sport": "Sci Alpino",
       "title": "Ski alpin: Weltcup: Super-G uomini",
@@ -2363,16 +2333,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-29",
-      "time": "13:15",
-      "sport": "Calcio",
-      "title": "Fußball: Premier League: 17. Spieltag: Newcastle United – Manchester City",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
       "date": "2026-12-30",
       "time": "09:05",
       "sport": "Calcio",
@@ -2417,6 +2377,26 @@
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
+      "channel": "Sky Sport F1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "17:00",
+      "sport": "Motorsport",
+      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
+      "channel": "Sky Sport F1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "sport": "Motorsport",
+      "title": "Motorsport: Porsche-Supercup: Rennen – GP Belgien",
       "channel": "Sky Sport F1 DE",
       "country": "Germania",
       "source": "epg:Germania",
