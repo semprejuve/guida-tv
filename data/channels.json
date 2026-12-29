@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T21:29:16.538698+00:00",
+  "generated_at_utc": "2026-12-29T21:41:34.183196+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -4850,6 +4850,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.tvazteca.com/azteca7/envivo"
+    },
+    {
+      "id": "messico_fox_tubi_mx",
+      "name": "FOX (Tubi MX)",
+      "country": "Messico",
+      "tz": "America/Mexico_City",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tubitv.com/es-mx"
     },
     {
       "id": "messico_las_estrellas",

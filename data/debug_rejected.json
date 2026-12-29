@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T21:29:16.538698Z",
+  "generated_at_utc": "2026-12-29T21:41:34.183196Z",
   "sample_count": 282,
   "rejected": [
     {
@@ -704,6 +704,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "22:31",
+      "sport": "Calcio",
+      "title": "Tottenham v 18. kole Premier League doma remizoval s Brightonem 1:1. Hosté ztratili body po sérii tří výher",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
       "time": "21:29",
       "sport": "NBA",
       "title": "Hvězdný pivot Anthony Davis po necelém roce opět mění v NBA dres a míří z Washingtonu do Golden State. Wizards výměnou za něj obdrží vyhlášeného obránce Draymonda Greena",
@@ -737,16 +747,6 @@
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
