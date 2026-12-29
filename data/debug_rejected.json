@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T22:00:29.869269Z",
-  "sample_count": 282,
+  "generated_at_utc": "2026-12-29T22:03:58.417602Z",
+  "sample_count": 281,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -673,16 +673,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-29",
-      "time": "23:45",
-      "sport": "Calcio",
-      "title": "Calcio | Pagosmio Kypello K17 | Ispania – Senegali | A' Imitelikos",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2026-12-30",
       "time": "10:00",
       "sport": "Calcio",
@@ -747,6 +737,16 @@
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "sport": "Calcio",
+      "title": "Liverpool, Football and Music",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1701,16 +1701,6 @@
       "country": "Nuova Zelanda",
       "source": "epg:Nuova Zelanda",
       "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:00",
-      "sport": "Pallavolo",
-      "title": "League | Milonas – PAOK | 10i Agonistiki",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "history_replay"
     },
     {
       "date": "2026-12-30",

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T22:00:29.869269Z",
+  "generated_at_utc": "2026-12-29T22:03:58.417602Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 183,
+  "count": 181,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -556,29 +556,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "pallamano:2026-12-29:ionia-paok",
-      "start_utc": "2026-12-29T09:00:00Z",
-      "end_utc_est": "2026-12-29T10:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "10:00",
-      "sport": "Pallamano",
-      "competition": "Pallamano",
-      "title": "PAOK - Ionia",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -1476,35 +1453,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2026-12-29:indiawomen-southafricawomen",
-      "start_utc": "2026-12-29T16:00:00Z",
-      "end_utc_est": "2026-12-29T23:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "17:00",
-      "sport": "Cricket",
-      "competition": "India Women tour of South Africa 2026/27 • Day 1",
-      "title": "South Africa Women - India Women",
-      "home": "South Africa Women",
-      "away": "India Women",
-      "venue": "Senwes Park, Potchefstroom",
-      "note": "Impianto: Senwes Park, Potchefstroom",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -2577,7 +2525,7 @@
       "home": "Millwall",
       "away": "Portsmouth",
       "venue": "The Den",
-      "note": "Classifica: Millwall 15ª (30 pt, -3) vs Portsmouth 16ª (30 pt, -3) • Scontro diretto • Impianto: The Den (London)",
+      "note": "Classifica: Millwall 16ª (30 pt, -3) vs Portsmouth 17ª (30 pt, -3) • Scontro diretto • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2815,7 +2763,7 @@
       "home": "Birmingham City",
       "away": "Cardiff City",
       "venue": "St. Andrew's Stadium",
-      "note": "Classifica: Birmingham City 5ª (39 pt, +13) vs Cardiff City 17ª (28 pt, -2) • Impianto: St. Andrew's Stadium (Birmingham)",
+      "note": "Classifica: Birmingham City 5ª (39 pt, +12) vs Cardiff City 15ª (31 pt, -1) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2829,12 +2777,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "usa_cbs_sports_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -6549,6 +6491,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
       "end_utc_est": "2026-12-31T02:35:00Z",
@@ -7610,29 +7575,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"

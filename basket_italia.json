@@ -1,7 +1,19 @@
 {
-  "aggiornato": "29/12/2026 23:02",
+  "aggiornato": "29/12/2026 23:05",
   "totale": 35,
   "notizie": [
+    {
+      "titolo": "Reyer Venezia, Spahija: “Vittoria di cuore, abbiamo avuto fiducia in noi stessi”",
+      "riassunto": "Coach Neven Spahija ha commentato così la vittoria della Reyer Venezia in EuroCup contro La Laguna Tenerife. Le parole di Spahija: “Congratulazioni alla mia squadra per aver vinto una partita molto difficile. Ci sono tante cose da migliorare, ma con molto cuore e credendo in noi stessi abbiamo meritato la vittoria. L’unico grande...",
+      "url": "https://sportando.basketball/reyer-venezia-spahija-vittoria-di-cuore-abbiamo-avuto-fiducia-in-noi-stessi/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "23:04",
+      "ts": 1798581858
+    },
     {
       "titolo": "Il Partizan Belgrado domina lo Zalgiris Kaunas con un grande Carlik Jones",
       "riassunto": "Il Partizan Belgrado ha conquistato una netta vittoria contro lo Zalgiris Kaunas in EuroLeague, sfida che è terminata con il risultato finale di 88-76. I serbi hanno allungato sin dal primo tempo nel punteggio, trovando anche le venti lunghezze di vantaggio al termine del primo tempo. Per il Partizan Belgrado, che ha ora un record di...",
@@ -111,18 +123,6 @@
       "ts": 1798575689
     },
     {
-      "titolo": "Il Fenerbahce domina il secondo quarto, poi gestisce: sconfitto il Panathinaikos",
-      "riassunto": "Il Fenerbahce ha conquistato la vittoria in EuroLeague nel big match contro il Panathinaikos. Il risultato finale è 76-72 ed è maturato al termine di una sfida equilibrata, in cui i turchi hanno però piazzato un parziale di 18-7 nel secondo periodo, riuscendo poi a gestire il vantaggio accumulato. Per il Fenerbahce, che ha ora un...",
-      "url": "https://sportando.basketball/il-fenerbahce-domina-il-secondo-quarto-poi-gestisce-sconfitto-il-panathinaikos/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "20:59",
-      "ts": 1798574396
-    },
-    {
       "titolo": "Basket femminile: Schio non smette di vincere, batte Venezia e fa sua la Supercoppa Italiana",
       "riassunto": "Ancora, inevitabilmente Famila Schio. La squadra allenata da Giorgios Dikaioulakos vince il suo primo trofeo della stagione, battendo l’Umana Reyer Venezia per 74-62 nella finale della Supercoppa Italiana 2026 al PalaRomare. Il trio decisivo, per le padrone di casa, è quello formato da Maria Conde, Mariam Coulibaly e Costanza Verona,...",
       "url": "https://www.oasport.it/2026/12/basket-femminile-schio-non-smette-di-vincere-batte-venezia-e-fa-sua-la-supercoppa-italiana/",
@@ -145,6 +145,18 @@
       "data_str": "29/12/2026",
       "ora_str": "20:28",
       "ts": 1798572490
+    },
+    {
+      "titolo": "APU PrimaCassa FVG Udine vs Allianz Derthona Girone A",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0NCN0VtNDM3SVNsd0NDSkpqckpTUkpCcGQ3TTF1cXZZNEhxaWozTXlMVlpMWGtBRDdxQXc1WmU0a0JyN0xWamRZbW0wRTM4TExsQ29WM3FUQU8yeHB4SHpucHBmT3dxdnF4bkZUWi0tSlJOQ2xSVnB5SFFXWGlmVHl4QnZKMXBTT1dxcXRoSEpVeGIzaHc?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "18:11",
+      "ts": 1798564273
     },
     {
       "titolo": "Basket: Virtus Bologna-Olimpia Milano, il derby d’Eurolega vale un pezzo di play-in",
@@ -409,18 +421,6 @@
       "data_str": "28/12/2026",
       "ora_str": "09:00",
       "ts": 1798444800
-    },
-    {
-      "titolo": "Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTBBc3F0SlNrNlhzZ29kRThJUnJ5YlJxX21DNjloSDg4Q1JjQkMyRWpmTVpMZU83bTNGbTRJVXhJT2RCdEVqdzRuVTlxcUFtb3N0OXhfeUhNM2RGX1lZaV84bnFBZnk2U3VLQk9IdjdPbDVUQ0dlSXhWSU90TXp0VHRGbHVMZE5YVUZUSg?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "08:22",
-      "ts": 1798442528
     }
   ]
 }
