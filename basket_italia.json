@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 22:59",
+  "aggiornato": "29/12/2026 23:02",
   "totale": 35,
   "notizie": [
     {
@@ -145,18 +145,6 @@
       "data_str": "29/12/2026",
       "ora_str": "20:28",
       "ts": 1798572490
-    },
-    {
-      "titolo": "APU PrimaCassa FVG Udine vs Allianz Derthona Girone A",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0NCN0VtNDM3SVNsd0NDSkpqckpTUkpCcGQ3TTF1cXZZNEhxaWozTXlMVlpMWGtBRDdxQXc1WmU0a0JyN0xWamRZbW0wRTM4TExsQ29WM3FUQU8yeHB4SHpucHBmT3dxdnF4bkZUWi0tSlJOQ2xSVnB5SFFXWGlmVHl4QnZKMXBTT1dxcXRoSEpVeGIzaHc?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "18:11",
-      "ts": 1798564273
     },
     {
       "titolo": "Basket: Virtus Bologna-Olimpia Milano, il derby d’Eurolega vale un pezzo di play-in",
@@ -421,6 +409,18 @@
       "data_str": "28/12/2026",
       "ora_str": "09:00",
       "ts": 1798444800
+    },
+    {
+      "titolo": "Pallacanestro Trieste vs Dolomiti Energia Trentino 13° Giornata",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTBBc3F0SlNrNlhzZ29kRThJUnJ5YlJxX21DNjloSDg4Q1JjQkMyRWpmTVpMZU83bTNGbTRJVXhJT2RCdEVqdzRuVTlxcUFtb3N0OXhfeUhNM2RGX1lZaV84bnFBZnk2U3VLQk9IdjdPbDVUQ0dlSXhWSU90TXp0VHRGbHVMZE5YVUZUSg?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "08:22",
+      "ts": 1798442528
     }
   ]
 }
