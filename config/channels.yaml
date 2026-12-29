@@ -275,7 +275,7 @@ countries:
       "La 1": {tier: free, link: "https://www.rtve.es/play/videos/directo/la-1/", ids: ["la.1.es"]}
       "La 2": {tier: free, link: "https://www.rtve.es/play/videos/directo/la-2/", ids: ["la.2.es"]}
       "Teledeporte": {tier: free, sport_only: true, link: "https://www.rtve.es/play/videos/directo/teledeporte/", aliases: ["tdp"], ids: ["teledeporte.es"]}
-      "RTVE Play": {tier: free, sport_only: true, link: "https://www.rtve.es/play/directo/deportes/", aliases: ["rtve play", "tdp play", "rtve play deportes"]}
+      "RTVE Play": {tier: free, sport_only: true, link: "https://www.rtve.es/play/directos/", aliases: ["rtve play", "tdp play", "rtve play deportes"]}
       "Cuatro": {tier: free, link: "https://www.mitele.es/directo/cuatro/", aliases: ["cuatro hd"], ids: ["cuatro.es", "cuatro.hd.es"]}
       "Be Mad": {tier: free, link: "https://www.mitele.es/directo/bemad/", aliases: ["bemad", "be mad hd"], ids: ["bemad.es", "be.mad.es"]}
       "Mediaset Infinity ES": {tier: free, link: "https://www.mitele.es/", aliases: ["mitele", "mediaset infinity espana"]}
