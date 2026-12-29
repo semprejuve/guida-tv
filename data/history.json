@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T18:13:39.958258Z",
+  "updated_at_utc": "2026-12-29T18:17:30.037965Z",
   "retention_days": 30,
-  "count": 396,
+  "count": 404,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -848,6 +848,18 @@
       "start_utc": "2026-12-29T08:45:00Z"
     },
     {
+      "sig": "pallamano|ionia-paok|",
+      "start_utc": "2026-12-29T09:00:00Z"
+    },
+    {
+      "sig": "pallavolo|aothiras-panionios|",
+      "start_utc": "2026-12-29T09:00:00Z"
+    },
+    {
+      "sig": "pallavolo|milonas-paok|",
+      "start_utc": "2026-12-29T09:00:00Z"
+    },
+    {
       "sig": "sci alpino|dachsteinwestgosau-scialpino|",
       "start_utc": "2026-12-29T09:00:00Z"
     },
@@ -888,6 +900,18 @@
       "start_utc": "2026-12-29T14:10:00Z"
     },
     {
+      "sig": "pallavolo|kifisia-olympiacos|",
+      "start_utc": "2026-12-29T15:00:00Z"
+    },
+    {
+      "sig": "pallavolo|ofi-panionios|",
+      "start_utc": "2026-12-29T15:00:00Z"
+    },
+    {
+      "sig": "pallavolo|triti2912|",
+      "start_utc": "2026-12-29T15:00:00Z"
+    },
+    {
       "sig": "salto con gli sci|garamaschilehs137-oberstdorf|m",
       "start_utc": "2026-12-29T15:30:00Z"
     },
@@ -909,6 +933,14 @@
     },
     {
       "sig": "basket|femminile|w",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|foinikassyrou-panionios|",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|tetarti3012|",
       "start_utc": "2026-12-29T17:30:00Z"
     },
     {

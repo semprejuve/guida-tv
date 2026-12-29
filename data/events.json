@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T18:13:39.958258Z",
+  "generated_at_utc": "2026-12-29T18:17:30.037965Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 171,
+  "count": 179,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -556,6 +556,75 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallamano:2026-12-29:ionia-paok",
+      "start_utc": "2026-12-29T09:00:00Z",
+      "end_utc_est": "2026-12-29T10:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "10:00",
+      "sport": "Pallamano",
+      "competition": "Pallamano",
+      "title": "PAOK - Ionia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:milonas-paok",
+      "start_utc": "2026-12-29T09:00:00Z",
+      "end_utc_est": "2026-12-29T11:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "10:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Milonas - PAOK",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:aothiras-panionios",
+      "start_utc": "2026-12-29T09:00:00Z",
+      "end_utc_est": "2026-12-29T11:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "10:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Panionios - AO Thiras",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1255,6 +1324,75 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-29:kifisia-olympiacos",
+      "start_utc": "2026-12-29T15:00:00Z",
+      "end_utc_est": "2026-12-29T17:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Olympiacos - Kifisia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:ofi-panionios",
+      "start_utc": "2026-12-29T15:00:00Z",
+      "end_utc_est": "2026-12-29T17:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Panionios - OFI",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:triti2912",
+      "start_utc": "2026-12-29T15:00:00Z",
+      "end_utc_est": "2026-12-29T17:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Triti 29/12",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_sports_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "salto_con_gli_sci:2026-12-29:4_trampolini_gara_maschile_hs137_oberstdorf_m",
       "start_utc": "2026-12-29T15:30:00Z",
       "end_utc_est": "2026-12-29T17:10:00Z",
@@ -1459,6 +1597,52 @@
       "broadcasts": [
         {
           "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:foinikassyrou-panionios",
+      "start_utc": "2026-12-29T17:30:00Z",
+      "end_utc_est": "2026-12-29T19:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Foinikas Syrou - Panionios",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:tetarti3012",
+      "start_utc": "2026-12-29T17:30:00Z",
+      "end_utc_est": "2026-12-29T19:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Tetarti 30/12",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_sports_3",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T18:13:39.958258Z",
+  "generated_at_utc": "2026-12-29T18:17:30.037965Z",
   "sample_count": 271,
   "rejected": [
     {
@@ -634,6 +634,46 @@
     },
     {
       "date": "2026-12-29",
+      "time": "11:40",
+      "sport": "Football Americano",
+      "title": "Triti 29/12",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "sport": "Calcio",
+      "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki 11:00 - Tetarti 30/12",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Football Americano",
+      "title": "Tetarti 30/12",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "sport": "Football Americano",
+      "title": "Protathlima Amerikanikou Podosfairou NFL | Agonas 9 20:00 - Kyriaki 03/01",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
       "time": "00:00",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
@@ -714,46 +754,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Champions League: Messi tutti i gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "02:15",
-      "sport": "Calcio",
-      "title": "Roma - Juventus",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "07:45",
-      "sport": "Calcio",
-      "title": "Ep.8",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "13:30",
       "sport": "Ciclismo",
       "title": "UCI Cyclo-Cross",
@@ -770,6 +770,36 @@
       "channel": "TNT Sports 2",
       "country": "Inghilterra",
       "source": "wheresthematch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:57",
+      "sport": "Cricket",
+      "title": "sci - coppa del mondo Qualche imprecisione di troppo per Odi, ma è comunque podio La gara di Marco Odermatt",
+      "channel": "RSI Play",
+      "country": "Svizzera",
+      "source": "rsi_play_ch",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:50",
+      "sport": "Cricket",
+      "title": "Auckland Aces v Northern Brave M",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:35",
+      "sport": "Cricket",
+      "title": "Northern Brave (W) v Central Hinds",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -967,36 +997,6 @@
       "time": "04:00",
       "sport": "Sci Alpino",
       "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "05:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "12:30",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "21:30",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2174,6 +2174,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "16:00",
+      "sport": "Pallavolo",
+      "title": "League | Milonas – PAOK | 10i Agonistiki 17:00 - Triti 29/12",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
       "time": "08:30",
       "sport": "NBA",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
@@ -2407,16 +2417,6 @@
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
-      "channel": "Sky Sport F1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "sport": "Motorsport",
-      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
       "channel": "Sky Sport F1 DE",
       "country": "Germania",
       "source": "epg:Germania",
