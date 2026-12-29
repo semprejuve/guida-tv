@@ -1,6 +1,6 @@
 {
-  "aggiornato": "29/12/2026 21:55",
-  "totale": 45,
+  "aggiornato": "29/12/2026 21:59",
+  "totale": 43,
   "notizie": [
     {
       "titolo": "Ritiri del cavo di rinuncia della settimana 17 - Tavola rotonda del fantasy football dello staff di RotoBaller (2026)",
@@ -29,19 +29,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Payton Pritchard riempie il foglio delle statistiche dalla panchina lunedì contro i Cavaliers",
-      "titolo_orig": "Payton Pritchard fills stat sheet off bench Monday against Cavaliers",
-      "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTEdXQ1hfTTR5MnBwNzdkOEh1RTQwdWdjV0xscjZKMDVzd2Q1NjlBdjA3dDdWTzRzQ2M1LWo5WGlZcmFXckRUSFZTeDl3UF9oLTBDZ1NtR3lzTm13T1Z3TFJ4MDJFSXMzZVVHUE1ESnhtZHNWR21POWtjUV95dFZkYWpMdDJCZVZqcFEtZEc5dlRHMW41T3N3bkhUZExkajZ0VWx5aUhBakVjZmJDRXR5NnRWLU5JaDjSAbwBQVVfeXFMT3JPVHd6bHVEc0VEVTU1bGRYTWtraHpQNVZva05oVWlVMFhzNlIzbUhBQVdBRmRYNVd2RHpoVU1OT29zU0dZM0lYUzFBRTVYcDQ2NUVUaHhPd2g4ODhaVUFhYVZnWWFXWHNScGxhbHZYSTFLMmNZN0VBR0Fmbi1sUnhZOXdWc1dxR1plcklqdUZYc2o0V0xtbE9JOW93ZzJncFpyYkYzNWNGQWswUkFxYmJGQWs1SXVqTUdjTnE?oc=5",
-      "fonte": "FantasyPros",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "21:17",
-      "ts": 1798575455,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Aggiornamento sugli infortuni nel Fantasy Football: Jahmyr Gibbs è pronto a giocare nel Fantasy Championship a seguito di una contusione all'anca",
       "titolo_orig": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
       "riassunto": "Lo sport illustrato",
@@ -65,6 +52,19 @@
       "data_str": "29/12/2026",
       "ora_str": "21:10",
       "ts": 1798575038,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Hub delle classifiche del Fantasy Football della settimana 17: consigli per aiutarti con le tue domande su inizio/seduta",
+      "titolo_orig": "Week 17 Fantasy Football Rankings Hub: Advice to help with your start/sit questions",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUhhbXNoOWVUMFNDTFF5OFZMWTBPQTdwU0stQjU3WVJEUm53SUJQLVF0Q2FUQVI5cU1uOUVJTmtobHcyMXZQb1l1SmNyekc1NlM1dDdVZTl1YmV4Ty0tVVhMYXVrZjZNWFVxd1k4bFMzMjlIbFFIS3g1bzJVaXM4aTRVYi00RXZWUXhLN0VVZm1tSFJkYnJlLXJGb0pPR1pqLUgzNFc5SjRTdGp6allEQ1JOZXNHUzRTRlhzR2psU1JSOV8xT3Q0aE8yY19jQ1dEWHow?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "20:46",
+      "ts": 1798573574,
       "lingua": "Tradotta IT"
     },
     {
@@ -107,42 +107,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche Kicker Fantasy Football della settimana 17 di Justin Boone",
-      "titolo_orig": "Justin Boone's Week 17 Fantasy Football Kicker Rankings",
+      "titolo": "Classifiche FLEX del Fantasy Football della settimana 17 di Justin Boone",
+      "titolo_orig": "Justin Boone's Week 17 Fantasy Football FLEX Rankings",
       "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEZoWE1RRHY4UXJLc3ZWeGpOeXBqX3RuVnp2ZGJTY3dOeHJSd2Ywb2xvX1hEQ3BvNGM4NkFPeG51N3ZFWlpnV01nSTMwT25MdGtZNXFsclQ0MWxWRTlEM2lRVWpXUDZrZFdnaXpoM2pNWTZ3M1I0akpRV1JSM212RV9fMTVUVFVJQ1g1STNZWFRUWGF0UVNieHlEWEdGZjREdTkyUUtBZHRJN0pyU3hv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzI2MndWSjVqbHFBUHFTdEhXSUhRYTY3Y1E1QVpkWXI2S0tBU29iRzQ4YmlxVlJLZjNUNjRSaU5DQTJ0SW53eTNlUXpGNVBEc1RCR29YdzBwbExmS21aa09ONmZSdTVCczBDUXZYOVpnZmlkbVRCaTMtbDk4TnY5bXlLQXFLLTlrZVp3NkVmMGJmTW13ajZBUjRVNGczdFVmTF9aZW9OWGJhMkpf?oc=5",
       "fonte": "Yahoo Sports",
       "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "20:24",
-      "ts": 1798572272,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Anthony Davis viene ceduto a Warriors: Fantasy Basketball Fallout",
-      "titolo_orig": "Anthony Davis Traded to Warriors: Fantasy Basketball Fallout",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSE5Wb3N3RjlqLXhrVGI1cy1RMzVvV0pvTkEzR3BMRnNmZE5EWDFtZ0xSQVdZUi10OEk3VGoxQk9QZTk3UW9IYU5OdVJ3cEtpT01La2FjZzhwUmIyQXh6Qk0yTkhXZTUwTndKNHVQQUxjZkFBUzJrNFc2RDZWVFduVmpMMlJkakVoYTJJaUhDVW0zd0lKbEdyRlVEMEUyLXhDQkQxVzN0RXZTOFBvQk52Vmt4MlhpZw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "20:04",
-      "ts": 1798571059,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Fantasy Basketball Risers: Brandin Podziemski, Jared McCain tra i giocatori di tendenza",
-      "titolo_orig": "Fantasy Basketball Risers: Brandin Podziemski, Jared McCain among players trending up",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVJlLW9FWml4QlI3dUJRaFJ1S1g4aEdURkhzMFpocTJxT3pZQ2FMZlU5U3I0Q3VGTXJ1RUhaNGNkNkdCTXNud0Yxc3VMcFBXQWdBc2thNzV4S3k3elpMc1N5WXB6dWVZWkNZRWs2MWh5bUpLM1BIa3p1MUM0ZXFQZHkyXzNpdmVTdW5PYXhJVVczOGNQckRSdnJZeFlKLUNZLWc?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "19:56",
-      "ts": 1798570601,
+      "ts": 1798572270,
       "lingua": "Tradotta IT"
     },
     {
@@ -185,42 +159,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: Stephen Curry ottiene risultati MRI incoraggianti",
-      "titolo_orig": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
-      "riassunto": "Lo sport illustrato",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFRzRWFUQnZzRFE3T0Q4dGFPZHQzRmFDWGtoMWZSZ29jb05Kdy1CSDFqbWtZMFpwN09VdUpha2lVRTU3OWIxNEZlZ1JBS3IzZXRFSmlzMnBzc2pYQVZHMjVEd0ZqTjlmZmZ4N3hOdXpGMlZaOEJoQTJMRFBFclRxS1c5cGpzdm5FVVR3Unk0bks3WnRzSGJhSWU0LVVSTUNVbHhiVjk5bWNUbGhkS0JHMWZfbzVneDg?oc=5",
-      "fonte": "Sports Illustrated",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "19:30",
-      "ts": 1798569006,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Fantasy Basketball: squillo nel 2027 con note su tutte le 30 squadre NBA",
-      "titolo_orig": "Fantasy Basketball: Ringing in 2027 with notes on all 30 NBA teams",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRFNvNlAxbWZJZXlRMHNSX1RRNVo4dU4wNVJvNzNtQ0dHUDhpZlRObW1uV1ZEbkRGNmVIMlM4SUFCNkFSYnNvdWdfT05LU3F6ZUtBUm9lY08tdm1pN3FmREVEN19ERzRWVUJDcHdVc3ROWkxyWlpZdjB2bUlnVXhBeFd0VlpzVUVhOVAyd2tnYW9iRW0wSTRaVlVueTlrQnJ3MmpXZVZ3dTdham9mZERSbkhrb2dOMHJFdnN0S1pR?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "19:07",
-      "ts": 1798567677,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Classifiche Fantasy Football RB settimana 17: Javonte Williams, Sean Tucker, Quinshon Judkins in testa",
-      "titolo_orig": "Week 17 Fantasy Football RB Rankings: Javonte Williams, Sean Tucker, Quinshon Judkins Lead",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3NTQmhrMlN5VmFsT21VdGUtb05CM2tjYkFZTlpMREdodEdNQkxpaHJabEp6U0N0dzhhTmNRLWo5SDFTZkRiZnFfR3dPV2dpYVREaXVGSFhOZjIteHR4dEI4enpsVHEtdENxWWxpa25SWTZTQzlQajR3VU5hYjdMWnNCRGNZbnUwX1E?oc=5",
-      "fonte": "Yahoo Sports",
+      "titolo": "Classifiche kicker della settimana 16 per il Fantasy Football: aggiornamenti del fine settimana",
+      "titolo_orig": "Week 16 Kicker Rankings for Fantasy Football: Weekend Updates",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl80NWhxb1dOaWRVaFZaLXoxbFBsbWtqMHpVaDJDX3lraEllaW90RUpMVGdOOFBXY0V6dHNCUU1JY0c4ajFzVGc0bTE3MDhkNkdBTzRGRFBiRU1FVXViRjFyTDh1Z3JCUktfWVFHSlhpdzJuVjlFNHNBeDQ5VXltUkFIMU5qSXowdnU1RWlDYzNYNGNFbFgydE5RTWxnWmtLeFV4TA?oc=5",
+      "fonte": "RotoBaller",
       "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "19:06",
-      "ts": 1798567589,
+      "ora_str": "19:20",
+      "ts": 1798568457,
       "lingua": "Tradotta IT"
     },
     {
@@ -237,16 +185,29 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Quaderno di fantasy basket: Karabell su Towns, Gobert, Lendeborg e altro ancora",
-      "titolo_orig": "Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
-      "riassunto": "ESPN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU3BjZTVxc19pakkwdG4tcUVDNXJ5ZGoxdUFZMVZzTXNlX0hVWFRnUDZaNkg2cF9tZnZHYm92cWZTYWJGdHppSUQxSjBrcVhTRFBHMmd0TWNaNDJLRWQ3aVBtRHFJdk1VT01PMUw0TFduX2JvazRQbVhPNTZYQ3NTZHJCVFYyeXFadEdDc1RCTllFS1U0dVNPSVdSaU1RaEJs?oc=5",
-      "fonte": "ESPN",
-      "categoria": "🏀 Fantasy NBA",
+      "titolo": "I New Orleans Saints potrebbero decidere i campionati di fantasy football nella settimana 17?",
+      "titolo_orig": "Could the New Orleans Saints decide fantasy football championships in Week 17?",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOVktOUFiSlB5VUt1dTFFamhrXzFwVTJvc255NGJ0MFhqb3ZpVEtJbUxqU1E1MWdRQjhQTnBsSXh3a3hOcE53Xy0wcWFSM2U0azVnWVAtaThNSXJMSGdWYUFMRGd4UEh4VWhvU0dEdUFPU19kODZNcE81Wng0ZS1xTHV0TGlOQzlXSFpLTDQ5cGlZeW9BaXVzRmI2czhVM0VrSV90SjhRX05IOWs4alhJaS1hbm9HaDdxSzdvcmh4NkRHTXZ3b2pHbkhLYTJhQQ?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "18:30",
-      "ts": 1798565400,
+      "ora_str": "18:26",
+      "ts": 1798565173,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Missione delle finali del Fantasy Football: di quali QB, RB e WR rischiosi puoi fidarti nella settimana 17?",
+      "titolo_orig": "Fantasy Football Finals Mission: Which risky QBs, RBs and WRs can you trust in Week 17?",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYWZPb1BFN2tZdzBpVTZJaTJoUDdWSlpmUVh2bFl6T1J3aTJ0LU1PYW9UZC1OdzJQd2h4ZW9pSFlHRXhhNkNzTEVrLWppNWJMQ2xRSnJEUFJHcXFHYTJYSzBVMjVtQ1dPMWFlaDFCTmE2QTVOOG9BZlpOd0RsQWJwbWx2WlRZVzllRTJNSmRIZGpuSDI1OVJVdnhNdWx1Q3BlbjltTkU0aXBSVzNSYnRxeXhOMFpKTXRYc01penlMckpzdmxZVHA2R2xiVEVuLWZfNnZnUkFDVQ?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "18:07",
+      "ts": 1798564026,
       "lingua": "Tradotta IT"
     },
     {
@@ -293,6 +254,19 @@
       "titolo_orig": "The Cut List - Time to Let Go? Who to Drop for Fantasy Football Week 17",
       "riassunto": "È l'ultima settimana della stagione del fantasy football: la settimana del campionato. È tutto ciò che abbiamo suonato negli ultimi quattro mesi.",
       "url": "https://www.rotoballer.com/who-to-drop-for-fantasy-football-week-17-2026/2033639",
+      "fonte": "RotoBaller",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "17:08",
+      "ts": 1798560503,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Chi eliminare per la settimana 17 del Fantasy Football? (2026)",
+      "titolo_orig": "Who to Drop for Fantasy Football Week 17? (2026)",
+      "riassunto": "RotoBalls",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2llNVFuUGRaRXBJSUJNYjdZZVl2RzZDTGlXcDY1VWFjTno4d1RHR3RiU3NUekk4R2tNNzh0UDZmekxTX2x6d210NFAtX0lxTGVxVEtDdXgteXZUZkRQT3VCeVBqY3dVSnV3cFNVaXZCZWVNVVZaSkFzaU14cGh4VmR1S1dMb2c?oc=5",
       "fonte": "RotoBaller",
       "categoria": "🏈 Fantasy NFL",
       "italia": false,
@@ -367,6 +341,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Settimana 17 Kicker del Fantasy Football da evitare: Wil Lutz e Riley Patterson affrontano incontri difficili",
+      "titolo_orig": "Week 17 Fantasy Football Kickers to Avoid: Wil Lutz & Riley Patterson Face Tough Matchups",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2pPVDNOVlRfLVBUeGVuMmNnZ0tJU0pLcHM3NFA0RjcyZW1Gb0lUZGZITndSclNGNU9YcTMzLXFsVl8wbTJBZDl4UnRYUzhEUE1tSGFWTEpvQjNJWGFsYkNlRWdzdC16YUU2ZmlUTE5LUW93YWxhRk9VUFNvTU5ES1BMUmd3LTlCZlNUOUhzRmc4WlU?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "16:18",
+      "ts": 1798557500,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Settimana 17 Fantasy Football: i 5 migliori bersagli di difesa/squadre speciali per vincere il tuo campionato fantasy",
       "titolo_orig": "Week 17 Fantasy Football: The Top-5 Defense/Special Teams Waiver Wire Targets to Win Your Fantasy Championship",
       "riassunto": "Lo sport illustrato",
@@ -390,6 +377,19 @@
       "data_str": "29/12/2026",
       "ora_str": "15:58",
       "ts": 1798556305,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Il sit-sit QB della settimana 17 del fantasy football presenta Darnold, Mendoza, Ward, Young",
+      "titolo_orig": "Fantasy football Week 17 QB start-sit features Darnold, Mendoza, Ward, Young",
+      "riassunto": "Yahoo Sport",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0VGS0EwV0Y3clpYWE1CaEFNTVQ4NnZTSFRyQjdoajB3UlRvbnF2MGlaUldkZ3hnU0ptSE0tamZLdGV6WlVqY1dMMjU3bXVDdGxCYUc5Vl9YSFdWbzhqd1ZtbzZnQzdrZVBKRWFpSmtoUTM0cHI4bjJfV2U0bFpLajBUbTBFRk5nenY4dA?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "15:55",
+      "ts": 1798556146,
       "lingua": "Tradotta IT"
     },
     {
@@ -458,19 +458,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Classifiche Fantasy Basketball di Brice Williams |",
-      "titolo_orig": "Brice Williams Fantasy Basketball Rankings |",
-      "riassunto": "FantasyPro",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TcEVWRXY5Um02ZUpRVmd1OU1BUU4yU0paVUNGaHVBcTlaVGlHdHB6WHFmeUtJT1BKU1lHOTNTUzBfR1BhZDVfaUc3X2NIeVNCUjhQR2N5NmU0bUV1LWEzLWl0QWhqcmdQMU04?oc=5",
-      "fonte": "FantasyPros",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "14:27",
-      "ts": 1798550839,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Classifiche Fantasy Football - Aggiornamenti anticipati della settimana 17 di FLEX (2026)",
       "titolo_orig": "Fantasy Football Rankings - FLEX Week 17 Early Updates (2026)",
       "riassunto": "RotoBalls",
@@ -481,6 +468,19 @@
       "data_str": "29/12/2026",
       "ora_str": "14:09",
       "ts": 1798549797,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Domande e risposte dal vivo: Knockout di fantasy football della settimana 17, consigli sulla raccolta",
+      "titolo_orig": "Live Q&A: Week 17 fantasy football Knockout, pickups advice",
+      "riassunto": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTDBBdnFVOS0xRzBLdkZZSnJvZHFOWDdVOTNzQW03eUxPUnNsSjJHeG5mNDZuS3dmamJUMTdBNnQzemZCOE1ET1RBbm53ZWIyNXV4ZEpHVGhTdEl1Ym45RGtRZ21xa0dGRExZbWV1ZlV1WF9nRHdxdXBvN0RITFd1dk80NkZnQ0g4eE9DTFJlbFhQNG12X1I5TFpiX1phcWtjSks1c3BkUzVHY09M?oc=5",
+      "fonte": "ESPN",
+      "categoria": "🏈 Fantasy NFL",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "13:32",
+      "ts": 1798547520,
       "lingua": "Tradotta IT"
     },
     {
@@ -536,55 +536,29 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "NBA Power Ranking: a che punto sono le 30 squadre alla fine di dicembre? [2027]",
-      "titolo_orig": "NBA Power Rankings: Where Do All 30 Teams Stand At The End Of December? [2027]",
+      "titolo": "È tempo di preoccuparsi? Il Fantasy Football rischioso inizia/si ferma per la settimana 17",
+      "titolo_orig": "Time For Concern? Risky Fantasy Football Starts/Sits for Week 17",
       "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRUo4WVQyVmxaR3FrbVJGN2h2MkpjTEx1U0JWMGZ0aFF4bUt3MHlkanAzdTVodXA5Unh1RUY3ckRST19jVjdoUnp3RzU0N2dicllLNXdaazhIdHVJODVyQmVVcjhfOUp3MHdMQ1hNZ1o2dWtWdm5oallWOTE5Y2JQZHVkLW1GMVNsSVc4UGk0Mk8ycWZvTmxMWGxLUVhQWVhrc3kwQTNQNTlNVnZEU3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkFmUFREb3RzSGlXZnVDV0h6VXlCR05IRzNvVzVwTXk1MDFBNThrUlBSRGhMY3NyZXp1ZlRlZnU5UDRvNHJ5U3JWa3VpVVVnVDlNQnViYk9odjFPc0NEbU81MUw3RTFsQ2QyNENzZmJid0VFYUQ4M3owTW16OFRSUFVUSFE4VFRkQy1TN3BWdkZBYWZBeWtaVlNlelVTcHc?oc=5",
       "fonte": "RotoBaller",
-      "categoria": "🏀 Fantasy NBA",
+      "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "12:36",
-      "ts": 1798544181,
+      "ora_str": "11:17",
+      "ts": 1798539420,
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Waiver Wire Settimana 10: lo scambio Clippers-Nuggets rimodella il panorama fantasy",
-      "titolo_orig": "Fantasy Basketball Waiver Wire Week 10: Clippers-Nuggets trade reshapes fantasy landscape",
-      "riassunto": "Yahoo Sport",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3NxaHZCY3pfRW9MT2VnNFgyMDZkMnpyX19nMDZMOWN3eXFjWTRadHFPdmdpcXFZZl8wTzczay1YYzJJYXZKX2FoRjFJUUJtY3Btck9UNlpyR092YmFhalE0ODBITS1wQXZZOXB1NlFrcXpCcTZ5V1VJUS1ybUlIRmJzSjQ5a1B6WTFoWlB0Q1p2V3U0TFAw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
+      "titolo": "Vincitori e perdenti fantasy: Perine, Pickens, JSN aprono la strada; CMC, Purdy flop",
+      "titolo_orig": "Fantasy winners and losers: Perine, Pickens, JSN lead the way; CMC, Purdy flop",
+      "riassunto": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTNWQVZZdHpIWV9xUjZ1NjM4RENWak5EdDRqSHk2VmVnaVdrZl83Zk1HOGZBMEFrOFByemprd0szWkwxUjZPT01hMjZzcmh5MXRJamlWZFVnSkdabHZ5Z3BQQlZwU0U3QVNMLU1DX1VUMXVXQ28tazJUNnBLWGY4eTU5UVFRalg1dk9XbGJELW1yNkpRbVZCTGtYSVdVckNNT1FzOUtlbnBUSDVkTGFhQklSUm56dFZxWDJoTXlxLTFRV0FnWk9qTDY0Tmw1X29HbXRGM3A1Xy1jaUk?oc=5",
+      "fonte": "ESPN",
+      "categoria": "🏈 Fantasy NFL",
       "italia": false,
       "data_str": "28/12/2026",
-      "ora_str": "16:47",
-      "ts": 1798472838,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Donte DiVincenzo Fantasy Statistiche, News, Classifiche, Proiezioni",
-      "titolo_orig": "Donte DiVincenzo Fantasy Stats, News, Rankings, Projections",
-      "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RTWFMUDF4R1hXUnlGMlVQd2tsVTZzZEZjUnJGTE42Y0xGWDZjYlV2VHhGMjJOMzh6QlNScTI0clQxRzk5NldTTWRqSERKOHljcEhodWdDT3hqMWthMnhiM2Z3NThsaFhtcEtWU0UwTmM?oc=5",
-      "fonte": "RotoBaller",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "21:39",
-      "ts": 1798403951,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Alex Caruso fuori dal rapporto sugli infortuni per il giorno di Natale - NBA News | Fantasy Basket",
-      "titolo_orig": "Alex Caruso Off the Injury Report for Christmas Day - NBA News | Fantasy Basketball",
-      "riassunto": "RotoBalls",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWpoeDJxVU1sbmdzX01vZGF2a2tNNk9VMEpQQVpxVGZ6ZE80am9tVE9ETnB5bkY0MWVxdkhURERQcTZwVEluMm80MkdmUm1zSDIxbFd5MUxoUVYtd01wZGhuSUc2WGxDMHNjNHNVTk9lSU1xckpncFZnQUhIRkQxcVUzQW05cDJXMUxUN0FqWTNiNlJXLWRzSjgyZzgyOHc?oc=5",
-      "fonte": "RotoBaller",
-      "categoria": "🏀 Fantasy NBA",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "00:32",
-      "ts": 1798155132,
+      "ora_str": "06:13",
+      "ts": 1798434780,
       "lingua": "Tradotta IT"
     }
   ]

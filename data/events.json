@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:54:25.769292Z",
+  "generated_at_utc": "2026-12-29T20:57:03.757311Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 181,
@@ -2481,12 +2481,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "slovenia_arena_sport_2_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2816,12 +2810,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -2970,12 +2958,6 @@
         },
         {
           "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "singapore_mewatch",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -3148,12 +3130,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "slovenia_arena_sport_1_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3271,12 +3247,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "slovenia_arena_sport_3_si",
@@ -3473,12 +3443,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "slovenia_arena_sport_2_si",
@@ -5679,12 +5643,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "slovenia_arena_sport_2_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5856,12 +5814,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "singapore_mewatch",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "slovenia_arena_sport_1_si",
