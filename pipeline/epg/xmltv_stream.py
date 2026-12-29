@@ -28,9 +28,9 @@ except ImportError:
     LET = None
 
 _NON_SPORT_CATS_RE = re.compile(
-    r"\b(?:film|movie|cinema|comedy|drama|thriller|horror|serial|series|sitcom|telenovela|"
-    r"kids|children|cartoon|animation|bambini|ragazzi|jeunesse|kinder|music|muziek|"
-    r"docu\w*|reality|cooking|food|travel|shopping|news|weather|meteo|talk\s*show|vari[ée]t[ée])\b",
+    r"\b(?:film|movie|cinema|comedy|drama|thriller|horror|serial|series|sitcom|telenovela|sinetron|sinema|"
+    r"kids|children|cartoon|animation|bambini|ragazzi|jeunesse|kinder|music|muziek|musik|hiburan|"
+    r"docu\w*|reality|cooking|food|travel|shopping|news|berita|infotainment|weather|meteo|talk\s*show|vari[ée]t[ée])\b",
     re.I,
 )
 _HARD_ARCHIVE_RE = re.compile(
@@ -39,7 +39,7 @@ _HARD_ARCHIVE_RE = re.compile(
     r"powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|tekrar\w*|reluare|rezumat|repetici[óo]n|diferido|repeti[çc][ãa]o|"
     r"compacto|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|snimka|repriza|повтор|обзор|"
     r"eurofighters|dunk\s+the\s+halls|pre-?partita|post-?partita|pre-?game|post-?game|pre-?match|post-?match|"
-    r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص)(?![\w]))",
+    r"avant-?match|apr[èe]s-?match|vorbericht|nachbericht|classic\s+match\w*|throwback|best\s+of|archive|إعادة|ملخص|再放送|ダイジェスト|재방송)(?![\w]))",
     re.I,
 )
 _DESC_REPLAY_RE = re.compile(
@@ -52,7 +52,7 @@ _DESC_REPLAY_RE = re.compile(
 _DESC_NOT_LIVE_RE = re.compile(r"\b(?:not\s+live|non\s+in\s+diretta|studio\s+live|live\s+from\s+the\s+studio)\b", re.I)
 _EXTRA_LIVE_WORDS_RE = re.compile(
     r"\b(?:suora\s+l[äa]hetys|suora|direkts[äa]ndning|direkt|tie[šs]raide|tiesiogiai|"
-    r"canl[ıi]|élő|на\s+живо|пряко|во\s+живо|наживо|ζωνταν[άα])\b",
+    r"canl[ıi]|élő|на\s+живо|пряко|во\s+живо|наживо|ζωνταν[άα]|siaran\s+langsung|生中継|생중계|直播)\b",
     re.I,
 )
 _TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
@@ -64,8 +64,7 @@ _TRAILING_DIR_STREAM_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|in
 def _norm_alias(text: str) -> str:
     clean = (text or "").replace("’", "'").replace("‘", "'").replace("´", "'")
     clean = re.sub(r"^\s*\[[^\]]+\]\s*", "", clean)
-    clean = re.sub(r"\s+", " ", clean.strip().lower())
-    return clean
+    return re.sub(r"\s+", " ", clean.strip().lower())
 
 
 def _clean_dynamic_channel_name(disp: str) -> str:
@@ -111,8 +110,8 @@ def _parse_feed_bytes(
     raw_bytes: bytes,
     feed: EpgFeedConfig,
     cfg: AppConfig,
-) -> tuple[list[BroadcastSighting], int, int, int]:
-    """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count)."""
+) -> tuple[list[BroadcastSighting], int, int, int, list[str]]:
+    """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count, sample_ch_ids)."""
     if raw_bytes[:2] != b"\x1f\x8b":
         head = raw_bytes[:300].decode("utf-8", errors="ignore").lstrip()
         if "<tv" not in head.lower() and "<?xml" not in head.lower():
@@ -135,6 +134,7 @@ def _parse_feed_bytes(
         stream_obj = gzip.GzipFile(fileobj=stream_obj)
 
     matched_ids: dict[str, ChannelConfig] = {}
+    sample_ch_ids: list[str] = []
     sightings: list[BroadcastSighting] = []
     seen_idx: dict[tuple[str, str, str], int] = {}
     skipped_prev = 0
@@ -165,6 +165,8 @@ def _parse_feed_bytes(
                     for dn in elem.findall("display-name")
                     if (dn.text or "").strip()
                 ]
+                if len(sample_ch_ids) < 6 and dns:
+                    sample_ch_ids.append(f"{cid}({dns[0][:24]})")
 
                 if _TIMESHIFT_CH_RE.search(cid_low) or any(_TIMESHIFT_CH_RE.search(dn) for dn in dns):
                     _clear_elem(elem, root)
@@ -316,7 +318,7 @@ def _parse_feed_bytes(
 
                 _clear_elem(elem, root)
 
-    return sightings, len(sightings), skipped_prev, len(matched_ids)
+    return sightings, len(sightings), skipped_prev, len(matched_ids), sample_ch_ids
 
 
 async def _fetch_one_feed(
@@ -329,6 +331,7 @@ async def _fetch_one_feed(
     errs: list[str] = []
     total_ms = 0
     best_sightings: list[BroadcastSighting] = []
+    best_ch_cnt = 0
 
     for url in urls:
         fname = url.split("/")[-1]
@@ -337,7 +340,7 @@ async def _fetch_one_feed(
             url,
             timeout=max(float(feed.timeout_sec), 30.0),
             max_age_sec=14400,
-            max_bytes=40_000_000,
+            max_bytes=60_000_000,
             persist_blob=True,
         )
         fetch_ms = client.last_latency_ms.get(url, int((time.monotonic() - t_fetch) * 1000))
@@ -349,9 +352,13 @@ async def _fetch_one_feed(
         try:
             async with parse_sem:
                 t_parse = time.monotonic()
-                sightings, matched_cnt, skipped_prev, ch_cnt = await asyncio.to_thread(_parse_feed_bytes, raw_bytes, feed, cfg)
+                sightings, matched_cnt, skipped_prev, ch_cnt, samples = await asyncio.to_thread(
+                    _parse_feed_bytes, raw_bytes, feed, cfg
+                )
                 parse_ms = int((time.monotonic() - t_parse) * 1000)
             total_ms += parse_ms
+            if ch_cnt > best_ch_cnt:
+                best_ch_cnt = ch_cnt
             if matched_cnt > len(best_sightings):
                 best_sightings = sightings
             if matched_cnt >= 3:
@@ -361,7 +368,8 @@ async def _fetch_one_feed(
                     raw_items=len(best_sightings),
                     latency_ms=total_ms,
                 )
-            errs.append(f"{fname}: {matched_cnt} match (ch:{ch_cnt}, prev-shown:{skipped_prev})")
+            extra = f" | sample={','.join(samples[:3])}" if ch_cnt == 0 and samples else ""
+            errs.append(f"{fname}: {matched_cnt} match (ch:{ch_cnt}, prev-shown:{skipped_prev}{extra})")
         except Exception as e:
             errs.append(f"{fname}: {type(e).__name__}: {e}")
 
@@ -381,7 +389,7 @@ async def _fetch_one_feed(
         kind="epg",
         raw_items=0,
         latency_ms=total_ms,
-        error=summary_err if not all("0 match" in x for x in errs) and "non-XML" not in summary_err else "",
+        error="" if (best_ch_cnt > 0 and all("0 match" in x for x in errs)) else summary_err,
     )
 
 
