@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T02:00:38.062364Z",
-  "sample_count": 267,
+  "generated_at_utc": "2026-12-29T15:15:25.985652Z",
+  "sample_count": 269,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -444,16 +444,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: English Open: Finale: Ali Carter – Mark Williams",
-      "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-29",
       "time": "07:15",
       "sport": "Ciclismo",
       "title": "Radsport: Saisonrückblick der donne",
@@ -497,6 +487,16 @@
       "time": "14:50",
       "sport": "Ciclismo",
       "title": "Radsport: Cycling Show: Aktuelles und Hintergründe aus der Radsport-Welt",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: Scottish Open: Finale",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -616,7 +616,7 @@
       "date": "2026-12-29",
       "time": "19:30",
       "sport": "Calcio",
-      "title": "3er Puesto LaLiga M+ LALIGA LALIGA TV Hypermotion : M+ Vamos 11 y 50",
+      "title": "Juventus Academy - PSG Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -626,7 +626,7 @@
       "date": "2026-12-29",
       "time": "20:00",
       "sport": "Calcio",
-      "title": "Final LaLiga M+ LALIGA LALIGA TV Hypermotion : M+ Vamos (11 y 50) LaLiga TV Bar",
+      "title": "Real Madrid Academy - Real Betis Academy",
       "channel": "DAZN App Gratis (ES)",
       "country": "DAZN Free Spagna",
       "source": "futbolenlatv_es",
@@ -1027,6 +1027,16 @@
       "time": "06:00",
       "sport": "Boxe",
       "title": "Format Boxe: Zuffa Boxing 6. Poids mi-lourds : Raphaël Monny - Suray Mahmutovic",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Boxe",
+      "title": "Format Boxe: Zuffa Boxing 10. Poids mi-lourds : Joe Ward - Artjom Kasparian",
       "channel": "RMC Sport 1",
       "country": "Francia",
       "source": "epg:Francia",
@@ -1494,9 +1504,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "00:00",
+      "time": "09:40",
       "sport": "Calcio",
-      "title": "Fußball: A-League: Sydney FC – Macarthur FC (10. Spieltag)",
+      "title": "Fußball: A-League: Melbourne Victory – Wellington Phoenix (10. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
@@ -1504,9 +1514,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "08:55",
+      "time": "11:45",
       "sport": "Calcio",
-      "title": "Fußball: A-League: Melbourne Victory – Wellington Phoenix (10. Spieltag)",
+      "title": "Fußball: A-League: Sydney FC – Macarthur FC (10. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
@@ -1600,6 +1610,16 @@
       "channel": "NBA TV",
       "country": "USA",
       "source": "epg:USA",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
+      "sport": "Basket",
+      "title": "Türkiye Sigorta Basket Süper Ligi",
+      "channel": "beIN Sports Haber",
+      "country": "Turchia",
+      "source": "epg:Turchia",
       "reason": "block_keyword"
     },
     {
@@ -1873,10 +1893,10 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "NCAA. „Georgia Tech Yellow Jackets“ - Djuko „Blue Devils“",
+      "date": "2026-12-29",
+      "time": "21:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "NHL. Golden Knights - Wild",
       "channel": "Go3 Sport 1 LT",
       "country": "Lituania",
       "source": "epg:Lituania",
@@ -2223,6 +2243,16 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-29",
+      "time": "23:15",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto: 2a giornata: Italia - Georgia",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2026-12-30",
       "time": "19:55",
       "sport": "Ciclismo",
@@ -2356,7 +2386,7 @@
       "date": "2026-12-31",
       "time": "17:30",
       "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Dundee United – Glasgow Rangers (21. Spieltag)",
+      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
@@ -2367,16 +2397,6 @@
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
-      "channel": "Sky Sport F1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "sport": "Motorsport",
-      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
       "channel": "Sky Sport F1 DE",
       "country": "Germania",
       "source": "epg:Germania",

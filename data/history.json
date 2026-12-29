@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T02:00:38.062364Z",
+  "updated_at_utc": "2026-12-29T15:15:25.985652Z",
   "retention_days": 30,
-  "count": 379,
+  "count": 391,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -904,6 +904,14 @@
       "start_utc": "2026-12-29T17:00:00Z"
     },
     {
+      "sig": "basket|femminilesupercoppaitalianaaschiofinale|w",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "basket|femminile|w",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
       "sig": "basket|fenerbahce-panathinaikos|",
       "start_utc": "2026-12-29T17:45:00Z"
     },
@@ -920,11 +928,23 @@
       "start_utc": "2026-12-29T18:00:00Z"
     },
     {
+      "sig": "basket|jlbourg-ninerschemnitz|",
+      "start_utc": "2026-12-29T18:30:00Z"
+    },
+    {
+      "sig": "pallanuoto|georgia-italia|",
+      "start_utc": "2026-12-29T18:30:00Z"
+    },
+    {
       "sig": "calcio|casapia-famalicao|",
       "start_utc": "2026-12-29T18:45:00Z"
     },
     {
       "sig": "basket|hapoeltelaviv-maccabitelaviv|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "basket|slobodauzice-sutjeska|",
       "start_utc": "2026-12-29T19:00:00Z"
     },
     {
@@ -952,7 +972,15 @@
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
+      "sig": "basket|baskonia-valencia|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
       "sig": "basket|bcsiauliai-roma|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|caledoniagladiators-cheshirephoenix|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
@@ -961,6 +989,10 @@
     },
     {
       "sig": "basket|ligaregularkidsusmanresabcbalkanbotevgrad|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|londonlions-newcastleeagles|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
@@ -1149,6 +1181,10 @@
     },
     {
       "sig": "salto con gli sci|saltocongliscifisfourhillstournament|men",
+      "start_utc": "2026-12-30T09:45:00Z"
+    },
+    {
+      "sig": "salto con gli sci|saltocongliscifisfourhillstournament|men",
       "start_utc": "2026-12-30T12:30:00Z"
     },
     {
@@ -1212,6 +1248,10 @@
       "start_utc": "2026-12-30T17:30:00Z"
     },
     {
+      "sig": "basket|aristhessaloniki-cedevitaolimpija|",
+      "start_utc": "2026-12-30T17:30:00Z"
+    },
+    {
       "sig": "tennis|finale12postosixkingsslam|finale",
       "start_utc": "2026-12-30T18:00:00Z"
     },
@@ -1234,6 +1274,10 @@
     {
       "sig": "basket|ligaendesaligaregularbasquetgironamorabanc|",
       "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "basket|asvel-olympiacos|",
+      "start_utc": "2026-12-30T19:00:00Z"
     },
     {
       "sig": "basket|bayernmonaco-besiktas|",
@@ -1470,6 +1514,10 @@
     {
       "sig": "nba|charlottehornets-sanantoniospurs|",
       "start_utc": "2026-12-31T18:00:00Z"
+    },
+    {
+      "sig": "basket|northernillinoishuskies-youngstownstatepenguins|w",
+      "start_utc": "2026-12-31T19:00:00Z"
     },
     {
       "sig": "football americano|smumustangs-uclabruins|",
