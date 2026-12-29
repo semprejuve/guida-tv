@@ -554,7 +554,7 @@ def _parse_iso_dt(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
 async def fetch_biathlon_ics(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[CalendarSlot], SourceReport]:
-    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics (ibu_api rimosso per HTTP 401)."""
+    """Coppa del Mondo Biathlon 2026/27 via feed pubblico .ics."""
     t0 = time.monotonic()
     slots: list[CalendarSlot] = []
     url = "https://biathlonpredictor.eu/kalender.ics"
@@ -882,6 +882,7 @@ async def fetch_superlega_ics(
     out: list[Fixture] = []
     seen_ids: set[str] = set()
     errs: list[str] = []
+    ics_ok = False
 
     lv_url = "https://www.legavolley.it/calendario/"
     html = await client.get_text(lv_url, timeout=12.0, impersonate=True)
@@ -936,6 +937,7 @@ async def fetch_superlega_ics(
     if not out:
         ics = await client.get_text(ics_url, timeout=10.0)
         if ics and "BEGIN:VCALENDAR" in ics:
+            ics_ok = True
             unfolded = re.sub(r"\r?\n[ \t]", "", ics)
             for blk in unfolded.split("BEGIN:VEVENT")[1:]:
                 body = blk.split("END:VEVENT")[0]
@@ -989,7 +991,7 @@ async def fetch_superlega_ics(
         kind="fixture",
         raw_items=len(out),
         latency_ms=int((time.monotonic() - t0) * 1000),
-        error="; ".join(errs) if not out and errs else "",
+        error="; ".join(errs) if (not out and errs and not ics_ok) else "",
     )
 
 
