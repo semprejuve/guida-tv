@@ -132,6 +132,10 @@ _OA_SKIP_RE = re.compile(
 _MESI_IT_PAT = r"gennaio|gen|febbraio|feb|marzo|mar|aprile|apr|maggio|mag|giugno|giu|luglio|lug|agosto|ago|settembre|sett?|ottobre|ott|novembre|nov|dicembre|dic"
 _IT_DATE_RE = re.compile(rf"\b(\d{{1,2}})[°º]?\s+({_MESI_IT_PAT})(?:\s+(202\d))?\b", re.I)
 _TRAILING_IT_NOISE_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|diretta\s+tv|in\s+diretta|live\s+streaming)\s*\.?\s*$", re.I)
+_LEADING_GENRE_PREFIX_RE = re.compile(
+    r"^(?:basket|pallacanestro|volley|pallavolo|tennis|calcio|pallanuoto|pallamano)\s+(?:femminile|maschile)\s*[,:\-–—]\s*",
+    re.I,
+)
 
 _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("Rai Sport", "Italia", r"rai\s*sport"),
@@ -186,6 +190,14 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("Discovery+", "Italia", r"discovery\s*\+|discovery\s+plus"),
     ("HBO Max IT", "Italia", r"hbo\s*max"),
 ]
+
+_INLINE_TAIL_CH_RE = re.compile(
+    r"(?:[\s,;:\-–—]+)(?:sky\s*sport(?:\s*(?:uno|calcio|arena|basket|nba|f1|moto\s*gp|tennis|max|mix|golf|\d{3}|[1]))?|"
+    r"dazn(?:\s*[1-3])?|eurosport\s*[12]?|rai\s*(?:sport|[1-3])|rai\s*play(?:\s*sport\s*[12]?)?|"
+    r"discovery\s*\+|hbo\s*max|prime\s*video|disney\s*\+|now(?:\s*tv)?|vbtv|lba\s*tv|sportface(?:\s*tv)?|"
+    r"fin\s*tv|pallamano\s*tv|netflix|youtube)\s*$",
+    re.I,
+)
 
 
 def _make_sighting(
@@ -705,18 +717,78 @@ def _split_oa_event_and_channels(rest: str) -> tuple[str, str]:
             split_at -= 1
         return ", ".join(parts[:split_at]).strip(), ", ".join(parts[split_at:]).strip()
 
+    # Rimuove eventuali nomi di canale attaccati in coda senza parentesi né virgola
+    # (es. "Tofas - Napoli Sky Sport Uno", "Bergamo DAZN")
+    stripped = rest
+    removed: list[str] = []
+    for _ in range(4):
+        m_tail = _INLINE_TAIL_CH_RE.search(stripped)
+        if not m_tail:
+            break
+        removed.append(m_tail.group(0).strip(" ,;:-–—"))
+        stripped = stripped[:m_tail.start()].strip(" ,;:-–—")
+    if removed and len(stripped) >= 5:
+        return stripped, ", ".join(reversed(removed))
+
     return rest, rest
 
 
-def _parse_italian_guide_html(cfg: AppConfig, art_date: date, body: str, source_key: str) -> list[BroadcastSighting]:
+def _extract_article_date_from_html(body: str, cfg: AppConfig, fallback: date | None = None) -> date | None:
+    """Estrae la data reale dell'articolo da <h1>/<title>/meta, evitando di parsare guide vecchie come oggi."""
+    sp = BeautifulSoup(body, "html.parser")
+    hdr_parts: list[str] = []
+    if sp.title and sp.title.string:
+        hdr_parts.append(sp.title.string)
+    h1 = sp.find("h1")
+    if h1:
+        hdr_parts.append(h1.get_text(" ", strip=True))
+    hdr_txt = " ".join(hdr_parts).lower()
+    m_d = _IT_DATE_RE.search(hdr_txt)
+    if m_d:
+        m_num = MESI_IT[m_d.group(2).lower()]
+        yr = int(m_d.group(3)) if m_d.group(3) else (cfg.now_local.year + (1 if cfg.now_local.month == 12 and m_num == 1 else 0))
+        try:
+            return date(yr, m_num, int(m_d.group(1)))
+        except ValueError:
+            pass
+    for meta_prop in ("article:published_time", "og:updated_time"):
+        m_el = sp.find("meta", property=meta_prop)
+        if m_el and m_el.get("content"):
+            try:
+                return datetime.fromisoformat(str(m_el["content"])[:19].replace("Z", "+00:00")).date()
+            except ValueError:
+                pass
+    t_el = sp.find("time")
+    if t_el and t_el.get("datetime"):
+        try:
+            return datetime.fromisoformat(str(t_el["datetime"])[:19].replace("Z", "+00:00")).date()
+        except ValueError:
+            pass
+    return fallback
+
+
+def _parse_italian_guide_html(
+    cfg: AppConfig,
+    art_date: date | None,
+    body: str,
+    source_key: str,
+    *,
+    require_verified_date: bool = False,
+) -> list[BroadcastSighting]:
     out: list[BroadcastSighting] = []
     if len(body) < 180:
         return out
+    eff_date = _extract_article_date_from_html(body, cfg, art_date)
+    if eff_date is None:
+        return out
+    if require_verified_date and not (cfg.window_start_local.date() <= eff_date <= cfg.window_end_local.date()):
+        return out
+
     sp = BeautifulSoup(body, "html.parser")
     art = sp.find("article") or sp
     for br in art.find_all("br"):
         br.replace_with("\n")
-    cur_date = art_date
+    cur_date = eff_date
     for el in art.find_all(["p", "li", "h2", "h3", "tr"]):
         if el.find(["p", "li"]):
             continue
@@ -759,7 +831,8 @@ def _parse_italian_guide_html(cfg: AppConfig, art_date: date, body: str, source_
                 sport = "Pallanuoto"
             if not sport:
                 continue
-            if ev_desc.lower() == sport.lower() or len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", ev_desc)) < 2:
+            ev_desc = _LEADING_GENRE_PREFIX_RE.sub("", ev_desc).strip()
+            if ev_desc.lower() in (sport.lower(), "femminile", "maschile") or len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", ev_desc)) < 2:
                 continue
             dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
@@ -836,8 +909,7 @@ async def fetch_oasport_rss(
 async def fetch_it_extra_guides(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], SourceReport]:
-    """Guide italiane reali multi-piattaforma (Sportface, VolleyNews, Periodicodaily, Virgilio Sport):
-    scoprono HBO Max, Discovery+, RaiPlay Sport 1/2, Sportface TV, FIN TV, PallamanoTV senza mirror ciechi."""
+    """Guide italiane reali multi-piattaforma (Sportface, VolleyNews, Periodicodaily, Virgilio Sport)."""
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     ns = {"c": "http://purl.org/rss/1.0/modules/content/"}
@@ -857,7 +929,7 @@ async def fetch_it_extra_guides(
     )
     errs = [client.last_errors[u] for u in (*rss_urls, *index_urls) if u in client.last_errors]
 
-    articles: list[tuple[str, date, str]] = []
+    articles: list[tuple[str, date | None, str, bool]] = []
     seen_u: set[str] = set()
 
     for xml_txt in rss_xmls:
@@ -878,8 +950,8 @@ async def fetch_it_extra_guides(
                 pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(cfg.display_tz)
             except Exception:
                 continue
-            max_age_days = 4 if "volleynews.it" in link.lower() else 2
-            if (cfg.now_local.date() - pub_dt.date()).days > max_age_days:
+            is_vn = "volleynews.it" in link.lower()
+            if (cfg.now_local.date() - pub_dt.date()).days > (4 if is_vn else 2):
                 continue
             m_d = _IT_DATE_RE.search(tit.lower())
             art_date = pub_dt.date()
@@ -890,13 +962,12 @@ async def fetch_it_extra_guides(
                     art_date = date(yr, m_num, int(m_d.group(1)))
                 except ValueError:
                     pass
-            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()) and "volleynews.it" not in link.lower():
+            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()) and not is_vn:
                 continue
             seen_u.add(link)
             body = it.findtext("c:encoded", namespaces=ns) or ""
-            articles.append((link, art_date, body))
+            articles.append((link, art_date, body, not is_vn))
 
-    # Discovery diretto sulle homepage di Periodicodaily e Virgilio Sport (evita redirect JS di Google News)
     for base_url, html in zip(index_urls, idx_htmls):
         if not isinstance(html, str) or len(html) < 400:
             continue
@@ -908,8 +979,9 @@ async def fetch_it_extra_guides(
                 continue
             if not re.search(r"sport[\s-]+(?:oggi[\s-]+)?in[\s-]+tv|programmazione", f"{txt} {href}", re.I):
                 continue
-            m_d = _IT_DATE_RE.search(txt.lower())
-            art_date = cfg.now_local.date()
+            # Non assume oggi se il testo non ha data: lascia art_date=None e verifica nell'HTML!
+            m_d = _IT_DATE_RE.search(f"{txt} {href}".lower())
+            art_date: date | None = None
             if m_d:
                 m_num = MESI_IT[m_d.group(2).lower()]
                 yr = int(m_d.group(3)) if m_d.group(3) else (cfg.now_local.year + (1 if cfg.now_local.month == 12 and m_num == 1 else 0))
@@ -917,21 +989,21 @@ async def fetch_it_extra_guides(
                     art_date = date(yr, m_num, int(m_d.group(1)))
                 except ValueError:
                     pass
-            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()):
+            if art_date is not None and not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()):
                 continue
             seen_u.add(href)
-            articles.append((href, art_date, ""))
+            articles.append((href, art_date, "", True))
 
-    async def _fill(item: tuple[str, date, str]) -> tuple[date, str]:
-        link, art_date, body = item
+    async def _fill(item: tuple[str, date | None, str, bool]) -> tuple[date | None, str, bool]:
+        link, art_date, body, req_v = item
         if len(body) >= 300:
-            return art_date, body
-        return art_date, (await client.get_text(link, timeout=8.0, impersonate=True)) or body
+            return art_date, body, req_v
+        return art_date, ((await client.get_text(link, timeout=8.0, impersonate=True)) or body), req_v
 
     filled = await asyncio.gather(*(_fill(a) for a in articles[:14]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
-            out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "it_extra_guides"))
+            out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "it_extra_guides", require_verified_date=res[2]))
     return out, SourceReport(key="it_extra_guides", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
