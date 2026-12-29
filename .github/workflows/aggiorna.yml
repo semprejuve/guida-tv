@@ -8,6 +8,10 @@ on:
       - 'data/**'
       - 'diritti_tv.json'
       - 'sport_gratis.json'
+      - 'dazn_abema.json'
+      - 'asia_free.json'
+      - 'youtube_free.json'
+      - 'fast_americas.json'
       - 'notizie_sport.json'
       - 'basket_italia.json'
       - 'calciomercato.json'
@@ -87,6 +91,10 @@ jobs:
           EXTRA_NEWS = [
               "diritti_tv.json",
               "sport_gratis.json",
+              "dazn_abema.json",
+              "asia_free.json",
+              "youtube_free.json",
+              "fast_americas.json",
               "notizie_sport.json",
               "basket_italia.json",
               "calciomercato.json",
@@ -168,6 +176,10 @@ jobs:
           EXTRA_NEWS = [
               "diritti_tv.json",
               "sport_gratis.json",
+              "dazn_abema.json",
+              "asia_free.json",
+              "youtube_free.json",
+              "fast_americas.json",
               "notizie_sport.json",
               "basket_italia.json",
               "calciomercato.json",
@@ -175,11 +187,15 @@ jobs:
               "fantasy_usa.json",
           ]
           broken_extra = []
+          news_counts = []
           for path in EXTRA_NEWS + ["cache_traduzioni.json"]:
               if not os.path.exists(path):
                   continue
               try:
-                  load_checked(path)
+                  obj = load_checked(path)
+                  if path in EXTRA_NEWS:
+                      cnt = len(obj.get("notizie") or [])
+                      news_counts.append(f"{path.replace('.json', '')}: {cnt}")
               except Exception as exc:
                   broken_extra.append(f"`{path}` ({exc})")
                   fallback = {} if path == "cache_traduzioni.json" else {"aggiornato": "", "totale": 0, "notizie": []}
@@ -212,6 +228,8 @@ jobs:
               if by_sport:
                   sport_str = ", ".join(f"{k}: {v}" for k, v in sorted(by_sport.items(), key=lambda x: -x[1]))
                   lines.append(f"- **Per sport:** {sport_str}")
+              if news_counts:
+                  lines.append(f"- **Sezioni news:** {', '.join(news_counts)}")
               if rej:
                   rej_str = ", ".join(f"{k}: {v}" for k, v in sorted(rej.items(), key=lambda x: -x[1])[:10])
                   lines.append(f"- **Scarti anti-replica:** {rej_str}")
@@ -244,6 +262,10 @@ jobs:
           EXTRA_FILES=(
             "diritti_tv.json"
             "sport_gratis.json"
+            "dazn_abema.json"
+            "asia_free.json"
+            "youtube_free.json"
+            "fast_americas.json"
             "notizie_sport.json"
             "basket_italia.json"
             "calciomercato.json"
@@ -307,7 +329,7 @@ jobs:
           for f in data/events.json data/channels.json data/health.json; do
             [ -f "$f" ] && cp -f "$f" _site/data/
           done
-          for f in diritti_tv.json sport_gratis.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json manual_events.json; do
+          for f in diritti_tv.json sport_gratis.json dazn_abema.json asia_free.json youtube_free.json fast_americas.json notizie_sport.json basket_italia.json calciomercato.json sport_usa.json fantasy_usa.json manual_events.json; do
             [ -f "$f" ] && cp -f "$f" _site/
           done
 
