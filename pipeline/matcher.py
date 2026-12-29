@@ -570,7 +570,6 @@ def match_and_validate(
                 if hits:
                     delta_best, fx_best = min(hits, key=lambda x: abs(x[0]))
                     return fx_best, max(0, -delta_best), ""
-            # Fallback sicuro per EPG esteri con solo nome lega (es. "Evroliga", "Euroleague", "PRYAKO, Evroliga")
             if s.sport == "Basket" and _EUROLEAGUE_GENERIC_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
                 el_hits = [
                     (int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)), fx)
@@ -664,7 +663,7 @@ def match_and_validate(
             _reject(s, "wrong_sport_match")
             continue
 
-        if s.sport in ("Calcio", "Cricket") and _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+        if _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
             _reject(s, "excluded_division")
             continue
         if _is_hidden("", s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
@@ -795,6 +794,9 @@ def match_and_validate(
                     quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
                     continue
                 if s.source_kind == "editorial" and not s.eurosport_strict:
+                    if not s.pair and len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", s.title)) < 2:
+                        _reject(s, "no_calendar_slot_today")
+                        continue
                     sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
                     if _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=(s.pair is not None)):
                         _reject(s, "history_replay")
