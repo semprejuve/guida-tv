@@ -289,6 +289,8 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Siviglia": ["sevilla fc", "sevilla", "sevilha"],
     "Athletic Bilbao": ["athletic club", "ath. bilbao", "athletic bilbao"],
     "Surne Bilbao Basket": ["bilbao basket", "surne bilbao"],
+    "UCAM Murcia": ["ucam murcia cb", "murcia", "mourthia"],
+    "Joventut Badalona": ["cb joventut badalona", "joventut", "badalona"],
     "Tenerife": ["tenerifi", "cb canarias", "lenovo tenerife", "la laguna tenerife"],
     "Betis Siviglia": ["real betis", "betis seville"],
     "PSG": ["paris saint-germain", "paris sg", "paris-sg", "psž"],
@@ -543,13 +545,18 @@ _FOREIGN_EURO_BASKET_CLUBS_RE = re.compile(
     r"barcellona|barcelona|baskonia|unicaja|valencia|fenerbah|efes|panathinaikos|olympiacos|"
     r"partizan|crvena|stella\s+rossa|zalgiris|maccabi|hapoel|dubai|asvel|besiktas|bayern|"
     r"paok|aris|slask|neptunas|lietkabelis|riga|tofas|bahcesehir|bosna|skyliners|le\s+mans|"
-    r"tenerife|tenerifi|gran\s+canaria|joventut|manresa|bilbao|murcia|burgos|zaragoza|girona|breogan|coruna|lleida)\b",
+    r"tenerife|tenerifi|gran\s+canaria|joventut|manresa|bilbao|murcia|mourthia|burgos|zaragoza|girona|breogan|coruna|lleida)\b",
     re.I,
 )
 
 _NON_IT_EUROLEAGUE_CLUBS_RE = re.compile(
     r"\b(?:fenerbah|panathinaikos|olympiacos|real\s+madrid|barcellona|barcelona|anadolu\s+efes|\befes\b|"
     r"partizan|zalgiris|crvena|stella\s+rossa|maccabi|hapoel|baskonia|asvel|monaco|dubai\s+basketball|paris\s*basket)\b",
+    re.I,
+)
+
+_SOCCER_DIV_GUARD_RE = re.compile(
+    r"\b(?:league\s+one|league\s+two|national\s+league|\befl\b|carabao|fa\s+cup|premier\s+league|championship)\b",
     re.I,
 )
 
@@ -793,7 +800,7 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "Serie A SisalClub"
         if len(_NON_IT_EUROLEAGUE_CLUBS_RE.findall(title.lower())) >= 2 and not re.search(r"\b(?:acb|endesa|liga\s+endesa|lnb|pro\s*a|super\s+ligi|bsl|bbl)\b", low):
             return "Eurolega"
-        if re.search(r"\b(?:zaragoza|real\s+madrid|barcellona|barcelona|bartselona|valencia|tenerife|tenerifi|unicaja|baskonia|murcia|gran\s+canaria|joventut|manresa|bilbao\s+basket|surne\s+bilbao|breogan|coruna|lleida|girona|acb|endesa)\b", low):
+        if re.search(r"\b(?:zaragoza|real\s+madrid|barcellona|barcelona|bartselona|valencia|tenerife|tenerifi|unicaja|baskonia|murcia|mourthia|gran\s+canaria|joventut|badalona|manresa|bilbao\s+basket|surne\s+bilbao|breogan|coruna|lleida|girona|acb|endesa)\b", low):
             return "Liga Endesa ACB"
         if re.search(r"\b(?:asvel|paris|monaco|dijon|le\s+mans|cholet|nanterre|bourg|strasbourg|saint-quentin|limoges|gravelines)\b", low):
             return "LNB Pro A (Francia)"
@@ -1005,6 +1012,10 @@ def classify_sport(
 
     tl_noboxing = re.sub(r"\bboxing\s+day\b", " ", tl_all)
     t_noboxing = re.sub(r"\bboxing\s+day\b", " ", t_all)
+
+    # Guardia anti-overflow Sky UK: se il titolo dice chiaramente "League One" / "EFL" ecc., non lasciarlo finire su Tennis/Golf/Cricket!
+    if _SOCCER_DIV_GUARD_RE.search(tl_noboxing) and not _NON_SOCCER_CHAMP_CTX_RE.search(tl_noboxing):
+        return "Calcio"
 
     # 1) Canali iper-tematici (affidabilità massima)
     if "sky sports darts" in ch_low:
