@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T20:35:53.625432Z",
+  "generated_at_utc": "2026-12-29T20:38:49.427172Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 185,
+  "count": 178,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -556,52 +556,6 @@
       "sport": "Pallamano",
       "competition": "Pallamano",
       "title": "PAOK - Ionia",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:milonas-paok",
-      "start_utc": "2026-12-29T09:00:00Z",
-      "end_utc_est": "2026-12-29T11:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "10:00",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Milonas - PAOK",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:aothiras-panionios",
-      "start_utc": "2026-12-29T09:00:00Z",
-      "end_utc_est": "2026-12-29T11:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "10:00",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Panionios - AO Thiras",
       "home": "",
       "away": "",
       "venue": "",
@@ -1336,52 +1290,6 @@
       ]
     },
     {
-      "id": "pallavolo:2026-12-29:kifisia-olympiacos",
-      "start_utc": "2026-12-29T15:00:00Z",
-      "end_utc_est": "2026-12-29T17:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "16:00",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Olympiacos - Kifisia",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2026-12-29:ofi-panionios",
-      "start_utc": "2026-12-29T15:00:00Z",
-      "end_utc_est": "2026-12-29T17:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "16:00",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Panionios - OFI",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "salto_con_gli_sci:2026-12-29:4_trampolini_gara_maschile_hs137_oberstdorf_m",
       "start_utc": "2026-12-29T15:30:00Z",
       "end_utc_est": "2026-12-29T17:10:00Z",
@@ -1611,29 +1519,6 @@
       ]
     },
     {
-      "id": "pallavolo:2026-12-29:foinikassyrou-panionios",
-      "start_utc": "2026-12-29T17:30:00Z",
-      "end_utc_est": "2026-12-29T19:30:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:30",
-      "sport": "Pallavolo",
-      "competition": "Pallavolo",
-      "title": "Foinikas Syrou - Panionios",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_ert_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:fenerbahce-panathinaikos",
       "start_utc": "2026-12-29T17:45:00Z",
       "end_utc_est": "2026-12-29T19:50:00Z",
@@ -1687,29 +1572,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:hapoelpetahtikva-maccabihaifa",
-      "start_utc": "2026-12-29T17:45:00Z",
-      "end_utc_est": "2026-12-29T19:45:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:45",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Petah Tikva - Maccabi Haifa",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-29:buducnost-trento",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:05:00Z",
@@ -1739,29 +1601,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-29:beitarjerusalem-bneisakhnin",
-      "start_utc": "2026-12-29T18:00:00Z",
-      "end_utc_est": "2026-12-29T20:00:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "19:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Beitar Jerusalem - Bnei Sakhnin",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_2_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-29:blackburn-wrexham",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:00:00Z",
@@ -1777,16 +1616,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "croazia_arena_sport_4_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "indonesia_vidio",
@@ -1798,31 +1631,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_english",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_5_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_2_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -1834,37 +1649,7 @@
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_3_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_3_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },

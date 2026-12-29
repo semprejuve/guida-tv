@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T20:35:53.625432Z",
-  "sample_count": 269,
+  "generated_at_utc": "2026-12-29T20:38:49.427172Z",
+  "sample_count": 273,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -634,9 +634,29 @@
     },
     {
       "date": "2026-12-29",
+      "time": "23:45",
+      "sport": "Calcio",
+      "title": "Calcio | Pagosmio Kypello K17 | Ispania – Senegali | A' Imitelikos",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
       "time": "10:00",
       "sport": "Calcio",
-      "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki 11:00 - Tetarti 30/12",
+      "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "23:45",
+      "sport": "Calcio",
+      "title": "Calcio | Pagosmio Kypello K17 | Gallia – Italia | V' Imitelikos",
       "channel": "ERT 2",
       "country": "Grecia",
       "source": "ertflix_gr",
@@ -644,12 +664,12 @@
     },
     {
       "date": "2026-12-29",
-      "time": "19:00",
-      "sport": "Football Americano",
-      "title": "Protathlima Amerikanikou Podosfairou NFL | Agonas 9 20:00 - Kyriaki 03/01",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
+      "time": "21:29",
+      "sport": "NBA",
+      "title": "Hvězdný pivot Anthony Davis po necelém roce opět mění v NBA dres a míří z Washingtonu do Golden State. Wizards výměnou za něj obdrží vyhlášeného obránce Draymonda Greena",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
       "reason": "strict_no_fixture"
     },
     {
@@ -734,42 +754,12 @@
     },
     {
       "date": "2026-12-29",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Champions League: Messi tutti i gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "00:30",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-29",
       "time": "18:30",
       "sport": "Ciclismo",
       "title": "UCI Cyclo-Cross",
       "channel": "TNT Sports 2",
       "country": "Inghilterra",
       "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:57",
-      "sport": "Cricket",
-      "title": "sci - coppa del mondo Qualche imprecisione di troppo per Odi, ma è comunque podio La gara di Marco Odermatt",
-      "channel": "RSI Play",
-      "country": "Svizzera",
-      "source": "rsi_play_ch",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -997,6 +987,16 @@
       "time": "05:00",
       "sport": "Salto con gli Sci",
       "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:30",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1614,6 +1614,46 @@
     },
     {
       "date": "2026-12-29",
+      "time": "16:00",
+      "sport": "Pallavolo",
+      "title": "League | Milonas – PAOK | 10i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "16:00",
+      "sport": "Pallavolo",
+      "title": "League | Olympiacos – Kifisia | 9i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:30",
+      "sport": "Pallavolo",
+      "title": "League | Foinikas Syrou – Panionios | 10i Agonistiki | Redi",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:00",
+      "sport": "Pallavolo",
+      "title": "Gynaikon | Panionios – AO Thiras | 11i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-29",
       "time": "13:20",
       "sport": "Hockey su ghiaccio",
       "title": "IIHF MS juniorov 2027: Slovensko - USA",
@@ -2154,16 +2194,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "16:00",
-      "sport": "Pallavolo",
-      "title": "League | Milonas – PAOK | 10i Agonistiki 17:00 - Triti 29/12",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
       "time": "08:30",
       "sport": "NBA",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
@@ -2397,6 +2427,16 @@
       "time": "14:00",
       "sport": "Calcio",
       "title": "Fußball: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
