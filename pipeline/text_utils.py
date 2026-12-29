@@ -102,102 +102,41 @@ _PROTECTED_COMPOUNDS: list[tuple[str, str]] = [
 
 _SPORT_TEAM_OVERRIDES: dict[str, dict[str, str]] = {
     "Calcio": {
-        "cardiff": "cardiffcity",
-        "spurs": "tottenham",
-        "wolves": "wolverhampton",
-        "milan": "milan",
-        "inter": "inter",
-        "lione": "lione",
-        "lyon": "lione",
+        "cardiff": "cardiffcity", "spurs": "tottenham", "wolves": "wolverhampton",
+        "milan": "milan", "inter": "inter", "lione": "lione", "lyon": "lione",
     },
-    "Rugby": {
-        "cardiff": "cardiffrugby",
-        "lyon": "lourugby",
-        "lione": "lourugby",
-    },
-    "NBA": {
-        "kings": "sacramentokings",
-        "spurs": "sanantoniospurs",
-        "wolves": "minnesotatimberwolves",
-    },
+    "Rugby": {"cardiff": "cardiffrugby", "lyon": "lourugby", "lione": "lourugby"},
+    "NBA": {"kings": "sacramentokings", "spurs": "sanantoniospurs", "wolves": "minnesotatimberwolves"},
     "Hockey su ghiaccio": {
-        "kings": "losangeleskings",
-        "panthers": "floridapanthers",
-        "jets": "winnipegjets",
-        "rangers": "newyorkrangers",
-        "blues": "stlouisblues",
-        "wild": "minnesotawild",
-        "flames": "calgaryflames",
-        "devils": "newjerseydevils",
-        "bruins": "bostonbruins",
-        "islanders": "newyorkislanders",
-        "canadiens": "montrealcanadiens",
-        "mapleleafs": "torontomapleleafs",
-        "sabres": "buffalosabres",
-        "redwings": "detroitredwings",
-        "predators": "nashvillepredators",
-        "penguins": "pittsburghpenguins",
-        "hurricanes": "carolinahurricanes",
-        "capitals": "washingtoncapitals",
-        "bluejackets": "columbusbluejackets",
-        "sharks": "sanjosesharks",
-        "goldenknights": "vegasgoldenknights",
-        "canucks": "vancouvercanucks",
-        "ducks": "anaheimducks",
-        "stars": "dallasstars",
-        "blackhawks": "chicagoblackhawks",
-        "flyers": "philadelphiaflyers",
-        "lightning": "tampabaylightning",
-        "oilers": "edmontonoilers",
-        "avalanche": "coloradoavalanche",
-        "senators": "ottawasenators",
-        "kraken": "seattlekraken",
-        "mammoth": "utahmammoth",
+        "kings": "losangeleskings", "panthers": "floridapanthers", "jets": "winnipegjets",
+        "rangers": "newyorkrangers", "blues": "stlouisblues", "wild": "minnesotawild",
+        "flames": "calgaryflames", "devils": "newjerseydevils", "bruins": "bostonbruins",
+        "islanders": "newyorkislanders", "canadiens": "montrealcanadiens", "mapleleafs": "torontomapleleafs",
+        "sabres": "buffalosabres", "redwings": "detroitredwings", "predators": "nashvillepredators",
+        "penguins": "pittsburghpenguins", "hurricanes": "carolinahurricanes", "capitals": "washingtoncapitals",
+        "bluejackets": "columbusbluejackets", "sharks": "sanjosesharks", "goldenknights": "vegasgoldenknights",
+        "canucks": "vancouvercanucks", "ducks": "anaheimducks", "stars": "dallasstars",
+        "blackhawks": "chicagoblackhawks", "flyers": "philadelphiaflyers", "lightning": "tampabaylightning",
+        "oilers": "edmontonoilers", "avalanche": "coloradoavalanche", "senators": "ottawasenators",
+        "kraken": "seattlekraken", "mammoth": "utahmammoth",
     },
     "Football Americano": {
-        "giants": "newyorkgiants",
-        "jets": "newyorkjets",
-        "panthers": "carolinapanthers",
-        "cardinals": "arizonacardinals",
-        "bears": "chicagobears",
-        "bulls": "chicagobears",
-        "browns": "clevelandbrowns",
-        "ravens": "baltimoreravens",
-        "falcons": "atlantafalcons",
-        "buccaneers": "tampabaybuccaneers",
-        "saints": "neworleanssaints",
-        "dolphins": "miamidolphins",
-        "chargers": "losangeleschargers",
-        "patriots": "newenglandpatriots",
-        "steelers": "pittsburghsteelers",
-        "raiders": "lasvegasraiders",
-        "titans": "tennesseetitans",
-        "chiefs": "kansascitychiefs",
-        "49ers": "sanfrancisco49ers",
-        "cowboys": "dallascowboys",
-        "jaguars": "jacksonvillejaguars",
-        "lions": "detroitlions",
-        "vikings": "minnesotavikings",
-        "commanders": "washingtoncommanders",
-        "eagles": "philadelphiaeagles",
-        "texans": "houstontexans",
-        "bills": "buffalobills",
-        "broncos": "denverbroncos",
-        "bengals": "cincinnatibengals",
-        "colts": "indianapoliscolts",
-        "packers": "greenbaypackers",
-        "seahawks": "seattleseahawks",
-        "rams": "losangelesrams",
+        "giants": "newyorkgiants", "jets": "newyorkjets", "panthers": "carolinapanthers",
+        "cardinals": "arizonacardinals", "bears": "chicagobears", "bulls": "chicagobears",
+        "browns": "clevelandbrowns", "ravens": "baltimoreravens", "falcons": "atlantafalcons",
+        "buccaneers": "tampabaybuccaneers", "saints": "neworleanssaints", "dolphins": "miamidolphins",
+        "chargers": "losangeleschargers", "patriots": "newenglandpatriots", "steelers": "pittsburghsteelers",
+        "raiders": "lasvegasraiders", "titans": "tennesseetitans", "chiefs": "kansascitychiefs",
+        "49ers": "sanfrancisco49ers", "cowboys": "dallascowboys", "jaguars": "jacksonvillejaguars",
+        "lions": "detroitlions", "vikings": "minnesotavikings", "commanders": "washingtoncommanders",
+        "eagles": "philadelphiaeagles", "texans": "houstontexans", "bills": "buffalobills",
+        "broncos": "denverbroncos", "bengals": "cincinnatibengals", "colts": "indianapoliscolts",
+        "packers": "greenbaypackers", "seahawks": "seattleseahawks", "rams": "losangelesrams",
     },
     "Basket": {
-        "milano": "olimpiamilano",
-        "bologna": "virtusbologna",
-        "barcellona": "barcellona",
-        "barca": "barcellona",
-        "realmadrid": "realmadrid",
-        "tenerife": "tenerife",
-        "bilbao": "surnebilbaobasket",
-        "bilbaobasket": "surnebilbaobasket",
+        "milano": "olimpiamilano", "bologna": "virtusbologna", "barcellona": "barcellona",
+        "barca": "barcellona", "realmadrid": "realmadrid", "tenerife": "tenerife",
+        "bilbao": "surnebilbaobasket", "bilbaobasket": "surnebilbaobasket",
     },
 }
 
@@ -232,129 +171,71 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Ucraina": ["ucrânia", "ucrania", "ukraine", "ukraina", "ukrajina", "ukrajna"],
     "Lettonia": ["latvia", "lotyšsko", "łotwa", "lettland", "lettonie", "letonia"],
     "Stati Uniti": ["united states", "usa", "etats-unis", "états-unis", "sad"],
-    "Canada": ["canada", "kanada"],
-    "Brasile": ["brazil", "brasil", "brasilien", "brésil"],
-    "Argentina": ["argentína", "argentina"],
-    "Sudafrica": ["sa", "rsa", "south africa", "južna afrika"],
-    "Australia": ["aus"],
-    "Nuova Zelanda": ["nz", "nzl", "new zealand", "novi zeland"],
-    "India": ["ind"],
-    "Pakistan": ["pak"],
-    "Sri Lanka": ["sl"],
-    "Bangladesh": ["ban"],
-    "West Indies": ["wi"],
-    "Afghanistan": ["afg"],
-    "Sydney Sixers": ["sydney.s", "sydney s", "sydneys"],
-    "Sydney Thunder": ["sydney.t", "sydney t", "sydneyt"],
-    "Brisbane Heat": ["brisbane.h", "brisbane h", "brisbaneh"],
-    "Perth Scorchers": ["perth.s", "perth s", "perths"],
-    "Melbourne Stars": ["melbourne.s", "melbourne s", "melbournes"],
-    "Melbourne Renegades": ["melbourne.r", "melbourne r", "melbourner"],
-    "Hobart Hurricanes": ["hobart.h", "hobart h", "hobarth"],
-    "Adelaide Strikers": ["adelaide.s", "adelaide s", "adelaides"],
+    "Canada": ["canada", "kanada"], "Brasile": ["brazil", "brasil", "brasilien", "brésil"],
+    "Argentina": ["argentína", "argentina"], "Sudafrica": ["sa", "rsa", "south africa", "južna afrika"],
+    "Australia": ["aus"], "Nuova Zelanda": ["nz", "nzl", "new zealand", "novi zeland"],
+    "India": ["ind"], "Pakistan": ["pak"], "Sri Lanka": ["sl"], "Bangladesh": ["ban"],
+    "West Indies": ["wi"], "Afghanistan": ["afg"],
+    "Sydney Sixers": ["sydney.s", "sydney s", "sydneys"], "Sydney Thunder": ["sydney.t", "sydney t", "sydneyt"],
+    "Brisbane Heat": ["brisbane.h", "brisbane h", "brisbaneh"], "Perth Scorchers": ["perth.s", "perth s", "perths"],
+    "Melbourne Stars": ["melbourne.s", "melbourne s", "melbournes"], "Melbourne Renegades": ["melbourne.r", "melbourne r", "melbourner"],
+    "Hobart Hurricanes": ["hobart.h", "hobart h", "hobarth"], "Adelaide Strikers": ["adelaide.s", "adelaide s", "adelaides"],
     "Dragons": ["dreigiau", "dragons rfc", "dragons rugby"],
-    "Cardiff Rugby": ["caerdydd", "cardiff blues", "cardiff rugby"],
-    "Cardiff City": ["cardiff city"],
-    "Ospreys": ["gweilch", "ospreys rugby"],
-    "Benetton Treviso": ["benetton rugby", "benetton"],
-    "Zebre": ["zebre parma"],
-    "Bordeaux-Bègles": ["ubb", "union bordeaux-bègles", "bordeaux begles"],
-    "Clermont": ["clermont auvergne", "asm clermont auvergne"],
-    "Stade Français": ["stade francais paris", "stade francais"],
-    "Mississippi": ["ole miss", "ole miss rebels", "mississippi rebels"],
-    "USC": ["southern cal", "usc trojans", "southern california"],
-    "Blackburn Rovers": ["blackburn"],
-    "Birmingham City": ["birmingham"],
-    "Bolton Wanderers": ["bolton"],
-    "Burnley": ["burnley fc"],
-    "Club Brugge": ["brugge", "club bruges"],
-    "Charleroi": ["royal charleroi sc", "sporting charleroi"],
-    "Sint-Truiden": ["saint-trond", "st. truiden", "st.truiden", "sint-truidense"],
-    "Union St.-Gilloise": ["union st. gilloise", "union saint-gilloise"],
+    "Cardiff Rugby": ["caerdydd", "cardiff blues", "cardiff rugby"], "Cardiff City": ["cardiff city"],
+    "Ospreys": ["gweilch", "ospreys rugby"], "Benetton Treviso": ["benetton rugby", "benetton"],
+    "Zebre": ["zebre parma"], "Bordeaux-Bègles": ["ubb", "union bordeaux-bègles", "bordeaux begles"],
+    "Clermont": ["clermont auvergne", "asm clermont auvergne"], "Stade Français": ["stade francais paris", "stade francais"],
+    "Mississippi": ["ole miss", "ole miss rebels", "mississippi rebels"], "USC": ["southern cal", "usc trojans", "southern california"],
+    "Blackburn Rovers": ["blackburn"], "Birmingham City": ["birmingham"], "Bolton Wanderers": ["bolton"], "Burnley": ["burnley fc"],
+    "Club Brugge": ["brugge", "club bruges"], "Charleroi": ["royal charleroi sc", "sporting charleroi"],
+    "Sint-Truiden": ["saint-trond", "st. truiden", "st.truiden", "sint-truidense"], "Union St.-Gilloise": ["union st. gilloise", "union saint-gilloise"],
     "Bayern Monaco": ["fc bayern munich", "bayern munich", "bayern münchen", "b. munique", "fc bayern basketball"],
-    "Bayer Leverkusen": ["bayer 04 leverkusen", "b04"],
-    "Lipsia": ["rb leipzig", "rb lipsk", "rbl"],
-    "Stoccarda": ["vfb stuttgart", "estugarda", "štutgart"],
-    "Borussia Dortmund": ["bvb", "borusija dortmund"],
+    "Bayer Leverkusen": ["bayer 04 leverkusen", "b04"], "Lipsia": ["rb leipzig", "rb lipsk", "rbl"],
+    "Stoccarda": ["vfb stuttgart", "estugarda", "štutgart"], "Borussia Dortmund": ["bvb", "borusija dortmund"],
     "Eintracht Francoforte": ["eintracht frankfurt", "sge"],
-    "Inter": ["fc internazionale milano", "inter milan", "internazionale"],
-    "Milan": ["ac milan"],
-    "Roma": ["as roma"],
-    "Napoli": ["ssc napoli", "naples", "napoli basket", "napoli basketball"],
-    "Lazio": ["ss lazio"],
-    "Juventus": ["fc juventus", "juventus torino"],
+    "Inter": ["fc internazionale milano", "inter milan", "internazionale"], "Milan": ["ac milan"],
+    "Roma": ["as roma"], "Napoli": ["ssc napoli", "naples", "napoli basket", "napoli basketball"],
+    "Lazio": ["ss lazio"], "Juventus": ["fc juventus", "juventus torino"],
     "Barcellona": ["fc barcelona", "barcelona", "barca", "barça", "barselona", "bartselona", "mpartselona", "barca basket", "barça basket"],
     "Real Madrid": ["real madryt", "real madryt cf", "real madrid baloncesto", "real madritis", "real madrid basket"],
-    "Atlético Madrid": ["atletico madrid", "at. madrid"],
-    "Siviglia": ["sevilla fc", "sevilla", "sevilha"],
-    "Athletic Bilbao": ["athletic club", "ath. bilbao", "athletic bilbao"],
-    "Surne Bilbao Basket": ["bilbao basket", "surne bilbao"],
-    "UCAM Murcia": ["ucam murcia cb", "murcia", "mourthia"],
-    "Joventut Badalona": ["cb joventut badalona", "joventut", "badalona"],
-    "Tenerife": ["tenerifi", "cb canarias", "lenovo tenerife", "la laguna tenerife"],
-    "Betis Siviglia": ["real betis", "betis seville"],
-    "PSG": ["paris saint-germain", "paris sg", "paris-sg", "psž"],
-    "Marsiglia": ["olympique de marseille", "olympique marseille", "marseille"],
+    "Atlético Madrid": ["atletico madrid", "at. madrid"], "Siviglia": ["sevilla fc", "sevilla", "sevilha"],
+    "Athletic Bilbao": ["athletic club", "ath. bilbao", "athletic bilbao"], "Surne Bilbao Basket": ["bilbao basket", "surne bilbao"],
+    "UCAM Murcia": ["ucam murcia cb", "murcia", "mourthia"], "Joventut Badalona": ["cb joventut badalona", "joventut", "badalona"],
+    "Tenerife": ["tenerifi", "cb canarias", "lenovo tenerife", "la laguna tenerife"], "Betis Siviglia": ["real betis", "betis seville"],
+    "PSG": ["paris saint-germain", "paris sg", "paris-sg", "psž"], "Marsiglia": ["olympique de marseille", "olympique marseille", "marseille"],
     "Lione": ["olympique lyonnais", "lyon"],
-    "Manchester Utd": ["manchester united", "man. united", "man. utd", "man utd"],
-    "Manchester City": ["manchester city", "man. city", "man city"],
-    "Tottenham": ["tottenham hotspur"],
-    "Newcastle": ["newcastle united"],
-    "Brighton": ["brighton & hove albion"],
-    "Bournemouth": ["afc bournemouth"],
-    "Wolverhampton": ["wolverhampton wanderers"],
-    "Hearts": ["heart of midlothian"],
-    "Sporting Lisbona": ["sporting cp", "sporting lisboa"],
-    "Benfica": ["sl benfica"],
-    "Porto": ["fc porto"],
-    "C.D. Nacional": ["cd nacional", "nacional madeira", "nacional da madeira", "nacional"],
-    "Marítimo": ["maritimo", "cs maritimo", "c.s. maritimo"],
+    "Manchester Utd": ["manchester united", "man. united", "man. utd", "man utd"], "Manchester City": ["manchester city", "man. city", "man city"],
+    "Tottenham": ["tottenham hotspur"], "Newcastle": ["newcastle united"], "Brighton": ["brighton & hove albion"],
+    "Bournemouth": ["afc bournemouth"], "Wolverhampton": ["wolverhampton wanderers"], "Hearts": ["heart of midlothian"],
+    "Sporting Lisbona": ["sporting cp", "sporting lisboa"], "Benfica": ["sl benfica"], "Porto": ["fc porto"],
+    "C.D. Nacional": ["cd nacional", "nacional madeira", "nacional da madeira", "nacional"], "Marítimo": ["maritimo", "cs maritimo", "c.s. maritimo"],
     "FC Famalicão": ["famalicao", "fc famalicao"],
     "Olimpia Milano": ["ea7 emporio armani milan", "armani milano", "armani olimpia milano", "ea7 milano"],
-    "Virtus Bologna": ["virtus olidata bologna", "virtus segafredo bologna", "virtus costa bologna"],
-    "BC Roma": ["bc spqr", "bc spqr roma"],
+    "Virtus Bologna": ["virtus olidata bologna", "virtus segafredo bologna", "virtus costa bologna"], "BC Roma": ["bc spqr", "bc spqr roma"],
     "Denizli": ["denizli basket", "yukatel merkezefendi", "merkezefendi"],
     "Fenerbahçe": ["fenerbahce beko", "fenerbahce tarfin", "fenerbahce", "fenerbachtse", "fenerbahçe"],
-    "Anadolu Efes": ["anadolu efes istanbul", "efes"],
-    "Panathinaikos": ["panathinaikos athens", "panathinaikos aktor", "panatinaikos"],
-    "Olympiacos": ["olympiacos piraeus", "olympiacos sfp", "olimpijakos"],
-    "Stella Rossa": ["crvena zvezda", "red star belgrade", "kk crvena zvezda"],
+    "Anadolu Efes": ["anadolu efes istanbul", "efes"], "Panathinaikos": ["panathinaikos athens", "panathinaikos aktor", "panatinaikos"],
+    "Olympiacos": ["olympiacos piraeus", "olympiacos sfp", "olimpijakos"], "Stella Rossa": ["crvena zvezda", "red star belgrade", "kk crvena zvezda"],
     "Partizan": ["partizan belgrade", "kk partizan"],
-    "Conegliano": ["prosecco doc imoco conegliano", "imoco conegliano"],
-    "Scandicci": ["savino del bene scandicci"],
-    "Novara": ["igor gorgonzola novara"],
-    "Chieri": ["reale mutua fenera chieri", "fenera chieri"],
-    "Cuneo": ["honda olivero cuneo"],
-    "Vallefoglia": ["megabox vallefoglia"],
-    "Bergamo": ["choruslife bergamo", "volley bergamo"],
-    "Busto Arsizio": ["eurotek uyba busto arsizio", "uyba busto arsizio", "uyba"],
-    "Firenze": ["il bisonte firenze", "bisonte firenze"],
-    "Civitanova": ["cucine lube civitanova", "lube civitanova", "lube"],
+    "Conegliano": ["prosecco doc imoco conegliano", "imoco conegliano"], "Scandicci": ["savino del bene scandicci"],
+    "Novara": ["igor gorgonzola novara"], "Chieri": ["reale mutua fenera chieri", "fenera chieri"],
+    "Cuneo": ["honda olivero cuneo"], "Vallefoglia": ["megabox vallefoglia"],
+    "Bergamo": ["choruslife bergamo", "volley bergamo"], "Busto Arsizio": ["eurotek uyba busto arsizio", "uyba busto arsizio", "uyba"],
+    "Firenze": ["il bisonte firenze", "bisonte firenze"], "Civitanova": ["cucine lube civitanova", "lube civitanova", "lube"],
     "Perugia": ["sir susa vim perugia", "sir susa scai perugia", "sir sicoma monini perugia"],
     "Trento": ["itas trentino", "trentino", "trentino itas", "aquila trento"],
-    "Piacenza": ["gas sales bluenergy piacenza", "gas sales piacenza"],
-    "Modena": ["valsa group modena"],
-    "Verona": ["rana verona", "tezenis verona", "scaligera verona"],
-    "Monza": ["mint vero volley monza", "vero volley monza", "mint monza"],
-    "Milano Volley": ["allianz milano", "powervolley milano"],
-    "Padova": ["sonepar padova", "pallavolo padova"],
-    "Cisterna": ["cisterna volley"],
-    "Grottazzolina": ["yuasa battery grottazzolina"],
-    "Derthona": ["bertram derthona", "derthona basket", "tortona"],
-    "Brescia": ["germani brescia", "pallacanestro brescia", "millenium brescia"],
-    "Sassari": ["banco di sardegna sassari", "dinamo sassari"],
-    "Varese": ["openjobmetis varese", "pallacanestro varese"],
-    "Trieste": ["pallacanestro trieste"],
-    "Treviso": ["nutribullet treviso", "treviso basket"],
-    "Reggio Emilia": ["unahotels reggio emilia", "pallacanestro reggiana"],
-    "Cremona": ["vanoli cremona", "vanoli basket"],
-    "Pistoia": ["estra pistoia", "pistoia basket"],
-    "Scafati": ["givova scafati", "scafati basket"],
-    "Trapani": ["trapani shark"],
-    "Cantù": ["acqua s.bernardo cantu", "pallacanestro cantu", "cantu"],
+    "Piacenza": ["gas sales bluenergy piacenza", "gas sales piacenza"], "Modena": ["valsa group modena"],
+    "Verona": ["rana verona", "tezenis verona", "scaligera verona"], "Monza": ["mint vero volley monza", "vero volley monza", "mint monza"],
+    "Milano Volley": ["allianz milano", "powervolley milano"], "Padova": ["sonepar padova", "pallavolo padova"],
+    "Cisterna": ["cisterna volley"], "Grottazzolina": ["yuasa battery grottazzolina"],
+    "Derthona": ["bertram derthona", "derthona basket", "tortona"], "Brescia": ["germani brescia", "pallacanestro brescia", "millenium brescia"],
+    "Sassari": ["banco di sardegna sassari", "dinamo sassari"], "Varese": ["openjobmetis varese", "pallacanestro varese"],
+    "Trieste": ["pallacanestro trieste"], "Treviso": ["nutribullet treviso", "treviso basket"],
+    "Reggio Emilia": ["unahotels reggio emilia", "pallacanestro reggiana"], "Cremona": ["vanoli cremona", "vanoli basket"],
+    "Pistoia": ["estra pistoia", "pistoia basket"], "Scafati": ["givova scafati", "scafati basket"],
+    "Trapani": ["trapani shark"], "Cantù": ["acqua s.bernardo cantu", "pallacanestro cantu", "cantu"],
     "Udine": ["apu udine", "apu old wild west udine"],
-    "Los Angeles Kings": ["la kings"],
-    "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers", "los adzeles leikers"],
+    "Los Angeles Kings": ["la kings"], "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers", "los adzeles leikers"],
     "Los Angeles Clippers": ["la clippers", "clippers", "klipers", "los adzeles klipers"],
     "New York Knicks": ["ny knicks", "knicks", "niou giork niks", "niks"],
     "San Antonio Spurs": ["san adonio spers", "san antonio spers", "spers"],
@@ -377,13 +258,11 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Indiana Pacers": ["pacers", "idiana peisers", "peisers"],
     "Utah Jazz": ["jazz", "giouta tzaz", "tzaz"],
     "Orlando Magic": ["magic", "orlado matzik", "matzik"],
-    "Brooklyn Nets": ["nets", "brouklin nets"],
-    "Toronto Raptors": ["raptors", "torodo raptors"],
+    "Brooklyn Nets": ["nets", "brouklin nets"], "Toronto Raptors": ["raptors", "torodo raptors"],
     "Memphis Grizzlies": ["grizzlies", "memfis grizlis", "grizlis", "gkrizlis"],
     "New Orleans Pelicans": ["pelicans", "niou orleans pelikans", "pelikans"],
     "Portland Trail Blazers": ["trail blazers", "blazers", "portlad treil bleizers", "treil bleizers", "bleizers", "mpleizers"],
-    "Sacramento Kings": ["sakramedo kings", "sakramento kings"],
-    "Detroit Pistons": ["pistons", "ditroit pistons", "ntitroit pistons"],
+    "Sacramento Kings": ["sakramedo kings", "sakramento kings"], "Detroit Pistons": ["pistons", "ditroit pistons", "ntitroit pistons"],
 }
 SQUADRE_IT: dict[str, str] = _exp_map(_SQUADRE_RAW)
 
@@ -424,8 +303,9 @@ _PHRASES_IT: list[tuple[str, str]] = [
     (r"\bskoky\s+na\s+ly[žz][íi]ch\b|\bsaut\s+[àa]\s+ski\b|\bskispringen\b", "Salto con gli Sci"),
     (r"\bseversk[áa]\s+kombinace\b|\bcombin[ée]\s+nordique\b|\bnordische\s+kombination\b", "Combinata Nordica"),
     (r"\bb[ěe]h\s+na\s+ly[žz][íi]ch\b|\bski\s+de\s+fond\b|\blanglauf\b", "Sci di Fondo"),
-    (r"\bherren\b|\bm[äa]nner\b|\bmu[šs]karci\b|\bmu[žz]i\b", "uomini"),
-    (r"\bdamen\b|\bfrauen\b|\b[žz]ene\b|\b[žz]eny\b", "donne"),
+    # FIX: rimuove anche l'articolo tedesco "der" prima di Herren/Männer/Damen/Frauen
+    (r"\b(?:der\s+)?(?:herren|m[äa]nner|mu[šs]karci|mu[žz]i)\b", "uomini"),
+    (r"\b(?:der\s+)?(?:damen|frauen|[žz]ene|[žz]eny)\b", "donne"),
     (r"\b[čc]tvrtfin[áa]le\b|\bviertelfinale\b|\bquarter-?final\w*\b|\bčetvrtfinale\b", "Quarti di finale"),
     (r"\bsemifin[áa]le\b|\bhalbfinale\b|\bdemi-?finale\b|\bpolufinale\b", "Semifinale"),
     (r"\bp[řr][íi]m[ýy]\s+p[řr]enos\b|\bdirektan\s+prenos\b|\bizravni\s+prijenos\b|\bna\s+[żz]ywo\b|\bu[žz]ivo\b", ""),
@@ -456,36 +336,16 @@ WINTER_KNOWN_VENUES: tuple[str, ...] = (
 )
 
 _VENUE_ALIAS_MAP: dict[str, str] = {
-    "solden": "sölden",
-    "campiglio": "madonna di campiglio",
-    "antholz": "anterselva",
-    "grand bornand": "annecy",
-    "heusden zolder": "zolder",
-    "toblach": "dobbiaco",
-    "groden": "val gardena",
-    "gröden": "val gardena",
-    "saslong": "val gardena",
-    "dachstein west": "gosau",
-    "dachstein": "gosau",
-    "plan de corones": "kronplatz",
-    "schattenbergschanze": "oberstdorf",
-    "schattenberg": "oberstdorf",
-    "olympiaschanze": "garmisch",
-    "bergisel": "innsbruck",
-    "ausserleitner": "bischofshofen",
-    "stelvio": "bormio",
-    "gelsenkirchen": "schalke",
-    "veltins": "schalke",
-    "holmenkollen": "oslo",
-    "tesero": "val di fiemme",
-    "cermis": "val di fiemme",
-    "la villa": "alta badia",
-    "gran risa": "alta badia",
-    "tofane": "cortina",
-    "st anton": "st. anton",
-    "åre": "are",
-    "vierschanzentournee": "4 trampolini",
-    "four hills": "4 trampolini",
+    "solden": "sölden", "campiglio": "madonna di campiglio", "antholz": "anterselva",
+    "grand bornand": "annecy", "heusden zolder": "zolder", "toblach": "dobbiaco",
+    "groden": "val gardena", "gröden": "val gardena", "saslong": "val gardena",
+    "dachstein west": "gosau", "dachstein": "gosau", "plan de corones": "kronplatz",
+    "schattenbergschanze": "oberstdorf", "schattenberg": "oberstdorf", "olympiaschanze": "garmisch",
+    "bergisel": "innsbruck", "ausserleitner": "bischofshofen", "stelvio": "bormio",
+    "gelsenkirchen": "schalke", "veltins": "schalke", "holmenkollen": "oslo",
+    "tesero": "val di fiemme", "cermis": "val di fiemme", "la villa": "alta badia",
+    "gran risa": "alta badia", "tofane": "cortina", "st anton": "st. anton", "åre": "are",
+    "vierschanzentournee": "4 trampolini", "four hills": "4 trampolini",
 }
 
 CYCLOCROSS_KNOWN_VENUES: tuple[str, ...] = (
@@ -539,6 +399,14 @@ _UNTRACKED_SPORT_RE = re.compile(
     re.I,
 )
 
+# FIX: blocca documentari/rubriche/episodi che menzionano "NBA" o "Calcio" nella descrizione
+_DOCU_MAG_TITLE_RE = re.compile(
+    r"^(?:ep(?:isodio)?\.?\s*\d+|speciale\b|storie\s+di\b|pi[uù]\s+di\s+una\s+promessa\b|"
+    r"generazione\s+olimpia\b|il\s+viaggio\s+di\b|oltre\s+l'oro\b|the\s+story\s+of\b|"
+    r"anatomy\s+of\s+a\b|saisonr[uü]ckblick\b)",
+    re.I,
+)
+
 _FOREIGN_EURO_BASKET_CLUBS_RE = re.compile(
     r"\b(?:buducnost|budu[ćc]nost|siauliai|[šs]iauliai|balkan\s+botevgrad|cedevita|turk\s*telekom|"
     r"cluj|london\s+lions|bourg|rostock|chemnitz|ulm|paris\s*basket|monaco|real\s+madrid|"
@@ -557,6 +425,17 @@ _NON_IT_EUROLEAGUE_CLUBS_RE = re.compile(
 
 _SOCCER_DIV_GUARD_RE = re.compile(
     r"\b(?:league\s+one|league\s+two|national\s+league|\befl\b|carabao|fa\s+cup|premier\s+league|championship)\b",
+    re.I,
+)
+
+_CYMRU_CLUBS_RE = re.compile(
+    r"\b(?:cardiff\s+met|barry\s+town|new\s+saints|penybont|connah'?s\s+quay|caernarfon|"
+    r"bala\s+town|haverfordwest|newtown|flint\s+town|colwyn\s+bay|llanelli|briton\s+ferry)\b",
+    re.I,
+)
+
+_IT_VOLLEY_UNAMBIG_RE = re.compile(
+    r"\b(?:civitanova|lube\s+civitanova|conegliano|scandicci|novara|chieri|vallefoglia|grottazzolina|cisterna\s+volley|powervolley)\b",
     re.I,
 )
 
@@ -612,12 +491,10 @@ def translate_text_it(text: str) -> str:
     if re.search(r"[α-ωΑ-ΩάέήίόύώΆΈΉΊΌΎΏ]", s):
         s = translit_greek(s)
     s = _LEADING_COMP_PREFIX_RE.sub("", s).strip()
-    s = re.sub(r"\s+", " ", s).strip(" .,-–—:·⭐✨")
-    return s
+    return re.sub(r"\s+", " ", s).strip(" .,-–—:·⭐✨")
 
 
 def norm_text_spaced(raw: str) -> str:
-    """Normalizza un testo per ricerche a confine di parola (MANTIENE gli spazi)."""
     s = translit_greek(translit_cyrillic(_norm_apos(raw).lower()))
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     s = s.replace("ß", "ss").replace("đ", "d").replace("ø", "o").replace("ł", "l").replace("ı", "i")
@@ -809,6 +686,8 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
         if re.search(r"\b(?:cska|unics|lokomotiv|zenit|parma|samara|uralmash|igokea)\b", low):
             return "VTB United League"
     if sport == "Calcio":
+        if _CYMRU_CLUBS_RE.search(low):
+            return "Cymru Premier (Galles)"
         if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga|jupiler\s+pro\s+league)\b", low):
             return "Jupiler Pro League"
         if re.search(r"\b(?:nifl|linfield|coleraine|glentoran|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers)\b", low):
@@ -822,7 +701,7 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "CEV Champions League"
         if re.search(r"\b(?:conegliano|talmassons|bergamo|busto\s+arsizio|chieri|cuneo|vallefoglia|scandicci|novara|firenze|pinerolo|macerata|consolini|serie\s*a1|tigot[àa]|fineco|lvf)\b", low):
             return "Serie A1 Femminile"
-        if re.search(r"\b(?:perugia|trento|piacenza|civitanova|modena|verona|monza|padova|cisterna|grottazzolina|superlega|legavolley)\b", low):
+        if re.search(r"\b(?:perugia|trento|trentino|piacenza|civitanova|modena|verona|monza|padova|cisterna|grottazzolina|superlega|legavolley)\b", low):
             return "SuperLega"
         if re.search(r"\b(?:zawiercie|lublin|warszawa|resovia|zaksa|skra|trefl|olsztyn|katowice|jastrz|suwalki|suwałki|czestochowa|częstochowa|gorzow|gorzów)\b", low):
             return "PlusLiga (Polonia)"
@@ -837,12 +716,10 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "EIHL (UK)"
         if re.search(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice)\b", low):
             return "ICE Hockey League"
-    if sport == "Pallanuoto":
-        if "sardinia cup" in low:
-            return "Sardinia Cup"
-    if sport == "Tennis":
-        if re.search(r"\bsix\s+kings(?:\s+slam)?\b", low):
-            return "Six Kings Slam"
+    if sport == "Pallanuoto" and "sardinia cup" in low:
+        return "Sardinia Cup"
+    if sport == "Tennis" and re.search(r"\bsix\s+kings(?:\s+slam)?\b", low):
+        return "Six Kings Slam"
     if sport == "Cricket":
         if re.search(r"\b(?:bbl|big\s+bash|sydney|brisbane|perth|melbourne|hobart|adelaide)\b", low):
             return "Big Bash League"
@@ -1010,14 +887,18 @@ def classify_sport(
     t_all = f"{title} {full_text} {tl}".lower() if sport_only else tl_all
     ch_low = (channel_name or "").lower()
 
+    # FIX: scarta subito documentari/rubriche/episodi (es. Luigi Suigo, Ep.21, Generazione Olimpia)
+    if _DOCU_MAG_TITLE_RE.search(title.strip()):
+        return None
+
     tl_noboxing = re.sub(r"\bboxing\s+day\b", " ", tl_all)
     t_noboxing = re.sub(r"\bboxing\s+day\b", " ", t_all)
 
-    # Guardia anti-overflow Sky UK: se il titolo dice chiaramente "League One" / "EFL" ecc., non lasciarlo finire su Tennis/Golf/Cricket!
+    # Guardia anti-overflow Sky UK
     if _SOCCER_DIV_GUARD_RE.search(tl_noboxing) and not _NON_SOCCER_CHAMP_CTX_RE.search(tl_noboxing):
         return "Calcio"
 
-    # 1) Canali iper-tematici (affidabilità massima)
+    # 1) Canali iper-tematici
     if "sky sports darts" in ch_low:
         return "Snooker & Darts"
     if "sky sports cricket" in ch_low or "willow" in ch_low:
@@ -1043,11 +924,19 @@ def classify_sport(
     if _UNTRACKED_SPORT_RE.search(tl_noboxing):
         return None
 
+    # FIX: Sci Alpino prima di Cricket (evita che "Odi" = Marco Odermatt matchi "ODI"!)
+    if re.search(r"\b(?:sci\s+alpino|ski\s+alpin|alpine\s+ski\w*|sci\s*[-–]\s*coppa\s+del\s+mondo|odermatt|discesa\s+libera|slalom\s+gigante|super[\s-]*g)\b", tl_noboxing):
+        return "Sci Alpino"
+
+    # FIX: club italiani inequivocabili di Pallavolo (es. "Civitanova - Trentino" -> mai Snooker!)
+    if _IT_VOLLEY_UNAMBIG_RE.search(tl_noboxing):
+        return "Pallavolo"
+
     # 3) NBA esplicito ("\bnba\b") prima di Basket generico
     if re.search(r"\bnba\b", tl_all) and not re.search(r"\b(?:eurolega|euroleague|acb|lba|endesa)\b", tl_noboxing):
         return "NBA"
 
-    # 4) Sport espliciti sul TITOLO (PRIMA dei nickname NBA come "Kings", "Spurs", "Heat")
+    # 4) Sport espliciti sul TITOLO
     if _BASKET_BBL_NBL_RE.search(tl_all) or _BASKET_BBL_NBL_RE.search(t_all):
         return "Basket"
     if re.search(
@@ -1078,10 +967,12 @@ def classify_sport(
         return "Hockey su ghiaccio"
     if re.search(r"\b(?:nfl|red\s*zone|hawai'?i\s+bowl|college\s+football|ncaaf|american\s+football|football\s+americano)\b", t_noboxing):
         return "Football Americano"
-    if re.search(r"\b(?:big\s*bash|super\s+smash|test\s+(?:match|series)|boxing\s+day\s+test|t20i?|odi\b|brisbane\s+heat|adelaide\s+strikers)\b", t_all):
+    # FIX: "ODI" riconosciuto solo in maiuscolo o con contesto cricket esplicito (no "Odi" di Odermatt!)
+    if re.search(r"\b(?:big\s*bash|super\s+smash|test\s+(?:match|series)|boxing\s+day\s+test|t20i?|brisbane\s+heat|adelaide\s+strikers)\b", t_all) or (
+        re.search(r"\bODI\b", f"{title} {full_text}") and not re.search(r"\b(?:sci|ski|fis|odermatt|slalom)\b", t_all)
+    ):
         return "Cricket"
 
-    # Calcio esplicito sul titolo
     is_calcio_title = bool(
         re.search(
             r"\b(?:ligue\s*1|efl\s+championship|premier\s+league|la\s*liga|laliga|"
@@ -1100,11 +991,9 @@ def classify_sport(
     if is_calcio_title:
         return "Calcio"
 
-    # 5) Squadre NBA anche senza parola "NBA"
     if _NBA_TEAM_HINT_RE.search(tl_all) and not _SOCCER_CTX_RE.search(f"{t_noboxing} {ch_low}") and not _NON_NBA_BASKET_CTX_RE.search(t_noboxing):
         return "NBA"
 
-    # 6) Basket esplicito (Eurolega, ACB, LBA, generico)
     if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
         return "Basket"
 
