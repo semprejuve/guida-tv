@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 20:19",
+  "aggiornato": "29/12/2026 20:26",
   "totale": 65,
   "notizie": [
     {
@@ -919,6 +919,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "\"Tutto questo è stato deciso da un piccolo gruppo di persone\": il contrasto del Paris FC su Vincent Labrune sui diritti TV della Ligue 1",
+      "titolo_orig": "\"Tout ça a été décidé par un petit groupe de personnes\": le tacle du Paris FC à Vincent Labrune sur les droits TV de la Ligue 1",
+      "riassunto": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVW9WbzBDQ1lyQXFSb0dHWFpUZmpYWDFvSmR2VHRFZ0hQb1huR3d1M2owVFY0UkpiTjJTLVFnRlBYSDdETmVNbzUwa1hhXzRjVm9Cd0ZscVlEQnJEYW42OExEZmk3ek9fbmc1aVdIOHR6ZVNKMDVvWFRPUlR4eEoxWlQ3VFZjdlJOR25Kdl85OVM4YlZ5S3Z0dzJtTWlSUG44ZTBOVTF5ZmN6TzEyZHNGZzBDV2FRSUJFc091WU1CcEx4VFFQZHN1QWd6ZkFaZC1mYVlhbW5BSUFBdkFlN2NWV3FINWRzbEJFUkRIejBuTmpRdWdXblNlQTRKQ2pCZUtSemk3SzZXVjJYdDZ0WmpLQ1F3bVZETmdD?oc=5",
+      "fonte": "RMC Sport",
+      "categoria": "COPPE",
+      "italia": true,
+      "data_str": "10/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796889600,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -977,22 +991,6 @@
         "ESPN"
       ],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Ligue 1, beIN Sports si aggiudica i diritti TV in Francia fino al 2032: accordo da 1,5 miliardi",
-      "titolo_orig": "",
-      "riassunto": "Digital-News.it",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcVpZZHlPcWt4Rnd1ZWxTRzktN056aXRuMTJJeHBBdEVTa3lXQ1I1bHV0RjFuWjZLVXQzMXJuMUJaWllIWU5lSXpTS1pRd1ZpU1RTVFhlU1FHRE5aOVpLc0NUbnBiUVd0d2xRUkt4b0MteVduT3lEVXZ1ekRRQ3FGbzdVS21ZZDMzOXhYcGVwWUFYM0pzUnRLMkVLQzl6eHlFdmJoRUJqOTVpV05RUkMtODBhakRBYlplWHd1V1pxVGRkVTN0YW1qbDQtaFpyaFpVX0pEekJGNkNubmpBeWtTS2FXbw?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "22:56",
-      "ts": 1796766960,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "IT"
     }
   ]
 }
