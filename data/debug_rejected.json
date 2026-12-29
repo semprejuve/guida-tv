@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T18:04:23.554324Z",
-  "sample_count": 270,
+  "generated_at_utc": "2026-12-29T18:10:59.560811Z",
+  "sample_count": 271,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -1660,6 +1660,16 @@
       "channel": "JOJ Šport",
       "country": "Slovacchia",
       "source": "epg:Slovacchia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:45",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
+      "channel": "Premier Sports 2 IE",
+      "country": "Irlanda",
+      "source": "epg:Irlanda",
       "reason": "history_replay"
     },
     {
