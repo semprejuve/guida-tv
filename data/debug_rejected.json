@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T18:10:59.560811Z",
+  "generated_at_utc": "2026-12-29T18:13:39.958258Z",
   "sample_count": 271,
   "rejected": [
     {
@@ -774,26 +774,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "12:50",
-      "sport": "Cricket",
-      "title": "Auckland Aces v Northern Brave M",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "16:35",
-      "sport": "Cricket",
-      "title": "Northern Brave (W) v Central Hinds",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
       "time": "01:15",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
@@ -997,6 +977,26 @@
       "time": "05:00",
       "sport": "Salto con gli Sci",
       "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:30",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Namur: Uomini",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
