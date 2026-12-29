@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T19:27:44.208136Z",
+  "generated_at_utc": "2026-12-29T19:30:44.457829Z",
   "sample_count": 269,
   "rejected": [
     {
@@ -1204,6 +1204,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "20:45",
+      "sport": "Tennis",
+      "title": "League One",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-29",
       "time": "20:00",
       "sport": "Calcio",
       "title": "Generazione Primavera",
@@ -1437,16 +1447,6 @@
       "time": "08:00",
       "sport": "Calcio",
       "title": "EFL Cup RD1: Mansfield v Sheff Utd",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "EFL League One Goals Show",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
