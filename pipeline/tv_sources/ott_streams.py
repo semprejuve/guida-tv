@@ -337,11 +337,12 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
     if not rtve_ch:
         return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=0, latency_ms=0)
 
-    urls = (
-        "https://www.futbolenlatv.es/canal/rtve-play",
-        "https://www.rtve.es/play/directo/deportes/",
-        "https://www.rtve.es/play/guiatv/",
-    )
+   urls = (
+     "https://www.futbolenlatv.es/canal/rtve-play",
+     "https://www.rtve.es/play/directos/",
+     "https://www.rtve.es/play/videos/directo/teledeporte/",
+     "https://www.rtve.es/play/guiatv/",
+ )
     pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     ref_es = cfg.now_local.astimezone(ES_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
@@ -350,7 +351,7 @@ async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
     for url, html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
             continue
-        is_rtve_play_page = "canal/rtve-play" in url or "directo/deportes" in url
+        is_rtve_play_page = "canal/rtve-play" in url or "directo" in url
         sp = BeautifulSoup(html, "html.parser")
         _collect_json_sightings(cfg, sp, rtve_ch, ES_TZ, "rtve_play_es", seen_sig, out)
 
