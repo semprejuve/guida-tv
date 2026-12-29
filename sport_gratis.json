@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 22:50",
+  "aggiornato": "29/12/2026 22:53",
   "totale": 100,
   "notizie": [
     {
@@ -115,22 +115,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Serie A, oggi Lazio-Roma: orario, probabili formazioni e dove vederla gratis in chiaro",
-      "titolo_orig": "",
-      "riassunto": "Retesport",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMndVZmJScTFjeFN1S3JTYTVpQm1vMk12VlVXYVN6eFREUHhpaUpFNVE0Mm54Q0VfbEx1aHNvY2k1T00zLUg3S2Mtbno4M3ctcmFxRGU0RndFUmZTSWNsejFHTm53ekpiQmV3elVBQXVReWJGcjNXZm4tRU9ZbjI3aEo3N1c0MVZiaXljejROMFlqUDRIUDQxMVp1NXZ5UlY0YW5WRVdaQkMwdXBEME8yVW1Oc2t1b0dmVFlV?oc=5",
-      "fonte": "Retesport",
-      "categoria": "🇮🇹 DAZN IT",
-      "canali": [
-        "DAZN App Gratis (IT)"
-      ],
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "05:29",
-      "ts": 1798518553,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Denver Nuggets-Minnesota Timberwolves: programma e dove vedere gratis oggi in TV e online via DAZN la NBA 2026/27",
       "titolo_orig": "Denver Nuggets vs Minnesota Timberwolves: horario y dónde ver gratis hoy por TV y online la NBA 2026/27 a través de DAZN",
       "riassunto": "DAZN",
@@ -160,6 +144,22 @@
       "data_str": "28/12/2026",
       "ora_str": "20:07",
       "ts": 1798484836,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dove guardare gratuitamente Detroit Lions vs New York Giants in Spagna: quando si gioca, ora e canale TV della NFL 2026",
+      "titolo_orig": "Dónde ver el Detroit Lions vs New York Giants gratis en España: cuándo se juega, horario y canal de TV de la NFL 2026",
+      "riassunto": "DAZN",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWTFfUVBBd2h4SDQ3R2ZsdVRGSmJ5Z3dPYkU1eG5vUzBTR2VzOUphXzBQUm04VFFsWkJhdUtUZkY0RFF4X3pVOUpNYkVSN3kwZE9aRDMtanNsNkdMSEdPMnZVMXFwMHZuTlo4cFZLZzBzcWFLZE05Z1V3Q0lFYWp5VVA1c0xSbzZQdHFDdHFSLW5EY1huTmVYajNwMnlJeWF1NFdPLXhRc2Vub0QtMWtBaWtrQl9uUlRSWXVtYkhuUXNmY3JSbl9heVN2ODZxbmZYTVRPOGtZRUdEYXgxMllVS3k3LXBpdXZXeDhTYUZteW43WEZHMjJoQ2FDeVFKT0lS?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "19:15",
+      "ts": 1798481700,
       "lingua": "Tradotta IT"
     },
     {
@@ -232,9 +232,9 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFd1eVhPMUtyMWlYVXhqLXhySjBkS0dob0dHdHBCT3htc3p2bmhPR20xbjFFTGVxbGVnVktlUWpYY2doeDd5RnRtNWJqN2k3dFMyaE9LRlNZSlhFelJqMDRILVlyWXFyZjdaVGstekpvQUJoUXBoc21wem45eXQxd3hZUmR3WWlZeXNOUG1aMW5oMGtwT0d5UU5tLUU2Zy1VMjBMQVptdWpSZw?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇯🇵 DAZN JP",
+      "categoria": "🇯🇵 ABEMA JP",
       "canali": [
-        "DAZN JP Free"
+        "ABEMA (JP)"
       ],
       "italia": false,
       "data_str": "28/12/2026",
@@ -352,22 +352,6 @@
       "data_str": "27/12/2026",
       "ora_str": "21:02",
       "ts": 1798401720,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Puoi guardare la pallacanestro Barça - Real Madrid gratuitamente? Quindi puoi guardare il classico online senza pagare un abbonamento",
-      "titolo_orig": "¿Se puede ver gratis el Barça - Real Madrid de baloncesto? Así puedes ver el Clásico online sin pagar una suscripción",
-      "riassunto": "La cucitura",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVdEck5sVjI3aURtLXVnbnpfTUVTZVdFcnNjSVp3ZmlIdmxsVEgzUlhuWlRmN3BWZUhDbXhwME9RWFVZdUNvNlJ0Q180SzduWjdqOFMwenNpRVdheUxidHNXdkhETnU0OW9XcjBsaDJ0aUdqSzd2d3E0OEU2MDk0eTdnREl1UElUVllsOXpBRnd5MWlGYjZOcVBFTjZoUWxoaEZPNnd3bThNZjdCSDloelZlVEE4NnphY05ZNFNMTmQ1V3pWRWVCUGVNSUxZYjRCUVdmeE9GTTZsamQ5NmV3UE52UXZOSjluSjZ0Nlp1aDZEUDJmNURDcjdXemJtVmExeUE?oc=5",
-      "fonte": "El Pespunte",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:30",
-      "ts": 1798396252,
       "lingua": "Tradotta IT"
     },
     {
@@ -592,22 +576,6 @@
       "data_str": "27/12/2026",
       "ora_str": "05:40",
       "ts": 1798346400,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "~!(LIVE@FREE)DAZN!* Vikings vs Commanders LIVE STREAM GRATIS NFL Football",
-      "titolo_orig": "~!(LIVE@FREE)DAZN!* Vikings vs Commanders LIVE sTREAMs fREE NFL Football",
-      "riassunto": "Costante",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oZzZpcGUxbHM0OUhtbk5wcWlEenU1dXVFNzFhWlFOb0l0ZmdjSk0xZDZIYzhKTzZETVB2blBTa0Y4aWNVZkxiWGV3OHhFbkVzNEo0S0o2UGFJd0NLTzRuU25WdmphVmtYM19fVC16cEtGYjZCbTdMSw?oc=5",
-      "fonte": "Steady",
-      "categoria": "🇬🇧 DAZN UK",
-      "canali": [
-        "DAZN Free UK"
-      ],
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "03:23",
-      "ts": 1798338225,
       "lingua": "Tradotta IT"
     },
     {
@@ -1030,11 +998,11 @@
       "titolo": "Posso guardare Jake Paul contro Cedric Doumbe gratuitamente?",
       "titolo_orig": "Can I watch Jake Paul vs. Cedric Doumbe for free?",
       "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblVCQTZOMnFLWE1Qa2hyZUJsY2h3aTEtQ0hXNUJpZk12M1ZPOVRpdzc2Tm50V05rSE9FNFhobVlDUGFHb3E5MWtBMnVZT2sweHNuNEhMU3dIQ1dKS2VVRE5wT2o0SXUwMG52YXM4RkRTb2tpVEpHN2tueDJXQWYwVkpvV2xhRVlveXp5M2tER1hjVldRS21HMnl0ZXB4RUZt?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "24/12/2026",
@@ -1203,6 +1171,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Guarda DAZN gratis: programmazione gratuita di DAZN Spagna, guida TV e come guardare lo sport online nel 2026",
+      "titolo_orig": "Ver DAZN gratis: programación DAZN España gratuita, guía de TV y cómo ver deporte online en 2026",
+      "riassunto": "DAZN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZHFNQUh6RXZWY3RmQ0RCd09PWkhjRG0tQ3lsYXJUeTNzX01Ja0xCTy1Zak9tS2xjWnRyUG55b1dCZkJYeDNKUlBpclBzc3dmc25pRW5IbFBvNW9hU09IWC1JV190akE4TDhuWjMzaG81ZTVFZVA1aXNNczNwRGRTYU1MWm9DRWpnNmRtYkptSlZUbkVkSzVVT24wUDdTU1N4WDZZVWVTX1dhemtIZkZLZQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "16:39",
+      "ts": 1798040361,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "DAZN apre gratuitamente 20 partite di Premier, Santo Stefano compreso, e 14 partite di Endesa League",
       "titolo_orig": "DAZN abre gratis 20 partidos de Premier, Boxing Day incluido, y 14 de Liga Endesa",
       "riassunto": "roams.es",
@@ -1296,22 +1280,6 @@
       "data_str": "23/12/2026",
       "ora_str": "12:44",
       "ts": 1798026252,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN sorprende questo Natale: sette giorni di calcio, basket e tanto altro completamente gratuiti",
-      "titolo_orig": "DAZN da la sorpresa esta Navidad: siete días de fútbol, baloncesto y mucho más completamente gratis",
-      "riassunto": "SEGNO",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWENMLXh5SS1lcFJ4cWtKNXk4TzlrYlBjM25KaUJITjNaRkpyamY3RnJWU1lhYWF0M3g0dkJLYXVVUFUzYzdILWJlT25WYkRvM0xxNG9wcEwyVzRqRDNqckRQTXRraDdpR2NnUjZMOUdBZTd4ZXhDNU83aGlPdmM4RURLTW5XUExSdWk1YzcyN0J6RWk3QUNZNWE5bVbSAZwBQVVfeXFMT3BlY0ZlNTZWWDQ4YWx0Z2hJbXhER1NqemYtUkNia2wwdVNTWFZwWEZpSTJzVzFnazI3bVhWR3FmTTM4VEVCTjdiaW1RNWU5U0FfczVCMExJeWZBQUp2QTBOOTA4dVE1NnpMcUZkZ1UtRW5zVHd1ZHFGSk4xT0NjM0NQRmY3YzlyWDdsaGpRLWxLSi1GTlgtS05RU3FY?oc=5",
-      "fonte": "MARCA",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "12:19",
-      "ts": 1798024744,
       "lingua": "Tradotta IT"
     },
     {
@@ -1555,6 +1523,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Dove posso guardare la Premier League? Confronto approfondito tra canoni mensili e vantaggi gratuiti e metodi di visione della TV",
+      "titolo_orig": "プレミアリーグはどこで見れる？月額料金と無料特典からテレビ視聴法まで徹底比較",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByZF9nNHZWaHRLQ1JNeWVsVUpBMzFyQ09WTjVycjV0ZzZBcHJjZHcza3FhNFljcEZJc2JDYnNybjFEN1RQWjE3djNWNnVseDBpMXA0QTBKbEI3Y1lseHRNWGVreDZaNmFHOW9XVHd1S3BBLTlTNGc?oc=5",
+      "fonte": "www.abvmucet25.co.in",
+      "categoria": "🇯🇵 ABEMA JP",
+      "canali": [
+        "ABEMA (JP)"
+      ],
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "04:29",
+      "ts": 1797910187,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
       "titolo_orig": "Jadwal Siaran Langsung BRI Super League Hari Ini, Tonton di Indosiar dan Vidio",
       "riassunto": "Bola.com",
@@ -1601,6 +1585,22 @@
       "ora_str": "13:47",
       "ts": 1797857229,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Ascolti DAZN, Milan-Como non sfonda neanche gratis: la Serie A resta sotto i 6 milioni",
+      "titolo_orig": "",
+      "riassunto": "FCInter 1908",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fRDA4TmwxcFJUUXB6elRIU0lsZTNwV0w4WjZ4YnJqOGdfbGs3S3RRV0NJdERNZHRvb2xXajFjT3NWeXBSd3FBSXQ1b2FlSkpHNUIxYnBEc1NPTFdobE9NalVyME9DdTBUaU5KVWZ1S3BmYXZM0gF6QVVfeXFMTmVCdV9lYURyZWJ0d21PdnFvLWRfTjRSczlna2RYbEQ0Q1dWaUkxSjlBeGhMWWhHMVpmLThlWDZud1UwT0o1eC1vekdIVTFJanF5a3JwbFFTLVhmTUNpNmlrUDM2OHBaZlA0YUdfMnEzazhUcmEzMVBLOXc?oc=5",
+      "fonte": "FC Inter 1908",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "13:40",
+      "ts": 1797856824,
+      "lingua": "IT"
     }
   ]
 }

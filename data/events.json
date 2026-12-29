@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T21:48:40.755802Z",
+  "generated_at_utc": "2026-12-29T21:51:44.632795Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 184,
+  "count": 183,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1818,8 +1818,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 12,
-          "source_kind": "tv_agg"
+          "pre_game_min": 32,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2247,22 +2247,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "croazia_arena_sport_2_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -2271,64 +2259,16 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "finlandia_v_sport_1_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_canal_plus_live_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_canal_plus_live_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_nova_sports_news",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn_sport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_3_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_251",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_3_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_3_nz",
@@ -2343,46 +2283,16 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_5_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_sport_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_1_se",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_2_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2408,38 +2318,20 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "belgio_play_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "croazia_arena_sport_3_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -2453,7 +2345,7 @@
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_mix_de",
@@ -2462,46 +2354,16 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "grecia_nova_sports_6",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn_sport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_4_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_1_nz",
@@ -2516,52 +2378,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_4_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_5_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_2_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_2_es",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_4_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2713,29 +2533,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-29:coleraine-linfield",
-      "start_utc": "2026-12-29T19:45:00Z",
-      "end_utc_est": "2026-12-29T21:45:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "20:45",
-      "sport": "Calcio",
-      "competition": "NIFL Premiership",
-      "title": "Linfield - Coleraine",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_bbc_iplayer",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2995,7 +2792,7 @@
       "home": "Wisconsin Badgers",
       "away": "USC",
       "venue": "Kohl Center",
-      "note": "Record: Wisconsin Badgers (10-4) vs #4 USC (13-1) • Impianto: Kohl Center (Madison)",
+      "note": "Record: Wisconsin Badgers (10-5) vs #4 USC (14-1) • Impianto: Kohl Center (Madison)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3327,12 +3124,6 @@
         },
         {
           "channel_id": "svezia_v_sport_extra",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6752,6 +6543,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
       "end_utc_est": "2026-12-31T02:35:00Z",
@@ -7813,29 +7627,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
