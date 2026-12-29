@@ -110,7 +110,6 @@ _RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
     tuple(sorted(("olimpiamilano", "virtusbologna"))): "Il grande classico del basket italiano.",
 }
 
-# Nomi ufficiali API Eurolega/Eurocup v2 -> nome canonico italiano
 _EUROLEAGUE_TEAM_PATTERNS: list[tuple[str, str]] = [
     (r"ea7|emporio\s+armani|olimpia\s+milan", "Olimpia Milano"),
     (r"virtus.*bologna", "Virtus Bologna"),
@@ -156,10 +155,10 @@ _EUROLEAGUE_TEAM_PATTERNS: list[tuple[str, str]] = [
     (r"\bbosna\b", "Bosna Sarajevo"),
 ]
 
-# Reti nordamericane da NON mappare mai automaticamente su Italia (es. Prime Video CA/US NHL)
 _SKIP_NA_PRIME_NETS = {"PRIME VIDEO", "AMAZON PRIME VIDEO", "AMAZON", "PRIME"}
 
 _EXCLUDED_CRICKET_RE = re.compile(r"\b(?:indian\s+street\s+premier\s+league|ispl|street\s+premier)\b", re.I)
+_LIMITED_OVERS_CRICKET_RE = re.compile(r"\b(?:big\s*bash|bbl|wbbl|super\s+smash|t20|odi|cpl|ipl|psl|sa20|ilt20|hundred)\b", re.I)
 _COMMON_SURNAMES = {"wang", "chen", "zhang", "zhao", "liu", "wu", "yang", "li", "kim", "park", "lee", "garcia", "lopez", "perez", "diaz", "martinez", "gomez", "silva"}
 
 
@@ -663,7 +662,9 @@ async def fetch_espn_all(
                 venue = str((c0.get("venue") or {}).get("fullName") or "").strip()
                 ev_meta_txt = f"{lg_name} {ev.get('name') or ''} {ev.get('shortName') or ''} {c0.get('description') or ''} {(c0.get('type') or {}).get('text') or ''}"
                 is_test = bool(re.search(r"\btest\b", ev_meta_txt, re.I)) or (
-                    dt_end is not None and (dt_end - dt_c).total_seconds() >= 20 * 3600
+                    not _LIMITED_OVERS_CRICKET_RE.search(ev_meta_txt)
+                    and dt_end is not None
+                    and (dt_end - dt_c).total_seconds() >= 20 * 3600
                 )
                 state = str(((c0.get("status") or {}).get("type") or {}).get("state") or "").lower()
 
@@ -803,7 +804,6 @@ async def fetch_nhl_official(
                     continue
                 seen_ids.add(fx_id)
                 venue = str((g.get("venue") or {}).get("default") or "")
-                # Evita che Prime Video CA/US finisca mappato su italia_prime_video_it
                 nets: set[str] = set()
                 for b in (g.get("tvBroadcasts") or []):
                     nm = str(b.get("network") or "").strip().upper()
