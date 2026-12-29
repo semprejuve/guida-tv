@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T20:43:57.407490Z",
+  "updated_at_utc": "2026-12-29T20:48:06.156781Z",
   "retention_days": 30,
-  "count": 432,
+  "count": 434,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1652,12 +1652,20 @@
       "start_utc": "2026-12-31T13:00:00Z"
     },
     {
+      "sig": "calcio|alettifaq-alfayha|",
+      "start_utc": "2026-12-31T13:10:00Z"
+    },
+    {
       "sig": "hockey su ghiaccio|dundee-glasgow|",
       "start_utc": "2026-12-31T14:45:00Z"
     },
     {
       "sig": "hockey su ghiaccio|dundeestars-glasgowclan|",
       "start_utc": "2026-12-31T14:45:00Z"
+    },
+    {
+      "sig": "calcio|alhazem-alkholood|",
+      "start_utc": "2026-12-31T15:10:00Z"
     },
     {
       "sig": "salto con gli sci|garmisch-qualificazionimaschilihs142|m_qual",

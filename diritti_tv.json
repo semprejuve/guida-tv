@@ -1,6 +1,6 @@
 {
-  "aggiornato": "29/12/2026 21:45",
-  "totale": 65,
+  "aggiornato": "29/12/2026 21:49",
+  "totale": 63,
   "notizie": [
     {
       "titolo": "Miglior visualizzazione dati aziendali sportivi del 2026",
@@ -161,6 +161,20 @@
       "data_str": "26/12/2026",
       "ora_str": "02:03",
       "ts": 1798247037,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "La NBA aggiunge più partite televisive trasmesse nel secondo anno di accordo sui diritti",
+      "titolo_orig": "NBA adds more broadcast TV games in second year of rights deal",
+      "riassunto": "Orologio multimediale sportivo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDUwbGlRNVl3Zk50cjZSOHJkZ05tNFp5YVNwUzhnOHpDY2ZDV2R4UTZxcjhwdGR0MjZybVpHU2tJeHNSdURLV3czZUg0RVZXa093YmVKeGxmYzd3b05CcDFha19maFFHRmtMU0hGaUJVc09EeUhMRDRUcXBHNmpDTC1vb2xSYjVLQmdDQ21YZVRiUnRRZTljLVNPNHVXVUIwcjRkUHBxY0k5QzhOQW9SempGNA?oc=5",
+      "fonte": "Sports Media Watch",
+      "categoria": "EXTRA",
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "18:40",
+      "ts": 1798220402,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -568,6 +582,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
+      "titolo_orig": "",
+      "riassunto": "Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "18/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797580800,
+      "canali": [],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Sportitalia si assicura i diritti tv per la Coppa d'Africa 2027",
       "titolo_orig": "",
       "riassunto": "Calcio e Finanza",
@@ -581,20 +609,6 @@
       "canali": [
         "Sportitalia"
       ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [],
       "lingua": "IT"
     },
     {
@@ -813,38 +827,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Netflix accelera sul calcio: acquisiti negli USA i diritti tv dei Mondiali 2030 e 2034",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzJLTl9pNDdnZzlpRDV0Z1RaNVpCaEduUU1FS3BIb29keVJxM1F5WjB1VVdOd2FNZ3N0R2NqMnAzQkZGemVHRnJZdFlDeFFkZ01vcTBKUWYzUVQzM3ozYXJPT1Q2MzltVDZ3TmdTX3R5RGFLenVIQUQxdzhtdkpEdEpkallUQQ?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Netflix acquisisce negli Stati Uniti i diritti tv per i mondiali di calcio 2030 e 2034",
-      "titolo_orig": "",
-      "riassunto": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSDVLSENiTHFkSnV4U1lrQUZwYlJnN0NFSmRoMmxyNzF3VW90OE82TFl3QmtzWTNPTmpSeWtCZ2pYOGRiVGh1Q1RSX2NqclpsUEVodWxjSmpaUEJxdWZjSXkxaGZ5Tm8ydTVMUUdqTTV4ZzFnZDlOVTladFlQZktlajNmb3lXR0tzM19QeWVBTkEzOEVkQUl5dWFaRjJxaTN1X3BTYXVQcTZIVVB6NGc4Qmw4M1NEUnpTRlNHYTY5a1NaWXZQQUVUR0xUOWt6ZXFuTHMxeDlIZ2ZmUmFKVFMxcmhRb20wbUFweGFIdGtxc1JsUm5JTWR3U1JBVkRFYkh6R3JfX0tKX0dDYmVzQ2lrYkJDWdIBmAJBVV95cUxOM1pUNlZyX1h1NldzM25VWjZmV0ppanJWanROSDUxVlRQZGE0eHVsdFQ2SGRlZkNvclZHOXJlSHFwX0NyZDJkc0lfRWtrYkJlWXo3ZFhZbzltaE5NUkRpaDYtTnVrUDRvYmt4dlE4alN5blFHNWV2UmZlMWhWQWJQcWtMbGpFTW94ei1SNlQ0blc3bFlxel90WWhWamdnai1UTVdIaHJYUmhRSWhndUh1QVdYaXdpS1R0c244VC01RWZWSG1HcmpjWF9EQ1czSHRONjY0MDJYc3d0aVVCOGE2cXFXSnVIZTdpaFJXYmdEb2lDdk9oT3RmWmRWVWFlLXFDeU5qY2pVSVM5aDhfQmtmZmthd1VHQkRR?oc=5",
-      "fonte": "Corriere della Sera",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Secondo quanto riferito, Netflix ottiene i diritti di trasmissione della Coppa del Mondo 2030 e 2034 in un duro colpo per Fox Sports",
       "titolo_orig": "Netflix reportedly lands 2030 and 2034 World Cup broadcast rights in major blow to Fox Sports",
       "riassunto": "Yahoo Sport",
@@ -921,20 +903,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "\"Tutto questo è stato deciso da un piccolo gruppo di persone\": il contrasto del Paris FC su Vincent Labrune sui diritti TV della Ligue 1",
-      "titolo_orig": "\"Tout ça a été décidé par un petit groupe de personnes\": le tacle du Paris FC à Vincent Labrune sur les droits TV de la Ligue 1",
-      "riassunto": "RMC Sport",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVW9WbzBDQ1lyQXFSb0dHWFpUZmpYWDFvSmR2VHRFZ0hQb1huR3d1M2owVFY0UkpiTjJTLVFnRlBYSDdETmVNbzUwa1hhXzRjVm9Cd0ZscVlEQnJEYW42OExEZmk3ek9fbmc1aVdIOHR6ZVNKMDVvWFRPUlR4eEoxWlQ3VFZjdlJOR25Kdl85OVM4YlZ5S3Z0dzJtTWlSUG44ZTBOVTF5ZmN6TzEyZHNGZzBDV2FRSUJFc091WU1CcEx4VFFQZHN1QWd6ZkFaZC1mYVlhbW5BSUFBdkFlN2NWV3FINWRzbEJFUkRIejBuTmpRdWdXblNlQTRKQ2pCZUtSemk3SzZXVjJYdDZ0WmpLQ1F3bVZETmdD?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": true,
-      "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
       "titolo_orig": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
       "riassunto": "Appena 16 mesi dopo aver lanciato la propria piattaforma di streaming, la Ligue 1 ha venduto i propri diritti mediatici a un partner televisivo tradizionale. Dopo giorni di riunioni e trattative del consiglio, i francesi […]",
@@ -965,20 +933,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti tv Coppa Italia e Supercoppa, offerte entro lunedì: possibili trattative private",
-      "titolo_orig": "",
-      "riassunto": "Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm9fRDREd2h4VHp1c1Z1am1GelpOQi1qY280OXY2SE9TaHAxMXItQ2RfTlA0dFJiRDJVSzBQN21wVkF6UjFpQWJ3elB3NjlTRGZsWWNPTWhHRmFjOTZpb3FyR3AyQjI2MTZGTF9TWkFUSHFCc2pWcks4NktSNGtnVjlwUUtJaGtGVGdpaXJSQTA1cGtTbHdhRkI4b1kzQQ?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Cosa potrebbe significare la scadenza dei diritti televisivi della MLB per la stagione 2027",
       "titolo_orig": "What MLB's TV rights deadline could mean for 2027 season",
       "riassunto": "ESPN",
@@ -992,6 +946,20 @@
       "canali": [
         "ESPN"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "La Concacaf Champions Cup abbraccia una nuova direzione con CBS Sports",
+      "titolo_orig": "Concacaf Champions Cup embraces new direction with CBS Sports",
+      "riassunto": "Il nuovo accordo sui diritti rappresenta il passo successivo per una competizione che sta costruendo un vero slancio commerciale. Fonte",
+      "url": "https://www.sportbusiness.com/2026/12/concacaf-champions-cup-embraces-new-direction-with-cbs-sports/?utm_source=rss&utm_medium=rss&utm_campaign=concacaf-champions-cup-embraces-new-direction-with-cbs-sports",
+      "fonte": "SportBusiness",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "07/12/2026",
+      "ora_str": "11:12",
+      "ts": 1796638374,
+      "canali": [],
       "lingua": "Tradotta IT"
     }
   ]

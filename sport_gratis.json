@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 21:45",
+  "aggiornato": "29/12/2026 21:49",
   "totale": 60,
   "notizie": [
     {
@@ -113,6 +113,22 @@
       "ora_str": "06:03",
       "ts": 1798520603,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Serie A, oggi Lazio-Roma: orario, probabili formazioni e dove vederla gratis in chiaro",
+      "titolo_orig": "",
+      "riassunto": "Retesport",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMndVZmJScTFjeFN1S3JTYTVpQm1vMk12VlVXYVN6eFREUHhpaUpFNVE0Mm54Q0VfbEx1aHNvY2k1T00zLUg3S2Mtbno4M3ctcmFxRGU0RndFUmZTSWNsejFHTm53ekpiQmV3elVBQXVReWJGcjNXZm4tRU9ZbjI3aEo3N1c0MVZiaXljejROMFlqUDRIUDQxMVp1NXZ5UlY0YW5WRVdaQkMwdXBEME8yVW1Oc2t1b0dmVFlV?oc=5",
+      "fonte": "Retesport",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "05:29",
+      "ts": 1798518553,
+      "lingua": "IT"
     },
     {
       "titolo": "Denver Nuggets-Minnesota Timberwolves: programma e dove vedere gratis oggi in TV e online via DAZN la NBA 2026/27",
@@ -456,9 +472,9 @@
       "riassunto": "Costante",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oZzZpcGUxbHM0OUhtbk5wcWlEenU1dXVFNzFhWlFOb0l0ZmdjSk0xZDZIYzhKTzZETVB2blBTa0Y4aWNVZkxiWGV3OHhFbkVzNEo0S0o2UGFJd0NLTzRuU25WdmphVmtYM19fVC16cEtGYjZCbTdMSw?oc=5",
       "fonte": "Steady",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "27/12/2026",
@@ -755,22 +771,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione",
-      "titolo_orig": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
-      "riassunto": "Gigantes del Basket",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TUxqTGVxZnRKMmc2T3ZHTXNHRkRQSmVDX2Voc2VQQ3NqVnRsaFJWQmVMem9QZGJoQlN6SDBfUm5Ia1U5VW5WZWRoWEVrX1RnajZhZWpEbHp4TFNzdGdKT2NCX2x4cEc1WFhF?oc=5",
-      "fonte": "Gigantes del Basket",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798185600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
       "titolo_orig": "",
       "riassunto": "Pianeta Serie B",
@@ -781,6 +781,22 @@
         "DAZN App Gratis (IT)"
       ],
       "italia": true,
+      "data_str": "25/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798185600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione",
+      "titolo_orig": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
+      "riassunto": "Gigantes del Basket",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TUxqTGVxZnRKMmc2T3ZHTXNHRkRQSmVDX2Voc2VQQ3NqVnRsaFJWQmVMem9QZGJoQlN6SDBfUm5Ia1U5VW5WZWRoWEVrX1RnajZhZWpEbHp4TFNzdGdKT2NCX2x4cEc1WFhF?oc=5",
+      "fonte": "Gigantes del Basket",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
       "data_str": "25/12/2026",
       "ora_str": "09:00",
       "ts": 1798185600,
@@ -806,11 +822,11 @@
       "titolo": "Posso guardare Jake Paul contro Cedric Doumbe gratuitamente?",
       "titolo_orig": "Can I watch Jake Paul vs. Cedric Doumbe for free?",
       "riassunto": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wcHMzQmxldTFfa3lWdXJQOHN3TXJiX3ZnTFF1ZUV6b3ZNSmYxMkNneHA0bHBLQTFHeko3TnA4RVdQQm9OMUMtWGI1LXphUWNyT1FlQmozQ0pXU09PTEppWnlWV1pRbVFjN1EzWUxHM2FYMEprOUhDZUkxR0VDYWh5QlJzUmVTN2h6c3hxQ3lDLTVteVdsQ20wMjJrV1po?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblVCQTZOMnFLWE1Qa2hyZUJsY2h3aTEtQ0hXNUJpZk12M1ZPOVRpdzc2Tm50V05rSE9FNFhobVlDUGFHb3E5MWtBMnVZT2sweHNuNEhMU3dIQ1dKS2VVRE5wT2o0SXUwMG52YXM4RkRTb2tpVEpHN2tueDJXQWYwVkpvV2xhRVlveXp5M2tER1hjVldRS21HMnl0ZXB4RUZt?oc=5",
       "fonte": "DAZN",
-      "categoria": "🇬🇧 DAZN UK",
+      "categoria": "🇨🇦 DAZN CA",
       "canali": [
-        "DAZN Free UK"
+        "DAZN App Gratis (CA)"
       ],
       "italia": false,
       "data_str": "24/12/2026",
@@ -928,22 +944,6 @@
       "data_str": "23/12/2026",
       "ora_str": "17:37",
       "ts": 1798043820,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Endesa League gratis a Natale: gli orari delle 14 partite aperte, con un Clásico tra due serie perfette",
-      "titolo_orig": "Liga Endesa gratis en Navidad: horarios de los 14 partidos en abierto, con un Clásico entre dos rachas perfectas",
-      "riassunto": "Solobasket",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0ZhUmY3LWJCMGZveU50VnhMS1NrVTdGcDlLSFU4aXduVUlvdlZfc2NDakEtVDMtcG85NGQyRXh3eU1OSWcxeUc4NjZrZ09VZHpzN3JLYXRUMWFIRUt0WDFHRWZENjhncFlRQzY2bTk3d2J6cUdxN0d1S2d6d0xKVk1HYUNzekJ5bWxQck9sQU1SUQ?oc=5",
-      "fonte": "Solobasket",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "17:33",
-      "ts": 1798043580,
       "lingua": "Tradotta IT"
     },
     {

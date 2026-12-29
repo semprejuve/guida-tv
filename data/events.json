@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T20:43:57.407490Z",
+  "generated_at_utc": "2026-12-29T20:48:06.156781Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 179,
+  "count": 180,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1487,35 +1487,6 @@
       "sport": "Basket",
       "competition": "Basket",
       "title": "Supercoppa italiana a Schio: finale",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_raiplay",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-29:basketfemminile",
-      "start_utc": "2026-12-29T17:30:00Z",
-      "end_utc_est": "2026-12-29T19:35:00Z",
-      "date_rome": "2026-12-29",
-      "time_rome": "18:30",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "femminile",
       "home": "",
       "away": "",
       "venue": "",
@@ -3097,7 +3068,7 @@
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_uno",
@@ -5610,7 +5581,7 @@
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "mena_bein_sports_1_mena",
@@ -7392,6 +7363,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-31:alettifaq-alfayha",
+      "start_utc": "2026-12-31T13:10:00Z",
+      "end_utc_est": "2026-12-31T15:10:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "14:10",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al-Ettifaq - Al-Fayha",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "hong_kong_hoy_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2026-12-31:dundee-glasgow",
       "start_utc": "2026-12-31T14:45:00Z",
       "end_utc_est": "2026-12-31T17:20:00Z",
@@ -7411,6 +7405,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-31:alhazem-alkholood",
+      "start_utc": "2026-12-31T15:10:00Z",
+      "end_utc_est": "2026-12-31T17:10:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "16:10",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al Kholood - Al Hazem",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "hong_kong_hoy_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
