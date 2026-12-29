@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T18:19:56.714971Z",
+  "generated_at_utc": "2026-12-29T18:22:57.973375Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 179,
+  "count": 197,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -704,6 +704,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "olanda_eurosport_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -832,10 +838,16 @@
           "channel_id": "italia_rai_2",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -972,6 +984,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "olanda_eurosport_2_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1074,6 +1092,18 @@
         },
         {
           "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay_sport_1",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1246,6 +1276,12 @@
         },
         {
           "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1462,6 +1498,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "olanda_eurosport_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1506,6 +1548,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:eurolegadubaipanathinaikosskysportarena",
+      "start_utc": "2026-12-29T16:00:00Z",
+      "end_utc_est": "2026-12-29T18:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "17:00",
+      "sport": "Basket",
+      "competition": "Eurolega",
+      "title": "Dubai-Panathinaikos Sky Sport Arena",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-29:indiawomen-southafricawomen",
       "start_utc": "2026-12-29T16:00:00Z",
       "end_utc_est": "2026-12-29T23:30:00Z",
@@ -1528,6 +1593,29 @@
         },
         {
           "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-29:sixkingsslamsemifinalelorenzomusetticarlos_finale_semifi",
+      "start_utc": "2026-12-29T16:30:00Z",
+      "end_utc_est": "2026-12-29T19:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "17:30",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "Semifinale Lorenzo Musetti-Carlos Alcaraz",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_netflix",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1558,6 +1646,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:napoliskysportuno-tofas",
+      "start_utc": "2026-12-29T17:00:00Z",
+      "end_utc_est": "2026-12-29T19:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:00",
+      "sport": "Basket",
+      "competition": "Eurocup",
+      "title": "Tofas - Napoli Sky Sport Uno",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-29:basketfemminile",
       "start_utc": "2026-12-29T17:30:00Z",
       "end_utc_est": "2026-12-29T19:35:00Z",
@@ -1574,6 +1685,12 @@
       "broadcasts": [
         {
           "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -1600,6 +1717,58 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:hapoelironikiryatshmona-hapoeljerusalem",
+      "start_utc": "2026-12-29T17:30:00Z",
+      "end_utc_est": "2026-12-29T19:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:30",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Hapoel Ironi Kiryat Shmona - Hapoel Jerusalem FC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_5_live",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:ironitiberias-maccabipetachtikva",
+      "start_utc": "2026-12-29T17:30:00Z",
+      "end_utc_est": "2026-12-29T19:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:30",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Ironi Tiberias - Maccabi Petach Tikva",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1697,6 +1866,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-29:hapoelpetahtikva-maccabihaifa",
+      "start_utc": "2026-12-29T17:45:00Z",
+      "end_utc_est": "2026-12-29T19:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "18:45",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Hapoel Petah Tikva - Maccabi Haifa",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_1_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-29:buducnost-trento",
       "start_utc": "2026-12-29T18:00:00Z",
       "end_utc_est": "2026-12-29T20:05:00Z",
@@ -1722,6 +1914,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:beitarjerusalem-bneisakhnin",
+      "start_utc": "2026-12-29T18:00:00Z",
+      "end_utc_est": "2026-12-29T20:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "19:00",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Beitar Jerusalem - Bnei Sakhnin",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_2_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1803,6 +2018,12 @@
         {
           "channel_id": "romania_digi_sport_1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_3_si",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -1910,6 +2131,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay_sport_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1962,6 +2189,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-29:roma-venezia",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Serie A SisalClub",
+      "title": "Reyer Venezia - Maxima Roma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2024,6 +2274,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:eurocupveneziaromaskysportarena",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:05:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Eurocup",
+      "title": "Venezia-Roma Sky Sport Arena",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_arena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-29:eastcarolinapirates-southcarolinagamecocks",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T22:20:00Z",
@@ -2078,6 +2351,58 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:chieri-novara",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Pallavolo",
+      "competition": "Serie A1 Femminile",
+      "title": "Chieri - Novara",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF.",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_lega_volley_femminile_youtube_it",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:bergamodazn-milanovolley",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:00:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia A1 Femminile",
+      "title": "Milano - Bergamo",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2322,6 +2647,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-29:olimpiamilano-parisskysportuno",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc_est": "2026-12-29T21:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:30",
+      "sport": "Basket",
+      "competition": "Eurolega",
+      "title": "Milano - Paris Sky Sport Uno",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-29:londonlions-newcastleeagles",
       "start_utc": "2026-12-29T19:30:00Z",
       "end_utc_est": "2026-12-29T21:35:00Z",
@@ -2330,6 +2678,58 @@
       "sport": "Basket",
       "competition": "Basket",
       "title": "Newcastle Eagles - London Lions",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-29:olimpiamilano-paris",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc_est": "2026-12-29T21:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:30",
+      "sport": "Basket",
+      "competition": "Serie A SisalClub",
+      "title": "Olimpia Milano - Paris",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-29:pardubice-reggioemiliadazn",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc_est": "2026-12-29T21:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:30",
+      "sport": "Basket",
+      "competition": "Serie A SisalClub",
+      "title": "Pardubice - Reggio Emilia",
       "home": "",
       "away": "",
       "venue": "",
@@ -2408,9 +2808,27 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 30,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_3_il",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -2563,9 +2981,27 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_4_il",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -2617,6 +3053,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "slovenia_arena_sport_2_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_2_es",
           "tier": "pay",
           "pre_game_min": 10,
@@ -2659,6 +3101,52 @@
       "broadcasts": [
         {
           "channel_id": "italia_sky_sport_max",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:conegliano-consolinidazn",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc_est": "2026-12-29T21:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia A1 Femminile",
+      "title": "Conegliano - Consolini",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-29:scandiccidazn-vallefoglia",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc_est": "2026-12-29T21:30:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia A1 Femminile",
+      "title": "Vallefoglia - Scandicci",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -2737,6 +3225,12 @@
           "tier": "free",
           "pre_game_min": 5,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_vbtv",
@@ -2956,7 +3450,19 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_premier_league",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_2_il",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2998,6 +3504,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "slovenia_arena_sport_1_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3005,6 +3517,12 @@
         },
         {
           "channel_id": "svezia_v_sport_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_3_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3051,6 +3569,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "israele_sport_1_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "italia_como_tv",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3089,6 +3613,12 @@
         {
           "channel_id": "romania_digi_sport_2",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_3_si",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3223,6 +3753,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3277,6 +3813,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "slovenia_arena_sport_2_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "svezia_tv4_fotboll",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3284,6 +3826,12 @@
         },
         {
           "channel_id": "svezia_tv4_sportkanalen",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_5_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4607,6 +5155,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-30:hapoelramatgan-hapoeltelaviv",
+      "start_utc": "2026-12-30T18:00:00Z",
+      "end_utc_est": "2026-12-30T20:00:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:00",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Hapoel Ramat Gan - Hapoel Tel Aviv",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_4_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "tennis:2026-12-30:sks_lorenzomusetti-novakdjokovic",
       "start_utc": "2026-12-30T18:00:00Z",
       "end_utc_est": "2026-12-30T20:00:00Z",
@@ -4678,6 +5249,29 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-30:hapoelbeersheva-maccabitelaviv",
+      "start_utc": "2026-12-30T18:30:00Z",
+      "end_utc_est": "2026-12-30T20:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:30",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Maccabi Tel Aviv - Hapoel Beer Sheva",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -5071,7 +5665,25 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5178,7 +5790,19 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_golf",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5309,7 +5933,31 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_3_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5352,6 +6000,18 @@
         },
         {
           "channel_id": "serbia_arena_sport_6_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_2_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_3_si",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5440,7 +6100,31 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_2_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5489,6 +6173,12 @@
         },
         {
           "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_1_si",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5571,7 +6261,19 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5710,6 +6412,18 @@
           "tier": "pay",
           "pre_game_min": 45,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "israele_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "polonia_polsat_sport_premium_3",
@@ -5941,7 +6655,25 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_premier_league",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_4_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5996,6 +6728,12 @@
         },
         {
           "channel_id": "svezia_v_sport_football",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_3_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6095,7 +6833,19 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6143,6 +6893,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "slovenia_arena_sport_4_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "spagna_dazn_3_es",
           "tier": "pay",
           "pre_game_min": 10,
@@ -6150,6 +6906,12 @@
         },
         {
           "channel_id": "svezia_v_sport_1_se",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_5_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -7136,6 +7898,12 @@
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_sportklub_1_si",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

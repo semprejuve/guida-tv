@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T18:19:56.714971Z",
+  "updated_at_utc": "2026-12-29T18:22:57.973375Z",
   "retention_days": 30,
-  "count": 404,
+  "count": 422,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -920,11 +920,23 @@
       "start_utc": "2026-12-29T15:30:00Z"
     },
     {
+      "sig": "basket|dubaipanathinaikosskysportarena|",
+      "start_utc": "2026-12-29T16:00:00Z"
+    },
+    {
       "sig": "cricket|indiawomen-southafricawomen|d1_w",
       "start_utc": "2026-12-29T16:00:00Z"
     },
     {
+      "sig": "tennis|semifinalelorenzomusetticarlosalcaraz|finale_semifi",
+      "start_utc": "2026-12-29T16:30:00Z"
+    },
+    {
       "sig": "basket|clemsontigers-virginiacavaliers|",
+      "start_utc": "2026-12-29T17:00:00Z"
+    },
+    {
+      "sig": "basket|napoliskysportuno-tofas|",
       "start_utc": "2026-12-29T17:00:00Z"
     },
     {
@@ -933,6 +945,14 @@
     },
     {
       "sig": "basket|femminile|w",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "calcio|hapoelironikiryatshmona-hapoeljerusalem|",
+      "start_utc": "2026-12-29T17:30:00Z"
+    },
+    {
+      "sig": "calcio|ironitiberias-maccabipetachtikva|",
       "start_utc": "2026-12-29T17:30:00Z"
     },
     {
@@ -948,7 +968,15 @@
       "start_utc": "2026-12-29T17:45:00Z"
     },
     {
+      "sig": "calcio|hapoelpetahtikva-maccabihaifa|",
+      "start_utc": "2026-12-29T17:45:00Z"
+    },
+    {
       "sig": "basket|buducnost-trento|",
+      "start_utc": "2026-12-29T18:00:00Z"
+    },
+    {
+      "sig": "calcio|beitarjerusalem-bneisakhnin|",
       "start_utc": "2026-12-29T18:00:00Z"
     },
     {
@@ -976,6 +1004,10 @@
       "start_utc": "2026-12-29T19:00:00Z"
     },
     {
+      "sig": "basket|roma-venezia|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
       "sig": "basket|slobodauzice-sutjeska|",
       "start_utc": "2026-12-29T19:00:00Z"
     },
@@ -984,11 +1016,23 @@
       "start_utc": "2026-12-29T19:00:00Z"
     },
     {
+      "sig": "basket|veneziaromaskysportarena|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
       "sig": "football americano|eastcarolinapirates-southcarolinagamecocks|",
       "start_utc": "2026-12-29T19:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|dundeestars-glasgowclan|",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "pallavolo|bergamo-milanovolley|w",
+      "start_utc": "2026-12-29T19:00:00Z"
+    },
+    {
+      "sig": "pallavolo|chieri-novara|w",
       "start_utc": "2026-12-29T19:00:00Z"
     },
     {
@@ -1032,6 +1076,18 @@
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
+      "sig": "basket|olimpiamilano-parisskysportuno|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|olimpiamilano-paris|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "basket|pardubice-reggioemilia|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
       "sig": "basket|roma-siauliaibasketball|",
       "start_utc": "2026-12-29T19:30:00Z"
     },
@@ -1045,6 +1101,14 @@
     },
     {
       "sig": "pallamano|croazia-italia|",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "pallavolo|conegliano-consolini|w",
+      "start_utc": "2026-12-29T19:30:00Z"
+    },
+    {
+      "sig": "pallavolo|scandicci-vallefoglia|w",
       "start_utc": "2026-12-29T19:30:00Z"
     },
     {
@@ -1288,6 +1352,10 @@
       "start_utc": "2026-12-30T17:30:00Z"
     },
     {
+      "sig": "calcio|hapoelramatgan-hapoeltelaviv|",
+      "start_utc": "2026-12-30T18:00:00Z"
+    },
+    {
       "sig": "tennis|finale12postosixkingsslam|finale",
       "start_utc": "2026-12-30T18:00:00Z"
     },
@@ -1309,6 +1377,10 @@
     },
     {
       "sig": "basket|ligaendesaligaregularbasquetgironamorabanc|",
+      "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "calcio|hapoelbeersheva-maccabitelaviv|",
       "start_utc": "2026-12-30T18:30:00Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T18:19:56.714971Z",
+  "generated_at_utc": "2026-12-29T18:22:57.973375Z",
   "sample_count": 271,
   "rejected": [
     {
@@ -504,6 +504,56 @@
     },
     {
       "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "NBA",
+      "title": "Oklahoma City Thunder-Detroit Pistons",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "NBA",
+      "title": "Oklahoma City Thunder-Detroit Pistons",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "NBA",
+      "title": "Golden State Warriors-Dallas Mavericks",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "NBA",
+      "title": "NBA: Oklahoma City-Detroit Sky Sport Uno, Basket",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "NBA",
+      "title": "NBA: Golden State-Dallas Sky Sport Basket",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
       "time": "19:00",
       "sport": "Calcio",
       "title": "Championship",
@@ -703,54 +753,24 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-30",
-      "time": "00:10",
-      "sport": "Calcio",
-      "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Uno",
+      "date": "2026-12-29",
+      "time": "17:45",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino: slalom",
+      "channel": "Rai Sport",
       "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
     },
     {
-      "date": "2026-12-30",
-      "time": "07:30",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Uno",
+      "date": "2026-12-29",
+      "time": "17:45",
+      "sport": "Sci Alpino",
+      "title": "Sci alpino: slalom",
+      "channel": "Eurosport 1 IT",
       "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "source": "it_extra_guides",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-29",
@@ -977,26 +997,6 @@
       "time": "00:25",
       "sport": "Sci Alpino",
       "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "03:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "04:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
