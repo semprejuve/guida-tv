@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T19:30:44.457829Z",
+  "generated_at_utc": "2026-12-29T19:33:07.115277Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 182,
+  "count": 181,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -2547,7 +2547,7 @@
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_5_cz",
@@ -2720,7 +2720,7 @@
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_4_cz",
@@ -6089,37 +6089,14 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:badalona-mourthia",
+      "id": "basket:2026-12-30:joventutbadalona-ucammurcia",
       "start_utc": "2026-12-30T20:00:00Z",
       "end_utc_est": "2026-12-30T22:05:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
-      "title": "Mourthia - Badalona",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "grecia_magenta_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:joventutbadalona-ucammurciacb",
-      "start_utc": "2026-12-30T20:00:00Z",
-      "end_utc_est": "2026-12-30T22:05:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "21:00",
-      "sport": "Basket",
-      "competition": "Liga Endesa ACB",
-      "title": "UCAM Murcia CB - Joventut Badalona",
+      "title": "UCAM Murcia - Joventut Badalona",
       "home": "",
       "away": "",
       "venue": "",
@@ -6131,6 +6108,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "grecia_magenta_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -6631,6 +6614,29 @@
         },
         {
           "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -7641,29 +7647,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"

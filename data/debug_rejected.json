@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T19:30:44.457829Z",
+  "generated_at_utc": "2026-12-29T19:33:07.115277Z",
   "sample_count": 269,
   "rejected": [
     {
@@ -1205,8 +1205,18 @@
     {
       "date": "2026-12-29",
       "time": "20:45",
-      "sport": "Tennis",
+      "sport": "Calcio",
       "title": "League One",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "League Two",
       "channel": "Sky Sports+",
       "country": "Inghilterra",
       "source": "wheresthematch",
@@ -1440,16 +1450,6 @@
       "channel": "Sky Sport Top Event",
       "country": "Germania",
       "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Cup RD1: Mansfield v Sheff Utd",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
       "reason": "excluded_division"
     },
     {
