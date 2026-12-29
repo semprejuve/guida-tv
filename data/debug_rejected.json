@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T15:15:25.985652Z",
-  "sample_count": 269,
+  "generated_at_utc": "2026-12-29T18:04:23.554324Z",
+  "sample_count": 270,
   "rejected": [
     {
       "date": "2026-12-29",
@@ -754,16 +754,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "12:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 3 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-29",
       "time": "13:30",
       "sport": "Ciclismo",
       "title": "UCI Cyclo-Cross",
@@ -997,6 +987,16 @@
       "time": "04:00",
       "sport": "Sci Alpino",
       "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf : HS137 donne",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1624,6 +1624,16 @@
     },
     {
       "date": "2026-12-29",
+      "time": "13:00",
+      "sport": "Calcio",
+      "title": "A-League: Women: ALW: Western Sydney v Canberra Utd Hls",
+      "channel": "Sky Sport 6 NZ",
+      "country": "Nuova Zelanda",
+      "source": "epg:Nuova Zelanda",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-29",
       "time": "13:20",
       "sport": "Hockey su ghiaccio",
       "title": "IIHF MS juniorov 2027: Slovensko - USA",
@@ -2154,16 +2164,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 3 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-29",
       "time": "08:30",
       "sport": "NBA",
       "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
@@ -2397,6 +2397,16 @@
       "time": "16:00",
       "sport": "Motorsport",
       "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
+      "channel": "Sky Sport F1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "17:00",
+      "sport": "Motorsport",
+      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
       "channel": "Sky Sport F1 DE",
       "country": "Germania",
       "source": "epg:Germania",

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T15:15:25.985652Z",
+  "generated_at_utc": "2026-12-29T18:04:23.554324Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 167,
+  "count": 172,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -154,6 +154,12 @@
         },
         {
           "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -544,6 +550,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -721,7 +733,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -852,13 +864,13 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -935,12 +947,6 @@
         {
           "channel_id": "svizzera_srf_2",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_peacock",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -1097,6 +1103,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
@@ -1557,6 +1569,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
@@ -1576,6 +1594,12 @@
         },
         {
           "channel_id": "mena_bein_sports_5_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "norvegia_v_sport_2_no",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1851,6 +1875,29 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-29:dundeestars-glasgowclan",
+      "start_utc": "2026-12-29T19:00:00Z",
+      "end_utc_est": "2026-12-29T21:35:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "EIHL (UK)",
+      "title": "Dundee Stars - Glasgow Clan",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "snooker_darts:2026-12-29:mondiali_pdc_darts_eve",
       "start_utc": "2026-12-29T19:00:00Z",
       "end_utc_est": "2026-12-29T22:30:00Z",
@@ -1905,7 +1952,7 @@
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -1918,6 +1965,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
@@ -2189,6 +2242,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_3_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -2231,6 +2290,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "turchia_bein_sports_2_tr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "usa_peacock",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2255,6 +2320,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "belgio_play_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2326,6 +2397,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -2363,6 +2440,12 @@
         },
         {
           "channel_id": "svezia_v_sport_premium",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_4_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2611,6 +2694,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "austria_sky_sport_austria_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "belgio_play_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_2_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2692,6 +2787,12 @@
           "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_4_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -2779,6 +2880,12 @@
         },
         {
           "channel_id": "mena_bein_sports_5_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "norvegia_v_sport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2939,6 +3046,12 @@
         },
         {
           "channel_id": "olanda_ziggo_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "portogallo_benfica_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3138,6 +3251,12 @@
         },
         {
           "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -3897,6 +4016,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 45,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3988,6 +4113,24 @@
         },
         {
           "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_9_nz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4557,6 +4700,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4587,6 +4736,29 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-30:belfastgiants-glasgowclan",
+      "start_utc": "2026-12-30T19:15:00Z",
+      "end_utc_est": "2026-12-30T21:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "EIHL (UK)",
+      "title": "Glasgow Clan - Belfast Giants",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -4733,6 +4905,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "norvegia_v_sport_1_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_5_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "rep_ceca_canal_plus_sport_6_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4828,6 +5012,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_4_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "rep_ceca_canal_plus_sport_8_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4870,6 +5060,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "belgio_play_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -4947,6 +5143,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -4989,6 +5191,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "turchia_bein_sports_2_tr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "usa_peacock",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5013,6 +5221,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "belgio_play_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5060,6 +5274,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_3_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -5096,6 +5316,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "turchia_bein_sports_4_tr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "usa_peacock",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5126,6 +5352,12 @@
         },
         {
           "channel_id": "albania_supersport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "austria_sky_sport_austria_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5288,6 +5520,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "irlanda_premier_sports_1_ie",
+          "tier": "pay",
+          "pre_game_min": 45,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "polonia_polsat_sport_premium_3",
@@ -5453,6 +5691,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "belgio_play_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_2_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5467,6 +5711,12 @@
         {
           "channel_id": "danimarca_see_dk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5522,6 +5772,12 @@
           "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_6_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -5679,6 +5935,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_7_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "rep_ceca_canal_plus_sport_7_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5798,6 +6060,29 @@
         },
         {
           "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -5949,6 +6234,12 @@
         },
         {
           "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -6280,9 +6571,38 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_willow_tv",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2026-12-31:perthscorchers-sydneythunder",
+      "start_utc": "2026-12-31T08:15:00Z",
+      "end_utc_est": "2026-12-31T15:45:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League • Day 2",
+      "title": "Perth Scorchers - Sydney Thunder",
+      "home": "Perth Scorchers",
+      "away": "Sydney Thunder",
+      "venue": "Perth Stadium",
+      "note": "Impianto: Perth Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 45,
           "source_kind": "epg_live"
         }
       ]
@@ -6411,6 +6731,29 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2026-12-31:dundeestars-fifeflyers",
+      "start_utc": "2026-12-31T12:00:00Z",
+      "end_utc_est": "2026-12-31T14:35:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "13:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "EIHL (UK)",
+      "title": "Dundee Stars - Fife Flyers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-31:barry-cardiffmet",
       "start_utc": "2026-12-31T12:30:00Z",
       "end_utc_est": "2026-12-31T14:30:00Z",
@@ -6515,6 +6858,29 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2026-12-31:dundeestars-glasgowclan",
+      "start_utc": "2026-12-31T14:45:00Z",
+      "end_utc_est": "2026-12-31T17:20:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "15:45",
+      "sport": "Hockey su ghiaccio",
+      "competition": "EIHL (UK)",
+      "title": "Glasgow Clan - Dundee Stars",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -6744,29 +7110,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"

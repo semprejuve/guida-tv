@@ -1,18 +1,90 @@
 {
-  "aggiornato": "29/12/2026 16:17",
+  "aggiornato": "29/12/2026 19:05",
   "totale": 35,
   "notizie": [
     {
-      "titolo": "Pallacanestro Varese, Matteo Librizzi: gli esami evidenziano un impingement alla caviglia destra",
-      "riassunto": "La Pallacanestro Varese ha comunicato che gli ulteriori esami strumentali effettuati da Matteo Librizzi hanno evidenziato una sindrome da impingement anteriore della caviglia destra. Il capitano biancorosso aveva già saltato la partita contro la Nutribullet Treviso Basket a causa dell’infortunio. Gli approfondimenti diagnostici hanno...",
-      "url": "https://sportando.basketball/pallacanestro-varese-matteo-librizzi-gli-esami-evidenziano-un-impingement-alla-caviglia-destra/",
+      "titolo": "LIVE Schio-Venezia, Supercoppa Italiana 2026 in DIRETTA: 23-15 le Orange allungano nel primo quarto",
+      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 29-26 Anche la fortuna adesso sorride a Venezia. Il difficile tiro in allontanamento di Cubaj si arrampica sul ferro ed entra dentro! 29-24 Da tre Pan! La specialista azzurra non sbaglia dall’arco! Si riavvicina Venezia. 29-21 Una sfida tra play-maker azzurre adesso! Villa recupera palla e...",
+      "url": "https://www.oasport.it/2026/12/live-schio-venezia-supercoppa-italiana-2026-in-diretta-si-assegna-il-titolo/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "18:59",
+      "ts": 1798567150
+    },
+    {
+      "titolo": "Buducnost-Aquila Trento, la diretta testuale",
+      "riassunto": "La Dolomiti Energia Trento cerca a Podgorica la quinta vittoria consecutiva in EuroCup. Palla a due alle 19.00 alla Morača per il dodicesimo turno del Gruppo C. Gli uomini di Alessandro Rossi (6-5) hanno l’occasione di agganciare e scavalcare in classifica i montenegrini (7-4), già battuti all’andata per 94-92 con la tripla sulla...",
+      "url": "https://sportando.basketball/buducnost-aquila-trento-eurocup-26-27/",
       "fonte": "Sportando",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "29/12/2026",
-      "ora_str": "16:04",
-      "ts": 1798556663
+      "ora_str": "18:57",
+      "ts": 1798567020
+    },
+    {
+      "titolo": "Maxima Roma-Šiauliai Basketball, la diretta testuale",
+      "riassunto": "Ultimo appuntamento del 2026 per la Maxima Roma, che alle 20.30 ospita al PalaTiziano lo Šiauliai Basketball per il dodicesimo turno di EuroCup. Dopo il ko di misura con l’Olimpia Milano in campionato, gli uomini di Matteo Cotelli (5-6) hanno l’occasione di consolidare il quarto posto del Gruppo B contro una diretta concorrente (4-7)....",
+      "url": "https://sportando.basketball/maxima-roma-siauliai-basketball-risultato-cronaca-eurocup-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "18:00",
+      "ts": 1798563600
+    },
+    {
+      "titolo": "Reyer Venezia-La Laguna Tenerife, la diretta testuale",
+      "riassunto": "Big match al Taliercio dove l’Umana Reyer Venezia, seconda del Gruppo B, ospita alle ore 20.00 la capolista La Laguna Tenerife. Quattro vittorie consecutive in EuroCup per la squadra di Neven Spahija (7-4), nove per gli spagnoli (10-1). Un successo garantirebbe agli orogranata la qualificazione agli ottavi di finale, mentre serviranno...",
+      "url": "https://sportando.basketball/reyer-venezia-la-laguna-tenerife-eurocup-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "17:45",
+      "ts": 1798562700
+    },
+    {
+      "titolo": "Rostock Seawolves-Derthona Basket, la diretta testuale",
+      "riassunto": "Scontro diretto in chiave playoff per la Baglietto Derthona Tortona, impegnata alle ore 20.00 sul parquet della Stadthalle di Rostock nel dodicesimo turno di EuroCup. Entrambe le squadre viaggiano con un bilancio di 4-7 nel Gruppo A. Gli uomini di Mario Fioretti, ancora senza Karim Jallow, devono ritrovare il successo dopo le...",
+      "url": "https://sportando.basketball/rostock-seawolves-derthona-basket-eurocup-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "17:30",
+      "ts": 1798561800
+    },
+    {
+      "titolo": "Basket: Virtus Bologna-Olimpia Milano, il derby d’Eurolega vale un pezzo di play-in",
+      "riassunto": "Il 2026 europeo si chiude con la partita più attesa. Mercoledì 30 dicembre, palla a due alle 20.30, la Virtus Bologna riceve l’Olimpia Milano alla Unipol Hall nella prima giornata di ritorno di EuroLega. È uno scontro diretto a tutti gli effetti: le V Nere occupano l’ottavo posto con un bilancio di 10-9, mentre l’Olimpia insegue al...",
+      "url": "https://www.oasport.it/2026/12/basket-virtus-bologna-olimpia-milano-il-derby-deurolega-vale-un-pezzo-di-play-in/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "17:00",
+      "ts": 1798560045
+    },
+    {
+      "titolo": "Virtus-Milano, Banchi chiede uno sforzo collettivo per pareggiare l’intensità",
+      "riassunto": "L’ Olimpia Milano affronta la Virtus Bologna mercoledì 30 dicembre alle 20.30 all’Unipol Hall, con diretta Sky Sport. I biancorossi arrivano da otto vittorie consecutive in EuroLeague e hanno vinto l’andata 87-85, ma inseguono Bologna in classifica: 9-10 contro 10-9. Luca Banchi presenta la sfida: «Questa gara mettendo di fronte due...",
+      "url": "https://sportando.basketball/virtus-milano-banchi-chiede-uno-sforzo-collettivo-per-pareggiare-lintensita/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "16:24",
+      "ts": 1798557897
     },
     {
       "titolo": "Openjobmetis Varese, Matteo Librizzi out per una sindrome da impingement anteriore della caviglia destra",
@@ -25,78 +97,6 @@
       "data_str": "29/12/2026",
       "ora_str": "16:00",
       "ts": 1798556400
-    },
-    {
-      "titolo": "Virtus-Milano, ufficiale il rientro di Alston. E Mumbrú elogia l’Olimpia di Banchi",
-      "riassunto": "La Virtus Bologna ritrova Derrick Alston Jr. per la sfida contro l’ Olimpia Milano, in programma mercoledì 30 dicembre alle 20.30 alla Unipol Hall. Resta indisponibile Davide Casarin. Diretta su Sky Sport e Nettuno Bologna Uno. Alex Mumbrú presenta l’Euroderby: «Quella di domani sarà una partita difficile perché di fronte avremo...",
-      "url": "https://sportando.basketball/virtus-milano-ufficiale-il-rientro-di-alston-e-mumbru-elogia-lolimpia-di-banchi/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "15:55",
-      "ts": 1798556125
-    },
-    {
-      "titolo": "Hapoel-Maccabi, Scariolo e Kattash presentano il derby di Tel Aviv",
-      "riassunto": "Il derby tra Hapoel Tel Aviv e Maccabi Tel Aviv anima il Round 20 di EuroLeague: palla a due martedì 29 dicembre alle 20. Concentrazione e adattamento al nuovo sistema sono le priorità indicate da Sergio Scariolo. Sergio Scariolo: «Stiamo attraversando un buon momento e vorremmo continuare a vincere, ma sappiamo anche che i giocatori...",
-      "url": "https://sportando.basketball/hapoel-maccabi-scariolo-e-kattash-presentano-il-derby-di-tel-aviv/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "15:45",
-      "ts": 1798555500
-    },
-    {
-      "titolo": "Fenerbahce-Panathinaikos, Obradovic ritrova Jasikevicius: le parole della vigilia",
-      "riassunto": "Il Fenerbahce ospita il Panathinaikos martedì 29 dicembre alle 18.45, nel Round 20 di EuroLeague. Una sfida che rimette di fronte Sarunas Jasikevicius e Zeljko Obradovic. Sarunas Jasikevicius: «Il Panathinaikos è una delle squadre con più talento dell’EuroLeague. Il gioco delle loro guardie è estremamente difficile da fermare. Ci...",
-      "url": "https://sportando.basketball/fenerbahce-panathinaikos-obradovic-ritrova-jasikevicius-le-parole-della-vigilia/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "15:28",
-      "ts": 1798554486
-    },
-    {
-      "titolo": "EuroLeague Fantasy Round#20: cinque giocatori da cedere",
-      "riassunto": "Assenze certe e investimenti poco produttivi orientano le cessioni prima del Round#20. Ecco cinque nomi sui quali intervenire per recuperare crediti e cercare maggiore rendimento. Facundo Campazzo — Real Madrid — 12,1 crediti La frattura costale lo esclude dalla partita contro Dubai. Arriva inoltre dallo zero punti e −2 di valutazione...",
-      "url": "https://sportando.basketball/euroleague-fantasy-round20-cinque-giocatori-da-cedere/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "14:59",
-      "ts": 1798552797
-    },
-    {
-      "titolo": "Olimpia Milano, otto vittorie in EuroLeague non bastano: le proiezioni credono molto di più nella Virtus Bologna",
-      "riassunto": "Otto vittorie consecutive in EuroLeague, ma prospettive peggiori della Virtus Bologna. È la previsione che accompagna l’Olimpia Milano verso il derby di domani. La differenza in classifica è oggi minima, almeno alla vigilia: Bologna parte dal 10-9, Milano dal 9-10. Al traguardo, però, nelle proiezioni di Clutch Data aggiornate al...",
-      "url": "https://sportando.basketball/olimpia-milano-virtus-bologna-euroleague-play-in-confronto-29-dicembre-2026/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "14:23",
-      "ts": 1798550639
-    },
-    {
-      "titolo": "EuroLeague, sei giocatori cancellati dai roster: chi può cambiare squadra",
-      "riassunto": "Secondo Sport24, sono sei i giocatori cancellati dalle liste EuroLeague entro la scadenza del 28 dicembre. Conservano così il diritto di essere tesserati da un’altra squadra della competizione entro il 3 marzo 2027. Giocatore Club di provenienza Situazione contrattuale T.J. Warren Paris Basketball Svincolato Daniel Theis Maccabi Tel...",
-      "url": "https://sportando.basketball/euroleague-sei-giocatori-cancellati-dai-roster-chi-puo-cambiare-squadra/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "14:07",
-      "ts": 1798549656
     },
     {
       "titolo": "Andrea Bargnani (LBA Executive Advisor): \"La IBSA NextGen Cup una competizione che continua a crescere\"",
@@ -231,18 +231,6 @@
       "ts": 1798517435
     },
     {
-      "titolo": "LIVE Schio-Venezia, Supercoppa Italiana 2026 in DIRETTA: si assegna il titolo!",
-      "riassunto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici ed amiche di OA Sport e benvenuti nella DIRETTA LIVE testuale della finale della Supercoppa Italiana 2026 di basket femminile! Al PalaRomare di Schio va in scena la finale fra le due compagini più forte del panorama italiano. A contendersi il trofeo saranno Famila Schio e...",
-      "url": "https://www.oasport.it/2026/12/live-schio-venezia-supercoppa-italiana-2026-in-diretta-si-assegna-il-titolo/",
-      "fonte": "OA Sport • Basket",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "04:55",
-      "ts": 1798516510
-    },
-    {
       "titolo": "Germani Brescia vs Banco di Sardegna Sassari 30° Giornata",
       "riassunto": "Lega Basket Serie A",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlVTLUlsVE1RUFlpVEI1bHZFVWJJelFIMzl0b0NmTENmVURtRGFobXpLamVaQWNncW9uRTB2dlVIa09xOHFNMlFyRUZkcXhSUUdEN3FFUUZ4WUllYkg0M3RvM294WXNCMTdyMm54anZIRW8xY28yY2Q4emhidkptNlBsN3Z0eHVST1A3QXV1bE5wdGtWNk5rUkEwNUVlZ0FSUkV1Q3JIeF9Ma25LQ2xBemhIOVBOVG9LNjE5SnQxdHhJZF9y?oc=5",
@@ -253,18 +241,6 @@
       "data_str": "29/12/2026",
       "ora_str": "00:19",
       "ts": 1798499987
-    },
-    {
-      "titolo": "Virtus Costa Bologna vs Bertram Derthona Tortona 13° Giornata",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkMzNzc4QkFxNW9VMHpCdXZYWm9YUm5MWFFPd0xRU0JiQ285a1NGTEdBdDZuOG9vUEVJN3ZvLTRYNm41MWRwcDNVeGF1YWZuaHlOSXRrWDFnaEg3bU9ya0dqWUFOaDNkSFNsMUFGTW1fMkQyYzl3RHR5b2hqRUZ4eUFn?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "21:47",
-      "ts": 1798490836
     },
     {
       "titolo": "Basket femminile: Schio travolge Roseto, in Supercoppa Italiana sarà ancora finale con Venezia",
@@ -421,6 +397,30 @@
       "data_str": "28/12/2026",
       "ora_str": "00:11",
       "ts": 1798413095
+    },
+    {
+      "titolo": "Basket: fuochi d’artificio in Serie A! Hall salva Milano, Ramsey trascina Napoli. Torna in campo Della Valle",
+      "riassunto": "Tredicesima giornata a tinte totalmente esaltanti nella Serie A 2026-2027. Innanzitutto i verdetti: entrano nel lotto delle partecipanti alle Final Eight di Coppa Italia Treviso e Olimpia Milano, ma lo fanno in partite tiratissime, difficili. Come lo sono quasi tutte quelle di una domenica da ricordare, con i veri fuochi d’artificio...",
+      "url": "https://www.oasport.it/2026/12/basket-fuochi-dartificio-in-serie-a-hall-salva-milano-ramsey-trascina-napoli-torna-in-campo-della-valle/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "21:03",
+      "ts": 1798401820
+    },
+    {
+      "titolo": "Moustapha Amzil Profilo giocatore",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sQnp3T1phOGtXOEthVVpkeDAzdkgwbk1aUlltQndJU04xZngzQ0pwYjVjUkMxQmZxUnVUNU9RaUtUZUJVR1M5VU1lNGw1TzJybGhHcHVDa2M1T3dYSFU1dVZCQWVoRzZaMGx4dG5XRks2U2xZVFZHeQ?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "20:45",
+      "ts": 1798400709
     }
   ]
 }
