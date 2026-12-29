@@ -55,7 +55,7 @@ def _atomic_write_bytes(path: Any, data: bytes) -> None:
 
 
 class AsyncHttpClient:
-    """Client HTTP asincrono condiviso con limiti per host (senza head-of-line blocking), IPv4, retry e cache ETag."""
+    """Client HTTP asincrono condiviso con limiti per host, IPv4, retry e cache ETag."""
 
     def __init__(self, max_connections: int = 32, max_epgshare: int = 2) -> None:
         self.force_refresh = os.environ.get("FORCE_REFRESH", "0") == "1"
@@ -75,8 +75,17 @@ class AsyncHttpClient:
             "www.legavolleyfemminile.it": asyncio.Semaphore(3),
             "www.legabasket.it": asyncio.Semaphore(3),
             "www.rsi.ch": asyncio.Semaphore(3),
+            "www.rtp.pt": asyncio.Semaphore(3),
+            "desporto.rtp.pt": asyncio.Semaphore(2),
+            "www.rtve.es": asyncio.Semaphore(3),
+            "www.ert.gr": asyncio.Semaphore(2),
+            "www.svtplay.se": asyncio.Semaphore(2),
+            "www.ceskatelevize.cz": asyncio.Semaphore(2),
+            "on.orf.at": asyncio.Semaphore(2),
+            "sport.periodicodaily.com": asyncio.Semaphore(2),
+            "www.virgilio.it": asyncio.Semaphore(2),
             "onlinepubblico.fisi.org": asyncio.Semaphore(2),
-            "biathlonresults.com": asyncio.Semaphore(3),
+            "www.fis-ski.com": asyncio.Semaphore(3),
         }
         self._meta: dict[str, dict[str, Any]] = self._load_meta()
         self.last_errors: dict[str, str] = {}
@@ -92,7 +101,6 @@ class AsyncHttpClient:
             return {}
 
     def save_meta_and_prune(self, max_age_hours: int = 18) -> None:
-        """Elimina i blob vecchi così la cache su GitHub Actions resta sempre leggera."""
         cutoff = time.time() - max_age_hours * 3600
         alive_keys: set[str] = set()
         for blob in BLOBS_DIR.glob("*.bin"):
@@ -142,7 +150,6 @@ class AsyncHttpClient:
         impersonate: bool = False,
         retries: int = 1,
     ) -> str | None:
-        """Scarica testo HTML/JSON/XML. Acquisisce PRIMA host_sem, POI _global_sem per evitare saturazione globale."""
         self.last_errors.pop(url, None)
         last_reason = ""
         host_sem = self._sem_for(url)
@@ -228,7 +235,6 @@ class AsyncHttpClient:
         persist_blob: bool = False,
         retries: int = 2,
     ) -> bytes | None:
-        """Scarica binari (.xml.gz / JSON) con retry, ETag/Last-Modified e latenza reale."""
         key = _url_hash(url)
         blob_path = BLOBS_DIR / f"{key}.bin"
         meta = self._meta.get(key) or {}
