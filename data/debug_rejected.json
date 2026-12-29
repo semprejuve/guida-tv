@@ -1,17 +1,7 @@
 {
-  "generated_at_utc": "2026-12-29T20:38:49.427172Z",
+  "generated_at_utc": "2026-12-29T20:41:16.096434Z",
   "sample_count": 273,
   "rejected": [
-    {
-      "date": "2026-12-29",
-      "time": "00:55",
-      "sport": "Basket",
-      "title": "Ep.21",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
     {
       "date": "2026-12-29",
       "time": "07:30",
@@ -24,79 +14,9 @@
     },
     {
       "date": "2026-12-29",
-      "time": "08:25",
-      "sport": "Basket",
-      "title": "Ep.10",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:00",
-      "sport": "Basket",
-      "title": "Generazione Olimpia - Un Settore",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:15",
-      "sport": "Basket",
-      "title": "Ep.21",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:25",
-      "sport": "Basket",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
       "time": "14:10",
       "sport": "Basket",
       "title": "Olimpia Milano - Maxima Roma",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "18:25",
-      "sport": "Basket",
-      "title": "Ep.2",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "23:00",
-      "sport": "Basket",
-      "title": "Ep.14",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "23:30",
-      "sport": "Basket",
-      "title": "Speciale Lebron James",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
@@ -114,119 +34,19 @@
     },
     {
       "date": "2026-12-30",
-      "time": "08:30",
-      "sport": "Basket",
-      "title": "Speciale Lebron James",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:00",
-      "sport": "Basket",
-      "title": "Ep.21",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:15",
-      "sport": "Basket",
-      "title": "Generazione Olimpia - Un Settore",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "14:00",
-      "sport": "Basket",
-      "title": "Ep.14",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "16:30",
-      "sport": "Basket",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "19:15",
-      "sport": "Basket",
-      "title": "Ep.22",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:15",
-      "sport": "Basket",
-      "title": "Ep.22",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:30",
-      "sport": "Basket",
-      "title": "Speciale Lebron James",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:30",
-      "sport": "Basket",
-      "title": "Ep.14",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "13:15",
-      "sport": "Basket",
-      "title": "Generazione Olimpia - Un Settore",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "23:30",
-      "sport": "Basket",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
       "time": "12:00",
       "sport": "Pallavolo",
       "title": "Conegliano - Novara",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:55",
+      "sport": "Pallavolo",
+      "title": "Civitanova - Trentino",
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
@@ -248,6 +68,186 @@
       "sport": "Basket",
       "title": "Virtus Bologna - Derthona Basket",
       "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "03:55",
+      "sport": "Basket",
+      "title": "Olimpia Milano - Maxima Roma",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "04:00",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Derthona Basket",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "23:20",
+      "sport": "Basket",
+      "title": "Dan Peterson",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "13:00",
+      "sport": "Basket",
+      "title": "Dan Peterson",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "sport": "Basket",
+      "title": "Bosna Royal - Roma Basketball",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Pallavolo",
+      "title": "Conegliano - Novara",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:30",
+      "sport": "Basket",
+      "title": "Rostock - Derthona Basket",
+      "channel": "Sky Sport 252",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "01:10",
+      "sport": "Pallavolo",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:35",
+      "sport": "Pallanuoto",
+      "title": "Stag. 2026 - Pallanuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:00",
+      "sport": "Pallavolo",
+      "title": "Femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:10",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:40",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:20",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "11:00",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Pallavolo",
+      "title": "Maschile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:00",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:35",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto: 1a giornata: Italia - Ungheria",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:00",
+      "sport": "Pallavolo",
+      "title": "Femminile: 16a giornata: Firenze - Scandicci",
+      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "low_quorum"
@@ -406,7 +406,7 @@
       "date": "2026-12-30",
       "time": "09:30",
       "sport": "Ciclismo",
-      "title": "Radsport: Saisonrückblick der donne",
+      "title": "Radsport: Saisonrückblick donne",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -416,7 +416,7 @@
       "date": "2026-12-30",
       "time": "17:45",
       "sport": "Ciclismo",
-      "title": "Cyclocross: Weltcup: Rennen der donne",
+      "title": "Cyclocross: Weltcup: Rennen donne",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -426,7 +426,7 @@
       "date": "2026-12-30",
       "time": "19:30",
       "sport": "Ciclismo",
-      "title": "Cyclocross: Weltcup: Rennen der uomini",
+      "title": "Cyclocross: Weltcup: Rennen uomini",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -436,7 +436,7 @@
       "date": "2026-12-30",
       "time": "19:55",
       "sport": "Ciclismo",
-      "title": "Cyclocross: Superprestige: Rennen der uomini",
+      "title": "Cyclocross: Superprestige: Rennen uomini",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -446,7 +446,7 @@
       "date": "2026-12-29",
       "time": "07:15",
       "sport": "Ciclismo",
-      "title": "Radsport: Saisonrückblick der donne",
+      "title": "Radsport: Saisonrückblick donne",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -456,7 +456,7 @@
       "date": "2026-12-29",
       "time": "11:00",
       "sport": "Ciclismo",
-      "title": "Radsport: Saisonrückblick der uomini",
+      "title": "Radsport: Saisonrückblick uomini",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -466,7 +466,7 @@
       "date": "2026-12-29",
       "time": "12:30",
       "sport": "Ciclismo",
-      "title": "Cyclocross: Weltcup: Rennen der donne",
+      "title": "Cyclocross: Weltcup: Rennen donne",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -476,7 +476,7 @@
       "date": "2026-12-29",
       "time": "13:00",
       "sport": "Ciclismo",
-      "title": "Cyclocross: Weltcup: Rennen der uomini",
+      "title": "Cyclocross: Weltcup: Rennen uomini",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -693,30 +693,10 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-29",
-      "time": "01:10",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2026-12-30",
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "07:30",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
@@ -748,6 +728,26 @@
       "sport": "Calcio",
       "title": "Regine D'inghilterra Le Italiane In Wsl",
       "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "00:30",
+      "sport": "Calcio",
+      "title": "Milan - Inter",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
@@ -2044,16 +2044,6 @@
     },
     {
       "date": "2026-12-29",
-      "time": "05:15",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-29",
       "time": "06:00",
       "sport": "Tennis",
       "title": "Sinner - Zverev Finale Singolare Maschile",
@@ -2124,16 +2114,6 @@
     },
     {
       "date": "2026-12-30",
-      "time": "09:30",
-      "sport": "Tennis",
-      "title": "Ep.10",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-30",
       "time": "11:15",
       "sport": "Tennis",
       "title": "Sinner - Berrettini",
@@ -2193,24 +2173,24 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-29",
-      "time": "08:30",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Uno",
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "Finale Doppio",
+      "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-30",
-      "time": "12:45",
-      "sport": "NBA",
-      "title": "Più di una promessa - Il viaggio Di Luigi Suigo",
-      "channel": "Sky Sport Uno",
+      "date": "2026-12-31",
+      "time": "08:45",
+      "sport": "Tennis",
+      "title": "Finale Maschile",
+      "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "same_day_repeat"
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2026-12-29",
@@ -2443,14 +2423,24 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "11:55",
-      "sport": "Snooker & Darts",
-      "title": "Civitanova - Trentino",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
+      "date": "2026-12-29",
+      "time": "16:00",
+      "sport": "Motorsport",
+      "title": "Formel 2: FIA-Meisterschaft: 1. Rennen – GP Belgien",
+      "channel": "Sky Sport F1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "17:00",
+      "sport": "Motorsport",
+      "title": "Formel 2: FIA-Meisterschaft: 2. Rennen – GP Belgien",
+      "channel": "Sky Sport F1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2026-12-31",
@@ -2688,6 +2678,16 @@
       "sport": "Snooker & Darts",
       "title": "Darts: PDC-világbajnokság, 17. nap, ism., HD",
       "channel": "Sport 1 HU",
+      "country": "Ungheria",
+      "source": "epg:Ungheria",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:45",
+      "sport": "Snooker & Darts",
+      "title": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
+      "channel": "Sport 2 HU",
       "country": "Ungheria",
       "source": "epg:Ungheria",
       "reason": "calendar_rest_day"

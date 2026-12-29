@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:38:49.427172Z",
+  "generated_at_utc": "2026-12-29T20:41:16.096434Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 178,
@@ -734,6 +734,12 @@
       "note": "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia).",
       "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "germania_eurosport_1_de",
           "tier": "free",
@@ -7221,7 +7227,7 @@
       "date_rome": "2026-12-31",
       "time_rome": "13:30",
       "sport": "Calcio",
-      "competition": "Premier League",
+      "competition": "Cymru Premier (Galles)",
       "title": "Cardiff Met FC - Barry Town",
       "home": "",
       "away": "",
