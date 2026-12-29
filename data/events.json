@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T21:21:10.801447Z",
+  "generated_at_utc": "2026-12-29T21:29:16.538698Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 182,
+  "count": 184,
   "events": [
     {
       "id": "cricket:2026-12-29:australia-nuovazelanda",
@@ -1679,13 +1679,13 @@
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "pakistan_a_sports",
@@ -2243,7 +2243,7 @@
       "home": "Hull City",
       "away": "Leeds United",
       "venue": "The MKM Stadium",
-      "note": "Classifica: Hull City 9ª (25 pt, +6) vs Leeds United 6ª (27 pt, +8) • Scontro diretto • Impianto: The MKM Stadium (Hull)",
+      "note": "Classifica: Hull City 10ª (25 pt, +1) vs Leeds United 4ª (30 pt, +13) • Impianto: The MKM Stadium (Hull)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2404,7 +2404,7 @@
       "home": "Tottenham",
       "away": "Brighton",
       "venue": "Tottenham Hotspur Stadium",
-      "note": "Classifica: Tottenham 11ª (23 pt, +1) vs Brighton 3ª (33 pt, +25) • Impianto: Tottenham Hotspur Stadium (London)",
+      "note": "Classifica: Tottenham 11ª (24 pt, +1) vs Brighton 2ª (34 pt, +25) • Impianto: Tottenham Hotspur Stadium (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2645,6 +2645,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2668,6 +2674,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2690,6 +2702,12 @@
       "note": "Classifica: Derby County 21ª (20 pt, -17) vs Sheffield United 9ª (35 pt, +8) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2737,6 +2755,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2759,6 +2783,12 @@
       "note": "Classifica: Millwall 18ª (27 pt, -5) vs Portsmouth 15ª (30 pt, -1) • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
@@ -2783,10 +2813,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:queensparkrangers-swansea",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "EFL Championship",
+      "title": "Swansea City - Queens Park Rangers",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "venue": "Swansea.com Stadium",
+      "note": "Classifica: Swansea City 6ª (36 pt, +7) vs Queens Park Rangers 12ª (33 pt, +5) • Impianto: Swansea.com Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2806,10 +2865,39 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-29:prestonnorthend-westbrom",
+      "start_utc": "2026-12-29T19:45:00Z",
+      "end_utc_est": "2026-12-29T21:45:00Z",
+      "date_rome": "2026-12-29",
+      "time_rome": "20:45",
+      "sport": "Calcio",
+      "competition": "Championship",
+      "title": "West Brom - Preston North End",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2934,6 +3022,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "pakistan_a_sports",
           "tier": "free",
           "pre_game_min": 0,
@@ -2959,7 +3053,7 @@
       "home": "Everton",
       "away": "Manchester City",
       "venue": "Hill Dickinson Stadium",
-      "note": "Classifica: Everton 14ª (18 pt, -7) vs Manchester City 2ª (34 pt, +12) • Impianto: Hill Dickinson Stadium (Liverpool)",
+      "note": "Classifica: Everton 14ª (18 pt, -7) vs Manchester City 3ª (34 pt, +12) • Impianto: Hill Dickinson Stadium (Liverpool)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5877,7 +5971,7 @@
       "home": "Newcastle",
       "away": "Nottingham Forest",
       "venue": "St. James' Park",
-      "note": "Classifica: Newcastle 10ª (25 pt, +3) vs Nottingham Forest 13ª (18 pt, -6) • Impianto: St. James' Park (Newcastle-upon-Tyne)",
+      "note": "Classifica: Newcastle 9ª (25 pt, +3) vs Nottingham Forest 13ª (18 pt, -6) • Impianto: St. James' Park (Newcastle-upon-Tyne)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6224,7 +6318,7 @@
       "home": "Aston Villa",
       "away": "Liverpool",
       "venue": "Villa Park",
-      "note": "Classifica: Aston Villa 5ª (28 pt, +8) vs Liverpool 4ª (30 pt, +7) • Scontro diretto • Impianto: Villa Park (Birmingham)",
+      "note": "Classifica: Aston Villa 6ª (28 pt, +8) vs Liverpool 5ª (30 pt, +7) • Scontro diretto • Impianto: Villa Park (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "29/12/2026 22:23",
+  "aggiornato": "29/12/2026 22:30",
   "totale": 35,
   "notizie": [
     {
@@ -133,18 +133,6 @@
       "data_str": "29/12/2026",
       "ora_str": "20:28",
       "ts": 1798572490
-    },
-    {
-      "titolo": "APU PrimaCassa FVG Udine vs Allianz Derthona Girone A",
-      "riassunto": "Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0NCN0VtNDM3SVNsd0NDSkpqckpTUkpCcGQ3TTF1cXZZNEhxaWozTXlMVlpMWGtBRDdxQXc1WmU0a0JyN0xWamRZbW0wRTM4TExsQ29WM3FUQU8yeHB4SHpucHBmT3dxdnF4bkZUWi0tSlJOQ2xSVnB5SFFXWGlmVHl4QnZKMXBTT1dxcXRoSEpVeGIzaHc?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "18:11",
-      "ts": 1798564273
     },
     {
       "titolo": "Basket: Virtus Bologna-Olimpia Milano, il derby d’Eurolega vale un pezzo di play-in",
@@ -421,6 +409,18 @@
       "data_str": "28/12/2026",
       "ora_str": "08:22",
       "ts": 1798442528
+    },
+    {
+      "titolo": "Video - 🔥 Supplementare da brividi tra Scafati e Reggio Emilia!",
+      "riassunto": "Lega Basket Serie A",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSk5ET0lDYXd3UVltZjFJQ0Q5Yklla09rY2t3eVp0bUpRZmJqMGxjNWQwUGlwZlJQZWVoUmtVWWVhOFd5U1NLOXJGbmZBVTFuOGZkdWJ1TVp6M1JHVzJka2M2SlhqbDlFLUt2RFI2S2pnejJpWlNXQjZGZS1kYmFJNGNuNFNyTmNXODc0Ukhvc3JRdmJSeVMxcjJ5Tkc?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "08:18",
+      "ts": 1798442280
     }
   ]
 }
