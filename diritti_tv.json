@@ -1,23 +1,20 @@
 {
-  "aggiornato": "30/12/2026 22:01",
-  "totale": 33,
+  "aggiornato": "30/12/2026 22:07",
+  "totale": 21,
   "notizie": [
     {
-      "titolo": "LaLiga libera grade completa para Disney+ e Premier Sports no Reino Unido e na Irlanda",
+      "titolo": "I 100 eventi sportivi più visti in TV in chiaro nel 2026",
       "titolo_orig": "",
-      "riassunto": "LaLiga, Disney+ e Premier Sports hanno annunciato un rinnovamento dei loro contratti sui diritti di trasmissione per il Regno Unito e l'Irlanda che elimina la divisione delle partite tra le piattaforme.",
-      "url": "https://maquinadoesporte.com.br/midia/laliga-libera-grade-completa-para-disney-e-premier-sports-no-reino-unido-e-na-irlanda/",
-      "fonte": "Máquina do Esporte BR",
-      "categoria": "COPPE",
+      "riassunto": "Dai Mondiali ai Giochi Olimpici di Milano-Cortina: la Top 100 degli eventi sportivi più visti in TV in chiaro nel 2026, con l'analisi di Nicola. L'articolo I 100 eventi sportivi più visti in TV in chiaro nel 2026 proviene da SPORTinMEDIA.",
+      "url": "https://simonesalvador.it/ascolti-tv/classifica-top-100-eventi-sportivi-tv-in-chiaro-2026",
+      "fonte": "Simone Salvador / SPORTinMEDIA",
+      "categoria": "IT",
       "italia": false,
       "data_str": "30/12/2026",
-      "ora_str": "17:31",
-      "ts": 1798648294,
-      "canali": [
-        "Disney+",
-        "Premier Sports"
-      ],
-      "lingua": "Tradotta IT"
+      "ora_str": "18:03",
+      "ts": 1798650227,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "Disney+ UK per trasmettere in streaming tutte le partite della Liga",
@@ -70,23 +67,58 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il canale L'Équipe trasmette i Campionati mondiali di pallamano maschile e femminile del 2027",
-      "titolo_orig": "La chaîne L'Équipe diffuseur des Championnats du monde de handball masculin et féminin en 2027",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX2JKdDh0N2VmS2pVdjdCZ1NBWm40b1h1RElveDlyTy1zdG9kcW9GWUZsbjEwb3pib1RZVUVnXzdrVy1MUjNZaWJmdHprZkpReDJ2WHU1Q0RWTkRrRWFiY21oU2RHbFR0YkVmeE01ckJkMTAwVC1aU3E4RkhFcnh0OWFKZFF0ak5lcHBHQ21COUhCMDdwaVhCLTVHLTlIQkhiV1BUb0JJeVVtY1BnYmxLbEdaLVpDZFNjcmhycGlHRkpXYkZkQkVzSE5aeDNuS2d0T19UeVAtb1VUREU?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "EXTRA",
+      "titolo": "Commissario uscente della WNBA: i diritti mediatici della Lega non sono sottovalutati",
+      "titolo_orig": "Outgoing WNBA commissioner: League’s media rights not undervalued",
+      "riassunto": "Il commissario uscente della WNBA si sta opponendo ai suggerimenti secondo cui la lega è stata imbrogliata dai suoi accordi diritti TV e media. In un'intervista con Annie Costabile di The Athletic pubblicata martedì, il commissario uscente della WNBA Cathy Engelbert ha affermato che è una \"falsa narrazione\" suggerire che gli diritti TV e media della lega siano sottovalutati.",
+      "url": "https://www.sportsmediawatch.com/2026/12/wnba-commissioner-media-rights-not-undervalued/",
+      "fonte": "Sports Media Watch",
+      "categoria": "MEDIA",
       "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "14:00",
-      "ts": 1798549200,
+      "data_str": "30/12/2026",
+      "ora_str": "05:34",
+      "ts": 1798605291,
       "canali": [],
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Rugby | La Rochelle – Pau: canale, streaming, dove vedere la partita e a che ora in Francia?",
+      "titolo_orig": "Rugby | La Rochelle – Pau: Chaîne, streaming, où voir le match et à quelle heure en France?",
+      "riassunto": "La TOP 14 continua il suo calendario con un poster che contrappone La Rochelle a Pau, questo mercoledì 30 dicembre. La partita inizierà alle 14:20. Ora di Parigi. Per seguire questa partita in diretta dovete rivolgervi a Canal+ Sport. Il canale garantisce la ritrasmissione completa del gioco dall'orario indicato.",
+      "url": "https://www.mediasportif.fr/2026/12/30/rugby-la-rochelle-pau-chaine-streaming-ou-voir-le-match-et-a-quelle-heure-en-france-4/",
+      "fonte": "MediaSportif FR",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "01:20",
+      "ts": 1798590000,
+      "canali": [
+        "Canal+ / Ligue 1+"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Sport in TV oggi, martedì 29 dicembre: SuperG di Bormio, Benfica-Sporting gratis e volley",
+      "titolo_orig": "",
+      "riassunto": "Sport in TV oggi, martedì 29 dicembre: si parte con lo sci alpino. Alle 11:30 si corre il superG maschile di Bormio, in chiaro su Rai Sport HD e RaiPlay (live anche su Eurosport 1, discovery+, HBO Max e DAZN); a Gosau va in scena lo slalom femminile, con le manche alle 10:00 e alle […] L'articolo Sport in TV oggi, martedì 29 dicembre: SuperG di...",
+      "url": "https://simonesalvador.it/televisione/sport-in-tv-oggi-29-dicembre-2026",
+      "fonte": "Simone Salvador / SPORTinMEDIA",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798520400,
+      "canali": [
+        "DAZN",
+        "Rai Sport / Rai",
+        "Eurosport",
+        "Discovery+ / HBO Max"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
       "titolo_orig": "",
-      "riassunto": "Tre ordini del giorno presentati alla legge di Bilancio da Claudio Lotito e Dario Damiani chiedono al governo di valutare una proroga biennale dei contratti audiovisivi, con un accordo da siglare entro giugno 2027 e garanzie economiche precise La Serie A punta a estendere di due stagioni i contratti televisivi in corso senza passare da una nuova asta.",
+      "riassunto": "Tre ordini del giorno presentati alla legge di Bilancio da Claudio Lotito e Dario Damiani chiedono al governo di valutare una proroga biennale dei contratti audiovisivi, con un accordo da siglare entro giugno 2027 e garanzie economiche precise La Serie A punta a estendere di due stagioni i contratti televisivi in corso senza passare da una nuova...",
       "url": "https://www.digital-news.it/news/economia/55341/diritti-tv-serie-a-lotito-propone-il-rinnovo-con-dazn-fino-al-2031-senza-nuova-asta",
       "fonte": "Digital-News",
       "categoria": "IT",
@@ -96,6 +128,43 @@
       "ts": 1798471260,
       "canali": [
         "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Sport in TV oggi, lunedì 28 dicembre: Discesa di Bormio, Musetti e i Quattro Trampolini",
+      "titolo_orig": "",
+      "riassunto": "Sport in TV oggi, lunedì 28 dicembre: grande spazio agli sport invernali, a partire dalla discesa maschile di Bormio, sulla Stelvio, alle 11:30 in chiaro su Rai 2 e RaiPlay (live anche su Eurosport 1, discovery+, HBO Max e DAZN).",
+      "url": "https://simonesalvador.it/televisione/sport-in-tv-oggi-28-dicembre-2026",
+      "fonte": "Simone Salvador / SPORTinMEDIA",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798434000,
+      "canali": [
+        "DAZN",
+        "Rai Sport / Rai",
+        "Eurosport",
+        "Discovery+ / HBO Max"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Sport in TV oggi, sabato 26 dicembre: Boxing Day, Casasola in chiaro a Gavere e volley",
+      "titolo_orig": "",
+      "riassunto": "Sport in TV oggi, sabato 26 dicembre: si comincia dal ciclocross di Gavere, in Coppa del Mondo, dove alle 13:40 corre Sara Casasola, in chiaro su Rai Sport HD (live anche Eurosport 1 e DAZN): è prima in classifica, ha vinto le ultime quattro prove e sfida ancora Lucinda Brand, campionessa del mondo.",
+      "url": "https://simonesalvador.it/televisione/sport-in-tv-oggi-26-dicembre-2026",
+      "fonte": "Simone Salvador / SPORTinMEDIA",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798261200,
+      "canali": [
+        "DAZN",
+        "Rai Sport / Rai",
+        "Eurosport"
       ],
       "lingua": "IT"
     },
@@ -116,52 +185,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Scoppia il caso diritti tv in Ligue 1: quattro club contestano l'accordo con beIN Sports",
-      "titolo_orig": "",
-      "riassunto": "Scoppia il caso diritti tv in Ligue 1: quattro club contestano l'accordo con beIN Sports Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG5RUVhraE5fWTk1ZTB6bExGdVk2c1Q2X1lnZ3dQdDBFZHBLdl8yR2g0RUppRG9mRDdUeFkzMlRHY3dac2VIMWZWU1ZtNzlaVWtaZE5tVmhyZGpmNm9OeGNaN2dFQWIzaXlsa2xLUk5DZjRrQTYyVjhYNFBjcWVjcjY3Zw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "13:20",
-      "ts": 1798114812,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Nuovo colpo di scena per i diritti televisivi della Ligue 1: quattro club leader chiedono una revisione delle offerte",
-      "titolo_orig": "Nouveau rebondissement pour les droits TV de la Ligue 1: quatre clubs de premier plan réclament un réexamen des offres",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlpjcXluQUFRdDJsZUVGZjA3OWVlSy1vRVhtVUo2UVRfYnY1bEk3dVZKQ2xsNUxiRXczbkozbE12Z2RPREdSTk9RSVpGMFpia1FONkI0dE9YUmV6Smw1NjMtZDdkYlNoT3BVNWIzY1ZfaFhwUFpLQm0yaHc1MVFfQTBzb3lyU0tFRVFGZjdmODlPVHM3SU9vaGg0WXp2bDVyOF9JSkNEcnFLZlVEcjNtamkyR3RuWWNaR0o1NEU3SzlMbEladHNrbw?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "11:43",
-      "ts": 1798108998,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN studia il futuro: IPO, cessione e partnership tra le ipotesi",
-      "titolo_orig": "",
-      "riassunto": "DAZN studia il futuro: IPO, cessione e partnership tra le ipotesi Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1djbFVISC1JaFI5elRfbDU0QWNVN19Wb0ZRUGRQN3JobmlVd3RFRWp4RFV5YktKeHZsd0k5U25xdzhRQVVUbmFqTTRJaVg3c0xDT0NKNVZZODEtN1paLWM5V3RRRHMxXzV0YUpSeE1BaGJFTXoyTDJwMTZ6ZHJ4QzhEcFFHTW52OS1JZmR3WQ?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:15",
-      "ts": 1798103715,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "DAZN valuta la vendita: il colosso dello streaming sportivo esplora nuove strategie per il futuro",
       "titolo_orig": "",
       "riassunto": "DAZN potrebbe finire sul mercato: la piattaforma internazionale di streaming sportivo, starebbe valutando diverse opzioni strategiche, tra cui la vendita dell’azienda, una possibile fusione con altri operatori e nuove partnership commerciali. Sul tavolo rimane anche l’ipotesi di una quotazione in Borsa.",
@@ -178,50 +201,18 @@
       "lingua": "IT"
     },
     {
-      "titolo": "DAZN, ex emittente della Ligue 1 e protagonista della trasmissione sportiva in tutto il mondo, sta valutando una vendita",
-      "titolo_orig": "Ancien diffuseur de la Ligue 1 et acteur majeur de la diffusion sportive dans le monde, DAZN envisage une vente",
+      "titolo": "La NFL affronta il mercato giapponese con un accordo in chiaro con Abema prima del Super Bowl",
+      "titolo_orig": "NFL tackles Japanese market with Abema free-to-air deal ahead of Super Bowl",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS3gwbXJuN0JTUTk3aVg2bHlaT0FqdmFsenFUY2xTUWh2d2tacjV6TjhhWUZFTkNRNmIwalE3bkkzbzRVQzdPRDkwbzVyZ18tUFRucndMZUNCQTc4T256SEVvMDhNaGpTM1FlLXVsTTNOQTRxcUNrbHZUMXpPNkk3UjZHbl9LbVN5dWhXd0tYMGVibER2Zm1pVkFPX1pCdHJCZG1HTW1wOThKQTlWTmZCNnpudDZyekZHem9oa2tRMlJza21pMnlEUUYzczU4YUg4a1RjVFpRZE9TS0p4WjFVWEJNZHdQeFh0V0MxQTBSdnE?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHJPemRXM2d1cmN1ejFTWnl1Si1KSzMwWEVQTFV4S1l2MmsyUXkzeS1xc2hVRUlIMkZhVVpEOUt2OWI4LXNoeU5LOW1xSmt5S05mSUMzVVNrcGlXcVVFbUp6bkktQ3ZyUkxEYmhaUlY2MFdEV3ByS0hxM3MwSXItbnV5VG5ZdnZQMU14YlBObFZlS2ViZFl2YmpBREI5QkI0YzdjbFM2aDE4Zw?oc=5",
+      "fonte": "Sportcal",
+      "categoria": "ASIA",
       "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "09:11",
-      "ts": 1798099886,
+      "data_str": "22/12/2026",
+      "ora_str": "15:49",
+      "ts": 1797950969,
       "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Secondo quanto riferito, DAZN sta esplorando una potenziale vendita",
-      "titolo_orig": "DAZN reportedly exploring potential sale",
-      "riassunto": "DAZN sta valutando la vendita come una delle sue potenziali “opzioni strategiche” per il futuro, secondo un rapporto di Elvira Pollina, Amy-Jo Crowley e Milanna Vinn di Reuters. Secondo quanto riferito, la società sportiva globale, che ha rafforzato le sue operazioni negli Stati Uniti stringendo accordi regionali di streaming diretto al consumatore con le squadre NBA e NHL, sta perdendo denaro.",
-      "url": "https://www.sportsmediawatch.com/2026/12/dazn-report-potential-sale/",
-      "fonte": "Sports Media Watch",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "23:49",
-      "ts": 1798066194,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
-      "titolo_orig": "",
-      "riassunto": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVpYWmlaSUpOLUc3M2RMc1pGZUNPZnpvYkI3bWc5UWRlLVFlMjFtUnlGZHZURm0xTUdoTkJTNVd5T1BSR2o5TlhLaDBPUS1iTkx5c0hIZGEtcEJEWG9JSi1Fb242MXdjcXJtVVhPX1JIZVltZUlIZE1PaFphUmdHX01KTWJweDdVV0U4c1Braw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "17:40",
-      "ts": 1797871230,
-      "canali": [
-        "Mediaset"
+        "ABEMA (JP)"
       ],
       "lingua": "Tradotta IT"
     },
@@ -242,13 +233,29 @@
       "lingua": "IT"
     },
     {
+      "titolo": "Inter-Lazio, Supercoppa Italiana in chiaro su Canale 5: orario e telecronisti",
+      "titolo_orig": "",
+      "riassunto": "Inter-Lazio, Supercoppa Italiana, martedì 22 dicembre alle 21:00: in chiaro su Canale 5, telecronaca di Riccardo Trevisani e Massimo Paganin. L'articolo Inter-Lazio, Supercoppa Italiana in chiaro su Canale 5: orario e telecronisti proviene da SPORTinMEDIA.",
+      "url": "https://simonesalvador.it/televisione/inter-lazio-supercoppa-canale-5-orario-streaming",
+      "fonte": "Simone Salvador / SPORTinMEDIA",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "15:11",
+      "ts": 1797862270,
+      "canali": [
+        "Mediaset"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Coppa d’Africa 2027 in diretta TV: Sportitalia si aggiudica i diritti battendo DAZN e Sky Sport",
       "titolo_orig": "",
-      "riassunto": "La Coppa d’Africa 2027 sarà trasmessa in diretta e in chiaro, ancora da Sportitalia. L’emittente italiana si è infatti aggiudicata i diritti televisivi della prossima edizione della principale competizione calcistica continentale africana, confermando il proprio impegno nella trasmissione del calcio internazionale e battendo la concorrenza di DAZN e di Sky...",
+      "riassunto": "La Coppa d’Africa 2027 sarà trasmessa in diretta e in chiaro, ancora da Sportitalia. L’emittente italiana si è infatti aggiudicata i diritti televisivi della prossima edizione della principale competizione calcistica continentale africana, confermando il proprio impegno nella trasmissione del calcio internazionale e battendo la concorrenza di DAZN...",
       "url": "https://www.sportintv.eu/2026/12/20/coppa-dafrica-2027-in-diretta-tv-sportitalia-si-aggiudica-i-diritti-battendo-dazn-e-sky-sport/?utm_source=rss&utm_medium=rss&utm_campaign=coppa-dafrica-2027-in-diretta-tv-sportitalia-si-aggiudica-i-diritti-battendo-dazn-e-sky-sport",
       "fonte": "Sport in TV",
       "categoria": "MENA_AFRICA",
-      "italia": true,
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "12:00",
       "ts": 1797764408,
@@ -256,22 +263,6 @@
         "DAZN",
         "Sky Sport",
         "Sportitalia"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Oggi la sfida tra Milan e Como: il match in diretta in chiaro su DAZN",
-      "titolo_orig": "",
-      "riassunto": "Oggi la sfida tra Milan e Como: il match in diretta in chiaro su DAZN Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jb2V0aGVOb1VxOFRnMGt6eENMUjlNZGtHbmpKQmliTXNVaHRGODNwdGM3Qzk5QlVfZE1XYXB4OFlqcXBUay10eWIzZHJjZEdaQVNfc0tIaFJMSDlrTmRENENxOFQ5Um12eXR1WDFFNTZZZG5zZ0tjWVhlS2V0UDA?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "19/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797667200,
-      "canali": [
-        "DAZN"
       ],
       "lingua": "IT"
     },
@@ -292,203 +283,32 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
+      "titolo": "Avanza la pista Avenue Capital per i diritti tv esteri della Serie A",
       "titolo_orig": "",
-      "riassunto": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26 Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjRKZXNzVHJmZkU1LWFjdU5Tb3dnNnQ0RTR5VTZBcG5MUUp3aFUySFJLWFZkREFSSy1sX3RwZzFMRjZkUHE1czVLNG15ckYwUmd3Qm1uXzRkOGRXYnd4UEcxREJGTDlmdG41dURaOVR6Z2J5d2plaTNfWGZuT1NGdHA2NGxCQi1GRy0wZ3FxOHFiVF9hUGc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Sportitalia si assicura i diritti tv per la Coppa d'Africa 2027",
-      "titolo_orig": "",
-      "riassunto": "Sportitalia si assicura i diritti tv per la Coppa d'Africa 2027 Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURWUGJCZUs5Z0N4d1ZvTUtZVGRVbHpubEdDeDdwSm90MG93LXY3elpNU0tMWmc1OW1ma1FSUUxvWDluTGluakNPT0puS2UzMEwxNEV6QlRLWlI0ZGxnWnpibURvdFJUYk8tcjdzMzU5ZGcwaEo3Mm1PUnVQU1BFb29NRzVFMjQ0TEQwcUQtRE0?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "MENA_AFRICA",
-      "italia": true,
-      "data_str": "18/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797580800,
-      "canali": [
-        "Sportitalia"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend",
-      "titolo_orig": "",
-      "riassunto": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
+      "riassunto": "Avanza la pista Avenue Capital per i diritti tv esteri della Serie A Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fb2VKZENzcFFJdl9ySXVMcmNpc0EtU1U4X2FDR0Z4dUNYU2o1dndsUjYxVG55UmxJWjIyTENnQTloRExNWm1LS3B4aXJiUlljaHlBV1VDOWczVHNtdzFQeDRLMnUtejJEeXl3cHVKREl6dnFZZWFDUjB4WGpzNU0?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
       "italia": true,
       "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [
-        "DAZN"
-      ],
+      "ora_str": "09:57",
+      "ts": 1797497842,
+      "canali": [],
       "lingua": "IT"
     },
     {
-      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
-      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0I0eElSaEdnQVhUQ0dhX0pqcV8wNjdfOTlHYjJLMnAzSkhiM28yamloMGRMTlhTV3VQcmZTZkp5S3p2TjNPZEg3VVY4eW10ei1DMDFlXzU3b2JWWkZzd3Q1QXBmdGhFYzRqNWRTMEl2STFHUEJXZXl2WFNMRWRtbkFCcGh6NnRBWHZkMk9scVFkUUVwUF9mVVVFSkZKblVUMFVGRG1BWQ?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Javier Tebas, presidente della Liga, ritiene che i diritti televisivi della Ligue 1 siano troppo bassi: “Un handicap per la Francia”",
-      "titolo_orig": "Javier Tebas, le président de la Liga, estime que les droits TV de la Ligue 1 sont trop bas: « Un handicap pour la France »",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaUFJcHM0NFpjeEFSZFlMSFNYekllRlZER3N3LUVCVjdESlZINXhiRVhmQVlfWFI1aTFZSlJDTWlPLWFhb2lsUFFOa0U5ZXBTTUlXMU5nb2RwU0NoY2JNNUsxLUZzRXlHUzdNRDE0ZUJQUkFzbGNhdWptbjJQcWFBc0RqeTRIY0cwNV9xQ0tLNl9hZ3dFMkRhcEV3NUFXU1o2WTNoWGhhQktjNGtoczZRTUdEcTI0UkNQai1HdG1sQnpEcWd6eVRXYWFobmNkVXZEcFhvUzdIZHdZdUJJWXpxdFZfX1psbDdIWG53bWVERUNLYVpPcjRFYzI0Yw?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Secondo il direttore generale di LFP Media, \"non c'è stata fretta\" nell'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
-      "titolo_orig": "Selon le directeur général de LFP Media, «il n'y a pas eu de précipitation» dans l'attribution des droits TV de la Ligue 1 à beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdzlLSUl3ZUZjdjhqaXFrcGRfNEl4T3k0SzNIcjlMXzFwckVoTnIwRlJpdE90YnJIRGhjbUl5V01CblpkYjBBaExsTTI0cW8yaFpkdnc1Z2ZlLTYzLTF2YVRfazJVYUppTnZ6cUhfZlE5SlJqZ01sRHVVcWdHaG1rZ0duOUtmNzNwN0tOLXBQX0RmajgzaTJjRHZlMXJiTm5aZEhHZmNNQ19tQWlmRGZDQmJCY1l4eld0QUFZNDR3X20tNUc5NW5RSEJZSDhtRVFrTXNqOXVYWmtKTHNYVzQtcmJqekZlRExBVGlOY3VZS1dWemk1NXhLcXZRU0xnOWVXb0p0V09mdnBKMnhUMUFj?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "L'FC Barcelona detronizza il Real Madrid in testa alle entrate dei diritti televisivi della Liga",
-      "titolo_orig": "Le FC Barcelone détrône le Real Madrid en tête des revenus des droits TV de la Liga",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU01fb3hwZldfYktiX2U5MUdpZEF2MjJXeGVjaTZJaXRKdGcxamh4T2JBZ2FtTzVYWldWQ3JpMlBINlJCNWRHM2pnUWUwT21CRDh4dkd2QnpPTmtUTDBRS2N0TXM4OTY1ckRvMmFzLTJVaGw4QldSWGV1bl92WDh3MFhDcDliRmN6WHFhQ0hCUDB0dVBGdFhLRnpCc0dseEhWbGo2MHF4aEpZRmlnQW5tbFVxS3dPUms5dndTeUtMaTVmQ0l0elc5UENSX0ZLQVAzcWd0blM4RERlYUx6eDhLWVM0WXFUTVZvUjVkdXpaWUNDclNIOTl0bC1GRU5FRmZDdm5iNQ?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "16/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797408000,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "beIN Sports ha finalmente raggiunto il prezzo di riserva per i diritti TV della Ligue 1... ma priverà la LFP di risorse aggiuntive",
-      "titolo_orig": "beIN Sports a finalement atteint le prix de réserve des droits TV de la Ligue 1... mais privera la LFP de ressources annexes",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYm9Mdm1ZdFAwMXhIMnNjbkxXcUQxRWVNZnRiNFZxS0NxazVFSV8ybDNYMGdHVnNmWklPODNOUEJGYU1LcU1NXzJucVJwNjZENnl0U3JpUUFlblVZQWRJc1dyWVBIa3ZCQU0wRm9YV1RuR2RKRWpaWjIxX3dEVVE5YTl0eVpFcFppVTN2a2hvNENnM2FfVy01Zm1yRGNCYkQwZm8wRGNFd0ZNbkFMMkh4enMwOVp2ZHBDZEY1OTQ2M0hwZ0hxcEpkeUU3TE5GYkdEVGZTbDlfLTBQQURHZVM2dFN4a21Jak1QNGdOU0hvMUtSMGJpUlcyRWN4RWNYQQ?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV Ligue 1: Shéhérazade Semsar-de Boisséson alla fine non sarà ascoltato dal Senato",
-      "titolo_orig": "Droits TV de la Ligue 1: Shéhérazade Semsar-de Boisséson ne sera finalement pas auditionnée par le Sénat",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFZJMXdCVVk3c1FnUG5CTnR6VWNDeWhtOHlodHlaTmx3WW80SWlIbzc5YVZtOXRxQUFTUl8tQzltdmFrTEpwbUJWSDFwWWtsZXpmdXZGTVBNQWczOWhaNmMwVTV4WVdmOTh3Q3FSdmZ2b0RDRWlqT2UwMHAxS213SDJmMjg0OXFyb3BQVEhPeWtIdGVFX2hMWXhpOTNWU0gwaEE3R0YxTE5xXzVRQzJKX3EzVWNLMFJoa3hDbWdtTXY2YjZWNGFOZW50YW81bVhwT292bTJxc0JrS3htbTh0a1dvU1o4TGM?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti tv Coppa Italia: è sfida tra Mediaset, Netflix e Disney Plus",
+      "titolo": "Il Benfica porta in tribunale la Liga portoghese per la centralizzazione dei diritti tv",
       "titolo_orig": "",
-      "riassunto": "Diritti tv Coppa Italia: è sfida tra Mediaset, Netflix e Disney Plus Milano Finanza",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1dPaWJUcDNMYm9LSllWMldPVUtZZFpWOUtxNXBWc1VpMXM3MzV1Qm9xdC1VeWlRbmdOeGItVHdwZGNLcTZoSzVzM2EtZFB3a3RuN01JZjVGNWpZUFU3Vk9ndTIyVVVUd0JlUUJpSjNCUnRUeHlKT19WRWdxR1pGd2ZGSjFvLVNfM3BOcGVGWHEzRURMRmtIQlI2bHh0R2Q4Tkhfdm9qbzRSUWRLT0JzNzRoVzFYRnJMMmluM1JJZXZsQ0U?oc=5",
-      "fonte": "Milano Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
-      "canali": [
-        "Mediaset",
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Serie A, come vedere Lazio Roma in chiaro e gratis su DAZN: tutte le info",
-      "titolo_orig": "",
-      "riassunto": "Serie A, come vedere Lazio Roma in chiaro e gratis su DAZN: tutte le info Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sa3czb3BrVXZHZF85dWxJQVdpSVFpbFVTQ3hYcHkxRzZpYWtPTVY1X3hwN2NyQzZucHQtWFBwUHBYVjgtbzJXc2xuVkQxeF83NDhtMnZXRzJPR3E1b1VIeURSMnhYakN1anlrelZsX0J3S1JGTEVaSy1ZYmQ1b2M?oc=5",
+      "riassunto": "Il Benfica porta in tribunale la Liga portoghese per la centralizzazione dei diritti tv Calcio e Finanza",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk1UWDZlZTNYcTU5RHFTdWtjXy1hTXVBZEY0RVVvRjlRYjNPdXNhWHRpRk9TT2xBbzZfTFBlZUZJQ0lqakpKTkcxSDJ4NzhYY1lCMTRjczQ2cEF4ZHkybnYzOVdlYlVLOHlxdGg1ZkZINW52VGEwWXRjcFRWNDM5ck05QllXNU1aeW5iWmNXcnc?oc=5",
       "fonte": "Calcio e Finanza",
       "categoria": "IT",
-      "italia": true,
-      "data_str": "13/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797148800,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Netflix accelera sul calcio: acquisiti negli USA i diritti tv dei Mondiali 2030 e 2034",
-      "titolo_orig": "",
-      "riassunto": "Netflix accelera sul calcio: acquisiti negli USA i diritti tv dei Mondiali 2030 e 2034 Calcio e Finanza",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzJLTl9pNDdnZzlpRDV0Z1RaNVpCaEduUU1FS3BIb29keVJxM1F5WjB1VVdOd2FNZ3N0R2NqMnAzQkZGemVHRnJZdFlDeFFkZ01vcTBKUWYzUVQzM3ozYXJPT1Q2MzltVDZ3TmdTX3R5RGFLenVIQUQxdzhtdkpEdEpkallUQQ?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Vincent Labrune e Olivier Bramly convocati al Senato dopo l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
-      "titolo_orig": "Vincent Labrune et Olivier Bramly convoqués au Sénat après l'attribution des droits TV de la Ligue 1 à beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNakxnTl9KSDMyZ1JRV1VNRVl4VzdEZi1Fbk5WaW12S0tBdXFaRHZVZFZXSm1QeXppWkpKb2RHTTZ2UE9HMFQ3clhoeXBYS2NtMC1DdGhRNVZOb0NMel85UTg2X1VxUnFLNGhEekIzaVN3TjYwd3ZqWU8yeFhVRGRqRHB4Y0NoZ1V1TUNxbmJFR08zajNlY1VqTmVPYkNPVzRSNW16Wm1GM0sySGh5TFNjWFQwR1hrWVhoQzJEalpXUTU3THBqV3NrQ0lGeDJSSk1Pc29zdFBpOExQNnFVVTNKWEZFclpuSGgyQTlIQkNmQjVrbDZuU0E?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
       "italia": false,
       "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
+      "ora_str": "11:50",
+      "ts": 1796899822,
+      "canali": [],
+      "lingua": "IT"
     },
     {
       "titolo": "Perché la Ligue 1 ha siglato un accordo sui diritti sportivi BeIN da 1,5 miliardi di euro e cosa significa per il calcio francese",
