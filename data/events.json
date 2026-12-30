@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T21:55:51.579896Z",
+  "generated_at_utc": "2026-12-30T22:03:51.057048Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 171,
+  "count": 168,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -841,82 +841,6 @@
       ]
     },
     {
-      "id": "pallanuoto:2026-12-30:croaziadipallanuoto-italia",
-      "start_utc": "2026-12-30T08:30:00Z",
-      "end_utc_est": "2026-12-30T09:50:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "09:30",
-      "sport": "Pallanuoto",
-      "competition": "Pallanuoto",
-      "title": "Italia - Croazia di pallanuoto",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_raiplay",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2026-12-30:coppa_del_mondo_fis_four_hills_tournament",
-      "start_utc": "2026-12-30T09:45:00Z",
-      "end_utc_est": "2026-12-30T11:25:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "10:45",
-      "sport": "Salto con gli Sci",
-      "competition": "Coppa del Mondo • FIS Four Hills Tournament",
-      "title": "Salto con gli Sci - FIS Four Hills Tournament",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo FIS di Salto con gli Sci • Coppa del Mondo • FIS Four Hills Tournament.",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_eurosport_1_at",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "austria_eurosport_2_at",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "snooker_darts:2026-12-30:mondiali_pdc_darts_aft",
       "start_utc": "2026-12-30T12:30:00Z",
       "end_utc_est": "2026-12-30T16:00:00Z",
@@ -1006,39 +930,16 @@
       ]
     },
     {
-      "id": "ciclismo:2026-12-30:ciclocross_superprestige_diegem_m",
-      "start_utc": "2026-12-30T14:00:00Z",
-      "end_utc_est": "2026-12-30T16:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "15:00",
-      "sport": "Ciclismo",
-      "competition": "Ciclocross • Superprestige • Diegem",
-      "title": "Ciclocross Uomini Élite - Diegem",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo UCI di Ciclocross • Ciclocross • Superprestige • Diegem (categoria Élite).",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-30:spengler_1agruppocattini-vincentepresemifinale_1510",
+      "id": "hockey_su_ghiaccio:2026-12-30:spengler_frolundahc-ilvestampere_1510",
       "start_utc": "2026-12-30T14:10:00Z",
       "end_utc_est": "2026-12-30T16:45:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "15:10",
       "sport": "Hockey su ghiaccio",
       "competition": "Coppa Spengler (Davos) • Semifinale",
-      "title": "1ª Gruppo Cattini - Vincente Pre-Semifinale 1",
-      "home": "1ª Gruppo Cattini",
-      "away": "Vincente Pre-Semifinale 1",
+      "title": "Frölunda HC - Ilves Tampere",
+      "home": "Frölunda HC",
+      "away": "Ilves Tampere",
       "venue": "Eisstadion Davos",
       "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
       "validation": "fixture_exact",
@@ -1066,35 +967,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2026-12-30:indiawomen-southafricawomen",
-      "start_utc": "2026-12-30T16:00:00Z",
-      "end_utc_est": "2026-12-30T23:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "17:00",
-      "sport": "Cricket",
-      "competition": "India Women tour of South Africa 2026/27 • Day 1",
-      "title": "South Africa Women - India Women",
-      "home": "South Africa Women",
-      "away": "India Women",
-      "venue": "Senwes Park, Potchefstroom",
-      "note": "Impianto: Senwes Park, Potchefstroom",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -1331,6 +1203,113 @@
       ]
     },
     {
+      "id": "ciclismo:2026-12-30:ciclocross_superprestige_diegem_w",
+      "start_utc": "2026-12-30T17:30:00Z",
+      "end_utc_est": "2026-12-30T20:00:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "18:30",
+      "sport": "Ciclismo",
+      "competition": "Ciclocross • Superprestige • Diegem",
+      "title": "Ciclocross Donne Élite - Diegem",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo UCI di Ciclocross • Ciclocross • Superprestige • Diegem (categoria Élite).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "belgio_vrt_canvas",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "danimarca_eurosport_1_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "norvegia_eurosport_1_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:lietkabelispanevezys-ratiopharmulm",
       "start_utc": "2026-12-30T18:00:00Z",
       "end_utc_est": "2026-12-30T20:05:00Z",
@@ -1406,29 +1385,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:bosnaroyal-romabasketball",
-      "start_utc": "2026-12-30T18:25:00Z",
-      "end_utc_est": "2026-12-30T20:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:25",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Bosna Royal - Roma Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-30:basquetgirona-morabancandorra",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:35:00Z",
@@ -1452,16 +1408,16 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:bosnasarajevo-romabasketball",
+      "id": "basket:2026-12-30:bcroma-kkbosna",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:35:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "19:30",
       "sport": "Basket",
       "competition": "Eurocup • Giornata 12",
-      "title": "Bosna Sarajevo - Roma Basketball",
+      "title": "Bosna Sarajevo - BC Roma",
       "home": "Bosna Sarajevo",
-      "away": "Roma Basketball",
+      "away": "BC Roma",
       "venue": "ZETRA ARENA",
       "note": "Impianto: ZETRA ARENA",
       "validation": "fixture_exact",
@@ -1469,30 +1425,7 @@
         {
           "channel_id": "italia_sky_sport_mix",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:bcroma-kkbosna",
-      "start_utc": "2026-12-30T18:30:00Z",
-      "end_utc_est": "2026-12-30T20:35:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:30",
-      "sport": "Basket",
-      "competition": "Eurocup",
-      "title": "KK Bosna - BC Roma",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "editorial"
         }
       ]
@@ -1575,6 +1508,101 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ciclismo:2026-12-30:ciclocross_superprestige_diegem_m",
+      "start_utc": "2026-12-30T19:00:00Z",
+      "end_utc_est": "2026-12-30T21:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:00",
+      "sport": "Ciclismo",
+      "competition": "Ciclocross • Superprestige • Diegem",
+      "title": "Ciclocross Uomini Élite - Diegem",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo UCI di Ciclocross • Ciclocross • Superprestige • Diegem (categoria Élite).",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "danimarca_eurosport_1_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "norvegia_eurosport_1_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1738,29 +1766,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-30:belfast-glasgow",
-      "start_utc": "2026-12-30T19:15:00Z",
-      "end_utc_est": "2026-12-30T21:50:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "20:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "EIHL (UK)",
-      "title": "Glasgow - Belfast",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_premier_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-30:belfastgiants-glasgowclan",
       "start_utc": "2026-12-30T19:15:00Z",
       "end_utc_est": "2026-12-30T21:50:00Z",
@@ -1776,6 +1781,12 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1784,16 +1795,16 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-30:spengler_scltigers-vincentepresemifinale2_2015",
+      "id": "hockey_su_ghiaccio:2026-12-30:spengler_collegiateselects-scltigers_2015",
       "start_utc": "2026-12-30T19:15:00Z",
       "end_utc_est": "2026-12-30T21:50:00Z",
       "date_rome": "2026-12-30",
       "time_rome": "20:15",
       "sport": "Hockey su ghiaccio",
       "competition": "Coppa Spengler (Davos) • Semifinale",
-      "title": "SCL Tigers - Vincente Pre-Semifinale 2",
+      "title": "SCL Tigers - U.S. Collegiate Selects",
       "home": "SCL Tigers",
-      "away": "Vincente Pre-Semifinale 2",
+      "away": "U.S. Collegiate Selects",
       "venue": "Eisstadion Davos",
       "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
       "validation": "fixture_exact",
@@ -1803,6 +1814,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_polsat_sport_3",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "svizzera_rsi_la_2",
@@ -1940,28 +1957,16 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_6",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "brasile_espn_brasil_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "croazia_arena_sport_7_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -1973,13 +1978,7 @@
           "channel_id": "francia_canal_plus_live_6",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_golf",
@@ -1988,46 +1987,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_255",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_6_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_8_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2679,7 +2648,7 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_2_mena",
@@ -3557,16 +3526,16 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-31:spengler_vincentesemifinale-vincentesemifinale2_1210",
+      "id": "hockey_su_ghiaccio:2026-12-31:spengler_collegiateselects-frolundahc_1210",
       "start_utc": "2026-12-31T11:10:00Z",
       "end_utc_est": "2026-12-31T13:45:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "12:10",
       "sport": "Hockey su ghiaccio",
       "competition": "Coppa Spengler (Davos) • Finale",
-      "title": "Vincente Semifinale 1 - Vincente Semifinale 2",
-      "home": "Vincente Semifinale 1",
-      "away": "Vincente Semifinale 2",
+      "title": "Frölunda HC - U.S. Collegiate Selects",
+      "home": "Frölunda HC",
+      "away": "U.S. Collegiate Selects",
       "venue": "Eisstadion Davos",
       "note": "98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
       "validation": "fixture_exact",
@@ -3797,14 +3766,14 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2026-12-31:dundee-glasgow",
+      "id": "hockey_su_ghiaccio:2026-12-31:dundee-glasgowclan",
       "start_utc": "2026-12-31T14:45:00Z",
       "end_utc_est": "2026-12-31T17:20:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "15:45",
       "sport": "Hockey su ghiaccio",
       "competition": "EIHL (UK)",
-      "title": "Glasgow - Dundee",
+      "title": "Glasgow Clan - Dundee",
       "home": "",
       "away": "",
       "venue": "",
@@ -4893,6 +4862,35 @@
       ]
     },
     {
+      "id": "tennis:2027-01-01:uc_croazia-kazakistan",
+      "start_utc": "2027-01-01T02:00:00Z",
+      "end_utc_est": "2027-01-01T05:30:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "03:00",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo A",
+      "title": "Croazia - Kazakistan",
+      "home": "Croazia",
+      "away": "Kazakistan",
+      "venue": "RAC Arena, Perth",
+      "note": "Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_tennis_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-01:gambaosaka-kashimaantlers",
       "start_utc": "2027-01-01T04:45:00Z",
       "end_utc_est": "2027-01-01T06:45:00Z",
@@ -4975,6 +4973,41 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-01:uc_polonia-svizzera",
+      "start_utc": "2027-01-01T09:00:00Z",
+      "end_utc_est": "2027-01-01T12:30:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "10:00",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo E",
+      "title": "Polonia - Svizzera",
+      "home": "Polonia",
+      "away": "Svizzera",
+      "venue": "RAC Arena, Perth",
+      "note": "Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_tennis_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -5134,11 +5167,82 @@
       ]
     },
     {
-      "id": "ciclismo:2027-01-01:ciclocross_x2o_trofee_gp_sven_nys_baal_w",
+      "id": "snooker_darts:2027-01-01:mondiali_pdc_darts_aft",
       "start_utc": "2027-01-01T12:30:00Z",
-      "end_utc_est": "2027-01-01T15:00:00Z",
+      "end_utc_est": "2027-01-01T16:00:00Z",
       "date_rome": "2027-01-01",
       "time_rome": "13:30",
+      "sport": "Snooker & Darts",
+      "competition": "Mondiali PDC Darts",
+      "title": "Mondiali PDC • Sessione Pomeridiana",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Alexandra Palace, Londra.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "belgio_vtm_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_dazn_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sport1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_1_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_canal_plus_sport_5_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_2_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_sport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "ciclismo:2027-01-01:ciclocross_x2o_trofee_gp_sven_nys_baal_w",
+      "start_utc": "2027-01-01T12:45:00Z",
+      "end_utc_est": "2027-01-01T15:15:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "13:45",
       "sport": "Ciclismo",
       "competition": "Ciclocross • X2O Trofee GP Sven Nys • Baal",
       "title": "Ciclocross Donne Élite - Baal",
@@ -5217,77 +5321,6 @@
       ]
     },
     {
-      "id": "snooker_darts:2027-01-01:mondiali_pdc_darts_aft",
-      "start_utc": "2027-01-01T12:30:00Z",
-      "end_utc_est": "2027-01-01T16:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "13:30",
-      "sport": "Snooker & Darts",
-      "competition": "Mondiali PDC Darts",
-      "title": "Mondiali PDC • Sessione Pomeridiana",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Alexandra Palace, Londra.",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_vtm_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_dazn_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sport1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_canal_plus_sport_5_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_2_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_sport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-01:abha-alfateh",
       "start_utc": "2027-01-01T12:50:00Z",
       "end_utc_est": "2027-01-01T14:50:00Z",
@@ -5295,7 +5328,7 @@
       "time_rome": "13:50",
       "sport": "Calcio",
       "competition": "Saudi Pro League",
-      "title": "Abha - Al Fateh FC",
+      "title": "Abha - Al-Fateh",
       "home": "",
       "away": "",
       "venue": "",
@@ -5387,7 +5420,7 @@
       "time_rome": "15:00",
       "sport": "Calcio",
       "competition": "Saudi Pro League",
-      "title": "Neom SC - Al Ahli",
+      "title": "Neom SC - Al-Ahli",
       "home": "",
       "away": "",
       "venue": "",
@@ -5414,6 +5447,12 @@
         },
         {
           "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5455,6 +5494,12 @@
         },
         {
           "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5962,7 +6007,7 @@
       "time_rome": "17:30",
       "sport": "Calcio",
       "competition": "Saudi Pro League",
-      "title": "Al Nassr FC - Al Hilal",
+      "title": "Al Nassr - Al Hilal",
       "home": "",
       "away": "",
       "venue": "",
@@ -6203,7 +6248,7 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 15,
           "source_kind": "tv_agg"
         },
         {
@@ -6619,7 +6664,7 @@
       "date_rome": "2027-01-01",
       "time_rome": "21:00",
       "sport": "NBA",
-      "competition": "Osceola Magic",
+      "competition": "NBA G League",
       "title": "Osceola Magic - Westchester Knicks",
       "home": "",
       "away": "",

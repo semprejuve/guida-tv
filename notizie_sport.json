@@ -1,7 +1,31 @@
 {
-  "aggiornato": "30/12/2026 22:57",
+  "aggiornato": "30/12/2026 23:05",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "La gioia di Musetti: “Più bello vincere così. Devo costruirmi il futuro, non mi piace fare previsioni”",
+      "riassunto": "Lorenzo Musetti continua a viaggiare sulle ali dell’entusiasmo, esprime un livello di tennis stratosferico e conquista il Six Kings Slam.",
+      "url": "https://www.oasport.it/2026/12/la-gioia-di-musetti-piu-bello-vincere-cosi-devo-costruirmi-il-futuro-non-mi-piace-fare-previsioni/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "23:02",
+      "ts": 1798668162
+    },
+    {
+      "titolo": "Musetti non conquista punti al Six Kings Slam! Ma nella Race 2027 é già dodicesimo…",
+      "riassunto": "Il Six Kings Slam è un torneo d’esibizione e non una manifestazione ufficiale dell’ATP, per questo motivo non assegna punti per il ranking mondiale, né per la Race to Turin: la classifica che definirà i qualificati alle Finals 2027 si è aperta il 9 novembre 2026 e si chiuderà il 7 novembre 2027.",
+      "url": "https://www.oasport.it/2026/12/musetti-non-conquista-punti-al-six-kings-slam-ma-nella-race-2027-e-gia-dodicesimo/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "23:02",
+      "ts": 1798668123
+    },
     {
       "titolo": "Coppa Italia, Perugia vola in semifinale: Monza ci prova, ma non basta (3-0)",
       "riassunto": "L’avventura della Vero Volley Monza nella Del Monte Coppa Italia si chiude ai Quarti di Finale: al PalaBarton Energy, la Sir Susa Scai Perugia vince 3-0 (25-20; 25-19; 25-20) una partita alla quale i brianzoli si sono presentati con diverse novità di formazione.",
@@ -121,30 +145,6 @@
       "data_str": "30/12/2026",
       "ora_str": "21:41",
       "ts": 1798663260
-    },
-    {
-      "titolo": "Fernando Vicente è categorico: “Raggiungere il livello di Sinner e Alcaraz è quasi impossibile”",
-      "riassunto": "Fernando Vicente, storico allenatore del russo Andrey Rublev, ha sottolineato, nel corso di un’intervista concessa a CLAY, come i ritmi serrati imposti dal calendario impediscono spesso ai giocatori di festeggiare adeguatamente anche la vittoria di un torneo.",
-      "url": "https://www.oasport.it/2026/12/fernando-vicente-e-categorico-raggiungere-il-livello-di-sinner-e-alcaraz-e-quasi-impossibile/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "21:39",
-      "ts": 1798663182
-    },
-    {
-      "titolo": "Chi affronterà Musetti agli Australian Open? Rischio Alcaraz già al terzo turno! Ma c’é una possibile scappatoia…",
-      "riassunto": "Tra le teste di serie degli Australian Open ci saranno tre azzurri, ovvero Flavio Cobolli, Luciano Darderi e Lorenzo Musetti. L’ assenza di Jannik Sinner, dunque, priva l’Italia di un rappresentante tra i 32 giocatori protetti dal seeding a Melbourne.",
-      "url": "https://www.oasport.it/2026/12/chi-affrontera-musetti-agli-australian-open-rischio-alcaraz-gia-al-terzo-turno-ma-ce-una-possibile-scappatoia/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "21:31",
-      "ts": 1798662664
     },
     {
       "titolo": "Basket, Mannion fa vincere la BC Roma a Sarajevo in EuroCup",
@@ -543,6 +543,18 @@
       "ts": 1798621573
     },
     {
+      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TLWs2MkVuNU9TNzdtRmJqbnNQYXhxNll1WFQzZmdaeV9WTmMzNDRiNWxwN0pVeHBYWUI4OEtOaW1IbkgwVGV6Ukxua1lDSGRLX3hIWTJKWEl1b0JkUWFZ?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "09:49",
+      "ts": 1798620552
+    },
+    {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
       "riassunto": "Il titolo iridato vinto da Antonelli ha favorito il Circus a superare il tennis tra gli sport più seguiti dai giovani italiani nel 2026",
       "url": "https://www.formulapassion.it/f1/f1-news/sport-piu-seguiti-in-italia-f1-al-2-posto-tra-under-35-antonelli-sportivo-anno",
@@ -786,7 +798,7 @@
       "titolo": "Paolo Barelli: “Gli azzurri saranno pronti per Los Angeles 2028. Rinnovamento per Settebello e Setterosa”",
       "riassunto": "Il presidente della FIN, la Federazione Italiana Nuoto, Paolo Barelli, ha parlato a Italpress degli obiettivi per il 2027 degli azzurri degli sport acquatici: spiccano l’avvicinamento a i Mondiali di Budapest ed alle qualificazioni alle Olimpiadi di Los Angeles 2028.",
       "url": "https://www.oasport.it/2026/12/paolo-barelli-gli-azzurri-saranno-pronti-per-los-angeles-2028-rinnovamento-per-settebello-e-setterosa/",
-      "fonte": "OA Sport • Pallanuoto",
+      "fonte": "OA Sport • Nuoto",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Pallanuoto",
       "italia": true,
@@ -853,18 +865,6 @@
       "data_str": "24/12/2026",
       "ora_str": "18:45",
       "ts": 1798134312
-    },
-    {
-      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03eXFoSEx2cjNwSmVrd3MxS19EMkxrX19rOHJaQldzSEhOTm9ZVVgzbFU5UVVfcWxqMW5JNnBJc3kwV2pKeWZFeUlBellzWDRyUWtxaFBnUTVjaDFGeGJV?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "09:56",
-      "ts": 1798102594
     },
     {
       "titolo": "Nuoto, l’esplosione di Sara Curtis e la crescita a rilento delle nuove leve nel 2026 dell’Italia",
