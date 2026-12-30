@@ -1,21 +1,7 @@
 {
-  "aggiornato": "30/12/2026 19:49",
-  "totale": 83,
+  "aggiornato": "30/12/2026 19:54",
+  "totale": 36,
   "notizie": [
-    {
-      "titolo": "Perché tutte le partite della stagione regolare della NFL sono ora TV Free Agent",
-      "titolo_orig": "Why All NFL Regular-Season Games Are Now TV Free Agents",
-      "riassunto": "Prima del Seahawks di domenica ai Panthers, alcuni spettatori della NFL potrebbero fare un doppio giro quando si rendono conto che la partita sarà trasmessa in televisione su CBS, non su Fox. Dopotutto, il gioco mette due squadre NFC l'una contro l'altra e la CBS controlla il diritti TV e media del pacchetto TV AFC della lega. Allo stesso modo, alcuni spettatori sono rimasti sconcertati il ​​13 dicembre quando Fox ha trasmesso la vittoria per 30-20 dei Bengals su...",
-      "url": "https://frontofficesports.com/article/all-nfl-regular-season-games-tv-free-agents/",
-      "fonte": "Front Office Sports",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "19:19",
-      "ts": 1798654793,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
     {
       "titolo": "LaLiga libera grade completa para Disney+ e Premier Sports no Reino Unido e na Irlanda",
       "titolo_orig": "",
@@ -28,26 +14,28 @@
       "ora_str": "17:31",
       "ts": 1798648294,
       "canali": [
-        "Disney+"
+        "Disney+",
+        "Premier Sports"
       ],
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Supercoppa di Turchia, le final four in esclusiva sul canale YouTube del Corriere dello Sport",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVHluSUN2cGRZS2o2TVF5RE4tVWFTOVRoR21pZnJpNkl6cy1zb2N2d3E4YU5KRVVPM3J3Y3V5c05GM3lqT190TExGdVB3RVlhTXhULVJyQ2oycmlFM2FSZ25BN1JIZHN5WW9QUWluc2sta3lqSnJXTm5aYnMtOXVZUTQwdWZnUzBhdUNZeE5LZThyU052MUZpajRXakpkLTZSdnJFNFhXcU43WjYyMUt3VlItdjJOMVZrSG5OT1h6X1ZNMUwzYlBqRXQ0N0t2cG1oTjhJSVJ2N2VlX3dFREN6dkNfc2k5UHc0eG5OeE84cVpwYVYzMWd0eGlUMzJBcE1EQkEzWQ?oc=5",
-      "fonte": "Corriere dello Sport",
-      "categoria": "IT",
-      "italia": true,
+      "titolo": "Disney+ UK per trasmettere in streaming tutte le partite della Liga",
+      "titolo_orig": "Disney+ UK to stream all LaLiga matches",
+      "riassunto": "Disney+ ed ESPN hanno annunciato un nuovo accordo di sublicenza con Premier Sports per portare tutte le partite rimanenti della Liga della stagione 2026/27 e tutte le partite della stagione 2027/28 ai clienti nel Regno Unito e in Irlanda. A partire dal 2 gennaio 2027, tutti i clienti potranno guardare la copertura ampliata della Liga su",
+      "url": "https://www.advanced-television.com/2026/12/30/disney-uk-to-stream-all-laliga-matches/",
+      "fonte": "Advanced Television",
+      "categoria": "COPPE",
+      "italia": false,
       "data_str": "30/12/2026",
-      "ora_str": "13:15",
-      "ts": 1798632907,
+      "ora_str": "13:05",
+      "ts": 1798632352,
       "canali": [
-        "Corriere dello Sport",
-        "YouTube"
+        "Disney+",
+        "ESPN",
+        "Premier Sports"
       ],
-      "lingua": "IT"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "StarzPlay e Thmanyah siglano un accordo per la trasmissione in Serie A",
@@ -60,51 +48,9 @@
       "data_str": "30/12/2026",
       "ora_str": "09:41",
       "ts": 1798620093,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "RTL è la più vicina a Sport1 con “Moana 2”.",
-      "titolo_orig": "RTL bleibt Sport1 mit \"Vaiana 2\" noch am ehesten auf den Fersen",
-      "riassunto": "Martedì l'anteprima televisiva gratuita di \"Moana 2\" ha regalato a RTL buoni voti soprattutto tra il gruppo target classico, mentre \"Miss Marple\" di Vox ha attirato di più gli anziani. Nel complesso l'ARD ha nuovamente vinto sulla “filiale sbagliata” della ZDF.",
-      "url": "https://www.dwdl.de/zahlenzentrale/109116/rtl_bleibt_sport1_mit_vaiana_2_noch_am_ehesten_auf_den_fersen/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "09:10",
-      "ts": 1798618200,
       "canali": [
-        "RTL / ARD / ZDF"
+        "StarzPlay / Thmanyah"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "La Coppa del Mondo di Freccette offre a Sport1 quote fantastiche, il Torneo dei Quattro Trampolini non fa più scalpore",
-      "titolo_orig": "Darts-WM bringt Sport1 Fabelquoten, Vierschanzentournee entfacht keinen Hype mehr",
-      "riassunto": "Il calo dei saltatori con gli sci tedeschi si riflette anche negli ascolti televisivi. Mercoledì sono stati bravi nella seconda, ma lontani dallo splendore di prima. Il post Coppa del Mondo di Freccette porta con sé quote fantastiche per Sport1, il Torneo dei Quattro Trampolini non suscita più alcun clamore apparso per la prima volta sulla TELEVISIONE DIGITALE.",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/darts-wm-bringt-sport1-fabelquoten-vierschanzentournee-entfacht-keinen-hype-mehr-1193964/",
-      "fonte": "DIGITAL FERNSEHEN",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "08:38",
-      "ts": 1798616295,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "La partnership con ANTA offre a Jaylen Brown una piattaforma globale per ampliare il marchio 741 di proprietà indipendente",
-      "titolo_orig": "ANTA partnership gives Jaylen Brown global platform to scale independently owned 741 brand",
-      "riassunto": "Il colosso cinese dell'abbigliamento sportivo, ANTA, ha stretto una partnership globale storica con la star dell'NBA Jaylen Brown, unendo le sue consolidate capacità di sviluppo e distribuzione dei prodotti con il marchio indipendente di prestazioni e stile di vita del giocatore di basket, 741. L'accordo pluriennale segna un allontanamento dall'abbigliamento convenzionale...",
-      "url": "https://sportsmintmedia.com/anta-partnership-gives-jaylen-brown-global-platform-to-scale-independently-owned-741-brand/",
-      "fonte": "SportsMint Media",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "08:30",
-      "ts": 1798615800,
-      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -124,107 +70,17 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Miglior visualizzazione dati aziendali sportivi del 2026",
-      "titolo_orig": "Best Sports Business Data Viz of 2026",
-      "riassunto": "Non c’è mai un anno noioso nel business dello sport, ma tra i Giochi Olimpici, una Coppa del Mondo FIFA, un prezzo di vendita record per un franchising sportivo, l’espansione in un importante campionato sportivo professionistico statunitense e il blocco in un altro, il 2026 è sembrato più impegnativo del solito. Poiché un'immagine può valere più di 1.000 parole, Sportico ha utilizzato numerosi grafici",
-      "url": "https://www.sportico.com/business/sports/2026/best-sports-data-visualization-2026-1234961662/",
-      "fonte": "Sportico",
-      "categoria": "COPPE",
+      "titolo": "Il canale L'Équipe trasmette i Campionati mondiali di pallamano maschile e femminile del 2027",
+      "titolo_orig": "La chaîne L'Équipe diffuseur des Championnats du monde de handball masculin et féminin en 2027",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX2JKdDh0N2VmS2pVdjdCZ1NBWm40b1h1RElveDlyTy1zdG9kcW9GWUZsbjEwb3pib1RZVUVnXzdrVy1MUjNZaWJmdHprZkpReDJ2WHU1Q0RWTkRrRWFiY21oU2RHbFR0YkVmeE01ckJkMTAwVC1aU3E4RkhFcnh0OWFKZFF0ak5lcHBHQ21COUhCMDdwaVhCLTVHLTlIQkhiV1BUb0JJeVVtY1BnYmxLbEdaLVpDZFNjcmhycGlHRkpXYkZkQkVzSE5aeDNuS2d0T19UeVAtb1VUREU?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "EXTRA",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "13:00",
-      "ts": 1798545600,
+      "ora_str": "14:00",
+      "ts": 1798549200,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Sporticast: come ricorderemo il 2026",
-      "titolo_orig": "Sporticast: How We’ll Remember 2026",
-      "riassunto": "Nel 616esimo episodio di Sporticast, i conduttori Scott Soshnick ed Eben Novy-Williams riassumono 12 mesi impegnativi nel mondo dello sport raccontando le storie più importanti dell'anno. Iniziano con la fusione da 110 miliardi di dollari tra Paramount e Warner Bros. Discovery, che ha creato un colosso dei diritti sportivi. Le attività dell'entità combinata includono NFL, College Football Playoff, MLB,...",
-      "url": "https://www.sportico.com/podcasts/sporticast/2026/biggest-stories-2026-sporticast-podcast-review-lakers-1234961769/",
-      "fonte": "Sportico",
-      "categoria": "ASIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "11:55",
-      "ts": 1798541700,
-      "canali": [
-        "Tamasha / PTV / A Sports (PK)"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Cricket Victoria sfrutta l'eredità vittoriana con la partnership vinicola Tahbilk",
-      "titolo_orig": "Cricket Victoria taps Victorian heritage with Tahbilk wine partnership",
-      "riassunto": "Cricket Victoria ha rafforzato il proprio portafoglio commerciale in vista dell’estate 2026-27, annunciando una partnership con la storica azienda vinicola vittoriana Tahbilk, che si unisce all’organizzazione come partner ufficiale del vino. L'accordo riunisce due istituzioni locali, con l'obiettivo comune di celebrare il patrimonio del Victoria attraverso lo sport, l'ospitalità e...",
-      "url": "https://sportsmintmedia.com/cricket-victoria-taps-victorian-heritage-with-tahbilk-wine-partnership/",
-      "fonte": "SportsMint Media",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "10:30",
-      "ts": 1798536600,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Red Bull espande il portafoglio sportivo indiano con la partnership di Tiigers of Mumbai Dangals",
-      "titolo_orig": "Red Bull expands Indian sports portfolio with Tiigers of Mumbai Dangals partnership",
-      "riassunto": "Red Bull si è unita alla scena del wrestling indiano attraverso una partnership con Tiigers di Mumbai Dangals come partner ufficiale delle bevande energetiche per la sesta stagione della Pro Wrestling League (PWL). L’accordo rappresenta la prima partnership di wrestling della Red Bull e il suo debutto in questo sport in India, espandendo la portata del marchio in una disciplina con un ricco patrimonio competitivo.",
-      "url": "https://sportsmintmedia.com/red-bull-expands-indian-sports-portfolio-with-tiigers-of-mumbai-dangals-partnership/",
-      "fonte": "SportsMint Media",
-      "categoria": "ASIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "09:30",
-      "ts": 1798533000,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Sport1 con un nuovo record pomeridiano ai Mondiali di Freccette",
-      "titolo_orig": "Sport1 mit neuem Nachmittags-Rekord bei der Darts-WM",
-      "riassunto": "Lunedì la Coppa del mondo di freccette ha stabilito il nuovo record di ascolti, questa volta nel pomeriggio con una quota di mercato di oltre il 23% nel gruppo target. Successo anche per l'inizio del nuovo Torneo dei Quattro Trampolini femminile su ZDF.",
-      "url": "https://www.dwdl.de/zahlenzentrale/109105/sport1_mit_neuem_nachmittagsrekord_bei_der_dartswm/",
-      "fonte": "DWDL.de",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "09:10",
-      "ts": 1798531800,
-      "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "BCB collabora con Al-Arafah Islami Bank come partner bancario esclusivo per il Trofeo D-3",
-      "titolo_orig": "BCB ropes in Al-Arafah Islami Bank as exclusive banking partner for D-3 Trophy",
-      "riassunto": "Al-Arafah Islami Bank PLC è stata nominata partner bancario esclusivo del trofeo Domestic Three (D-3) del Bangladesh Cricket Board (BCB) per la stagione 2026-27, aggiungendo un'altra associazione aziendale agli sforzi del consiglio per rafforzare il quadro commerciale del cricket domestico in Bangladesh. La partnership è stata formalizzata ai vertici della banca...",
-      "url": "https://sportsmintmedia.com/bcb-ropes-in-al-arafah-islami-bank-as-exclusive-banking-partner-for-d-3-trophy/",
-      "fonte": "SportsMint Media",
-      "categoria": "ASIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:30",
-      "ts": 1798529400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Lo studio di football universitario della CBS si unisce alla troupe di TNT per CFP",
-      "titolo_orig": "CBS college football studio joining TNT crew for CFP",
-      "riassunto": "La fusione tra CBS Sports e TNT Sports entrerà in una nuova fase questa settimana poiché le squadre degli studi di football universitari di entrambe le reti saranno sul posto per il CFP. La squadra dello studio di football del college CBS Sports composta da Adam Zucker, Aaron Taylor, Brian Jones e Rick Neuheisel sarà sul posto dalle tre partite di bocce dei College Football Playoff su TNT Sports - Fiesta di mercoledì...",
-      "url": "https://www.sportsmediawatch.com/2026/12/cbs-college-football-studio-joining-tnt-cfp-skydance/",
-      "fonte": "Sports Media Watch",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "00:39",
-      "ts": 1798501154,
-      "canali": [
-        "TNT Sports"
-      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -244,168 +100,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Come le operazioni di M&A hanno cambiato lo sport nel 2026",
-      "titolo_orig": "How M&A Deals Changed Sports in 2026",
-      "riassunto": "Nonostante le franchigie della MLB si trovino ad affrontare un certo pessimismo da parte degli analisti, Kwanza Jones e José E. Feliciano hanno concordato di acquistare i San Diego Padres all'inizio di quest'anno ad un prezzo di vendita record di 3,9 miliardi di dollari. L’accordo è avvenuto in un momento di grande incertezza nel baseball, con poca chiarezza su quanto tempo ci sarebbe voluto perché lo sport si risolvesse",
-      "url": "https://www.sportico.com/business/finance/2026/sports-merger-acquisition-deals-team-sales-year-in-review-1234961509/",
-      "fonte": "Sportico",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "13:00",
-      "ts": 1798459200,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Six Kings Slam 2026: Musetti batte Medvedev e vola in semifinale",
-      "titolo_orig": "",
-      "riassunto": "Lorenzo Musetti batte Medvedev (7-5, 6-3) e vola in semifinale al Six Kings Slam 2026. Lunedì 28 dicembre sfida Alcaraz in diretta esclusiva su Netflix. L'articolo Six Kings Slam 2026: Musetti batte Medvedev e vola in semifinale proviene da Sport in TV.",
-      "url": "https://www.sportintv.eu/2026/12/28/six-kings-slam-2026-musetti-batte-medvedev-e-vola-in-semifinale/?utm_source=rss&utm_medium=rss&utm_campaign=six-kings-slam-2026-musetti-batte-medvedev-e-vola-in-semifinale",
-      "fonte": "Sport in TV",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "12:00",
-      "ts": 1798455644,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "RTL: I film Disney forti risolvono gli scarsi ascolti NFL",
-      "titolo_orig": "RTL: Starke Disney-Filme bügeln maue NFL-Quoten aus",
-      "riassunto": "Con «Frozen» e altri film Disney RTL ha ottenuto ottimi ascolti nella domenica diurna, soprattutto tra il pubblico giovane. Ciò ha assicurato la leadership del mercato quotidiano della stazione nonostante le scarse cifre per la NFL.",
-      "url": "https://www.dwdl.de/zahlenzentrale/109096/rtl_starke_disneyfilme_buegeln_maue_nflquoten_aus/",
-      "fonte": "DWDL.de",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "09:35",
-      "ts": 1798446900,
-      "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il successo di Schindler fa salire gli ascolti di Sport1, mentre la NFL è debole",
-      "titolo_orig": "Schindler-Erfolg treibt Sport1-Quoten in die Höhe, NFL schwach",
-      "riassunto": "Le migliori quote per le freccette di Ally Pally. Dopo la pausa natalizia le frecce tornano a volare e assicurano ottimi ascolti a Sport1. RTL ha sorpreso con il suo programma di film domenica, mentre la NFL è stata poco richiesta. Il successo successivo a Schindler fa salire gli ascolti di Sport1, la debolezza della NFL è apparsa per la prima volta su TELEVISIONE DIGITALE.",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/schindler-erfolg-treibt-sport1-quoten-in-die-hoehe-nfl-schwach-1193914/",
-      "fonte": "DIGITAL FERNSEHEN",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "08:38",
-      "ts": 1798443527,
-      "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Recensione 2026: Il calcio preferito dalla TV: i Mondiali e il fattore Klopp",
-      "titolo_orig": "Rückblick 2026: TV-Liebling Fußball – Die WM und der Klopp-Faktor",
-      "riassunto": "Ciò che gli appassionati di sport guardano di più in TV: la Nazionale di calcio è tornata al primo posto negli ascolti televisivi dell'anno. Ci sono numeri sorprendenti anche nella classifica delle quote. Il post Recensione 2026: il calcio preferito dalla TV – I Mondiali e il fattore Klopp è apparso per la prima volta su TELEVISIONE DIGITALE.",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/rueckblick-2026-tv-liebling-fussball-die-wm-und-der-klopp-faktor-1193908/",
-      "fonte": "DIGITAL FERNSEHEN",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "06:50",
-      "ts": 1798437020,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "FOX e NBC mettono due partite dell'ex ESPN al centro dei colloqui sui diritti dei media della NFL",
-      "titolo_orig": "FOX, NBC, get two of ex-ESPN games at center of NFL media rights talks",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEtMWjJzNmlTbmpGZVdMejBxVmFnZWhhUzVmc1RURHlyZ3VRYTI3eXNGbkhjTGQ2ZUFVVHo0T25RQnYwdzRtRVlMZHdYSEczVlM5QmFLOWhXNkxxcWlSc0JfTi1FeWpDbWhXLTdFOW1VZVFCa2l1eUJmU0UzWmxBdlpwamdyWHo2S2loRGQxOEtxQW0y?oc=5",
-      "fonte": "Sports Media Watch",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "20:44",
-      "ts": 1798400672,
-      "canali": [
-        "ESPN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Marketing – Legia Varsavia, accordo da 25 mln di zloty (5.8 mln di euro) con PGE. “Firmerà” lo stadio del club polacco.",
-      "titolo_orig": "",
-      "riassunto": "LEGIA VARSAVIA, ACCORDO DA OLTRE 25 MILIONI DI ZLOTY CON PGE: TORNA IL TITLE SPONSOR DELLO STADIO Dopo oltre dodici anni senza un title sponsor, il Legia Varsavia ( club di Ekstraklasa – prima divisione del football polacco – immagine di archivio ) si prepara a riportare un partner commerciale nella denominazione del proprio impianto sportivo. Il nuovo...",
-      "url": "https://www.sporteconomy.it/marketing-legia-varsavia-accordo-da-25-mln-di-zloty-5-8-mln-di-euro-con-pge-firmera-lo-stadio-del-club-polacco/",
-      "fonte": "Sporteconomy",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "13:04",
-      "ts": 1798286675,
-      "canali": [],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "[Podcasts] Il GG sul Buzzer!: Diritti TV, fanno bene i club di Ligue 1 a farsi avanti? - 26/12",
-      "titolo_orig": "[Podcasts] Les GG sur le Buzzer!: Droits TV, les clubs de Ligue 1 ont-ils raison de monter au créneau? - 26/12",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdnZZcUtuNThpZjNYeE5wQXY0aEg4aVNiRVFJRHBVNTBIV2VKZFJiVEg5SXY4WUREeEVQbzZDeF9Hek9lS2pmQ2RxRE1adHRTQmlvdHFFVjBsOVV2THJjbVVXLTdUT1lZXzhmV01QbGVqTlcxcWIwOS1ESW4xN0FKNi1GbHNNTlJ2YzRWTE5CYk1YY052ZGpkekY4MnlCRWNzNHNDV3NSZ050Umt3YXd5OC1PQS1Kam5FUEt0RnpGX0tQNVpKbzNuUE5jX1RIM2FwWVB1ck9UMGNaTnpnWUxmbUYwTFowUy1nUFpfS3prc0lsOWpsTjNIUWpjSHJ3OXlFYjFuMkFaQS02WHlpTTBhMVowMms2Zw?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "11:49",
-      "ts": 1798282180,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "LaLiga e OneFootball portano LALIGA TV in Sud Africa",
-      "titolo_orig": "LaLiga, OneFootball bring LALIGA TV to South Africa",
-      "riassunto": "OneFootball e LaLiga hanno annunciato una nuova partnership per portare LALIGA TV in Sud Africa attraverso OneFootball TV, distribuito in collaborazione con Vodacom, con PM Connect che supporta marketing, distribuzione e fatturazione degli abbonamenti. Dalla diciottesima giornata (2 gennaio 2027) in poi, gli appassionati di calcio sudafricani potranno guardare tutte le partite della Liga in diretta...",
-      "url": "https://www.advanced-television.com/2026/12/26/laliga-onefootball-bring-laliga-tv-to-south-africa/",
-      "fonte": "Advanced Television",
-      "categoria": "MENA_AFRICA",
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "02:03",
-      "ts": 1798247037,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Strappare in modo responsabile? I pacchetti online scatenano la lotta sul futuro delle carte sportive",
-      "titolo_orig": "Rip Responsibly? Online Packs Spark Fight Over Sports Cards’ Future",
-      "riassunto": "Per generazioni, gli appassionati di carte sportive hanno potuto acquistare mazzi di carte o singole lastre per ampliare le proprie collezioni. I pacchi offrivano il brivido di un vantaggio sconosciuto, anche se spesso contenevano pile di cartone indesiderato. Le singole carte, in alternativa, promettevano un rendimento più stabile, se limitato. Mescola i due insieme e otterrai una repack: carte del mercato secondario...",
-      "url": "https://www.sportico.com/business/commerce/2026/digital-repacks-instant-rips-gambling-law-growth-business-1234961611/",
-      "fonte": "Sportico",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "25/12/2026",
-      "ora_str": "13:00",
-      "ts": 1798200000,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Calcio. Quattro club della Ligue 1 chiedono una revisione delle offerte sui diritti televisivi",
-      "titolo_orig": "Football. Quatre clubs de Ligue 1 réclament un réexamen des offres des droits TV",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWxuMzN4ZmN3ZkVTYmtHdTRWWFJIVWkzWjN3cDR2OUR3U21nZkI5V0pQZ0lHdC1jdjFzYjNaZ2hKT1Q4WTg0QmtRczk0SnpLcmYyeHhVVnp1bzAyNFJVNkd6ZndEWUhDVjVCRTFmaXhzN3U2ZjlsNDR4SnY5WjZmb252RDFNNk1JQlJ1OF9Hek1Fdi05NHIzQXl2dnN4QmxMNndDc2t5SVJBdGVlRnBIYg?oc=5",
-      "fonte": "Sport Business Club",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "17:22",
-      "ts": 1798129327,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN esplora le opzioni di vendita",
       "titolo_orig": "DAZN exploring sales options",
       "riassunto": "DAZN sta esplorando opzioni strategiche che potrebbero includere la vendita dell’attività, secondo diversi rapporti. Le opzioni sul tavolo includono una fusione e delle partnership. Si dice inoltre che la società stia ancora valutando un'offerta pubblica iniziale. Il servizio di streaming sportivo, che nonostante abbia un valore di circa 16 miliardi di sterline (19,1 miliardi di euro).",
@@ -418,37 +112,6 @@
       "ts": 1798118281,
       "canali": [
         "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Gucci entra in Formula 1: accordo storico con Alpine, dal 2027 sarà Title Partner.",
-      "titolo_orig": "",
-      "riassunto": "Gucci sbarca ufficialmente in Formula 1 e firma una partnership strategica con Alpine Formula One Team ( il lancio della nuova A527 è previsto a Milano il prossimo 17 febbraio 2027 ), diventando il primo marchio del lusso a ricoprire il ruolo di Title Partner di una scuderia nella massima categoria dell’automobilismo mondiale. L’accordo entrerà in vigore...",
-      "url": "https://www.sporteconomy.it/gucci-entra-in-formula-1-accordo-storico-con-alpine-dal-2027-sara-title-partner/",
-      "fonte": "Sporteconomy",
-      "categoria": "IT",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "14:09",
-      "ts": 1798117740,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "[ESCLUSIVO] Il tentativo di DAZN di comprare Sportitalia",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2hNLU5leUt1OGkzOGNnSHlvc05ELVZPQi05RHdGOUgzYjRGOUx4bmVOVGRJb3RFSEFZQ25QMFpPcVNYZ3M4LTM4QTBHcnFjLVR4dVJidzFWM3R6SDlDRldESXFPZ09RZFgyWWFYZVhvbFpzRTFhTTJnY0swS0JZRUtnMnhWWDFWN3dGaw?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "13:25",
-      "ts": 1798115106,
-      "canali": [
-        "DAZN",
-        "Sportitalia"
       ],
       "lingua": "Tradotta IT"
     },
@@ -469,19 +132,17 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Nuovo colpo di scena per i diritti TV della Ligue 1: quattro club leader chiedono una revisione delle offerte e nel frattempo “nessuna firma” con beIN Sports",
-      "titolo_orig": "Nouveau rebondissement pour les droits TV de la Ligue 1: quatre clubs de premier plan réclament un réexamen des offres et « aucune signature » entre-temps avec beIN Sports",
+      "titolo": "Nuovo colpo di scena per i diritti tv della Ligue 1: quattro club leader chiedono una revisione delle offerte",
+      "titolo_orig": "Nouveau rebondissement pour les droits TV de la Ligue 1: quatre clubs de premier plan réclament un réexamen des offres",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdlY0Ukh6RWtjM0doVk1XZ3ZEaVJUa0ROdDRZYTBGLXcxcG5fN1lKM2JrUjJTQklCV1BPWHRjZGpuSk9ob0VwM2pSbDR5LVNhMmdvNXNCT3RPbm1JYmU1bW9jU1B3ODVQNW5qbDZwLTJhU256cVNwcmNmMkZ5bHQ1dk9GdU91RGw0akdhVjBiVDFuQ3dvbHJzNWd3MFNsWEhEbFpPVEFMMGZKWE5WMklBZEhLTFp5U1BfTlVqOVpTNG1GVERWV2VEUDlVUU5FTkFjbF9jZmlDaWJZTU96Mm1vczFKQkhKYURwMDRfcEFmTXdPNWZHdkVBNFByUGNRZUlUcjZ1MFJQLWdrWWhJVDNqYkYwYTdNcTVJeEFzeXNVZWp1a3daTEhBV3ZRSF95QXY3YWlKdGhqSS1lOHVpQlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlpjcXluQUFRdDJsZUVGZjA3OWVlSy1vRVhtVUo2UVRfYnY1bEk3dVZKQ2xsNUxiRXczbkozbE12Z2RPREdSTk9RSVpGMFpia1FONkI0dE9YUmV6Smw1NjMtZDdkYlNoT3BVNWIzY1ZfaFhwUFpLQm0yaHc1MVFfQTBzb3lyU0tFRVFGZjdmODlPVHM3SU9vaGg0WXp2bDVyOF9JSkNEcnFLZlVEcjNtamkyR3RuWWNaR0o1NEU3SzlMbEladHNrbw?oc=5",
       "fonte": "L'Équipe",
       "categoria": "COPPE",
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "10:22",
-      "ts": 1798104157,
-      "canali": [
-        "beIN Sports"
-      ],
+      "ora_str": "11:43",
+      "ts": 1798108998,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -501,20 +162,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Diritti TV, nuova svolta in Ligue 1!",
-      "titolo_orig": "Droits TV, nouveau coup de théâtre en Ligue 1!",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnJTM3EwWS1sczRENmtGQ0FEVnlnRlYtaGdkbExteXBBWmc1T1RLaHV3blJEeG11U0l6Y0l5RTVvWm5KS2g3T2hVNzVTX05LZEtxV3FOZGo1VjhSSkp5QWdkeDFaU0d0SkNpZFI0b1Q5TkFCUWVkcU1DV3EwSGZwSE11X3VGWVJFWmZWbXhFTEhra1EwbzhOWHYtTGE?oc=5",
-      "fonte": "Sports.fr",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:02",
-      "ts": 1798102954,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN valuta la vendita: il colosso dello streaming sportivo esplora nuove strategie per il futuro",
       "titolo_orig": "",
       "riassunto": "DAZN potrebbe finire sul mercato: la piattaforma internazionale di streaming sportivo, starebbe valutando diverse opzioni strategiche, tra cui la vendita dell’azienda, una possibile fusione con altri operatori e nuove partnership commerciali. Sul tavolo rimane anche l’ipotesi di una quotazione in Borsa. Secondo quanto riportato da Reuters il 23 dicembre...",
@@ -531,50 +178,18 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Le freccette rendono Sport1 nuovamente vincitore della giornata, i canti natalizi dell'ARD vanno bene",
-      "titolo_orig": "Darts macht Sport1 wieder zum Tagessieger, ARD-Weihnachtssingen läuft okay",
-      "riassunto": "Ancora una volta quote estremamente forti per la Coppa del mondo di freccette su Sport1. Le numerose ore di trasmissione della stazione londinese Ally Pally hanno aiutato la stazione televisiva a vincere la giornata con 14-49",
-      "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/darts-macht-sport1-wieder-zum-tagessieger-ard-weihnachtssingen-laeuft-okay-1193813/",
-      "fonte": "DIGITAL FERNSEHEN",
-      "categoria": "MEDIA",
+      "titolo": "DAZN, ex emittente della Ligue 1 e protagonista della trasmissione sportiva in tutto il mondo, sta valutando una vendita",
+      "titolo_orig": "Ancien diffuseur de la Ligue 1 et acteur majeur de la diffusion sportive dans le monde, DAZN envisage une vente",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS3gwbXJuN0JTUTk3aVg2bHlaT0FqdmFsenFUY2xTUWh2d2tacjV6TjhhWUZFTkNRNmIwalE3bkkzbzRVQzdPRDkwbzVyZ18tUFRucndMZUNCQTc4T256SEVvMDhNaGpTM1FlLXVsTTNOQTRxcUNrbHZUMXpPNkk3UjZHbl9LbVN5dWhXd0tYMGVibER2Zm1pVkFPX1pCdHJCZG1HTW1wOThKQTlWTmZCNnpudDZyekZHem9oa2tRMlJza21pMnlEUUYzczU4YUg4a1RjVFpRZE9TS0p4WjFVWEJNZHdQeFh0V0MxQTBSdnE?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
       "italia": false,
       "data_str": "24/12/2026",
-      "ora_str": "08:38",
-      "ts": 1798097888,
+      "ora_str": "09:11",
+      "ts": 1798099886,
       "canali": [
-        "RTL / ARD / ZDF"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: perché OM, Rennes, Paris FC e Lens contestano l'accordo tra la LFP e beIN Sports",
-      "titolo_orig": "Droits TV: pourquoi l'OM, Rennes, le Paris FC et Lens contestent l'accord entre la LFP et beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd1RZRkZyUmE1b19FQm5ONGhqeFFXMHpvM3lTSm5Ha2tuUE9uRWZ2OXlFYkFqUy1WX3JqdzhJSlJzYkgxcXRmRU11NW1aSFhHTGN5QTRlZTZVOTZFWXNVNEJnUTl4Vk1JVHd3dENYLXBDNG5zVzNtWUk5Uk56cXZDR2ZRR1k2Smp4TlQxaTViZ2J0ZkJGUFpNdDBFcjNodDJlOGRlRFpidm1oNFFUR1hVeTBsN29WMnE5OXFEZXI5WlEyY0plY2dVUVJMVVo5bXdyNFNITy1YSUlKNFMwaGNEMVFGZ0pSYzdyTGw4T3Jn?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "08:28",
-      "ts": 1798097290,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: OM, Rennes, Paris FC e Lens chiedono un riesame delle offerte e “che non venga firmato alcun contratto” con beIN Sports",
-      "titolo_orig": "Droits TV: l’OM, Rennes, le Paris FC et Lens réclament un réexamen des offres et \"qu’aucun contrat ne soit signé\" avec beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOOXVpQVA4MDFkem9NUWZ5UzEzQnFMR3FsMG5aTW1kdkFhZU9QeGJTM0hYZG56bU40cTVxMmJFUTNnM0Q4TnhpZG9UTm9wMlM1ajczQk5JSkZJWnhhUWxRZTREaXFYRENYZE5DM1pKaldvbHZhbG56TWpPM0lDX29oUXl1VkdXSFBYOG8zdEJBdjBlLTBneUZtdF9KNFVnSVU5cUpKeVl2WVpjX3lacWEzX0tacmZuSTkwamRucDNzaXY0WE5MbkUzRUZIZWQ5RTNoTzhsV051OGx5bTZ2MkhwblJGY1kyMFJLc0EweW9kOW15X2tKNWZxejlvWWZfU0p3dXZRYm95N2F5cWdoY2w5SnhR?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "00:13",
-      "ts": 1798067621,
-      "canali": [
-        "beIN Sports"
+        "DAZN"
       ],
       "lingua": "Tradotta IT"
     },
@@ -595,50 +210,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti TV: \"Tutto questo è stato fatto in fretta\", lo sfogo di Xavier Couture dopo il bando di gara della Ligue 1",
-      "titolo_orig": "Droits TV: \"Tout ça s'est fait dans la précipitation\", le coup de gueule de Xavier Couture après l'appel d'offres de la Ligue 1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX29xUHRsdlBoZUV0TG9uQWEwM1EzcjB0NGQ1VFo0NWVOSUVwdG54S0ZDNkxBc2FHWlh5VDU4MlJlbXBBMnEzYjR2NDJubWpjcTFDdDB1MWljLUJ6N0xIRzQ3aldJS0k4blJfR2ZvSXFOODlhUDNrMWNqRnBwa2cxTmxlY0Jta2dTbFFxUVI4MzhkZDJXUlhuRGYxaUxOZU1KNURIZERxemRrTHhNLVRmcHBCc3RSVFB6dTRIMnluSnpFeEVQVkxwV2h5QWhIWElvUF9hVjFvaDFRYWdncVBvOUV0T1A4bzRmbTM3YUpSYk03YTd6cXIzZFNMUFRUb251SzRPRVlzcHE0WG5IUHc?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "22:57",
-      "ts": 1798063064,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Channing Frye il giorno di Natale dell'NBA",
-      "titolo_orig": "Channing Frye on NBA Christmas Day",
-      "riassunto": "Il campione NBA 2016 Channing Frye si unisce a Colin Salao di Front Office Sports per discutere: Reinventare il suo gioco da lungo a tiratore Perché dice che l'NBA possiede il giorno di Natale La sua partnership con il marchio di abbigliamento Sportiqe Chosen Family Wines con Kevin Love Adam Silver, l'espansione dell'NBA e il pagamento degli atleti universitari",
-      "url": "https://frontofficesports.com/videos/channing-frye-on-nba-christmas-day/",
-      "fonte": "Front Office Sports",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "21:00",
-      "ts": 1798056052,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Ligue 1: il presidente dell'OM considera “molto preoccupante” l'accordo sui diritti tv con beIN Sports",
-      "titolo_orig": "Ligue 1: le président de l’OM juge \"très préoccupant\" l’accord sur les droits TV avc beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd2pEX3dWVEZnWVNlVzZMWkF4d0t0TlN1QzVVT2tmUWVPbHBMNEY1OGFSMm1pX1hLSWZKajdxcnA3TzUyajBnVVYzMlBQejhmOVBaalVCRFdBeWtFaDdqcXlTZ3RsZkEtS2ZQMFBYTzJFZzdhM0JKSXV5Yks4UDF5cFp1dHRNUm5xcUNlcnV1VDllSGpOS1o5QS1zQjZ6Uy1XUmtKUWd0NzN1QnZMRzZkMWRsX29yRnBmNnpLM1FXZmV6ZmVzbXFLbjhnNEtYYW9xQ3NvTkVFYkhSZlBBeGw4VHZVWHU1aDg?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "22/12/2026",
-      "ora_str": "16:32",
-      "ts": 1797953540,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "La NFL affronta il mercato giapponese con un accordo in chiaro con Abema prima del Super Bowl",
       "titolo_orig": "NFL tackles Japanese market with Abema free-to-air deal ahead of Super Bowl",
       "riassunto": "",
@@ -655,18 +226,34 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Ufficiale, la Coppa d'Africa su Sportitalia: acquisiti i diritti tv dell'edizione 2027",
+      "titolo": "Tutto pronto per la Supercoppa italiana: Inter-Lazio in esclusiva su Mediaset",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXy1STXRjNEtJdDNwMUZSZ21EbmMxQVQwSnQ0M3o3aDAyTzhTbkFvbV9XdG56bDQzQVJJNFBnX2dPVlZEUFlLLV9GdkJta1NUTGlXUXY1RU5GWnFaQU1OSkJfNC1tcGRmZXBlNDB2YlNMeUFsX3NzX2N4WkY2aTVIQXg4QjNnRmpnejRsREZFQ2hnaGd1bVhoZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVpYWmlaSUpOLUc3M2RMc1pGZUNPZnpvYkI3bWc5UWRlLVFlMjFtUnlGZHZURm0xTUdoTkJTNVd5T1BSR2o5TlhLaDBPUS1iTkx5c0hIZGEtcEJEWG9JSi1Fb242MXdjcXJtVVhPX1JIZVltZUlIZE1PaFphUmdHX01KTWJweDdVV0U4c1Braw?oc=5",
       "fonte": "Calcio e Finanza",
-      "categoria": "MENA_AFRICA",
+      "categoria": "IT",
       "italia": true,
       "data_str": "21/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797840000,
+      "ora_str": "17:40",
+      "ts": 1797871230,
       "canali": [
-        "Sportitalia"
+        "Mediaset"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "L’esibizione The Six in diretta a Natale 2026 in chiaro su SuperTennis con Jasmine Paolini",
+      "titolo_orig": "",
+      "riassunto": "SuperTennis non vi abbandona nemmeno a Natale: dal 25 al 27 dicembre 2026 potrete seguire Naver X Hyundai Card The Six, esibizione in programma a Seul con sei delle migliori giocatrici nel circuito WTA. In campo vedremo la numero 1 d’Italia Jasmine Paolini, che contenderà il titolo a Mirra Andreeva, Naomi Osaka, Elena Rybakina, Aryna […] L'articolo...",
+      "url": "https://www.sportintv.eu/2026/12/21/lesibizione-the-six-in-diretta-a-natale-2026-in-chiaro-su-supertennis-con-jasmine-paolini/?utm_source=rss&utm_medium=rss&utm_campaign=lesibizione-the-six-in-diretta-a-natale-2026-in-chiaro-su-supertennis-con-jasmine-paolini",
+      "fonte": "Sport in TV",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "16:00",
+      "ts": 1797865223,
+      "canali": [
+        "SuperTennis"
       ],
       "lingua": "Tradotta IT"
     },
@@ -685,6 +272,22 @@
         "DAZN",
         "Sky Sport",
         "Sportitalia"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Mondiali su Netflix, dagli USA pressioni sulla FIFA per le partite in chiaro",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjU5azVuX3ZvcXdKUEU0T3BlTTJiVm11RnRFTWVKUjNOZVZ2MzdfNk5MSXdIWDhJZUxMOUVKdl9waDVKQlYyRkVZOExQT1ZqLTdEamx5VjdKZ0N0R1Z2a3JfWGZTcGZHSTMyUm51Y2hhSnlGWEx0am81bFpXTExWTkFUdzR2ZXJ5YTBJQ0Qtd0NoMG1ZbDhvZ2dDdw?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": false,
+      "data_str": "19/12/2026",
+      "ora_str": "10:47",
+      "ts": 1797673639,
+      "canali": [
+        "Netflix"
       ],
       "lingua": "IT"
     },
@@ -721,52 +324,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diritti tv Ligue 1, il grande ritorno di Canal+",
-      "titolo_orig": "Droits TV de la Ligue 1, le grand retour de Canal+",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTJHSmlrNVl6TDVXVmIxQlA4YWhIcmhkY0ZVR2ZsVjZ2bjVFR1FLTVdIalo4eWxPLUFvZTZhbTc2UmVXZWFfS3liblVVVTVyZXk2S2g5Wm5rbE56UGZSNDR1cjQwYWFLcmVsaG42ME84MlpXVWpiVW5hdDFQWGpEZHg4MmxBUWVsLVZsMVFxcENDY0VTR19PTTNoLU1sVjVXMHc?oc=5",
-      "fonte": "Sports.fr",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "19/12/2026",
-      "ora_str": "05:45",
-      "ts": 1797655557,
-      "canali": [
-        "Canal+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Aikman snobba Buck nell'induzione HOF",
-      "titolo_orig": "Aikman snubs Buck in HOF induction",
-      "riassunto": "Mentre la partnership Joe Buck-Troy Aikman entra nelle sue ultime settimane, non sembra che i rancori si stiano attenuando. In un video preregistrato per il suo ingresso nella Sports Broadcasting Hall of Fame questa settimana, Aikman ha ringraziato un gran numero di suoi attuali ed ex colleghi nel corso degli anni - da Dick Stockton a Laura Rutledge - ma non ha fatto un solo...",
-      "url": "https://www.sportsmediawatch.com/2026/12/troy-aikman-snubs-joe-buck-hof-induction/",
-      "fonte": "Sports Media Watch",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "18/12/2026",
-      "ora_str": "18:08",
-      "ts": 1797613721,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Movistar Plus si aggiudica i diritti di LALIGA Hypermotion in un contratto quinquennale da 175 milioni di euro",
-      "titolo_orig": "Movistar Plus Wins LALIGA Hypermotion Rights In €175M Five-Year Deal",
-      "riassunto": "LALIGA ha assegnato a Movistar Plus i diritti audiovisivi esclusivi di LALIGA HYPERMOTION in Spagna per le stagioni dal 2027/28 al 2031/32, per una media di 35 milioni di euro a stagione. L’aggiudicazione segna la conclusione positiva della procedura di gara, con le offerte aperte e valutate oggi dall’organismo di controllo sulla gestione dei diritti audiovisivi di LALIGA. Il risultato aumenta il valore",
-      "url": "https://www.isportconnect.com/movistar-plus-wins-laliga-hypermotion-rights-in-e175m-five-year-deal/",
-      "fonte": "iSportConnect",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "18/12/2026",
-      "ora_str": "14:10",
-      "ts": 1797599443,
-      "canali": [
-        "Movistar+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Quanto incassano i club dai diritti tv? Il confronto tra Premier, Liga e Serie A nel 2025/26",
       "titolo_orig": "",
       "riassunto": "",
@@ -797,36 +354,47 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il 2026 in rassegna: l'anno del business sportivo in affari",
-      "titolo_orig": "2026 in review: The sports business year in deals",
-      "riassunto": "Dalle vendite di squadre record agli streamer come Disney+ che si muovono più profondamente nello sport, SportsPro dà uno sguardo indietro mese per mese agli accordi sui diritti dei media, alle sponsorizzazioni e alle acquisizioni che hanno dominato i titoli dei giornali nel 2026.",
-      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "11:05",
-      "ts": 1797501944,
-      "canali": [
-        "Disney+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV L1: mail fastidiosa, garanzia finanziaria di beIN Sports non ricevuta, rientro di Canal+… Cosa ricordare dell'audizione al Senato",
-      "titolo_orig": "Droits TV de la L1: mail qui agace, garantie financière de beIN Sports non reçue, retour de Canal+… Ce qu’il faut retenir de l’audition devant le Sénat",
+      "titolo": "Non solo il derby di Roma: su DAZN un'altra partita di Serie A in chiaro nel weekend",
+      "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQOW92Nml6WUpmam1MSEZtcWU2ZkotTy04TllGVk9INUM2cU1CVE03cG1YX1VIOHJDLVJZMFl3MHFNM05rT3hwX0dzSnpoVjBVWE51dV84bXpxT0MyZHFxRWFBRmxBenNMSGtZd3AwUXhjTm9yakdKRjVkamlXWkwxQ1E0MHAxRkJiMjNFbkdZalMyRk1yV3VwczlHeWNJaGt0cmt1ejktRGdSZkdISmRsWmlqaG1iMFM5c2l1ekszTmp2ZW95NXREZXNUMjF6NHEtXzJJYl9nVEtwNGFzM2Fjdk4zeVFGYXh6Qnk2al9jNFUxS0lzMGlJU0dJWVVsanlMUFZsSHJwLWhYZVUtLVJyRGJhVEEwWUFyNHQ5czhwckt1UXUxV1V1ZldHNnlCQQ?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "MEDIA",
-      "italia": false,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1DaTFHUFZ5d2ZQSUZsREd4bnVjRzBSYjBsSEtxMTEyOUltN3BJQjlab2lpNkNIZEJqNHF6U0g3YU9fcnlaTmt3RjFNbjg0UDFfd1gyTUl4cWkteFBlTWFGNkNkbFFGaGYyUEgzWmdIVXVZZ0phbzdUMVp2RmNkcw?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
       "data_str": "17/12/2026",
       "ora_str": "09:00",
       "ts": 1797494400,
       "canali": [
-        "Canal+",
-        "beIN Sports"
+        "DAZN"
       ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
+      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0I0eElSaEdnQVhUQ0dhX0pqcV8wNjdfOTlHYjJLMnAzSkhiM28yamloMGRMTlhTV3VQcmZTZkp5S3p2TjNPZEg3VVY4eW10ei1DMDFlXzU3b2JWWkZzd3Q1QXBmdGhFYzRqNWRTMEl2STFHUEJXZXl2WFNMRWRtbkFCcGh6NnRBWHZkMk9scVFkUUVwUF9mVVVFSkZKblVUMFVGRG1BWQ?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797494400,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Javier Tebas, presidente della Liga, ritiene che i diritti televisivi della Ligue 1 siano troppo bassi: “Un handicap per la Francia”",
+      "titolo_orig": "Javier Tebas, le président de la Liga, estime que les droits TV de la Ligue 1 sont trop bas: « Un handicap pour la France »",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaUFJcHM0NFpjeEFSZFlMSFNYekllRlZER3N3LUVCVjdESlZINXhiRVhmQVlfWFI1aTFZSlJDTWlPLWFhb2lsUFFOa0U5ZXBTTUlXMU5nb2RwU0NoY2JNNUsxLUZzRXlHUzdNRDE0ZUJQUkFzbGNhdWptbjJQcWFBc0RqeTRIY0cwNV9xQ0tLNl9hZ3dFMkRhcEV3NUFXU1o2WTNoWGhhQktjNGtoczZRTUdEcTI0UkNQai1HdG1sQnpEcWd6eVRXYWFobmNkVXZEcFhvUzdIZHdZdUJJWXpxdFZfX1psbDdIWG53bWVERUNLYVpPcjRFYzI0Yw?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797494400,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -846,74 +414,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Javier Tebas, presidente della Liga, ritiene che i diritti televisivi della Ligue 1 siano troppo bassi: “Un handicap per la Francia”",
-      "titolo_orig": "Javier Tebas, le président de la Liga, estime que les droits TV de la Ligue 1 sont trop bas: « Un handicap pour la France »",
+      "titolo": "L'FC Barcelona detronizza il Real Madrid in testa alle entrate dei diritti televisivi della Liga",
+      "titolo_orig": "Le FC Barcelone détrône le Real Madrid en tête des revenus des droits TV de la Liga",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaUFJcHM0NFpjeEFSZFlMSFNYekllRlZER3N3LUVCVjdESlZINXhiRVhmQVlfWFI1aTFZSlJDTWlPLWFhb2lsUFFOa0U5ZXBTTUlXMU5nb2RwU0NoY2JNNUsxLUZzRXlHUzdNRDE0ZUJQUkFzbGNhdWptbjJQcWFBc0RqeTRIY0cwNV9xQ0tLNl9hZ3dFMkRhcEV3NUFXU1o2WTNoWGhhQktjNGtoczZRTUdEcTI0UkNQai1HdG1sQnpEcWd6eVRXYWFobmNkVXZEcFhvUzdIZHdZdUJJWXpxdFZfX1psbDdIWG53bWVERUNLYVpPcjRFYzI0Yw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU01fb3hwZldfYktiX2U5MUdpZEF2MjJXeGVjaTZJaXRKdGcxamh4T2JBZ2FtTzVYWldWQ3JpMlBINlJCNWRHM2pnUWUwT21CRDh4dkd2QnpPTmtUTDBRS2N0TXM4OTY1ckRvMmFzLTJVaGw4QldSWGV1bl92WDh3MFhDcDliRmN6WHFhQ0hCUDB0dVBGdFhLRnpCc0dseEhWbGo2MHF4aEpZRmlnQW5tbFVxS3dPUms5dndTeUtMaTVmQ0l0elc5UENSX0ZLQVAzcWd0blM4RERlYUx6eDhLWVM0WXFUTVZvUjVkdXpaWUNDclNIOTl0bC1GRU5FRmZDdm5iNQ?oc=5",
       "fonte": "L'Équipe",
       "categoria": "COPPE",
       "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "L'Everton FC firma un contratto con Live Nation per i concerti di Hill Dickinson",
-      "titolo_orig": "Everton FC signs Live Nation for Hill Dickinson concerts",
-      "riassunto": "L’Everton ha firmato una partnership pluriennale con Live Nation per portare importanti concerti all’Hill Dickinson Stadium a partire dal 2027, aprendo un nuovo significativo flusso di entrate non legate ai giorni delle partite nella sede sul lungomare del club della Premier League. L'accordo esclusivo unisce la rete globale di promotori e artisti di Live Nation con lo stadio da 52.769 posti dell'Everton, in quanto...",
-      "url": "https://sportindustry.co.uk/news-categories/news/everton-fc-signs-live-nation-for-hill-dickinson-concerts/",
-      "fonte": "Sport Industry UK",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "16/12/2026",
-      "ora_str": "12:49",
-      "ts": 1797421755,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "La Champions League potrebbe tornare sulla TV in chiaro come parte del riassetto di TNT Sports",
-      "titolo_orig": "Champions League could return to free-to-air TV as part of TNT Sports shake-up",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWlfSkpyUUhqSXlEYWtPcUwwNVM0UXJGa0kxbHIwOV9wWHpDUk9lTUVEcV9MU3FDb0t3N3I2SkVfSGIzSFNwMVE1WDJwWHp4cHNXcjIxMzJiQVU2Z1E3VVVndmpNWVFXSXpza3lMV2FvZmJ2R2dUZ0Rqb1B3bXY1Sk9UZEVDTVFwVEtER1g5dHBQRzdTb2I1XzFOUkUtd3lp?oc=5",
-      "fonte": "Radio Times",
-      "categoria": "COPPE",
-      "italia": false,
       "data_str": "16/12/2026",
       "ora_str": "09:00",
       "ts": 1797408000,
-      "canali": [
-        "TNT Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: perché diversi club di Ligue 1 sono contro Vincent Labrune?",
-      "titolo_orig": "Droits TV: pourquoi plusieurs clubs de Ligue 1 sont vent debout contre Vincent Labrune?",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYVA1WU15dFQzZlJUaEJpcEFQOTlUMXRxQzdTekV3YlBmbV95OVdUekFoXzBTaC0wSGFXblRpcHdabXFGTTgtaXNfSjMzX1FjUmo3dFd0MUxYWG44bHFhbjVsWUlrTkhVaDVGQlg4Ujhzd3Bsd2g2NW9YakQzUDA0MWNLMFd6OFR0UTFsR0xoeTFxdEdSZFF5NGJ2ZDdYNW9GcXVWdGs2Qk9DV1ZSQ0ZfOG92akVEMWZzZ2ZfeW1tUzhGNktVRzB2UVd6UXY2ZEJhVDVpRzlVWXRTQmM?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "16/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797408000,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il Warwickshire nomina CricViz come partner di dati e analisi",
-      "titolo_orig": "Warwickshire appoints CricViz as data and analytics partner",
-      "riassunto": "Il Warwickshire County Cricket Club ha nominato CricViz come fornitore di dati e analisi, offrendo informazioni avanzate sulle prestazioni a Warwickshire Bears e Birmingham Phoenix nelle partite maschili e femminili. La partnership copre le squadre T20 Blast e The Hundred del club. Fornisce al dipartimento delle prestazioni del Warwickshire l'accesso alle analisi di CricViz...",
-      "url": "https://sportindustry.co.uk/sports-categories/cricket/warwickshire-appoints-cricviz-as-data-and-analytics-partner/",
-      "fonte": "Sport Industry UK",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "11:32",
-      "ts": 1797330754,
       "canali": [],
       "lingua": "Tradotta IT"
     },
@@ -948,47 +458,36 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Goalkeeper.com e Football DataCo stringono una partnership storica",
-      "titolo_orig": "Goalkeeper.com and Football DataCo strike landmark partnership",
-      "riassunto": "Goalkeeper.com ha firmato un accordo pluriennale con Football DataCo, diventando un fornitore specializzato di dati sui portieri della Premier League, della English Football League, della Scottish Professional Football League e della Scottish Women's Premier League. L'accordo dà a un'azienda di analisi riservata ai soli portieri un posto all'interno della struttura dati ufficiale del calcio britannico....",
-      "url": "https://sportindustry.co.uk/sports-categories/football/goalkeeper-com-signs-a-multi-year-deal-with-football-dataco/",
-      "fonte": "Sport Industry UK",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "14/12/2026",
-      "ora_str": "13:42",
-      "ts": 1797252135,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV: TV francese con beIN Sports?",
-      "titolo_orig": "Droits TV: France TV avec beIN Sports?",
+      "titolo": "Diritti tv Coppa Italia: è sfida tra Mediaset, Netflix e Disney Plus",
+      "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVNtVUtSUkphRG1fbzhZV0ZaTU1zaHpUYXJrd1RsWmZWNXIyRF84WllrNFNna2hEZE5aVlVwWUdvNHd6Y1BfUS1ZSGJ4OTBmemlMcVRhbnIyUW9xUWhrdWNDS3cwREFxelpZWTRzd2FoVXRTVExraUo5aUlJUUxLRUhHZk4?oc=5",
-      "fonte": "Sports.fr",
-      "categoria": "MEDIA",
-      "italia": false,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1dPaWJUcDNMYm9LSllWMldPVUtZZFpWOUtxNXBWc1VpMXM3MzV1Qm9xdC1VeWlRbmdOeGItVHdwZGNLcTZoSzVzM2EtZFB3a3RuN01JZjVGNWpZUFU3Vk9ndTIyVVVUd0JlUUJpSjNCUnRUeHlKT19WRWdxR1pGd2ZGSjFvLVNfM3BOcGVGWHEzRURMRmtIQlI2bHh0R2Q4Tkhfdm9qbzRSUWRLT0JzNzRoVzFYRnJMMmluM1JJZXZsQ0U?oc=5",
+      "fonte": "Milano Finanza",
+      "categoria": "IT",
+      "italia": true,
       "data_str": "14/12/2026",
       "ora_str": "09:00",
       "ts": 1797235200,
       "canali": [
-        "beIN Sports"
+        "Mediaset",
+        "Netflix"
       ],
-      "lingua": "Tradotta IT"
+      "lingua": "IT"
     },
     {
-      "titolo": "La moda F1 sponsorizza le tendenze; scena sportiva universitaria da 5,5 miliardi di dollari; La presa L1 da 300 milioni di euro di beIN",
-      "titolo_orig": "F1 fashions sponsor trends; $5.5bn college sports scene; beIN’s €300m L1 grab",
-      "riassunto": "Questa settimana su The SportBusiness Podcast, notizie sulla \"partnership commerciale più significativa nel rugby\" e uno sguardo ai fattori commerciali che influenzeranno la stagione di F1 2027 quando Matthew Williams si unisce a Martin Ros...",
-      "url": "https://www.sportbusiness.com/2026/12/f1-fashions-sponsor-trends-5-5bn-college-sports-scene-beins-e300m-l1-grab/?utm_source=rss&utm_medium=rss&utm_campaign=f1-fashions-sponsor-trends-5-5bn-college-sports-scene-beins-e300m-l1-grab",
-      "fonte": "SportBusiness",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "11:38",
-      "ts": 1796985505,
-      "canali": [],
+      "titolo": "Serie A, come vedere Lazio Roma in chiaro e gratis su DAZN: tutte le info",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sa3czb3BrVXZHZF85dWxJQVdpSVFpbFVTQ3hYcHkxRzZpYWtPTVY1X3hwN2NyQzZucHQtWFBwUHBYVjgtbzJXc2xuVkQxeF83NDhtMnZXRzJPR3E1b1VIeURSMnhYakN1anlrelZsX0J3S1JGTEVaSy1ZYmQ1b2M?oc=5",
+      "fonte": "Calcio e Finanza",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "13/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797148800,
+      "canali": [
+        "DAZN"
+      ],
       "lingua": "Tradotta IT"
     },
     {
@@ -1008,85 +507,11 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Netflix acquisisce negli Stati Uniti i diritti tv per i mondiali di calcio 2030 e 2034",
-      "titolo_orig": "",
+      "titolo": "Vincent Labrune e Olivier Bramly convocati al Senato dopo l'assegnazione dei diritti televisivi della Ligue 1 a beIN Sports",
+      "titolo_orig": "Vincent Labrune et Olivier Bramly convoqués au Sénat après l'attribution des droits TV de la Ligue 1 à beIN Sports",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSDVLSENiTHFkSnV4U1lrQUZwYlJnN0NFSmRoMmxyNzF3VW90OE82TFl3QmtzWTNPTmpSeWtCZ2pYOGRiVGh1Q1RSX2NqclpsUEVodWxjSmpaUEJxdWZjSXkxaGZ5Tm8ydTVMUUdqTTV4ZzFnZDlOVTladFlQZktlajNmb3lXR0tzM19QeWVBTkEzOEVkQUl5dWFaRjJxaTN1X3BTYXVQcTZIVVB6NGc4Qmw4M1NEUnpTRlNHYTY5a1NaWXZQQUVUR0xUOWt6ZXFuTHMxeDlIZ2ZmUmFKVFMxcmhRb20wbUFweGFIdGtxc1JsUm5JTWR3U1JBVkRFYkh6R3JfX0tKX0dDYmVzQ2lrYkJDWdIBmAJBVV95cUxOM1pUNlZyX1h1NldzM25VWjZmV0ppanJWanROSDUxVlRQZGE0eHVsdFQ2SGRlZkNvclZHOXJlSHFwX0NyZDJkc0lfRWtrYkJlWXo3ZFhZbzltaE5NUkRpaDYtTnVrUDRvYmt4dlE4alN5blFHNWV2UmZlMWhWQWJQcWtMbGpFTW94ei1SNlQ0blc3bFlxel90WWhWamdnai1UTVdIaHJYUmhRSWhndUh1QVdYaXdpS1R0c244VC01RWZWSG1HcmpjWF9EQ1czSHRONjY0MDJYc3d0aVVCOGE2cXFXSnVIZTdpaFJXYmdEb2lDdk9oT3RmWmRWVWFlLXFDeU5qY2pVSVM5aDhfQmtmZmthd1VHQkRR?oc=5",
-      "fonte": "Corriere della Sera",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Secondo quanto riferito, Netflix ottiene i diritti di trasmissione della Coppa del Mondo 2030 e 2034 in un duro colpo per Fox Sports",
-      "titolo_orig": "Netflix reportedly lands 2030 and 2034 World Cup broadcast rights in major blow to Fox Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdFZzX2t6QXBid0l1M3NWSi1WMXlRWVEyOG15Y0ZKaF96eWt2Ry1Ka1BQLUNQV05acEFZaEYzUTRFYmZITXlUdWpuMG9mNlR3YmtmWUc1UHM5NHlreUVrRVJ2dEZfcnQ2OVpKR3c2a3N2SEdjZ3NzZ3pnWnRoaDkycWJrNjVQZWR1NThPeDMtUHY5c0R5RHZaYTlMODJpQVMxMW1FUVREbC0yUUpqOGNoeXlwQzhETmRUN2M3S3pFQWxzeDFBN2tnY3pnZTF4WW1TVVMwakVkUF9CbDRGSHp6eTlRVUd0LU0yZHU0OTFfN2h5SmJj?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV Ligue 1: perché Vincent Labrune non sarà presente alla riunione del Senato",
-      "titolo_orig": "Droits TV de la Ligue 1: pourquoi Vincent Labrune ne se rendra pas à la convocation du Sénat",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMHRtMTl2WVJja1lUV1VtVWRJZkkzWExIM2x2dUVTdHUyRXhGN0oyOTBpdkozclduZno5bzRrcXlibWtaQlZrd0dxbm01Ynlsa0lXc2FSQTBHMVdyWTJRNWktR0hONlpGZ1N0elhPQmVTdmo4NkdKQlJhUzJnUmVnTEc2d0NwWURldDdkSGluT1hkQlB1b3MyZ19ENTB4OHJINDBxaGpFSEFkZUFncFBlYjBwbVBrajVmN0NKMGNncnQ3UjgzV3Q0X0Y5eDdkZDBLTk9yTUN1dTRwWU1GazM3WFpGSQ?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Emirates firma un accordo di otto anni con il rugby neozelandese",
-      "titolo_orig": "Emirates Signs Eight-Year Deal With New Zealand Rugby",
-      "riassunto": "Emirates, la più grande compagnia aerea internazionale e centro di sponsorizzazione sportiva al mondo, sta scrivendo un nuovo capitolo nel suo sostegno di lunga data al rugby, diventando sponsor del New Zealand Rugby (NZR), una delle più grandi eredità di questo sport. La partnership prenderà ufficialmente il via nel gennaio 2028 e coinvolgerà tutte le squadre rappresentative del",
-      "url": "https://www.isportconnect.com/emirates-signs-eight-year-deal-with-new-zealand-rugby/",
-      "fonte": "iSportConnect",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "13:10",
-      "ts": 1796904658,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Visa entra nel ciclismo professionistico attraverso una partnership globale con Red Bull – BORA",
-      "titolo_orig": "Visa Enters Professional Cycling Through Global Partnership with Red Bull – BORA",
-      "riassunto": "Visa e Red Bull – BORA – hansgrohe annunciano una nuova partnership, che unisce due marchi con un impegno condiviso per l’innovazione, le prestazioni e la connessione delle persone attraverso lo sport. Red Bull – BORA – hansgrohe compete ai massimi livelli del ciclismo professionistico, combinando innovazione nell'allenamento, nell'attrezzatura e nelle gare con prestazioni affidabili su larga scala....",
-      "url": "https://www.isportconnect.com/visa-enters-professional-cycling-through-global-partnership-with-red-bull/",
-      "fonte": "iSportConnect",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "12:51",
-      "ts": 1796903518,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Ligue 1: Labrune convocato al Senato per spiegare l'assegnazione dei diritti tv a beIN Sports",
-      "titolo_orig": "Ligue 1: Labrune convoqué par le Sénat pour s'expliquer sur l'attribution des droits TV à beIN Sports",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNW5QR0s2WDZMMW5QYzcyM0FOLUhhLWZDd0VzSFZQVkhpbE0wMXg0LWhiaTJsR3o2c2NmV2MtX3pGc283QnFERG1ubFY4S3IxTUhEei05WVBBeThlNkZMdklpOS1qendjUWlmZmtibElqd1RVNXRkcVhsNHV4MGVTcUQ2Mnl6VDFiNHMxT0d6djNsekE4R0VObW9RQ1JUUTFqSGtJWHJWUU8ycFFYMGNQWEtuaGl6a0s4d3A2MURidnZ3bExRTF9nbHg3QjNCUUZEQnVkU1g3WEQza1BVdXVXdDRscUEydllNSHNCblZZMlY?oc=5",
-      "fonte": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNakxnTl9KSDMyZ1JRV1VNRVl4VzdEZi1Fbk5WaW12S0tBdXFaRHZVZFZXSm1QeXppWkpKb2RHTTZ2UE9HMFQ3clhoeXBYS2NtMC1DdGhRNVZOb0NMel85UTg2X1VxUnFLNGhEekIzaVN3TjYwd3ZqWU8yeFhVRGRqRHB4Y0NoZ1V1TUNxbmJFR08zajNlY1VqTmVPYkNPVzRSNW16Wm1GM0sySGh5TFNjWFQwR1hrWVhoQzJEalpXUTU3THBqV3NrQ0lGeDJSSk1Pc29zdFBpOExQNnFVVTNKWEZFclpuSGgyQTlIQkNmQjVrbDZuU0E?oc=5",
+      "fonte": "L'Équipe",
       "categoria": "COPPE",
       "italia": false,
       "data_str": "10/12/2026",
@@ -1098,47 +523,19 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "“Una vera boccata d'aria fresca”, Létang riassapora l'accordo sui diritti tv e il ritorno di beIN Sports",
-      "titolo_orig": "\"Une véritable bouffée d'oygène\", Létang savoure l'accord sur les droits TV et le retour de beIN Sports",
+      "titolo": "Movistar Plus acquista i diritti televisivi della Coppa del Mondo femminile 2027 in Spagna",
+      "titolo_orig": "Movistar Plus compra los derechos de TV del Mundial Femenino de 2027 en España",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ05pUnVFS2xpQldnUlg3MzNDQ3ctWUwzazF5QmF5YVBzcWFLTUtFV2xGWUs3OXhFbWFLVzZydVNCd21yemFHNUlWSUpVNVVKZmtOSXg0TnBVNExyYnBhRFpPcmh1TGszOW52cXJoTC1seWpTSHktem1DSjZuSmJTU3E4NE92MXEzRGg5bFlBR1ExaGpMTG5oNDJNMGlSOFFxMzhacTVLVWxUVWNhMjFjblN4aHFybmdXUDhzcDRnUzVqb1dqa3MyN0dfSjB2bVBGNTdxeGxwNENveFRnTE1EN1d3R3NaODNxWVBjSVlKemU?oc=5",
-      "fonte": "RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDNDY0RuLXJiVWgyeFpTc00zdHRKMlQ1YzliQkY3WW1ITWdoWC1qZm5Ya2dWdGhOZlV3OXRHVS1rVnRlMVRhXzRQZ2o2NWNFOGhCSGtNR1RjdG1ZSlZtWTcwSjBCS0VCWlM3QTRYeksxb0VUTnl3dlJfc0E2c2FHeVBCQ3dWT2FfandjVmY1eDhPclgwTUJid0xQODNVaFlzMFZqbmtld0dDQzFjbl94QtIBtgFBVV95cUxOYVAyUXNnR3R4ZmpEcmQ0YzhrX1FNQkRxN19mRmxrcHF0QUd5a0gwaEktSzRIV2tVbmI2M2JSQXZiVlFTbFpPTjlCNUFtRy1MODd6bXdEakh4YTdMUzY4ZWtuYUhsWVFsN0F3eXpLUzREODJhcUFfY2szeURkcU9UeXJsTl9Ub1NPS25ZdUNTajNXLUI4eHpERnI3OUJGamg4dkwxa19Wd2FKVko3YnlqWnJONDFPdw?oc=5",
+      "fonte": "2Playbook",
       "categoria": "MEDIA",
       "italia": false,
       "data_str": "10/12/2026",
       "ora_str": "09:00",
       "ts": 1796889600,
       "canali": [
-        "beIN Sports"
+        "Movistar+"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "\"Tutto questo è stato deciso da un piccolo gruppo di persone\": il contrasto del Paris FC su Vincent Labrune sui diritti TV della Ligue 1",
-      "titolo_orig": "\"Tout ça a été décidé par un petit groupe de personnes\": le tacle du Paris FC à Vincent Labrune sur les droits TV de la Ligue 1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVW9WbzBDQ1lyQXFSb0dHWFpUZmpYWDFvSmR2VHRFZ0hQb1huR3d1M2owVFY0UkpiTjJTLVFnRlBYSDdETmVNbzUwa1hhXzRjVm9Cd0ZscVlEQnJEYW42OExEZmk3ek9fbmc1aVdIOHR6ZVNKMDVvWFRPUlR4eEoxWlQ3VFZjdlJOR25Kdl85OVM4YlZ5S3Z0dzJtTWlSUG44ZTBOVTF5ZmN6TzEyZHNGZzBDV2FRSUJFc091WU1CcEx4VFFQZHN1QWd6ZkFaZC1mYVlhbW5BSUFBdkFlN2NWV3FINWRzbEJFUkRIejBuTmpRdWdXblNlQTRKQ2pCZUtSemk3SzZXVjJYdDZ0WmpLQ1F3bVZETmdD?oc=5",
-      "fonte": "RMC Sport",
-      "categoria": "COPPE",
-      "italia": true,
-      "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Major League Rugby e Yahoo Sports annunciano una partnership di streaming",
-      "titolo_orig": "Major League Rugby and Yahoo Sports announce streaming partnership",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclE4emN2TVBLS3Q0ajB5SV9GaG16MWdZRTZocFRzMTBodjZIbWRUQ19yZ2h4Yzd1MWFQNXEtSzFrbGVwazZsYWlKOXV2WDFQZE5PZlBxN3dFZGsxczZmdkNXNDBuMGpIbkNad3UwTlVmQUVWY3pKc2pXQ29RQVNGS1FtM2ZKQ0tVMHdHZE41TkMtVjZNSlhLekRmSml0LWQ2ZnR2UzlYOWlDSm1NYkJMRzBmMHA?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "EXTRA",
-      "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796889600,
-      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -1158,69 +555,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Gli accordi di trasmissione portano soldi, ma chi sta costruendo la prossima generazione di appassionati di sport?",
-      "titolo_orig": "Broadcast deals bring in the money, but who’s building the next generation of sports fans?",
-      "riassunto": "Poiché il consumo di sport si estende oltre le trasmissioni in diretta, i detentori dei diritti devono affrontare una sfida crescente: come integrare una maggiore flessibilità digitale negli accordi sui diritti dei media senza compromettere il valore dell’esclusività della trasmissione.",
-      "url": "https://www.sportspro.com/spotlight-agency/broadcast-deals-bring-in-the-money-but-whos-building-the-next-generation-of-sports-fans/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "13:48",
-      "ts": 1796820494,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "beIN Sports batte Disney+ e si assicura i diritti della Ligue 1 fino al 2032",
-      "titolo_orig": "beIN Sports beats Disney+ to secure Ligue 1 rights until 2032",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0ZqTDRqTXpEdkZBaXkzNFRPdHJSOWxZT1M3WXNsNVZXdmp4T2hwcTNPOHZVbmZ2N013WXRPaGJnb1kxbG9IRS1ackV4Z3RmUkowVVdIYVNUWUg3ZXViN3NzcTVmaXlIZWZoT1FwWWZMdzlhM0RZMzZCbjdpUlY5TDJpUDgxbFRCSEViQVRidEhuc2VWb3V5WUxiWFdZRDNQZzNSVmNXYw?oc=5",
-      "fonte": "Broadband TV News",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "BeIN Sports vince la gara per i diritti di trasmissione della Ligue 1",
-      "titolo_orig": "BeIN Sports win Ligue 1 broadcasting rights tender",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzc4R3BEZ0pmbXJXbkRRT2lERjA3YXQ3VmlFVFlSS2gtUXJjREd4UExXdVhFV3B4YWpyMjAwb3pHZ0lLM1NmSFp1bWRBWmpjcU82elBVamtmN1VQYXFkVWt2aWdXblZhQWJjRWJDV21IYk5UMlh6dWwyWGNWa3VRUlVfbTAwZGRqY2VEZHhtN1l2QQ?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "La Ligue 1 rinvia nuovamente la decisione sui diritti televisivi e negozia con Disney+ e beIN",
-      "titolo_orig": "Ligue 1 postpones decision on TV rights again and negotiates with Disney+ and beIN",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajRvSHo2RlZVOEFaZ21kRnBsa1dBbWo2U1Q4SzhoZ0JWTDI1NXJPWWRCZ3dWbDRNb2lQWE4xanlIS1EybTU0aGdnLVJna0ZqLVVWUlE2U2VMWGk4ajlvWkhLSUM0TlFWd3hFRkNqcFhpUGxtWkhaMDMyby00NnRuRGpVRXBrQjFiQndGRTRBcndYelVGeWdyNnVQek9TcTFiWHRNakNyQTNueFMxS2hlS2pmNi1ZWHZjY1N3?oc=5",
-      "fonte": "Sport Insider",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "canali": [
-        "Disney+"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "La Concacaf Champions Cup abbraccia una nuova direzione con CBS Sports",
       "titolo_orig": "Concacaf Champions Cup embraces new direction with CBS Sports",
       "riassunto": "Il nuovo accordo sui diritti rappresenta il passo successivo per una competizione che sta costruendo un vero slancio commerciale. Fonte",
@@ -1232,39 +566,6 @@
       "ora_str": "11:12",
       "ts": 1796638374,
       "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "BeIN Sports e Disney+ aumentano le offerte per i diritti TV della Ligue 1",
-      "titolo_orig": "BeIN Sports and Disney+ increase offers for Ligue 1 TV rights",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalRqY21TNllzVk84b3RRTkJSUHp5ODhpTi16TFdaNkYxcmVZQlA0OHBVUjA0TnZkbDlwODlmOXVnNWI0blVldnpGcTV2eUZoT01KQld4UV9WYlZkN2pKSU9PbDEzamhJQzNjdVRhcVpYX29uckR0dG91QWxIZGQ4ZGNDWjdHQ2R5cjl5cHR1OUNGSXI2c1h3d0g3U0VSQlNv?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "07/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796630400,
-      "canali": [
-        "Disney+",
-        "beIN Sports"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "beIN Sports estende i diritti della Süper Lig",
-      "titolo_orig": "beIN Sports extends Süper Lig rights",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUx1QlRmUlRSekwtTGRtb3RIMzNoc3ozTGY0QmdkM1BfaHN2WGxNWFlQYVItdHRZaUFScHRzZ0dDOTZ4MUx5SFhDdEk3Qzl1STZ1TjExSlhBNlJuYndpMDFZVkVUY05WLXRZUm5fNncyZC1mcUZNUTNGX2Y0ZzRUQ3NjU2Z1MzR2Nkd5TQ?oc=5",
-      "fonte": "Advanced Television",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "01/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796112000,
-      "canali": [
-        "beIN Sports"
-      ],
       "lingua": "Tradotta IT"
     }
   ]

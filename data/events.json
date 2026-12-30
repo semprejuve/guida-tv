@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T18:48:49.131351Z",
+  "generated_at_utc": "2026-12-30T18:53:03.248773Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 173,
+  "count": 176,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -1117,6 +1117,35 @@
       ]
     },
     {
+      "id": "cricket:2026-12-30:indiawomen-southafricawomen",
+      "start_utc": "2026-12-30T16:00:00Z",
+      "end_utc_est": "2026-12-30T23:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "17:00",
+      "sport": "Cricket",
+      "competition": "India Women tour of South Africa 2026/27 • Day 1",
+      "title": "South Africa Women - India Women",
+      "home": "South Africa Women",
+      "away": "India Women",
+      "venue": "Senwes Park, Potchefstroom",
+      "note": "Impianto: Senwes Park, Potchefstroom",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_cricket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2026-12-30:auburntigers-louisvillecardinals",
       "start_utc": "2026-12-30T16:30:00Z",
       "end_utc_est": "2026-12-30T19:50:00Z",
@@ -1798,22 +1827,34 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_darts",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_mix",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -2673,6 +2714,29 @@
       ]
     },
     {
+      "id": "golf:2026-12-30:premierleague_",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc_est": "2026-12-30T23:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:30",
+      "sport": "Golf",
+      "competition": "Golf",
+      "title": "Premier League",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_golf",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "pallavolo:2026-12-30:cisterna-civitanova",
       "start_utc": "2026-12-30T19:30:00Z",
       "end_utc_est": "2026-12-30T21:30:00Z",
@@ -2762,6 +2826,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2026-12-30:premierleague_",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc_est": "2026-12-30T22:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:30",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "Premier League",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -6559,12 +6646,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6675,12 +6756,6 @@
         {
           "channel_id": "turchia_s_sport",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
