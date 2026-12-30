@@ -75,7 +75,7 @@ _PROTECTED_COMPOUNDS: list[tuple[str, str]] = [
     (r"\bman(?:chester)?\.?\s*(?:utd|united)\b", "manutd"),
     (r"\bman(?:chester)?\.?\s*city\b", "mancity"),
     (r"\bsheffield\s+wed(?:nesday)?\b", "sheffieldwed"),
-    (r"\bsheffield\s+(?:utd|united)\b", "sheffieldutd"),
+    (r"\bsheff(?:ield)?\.?\s*(?:utd|united)\b", "sheffieldutd"),
     (r"\bbristol\s+rovers\b", "bristolrovers"),
     (r"\bbristol\s+city\b", "bristolcity"),
     (r"\bcardiff\s+city\b", "cardiffcity"),
@@ -108,6 +108,7 @@ _SPORT_TEAM_OVERRIDES: dict[str, dict[str, str]] = {
     "Rugby": {"cardiff": "cardiffrugby", "lyon": "lourugby", "lione": "lourugby"},
     "NBA": {"kings": "sacramentokings", "spurs": "sanantoniospurs", "wolves": "minnesotatimberwolves"},
     "Hockey su ghiaccio": {
+        "glasgow": "glasgowclan", "belfast": "belfastgiants",
         "kings": "losangeleskings", "panthers": "floridapanthers", "jets": "winnipegjets",
         "rangers": "newyorkrangers", "blues": "stlouisblues", "wild": "minnesotawild",
         "flames": "calgaryflames", "devils": "newjerseydevils", "bruins": "bostonbruins",
@@ -137,6 +138,8 @@ _SPORT_TEAM_OVERRIDES: dict[str, dict[str, str]] = {
         "milano": "olimpiamilano", "bologna": "virtusbologna", "barcellona": "barcellona",
         "barca": "barcellona", "realmadrid": "realmadrid", "tenerife": "tenerife",
         "bilbao": "surnebilbaobasket", "bilbaobasket": "surnebilbaobasket",
+        "bosnasarajevo": "kkbosna", "bosnaroyal": "kkbosna", "bosna": "kkbosna",
+        "romabasketball": "bcroma", "romabasket": "bcroma",
     },
 }
 
@@ -145,6 +148,7 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Spagna": ["spain", "spanien", "espagne", "espanha", "espana", "españa", "španělsko", "hiszpania", "spania", "španija", "spanyolország", "španjolska"],
     "Francia": ["france", "frankreich", "franca", "frança", "francie", "francja", "franta", "franța", "francija", "franciaország", "francuska"],
     "Inghilterra": ["england", "angleterre", "inglaterra", "anglia", "engleska", "eng"],
+    "Gran Bretagna": ["great britain", "gbr", "uk", "united kingdom"],
     "Italia": ["italy", "italien", "italie", "itália", "itálie", "włochy", "olaszország", "italija"],
     "Olanda": ["netherlands", "niederlande", "pays-bas", "holanda", "holland", "nizozemsko", "holandia", "paesi bassi", "olanda", "holandija", "nizozemska", "hollandia"],
     "Belgio": ["belgium", "belgien", "belgique", "belgica", "bélgica", "belgia", "belgija"],
@@ -170,6 +174,7 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Slovenia": ["eslovénia", "eslovenia", "slowenien", "słowenia", "szlovénia", "slovenija"],
     "Ucraina": ["ucrânia", "ucrania", "ukraine", "ukraina", "ukrajina", "ukrajna"],
     "Lettonia": ["latvia", "lotyšsko", "łotwa", "lettland", "lettonie", "letonia"],
+    "Kazakistan": ["kazakhstan", "kasachstan", "kazahstan", "kazajistán", "cazaquistão"],
     "Stati Uniti": ["united states", "usa", "etats-unis", "états-unis", "sad"],
     "Canada": ["canada", "kanada"], "Brasile": ["brazil", "brasil", "brasilien", "brésil"],
     "Argentina": ["argentína", "argentina"], "Sudafrica": ["sa", "rsa", "south africa", "južna afrika"],
@@ -180,6 +185,15 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Brisbane Heat": ["brisbane.h", "brisbane h", "brisbaneh"], "Perth Scorchers": ["perth.s", "perth s", "perths"],
     "Melbourne Stars": ["melbourne.s", "melbourne s", "melbournes"], "Melbourne Renegades": ["melbourne.r", "melbourne r", "melbourner"],
     "Hobart Hurricanes": ["hobart.h", "hobart h", "hobarth"], "Adelaide Strikers": ["adelaide.s", "adelaide s", "adelaides"],
+    "Al-Ahli": ["al ahli saudi", "al-ahli saudi", "al ahli"],
+    "Al-Fateh": ["al fateh fc", "al fateh"],
+    "Al Nassr": ["al nassr fc", "al-nassr"],
+    "Glasgow Clan": ["glasgow"],
+    "Belfast Giants": ["belfast"],
+    "Frölunda HC": ["frolunda", "frolunda indians", "frölunda goteborg", "frölunda göteborg"],
+    "Ilves Tampere": ["ilves", "tampereen ilves"],
+    "U.S. Collegiate Selects": ["us collegiate selects", "collegiate selects"],
+    "Sheffield United": ["sheff utd", "sheffield utd"],
     "Dragons": ["dreigiau", "dragons rfc", "dragons rugby"],
     "Cardiff Rugby": ["caerdydd", "cardiff blues", "cardiff rugby"], "Cardiff City": ["cardiff city"],
     "Ospreys": ["gweilch", "ospreys rugby"], "Benetton Treviso": ["benetton rugby", "benetton"],
@@ -210,8 +224,10 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Sporting Lisbona": ["sporting cp", "sporting lisboa"], "Benfica": ["sl benfica"], "Porto": ["fc porto"],
     "C.D. Nacional": ["cd nacional", "nacional madeira", "nacional da madeira", "nacional"], "Marítimo": ["maritimo", "cs maritimo", "c.s. maritimo"],
     "FC Famalicão": ["famalicao", "fc famalicao"],
-    "Olimpia Milano": ["ea7 emporio armani milan", "armani milano", "armani olimpia milano", "ea7 milano"],
-    "Virtus Bologna": ["virtus olidata bologna", "virtus segafredo bologna", "virtus costa bologna"], "BC Roma": ["bc spqr", "bc spqr roma"],
+    "Olimpia Milano": ["ea7 emporio armani milan", "armani milano", "armani olimpia milano", "ea7 milano", "olimpiya milano"],
+    "Virtus Bologna": ["virtus olidata bologna", "virtus segafredo bologna", "virtus costa bologna", "virtus bolonya"],
+    "BC Roma": ["bc spqr", "bc spqr roma", "roma basketball", "roma basket", "pallacanestro roma"],
+    "KK Bosna": ["bosna sarajevo", "bosna royal", "kk bosna sarajevo", "bosna"],
     "Denizli": ["denizli basket", "yukatel merkezefendi", "merkezefendi"],
     "Fenerbahçe": ["fenerbahce beko", "fenerbahce tarfin", "fenerbahce", "fenerbachtse", "fenerbahçe"],
     "Anadolu Efes": ["anadolu efes istanbul", "efes"], "Panathinaikos": ["panathinaikos athens", "panathinaikos aktor", "panatinaikos"],
@@ -221,13 +237,15 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Novara": ["igor gorgonzola novara"], "Chieri": ["reale mutua fenera chieri", "fenera chieri"],
     "Cuneo": ["honda olivero cuneo"], "Vallefoglia": ["megabox vallefoglia"],
     "Bergamo": ["choruslife bergamo", "volley bergamo"], "Busto Arsizio": ["eurotek uyba busto arsizio", "uyba busto arsizio", "uyba"],
-    "Firenze": ["il bisonte firenze", "bisonte firenze"], "Civitanova": ["cucine lube civitanova", "lube civitanova", "lube"],
-    "Perugia": ["sir susa vim perugia", "sir susa scai perugia", "sir sicoma monini perugia"],
+    "Firenze": ["il bisonte firenze", "bisonte firenze"],
+    "Civitanova": ["cucine lube civitanova", "lube civitanova", "lube", "lube chivitanova", "chivitanova"],
+    "Perugia": ["sir susa vim perugia", "sir susa scai perugia", "sir sicoma monini perugia", "perudzha"],
     "Trento": ["itas trentino", "trentino", "trentino itas", "aquila trento"],
     "Piacenza": ["gas sales bluenergy piacenza", "gas sales piacenza"], "Modena": ["valsa group modena"],
-    "Verona": ["rana verona", "tezenis verona", "scaligera verona"], "Monza": ["mint vero volley monza", "vero volley monza", "mint monza"],
+    "Verona": ["rana verona", "tezenis verona", "scaligera verona"],
+    "Monza": ["mint vero volley monza", "vero volley monza", "mint monza", "montsa"],
     "Milano Volley": ["allianz milano", "powervolley milano"], "Padova": ["sonepar padova", "pallavolo padova"],
-    "Cisterna": ["cisterna volley"], "Grottazzolina": ["yuasa battery grottazzolina"],
+    "Cisterna": ["cisterna volley", "chisterna"], "Grottazzolina": ["yuasa battery grottazzolina"],
     "Derthona": ["bertram derthona", "derthona basket", "tortona"], "Brescia": ["germani brescia", "pallacanestro brescia", "millenium brescia"],
     "Sassari": ["banco di sardegna sassari", "dinamo sassari"], "Varese": ["openjobmetis varese", "pallacanestro varese"],
     "Trieste": ["pallacanestro trieste"], "Treviso": ["nutribullet treviso", "treviso basket"],
@@ -235,6 +253,8 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Pistoia": ["estra pistoia", "pistoia basket"], "Scafati": ["givova scafati", "scafati basket"],
     "Trapani": ["trapani shark"], "Cantù": ["acqua s.bernardo cantu", "pallacanestro cantu", "cantu"],
     "Udine": ["apu udine", "apu old wild west udine"],
+    "Colorado Avalanche": ["avalanche", "kolorado avelansh"],
+    "Utah Mammoth": ["mammoth", "yuta mamut"],
     "Los Angeles Kings": ["la kings"], "Los Angeles Lakers": ["la lakers", "lakers", "los angeles sparks lakers", "leikers", "los adzeles leikers"],
     "Los Angeles Clippers": ["la clippers", "clippers", "klipers", "los adzeles klipers"],
     "New York Knicks": ["ny knicks", "knicks", "niou giork niks", "niks"],
@@ -291,6 +311,7 @@ _PHRASES_IT: list[tuple[str, str]] = [
     (r"\bπρέμιερ\s+λιγκ\b", "Premier League"), (r"\bευρωλίγκα\b", "Eurolega"),
     (r"\bολυμπιακός\b", "Olympiacos"), (r"\bπαναθηναϊκός\b", "Panathinaikos"),
     (r"\b(?:футбол|хоккей|баскетбол|волейбол|теннис|гандбол|прямой\s+эфир|пряко|на\s+живо|во\s+живо|наживо)\b\.?", ""),
+    (r"\bкупа\s+италия\b", "Coppa Italia"),
     (r"\bлига\s+чемпионов\b", "Champions League"), (r"\bлига\s+европы\b", "Europa League"),
     (r"\bкубок\s+мира\b", "Coppa del Mondo"), (r"\bнхл\b", "NHL"), (r"\bнба\b", "NBA"),
     (r"\bvoleybol\b", "Pallavolo"), (r"\bbasketbol\b", "Basket"), (r"\bfutbol\b", "Calcio"), (r"\bcanl[ıi]\b", ""),
@@ -303,7 +324,6 @@ _PHRASES_IT: list[tuple[str, str]] = [
     (r"\bskoky\s+na\s+ly[žz][íi]ch\b|\bsaut\s+[àa]\s+ski\b|\bskispringen\b", "Salto con gli Sci"),
     (r"\bseversk[áa]\s+kombinace\b|\bcombin[ée]\s+nordique\b|\bnordische\s+kombination\b", "Combinata Nordica"),
     (r"\bb[ěe]h\s+na\s+ly[žz][íi]ch\b|\bski\s+de\s+fond\b|\blanglauf\b", "Sci di Fondo"),
-    # FIX: rimuove anche l'articolo tedesco "der" prima di Herren/Männer/Damen/Frauen
     (r"\b(?:der\s+)?(?:herren|m[äa]nner|mu[šs]karci|mu[žz]i)\b", "uomini"),
     (r"\b(?:der\s+)?(?:damen|frauen|[žz]ene|[žz]eny)\b", "donne"),
     (r"\b[čc]tvrtfin[áa]le\b|\bviertelfinale\b|\bquarter-?final\w*\b|\bčetvrtfinale\b", "Quarti di finale"),
@@ -361,15 +381,16 @@ CX_TROFEE_RE = re.compile(
     re.I,
 )
 
-CX_CALENDAR_26_27: dict[str, tuple[str, str]] = {
-    "2026-12-23": ("Loenhout", "Ciclocross • X2O Trofee Azencross"),
-    "2026-12-25": ("Heusden-Zolder", "Ciclocross • Superprestige"),
-    "2026-12-26": ("Gavere", "Coppa del Mondo di Ciclocross"),
-    "2026-12-27": ("Namur", "Coppa del Mondo di Ciclocross"),
-    "2026-12-29": ("Besançon", "Coppa del Mondo di Ciclocross"),
-    "2026-12-30": ("Diegem", "Ciclocross • Superprestige"),
-    "2027-01-01": ("Baal", "Ciclocross • X2O Trofee GP Sven Nys"),
-    "2027-01-03": ("Zonhoven", "Coppa del Mondo di Ciclocross"),
+# (città, competizione, (ora_w, min_w), (ora_m, min_m)) — ora Europe/Rome
+CX_CALENDAR_26_27: dict[str, tuple[str, str, tuple[int, int], tuple[int, int]]] = {
+    "2026-12-23": ("Loenhout", "Ciclocross • X2O Trofee Azencross", (13, 45), (15, 0)),
+    "2026-12-25": ("Heusden-Zolder", "Ciclocross • Superprestige", (13, 40), (15, 10)),
+    "2026-12-26": ("Gavere", "Coppa del Mondo di Ciclocross", (13, 40), (15, 10)),
+    "2026-12-27": ("Namur", "Coppa del Mondo di Ciclocross", (13, 40), (15, 10)),
+    "2026-12-29": ("Besançon", "Coppa del Mondo di Ciclocross", (13, 40), (15, 10)),
+    "2026-12-30": ("Diegem", "Ciclocross • Superprestige", (18, 30), (20, 0)),
+    "2027-01-01": ("Baal", "Ciclocross • X2O Trofee GP Sven Nys", (13, 45), (15, 0)),
+    "2027-01-03": ("Zonhoven", "Coppa del Mondo di Ciclocross", (13, 40), (15, 10)),
 }
 
 _PROTECT_HYPHEN_RE = re.compile(
@@ -399,7 +420,6 @@ _UNTRACKED_SPORT_RE = re.compile(
     re.I,
 )
 
-# FIX: blocca documentari/rubriche/episodi che menzionano "NBA" o "Calcio" nella descrizione
 _DOCU_MAG_TITLE_RE = re.compile(
     r"^(?:ep(?:isodio)?\.?\s*\d+|speciale\b|storie\s+di\b|pi[uù]\s+di\s+una\s+promessa\b|"
     r"generazione\s+olimpia\b|il\s+viaggio\s+di\b|oltre\s+l'oro\b|the\s+story\s+of\b|"
@@ -436,6 +456,17 @@ _CYMRU_CLUBS_RE = re.compile(
 
 _IT_VOLLEY_UNAMBIG_RE = re.compile(
     r"\b(?:civitanova|lube\s+civitanova|conegliano|scandicci|novara|chieri|vallefoglia|grottazzolina|cisterna\s+volley|powervolley)\b",
+    re.I,
+)
+
+_NBA_GLEAGUE_RE = re.compile(
+    r"\b(?:g[\s-]*league|osceola\s+magic|westchester\s+knicks|south\s+bay\s+lakers|austin\s+spurs|"
+    r"delaware\s+blue\s+coats|long\s+island\s+nets|maine\s+celtics|raptors\s+905|santa\s+cruz\s+warriors|"
+    r"texas\s+legends|wisconsin\s+herd|windy\s+city\s+bulls|motor\s+city\s+cruise|grand\s+rapids\s+gold|"
+    r"memphis\s+hustle|oklahoma\s+city\s+blue|stockton\s+kings|salt\s+lake\s+city\s+stars|valley\s+suns|"
+    r"rip\s+city\s+remix|iowa\s+wolves|sioux\s+falls\s+skyforce|birmingham\s+squadron|greensboro\s+swarm|"
+    r"college\s+park\s+skyhawks|capital\s+city\s+go-?go|cleveland\s+charge|indiana\s+mad\s+ants|"
+    r"mexico\s+city\s+capitanes|san\s+diego\s+clippers|rio\s+grande\s+valley\s+vipers)\b",
     re.I,
 )
 
@@ -508,6 +539,7 @@ def norm_team(raw: str, sport: str = "") -> str:
     s = _TEAM_COMP_PREFIX_RE.sub(" ", s)
     s = re.sub(r"^(?:kfc\s+)?(?:bbl|wbbl|live:?|diretta:?|nba|nfl|nhl|calcio|football|basket|volley|rugby|handball)\s+", "", s).strip()
     s = SPONSOR_STRIP_RE.sub(" ", s)
+    s = re.sub(r"\b(?:di\s+(?:pallanuoto|calcio|basket|pallavolo|pallamano|rugby)|pallanuoto|water\s*polo)\b", " ", s)
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     s = s.replace("ß", "ss").replace("đ", "d").replace("ø", "o").replace("ł", "l").replace("ı", "i")
     for pat, repl in _PROTECTED_COMPOUNDS:
@@ -659,7 +691,11 @@ def detect_subdisc(sport: str, text: str) -> str:
 
 def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
     low = f"{title} {raw_text}".lower()
+    if sport == "NBA" and _NBA_GLEAGUE_RE.search(low):
+        return "NBA G League"
     if sport == "Basket":
+        if _NBA_GLEAGUE_RE.search(low):
+            return "NBA G League"
         if re.search(r"\b(?:basketball\s+champions\s+league|krep[šs]inio\s+[čc]empion[ųu]\s+lyga|\bbcl\b)\b", low):
             return "Basketball Champions League"
         if re.search(r"\b(?:eurolega|euroleague)\b", low):
@@ -716,10 +752,15 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "EIHL (UK)"
         if re.search(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice)\b", low):
             return "ICE Hockey League"
+        if re.search(r"\b(?:shl|svenska\s+hockeyligan)\b", low):
+            return "SHL"
     if sport == "Pallanuoto" and "sardinia cup" in low:
         return "Sardinia Cup"
-    if sport == "Tennis" and re.search(r"\bsix\s+kings(?:\s+slam)?\b", low):
-        return "Six Kings Slam"
+    if sport == "Tennis":
+        if re.search(r"\bsix\s+kings(?:\s+slam)?\b", low):
+            return "Six Kings Slam"
+        if re.search(r"\bunited\s+cup\b", low):
+            return "United Cup"
     if sport == "Cricket":
         if re.search(r"\b(?:bbl|big\s+bash|sydney|brisbane|perth|melbourne|hobart|adelaide)\b", low):
             return "Big Bash League"
@@ -808,6 +849,9 @@ def extract_venue_tokens(text: str, sport: str = "") -> set[str]:
         if v in low:
             key = v.replace("-", " ")
             tokens.add(_VENUE_ALIAS_MAP.get(key, key))
+    if sport == "Ciclismo" and re.search(r"\b(?:x2o|badkamers|sven\s+nys|cyclo[\s-]*cross|ciclo[\s-]*cross)\b", low):
+        if re.search(r"\bball\b", low):
+            tokens.add("baal")
     return tokens
 
 
@@ -887,18 +931,15 @@ def classify_sport(
     t_all = f"{title} {full_text} {tl}".lower() if sport_only else tl_all
     ch_low = (channel_name or "").lower()
 
-    # FIX: scarta subito documentari/rubriche/episodi (es. Luigi Suigo, Ep.21, Generazione Olimpia)
     if _DOCU_MAG_TITLE_RE.search(title.strip()):
         return None
 
     tl_noboxing = re.sub(r"\bboxing\s+day\b", " ", tl_all)
     t_noboxing = re.sub(r"\bboxing\s+day\b", " ", t_all)
 
-    # Guardia anti-overflow Sky UK
     if _SOCCER_DIV_GUARD_RE.search(tl_noboxing) and not _NON_SOCCER_CHAMP_CTX_RE.search(tl_noboxing):
         return "Calcio"
 
-    # 1) Canali iper-tematici
     if "sky sports darts" in ch_low:
         return "Snooker & Darts"
     if "sky sports cricket" in ch_low or "willow" in ch_low:
@@ -911,7 +952,7 @@ def classify_sport(
         return "Motorsport"
     if "sky sport tennis" in ch_low or "sky sports tennis" in ch_low or "supertennis" in ch_low or "tennis channel" in ch_low:
         return "Tennis"
-    if "lba tv" in ch_low:
+    if "lba tv" in ch_low or "lnp pass" in ch_low:
         return "Basket"
     if "lega volley" in ch_low or "vbtv" in ch_low:
         return "Pallavolo"
@@ -920,23 +961,18 @@ def classify_sport(
             return "NBA"
         return "Basket"
 
-    # 2) Guard esplicito su titoli di sport non tracciati
     if _UNTRACKED_SPORT_RE.search(tl_noboxing):
         return None
 
-    # FIX: Sci Alpino prima di Cricket (evita che "Odi" = Marco Odermatt matchi "ODI"!)
     if re.search(r"\b(?:sci\s+alpino|ski\s+alpin|alpine\s+ski\w*|sci\s*[-–]\s*coppa\s+del\s+mondo|odermatt|discesa\s+libera|slalom\s+gigante|super[\s-]*g)\b", tl_noboxing):
         return "Sci Alpino"
 
-    # FIX: club italiani inequivocabili di Pallavolo (es. "Civitanova - Trentino" -> mai Snooker!)
     if _IT_VOLLEY_UNAMBIG_RE.search(tl_noboxing):
         return "Pallavolo"
 
-    # 3) NBA esplicito ("\bnba\b") prima di Basket generico
     if re.search(r"\bnba\b", tl_all) and not re.search(r"\b(?:eurolega|euroleague|acb|lba|endesa)\b", tl_noboxing):
         return "NBA"
 
-    # 4) Sport espliciti sul TITOLO
     if _BASKET_BBL_NBL_RE.search(tl_all) or _BASKET_BBL_NBL_RE.search(t_all):
         return "Basket"
     if re.search(
@@ -957,17 +993,16 @@ def classify_sport(
         return "Golf"
     if re.search(r"\b(?:formula\s*[123e]|\bf[123]\b|frec\b|motogp|moto\s*[23]|wsbk|superbike|wrc|rallye?|dakar|indycar|nascar|x-?trial|mlmc|ciar)\b", tl_noboxing):
         return "Motorsport"
-    if re.search(r"\b(?:six\s+kings\s+slam|six\s+kings|tennis|tenis|atp|wta|wimbledon|roland\s+garros|australian\s+open|us\s+open|davis\s+cup)\b", tl_noboxing):
+    if re.search(r"\b(?:six\s+kings\s+slam|six\s+kings|united\s+cup|tennis|tenis|atp|wta|wimbledon|roland\s+garros|australian\s+open|us\s+open|davis\s+cup)\b", tl_noboxing):
         return "Tennis"
     if re.search(r"\b(?:swimming|nuoto|natation|schwimmen)\b", t_noboxing):
         return "Nuoto"
     if CX_TROFEE_RE.search(t_noboxing):
         return "Ciclismo"
-    if re.search(r"\b(?:world\s+juniors?|iihf\s+u-?20|mondiali\s+hockey\s+u20|pwhl|nhl|icehl|ice\s+hockey\s+league|win2day\s+ice|eihl|elite\s+ice\s+hockey|spengler\s*(?:cup|kupa)|(?:la|los\s+angeles)\s+kings)\b", t_noboxing):
+    if re.search(r"\b(?:world\s+juniors?|iihf\s+u-?20|mondiali\s+hockey\s+u20|pwhl|nhl|shl|svenska\s+hockeyligan|icehl|ice\s+hockey\s+league|win2day\s+ice|eihl|elite\s+ice\s+hockey|spengler\s*(?:cup|kupa)|(?:la|los\s+angeles)\s+kings)\b", t_noboxing):
         return "Hockey su ghiaccio"
     if re.search(r"\b(?:nfl|red\s*zone|hawai'?i\s+bowl|college\s+football|ncaaf|american\s+football|football\s+americano)\b", t_noboxing):
         return "Football Americano"
-    # FIX: "ODI" riconosciuto solo in maiuscolo o con contesto cricket esplicito (no "Odi" di Odermatt!)
     if re.search(r"\b(?:big\s*bash|super\s+smash|test\s+(?:match|series)|boxing\s+day\s+test|t20i?|brisbane\s+heat|adelaide\s+strikers)\b", t_all) or (
         re.search(r"\bODI\b", f"{title} {full_text}") and not re.search(r"\b(?:sci|ski|fis|odermatt|slalom)\b", t_all)
     ):
