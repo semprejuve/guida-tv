@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T17:51:30.684814Z",
-  "sample_count": 278,
+  "generated_at_utc": "2026-12-30T18:45:05.859495Z",
+  "sample_count": 277,
   "rejected": [
     {
       "date": "2026-12-30",
@@ -213,8 +213,8 @@
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:30",
+      "date": "2026-12-30",
+      "time": "19:30",
       "sport": "Basket",
       "title": "FIBA World Basketball",
       "channel": "Alkass 1 (EN)",
@@ -223,8 +223,8 @@
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:30",
+      "date": "2026-12-30",
+      "time": "19:30",
       "sport": "Basket",
       "title": "FIBA World Basketball",
       "channel": "Alkass 4 (EN)",
@@ -237,19 +237,19 @@
       "time": "15:30",
       "sport": "Basket",
       "title": "FIBA World Basketball",
-      "channel": "Alkass 2 (EN)",
+      "channel": "Alkass 1 (EN)",
       "country": "MENA",
       "source": "epg:MENA",
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-30",
-      "time": "07:30",
+      "date": "2026-12-31",
+      "time": "15:30",
       "sport": "Basket",
-      "title": "UAE Basketball League",
-      "channel": "Abu Dhabi Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "FIBA World Basketball",
+      "channel": "Alkass 4 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
       "reason": "low_quorum"
     },
     {
@@ -464,16 +464,6 @@
     },
     {
       "date": "2026-12-30",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Northern Ireland Open: Finale: Kyren Wilson – Jak Jones",
-      "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2026-12-30",
       "time": "10:45",
       "sport": "Snooker & Darts",
       "title": "Snooker: Scottish Open: Finale",
@@ -497,6 +487,16 @@
       "time": "16:15",
       "sport": "Snooker & Darts",
       "title": "Snooker: UK Championship: Finale",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "22:45",
+      "sport": "Ciclismo",
+      "title": "Radsport: Saisonrückblick donne",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -1084,16 +1084,6 @@
     },
     {
       "date": "2026-12-30",
-      "time": "02:00",
-      "sport": "Boxe",
-      "title": "Boks: BKFC Fight Night: Myrtle Beach - waga kogucia: Keith Richardson - Joshua Oxendine",
-      "channel": "FightKlub PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-30",
       "time": "09:55",
       "sport": "Boxe",
       "title": "Boks: Gala MVP w Orlando",
@@ -1128,26 +1118,6 @@
       "sport": "Boxe",
       "title": "Boks: BKFC KnuckleMania VI w Filadelfii",
       "channel": "FightKlub PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:10",
-      "sport": "Boxe",
-      "title": "Boks: MB Boxing Night 30: The Battle Of Legnica - waga średnia: Karol Welter - John Serunjogi",
-      "channel": "TVP Sport",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:50",
-      "sport": "Boxe",
-      "title": "Boks: Walka o pas WBC World w Las Vegas - waga półśrednia: Ryan Garcia - Conor Benn",
-      "channel": "TVP Sport",
       "country": "Polonia",
       "source": "epg:Polonia",
       "reason": "missing_live_tag"
@@ -1247,6 +1217,16 @@
       "time": "00:00",
       "sport": "Boxe",
       "title": "Boks: Wbc: Pacquiao – Barrios",
+      "channel": "Arena Sport 8 HR",
+      "country": "Croazia",
+      "source": "epg:Croazia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "00:00",
+      "sport": "Boxe",
+      "title": "Boks: Wba Svjetsko Prvenstvo: Bailey – Bermudez",
       "channel": "Arena Sport 8 HR",
       "country": "Croazia",
       "source": "epg:Croazia",
@@ -1660,6 +1640,16 @@
       "channel": "CBS Sports Golazo",
       "country": "USA",
       "source": "epg:USA",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Basket",
+      "title": "Türkiye Sigorta Basket Süper Ligi",
+      "channel": "beIN Sports Haber",
+      "country": "Turchia",
+      "source": "epg:Turchia",
       "reason": "block_keyword"
     },
     {

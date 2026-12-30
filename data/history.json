@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T17:51:30.684814Z",
+  "updated_at_utc": "2026-12-30T18:45:05.859495Z",
   "retention_days": 30,
-  "count": 503,
+  "count": 504,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1314,6 +1314,10 @@
     {
       "sig": "nba|houstonrockets-losangeleslakers|",
       "start_utc": "2026-12-30T03:30:00Z"
+    },
+    {
+      "sig": "basket|fibaworldbasketball|",
+      "start_utc": "2026-12-30T07:30:00Z"
     },
     {
       "sig": "cricket|inghilterra-sudafrica|d5",

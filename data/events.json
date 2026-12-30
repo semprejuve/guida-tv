@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T17:51:30.684814Z",
+  "generated_at_utc": "2026-12-30T18:45:05.859495Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 175,
+  "count": 176,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -77,18 +77,6 @@
       "note": "Record: Montreal Canadiens (20-13-8) vs Columbus Blue Jackets (19-18-2) • Impianto: Bell Centre (Montreal)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
@@ -362,12 +350,6 @@
       "broadcasts": [
         {
           "channel_id": "estonia_go3_sport_1_ee",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -801,6 +783,41 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:fibaworldbasketball",
+      "start_utc": "2026-12-30T07:30:00Z",
+      "end_utc_est": "2026-12-30T09:35:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "08:30",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "FIBA World Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "mena_alkass_1_en",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "mena_alkass_4_en",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "cricket:2026-12-30:perthscorchers-sydneythunder",
       "start_utc": "2026-12-30T08:15:00Z",
       "end_utc_est": "2026-12-30T13:15:00Z",
@@ -980,22 +997,16 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_darts",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -3766,7 +3777,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "estonia_go3_sport_1_ee",
@@ -4861,7 +4872,7 @@
       "home": "Mississippi",
       "away": "USC",
       "venue": "Allegiant Stadium",
-      "note": "Bowl/Playoff: Las Vegas Bowl • Record: #21 Mississippi (8-4) vs #12 USC (9-3) • Impianto: Allegiant Stadium (Las Vegas)",
+      "note": "Bowl/Playoff: Las Vegas Bowl Presented by AWM • Record: #21 Mississippi (8-4) vs #12 USC (9-3) • Impianto: Allegiant Stadium (Las Vegas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
