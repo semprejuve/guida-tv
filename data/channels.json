@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:45:39.229418+00:00",
+  "generated_at_utc": "2026-12-30T21:48:56.926458+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -829,7 +829,7 @@
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.a1.bg/max-sport"
+      "link": "https://maxsport.live/"
     },
     {
       "id": "bulgaria_max_sport_2",
@@ -839,7 +839,7 @@
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.a1.bg/max-sport"
+      "link": "https://maxsport.live/"
     },
     {
       "id": "bulgaria_max_sport_3",
@@ -849,7 +849,7 @@
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.a1.bg/max-sport"
+      "link": "https://maxsport.live/"
     },
     {
       "id": "bulgaria_max_sport_4",
@@ -859,7 +859,7 @@
       "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
-      "link": "https://www.a1.bg/max-sport"
+      "link": "https://maxsport.live/"
     },
     {
       "id": "bulgaria_ring_bg",
@@ -1010,6 +1010,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.tsn.ca/live"
+    },
+    {
+      "id": "canada_tsn_plus",
+      "name": "TSN+",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tsn.ca/tsnplus"
     },
     {
       "id": "corea_del_sud_chzzk",
@@ -1540,6 +1550,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://go3.tv/sport"
+    },
+    {
+      "id": "europa_euroleague_tv",
+      "name": "EuroLeague TV",
+      "country": "Europa",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://tv.euroleague.net/"
     },
     {
       "id": "europa_eurovision_sport",
@@ -3516,7 +3536,7 @@
       "name": "Como TV",
       "country": "Italia",
       "tz": "Europe/Rome",
-      "tier": "pay",
+      "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tv.comofootball.com/"
@@ -3710,6 +3730,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.lbatv.com/"
+    },
+    {
+      "id": "italia_lnp_pass",
+      "name": "LNP Pass",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://lnppass.legapallacanestro.com/"
     },
     {
       "id": "italia_la7",
@@ -4140,6 +4170,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.supertennis.tv/"
+    },
+    {
+      "id": "italia_tv33",
+      "name": "TV33",
+      "country": "Italia",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.tv33.it/"
     },
     {
       "id": "italia_tv8",
@@ -7482,6 +7522,16 @@
       "link": "https://www.espn.com/watch/"
     },
     {
+      "id": "usa_espn_plus",
+      "name": "ESPN+",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://plus.espn.com/"
+    },
+    {
       "id": "usa_espn2",
       "name": "ESPN2",
       "country": "USA",
@@ -7552,6 +7602,16 @@
       "link": "https://athome.fandango.com/"
     },
     {
+      "id": "usa_flobikes",
+      "name": "FloBikes",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.flobikes.com/"
+    },
+    {
       "id": "usa_mlb_network",
       "name": "MLB Network",
       "country": "USA",
@@ -7620,6 +7680,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://pluto.tv/"
+    },
+    {
+      "id": "usa_prime_video_us",
+      "name": "Prime Video US",
+      "country": "USA",
+      "tz": "America/New_York",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.amazon.com/gp/video/sports"
     },
     {
       "id": "usa_tnt",
