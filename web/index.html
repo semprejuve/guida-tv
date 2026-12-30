@@ -30,39 +30,6 @@
       --body-grad:linear-gradient(180deg,#14181f 0%,var(--bg) 380px);
       --btn-grad:linear-gradient(135deg,#0891b2,#059669);
     }
-    body[data-palette="slate"] {
-      --bg:#0b1120; --surface:#131c31; --surface-solid:#131c31; --surface-alt:#1b2742; --surface-hover:#243356;
-      --border:#253454; --border-strong:#374c78; --text:#e2e8f0; --title-color:#f0f9ff; --text-dim:#cbd5e1; --muted:#94a3b8;
-      --blue:#38bdf8; --blue-light:#7dd3fc; --blue-bg:rgba(56,189,248,.14); --blue-border:rgba(56,189,248,.4);
-      --free:#34d399; --free-bg:rgba(16,185,129,.15); --free-border:rgba(52,211,153,.4);
-      --pay:#a5b4fc; --pay-bg:rgba(99,102,241,.16); --pay-border:rgba(129,140,248,.42);
-      --dazn-bg:rgba(56,189,248,.14); --dazn-border:rgba(56,189,248,.45); --dazn-text:#7dd3fc;
-      --header-bg:linear-gradient(135deg,#070d1b 0%,#0f2042 52%,#0c324a 100%);
-      --body-grad:linear-gradient(180deg,#0f1c38 0%,var(--bg) 420px);
-      --btn-grad:linear-gradient(135deg,#0284c7,#059669);
-    }
-    body[data-palette="emerald"] {
-      --bg:#0b1412; --surface:#12201c; --surface-solid:#12201c; --surface-alt:#192d27; --surface-hover:#223c35;
-      --border:#244239; --border-strong:#346053; --text:#cce6dc; --title-color:#6ee7b7; --text-dim:#a7d3c3; --muted:#7ab09c;
-      --blue:#10b981; --blue-light:#6ee7b7; --blue-bg:rgba(16,185,129,.15); --blue-border:rgba(52,211,153,.44);
-      --free:#fde047; --free-bg:rgba(250,204,21,.13); --free-border:rgba(250,204,21,.4);
-      --pay:#7dd3fc; --pay-bg:rgba(56,189,248,.15); --pay-border:rgba(125,211,252,.4);
-      --dazn-bg:rgba(110,231,183,.14); --dazn-border:rgba(110,231,183,.45); --dazn-text:#6ee7b7;
-      --header-bg:linear-gradient(135deg,#07100e 0%,#102923 55%,#13382e 100%);
-      --body-grad:linear-gradient(180deg,#0f1f1b 0%,var(--bg) 380px);
-      --btn-grad:linear-gradient(135deg,#059669,#0d9488);
-    }
-    body[data-palette="amber"] {
-      --bg:#14110e; --surface:#1e1915; --surface-solid:#1e1915; --surface-alt:#2a231c; --surface-hover:#382e24;
-      --border:#3d3228; --border-strong:#574738; --text:#ebdcc8; --title-color:#fcd34d; --text-dim:#d8c4aa; --muted:#a69279;
-      --blue:#f59e0b; --blue-light:#fcd34d; --blue-bg:rgba(245,158,11,.15); --blue-border:rgba(251,191,36,.44);
-      --free:#4ade80; --free-bg:rgba(74,222,128,.13); --free-border:rgba(74,222,128,.38);
-      --pay:#fda4af; --pay-bg:rgba(244,63,94,.14); --pay-border:rgba(253,164,175,.4);
-      --dazn-bg:rgba(251,191,36,.14); --dazn-border:rgba(251,191,36,.45); --dazn-text:#fcd34d;
-      --header-bg:linear-gradient(135deg,#100d0a 0%,#261e16 55%,#382714 100%);
-      --body-grad:linear-gradient(180deg,#1a1511 0%,var(--bg) 380px);
-      --btn-grad:linear-gradient(135deg,#d97706,#b45309);
-    }
 
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--body-grad); color:var(--text); line-height:1.48; padding-bottom:74px; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -638,10 +605,7 @@
 
     const PALETTES=[
       {id:"graphite",label:"Graphite",dot:"#f97316"},
-      {id:"carbon",label:"Carbon Steel",dot:"#22d3ee"},
-      {id:"slate",label:"Dark Slate",dot:"#38bdf8"},
-      {id:"emerald",label:"Emerald Broadcast",dot:"#6ee7b7"},
-      {id:"amber",label:"Amber Editorial",dot:"#fcd34d"}
+      {id:"carbon",label:"Carbon Steel",dot:"#22d3ee"}
     ];
     const TV_VIEWS=[
       {id:"cards",label:"⊞ Schede"},
