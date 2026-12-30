@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T22:03:51.057048Z",
-  "sample_count": 271,
+  "generated_at_utc": "2026-12-30T22:07:10.763095Z",
+  "sample_count": 269,
   "rejected": [
     {
       "date": "2026-12-30",
@@ -506,16 +506,6 @@
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
-      "title": "Premier League, Diretta Gol 18a giornata",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
@@ -590,26 +580,6 @@
       "channel": "Canal+ Foot",
       "country": "Francia",
       "source": "tvsports_fr",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "sport": "Calcio",
-      "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "23:45",
-      "sport": "Calcio",
-      "title": "Calcio | Pagosmio Kypello K17 | Gallia – Italia | V' Imitelikos",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
       "reason": "strict_no_fixture"
     },
     {
@@ -753,24 +723,34 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
+      "date": "2026-12-30",
+      "time": "23:15",
+      "sport": "Calcio",
+      "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
+      "date": "2026-12-31",
+      "time": "03:35",
+      "sport": "Calcio",
+      "title": "Paolo Maldini",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Atalanta - Mjällby",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2027-01-01",
@@ -997,6 +977,26 @@
       "time": "19:00",
       "sport": "Salto con gli Sci",
       "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1651,26 +1651,6 @@
       "country": "Turchia",
       "source": "epg:Turchia",
       "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "16:00",
-      "sport": "Pallavolo",
-      "title": "League | Olympiacos – Kifisia | 9i Agonistiki",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "18:30",
-      "sport": "Pallavolo",
-      "title": "League | Foinikas Syrou – Panionios | 10i Agonistiki | Redi",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "history_replay"
     },
     {
       "date": "2026-12-31",
