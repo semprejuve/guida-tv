@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 22:29",
+  "aggiornato": "30/12/2026 22:36",
   "totale": 30,
   "notizie": [
+    {
+      "titolo": "Nove volte Milano, il capolavoro è di Banchi",
+      "riassunto": "Nove di fila. L’Olimpia vince anche a Bologna, si prende il derby italiano di Eurolega e allunga la striscia europea più lunga della sua storia. Finisce 84-100. Milano parte forte, tocca il +18 a inizio ripresa e poi soffre. La Virtus risale fino al meno 3 con Carr e Frazier. A ottobre questa squadra si sarebbe sciolta.",
+      "url": "https://sportando.basketball/virtus-bologna-olimpia-milano-risultato-cronaca-euroleague-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "22:31",
+      "ts": 1798666260
+    },
     {
       "titolo": "Napoli Basketball, coach Repesa: “I ragazzi danno il 200% ma sono stanchi”",
       "riassunto": "Il commento di coach Jasmin Repesa nell’immediato post partita di Napoli Basketball e Neptunas Klaipeda, vinta 82-73. “Congratulazioni a giocatori, staff e società per il raggiungimento di un obiettivo importante, oggi ci siamo assicurati almeno il secondo posto nel girone. Ovviamente faremo il possibile per chiudere al primo posto.",
@@ -349,18 +361,6 @@
       "data_str": "29/12/2026",
       "ora_str": "11:00",
       "ts": 1798538400
-    },
-    {
-      "titolo": "Virtus Costa Bologna, la carica di Frazier: \"Siamo affamati e abbiamo la faccia tosta per giocarcela con chiunque\"",
-      "riassunto": "Virtus Costa Bologna, la carica di Frazier: \"Siamo affamati e abbiamo la faccia tosta per giocarcela con chiunque\" Lega Basket Serie A",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbS0xUG94RmRBdS1vdm4wN3VzSDk3djg5RmhSeUtLcjEwSXljZnZ5U29JQkNQNkJNWDYwU2tUQm82RDIzTUExamVZVkYwNVk4azNWQnlQcWdDc3BZa3NOOGcyVQ?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798531200
     }
   ]
 }

@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 22:29",
+  "aggiornato": "30/12/2026 22:36",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "LORENZO D’ARABIA! Musetti doma Djokovic al tie-break del terzo set e vince il Six Kings Slam!",
+      "riassunto": "C’è una sottile, meravigliosa ironia nel modo in cui Lorenzo Musetti ha scelto di chiudere il suo 2026. Approdato a Riad quasi in punta di piedi, ripescato in extremis dopo il forfait di Alex de Minaur e costretto a rinunciare al Natale in famiglia per inseguire un invito dorato, il carrarino si è preso l’intera scena sul cemento indoor...",
+      "url": "https://www.oasport.it/2026/12/lorenzo-darabia-musetti-doma-djokovic-al-tie-break-del-terzo-set-e-vince-il-six-kings-slam/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:28",
+      "ts": 1798666107
+    },
     {
       "titolo": "Napoli Basketball, coach Repesa: “I ragazzi danno il 200% ma sono stanchi”",
       "riassunto": "Il commento di coach Jasmin Repesa nell’immediato post partita di Napoli Basketball e Neptunas Klaipeda, vinta 82-73. “Congratulazioni a giocatori, staff e società per il raggiungimento di un obiettivo importante, oggi ci siamo assicurati almeno il secondo posto nel girone. Ovviamente faremo il possibile per chiudere al primo posto.",
@@ -29,7 +41,7 @@
     {
       "titolo": "Quanti soldi ha guadagnato Musetti al Six Kings? Assegno superiore a tutti gli Slam! E il valore della racchetta d’oro…",
       "riassunto": "Lorenzo Musetti ha vinto il Six Kings Slam, il prestigioso torneo di esibizione andato in scena sul cemento di Riad (Arabia Saudita).",
-      "url": "https://www.oasport.it/2026/12/musetti/",
+      "url": "https://www.oasport.it/2026/12/quanti-soldi-ha-guadagnato-musetti-al-six-kings-assegno-superiore-a-tutti-gli-slam-e-il-valore-della-racchetta-doro/",
       "fonte": "OA Sport • Tennis",
       "categoria": "🏅 Sport Individuali",
       "sotto_categoria": "Tennis",
@@ -265,18 +277,6 @@
       "data_str": "30/12/2026",
       "ora_str": "17:45",
       "ts": 1798649105
-    },
-    {
-      "titolo": "Jannik Sinner risponde alle domande dei fan: “Mi piacerebbe essere invisibile. Tendo a semplificare molto le cose”",
-      "riassunto": "Jannik Sinner continua a sfruttare il tanto tempo libero a disposizione in questo periodo e, in attesa di tornare in campo non appena avrà completato il suo processo di riabilitazione dopo l’operazione al ginocchio del 24 novembre, ha risposto ad alcune domande dei fan sul popolare social network cinese RedNote dando continuità dunque...",
-      "url": "https://www.oasport.it/2026/12/jannik-sinner-risponde-alle-domande-dei-fan-mi-piacerebbe-essere-invisibile-tendo-a-semplificare-molto-le-cose/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "17:41",
-      "ts": 1798648867
     },
     {
       "titolo": "MotoGP, Ducati si è guadagnata ‘il diritto di fallire’. Dopo un lustro di trionfi, non vincere nel 2027 non sarebbe un dramma",
@@ -519,6 +519,18 @@
       "ts": 1798621573
     },
     {
+      "titolo": "Pallamano, Bob Hanning: “Contento per la prova della squadra contro la Croazia, dobbiamo lavorare su un aspetto”",
+      "riassunto": "Un’amichevole vinta di fatto in trasferta, che fornisce indicazioni e positività per il prosieguo del lavoro verso gli imminenti Mondiali 2027.",
+      "url": "https://www.oasport.it/2026/12/pallamano-bob-hanning-dopo-la-vittoria-dellitalia-in-croazia-contento-per-la-prova-della-squadra-dobbiamo-lavorare-sulla-qualita-dei-tiri/",
+      "fonte": "OA Sport • Pallamano",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "09:39",
+      "ts": 1798619965
+    },
+    {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
       "riassunto": "Il titolo iridato vinto da Antonelli ha favorito il Circus a superare il tennis tra gli sport più seguiti dai giovani italiani nel 2026",
       "url": "https://www.formulapassion.it/f1/f1-news/sport-piu-seguiti-in-italia-f1-al-2-posto-tra-under-35-antonelli-sportivo-anno",
@@ -577,18 +589,6 @@
       "data_str": "29/12/2026",
       "ora_str": "23:53",
       "ts": 1798584839
-    },
-    {
-      "titolo": "Verso i Campionati Mondiali 2027 · L'Italia inizia con un sorriso: vittoria in amichevole sulla Croazia a Parenzo",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQkU5bUo5bDNfVXd0RGltVE15X3V5aVE3OW5NUkl1R05sNEpMTUFwdU42RHlBUm5iellaU3huWmc2WkU5S1ZzSTZpVy1LcTQ2SjJxX2diMTZ4alVvZG9rQXRKeDFMQVlYQUNWVVpXM2JOdGdqNS1WTVhFeHhVY0t6aXpudVMyQWJ3Q2lpTFQzTVpfemd0RXNwRWhqNHNhRFFMUGZobzdvUWFVQmc2NWw4dU5fbG56NHBBbEtwRGxDN2F0Tk02elcxcG9KMkVRY0Q4YjBwLWhyUDFSbDluSFU0?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "23:10",
-      "ts": 1798582209
     },
     {
       "titolo": "Basket: Maxima Roma esagerata contro il Siauliai in EuroCup",
@@ -735,16 +735,16 @@
       "ts": 1798481217
     },
     {
-      "titolo": "La pallamano italiana piange la scomparsa di Heinz Gutweniger · Un minuto di silenzio in occasione della gara Italia - Cile",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmpMcXJ6Mklxbko5ZUYxUDhkQ0gzZ0p5RmFYc3N2dzJmOHhUM0ZMcjZFVG5aVmE0VTZKMVlyR09Fa3hJZVQ5OGxrTTdRQjFDbG1BVkNXbENNajJ2b0ZsMmZtZmZNaUkwUVhPcnNjU3NKS3hmMFpRT01vR0FPczhTWXh4bzBzOUtaSU50V3Q1X0VWVE56Z0E?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "titolo": "Pallamano: Italia, buone notizie dall’infermeria. Tre possibili recuperi per i Mondiali 2027",
+      "riassunto": "La marcia d’avvicinamento dell’ Italia della pallamano ai Mondiali 2027 è ufficialmente iniziata con il raduno di Porec, dove il gruppo guidato da Bob Hanning sosterrà peraltro domani, dalle ore 20.30, un test amichevole contro la Croazia padrona di casa.",
+      "url": "https://www.oasport.it/2026/12/pallamano-italia-buone-notizie-dallinfermeria-tre-possibili-recuperi-per-i-mondiali-2027/",
+      "fonte": "OA Sport • Pallamano",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Pallamano",
-      "italia": true,
+      "italia": false,
       "data_str": "28/12/2026",
-      "ora_str": "17:01",
-      "ts": 1798473705
+      "ora_str": "16:28",
+      "ts": 1798471684
     },
     {
       "titolo": "Basket, i migliori italiani della tredicesima giornata di Serie A. Calzavara non evita la sconfitta di Udine, Mannion decisivo",
@@ -853,18 +853,6 @@
       "data_str": "24/12/2026",
       "ora_str": "18:45",
       "ts": 1798134312
-    },
-    {
-      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03eXFoSEx2cjNwSmVrd3MxS19EMkxrX19rOHJaQldzSEhOTm9ZVVgzbFU5UVVfcWxqMW5JNnBJc3kwV2pKeWZFeUlBellzWDRyUWtxaFBnUTVjaDFGeGJV?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": true,
-      "data_str": "24/12/2026",
-      "ora_str": "09:56",
-      "ts": 1798102594
     },
     {
       "titolo": "Nuoto, l’esplosione di Sara Curtis e la crescita a rilento delle nuove leve nel 2026 dell’Italia",
@@ -985,6 +973,18 @@
       "data_str": "21/12/2026",
       "ora_str": "12:30",
       "ts": 1797852617
+    },
+    {
+      "titolo": "Pallamano, Serie A1: Erice resta in vetta, Brixen batte Cassano Magnago",
+      "riassunto": "Penultima giornata di Serie A1 in archivio con la conferma di AC Life Style Erice in controllo dopo un nuovo successo nei confronti di Sirio Toyota Teramo. Brixen Südtirol, dopo la gioia contro Jomi Salerno, resta agganciata alle big grazie all’importante sigillo contro Cassano Magnago.",
+      "url": "https://www.oasport.it/2026/12/pallamano-serie-a1-erice-resta-in-vetta-brixen-batte-cassano-magnago/",
+      "fonte": "OA Sport • Pallamano",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": false,
+      "data_str": "19/12/2026",
+      "ora_str": "22:44",
+      "ts": 1797716653
     },
     {
       "titolo": "Pallamano: Sassari continua la sua marcia in Serie A Gold, Chiaravalle batte Siracusa. Campionato in pausa",

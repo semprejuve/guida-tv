@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T21:26:48.975045Z",
+  "generated_at_utc": "2026-12-30T21:33:58.868620Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 173,
+  "count": 174,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -389,12 +389,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_peacock",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -773,12 +767,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_peacock",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1924,7 +1912,7 @@
       "home": "Coventry City",
       "away": "Brentford",
       "venue": "Coventry Building Society Arena",
-      "note": "Classifica: Coventry City 17ª (16 pt, -19) vs Brentford 7ª (26 pt, +12) • Impianto: Coventry Building Society Arena",
+      "note": "Classifica: Coventry City 17ª (16 pt, -21) vs Brentford 6ª (29 pt, +14) • Impianto: Coventry Building Society Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1983,32 +1971,20 @@
       "home": "Crystal Palace",
       "away": "Bournemouth",
       "venue": "Selhurst Park",
-      "note": "Classifica: Crystal Palace 19ª (13 pt, -16) vs Bournemouth 12ª (23 pt, -1) • Impianto: Selhurst Park (London)",
+      "note": "Classifica: Crystal Palace 20ª (13 pt, -18) vs Bournemouth 10ª (26 pt, +1) • Impianto: Selhurst Park (London)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_6",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "brasile_espn_brasil_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_7_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -2020,13 +1996,7 @@
           "channel_id": "francia_canal_plus_live_6",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_golf",
@@ -2035,46 +2005,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_255",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_6_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_8_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2133,7 +2073,7 @@
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_football",
@@ -2244,7 +2184,7 @@
       "home": "Newcastle",
       "away": "Nottingham Forest",
       "venue": "St. James' Park",
-      "note": "Classifica: Newcastle 9ª (25 pt, +3) vs Nottingham Forest 14ª (18 pt, -6) • Impianto: St. James' Park (Newcastle-upon-Tyne)",
+      "note": "Classifica: Newcastle 9ª (26 pt, +3) vs Nottingham Forest 13ª (19 pt, -6) • Impianto: St. James' Park (Newcastle-upon-Tyne)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2406,6 +2346,29 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:etoilerougebelgrade-euroligueparis",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "end_utc_est": "2026-12-30T21:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:45",
+      "sport": "Basket",
+      "competition": "LNB Pro A (Francia)",
+      "title": "Euroligue Paris - Etoile Rouge Belgrade",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "francia_bein_sports_1_fr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -2623,7 +2586,7 @@
       "home": "Aston Villa",
       "away": "Liverpool",
       "venue": "Villa Park",
-      "note": "Classifica: Aston Villa 6ª (28 pt, +8) vs Liverpool 5ª (30 pt, +7) • Scontro diretto • Impianto: Villa Park (Birmingham)",
+      "note": "Classifica: Aston Villa 7ª (28 pt, +8) vs Liverpool 5ª (30 pt, +7) • Scontro diretto • Impianto: Villa Park (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2825,7 +2788,7 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "venue": "Portman Road",
-      "note": "Classifica: Ipswich Town 20ª (13 pt, -17) vs Chelsea 8ª (26 pt, +3) • Impianto: Portman Road (Ipswich)",
+      "note": "Classifica: Ipswich Town 19ª (13 pt, -17) vs Chelsea 8ª (26 pt, +3) • Impianto: Portman Road (Ipswich)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3050,6 +3013,29 @@
         },
         {
           "channel_id": "usa_nhl_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -4130,29 +4116,6 @@
         },
         {
           "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket Femminile",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -6480,7 +6443,7 @@
       "home": "Leeds United",
       "away": "Everton",
       "venue": "Elland Road",
-      "note": "Classifica: Leeds United 4ª (30 pt, +13) vs Everton 13ª (19 pt, -7) • Impianto: Elland Road (Leeds)",
+      "note": "Classifica: Leeds United 4ª (30 pt, +13) vs Everton 14ª (19 pt, -7) • Impianto: Elland Road (Leeds)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

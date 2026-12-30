@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T21:26:48.975045Z",
+  "updated_at_utc": "2026-12-30T21:33:58.868620Z",
   "retention_days": 30,
-  "count": 504,
+  "count": 505,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1566,6 +1566,10 @@
     {
       "sig": "tennis|premierleague|",
       "start_utc": "2026-12-30T19:30:00Z"
+    },
+    {
+      "sig": "basket|etoilerougebelgrade-euroligueparis|",
+      "start_utc": "2026-12-30T19:45:00Z"
     },
     {
       "sig": "calcio|celtic-dundee|",
