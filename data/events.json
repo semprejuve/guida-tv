@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:20:23.327225Z",
+  "generated_at_utc": "2026-12-30T21:26:48.975045Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 173,
@@ -1924,14 +1924,14 @@
       "home": "Coventry City",
       "away": "Brentford",
       "venue": "Coventry Building Society Arena",
-      "note": "Classifica: Coventry City 16ª (16 pt, -19) vs Brentford 7ª (26 pt, +12) • Impianto: Coventry Building Society Arena",
+      "note": "Classifica: Coventry City 17ª (16 pt, -19) vs Brentford 7ª (26 pt, +12) • Impianto: Coventry Building Society Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "croazia_arena_sport_8_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -1943,19 +1943,7 @@
           "channel_id": "francia_canal_plus_live_7",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_nova_sports_news",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_tennis",
@@ -1964,52 +1952,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_254",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_7_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_1_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "nuova_zelanda_sky_sport_5_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2107,6 +2059,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "rep_ceca_canal_plus_sport_8_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2138,38 +2096,20 @@
       "home": "Fulham",
       "away": "Arsenal",
       "venue": "Craven Cottage",
-      "note": "Classifica: Fulham 18ª (13 pt, -12) vs Arsenal 1ª (38 pt, +14) • Impianto: Craven Cottage (London)",
+      "note": "Classifica: Fulham 18ª (13 pt, -13) vs Arsenal 1ª (41 pt, +15) • Impianto: Craven Cottage (London)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "belgio_play_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_3_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_plus_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
@@ -2184,12 +2124,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "francia_canal_plus_live_1",
           "tier": "pay",
           "pre_game_min": 5,
@@ -2199,19 +2133,7 @@
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_nova_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "inghilterra_sky_sports_football",
@@ -2220,46 +2142,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn_sport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_3_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_251",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_2_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_dazn_2_pt",
@@ -2268,58 +2160,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "serbia_arena_premium_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_2_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_3_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_dazn_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_liga_de_campeones",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_2_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2341,26 +2185,14 @@
       "home": "Manchester Utd",
       "away": "Sunderland",
       "venue": "Old Trafford",
-      "note": "Classifica: Manchester Utd 17ª (14 pt, -12) vs Sunderland 15ª (17 pt, -9) • Impianto: Old Trafford (Manchester)",
+      "note": "Classifica: Manchester Utd 15ª (17 pt, -10) vs Sunderland 16ª (17 pt, -11) • Scontro diretto • Impianto: Old Trafford (Manchester)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "belgio_play_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_5_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -2369,55 +2201,7 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "francia_canal_plus_live_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_canal_plus_live_3",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "islanda_syn_sport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_2_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_252",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_4_mena",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2426,7 +2210,7 @@
           "channel_id": "nuova_zelanda_sky_sport_3_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -2435,40 +2219,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_2_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_4_es",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_4_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_peacock",
@@ -2494,30 +2248,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "albania_supersport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "austria_sky_sport_austria_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
@@ -2527,58 +2257,10 @@
           "channel_id": "francia_canal_plus_live_5",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_nova_sports_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_253",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_5_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_5_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_extra",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

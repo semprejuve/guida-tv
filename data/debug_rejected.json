@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:20:23.327225Z",
+  "generated_at_utc": "2026-12-30T21:26:48.975045Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -594,6 +594,16 @@
     },
     {
       "date": "2026-12-30",
+      "time": "22:22",
+      "sport": "Hockey su ghiaccio",
+      "title": "Tampa Bay vyřadila z týmu kvůli nevhodnému chování svého nejproduktivnějšího hráče Nikitu Kučerova a chystá jeho výměnu do jiného týmu NHL",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
       "time": "00:10",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
@@ -737,16 +747,6 @@
       "time": "06:00",
       "sport": "Calcio",
       "title": "Atalanta - Mjällby",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:45",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
