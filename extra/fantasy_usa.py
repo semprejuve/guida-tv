@@ -6,16 +6,16 @@ from urllib.parse import quote_plus
 from extra.common import (
     ascii_fold,
     clean_desc,
+    dedup_translated,
     enrich_missing_summaries,
     extract_rss_items,
     http_text,
-    jaccard,
     load_transl_cache,
+    looks_italian,
     now_roma,
     parse_pubdate,
     save_transl_cache,
     strip_outlet_suffix,
-    title_tokens,
     translate_text,
     trusted_source,
     write_json_atomic,
@@ -25,7 +25,12 @@ OUTPUT_FILE = "fantasy_usa.json"
 
 TRUSTED_FANTASY_DOMAINS = {"espn.com", "cbssports.com", "sports.yahoo.com", "rotowire.com", "fantasypros.com", "rotoballer.com", "nbcsports.com"}
 FANTASY_KW_RE = re.compile(r"\b(?:fantasy|waiver|sleepers?|start\s*(?:/|and)?\s*sit|rankings?|trade\s+value|buy\s+low|sell\s+high|injury\s+report|questionable|doubtful|lineup|roster|dynasty|ppr|drop|stash)\b", re.I)
-BETTING_SPAM_RE = re.compile(r"\b(?:best\s+bets?|parlay|prop\s+bets?|picks?\s+and\s+predictions?|odds\b|promo\s+code|bonus\s+bet|same\s+game\s+parlay|draftkings|fanduel\s+promo|dfs\s+lineup)\b", re.I)
+BAD_FANTASY_RE = re.compile(
+    r"\b(?:best\s+bets?|parlay|prop\s+bets?|picks?\s+and\s+predictions?|odds\b|promo\s+code|bonus\s+bet|"
+    r"same\s+game\s+parlay|draftkings|fanduel\s+promo|dfs\s+lineup|trophysmack|commemorate\s+your|"
+    r"championship\s+hardware|sponsored|giveaway|nfl\s+power\s+rankings?)\b",
+    re.I,
+)
 
 
 def _categorizza(txt, feed_cat=""):
@@ -47,7 +52,7 @@ def _categorizza(txt, feed_cat=""):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("🎮 Aggiorno Fantasy USA...")
+    print("🎮 Aggiorno Fantasy USA (no TrophySmack, anteprime vere)...")
     sources = [
         ("RotoBaller", "", "https://www.rotoballer.com/feed", False),
         ("FantasyPros", "", "https://www.fantasypros.com/feed/", False),
@@ -56,8 +61,8 @@ def aggiorna():
         ("ESPN • NBA", "🏀 Fantasy NBA", "https://www.espn.com/espn/rss/nba/news", False),
         ("ESPN • MLB", "⚾ Fantasy MLB", "https://www.espn.com/espn/rss/mlb/news", False),
         ("ESPN • NHL", "🏒 Fantasy NHL", "https://www.espn.com/espn/rss/nhl/news", False),
-        ("GN Fantasy NFL", "🏈 Fantasy NFL", "https://news.google.com/rss/search?q=" + quote_plus('fantasy NFL ("start sit" OR waiver OR injury OR rankings OR sleeper OR "buy low") -odds -parlay when:5d') + "&hl=en-US&gl=US&ceid=US:en", True),
-        ("GN Fantasy NBA", "🏀 Fantasy NBA", "https://news.google.com/rss/search?q=" + quote_plus('fantasy NBA (waiver OR injury OR rankings OR sleeper OR stash) -odds -parlay when:5d') + "&hl=en-US&gl=US&ceid=US:en", True),
+        ("GN Fantasy NFL", "🏈 Fantasy NFL", "https://news.google.com/rss/search?q=" + quote_plus('fantasy NFL ("start sit" OR waiver OR injury OR rankings OR sleeper OR "buy low") -odds -parlay -trophysmack when:4d') + "&hl=en-US&gl=US&ceid=US:en", True),
+        ("GN Fantasy NBA", "🏀 Fantasy NBA", "https://news.google.com/rss/search?q=" + quote_plus('fantasy NBA (waiver OR injury OR rankings OR sleeper OR stash) -odds -parlay when:4d') + "&hl=en-US&gl=US&ceid=US:en", True),
     ]
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=9)
@@ -73,7 +78,7 @@ def aggiorna():
             pass
     ex.shutdown(wait=False, cancel_futures=True)
 
-    cutoff_dt = now - timedelta(days=7)
+    cutoff_dt = now - timedelta(days=4)
     candidates = []
     for it in raw_items:
         dt = parse_pubdate(it.get("pub"))
@@ -81,33 +86,42 @@ def aggiorna():
             continue
         title, _ = strip_outlet_suffix(it["title"], is_gn=it["_is_gn"])
         desc_c = clean_desc(it["desc"], title, it["source"], max_len=360)
-        if BETTING_SPAM_RE.search(title) or (not it["_is_gn"] and it["source"] not in ("RotoBaller", "FantasyPros", "CBS Fantasy NFL") and not FANTASY_KW_RE.search(f"{title} {desc_c}")):
+        full = f"{title} {desc_c}"
+        if BAD_FANTASY_RE.search(full):
             continue
-        low = ascii_fold(f"{title} {desc_c}")
-        cat = _categorizza(f"{title} {desc_c}", it["_cat"])
-        score = (0 if it["_is_gn"] else 35) + (18 if re.search(r"\b(?:start\s*(?:/|and)?\s*sit|waiver|rankings?|injury\s+report|sleepers?|trade\s+value)\b", low) else 0) + (20 if len(desc_c) >= 70 else 0)
-        candidates.append({"_raw_title": title, "_raw_desc": desc_c, "url": it["url"], "fonte": it["source"], "categoria": cat, "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()), "_score": score, "_toks": title_tokens(title), "_t_norm": re.sub(r"[^a-z0-9]", "", ascii_fold(title))[:58]})
+        if not it["_is_gn"] and it["source"] not in ("RotoBaller", "FantasyPros", "CBS Fantasy NFL") and not FANTASY_KW_RE.search(full):
+            continue
+        low = ascii_fold(full)
+        cat = _categorizza(full, it["_cat"])
+        score = (0 if it["_is_gn"] else 40) + (18 if re.search(r"\b(?:start\s*(?:/|and)?\s*sit|waiver|rankings?|injury\s+report|sleepers?|trade\s+value)\b", low) else 0) + (20 if len(desc_c) >= 70 else 0)
+        candidates.append({
+            "_raw_title": title, "_raw_desc": desc_c, "url": it["url"], "fonte": it["source"],
+            "categoria": cat, "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"),
+            "ts": int(dt.timestamp()), "_score": score,
+        })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
-    picked, seen_u, seen_t, seen_toks = [], set(), set(), []
+    translated, seen_u = [], set()
     for item in candidates:
-        if item["url"] in seen_u or item["_t_norm"] in seen_t or any(jaccard(item["_toks"], ot) >= 0.55 and abs(ots - item["ts"]) <= 3 * 86400 for ot, ots in seen_toks):
+        if item["url"] in seen_u:
             continue
         seen_u.add(item["url"])
-        seen_t.add(item["_t_norm"])
-        seen_toks.append((item["_toks"], item["ts"]))
-        picked.append(item)
-        if len(picked) >= 45:
+        t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
+        tr_t = t_raw if looks_italian(t_raw) else translate_text(t_raw, transl_cache)
+        tr_d = d_raw if (not d_raw or looks_italian(d_raw)) else translate_text(d_raw, transl_cache)
+        translated.append({
+            "titolo": tr_t, "titolo_orig": "" if tr_t == t_raw else t_raw, "riassunto": tr_d,
+            "url": item["url"], "fonte": item["fonte"], "categoria": item["categoria"],
+            "italia": False, "data_str": item["data_str"], "ora_str": item["ora_str"],
+            "ts": item["ts"], "lingua": "Tradotta IT",
+        })
+        if len(translated) >= 65:
             break
 
-    picked.sort(key=lambda x: x["ts"], reverse=True)
-    results = []
-    for item in picked:
-        t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
-        tr_t = translate_text(t_raw, transl_cache)
-        tr_d = translate_text(d_raw, transl_cache) if d_raw else ""
-        results.append({"titolo": tr_t, "titolo_orig": "" if tr_t == t_raw else t_raw, "riassunto": tr_d, "url": item["url"], "fonte": item["fonte"], "categoria": item["categoria"], "italia": False, "data_str": item["data_str"], "ora_str": item["ora_str"], "ts": item["ts"], "lingua": "Tradotta IT"})
-    enrich_missing_summaries(results, max_fetch=24, transl_cache=transl_cache)
+    deduped = dedup_translated(translated, sim_thr=0.50, window_days=3)
+    deduped.sort(key=lambda x: x["ts"], reverse=True)
+    results = deduped[:35]
+    enrich_missing_summaries(results, max_fetch=26, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🎮 Salvate {len(results)} notizie Fantasy USA in {OUTPUT_FILE}")
+    print(f"🎮 Salvate {len(results)} notizie Fantasy USA pulite in {OUTPUT_FILE}")
