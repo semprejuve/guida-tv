@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T18:45:05.859495Z",
+  "generated_at_utc": "2026-12-30T18:48:49.131351Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -506,70 +506,10 @@
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports+",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Hockey su ghiaccio",
-      "title": "EIHL",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "Scottish Premiership",
-      "channel": "Premier Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Premier League",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Premier League",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
+      "title": "Premier League, Diretta Gol 18a giornata",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
       "reason": "strict_no_fixture"
     },
     {
@@ -753,6 +693,66 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-31",
+      "time": "09:15",
+      "sport": "Calcio",
+      "title": "Liverpool, Football and Music",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Tokyo",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:35",
+      "sport": "Calcio",
+      "title": "Napoli - Club Bruges",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:45",
+      "sport": "Calcio",
+      "title": "Forti come un leone",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Hall of Fame: Cesc Fàbregas",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-30",
       "time": "18:30",
       "sport": "Ciclismo",
@@ -830,16 +830,6 @@
       "channel": "HBO Max IT",
       "country": "Italia",
       "source": "oasport_rss",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "18:30",
-      "sport": "Ciclismo",
-      "title": "UCI Cyclo-Cross",
-      "channel": "TNT Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -997,6 +987,16 @@
       "time": "17:45",
       "sport": "Ciclismo",
       "title": "UCI Ciclocross: Coppa del mondo: Besançon: Donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:25",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
       "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
