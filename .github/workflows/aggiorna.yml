@@ -18,6 +18,7 @@ on:
       - 'sport_usa.json'
       - 'fantasy_usa.json'
       - 'cache_traduzioni.json'
+      - 'cache_url_preview.json'
       - '*.md'
   schedule:
     - cron: '23 6,8,10,12,14,16,18,20,22 * * *' # Ogni 2 ore UTC (07:23-23:23 CET / 08:23-00:23 CEST)
@@ -41,7 +42,7 @@ env:
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     permissions:
       contents: write
 
@@ -101,7 +102,8 @@ jobs:
               "sport_usa.json",
               "fantasy_usa.json",
           ]
-          for path in EXTRA_NEWS + ["cache_traduzioni.json"]:
+          CACHE_FILES = {"cache_traduzioni.json", "cache_url_preview.json"}
+          for path in EXTRA_NEWS + list(CACHE_FILES):
               if not os.path.exists(path):
                   continue
               ok = False
@@ -115,7 +117,7 @@ jobs:
                   ok = False
               if not ok:
                   print(f"🧹 Pulizia file corrotto: {path}")
-                  fallback = {} if path == "cache_traduzioni.json" else {"aggiornato": "", "totale": 0, "notizie": []}
+                  fallback = {} if path in CACHE_FILES else {"aggiornato": "", "totale": 0, "notizie": []}
                   with open(path, "w", encoding="utf-8") as f:
                       json.dump(fallback, f, ensure_ascii=False, indent=2)
           EOF
@@ -186,9 +188,10 @@ jobs:
               "sport_usa.json",
               "fantasy_usa.json",
           ]
+          CACHE_FILES = {"cache_traduzioni.json", "cache_url_preview.json"}
           broken_extra = []
           news_counts = []
-          for path in EXTRA_NEWS + ["cache_traduzioni.json"]:
+          for path in EXTRA_NEWS + list(CACHE_FILES):
               if not os.path.exists(path):
                   continue
               try:
@@ -198,7 +201,7 @@ jobs:
                       news_counts.append(f"{path.replace('.json', '')}: {cnt}")
               except Exception as exc:
                   broken_extra.append(f"`{path}` ({exc})")
-                  fallback = {} if path == "cache_traduzioni.json" else {"aggiornato": "", "totale": 0, "notizie": []}
+                  fallback = {} if path in CACHE_FILES else {"aggiornato": "", "totale": 0, "notizie": []}
                   with open(path, "w", encoding="utf-8") as f:
                       json.dump(fallback, f, ensure_ascii=False, indent=2)
 
@@ -272,6 +275,7 @@ jobs:
             "sport_usa.json"
             "fantasy_usa.json"
             "cache_traduzioni.json"
+            "cache_url_preview.json"
           )
 
           for f in "${DATA_FILES[@]}" "${EXTRA_FILES[@]}"; do
@@ -370,7 +374,7 @@ jobs:
   deploy:
     needs: build_and_deploy
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     permissions:
       pages: write
       id-token: write
