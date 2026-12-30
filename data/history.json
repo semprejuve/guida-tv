@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T22:24:05.798182Z",
+  "updated_at_utc": "2026-12-30T22:29:46.172408Z",
   "retention_days": 30,
-  "count": 723,
+  "count": 724,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2361,6 +2361,10 @@
     },
     {
       "sig": "basket|lipscombbisons-westgeorgiawolves|w",
+      "start_utc": "2026-12-31T19:00:00Z"
+    },
+    {
+      "sig": "basket|littlerocktrojans-stetsonhatters|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {

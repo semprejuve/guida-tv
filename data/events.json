@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:24:05.798182Z",
+  "generated_at_utc": "2026-12-30T22:29:46.172408Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 355,
@@ -2500,6 +2500,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:lafayetteleopards-navymidshipmen",
+      "start_utc": "2026-12-30T18:00:00Z",
+      "end_utc_est": "2026-12-30T20:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Lafayette Leopards - Navy Midshipmen",
+      "home": "Lafayette Leopards",
+      "away": "Navy Midshipmen",
+      "venue": "Kirby Sports Center",
+      "note": "Record: Navy Midshipmen (7-7) vs Lafayette Leopards (5-9) • Impianto: Alumni Hall (Navy) (Annapolis)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:lietkabelispanevezys-ratiopharmulm",
       "start_utc": "2026-12-30T18:00:00Z",
       "end_utc_est": "2026-12-30T20:05:00Z",
@@ -2841,6 +2864,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:americanuniversityeagles-lehighmountainhawks",
+      "start_utc": "2026-12-30T19:00:00Z",
+      "end_utc_est": "2026-12-30T21:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Lehigh Mountain Hawks - American University Eagles",
+      "home": "Lehigh Mountain Hawks",
+      "away": "American University Eagles",
+      "venue": "Stabler Arena",
+      "note": "Record: Lehigh Mountain Hawks (6-6) vs American University Eagles (2-10) • Impianto: Stabler Arena (Bethlehem)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:longwoodlancers-presbyterianbluehose",
       "start_utc": "2026-12-30T19:00:00Z",
       "end_utc_est": "2026-12-30T21:05:00Z",
@@ -2928,29 +2974,6 @@
       "away": "Temple Owls",
       "venue": "Tudor Fieldhouse",
       "note": "Record: Rice Owls (10-5) vs Temple Owls (8-7) • Impianto: Tudor Fieldhouse (Houston)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:culverstocktonwildcats-westernillinoisleathernecks",
-      "start_utc": "2026-12-30T19:00:00Z",
-      "end_utc_est": "2026-12-30T21:05:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Western Illinois Leathernecks - Culver Stockton Wildcats",
-      "home": "Western Illinois Leathernecks",
-      "away": "Culver Stockton Wildcats",
-      "venue": "Western Hall",
-      "note": "Basket universitario statunitense (Division I) • Impianto: Western Hall (Macomb)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3414,12 +3437,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "nuova_zelanda_sky_sport_5_nz",
           "tier": "pay",
           "pre_game_min": 10,
@@ -3477,12 +3494,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_golf",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
@@ -3556,12 +3567,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 5,
@@ -3621,12 +3626,6 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "nuova_zelanda_sky_sport_3_nz",
           "tier": "pay",
           "pre_game_min": 10,
@@ -3678,12 +3677,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "usa_peacock",
@@ -3767,40 +3760,16 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "albania_supersport_7",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_sportklub_2_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "irlanda_premier_sports_1_ie",
           "tier": "pay",
           "pre_game_min": 45,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "israele_sport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "polonia_polsat_sport_premium_3",
@@ -3812,31 +3781,13 @@
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_sport_4_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4308,29 +4259,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:lafayetteleopards-navymidshipmen",
-      "start_utc": "2026-12-30T21:00:00Z",
-      "end_utc_est": "2026-12-30T23:05:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "22:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Navy Midshipmen - Lafayette Leopards",
-      "home": "Navy Midshipmen",
-      "away": "Lafayette Leopards",
-      "venue": "Alumni Hall (Navy)",
-      "note": "Record: Navy Midshipmen (7-7) vs Lafayette Leopards (5-9) • Impianto: Alumni Hall (Navy) (Annapolis)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-30:houstoncougars-utahutes",
       "start_utc": "2026-12-30T21:00:00Z",
       "end_utc_est": "2026-12-30T23:05:00Z",
@@ -4343,6 +4271,29 @@
       "away": "Houston Cougars",
       "venue": "Jon M. Huntsman Center",
       "note": "Record: Utah Utes (9-4) vs Houston Cougars (9-5) • Impianto: Jon M. Huntsman Center (Salt Lake City)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:culverstocktonwildcats-westernillinoisleathernecks",
+      "start_utc": "2026-12-30T21:00:00Z",
+      "end_utc_est": "2026-12-30T23:05:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "22:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Western Illinois Leathernecks - Culver Stockton Wildcats",
+      "home": "Western Illinois Leathernecks",
+      "away": "Culver Stockton Wildcats",
+      "venue": "Western Hall",
+      "note": "Basket universitario femminile statunitense (Division I) • Impianto: Western Hall (Macomb)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4386,29 +4337,6 @@
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:americanuniversityeagles-lehighmountainhawks",
-      "start_utc": "2026-12-30T21:30:00Z",
-      "end_utc_est": "2026-12-30T23:35:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "22:30",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Lehigh Mountain Hawks - American University Eagles",
-      "home": "Lehigh Mountain Hawks",
-      "away": "American University Eagles",
-      "venue": "Stabler Arena",
-      "note": "Record: Lehigh Mountain Hawks (6-6) vs American University Eagles (2-10) • Impianto: Stabler Arena (Bethlehem)",
-      "validation": "fixture_exact",
-      "broadcasts": [
         {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
@@ -4678,6 +4606,52 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:lindenwoodlions-siuedwardsvillecougars",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "SIU Edwardsville Cougars - Lindenwood Lions",
+      "home": "SIU Edwardsville Cougars",
+      "away": "Lindenwood Lions",
+      "venue": "First Community Arena",
+      "note": "Holiday Hoops Classic • Record: SIU Edwardsville Cougars (7-8) vs Lindenwood Lions (6-9) • Impianto: First Community Arena (Edwardsville)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:stbonaventurebonnies-vcurams",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "VCU Rams - St. Bonaventure Bonnies",
+      "home": "VCU Rams",
+      "away": "St. Bonaventure Bonnies",
+      "venue": "Siegel Center",
+      "note": "Record: St. Bonaventure Bonnies (10-4) vs VCU Rams (10-3) • Impianto: Reilly Center (Saint Bonaventure)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-31:furmanpaladins-vmikeydets",
       "start_utc": "2026-12-30T23:00:00Z",
       "end_utc_est": "2026-12-31T01:05:00Z",
@@ -4738,35 +4712,6 @@
       "note": "Record: Wofford Terriers (7-8) vs Tennessee Tech Golden Eagles (12-3) • Impianto: Jerry Richardson Indoor Stadium (Spartanburg)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
-      "start_utc": "2026-12-30T23:00:00Z",
-      "end_utc_est": "2026-12-31T01:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "00:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Youngstown State Penguins - Northern Illinois Huskies",
-      "home": "Youngstown State Penguins",
-      "away": "Northern Illinois Huskies",
-      "venue": "Zidian Family Arena at Beeghly Center",
-      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
         {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
@@ -4857,6 +4802,29 @@
       "away": "UNC Asheville Bulldogs",
       "venue": "G.B. Hodge Center",
       "note": "Record: South Carolina Upstate Spartans (10-4) vs UNC Asheville Bulldogs (5-9) • Impianto: G.B. Hodge Center (Spartanburg)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:moreheadstateeagles-utmartinskyhawks",
+      "start_utc": "2026-12-30T23:30:00Z",
+      "end_utc_est": "2026-12-31T01:35:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:30",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "UT Martin Skyhawks - Morehead State Eagles",
+      "home": "UT Martin Skyhawks",
+      "away": "Morehead State Eagles",
+      "venue": "Kathleen and Tom Elam Center",
+      "note": "Record: UT Martin Skyhawks (5-10) vs Morehead State Eagles (3-12) • Impianto: Kathleen and Tom Elam Center (Martin)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5734,29 +5702,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:littlerocktrojans-stetsonhatters",
-      "start_utc": "2026-12-31T01:00:00Z",
-      "end_utc_est": "2026-12-31T03:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "02:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Little Rock Trojans - Stetson Hatters",
-      "home": "Little Rock Trojans",
-      "away": "Stetson Hatters",
-      "venue": "Jack Stephens Center",
-      "note": "Record: Stetson Hatters (4-12) vs Little Rock Trojans (4-10) • Impianto: Insight Credit Union Arena at Edmunds Center (DeLand)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-31:georgewashingtonrevolutionaries-loyolachicagoramblers",
       "start_utc": "2026-12-31T01:00:00Z",
       "end_utc_est": "2026-12-31T03:05:00Z",
@@ -5792,29 +5737,6 @@
       "away": "Saint Joseph's Hawks",
       "venue": "Chaifetz Arena",
       "note": "Record: Saint Louis Billikens (7-8) vs Saint Joseph's Hawks (7-5) • Impianto: Chaifetz Arena (St. Louis)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:stbonaventurebonnies-vcurams",
-      "start_utc": "2026-12-31T01:00:00Z",
-      "end_utc_est": "2026-12-31T03:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "02:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "St. Bonaventure Bonnies - VCU Rams",
-      "home": "St. Bonaventure Bonnies",
-      "away": "VCU Rams",
-      "venue": "Reilly Center",
-      "note": "Record: St. Bonaventure Bonnies (10-4) vs VCU Rams (10-3) • Impianto: Reilly Center (Saint Bonaventure)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5890,52 +5812,6 @@
       "away": "Kansas State Wildcats",
       "venue": "Marriott Center",
       "note": "Record: BYU Cougars (13-2) vs Kansas State Wildcats (12-3) • Impianto: Marriott Center (Provo)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:lindenwoodlions-siuedwardsvillecougars",
-      "start_utc": "2026-12-31T02:00:00Z",
-      "end_utc_est": "2026-12-31T04:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "03:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "SIU Edwardsville Cougars - Lindenwood Lions",
-      "home": "SIU Edwardsville Cougars",
-      "away": "Lindenwood Lions",
-      "venue": "First Community Arena",
-      "note": "Holiday Hoops Classic • Record: SIU Edwardsville Cougars (7-8) vs Lindenwood Lions (6-9) • Impianto: First Community Arena (Edwardsville)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:moreheadstateeagles-utmartinskyhawks",
-      "start_utc": "2026-12-31T02:00:00Z",
-      "end_utc_est": "2026-12-31T04:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "03:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "UT Martin Skyhawks - Morehead State Eagles",
-      "home": "UT Martin Skyhawks",
-      "away": "Morehead State Eagles",
-      "venue": "Kathleen and Tom Elam Center",
-      "note": "Record: UT Martin Skyhawks (5-10) vs Morehead State Eagles (3-12) • Impianto: Kathleen and Tom Elam Center (Martin)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7117,18 +6993,41 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:bellarmineknights-northalabamalions",
+      "id": "basket:2026-12-31:austinpeaygovernors-queensuniversityroyals",
       "start_utc": "2026-12-31T19:00:00Z",
       "end_utc_est": "2026-12-31T21:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Bellarmine Knights - North Alabama Lions",
-      "home": "Bellarmine Knights",
-      "away": "North Alabama Lions",
-      "venue": "Knights Hall",
-      "note": "Record: North Alabama Lions (7-5) vs Bellarmine Knights (3-11) • Impianto: CB&S Bank Arena at Flowers Hall (Florence)",
+      "competition": "NCAA Basket Femminile",
+      "title": "Austin Peay Governors - Queens University Royals",
+      "home": "Austin Peay Governors",
+      "away": "Queens University Royals",
+      "venue": "F&M Bank Arena",
+      "note": "Record: Austin Peay Governors (6-6) vs Queens University Royals (6-7) • Impianto: F&M Bank Arena (Clarksville)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:easternillinoispanthers-southeastmissouristateredhawks",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc_est": "2026-12-31T21:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Eastern Illinois Panthers - Southeast Missouri State Redhawks",
+      "home": "Eastern Illinois Panthers",
+      "away": "Southeast Missouri State Redhawks",
+      "venue": "Groniger Arena",
+      "note": "Record: Eastern Illinois Panthers (2-13) vs Southeast Missouri State Redhawks (5-11) • Impianto: Groniger Arena (Charleston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7278,18 +7177,18 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:olddominionmonarchs-ulmonroewarhawks",
+      "id": "basket:2026-12-31:bellarmineknights-northalabamalions",
       "start_utc": "2026-12-31T19:00:00Z",
       "end_utc_est": "2026-12-31T21:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Old Dominion Monarchs - UL Monroe Warhawks",
-      "home": "Old Dominion Monarchs",
-      "away": "UL Monroe Warhawks",
-      "venue": "Chartway Arena",
-      "note": "Record: UL Monroe Warhawks (4-11) vs Old Dominion Monarchs (7-7) • Impianto: b1Bank Fant Coliseum (Monroe)",
+      "competition": "NCAA Basket Femminile",
+      "title": "North Alabama Lions - Bellarmine Knights",
+      "home": "North Alabama Lions",
+      "away": "Bellarmine Knights",
+      "venue": "CB&S Bank Arena at Flowers Hall",
+      "note": "Record: North Alabama Lions (7-5) vs Bellarmine Knights (3-11) • Impianto: CB&S Bank Arena at Flowers Hall (Florence)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7301,18 +7200,41 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:austinpeaygovernors-queensuniversityroyals",
+      "id": "basket:2026-12-31:abilenechristianwildcats-northfloridaospreys",
       "start_utc": "2026-12-31T19:00:00Z",
       "end_utc_est": "2026-12-31T21:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "20:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Queens University Royals - Austin Peay Governors",
-      "home": "Queens University Royals",
-      "away": "Austin Peay Governors",
-      "venue": "Curry Arena",
-      "note": "Record: Austin Peay Governors (6-6) vs Queens University Royals (6-7) • Impianto: F&M Bank Arena (Clarksville)",
+      "competition": "NCAA Basket Femminile",
+      "title": "North Florida Ospreys - Abilene Christian Wildcats",
+      "home": "North Florida Ospreys",
+      "away": "Abilene Christian Wildcats",
+      "venue": "UNF Arena",
+      "note": "Record: North Florida Ospreys (8-8) vs Abilene Christian Wildcats (12-1) • Impianto: UNF Arena (Jacksonville)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:littlerocktrojans-stetsonhatters",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc_est": "2026-12-31T21:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Stetson Hatters - Little Rock Trojans",
+      "home": "Stetson Hatters",
+      "away": "Little Rock Trojans",
+      "venue": "Insight Credit Union Arena at Edmunds Center",
+      "note": "Record: Stetson Hatters (4-12) vs Little Rock Trojans (4-10) • Impianto: Insight Credit Union Arena at Edmunds Center (DeLand)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7361,6 +7283,58 @@
       "note": "Record: UMass Lowell River Hawks (7-7) vs UAlbany Great Danes (10-5) • Impianto: Kennedy Family Athletic Complex (Lowell)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:lipscombbisons-westgeorgiawolves",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc_est": "2026-12-31T21:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "West Georgia Wolves - Lipscomb Bisons",
+      "home": "West Georgia Wolves",
+      "away": "Lipscomb Bisons",
+      "venue": "The Coliseum",
+      "note": "Record: West Georgia Wolves (10-4) vs Lipscomb Bisons (2-10) • Impianto: The Coliseum (Carrollton)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc_est": "2026-12-31T21:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Youngstown State Penguins - Northern Illinois Huskies",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "venue": "Zidian Family Arena at Beeghly Center",
+      "note": "Holiday Hoops Classic • Record: Youngstown State Penguins (8-6) vs Northern Illinois Huskies (9-5) • Impianto: Zidian Family Arena at Beeghly Center (Youngstown)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
@@ -7556,11 +7530,11 @@
       "date_rome": "2026-12-31",
       "time_rome": "21:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Georgia Southern Eagles - Louisiana Ragin' Cajuns",
-      "home": "Georgia Southern Eagles",
-      "away": "Louisiana Ragin' Cajuns",
-      "venue": "Jack and Ruth Ann Hill Convocation Center",
+      "competition": "NCAA Basket Femminile",
+      "title": "Louisiana Ragin' Cajuns - Georgia Southern Eagles",
+      "home": "Louisiana Ragin' Cajuns",
+      "away": "Georgia Southern Eagles",
+      "venue": "Cajundome",
       "note": "Record: Georgia Southern Eagles (5-10) vs Louisiana Ragin' Cajuns (4-9) • Impianto: Jack and Ruth Ann Hill Convocation Center (Statesboro)",
       "validation": "fixture_exact",
       "broadcasts": [
@@ -7573,18 +7547,18 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:lipscombbisons-westgeorgiawolves",
+      "id": "basket:2026-12-31:northernarizonalumberjacks-weberstatewildcats",
       "start_utc": "2026-12-31T20:00:00Z",
       "end_utc_est": "2026-12-31T22:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "21:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Lipscomb Bisons - West Georgia Wolves",
-      "home": "Lipscomb Bisons",
-      "away": "West Georgia Wolves",
-      "venue": "Allen Arena",
-      "note": "Record: West Georgia Wolves (10-4) vs Lipscomb Bisons (2-10) • Impianto: The Coliseum (Carrollton)",
+      "competition": "NCAA Basket Femminile",
+      "title": "Northern Arizona Lumberjacks - Weber State Wildcats",
+      "home": "Northern Arizona Lumberjacks",
+      "away": "Weber State Wildcats",
+      "venue": "Rolle Activity Center",
+      "note": "Record: Northern Arizona Lumberjacks (4-8) vs Weber State Wildcats (7-5) • Impianto: Rolle Activity Center (Flagstaff)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7857,18 +7831,18 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:abilenechristianwildcats-northfloridaospreys",
+      "id": "basket:2026-12-31:calstatenorthridgematadors-sacramentostatehornets",
       "start_utc": "2026-12-31T21:00:00Z",
       "end_utc_est": "2026-12-31T23:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "22:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Abilene Christian Wildcats - North Florida Ospreys",
-      "home": "Abilene Christian Wildcats",
-      "away": "North Florida Ospreys",
-      "venue": "Moody Coliseum (Abilene)",
-      "note": "Record: North Florida Ospreys (8-8) vs Abilene Christian Wildcats (12-1) • Impianto: UNF Arena (Jacksonville)",
+      "competition": "NCAA Basket Femminile",
+      "title": "Cal State Northridge Matadors - Sacramento State Hornets",
+      "home": "Cal State Northridge Matadors",
+      "away": "Sacramento State Hornets",
+      "venue": "Premier America Credit Union Arena",
+      "note": "Record: Cal State Northridge Matadors (5-5) vs Sacramento State Hornets (8-4) • Impianto: Premier America Credit Union Arena (Northridge)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7892,6 +7866,29 @@
       "away": "Santa Clara Broncos",
       "venue": "Hamilton Gymnasium",
       "note": "Record: Denver Pioneers (6-8) vs Santa Clara Broncos (10-4) • Impianto: Hamilton Gymnasium (Denver)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:easternkentuckycolonels-westfloridaargonauts",
+      "start_utc": "2026-12-31T21:00:00Z",
+      "end_utc_est": "2026-12-31T23:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "22:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Eastern Kentucky Colonels - West Florida Argonauts",
+      "home": "Eastern Kentucky Colonels",
+      "away": "West Florida Argonauts",
+      "venue": "Baptist Health Arena",
+      "note": "Record: Eastern Kentucky Colonels (11-3) vs West Florida Argonauts (6-9) • Impianto: Baptist Health Arena (Richmond)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7938,29 +7935,6 @@
       "away": "South Alabama Jaguars",
       "venue": "Cam Henderson Center",
       "note": "Record: Marshall Thundering Herd (8-6) vs South Alabama Jaguars (8-7) • Impianto: Cam Henderson Center (Huntington)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:montanastatebobcats-portlandstatevikings",
-      "start_utc": "2026-12-31T21:00:00Z",
-      "end_utc_est": "2026-12-31T23:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "22:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Montana State Bobcats - Portland State Vikings",
-      "home": "Montana State Bobcats",
-      "away": "Portland State Vikings",
-      "venue": "Worthington Arena",
-      "note": "Record: Montana State Bobcats (7-6) vs Portland State Vikings (9-5) • Impianto: Worthington Arena (Bozeman)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8064,18 +8038,18 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:calstatenorthridgematadors-sacramentostatehornets",
+      "id": "basket:2026-12-31:montanastatebobcats-portlandstatevikings",
       "start_utc": "2026-12-31T21:00:00Z",
       "end_utc_est": "2026-12-31T23:05:00Z",
       "date_rome": "2026-12-31",
       "time_rome": "22:00",
       "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Sacramento State Hornets - Cal State Northridge Matadors",
-      "home": "Sacramento State Hornets",
-      "away": "Cal State Northridge Matadors",
-      "venue": "Hornet Pavilion",
-      "note": "Record: Cal State Northridge Matadors (5-5) vs Sacramento State Hornets (8-4) • Impianto: Premier America Credit Union Arena (Northridge)",
+      "competition": "NCAA Basket Femminile",
+      "title": "Portland State Vikings - Montana State Bobcats",
+      "home": "Portland State Vikings",
+      "away": "Montana State Bobcats",
+      "venue": "Viking Pavilion",
+      "note": "Record: Portland State Vikings (2-12) vs Montana State Bobcats (8-3) • Impianto: Viking Pavilion (Portland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8133,52 +8107,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-31:northernarizonalumberjacks-weberstatewildcats",
-      "start_utc": "2026-12-31T21:00:00Z",
-      "end_utc_est": "2026-12-31T23:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "22:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Weber State Wildcats - Northern Arizona Lumberjacks",
-      "home": "Weber State Wildcats",
-      "away": "Northern Arizona Lumberjacks",
-      "venue": "Dee Events Center",
-      "note": "Record: Northern Arizona Lumberjacks (4-8) vs Weber State Wildcats (7-5) • Impianto: Rolle Activity Center (Flagstaff)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:easternkentuckycolonels-westfloridaargonauts",
-      "start_utc": "2026-12-31T21:00:00Z",
-      "end_utc_est": "2026-12-31T23:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "22:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "West Florida Argonauts - Eastern Kentucky Colonels",
-      "home": "West Florida Argonauts",
-      "away": "Eastern Kentucky Colonels",
-      "venue": "UWF Field House",
-      "note": "Record: Eastern Kentucky Colonels (11-3) vs West Florida Argonauts (6-9) • Impianto: Baptist Health Arena (Richmond)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "nba:2026-12-31:denvernuggets-minnesotatimberwolves",
       "start_utc": "2026-12-31T21:00:00Z",
       "end_utc_est": "2026-12-31T23:35:00Z",
@@ -8201,52 +8129,6 @@
         },
         {
           "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:easternillinoispanthers-southeastmissouristateredhawks",
-      "start_utc": "2026-12-31T21:30:00Z",
-      "end_utc_est": "2026-12-31T23:35:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "22:30",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Eastern Illinois Panthers - Southeast Missouri State Redhawks",
-      "home": "Eastern Illinois Panthers",
-      "away": "Southeast Missouri State Redhawks",
-      "venue": "Groniger Arena",
-      "note": "Record: Eastern Illinois Panthers (2-13) vs Southeast Missouri State Redhawks (5-11) • Impianto: Groniger Arena (Charleston)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:calstatefullertontitans-ucsandiegotritons",
-      "start_utc": "2026-12-31T22:00:00Z",
-      "end_utc_est": "2027-01-01T00:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "23:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "Cal State Fullerton Titans - UC San Diego Tritons",
-      "home": "Cal State Fullerton Titans",
-      "away": "UC San Diego Tritons",
-      "venue": "Titan Gym",
-      "note": "Record: UC San Diego Tritons (8-4) vs Cal State Fullerton Titans (7-5) • Impianto: LionTree Arena (San Diego)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -8404,6 +8286,52 @@
       "away": "Cal Poly Mustangs",
       "venue": "SRC Arena",
       "note": "Record: UC Riverside Highlanders (4-8) vs Cal Poly Mustangs (3-8) • Impianto: SRC Arena (Riverside)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:calstatefullertontitans-ucsandiegotritons",
+      "start_utc": "2026-12-31T22:00:00Z",
+      "end_utc_est": "2027-01-01T00:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "23:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "UC San Diego Tritons - Cal State Fullerton Titans",
+      "home": "UC San Diego Tritons",
+      "away": "Cal State Fullerton Titans",
+      "venue": "LionTree Arena",
+      "note": "Record: UC San Diego Tritons (8-4) vs Cal State Fullerton Titans (7-5) • Impianto: LionTree Arena (San Diego)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-31:olddominionmonarchs-ulmonroewarhawks",
+      "start_utc": "2026-12-31T22:00:00Z",
+      "end_utc_est": "2027-01-01T00:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "23:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "UL Monroe Warhawks - Old Dominion Monarchs",
+      "home": "UL Monroe Warhawks",
+      "away": "Old Dominion Monarchs",
+      "venue": "b1Bank Fant Coliseum",
+      "note": "Record: UL Monroe Warhawks (4-11) vs Old Dominion Monarchs (7-7) • Impianto: b1Bank Fant Coliseum (Monroe)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9071,29 +8999,6 @@
       ]
     },
     {
-      "id": "basket:2027-01-01:californiabaptistlancers-ucsantabarbaragauchos",
-      "start_utc": "2027-01-01T02:00:00Z",
-      "end_utc_est": "2027-01-01T04:05:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "03:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "California Baptist Lancers - UC Santa Barbara Gauchos",
-      "home": "California Baptist Lancers",
-      "away": "UC Santa Barbara Gauchos",
-      "venue": "Dale E. and Sarah Ann Fowler Events Center",
-      "note": "Record: California Baptist Lancers (5-7) vs UC Santa Barbara Gauchos (10-2) • Impianto: Dale E. and Sarah Ann Fowler Events Center (Riverside)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-01:idahovandals-utahtechtrailblazers",
       "start_utc": "2027-01-01T02:00:00Z",
       "end_utc_est": "2027-01-01T04:05:00Z",
@@ -9106,6 +9011,29 @@
       "away": "Utah Tech Trailblazers",
       "venue": "ICCU Arena",
       "note": "Record: Idaho Vandals (6-8) vs Utah Tech Trailblazers (7-7) • Impianto: ICCU Arena (Moscow)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-01:californiabaptistlancers-ucsantabarbaragauchos",
+      "start_utc": "2027-01-01T02:00:00Z",
+      "end_utc_est": "2027-01-01T04:05:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "03:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "UC Santa Barbara Gauchos - California Baptist Lancers",
+      "home": "UC Santa Barbara Gauchos",
+      "away": "California Baptist Lancers",
+      "venue": "The Thunderdome",
+      "note": "Record: California Baptist Lancers (5-7) vs UC Santa Barbara Gauchos (10-2) • Impianto: Dale E. and Sarah Ann Fowler Events Center (Riverside)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
