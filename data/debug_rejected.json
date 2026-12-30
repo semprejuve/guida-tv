@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:45:47.017323Z",
+  "generated_at_utc": "2026-12-30T22:48:55.265470Z",
   "sample_count": 274,
   "rejected": [
     {
@@ -754,6 +754,26 @@
     },
     {
       "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
       "time": "14:30",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
@@ -977,26 +997,6 @@
       "time": "19:00",
       "sport": "Salto con gli Sci",
       "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "03:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:15",
-      "sport": "Ciclismo",
-      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",

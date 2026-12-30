@@ -1,5 +1,5 @@
 {
-  "aggiornato": "30/12/2026 23:46",
+  "aggiornato": "30/12/2026 23:50",
   "totale": 21,
   "notizie": [
     {
@@ -47,22 +47,6 @@
       "ts": 1798620093,
       "canali": [
         "StarzPlay / Thmanyah"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN valuta le partnership strategiche e l’IPO mentre rivaluta l’espansione globale",
-      "titolo_orig": "DAZN weighs strategic partnerships and IPO as it reassesses global expansion",
-      "riassunto": "La piattaforma globale di streaming sportivo, DAZN, sta esplorando una serie di opzioni strategiche, tra cui una potenziale vendita, fusione, partnership commerciali e un'offerta pubblica iniziale (IPO), poiché la crescente spesa per i diritti sportivi e le perdite operative mettono sotto pressione il suo modello di business.",
-      "url": "https://sportsmintmedia.com/dazn-weighs-strategic-partnerships-and-ipo-as-it-reassesses-global-expansion/",
-      "fonte": "SportsMint Media",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "06:30",
-      "ts": 1798608600,
-      "canali": [
-        "DAZN"
       ],
       "lingua": "Tradotta IT"
     },
@@ -199,6 +183,22 @@
         "DAZN"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "Secondo quanto riferito, DAZN sta esplorando una potenziale vendita",
+      "titolo_orig": "DAZN reportedly exploring potential sale",
+      "riassunto": "DAZN sta valutando la vendita come una delle sue potenziali “opzioni strategiche” per il futuro, secondo un rapporto di Elvira Pollina, Amy-Jo Crowley e Milanna Vinn di Reuters.",
+      "url": "https://www.sportsmediawatch.com/2026/12/dazn-report-potential-sale/",
+      "fonte": "Sports Media Watch",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:49",
+      "ts": 1798066194,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "La NFL affronta il mercato giapponese con un accordo in chiaro con Abema prima del Super Bowl",
