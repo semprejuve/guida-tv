@@ -6,28 +6,57 @@ from urllib.parse import quote_plus
 from extra.common import (
     ascii_fold,
     clean_desc,
+    dedup_translated,
     enrich_missing_summaries,
     extract_rss_items,
     http_text,
     is_italia_news,
-    jaccard,
     load_transl_cache,
     looks_italian,
     now_roma,
     parse_pubdate,
     save_transl_cache,
     strip_outlet_suffix,
-    title_tokens,
     translate_text,
     write_json_atomic,
 )
 
 OUTPUT_FILE = "calciomercato.json"
 
-MERCATO_KEEP_RE = re.compile(r"\b(?:calciomercato|mercato|trattativ\w*|accord[oi]|acquist\w*|cession[ei]|prestit[oi]|rinnov[oi]|ufficial[ei]|firma\w*|contratto|offerta|clausola|rescission\w*|svincolat[oa]|here\s+we\s+go|affare\s+fatto|visite\s+mediche|done\s+deal|transfer|signing|scambio)\b", re.I)
-MERCATO_SKIP_RE = re.compile(r"\b(?:espuls[oa]|espulsione|cartellino\s+rosso|pagelle|cronaca\s+(?:della\s+)?partita|risultato\s+finale|highlights|formazioni\s+ufficiali|probabili\s+formazioni|moviola|conferenza\s+stampa\s+post|infortunio\s+muscolare|instagram|facebook|tiktok|reels?|iscriviti\s+al\s+canale)\b", re.I)
-MERCATO_OFFICIAL_RE = re.compile(r"(?:\bhere\s+we\s+go\b|\bdone\s+deal\b|\baffare\s+fatto\b|\bcomunicato\s+ufficiale\b|\b[èe]\s+ufficiale\b|\bufficiale\s*:|\bha\s+firmato\b|\bfirma\s+ufficiale\b|(?<!offerta\s)(?<!proposta\s)(?<!richiesta\s)(?<!bid\s)(?<!offer\s)\bufficiale\b)", re.I)
-_SERIE_B_CLUBS_RE = re.compile(r"\b(?:serie\s*b(?:kt)?|palermo|sampdoria|sassuolo|pisa|spezia|cremonese|modena|bari|brescia|cesena|catanzaro|salernitana|frosinone|reggiana|cosenza|carrarese|mantova|juve\s+stabia|s[üu]dtirol|empoli|venezia|monza)\b", re.I)
+MERCATO_KEEP_RE = re.compile(
+    r"\b(?:calciomercato|mercato|trattativ\w*|accord[oi]|acquist\w*|cession[ei]|prestit[oi]|rinnov[oi]|"
+    r"ufficial[ei]|firma\w*|contratto|offerta|clausola|rescission\w*|svincolat[oa]|here\s+we\s+go|"
+    r"affare\s+fatto|visite\s+mediche|done\s+deal|transfer|signing|scambio|prolunga\w*)\b",
+    re.I,
+)
+MERCATO_SKIP_RE = re.compile(
+    r"(?:懂球帝|howl\.link|cittaceleste|👇👇|\bsulla\s+situazione\s+#|\b(?:espuls[oa]|espulsione|cartellino\s+rosso|"
+    r"pagelle|cronaca\s+(?:della\s+)?partita|risultato\s+finale|highlights|formazioni\s+ufficiali|"
+    r"probabili\s+formazioni|moviola|conferenza\s+stampa\s+post|infortunio\s+muscolare|instagram|facebook|"
+    r"tiktok|reels?|iscriviti\s+al\s+canale|lancia\s+la\s+bomba|l['’]originale.*torna\s+su\s+sky|"
+    r"calciomercato\s+live\s*:|tutte\s+le\s+notizie\s+di\s+giornata|we\s+have\s+to\s+mention|riepilogo\s+ft|ft\s+recap)\b)",
+    re.I,
+)
+MERCATO_OFFICIAL_RE = re.compile(
+    r"(?:\bhere\s+we\s+go\b|\bdone\s+deal\b|\baffare\s+fatto\b|\bcomunicato\s+ufficiale\b|\b[èe]\s+ufficiale\b|"
+    r"\bufficiale\s*:|\bha\s+firmato\b|\bfirma\s+ufficiale\b|(?<!offerta\s)(?<!proposta\s)(?<!richiesta\s)(?<!bid\s)(?<!offer\s)\bufficiale\b)",
+    re.I,
+)
+_SERIE_B_CLUBS_RE = re.compile(
+    r"\b(?:serie\s*b(?:kt)?|palermo|sampdoria|sassuolo|pisa|spezia|cremonese|modena|bari|brescia|cesena|"
+    r"catanzaro|salernitana|frosinone|reggiana|cosenza|carrarese|mantova|juve\s+stabia|s[üu]dtirol|empoli|venezia|monza)\b",
+    re.I,
+)
+_NOISY_INSIDER_TOKENS = {
+    "fabrizio", "romano", "nicolo", "schira", "gianluca", "marzio", "nicoschira", "conferma", "aggiornamento",
+    "rivela", "annuncia", "notizie", "trasferimento", "transfer", "news", "update", "esclusiva", "here", "go",
+}
+_KNOWN_CLUBS_RE = re.compile(
+    r"\b(napoli|juventus|juve|inter|milan|roma|lazio|atalanta|bologna|fiorentina|torino|como|parma|genoa|"
+    r"cagliari|udinese|verona|lecce|pisa|sampdoria|mantova|arsenal|man\s*utd|manchester\s+united|liverpool|"
+    r"chelsea|tottenham|everton|real\s+madrid|barcellona|valencia|newcastle|corinthians)\b",
+    re.I,
+)
 
 
 def _match_mercato_insider(url, source, title, desc):
@@ -41,20 +70,43 @@ def _match_mercato_insider(url, source, title, desc):
     return None
 
 
+def _clean_mercato_title(t):
+    s = re.sub(r"^[⁉️🇵🇱👀✍🏻📲🚨💣🔥\s]+", "", t or "").strip()
+    s = re.sub(r"\s*(?:📲|✍🏻|:)?\s*@NicoSchira.*$", "", s, flags=re.I).strip()
+    s = re.sub(r"#([A-Za-zÀ-ÿ0-9_]+)", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip(" -–—:•")
+
+
+def _extract_topic_sig(title_it):
+    low = ascii_fold(title_it)
+    m_club = _KNOWN_CLUBS_RE.search(low)
+    club = re.sub(r"\s+", "", m_club.group(1)).replace("juventus", "juve").replace("manchesterunited", "manutd") if m_club else ""
+    if not club:
+        return None
+    words = [w for w in re.findall(r"[a-z]{4,}", low) if w not in _NOISY_INSIDER_TOKENS and w != club and w not in {
+        "serie", "accord", "accordo", "prestito", "contratto", "offerta", "visite", "mediche", "gennaio", "estate",
+        "stagione", "futuro", "fatta", "definito", "dettagli", "burocratici", "pronto", "pronti", "possibilita",
+        "scambio", "squadra", "calciatore", "attaccante", "centrocampista", "mercato", "calciomercato", "ritorno",
+    }]
+    if not words:
+        return None
+    # firma compatta club + nome principale (es. "napoli:andre", "genoa:lucca")
+    return (club, words[0])
+
+
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("🔁 Aggiorno Calciomercato (Di Marzio, Schira, Romano)...")
+    print("🔁 Aggiorno Calciomercato (Di Marzio, Schira, Romano — dedup pulito)...")
     sources = [
-        ("Gianluca Di Marzio", "https://gianlucadimarzio.com/it/feed", False),
-        ("GN Di Marzio", "https://news.google.com/rss/search?q=" + quote_plus('site:gianlucadimarzio.com (calciomercato OR ufficiale OR accordo OR prestito OR contratto OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
-        ("GN Schira", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira" OR site:nicoloschira.com) (calciomercato OR esclusiva OR ufficiale OR accordo OR contratto OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
-        ("GN Schira EN", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira") (deal OR contract OR done OR signing OR transfer) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True),
-        ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR trattativa OR prestito) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True),
-        ("GN Fabrizio Romano EN", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" ("here we go" OR "done deal" OR exclusive OR signing OR transfer OR contract) when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True),
+        ("Gianluca Di Marzio", "https://gianlucadimarzio.com/it/feed", False, True),
+        ("GN Di Marzio", "https://news.google.com/rss/search?q=" + quote_plus('site:gianlucadimarzio.com (calciomercato OR ufficiale OR accordo OR prestito OR contratto OR rinnovo) -"LIVE:" when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
+        ("GN Schira", "https://news.google.com/rss/search?q=" + quote_plus('("Nicolò Schira" OR "NicoSchira" OR site:nicoloschira.com) (calciomercato OR esclusiva OR ufficiale OR accordo OR contratto OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
+        ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR trattativa OR prestito) -cittaceleste when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
+        ("GN Fabrizio Romano EN", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" ("here we go" OR "done deal" OR exclusive OR signing OR transfer) -caughtoffside -footballtransfers -givemesport when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True, False),
     ]
     raw_items = []
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
-    futs = {ex.submit(http_text, u, None, 10, False): (src, is_gn) for src, u, is_gn in sources}
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=5)
+    futs = {ex.submit(http_text, u, None, 12, imp): (src, is_gn) for src, u, is_gn, imp in sources}
     done, _ = concurrent.futures.wait(futs, timeout=28)
     for fut in done:
         src, is_gn = futs[fut]
@@ -72,27 +124,39 @@ def aggiorna():
         raw_t, desc, url = it["title"], it["desc"], it["url"]
         if not raw_t or not url or re.search(r"(?:instagram\.com|facebook\.com|tiktok\.com)/", url, re.I):
             continue
+        if MERCATO_SKIP_RE.search(f"{raw_t} {url} {it.get('source', '')}"):
+            continue
         title, _ = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
-        insider = _match_mercato_insider(url, it.get("source", "") or it.get("_orig_src", ""), title, desc)
+        title = _clean_mercato_title(title)
+        if len(title) < 18:
+            continue
+        insider = _match_mercato_insider(url, it.get("source", "") or it.get("_orig_src", ""), raw_t, desc)
         dt = parse_pubdate(it.get("pub"))
         if not insider or dt is None or dt < cutoff_dt or dt > future_limit:
             continue
         desc_c = clean_desc(desc, title, insider, max_len=340)
         full_txt = f"{title} {desc_c}"
-        if MERCATO_SKIP_RE.search(full_txt) or not MERCATO_KEEP_RE.search(full_txt):
+        if not MERCATO_KEEP_RE.search(full_txt):
             continue
         is_it = looks_italian(title)
         cat = "✅ Ufficiale" if (MERCATO_OFFICIAL_RE.search(full_txt) and not re.search(r"\bofferta\s+ufficiale\b|\bproposta\s+ufficiale\b|\brichiesta\s+ufficiale\b", full_txt, re.I)) else ("🇮🇹 Serie A" if re.search(r"\b(?:juve|juventus|inter|milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|como|parma|udinese|genoa|cagliari|verona|lecce|serie\s*a)\b", full_txt, re.I) else ("🇮🇹 Serie B" if _SERIE_B_CLUBS_RE.search(full_txt) else "🌍 Estero & Altri"))
-        candidates.append({"titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url, "fonte": insider, "insider": insider, "categoria": cat, "italia": cat in ("🇮🇹 Serie A", "🇮🇹 Serie B", "✅ Ufficiale") and is_italia_news(full_txt), "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()), "_is_it_orig": is_it, "_toks": title_tokens(title), "_t_norm": re.sub(r"[^a-z0-9]", "", ascii_fold(title))[:58]})
+        score = (0 if it.get("_is_gn") else 65) + (25 if len(desc_c) >= 60 else 0) + (15 if cat == "✅ Ufficiale" else 0)
+        candidates.append({
+            "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url,
+            "fonte": insider, "insider": insider, "categoria": cat,
+            "italia": cat in ("🇮🇹 Serie A", "🇮🇹 Serie B", "✅ Ufficiale") and is_italia_news(full_txt),
+            "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
+            "_score": score, "_is_it_orig": is_it,
+        })
 
-    candidates.sort(key=lambda x: x["ts"], reverse=True)
-    results, seen_u, seen_t, seen_toks = [], set(), set(), []
+    # Preferisce sempre RSS diretto (Di Marzio con vera anteprima!) e ufficialità
+    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
+    translated = []
+    seen_u = set()
     for item in candidates:
-        if item["url"] in seen_u or item["_t_norm"] in seen_t or any(jaccard(item["_toks"], ot) >= 0.58 and abs(ots - item["ts"]) <= 2 * 86400 for ot, ots in seen_toks):
+        if item["url"] in seen_u:
             continue
         seen_u.add(item["url"])
-        seen_t.add(item["_t_norm"])
-        seen_toks.append((item["_toks"], item["ts"]))
         if not item.get("_is_it_orig"):
             tr_t = translate_text(item["titolo"], transl_cache)
             if tr_t != item["titolo"]:
@@ -100,9 +164,22 @@ def aggiorna():
             item["titolo"] = tr_t
         if item["riassunto"] and not looks_italian(item["riassunto"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache)
-        results.append({k: v for k, v in item.items() if not k.startswith("_")})
-    results = results[:45]
-    enrich_missing_summaries(results, max_fetch=18, transl_cache=transl_cache)
+        translated.append(item)
+
+    # Dedup post-traduzione + dedup per stessa coppia (club, parola chiave giocatore)
+    deduped = dedup_translated(translated, sim_thr=0.40, window_days=4)
+    final_list, seen_topics = [], set()
+    for it in deduped:
+        sig = _extract_topic_sig(it["titolo"])
+        if sig and sig in seen_topics:
+            continue
+        if sig:
+            seen_topics.add(sig)
+        final_list.append({k: v for k, v in it.items() if not k.startswith("_")})
+
+    final_list.sort(key=lambda x: x["ts"], reverse=True)
+    results = final_list[:35]
+    enrich_missing_summaries(results, max_fetch=26, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🔁 Salvate {len(results)} notizie Calciomercato in {OUTPUT_FILE}")
+    print(f"🔁 Salvate {len(results)} notizie Calciomercato pulite in {OUTPUT_FILE}")
