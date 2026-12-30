@@ -19,6 +19,11 @@ try:
 except ImportError:
     cffi_requests = None
 
+try:
+    from googlenewsdecoder import gnewsdecoder
+except ImportError:
+    gnewsdecoder = None
+
 TZ_ROMA = ZoneInfo("Europe/Rome")
 TZ_UTC = ZoneInfo("UTC")
 
@@ -44,40 +49,63 @@ _ITALIA_HIGHLIGHT_RE = re.compile(
 
 _STOPWORDS = {
     "il", "lo", "la", "i", "gli", "le", "di", "del", "della", "dei", "degli", "delle", "da", "dal", "in", "nel",
-    "nella", "su", "con", "per", "tra", "che", "non", "una", "uno", "un", "alla", "sono", "the", "and", "for",
-    "with", "from", "over", "after", "into", "will", "new", "les", "des", "pour", "avec", "dans", "sur",
-    "los", "las", "para", "por", "der", "die", "das", "und", "mit", "von",
+    "nella", "su", "con", "per", "tra", "che", "non", "una", "uno", "un", "alla", "sono", "come", "dove", "oggi",
+    "diritti", "tv", "streaming", "gratis", "gratuito", "gratuita", "gratuitamente", "diretta", "chiaro", "partita",
+    "partite", "guardare", "vedere", "accordo", "ufficiale", "nuovo", "nuova", "stagione", "trasmette",
+    "the", "and", "for", "with", "from", "over", "after", "into", "will", "new", "how", "watch", "free", "live",
+    "rights", "deal", "stream", "broadcast", "les", "des", "pour", "avec", "dans", "sur", "los", "las", "para",
+    "por", "der", "die", "das", "und", "mit", "von", "secures", "wins", "signs", "lands",
 }
 
 BAD_TRANSL_CACHE_VALUES = {
-    "la squadra", "francia occidentale", "televisione francese", "mercato del piede", "televisione avanzata", "oggi",
+    "la squadra", "francia occidentale", "televisione francese", "mercato del piede", "televisione avanzata",
+    "oggi", "orologio multimediale sportivo", "circolo aziendale sportivo", "mondo dello sport",
+    "notizie tv a banda larga", "lo sport illustrato", "televisione digitale", "il gruppo informatico",
 }
 
 OUTLET_TAIL_RE = re.compile(
     r"(?:sport\s*in\s*tv|sportcal|sportbusiness|sportspro|broadband\s+tv\s+news|advanced\s+television|digital-?news(?:\.it)?|"
     r"calcio\s+e\s+finanza|sporteconomy|dday(?:\.it)?|dwdl|digital\s*fernsehen|quotenmeter|l['’]?[eé]quipe|rmc\s*sport|"
     r"reuters|bbc|espn|yahoo\s+sports|2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|"
-    r"mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|sportico|front\s+office\s+sports|awful\s+announcing|"
+    r"mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|sportico|front\s+office\s+sports|awful\s+announcing|"
     r"sports\s+media\s+watch|oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|ansa|coni|fisi|fidal|"
     r"cbs\s+sports|nbc\s+sports|fox\s+sports|volley\s*news|gianluca\s+di\s+marzio|nicol[oò]\s+schira|fabrizio\s+romano|"
     r"pianeta\s*basket|sportando|rotowire|fantasypros|rotoballer|indian\s+television|sportsmint|profootballtalk|abema\s*times|"
-    r"kompas|bolasport|detik|tribunnews|geo\s+super|ary\s+news|dawn|pptv|daily\s+star|channel\s*news\s*asia|cord\s*cutters)",
+    r"kompas|bolasport|detik|tribunnews|geo\s+super|ary\s+news|dawn|pptv|daily\s+star|channel\s*news\s*asia|cord\s*cutters|"
+    r"isportconnect|sport\s+industry|broadcastpro|sportbuzzbusiness|mirror\s+us|empire\s+of\s+the\s+kop|suara\s+merdeka|"
+    r"antenados\s+na\s+tv|dazn\s+notizie|footballr\.at|footballtransfers|livescore|caughtoffside|teamtalk)",
     re.I,
 )
 
 _NOISE_CREDIT_RE = re.compile(
-    r"(?:\s*\(?(?:photo|foto|image|credit|via)\s*(?:by|:)\s*[^)]{0,40}getty\s+images?[^)]*\)?|\s*[-–—|•]?\s*getty\s+images?\b.*$|"
+    r"(?:\s*\(?(?:photo|foto|image|credit|via|credito)\s*(?:by|:)\s*[^)]{0,45}(?:getty\s+images?|imagn|reuters|cbs|usa\s+today)[^)]*\)?|"
+    r"\s*[-–—|•]?\s*(?:getty\s+images?|nota\s+per\s+l['’]utente|credit\s*:|mandatory\s+credit).*$|"
+    r"\s*(?:the\s+following\s+article|il\s+seguente\s+articolo|l['’]articolo|il\s+post|the\s+post)\s+.*?(?:appeared\s+first\s+on|apparso\s+per\s+la\s+prima\s+volta\s+su|originally\s+appeared\s+on|è\s+apparso\s+originariamente\s+su)\s+[^.]{2,60}\.?|"
     r"\s*(?:abbonati\s+per\s+leggere|leggi\s+l['’]articolo\s+completo|iscriviti\s+alla\s+newsletter|subscribe\s+to\s+read|sign\s+up\s+for\s+our\s+newsletter).*$)",
     re.I,
 )
 
+# Glossario terminologico per evitare traduzioni letterali orrende
 _GLOSSARY_PLACEHOLDERS = [
     ("__TOK_MCL__", r"\bMCL\b", "legamento collaterale mediale (MCL)"),
     ("__TOK_ACL__", r"\bACL\b", "legamento crociato anteriore (ACL)"),
     ("__TOK_LCL__", r"\bLCL\b", "legamento collaterale laterale (LCL)"),
     ("__TOK_PCL__", r"\bPCL\b", "legamento crociato posteriore (PCL)"),
     ("__TOK_OFF_IR__", r"\boff\s+(?:the\s+)?injury\s+report\b", "disponibile (fuori dal report infortuni)"),
+    ("__TOK_IR__", r"\binjured\s+reserve\b", "lista infortunati (IR)"),
     ("__TOK_DTD__", r"\bday-?to-?day\b", "valutato giorno per giorno"),
+    ("__TOK_BACK__", r"\(\s*back\s*\)", "(schiena)"),
+    ("__TOK_TRDL__", r"\btrade\s+deadline\b", "scadenza scambi (trade deadline)"),
+    ("__TOK_BLOCKB__", r"\bblockbuster\s+trade\b", "maxi-scambio"),
+    ("__TOK_HOTSEAT__", r"\bon\s+the\s+hot\s+seat\b", "a rischio esonero"),
+    ("__TOK_POWERRK__", r"\bpower\s+rankings?\b", "classifica di forza (Power Rankings)"),
+    ("__TOK_WAIVER__", r"\bwaiver\s+wire\b", "lista svincolati (waiver wire)"),
+    ("__TOK_STARTSIT__", r"\bstart\s*(?:/|and|'em,?\s*sit\s*'em)\s*sit\b|\bstart\s*'em,?\s*sit\s*'em\b", "da schierare / lasciare in panchina"),
+    ("__TOK_DST__", r"\bD/ST\b", "difesa/special team (D/ST)"),
+    ("__TOK_FTA__", r"\bfree-?to-?air\b", "in chiaro"),
+    ("__TOK_MEDIAR__", r"\bmedia\s+rights\b", "diritti TV e media"),
+    ("__TOK_BRDR__", r"\bbroadcast(?:ing)?\s+rights\b", "diritti televisivi"),
+    ("__TOK_RIGHTSD__", r"\brights\s+deal\b", "accordo sui diritti TV"),
 ]
 
 FREE_PROG_KW_RE = re.compile(
@@ -85,22 +113,24 @@ FREE_PROG_KW_RE = re.compile(
     r"free-?to-?air|free\s+to\s+(?:watch|stream)|watch\s+free|stream\s+free|live\s+free|for\s+free|\bfree\b|"
     r"en\s+clair|gr[áa]tis|de\s+gra[çc]a|em\s+aberto|sin\s+coste|sin\s+pago|no\s+subscription|ao\s+vivo|"
     r"siaran\s+langsung|tayang\s+gratis|nonton\s+gratis|tanpa\s+langganan|live\s+on\s+youtube|jadwal\s+siaran|"
-    r"en\s+vivo|en\s+directo|fast\s+channel|fast\b|ad-supported|streaming\s+gratis|libre)\b|"
+    r"en\s+vivo|en\s+directo|streaming\s+gratis|libre|gratis\s+ver)\b|"
     r"無料|生中継|ฟรี|ดูฟรี|ถ่ายทอดสด|무료|무료\s*중계)",
     re.I,
 )
 
 NOT_FREE_TV_RE = re.compile(
+    r"(?:\[\s*dazn\s*/\s*free\s*\]|\*{2,}|steady\.page|36kr|abvmucet|demokratis\.co\.id|beritajejaring|cwibc\.co\.id|懂球帝|"
     r"\b(?:free\s+(?:agenc|agent|throw|kick|practice|transfer|hit|agency|trial)|prova\s+gratuit\w*|"
     r"prueba\s+gratuit\w*|essai\s+gratuit|gratis\s+test\w*|kostenlos\s+testen|free\s+trial|duty\s*free|tax\s*free|"
-    r"injury[- ]free|spoiler[- ]free|codic[ei]\s+sconto|promo\s+code|coupon|black\s+friday|bonus\s+bet|odds\b|parlay|best\s+bets|"
-    r"casino|bet365|bwin|snai|sisal|goldbet|draftkings|fanduel|rojadirecta|pirlotv|tarjetaroja|streameast|crackstreams|vipbox|totalsportek)\b",
+    r"injury[- ]free|spoiler[- ]free|tuition[- ]free|scholarship|codic[ei]\s+sconto|promo\s+code|coupon|black\s+friday|"
+    r"bonus\s+bet|betting\s+promo|sportsbook|odds\b|parlay|best\s+bets|casino|bet365|betmgm|bwin|snai|sisal|goldbet|"
+    r"draftkings|fanduel|rojadirecta|pirlotv|tarjetaroja|streameast|crackstreams|vipbox|totalsportek|livetv\.sx)\b)",
     re.I,
 )
 
 BIG_COMP_RE = re.compile(
     r"\b(?:premier\s+league|liga\s+endesa|acb|fa\s+cup|nba|nfl|nhl|mlb|serie\s*[ab]|bundesliga|laliga|ligue\s*1|"
-    r"eredivisie|champions\s+league|europa\s+league|cl[áa]sico|saudi\s+pro|liga\s+mx|concacaf|copa\s+do\s+brasil)\b",
+    r"eredivisie|champions\s+league|europa\s+league|cl[áa]sico|saudi\s+pro|liga\s+mx|concacaf|copa\s+do\s+brasil|hypermotion|shopee\s+cup)\b",
     re.I,
 )
 
@@ -116,7 +146,7 @@ def http_get(url, headers=None, timeout=12, impersonate=False):
             _THREAD_LOCAL.cffi_sess = sess
         try:
             cffi_hdrs = {k: v for k, v in hdrs.items() if k.lower() != "user-agent"}
-            r = sess.get(url, headers=cffi_hdrs, timeout=timeout)
+            r = sess.get(url, headers=cffi_hdrs, timeout=timeout, allow_redirects=True)
             if r.status_code not in (403, 500, 502, 503, 504):
                 return r
         except Exception:
@@ -125,7 +155,7 @@ def http_get(url, headers=None, timeout=12, impersonate=False):
     if sess is None:
         sess = requests.Session()
         _THREAD_LOCAL.req_sess = sess
-    return sess.get(url, headers=hdrs, timeout=timeout)
+    return sess.get(url, headers=hdrs, timeout=timeout, allow_redirects=True)
 
 
 def write_json_atomic(path, payload):
@@ -151,6 +181,23 @@ def http_text(url, headers=None, timeout=12, impersonate=False):
     except Exception:
         pass
     return ""
+
+
+def decode_gn_url(url):
+    """Risolve gli URL opachi news.google.com/rss/articles/... quando googlenewsdecoder è installato."""
+    if not url or "news.google.com" not in url:
+        return url
+    if gnewsdecoder is None:
+        return url
+    try:
+        res = gnewsdecoder(url, interval=0.1)
+        if isinstance(res, dict) and res.get("status") and res.get("decoded_url"):
+            dec = str(res["decoded_url"]).strip()
+            if dec.startswith("http") and "news.google.com" not in dec:
+                return dec
+    except Exception:
+        pass
+    return url
 
 
 def trusted_source(url_or_dom, src_lbl, domain_set):
@@ -192,11 +239,12 @@ def jaccard(a, b):
 def strip_outlet_suffix(title, is_gn=False):
     t = re.sub(r"\s+", " ", html_lib.unescape(title or "")).strip()
     t = _NOISE_CREDIT_RE.sub("", t).strip()
+    t = re.sub(r"\s*[-–—]\s*(?:X|Twitter)\s*$", "", t, flags=re.I).strip()
     for sep in (" - ", " | ", " – ", " — "):
         if sep in t:
             head, tail = t.rsplit(sep, 1)
-            tail_c = tail.strip()
-            if len(head.strip()) >= 16 and 2 <= len(tail_c) <= 45 and (OUTLET_TAIL_RE.search(tail_c) or (is_gn and len(tail_c.split()) <= 4)):
+            tail_c = tail.strip().rstrip("-–—|•")
+            if len(head.strip()) >= 16 and 2 <= len(tail_c) <= 45 and (OUTLET_TAIL_RE.search(tail_c) or (is_gn and len(tail_c.split()) <= 5)):
                 return head.strip(), tail_c
     return t, ""
 
@@ -218,8 +266,8 @@ def load_transl_cache():
 
 def save_transl_cache(cache):
     try:
-        if len(cache) > 5000:
-            cache = dict(list(cache.items())[-3500:])
+        if len(cache) > 6000:
+            cache = dict(list(cache.items())[-4200:])
         write_json_atomic(CACHE_TRANSL_FILE, cache)
     except Exception:
         pass
@@ -229,12 +277,29 @@ def looks_italian(text):
     txt = re.sub(r"\s+", " ", html_lib.unescape(text or "")).strip()
     if not txt:
         return False
-    if re.search(r"[\u3040-\u30ff\u4e00-\u9faf\uac00-\ud7af\u0e00-\u0e7f\u0400-\u04ff]", txt):
+    # Qualsiasi alfabeto non latino non è italiano
+    if re.search(r"[\u3040-\u30ff\u4e00-\u9faf\uac00-\ud7af\u0e00-\u0e7f\u0400-\u04ff\u0600-\u06ff]", txt):
         return False
-    low = f" {txt.lower()} "
-    it_hits = sum(1 for w in (" il ", " lo ", " gli ", " le ", " della ", " dello ", " dei ", " delle ", " alla ", " nel ", " sul ", " che ", " non ", " più ", " diritti ", " chiaro ", " esclusiva ", " rinnova ", " acquisisce ", " accordo ", " vendita ", " ufficiale ", " trattativa ", " mercato ", " azzurr", " serie a ", " diretta ") if w in low)
-    fr_hits = sum(1 for w in (" the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " free ", " derechos ", " adquiere ", " compra ", " cadena ", " los ", " las ", " para ", " abierto ", " droits ", " diffusion ", " chaîne ", " clair ", " gratuit ", " übertragungsrechte ", " fernsehrechte ", " sichert ", " für ", " kostenlos ", " grátis ", " aberto ", " fantasy ", " waiver ", " per game ", " tayang ", " siaran ", " langsung ", " jadwal ", " nonton ", " gratis ", " ao vivo ") if w in low)
-    return (it_hits >= 1 and fr_hits == 0) or (it_hits >= 2 and it_hits > fr_hits * 2)
+    low = f" {ascii_fold(txt)} "
+    # Se contiene stopword tipiche EN/FR/ES/PT/DE non è italiano!
+    foreign_hits = sum(1 for w in (
+        " the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " free ",
+        " stream ", " extends ", " renews ", " matches ", " week ", " start ", " rankings ", " injury ", " trade ",
+        " derechos ", " adquiere ", " compra ", " cadena ", " los ", " las ", " para ", " abierto ", " gratis ", " hoy ", " donde ", " ver ",
+        " direitos ", " transmissao ", " aberto ", " nao ", " pela ", " pelo ", " com ", " hoje ", " assistir ", " ao vivo ", " liberar ", " libera ", " grade ",
+        " droits ", " diffusion ", " chaine ", " clair ", " gratuit ", " gratuitement ", " des ", " les ", " dans ", " pour ", " avec ", " sur ", " off ", " s'offre ", " offre ", " evenement ", " suivre ",
+        " ubertragungsrechte ", " fernsehrechte ", " sichert ", " fur ", " kostenlos ", " spiel ", " heute ", " quoten ", " und ", " mit ", " der ", " die ", " das ",
+        " tayang ", " siaran ", " langsung ", " jadwal ", " nonton ", " hari ", " ini ",
+    ) if w in low)
+    if foreign_hits >= 1:
+        return False
+    it_hits = sum(1 for w in (
+        " il ", " lo ", " gli ", " le ", " della ", " dello ", " dei ", " delle ", " alla ", " nel ", " sul ",
+        " che ", " non ", " piu ", " diritti ", " chiaro ", " esclusiva ", " rinnova ", " acquisisce ", " accordo ",
+        " vendita ", " ufficiale ", " trattativa ", " mercato ", " azzurr", " diretta ", " squadra ", " sfida ",
+        " contro ", " campionato ", " giornata ", " partita ",
+    ) if w in low)
+    return it_hits >= 2
 
 
 def translate_text(text, cache):
@@ -243,7 +308,7 @@ def translate_text(text, cache):
         return txt
     if txt in cache:
         return cache[txt]
-    pre = txt[:900]
+    pre = txt[:950]
     used = []
     for tok, pat, repl in _GLOSSARY_PLACEHOLDERS:
         if re.search(pat, pre, re.I):
@@ -251,7 +316,7 @@ def translate_text(text, cache):
             used.append((tok, repl))
     raw = http_text(
         f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=it&dt=t&q={quote_plus(pre)}",
-        timeout=5,
+        timeout=6,
         impersonate=False,
     )
     if raw:
@@ -319,51 +384,73 @@ def extract_rss_items(xml_text):
     return items
 
 
-def _fetch_og_description(url, timeout=6):
-    if not url or "news.google.com" in url or not url.startswith("http"):
-        return ""
-    html = http_text(url, timeout=timeout, impersonate=False)
+def _fetch_article_preview(url, timeout=6):
+    """Risolve eventuali link Google News e prende og:description o il primo vero paragrafo <p>."""
+    if not url or not url.startswith("http"):
+        return "", url
+    real_url = decode_gn_url(url)
+    if not real_url or "news.google.com" in real_url:
+        return "", url
+    html = http_text(real_url, timeout=timeout, impersonate=True)
     if not html:
-        return ""
+        return "", real_url
     try:
-        sp = BeautifulSoup(html[:95000], "html.parser")
+        sp = BeautifulSoup(html[:140000], "html.parser")
         for attrs in ({"property": "og:description"}, {"name": "twitter:description"}, {"name": "description"}):
             meta = sp.find("meta", attrs=attrs)
             if meta and meta.get("content"):
                 val = clean_html(meta.get("content"))
-                if len(val) >= 35:
-                    return (val[:357].rsplit(" ", 1)[0] + "...") if len(val) > 360 else val
+                if len(val) >= 55 and not re.search(r"cookie|privacy|javascript|accedi|abbonati", val, re.I):
+                    return ((val[:357].rsplit(" ", 1)[0] + "...") if len(val) > 360 else val), real_url
+        for p in sp.find_all("p"):
+            txt = clean_html(p.get_text(" ", strip=True))
+            if len(txt) >= 75 and not re.search(r"cookie|privacy|all rights reserved|riproduzione riservata|©|newsletter|abbonati", txt, re.I):
+                return ((txt[:357].rsplit(" ", 1)[0] + "...") if len(txt) > 360 else txt), real_url
     except Exception:
         pass
-    return ""
+    return "", real_url
 
 
 def clean_desc(desc, title, src_lbl, max_len=360):
-    d = re.sub(
-        r"(?:\s*(?:The\s+post|L['’]articolo|Il\s+post)\s+.{5,140}?\s+(?:appeared\s+first\s+on|apparso\s+per\s+la\s+prima\s+volta\s+su)\b.*$|\s*\[(?:\.\.\.|…)\]\s*$)",
-        "",
-        html_lib.unescape(desc or "").strip(),
-        flags=re.I,
-    ).strip()
-    d = _NOISE_CREDIT_RE.sub("", d).strip()
-    if (src_lbl and ascii_fold(d) == ascii_fold(src_lbl)) or len(d.split()) <= 3:
+    d = _NOISE_CREDIT_RE.sub("", html_lib.unescape(desc or "").strip()).strip()
+    d = re.sub(r"\s*\[(?:\.\.\.|…)\]\s*$", "", d).strip()
+    if not d:
         return ""
-    if ascii_fold(d).startswith(ascii_fold(title)[:min(35, len(title))]):
+    # Blocca riassunti che sono solo il nome della testata o 1-4 parole (es. "DAZN", "Sports Media Watch")
+    d_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(d))
+    s_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(src_lbl))
+    if (s_fold and d_fold == s_fold) or (s_fold and len(d) <= len(src_lbl) + 8 and s_fold in d_fold):
+        return ""
+    if len(d.split()) <= 5 or OUTLET_TAIL_RE.fullmatch(d.strip(" .|-–—")):
+        return ""
+    if ascii_fold(d).startswith(ascii_fold(title)[:min(32, len(title))]):
         d = d[len(title):].strip(" -–—:.")
+    # Rimuove ripetizione finale del nome sito
+    for sep in (" - ", " | ", " • "):
+        if sep in d:
+            h, t = d.rsplit(sep, 1)
+            if len(h) >= 40 and OUTLET_TAIL_RE.search(t):
+                d = h.strip()
+    if len(d.split()) <= 5:
+        return ""
     return (d[:max_len - 3].rsplit(" ", 1)[0] + "...") if len(d) > max_len else d
 
 
-def enrich_missing_summaries(results, max_fetch=24, transl_cache=None):
-    missing = [it for it in results if len((it.get("riassunto") or "").strip()) < 35 and it.get("url") and "news.google.com" not in it["url"]][:max_fetch]
+def enrich_missing_summaries(results, max_fetch=30, transl_cache=None):
+    """Scarica l'anteprima reale per TUTTI gli articoli con riassunto mancante o corto (anche da Google News!)."""
+    missing = [it for it in results if len((it.get("riassunto") or "").strip()) < 45 and it.get("url")][:max_fetch]
     if not missing:
         return
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
-    futs = {ex.submit(_fetch_og_description, it["url"], 5): it for it in missing}
-    done, _ = concurrent.futures.wait(futs, timeout=20)
+    futs = {ex.submit(_fetch_article_preview, it["url"], 6): it for it in missing}
+    done, _ = concurrent.futures.wait(futs, timeout=28)
     for fut in done:
         it = futs[fut]
         try:
-            desc = clean_desc(fut.result() or "", it.get("titolo", ""), it.get("fonte", ""), max_len=360)
+            raw_desc, real_url = fut.result()
+            if real_url and real_url.startswith("http") and "news.google.com" not in real_url:
+                it["url"] = real_url
+            desc = clean_desc(raw_desc or "", it.get("titolo", ""), it.get("fonte", ""), max_len=360)
             if desc:
                 if transl_cache is not None and not looks_italian(desc):
                     desc = translate_text(desc, transl_cache)
@@ -371,6 +458,29 @@ def enrich_missing_summaries(results, max_fetch=24, transl_cache=None):
         except Exception:
             pass
     ex.shutdown(wait=False, cancel_futures=True)
+
+
+def dedup_translated(items, *, sim_thr=0.46, window_days=7):
+    """Deduplica DOPO la traduzione italiana così la stessa notizia in EN/FR/ES/PT/IT diventa 1 sola card."""
+    picked, seen_u, seen_t, seen_toks = [], set(), set(), []
+    for item in items:
+        u = item.get("url") or ""
+        t_it = item.get("titolo") or ""
+        t_norm = re.sub(r"[^a-z0-9]", "", ascii_fold(t_it))[:56]
+        toks = title_tokens(t_it)
+        if u in seen_u or (t_norm and t_norm in seen_t):
+            continue
+        if len(toks) >= 2 and any(
+            jaccard(toks, ot) >= sim_thr and abs(ots - item["ts"]) <= window_days * 86400
+            for ot, ots in seen_toks
+        ):
+            continue
+        seen_u.add(u)
+        if t_norm:
+            seen_t.add(t_norm)
+        seen_toks.append((toks, item["ts"]))
+        picked.append(item)
+    return picked
 
 
 def run_gn_news_section(
@@ -381,26 +491,33 @@ def run_gn_news_section(
     sport_re,
     kw_re=FREE_PROG_KW_RE,
     block_re=NOT_FREE_TV_RE,
-    days=21,
-    max_items=60,
-    enrich_max=14,
+    days=18,
+    max_items=50,
+    enrich_max=28,
     default_ita=False,
+    extra_rss=None,
+    sim_thr=0.46,
 ):
-    """Helper riutilizzabile per le sezioni Google News (DAZN+ABEMA, Asia, YouTube, FAST)."""
+    """Helper riutilizzabile: traduce PRIMA di deduplicare ed estrae anteprime reali."""
     now = now_roma()
     transl_cache = load_transl_cache()
     print(f"{label} -> aggiorno {output_file}...")
 
+    all_calls = [(cat, u, ch_hint, True) for cat, u, ch_hint in queries]
+    if extra_rss:
+        all_calls += [(cat, u, ch_hint, False) for cat, u, ch_hint in extra_rss]
+
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
-    futs = {ex.submit(http_text, u, None, 10, False): (cat, ch_hint) for cat, u, ch_hint in queries}
+    futs = {ex.submit(http_text, u, None, 10, False): (cat, ch_hint, is_gn) for cat, u, ch_hint, is_gn in all_calls}
     done, _ = concurrent.futures.wait(futs, timeout=40)
     for fut in done:
-        cat, ch_hint = futs[fut]
+        cat, ch_hint, is_gn = futs[fut]
         try:
             for it in extract_rss_items(fut.result()):
                 it["_cat"] = cat
                 it["_ch_hint"] = ch_hint
+                it["_is_gn"] = is_gn
                 raw_items.append(it)
         except Exception:
             pass
@@ -412,8 +529,8 @@ def run_gn_news_section(
         raw_t, desc, url = it["title"], it["desc"], it["url"]
         if not raw_t or not url:
             continue
-        title, tail = strip_outlet_suffix(raw_t, is_gn=True)
-        src_lbl = html_lib.unescape(it.get("source", "") or tail).strip()
+        title, tail = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", True))
+        src_lbl = html_lib.unescape(it.get("source", "") or tail or it["_cat"]).strip().rstrip("-–—|• ")
         dt = parse_pubdate(it.get("pub"))
         if dt is None or dt < cutoff_dt or dt > future_limit:
             continue
@@ -426,44 +543,39 @@ def run_gn_news_section(
         if sport_re and not sport_re.search(full):
             continue
         is_it = looks_italian(title)
-        cat = it["_cat"]
-        score = (20 if BIG_COMP_RE.search(full) else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if is_it else 0)
+        score = (0 if it.get("_is_gn") else 45) + (20 if BIG_COMP_RE.search(full) else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if is_it else 0)
         candidates.append({
             "titolo": title,
             "titolo_orig": "",
             "riassunto": desc_c,
             "url": url,
-            "fonte": src_lbl or cat,
-            "categoria": cat,
+            "fonte": src_lbl,
+            "categoria": it["_cat"],
             "canali": [it["_ch_hint"]],
-            "italia": default_ita or is_italia_news(f"{full} {cat}"),
+            "italia": default_ita or is_italia_news(f"{full} {it['_cat']}"),
             "data_str": dt.strftime("%d/%m/%Y"),
             "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
             "lingua": "IT" if is_it else "Tradotta IT",
             "_score": score,
             "_is_it_orig": is_it,
-            "_toks": title_tokens(title),
-            "_t_norm": re.sub(r"[^a-z0-9\u3040-\u9faf\uac00-\ud7af\u0e00-\u0e7f]", "", ascii_fold(title))[:58],
         })
 
-    candidates.sort(key=lambda x: (x["ts"], x["_score"]), reverse=True)
-    selected, seen_u, seen_t, seen_toks = [], set(), set(), []
-    for item in candidates:
-        if item["url"] in seen_u or (item["_t_norm"] and item["_t_norm"] in seen_t):
+    # Pre-filtro rapido URL e ordinamento per qualità/data
+    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
+    seen_raw_u = set()
+    pre = []
+    for c in candidates:
+        if c["url"] in seen_raw_u:
             continue
-        if item["_toks"] and any(jaccard(item["_toks"], ot) >= 0.60 and abs(ots - item["ts"]) <= 3 * 86400 for ot, ots in seen_toks):
-            continue
-        seen_u.add(item["url"])
-        if item["_t_norm"]:
-            seen_t.add(item["_t_norm"])
-        seen_toks.append((item["_toks"], item["ts"]))
-        selected.append(item)
-        if len(selected) >= max_items:
+        seen_raw_u.add(c["url"])
+        pre.append(c)
+        if len(pre) >= max_items * 2:
             break
 
-    results = []
-    for item in selected:
+    # Traduce PRIMA così la deduplica elimina anche le stesse notizie uscite in lingue diverse!
+    translated = []
+    for item in pre:
         if not item.get("_is_it_orig"):
             tr_t = translate_text(item["titolo"], transl_cache)
             if tr_t != item["titolo"]:
@@ -471,7 +583,11 @@ def run_gn_news_section(
             item["titolo"] = tr_t
         if item["riassunto"] and not looks_italian(item["riassunto"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache)
-        results.append({k: v for k, v in item.items() if not k.startswith("_")})
+        translated.append(item)
+
+    deduped = dedup_translated(translated, sim_thr=sim_thr, window_days=5)
+    deduped.sort(key=lambda x: x["ts"], reverse=True)
+    results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in deduped[:max_items]]
 
     enrich_missing_summaries(results, max_fetch=enrich_max, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
