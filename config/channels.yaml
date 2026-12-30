@@ -8,19 +8,19 @@ defaults:
 
 blocked_patterns:
   - "^(?:espnu|espn\\s*u|cbs\\s*sports?\\s*hq|nfl\\s*channel|f1\\s*channel|pga\\s*tour|uefa\\s*champions\\s+league|mlb(?:\\s*channel)?|nba(?:\\s*fast)?(?:\\s*channel)?|nhl(?:\\s*channel)?|fox\\s*sports?(?:\\s*now)?|si\\s*tv|tennis\\+|pfl(?:\\s+mma)?|team\\s+usa\\s+tv|azteca\\s+deportes\\s+network|canela(?:\\.tv)?\\s*deportes?|estrella(?:\\s*tv)?\\s*deportes?|fuel\\s*tv|ryz\\b.*|hbcugo\\b.*|acc\\s*(?:digital|network)\\b.*|big\\s*12\\b.*|speed\\s*sport\\b.*|racing\\s*america\\b.*|floracing\\b.*|scripps\\s*sports?\\b.*|one\\s+championship\\s+tv|vix\\s+premium|fast\\s*sports?|outside(?:\\s*(?:tv|\\+))?|canal\\s*5\\s*mx|masl\\+?|ketnet|band(?:\\s*tv|\\s*sp)?|rptv|tv5\\s*ph|ptv\\s*4)$"
-  - "\\b(?:viaplay\\s*tv|a\\s*bola\\s*tv|tudn|ayozat\\w*|claro\\s*sports?|v[ôo]lei\\s*brasil|arena\\s*fight(?:\\s+(?:rs|hr|ba))?|lmc(?:\\s*\\d+)?|movies?\\s*action|action\\s*movies?|bbc\\s*(?:r\\d+\\w*|radio)|radiocronaca|inter\\s*tv|mutv|lfctv|gallop\\s*tv|btv\\d*|sporting\\s*tv|porto\\s*canal|one\\s*soccer|fox\\s*(?:cricket|soccer)|monumental\\s*sports|gulf\\s*coast|nhl\\s*cent(?:re|er)\\s*ice|rds\\d*|msg\\w*|chsn|altitude|nesn|masn|marquee|bally\\s*sports|fanduel\\s*sports\\s*network|spectrum\\s*sports|espn\\s*(?:mx|\\+)|espn\\s*brasil(?!\\s*\\(youtube\\))|cnbc|nbc\\s*sports\\s*now|cosmote|magenta\\s*sports?\\s*[6-9]|sportsgrid|qello|unbeaten|on\\s*patrol|sports\\s+illustrated|paramount|diema\\s*sport|cytavision|cablenet|primetel|rik\\s*[12]|sport\\s*tv\\s*\\+|m\\+\\s*golf|movistar\\s+golf|match!\\s*(?:football|premier|arena|game|strana)|spotv\\w*|one\\s*sports\\+?|esporte\\s+na\\s+band|n\\s*sports|vtv\\s*(?:[12356]|c[aầ]n\\s*th[oơ])|tyc\\s*sports?\\s*play|unite8\\w*|jio\\s*hotstar|hotstar|sony\\s*liv|fancode|tabii\\s*spor|cctv\\s*\\d*|migu|qq\\s*sports?|iqiyi|zhibo|huya|douyu|bilibili|pptv(?!\\s*hd\\s*36)|tencent\\s*sports?|sina\\s*sports?)\\b"
+  - "\\b(?:viaplay\\s*tv|a\\s*bola\\s*tv|tudn|ayozat\\w*|claro\\s*sports?|v[ôo]lei\\s*brasil|arena\\s*fight(?:\\s+(?:rs|hr|ba))?|lmc(?:\\s*\\d+)?|movies?\\s*action|action\\s*movies?|bbc\\s*(?:r\\d+\\w*|radio)|radiocronaca|inter\\s*tv|mutv|lfctv|gallop\\s*tv|btv\\d*|sporting\\s*tv|porto\\s*canal|one\\s*soccer|fox\\s*(?:cricket|soccer)|monumental\\s*sports|gulf\\s*coast|nhl\\s*cent(?:re|er)\\s*ice|rds\\d*|msg\\w*|chsn|altitude|nesn|masn|marquee|bally\\s*sports|fanduel\\s*sports\\s*network|spectrum\\s*sports|espn\\s*mx|espn\\s*brasil(?!\\s*\\(youtube\\))|cnbc|nbc\\s*sports\\s*now|cosmote|magenta\\s*sports?\\s*[6-9]|sportsgrid|qello|unbeaten|on\\s*patrol|sports\\s+illustrated|paramount|diema\\s*sport|cytavision|cablenet|primetel|rik\\s*[12]|sport\\s*tv\\s*\\+|m\\+\\s*golf|movistar\\s+golf|match!\\s*(?:football|premier|arena|game|strana)|spotv\\w*|one\\s*sports\\+?|esporte\\s+na\\s+band|n\\s*sports|vtv\\s*(?:[12356]|c[aầ]n\\s*th[oơ])|tyc\\s*sports?\\s*play|unite8\\w*|jio\\s*hotstar|hotstar|sony\\s*liv|fancode|tabii\\s*spor|cctv\\s*\\d*|migu|qq\\s*sports?|iqiyi|zhibo|huya|douyu|bilibili|pptv(?!\\s*hd\\s*36)|tencent\\s*sports?|sina\\s*sports?)\\b"
   - "(?:^|[\\s_\\-])(?:4k[\\s_\\-]*)?digital[\\s_\\-]*mono(?:$|[\\s_\\-])"
   - "(?:^|[\\s_\\-])logos?-[\\w-]+"
 
 blocked_countries: ["Armenia", "Cina", "Cipro", "Filippine", "Vietnam"]
 
-pay_network_regex: "\\b(?:sky\\s*sp\\w*(?!\\s*open)|dazn\\d*(?!\\s*(?:app\\s*gratis|free))|nba\\s+league\\s+pass|espn\\w*(?!\\s*brasil\\s*\\(youtube\\))|eurosport\\w*|bein(?!\\s*sports?\\s*(?:mena\\s+)?(?:xtra|news|haber|fta|open))|setanta\\w*|tnt\\s*sports?(?!\\s*brasil\\s*\\(youtube\\))|premier\\s*sports?|play\\s*sports?|arena\\s*(?:sport|premium|tenis|adrenalin)|sport\\s*klub|sportklub|supersport\\w*|tring\\s*sport|art\\s*sport|art\\s*motion|magentasport|magenta\\s*sport|benfica\\s*tv|como\\s*tv|lba\\s*tv|lab\\s*channel|vbtv|volleyball\\s*world\\s*tv|sporteurope|willow\\w*|fei\\s*\\.?\\s*tv|clipmyhorse|netflix|apple\\s*tv|hbo\\s*max|prime\\s*video|movistar|(?<!aci\\s)(?<!al\\s)(?<!libya\\s)sport\\s*tv(?:\\s*[1-7]|\\s+nba)?|eleven\\s*sports?|polsat\\s*sport|ring\\s*bg|tv\\s*2\\s*(?:dk|sport)|tv3(?:\\+|\\s*plus|\\s*sport|\\s*max)?|tv4\\s*(?:fotboll|hockey|motor|tennis|sport\\w*|play\\s*sport)|usa\\s*network|cbs\\s*sports?\\s*(?:network|net)|cbssn|peacock|tnt(?!\\s*sports?\\s*brasil\\s*\\(youtube\\))|trutv|univision|universo|unim[áa]s|telemundo(?!\\s+deportes\\s+ahora)|fox\\s*(?:deportes|sports)|fs[12]|nfl\\s*network|nba\\s*tv|nhl\\s*network|mlb\\s*network|tennis\\s*channel(?!\\s*2)|dyn|s\\s*sport|ziggo(?!\\s*sport\\s*free)|viaplay|v\\s*sport|s[ýy]n\\s*sport|sport\\s*5|vidio|indihome|sportdigital\\w*|motowizja|fightklub|max\\s*sport|canal\\+|rtl\\+|discovery\\s*\\+|disney\\s*\\+|m\\+\\s*\\w+|now\\s*tv|novasports?|nova\\s*sports?|nova\\s*sport|tsn\\d*|sportsnet(?!\\s*\\(youtube\\))|go3\\s*sport|yes\\s*network)\\b"
+pay_network_regex: "\\b(?:sky\\s*sp\\w*(?!\\s*open)|dazn\\d*(?!\\s*(?:app\\s*gratis|free))|nba\\s+league\\s+pass|euroleague\\s*tv|lnp\\s*pass|flobikes|espn\\w*(?!\\s*brasil\\s*\\(youtube\\))|eurosport\\w*|bein(?!\\s*sports?\\s*(?:mena\\s+)?(?:xtra|news|haber|fta|open))|setanta\\w*|tnt\\s*sports?(?!\\s*brasil\\s*\\(youtube\\))|premier\\s*sports?|play\\s*sports?|arena\\s*(?:sport|premium|tenis|adrenalin)|sport\\s*klub|sportklub|supersport\\w*|tring\\s*sport|art\\s*sport|art\\s*motion|magentasport|magenta\\s*sport|benfica\\s*tv|lba\\s*tv|lab\\s*channel|vbtv|volleyball\\s*world\\s*tv|sporteurope|willow\\w*|fei\\s*\\.?\\s*tv|clipmyhorse|netflix|apple\\s*tv|hbo\\s*max|prime\\s*video|movistar|(?<!aci\\s)(?<!al\\s)(?<!libya\\s)sport\\s*tv(?:\\s*[1-7]|\\s+nba)?|eleven\\s*sports?|polsat\\s*sport|ring\\s*bg|tv\\s*2\\s*(?:dk|sport)|tv3(?:\\+|\\s*plus|\\s*sport|\\s*max)?|tv4\\s*(?:fotboll|hockey|motor|tennis|sport\\w*|play\\s*sport)|usa\\s*network|cbs\\s*sports?\\s*(?:network|net)|cbssn|peacock|tnt(?!\\s*sports?\\s*brasil\\s*\\(youtube\\))|trutv|univision|universo|unim[áa]s|telemundo(?!\\s+deportes\\s+ahora)|fox\\s*(?:deportes|sports)|fs[12]|nfl\\s*network|nba\\s*tv|nhl\\s*network|mlb\\s*network|tennis\\s*channel(?!\\s*2)|dyn|s\\s*sport|ziggo(?!\\s*sport\\s*free)|viaplay|v\\s*sport|s[ýy]n\\s*sport|sport\\s*5|vidio|indihome|sportdigital\\w*|motowizja|fightklub|max\\s*sport|canal\\+|rtl\\+|discovery\\s*\\+|disney\\s*\\+|m\\+\\s*\\w+|now\\s*tv|novasports?|nova\\s*sports?|nova\\s*sport|tsn\\+?|tsn\\d*|sportsnet(?!\\s*\\(youtube\\))|go3\\s*sport|yes\\s*network)\\b"
 
 cross_border_domestic:
   Germania: "^(?:rtl(?!\\s*(?:t[ée]l[ée]|zwee|club|tvi))|nitro|sat\\.?1|prosieben|das\\s*erste|zdf|sport1|df1|ran\\.de|ard\\s*mediathek|zdf\\s*mediathek|magentasport\\s*de|dyn)\\b"
   Inghilterra: "^(?:bbc\\s*(?:one|two|three|four|scotland|alba|iplayer|red\\s*button)|itv(?:x|\\s*[1-4])?|channel\\s*4(?!\\s*sport\\b)|e4|4seven|channel\\s*5(?!\\s*(?:sg|mx))|5action|s4c)\\b"
   Francia: "^(?:tf1\\+?|tmc|france\\s*[2-5]|france\\.tv|sport\\s*en\\s*france|m6\\+?|w9|l'[ée]quipe)\\b"
-  Italia: "^(?:rai\\s*(?:1|2|3|sport|play)|raiplay|canale\\s*5|italia\\s*1|20\\s*mediaset|mediaset\\s*infinity(?!\\s*es)|la7|tv8(?!,5|\\.5|\\s*tr)|cielo|nove|dmax|corriere\\s+dello\\s+sport|supertennis|sportitalia|sportface|fin\\s*tv|aci\\s*sport|fisg\\s*tv|como\\s*tv|lba\\s*tv|lab\\s*channel|pallamanotv|vivo\\s*azzurro|flima|fei\\s*tv)\\b"
+  Italia: "^(?:rai\\s*(?:1|2|3|sport|play)|raiplay|canale\\s*5|italia\\s*1|20\\s*mediaset|mediaset\\s*infinity(?!\\s*es)|la7|tv8(?!,5|\\.5|\\s*tr)|tv33|cielo|nove|dmax|corriere\\s+dello\\s+sport|supertennis|sportitalia|sportface|fin\\s*tv|aci\\s*sport|fisg\\s*tv|como\\s*tv|lba\\s*tv|lnp\\s*pass|lab\\s*channel|pallamanotv|vivo\\s*azzurro|flima|fei\\s*tv)\\b"
   Svizzera: "^(?:rsi\\s*la\\s*[12]|rsi\\s*play|play\\s*rsi|srf\\s*(?:1|2|zwei|info)|rts\\s*(?:un|deux|1|2))\\b"
   Spagna: "^(?:la\\s*[12]|teledeporte|rtve|cuatro|be\\s*mad|telecinco|antena\\s*3|lasexta|gol\\s*play|mitele|3cat|televisi[óo]n\\s*canaria|cayotv)\\b"
   Portogallo: "^(?:rtp\\s*(?:[1-3]|play|desporto)|canal\\s*11|sic|tvi|cmtv)\\b"
@@ -50,6 +50,7 @@ countries:
       "Mediaset Infinity": {tier: free, link: "https://mediasetinfinity.mediaset.it/diretta", ids: ["mediaset.infinity.it"]}
       "La7": {tier: free, link: "https://www.la7.it/dirette-tv", aliases: ["la 7", "la7 hd"], ids: ["la7.it", "la.7.it", "la7.hd.it"]}
       "TV8": {tier: free, link: "https://tv8.it/streaming", aliases: ["tv 8", "tv8 hd"], ids: ["tv8.it", "tv8.hd.it", "tv.8.it"]}
+      "TV33": {tier: free, link: "https://www.tv33.it/", aliases: ["tv33 alto adige", "tv 33"]}
       "Cielo": {tier: free, link: "https://www.cielotv.it/streaming.html", aliases: ["cielo hd"], ids: ["cielo.it", "cielo.hd.it"]}
       "Nove": {tier: free, link: "https://www.nove.tv/", aliases: ["nove hd"], ids: ["nove.it", "nove.hd.it"]}
       "DMAX": {tier: free, link: "https://dmax.it/", aliases: ["dmax hd"], ids: ["dmax.it", "dmax.hd.it"]}
@@ -57,6 +58,7 @@ countries:
       "Sportitalia": {tier: free, sport_only: true, link: "https://www.sportitalia.it/", aliases: ["sport italia", "sportitalia hd"], ids: ["sportitalia.it", "sportitalia.hd.it"]}
       "SoloCalcio": {tier: free, sport_only: true, link: "https://www.sportitalia.it/", aliases: ["solo calcio", "sportitalia solocalcio"], ids: ["solocalcio.it", "solo.calcio.it"]}
       "ACI Sport TV": {tier: free, sport_only: true, link: "https://www.acisport.it/", aliases: ["aci sport"]}
+      "Como TV": {tier: free, sport_only: true, link: "https://tv.comofootball.com/", aliases: ["comotv", "como tv streaming"]}
       "Corriere dello Sport TV (YouTube)": {tier: free, sport_only: true, link: "https://www.youtube.com/@corrieredellosport", aliases: ["corriere dello sport tv", "corriere dello sport youtube", "corriere dello sport"]}
       "Lega Volley Femminile (YouTube IT)": {tier: free, sport_only: true, link: "https://www.youtube.com/@legavolleyfemminile", aliases: ["lega volley femminile yt it", "lvf youtube it"]}
       "Lega Volley Femminile (YouTube Mondo)": {tier: free, sport_only: true, link: "https://www.youtube.com/@legavolleyfemminile", aliases: ["lega volley femminile", "lega volley femminile youtube", "lvf youtube"]}
@@ -64,8 +66,8 @@ countries:
       "San Marino RTV": {tier: free, country_override: "San Marino", link: "https://www.sanmarinortv.sm/programmi/web-tv", aliases: ["smrtv", "san marino rtv sport"]}
       "DAZN IT": {tier: pay, sport_only: true, link: "https://www.dazn.com/it-IT/home", aliases: ["dazn it", "dazn italia", "dazn streaming"]}
       "OneFootball TV": {tier: pay, sport_only: true, link: "https://tv.onefootball.com/", aliases: ["onefootball", "onefootball tv"]}
-      "Como TV": {tier: pay, sport_only: true, link: "https://tv.comofootball.com/", aliases: ["comotv", "como tv streaming"]}
       "LBA TV": {tier: pay, sport_only: true, link: "https://www.lbatv.com/", aliases: ["lbatv", "lega basket tv"]}
+      "LNP Pass": {tier: pay, sport_only: true, link: "https://lnppass.legapallacanestro.com/", aliases: ["lnp pass", "lnppass"]}
       "LaB Channel (Prime Video)": {tier: pay, sport_only: true, link: "https://www.primevideo.com/", aliases: ["lab channel", "labchannel", "lab channel prime video"]}
       "VBTV": {tier: pay, sport_only: true, link: "https://tv.volleyballworld.com/", aliases: ["vbtv", "volleyball world tv", "volleyballworld tv"]}
       "Netflix": {tier: pay, sport_only: true, link: "https://www.netflix.com/", aliases: ["netflix it", "netflix live"]}
@@ -100,6 +102,7 @@ countries:
     epg_url: ""
     channels:
       "Eurovision Sport": {tier: free, sport_only: true, link: "https://eurovisionsport.com/", aliases: ["eurovision sport", "eurovisionsport", "ebu sport"]}
+      "EuroLeague TV": {tier: pay, sport_only: true, link: "https://tv.euroleague.net/", aliases: ["euroleague tv", "euroleaguetv"]}
 
   Svizzera:
     tz: "Europe/Zurich"
@@ -404,7 +407,10 @@ countries:
       "beIN SPORTS XTRA": {tier: free, sport_only: true, link: "https://www.beinsports.com/en-us/bein-sports-xtra", ids: ["bein.sports.xtra.us2"]}
       "ESPN": {tier: pay, sport_only: true, link: "https://www.espn.com/watch/", ids: ["espn.us2", "espn.hd.us2", "espn.east.us2"]}
       "ESPN2": {tier: pay, sport_only: true, link: "https://www.espn.com/watch/", aliases: ["espn 2"], ids: ["espn2.us2", "espn.2.us2", "espn2.hd.us2"]}
+      "ESPN+": {tier: pay, sport_only: true, link: "https://plus.espn.com/", aliases: ["espn plus", "espn+"]}
       "ESPN Deportes": {tier: pay, sport_only: true, link: "https://www.espn.com/watch/", ids: ["espn.deportes.us2", "espndeportes.us2"]}
+      "Prime Video US": {tier: pay, sport_only: true, link: "https://www.amazon.com/gp/video/sports", aliases: ["prime video us", "amazon prime video us", "tnf on prime"]}
+      "FloBikes": {tier: pay, sport_only: true, link: "https://www.flobikes.com/", aliases: ["flobikes", "flo bikes"]}
       "FS1": {tier: pay, sport_only: true, link: "https://www.foxsports.com/", aliases: ["fox sports 1"], ids: ["fs1.us2", "fox.sports.1.us2"]}
       "FS2": {tier: pay, sport_only: true, link: "https://www.foxsports.com/", aliases: ["fox sports 2"], ids: ["fs2.us2", "fox.sports.2.us2"]}
       "FOX Deportes": {tier: pay, sport_only: true, link: "https://www.foxdeportes.com/", ids: ["fox.deportes.us2", "foxdeportes.us2"]}
@@ -438,6 +444,7 @@ countries:
       "Sportsnet East": {tier: pay, sport_only: true, link: "https://watch.sportsnet.ca/", aliases: ["sn east", "sne"]}
       "Sportsnet West": {tier: pay, sport_only: true, link: "https://watch.sportsnet.ca/", aliases: ["sn west", "snw"]}
       "Sportsnet Pacific": {tier: pay, sport_only: true, link: "https://watch.sportsnet.ca/", aliases: ["sn pacific", "snp"]}
+      "TSN+": {tier: pay, sport_only: true, link: "https://www.tsn.ca/tsnplus", aliases: ["tsn plus", "tsn+"]}
     series:
       - {name: "TSN {i}", start: 1, end: 5, tier: pay, sport_only: true, link: "https://www.tsn.ca/live", aliases: ["tsn{i}", "tsn {i} hd"]}
 
@@ -633,7 +640,7 @@ countries:
       "SVT 2": {tier: free, link: "https://www.svtplay.se/kanaler/svt2"}
       "SVT24": {tier: free, link: "https://www.svtplay.se/kanaler/svt24"}
       "SVT Play": {tier: free, sport_only: true, link: "https://www.svtplay.se/kategori/sport", aliases: ["svt play", "svtplay"]}
-      "TV4 Sportkanalen": {tier: pay, sport_only: true, link: "https://www.tv4play.se/", aliases: ["sportkanalen", "tv4 sport", "tv4 play sport"]}
+      "TV4 Sportkanalen": {tier: pay, sport_only: true, link: "https://www.tv4play.se/", aliases: ["sportkanalen", "tv4 sport", "tv4 play sport", "tv4 play"]}
       "TV4 Fotboll": {tier: pay, sport_only: true, link: "https://www.tv4play.se/", aliases: ["tv4 fotboll hd", "c more fotboll"]}
       "TV4 Hockey": {tier: pay, sport_only: true, link: "https://www.tv4play.se/", aliases: ["tv4 hockey hd", "c more hockey", "tv4 play sport hockey"]}
       "TV4 Motor": {tier: pay, sport_only: true, link: "https://www.tv4play.se/", aliases: ["tv4 motor hd", "c more motor"]}
@@ -743,7 +750,7 @@ countries:
       "BNT 3": {tier: free, sport_only: true, link: "https://tv.bnt.bg/bnt3"}
       "RING BG": {tier: pay, sport_only: true, link: "https://btvplus.bg/", ids: ["ring.bg", "ring.hd.bg"]}
     series:
-      - {name: "MAX Sport {i}", start: 1, end: 4, tier: pay, sport_only: true, link: "https://www.a1.bg/max-sport", ids: ["max.sport.{i}.bg", "max.sport.{i}.hd.bg"]}
+      - {name: "MAX Sport {i}", start: 1, end: 4, tier: pay, sport_only: true, link: "https://maxsport.live/", aliases: ["max sport {i} bg", "max sport {i} hd", "макс спорт {i}", "макс спорт {i} hd"], ids: ["max.sport.{i}.bg", "max.sport.{i}.hd.bg"]}
 
   Slovenia:
     tz: "Europe/Ljubljana"
