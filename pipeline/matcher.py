@@ -47,6 +47,8 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("TSN 1", "TSN 1", "Canada"),
     ("TSN 3", "TSN 3", "Canada"),
     ("TSN+", "TSN+", "Canada"),
+    ("TV4 HOCKEY", "TV4 Hockey", "Svezia"),
+    ("TV4 PLAY", "TV4 Sportkanalen", "Svezia"),
     ("WILLOW TV", "Willow TV", "USA"),
     ("NETFLIX", "Netflix", "Italia"),
     ("PRIME VIDEO", "Prime Video IT", "Italia"),
@@ -70,6 +72,7 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("CIELO", "Cielo", "Italia"),
     ("EUROLEAGUE TV", "EuroLeague TV", "Europa"),
 ]
+_MAJOR_NCAA_BB_NETS = {"ABC", "NBC", "CBS", "FOX", "ESPN", "ESPN2", "TNT", "TRUTV", "PEACOCK", "NBA TV"}
 _ESPN_DISNEY_IT_NETS = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
 _WINTER_SPORTS = {
     "Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci",
@@ -355,6 +358,12 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
     for fx in fixtures:
         if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
+        nets_u = {n.upper() for n in fx.us_broadcasts}
+        # Evita di riempire la guida con ~180 partite minori NCAA Basket trasmesse solo su ESPN+
+        if fx.competition in ("NCAA Basket", "NCAA Basket Femminile"):
+            if not (nets_u & _MAJOR_NCAA_BB_NETS):
+                continue
+
         dt_loc = fx.start_utc.astimezone(cfg.display_tz)
         comp_base = _clean_comp_label(fx.competition)
         comp_lbl = f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base
@@ -373,7 +382,6 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
             note=_compose_fixture_note(fx),
             validation="fixture_exact",
         )
-        nets_u = {n.upper() for n in fx.us_broadcasts}
         for net_key, ch_name, ch_country in _US_NET_MAP:
             if any(net_key == n or (net_key in ("PRIME VIDEO", "AMAZON", "NETFLIX") and net_key in n) for n in nets_u):
                 ch = cfg.resolve_channel(ch_name, country=ch_country)
@@ -668,7 +676,6 @@ def match_and_validate(
         if s.title.strip().lower() in ("femminile", "maschile", ""):
             _reject(s, "block_keyword")
             continue
-        # Guardia anti-fantasmi overflow Sky UK (es. Tennis/Golf: "Premier League") e titoli troncati ("ball Match")
         if _GARBAGE_GENERIC_TITLE_RE.match(s.title) and not (
             s.sport == "Calcio" and re.match(r"^\s*premier\s+league\s*$", s.title.strip(), re.I)
         ):
@@ -677,7 +684,6 @@ def match_and_validate(
         if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
             _reject(s, "wrong_sport_match")
             continue
-        # Controllo divisioni escluse solo su competition + title (evita falsi positivi da raw_text)
         if _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title}"):
             _reject(s, "excluded_division")
             continue
