@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:29:46.172408Z",
+  "generated_at_utc": "2026-12-30T22:45:47.017323Z",
   "sample_count": 274,
   "rejected": [
     {
@@ -654,12 +654,12 @@
     },
     {
       "date": "2026-12-30",
-      "time": "20:29",
+      "time": "23:45",
       "sport": "Calcio",
-      "title": "Foot · Premier League The Multiplex",
-      "channel": "Canal+ Foot",
-      "country": "Francia",
-      "source": "tvsports_fr",
+      "title": "Calcio | Pagosmio Kypello K17 | Gallia – Italia | V' Imitelikos 00:45 • Athlitika / Calcio",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
       "reason": "strict_no_fixture"
     },
     {

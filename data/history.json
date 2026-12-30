@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T22:29:46.172408Z",
+  "updated_at_utc": "2026-12-30T22:45:47.017323Z",
   "retention_days": 30,
-  "count": 724,
+  "count": 725,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2317,6 +2317,10 @@
     },
     {
       "sig": "basket|abilenechristianwildcats-northfloridaospreys|w",
+      "start_utc": "2026-12-31T19:00:00Z"
+    },
+    {
+      "sig": "basket|arkansasstateredwolves-jamesmadisondukes|",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
