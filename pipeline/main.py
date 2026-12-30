@@ -25,6 +25,8 @@ _SOURCE_PRIORITY = {
     "mlb_statsapi": 0,
     "iihf_u20": 0,
     "spengler_cup": 0,
+    "shl_swehockey": 1,
+    "icehl_api": 1,
     "six_kings_slam": 1,
     "united_cup": 1,
     "verified_volley_cups": 1,
@@ -129,8 +131,6 @@ async def run_pipeline() -> int:
         epg_sightings, epg_reps = await fetch_all_xmltv_feeds(client, cfg)
 
     for rep in api_reps + cal_reps + [nfl_rep, free_rep] + agg_reps + eu_reps + ott_reps + epg_reps:
-        if rep.raw_items == 0 and not rep.error:
-            rep.error = "0 item (verifica HTTP/selettori o pausa stagionale)"
         health.record_source(rep)
 
     calendar_slots = api_slots + cal_slots
