@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 23:19",
+  "aggiornato": "30/12/2026 23:22",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "Carter si accende nel finale, la Stella Rossa supera il Paris Basketball",
+      "riassunto": "La Stella Rossa passa in casa del Paris Basketball e raggiunge il Panathinaikos a quota 13 vittorie – comprese le ultime 5 consecutive. 73-80 il finale, con i padroni di casa che rimontano uno svantaggio in doppia cifra e mettono il naso avanti nell’ultimo periodo. Nel finale 8 punti di Carter nel parziale di 9-2 che chiude la sfida.",
+      "url": "https://sportando.basketball/carter-si-accende-nel-finale-la-stella-rossa-supera-il-paris-basketball/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "23:20",
+      "ts": 1798669235
+    },
     {
       "titolo": "L’onestà di Djokovic: “Musetti ha meritato. Lorenzo ha avuto un finale di stagione fantastico”",
       "riassunto": "Novak Djokovic, al termine di una maratona che sfiora le tre ore di durata, perde la finale del Six Kings Slam contro Lorenzo Musetti. Il tennista italiano si aggiudica il torneo con il punteggio di 6-2 5-7 7-6(4) e porta così a casa il ricchissimo premio finale.",
@@ -157,18 +169,6 @@
       "data_str": "30/12/2026",
       "ora_str": "22:00",
       "ts": 1798664400
-    },
-    {
-      "titolo": "Eurocup: BC Roma vittoriosa in volata sul campo del Bosna Sarajevo",
-      "riassunto": "La BC Roma chiude il 2026 alla Zetra Arena di Sarajevo, dove affronta il Bosna BH Telecom nel dodicesimo turno di EuroCup. Palla a due alle 19.30, diretta su Sky Sport Mix e in streaming su NOW.",
-      "url": "https://sportando.basketball/bosna-sarajevo-bc-roma-l/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "21:41",
-      "ts": 1798663260
     },
     {
       "titolo": "Basket, Mannion fa vincere la BC Roma a Sarajevo in EuroCup",
@@ -375,18 +375,6 @@
       "ts": 1798642814
     },
     {
-      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vOF9mNmlxTUNUVno1ZHJBTVRsZU1ScWtyTUM2X0p2RjlFMXhMQ2dQTXFTS1BDbk9WeWsxQVJUUFkxbzVzbTVackptajdvNHFyY21NaE00RHM4OEZESUhsc293?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "15:34",
-      "ts": 1798641268
-    },
-    {
       "titolo": "Un anno della Millenium Brescia nelle parole di Emanuele Catania: “Faremo il massimo”",
       "riassunto": "Con il 2026 che volge al termine, Volley Millenium Brescia traccia il bilancio di un anno di particolare rilievo nella propria storia, segnato soprattutto dal ritorno in Serie A1, conquistato il 27 aprile davanti a oltre 3.600 persone al PalaGeorge, e dall’avvio di una stagione altrettanto impegnativa, densa di quelle nuove sfide che...",
       "url": "https://www.volleynews.it/un-anno-della-millenium-brescia-nelle-parole-di-emanuele-catania-faremo-il-massimo/",
@@ -577,6 +565,18 @@
       "data_str": "30/12/2026",
       "ora_str": "10:06",
       "ts": 1798621573
+    },
+    {
+      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TLWs2MkVuNU9TNzdtRmJqbnNQYXhxNll1WFQzZmdaeV9WTmMzNDRiNWxwN0pVeHBYWUI4OEtOaW1IbkgwVGV6Ukxua1lDSGRLX3hIWTJKWEl1b0JkUWFZ?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "09:49",
+      "ts": 1798620552
     },
     {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",

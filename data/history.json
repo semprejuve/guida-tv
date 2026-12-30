@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T22:17:38.516261Z",
+  "updated_at_utc": "2026-12-30T22:21:05.002034Z",
   "retention_days": 30,
-  "count": 723,
+  "count": 711,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2112,10 +2112,6 @@
       "start_utc": "2026-12-31T01:00:00Z"
     },
     {
-      "sig": "basket|arkansasstateredwolves-jamesmadisondukes|w",
-      "start_utc": "2026-12-31T01:00:00Z"
-    },
-    {
       "sig": "basket|georgewashingtonrevolutionaries-loyolachicagoramblers|",
       "start_utc": "2026-12-31T01:00:00Z"
     },
@@ -2316,7 +2312,7 @@
       "start_utc": "2026-12-31T18:00:00Z"
     },
     {
-      "sig": "basket|abilenechristianwildcats-northfloridaospreys|w",
+      "sig": "basket|arkansasstateredwolves-jamesmadisondukes|",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2324,15 +2320,7 @@
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
-      "sig": "basket|austinpeaygovernors-queensuniversityroyals|w",
-      "start_utc": "2026-12-31T19:00:00Z"
-    },
-    {
       "sig": "basket|bellarmineknights-northalabamalions|",
-      "start_utc": "2026-12-31T19:00:00Z"
-    },
-    {
-      "sig": "basket|bellarmineknights-northalabamalions|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2341,10 +2329,6 @@
     },
     {
       "sig": "basket|clevelandstatevikings-greenbayphoenix|w",
-      "start_utc": "2026-12-31T19:00:00Z"
-    },
-    {
-      "sig": "basket|easternillinoispanthers-southeastmissouristateredhawks|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2360,7 +2344,7 @@
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
-      "sig": "basket|lipscombbisons-westgeorgiawolves|w",
+      "sig": "basket|littlerocktrojans-stetsonhatters|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2412,10 +2396,6 @@
       "start_utc": "2026-12-31T20:00:00Z"
     },
     {
-      "sig": "basket|georgiasoutherneagles-louisianaragincajuns|w",
-      "start_utc": "2026-12-31T20:00:00Z"
-    },
-    {
       "sig": "basket|jacksonvilledolphins-utarlingtonmavericks|",
       "start_utc": "2026-12-31T20:00:00Z"
     },
@@ -2425,10 +2405,6 @@
     },
     {
       "sig": "basket|memphistigers-tulsagoldenhurricane|w",
-      "start_utc": "2026-12-31T20:00:00Z"
-    },
-    {
-      "sig": "basket|northernarizonalumberjacks-weberstatewildcats|w",
       "start_utc": "2026-12-31T20:00:00Z"
     },
     {
@@ -2476,19 +2452,11 @@
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
-      "sig": "basket|calstatenorthridgematadors-sacramentostatehornets|w",
-      "start_utc": "2026-12-31T21:00:00Z"
-    },
-    {
       "sig": "basket|denverpioneers-santaclarabroncos|w",
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
       "sig": "basket|easternkentuckycolonels-westfloridaargonauts|",
-      "start_utc": "2026-12-31T21:00:00Z"
-    },
-    {
-      "sig": "basket|easternkentuckycolonels-westfloridaargonauts|w",
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
@@ -2516,10 +2484,6 @@
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
-      "sig": "basket|montanastatebobcats-portlandstatevikings|w",
-      "start_utc": "2026-12-31T21:00:00Z"
-    },
-    {
       "sig": "basket|northernarizonalumberjacks-weberstatewildcats|",
       "start_utc": "2026-12-31T21:00:00Z"
     },
@@ -2544,10 +2508,6 @@
       "start_utc": "2026-12-31T22:00:00Z"
     },
     {
-      "sig": "basket|calstatefullertontitans-ucsandiegotritons|w",
-      "start_utc": "2026-12-31T22:00:00Z"
-    },
-    {
       "sig": "basket|easternwashingtoneagles-southernutahthunderbirds|",
       "start_utc": "2026-12-31T22:00:00Z"
     },
@@ -2561,10 +2521,6 @@
     },
     {
       "sig": "basket|loyolamarymountlions-seattleuredhawks|w",
-      "start_utc": "2026-12-31T22:00:00Z"
-    },
-    {
-      "sig": "basket|olddominionmonarchs-ulmonroewarhawks|w",
       "start_utc": "2026-12-31T22:00:00Z"
     },
     {
@@ -2665,10 +2621,6 @@
     },
     {
       "sig": "basket|californiabaptistlancers-ucsantabarbaragauchos|",
-      "start_utc": "2027-01-01T02:00:00Z"
-    },
-    {
-      "sig": "basket|californiabaptistlancers-ucsantabarbaragauchos|w",
       "start_utc": "2027-01-01T02:00:00Z"
     },
     {

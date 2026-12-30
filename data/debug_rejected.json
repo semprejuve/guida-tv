@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:17:38.516261Z",
+  "generated_at_utc": "2026-12-30T22:21:05.002034Z",
   "sample_count": 274,
   "rejected": [
     {
@@ -503,6 +503,86 @@
       "reason": "eurosport_unverified"
     },
     {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "NEOM-Al Ahli Saudi League",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "NEOM-Al Ahli Saudi League",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Wrexham-Bolton Championship",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Nassr-Al Hilal Saudi League",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Nassr-Al Hilal Saudi League",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Leeds-Everton Premier League",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Leeds-Everton Premier League",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Leeds-Everton Premier League",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
@@ -667,86 +747,6 @@
       "time": "04:10",
       "sport": "Calcio",
       "title": "Inter - Real Madrid 25/11/98",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "08:40",
-      "sport": "Calcio",
-      "title": "Inter - Udinese",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:25",
-      "sport": "Calcio",
-      "title": "Juventus - Atalanta",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "16:15",
-      "sport": "Calcio",
-      "title": "FC Bayern Monaco - Borussia Dortmund",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "19:55",
-      "sport": "Calcio",
-      "title": "Golden Boy 2026",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:25",
-      "sport": "Calcio",
-      "title": "18ga Diretta Gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "23:15",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:35",
-      "sport": "Calcio",
-      "title": "Paolo Maldini",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Atalanta - Mjällby",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
