@@ -25,12 +25,13 @@ UK_TZ = ZoneInfo("Europe/London")
 FR_TZ = ZoneInfo("Europe/Paris")
 ES_TZ = ZoneInfo("Europe/Madrid")
 PT_TZ = ZoneInfo("Europe/Lisbon")
+BG_TZ = ZoneInfo("Europe/Sofia")
 
 _REPLAY_GUARD_RE = re.compile(
     r"(?:\(\s*[rRdDeEΜμ]\s*\)|\[\s*[rRdDeE]\s*\]|\b(?:replic[ah]e?|differita|replay|re-?run|re-?air|"
     r"as-?live|delayed|encore|highlights?|sintesi|recap|rediff\w*|en\s+diff[ée]r[ée]|wiederholung|wdh\.?|"
     r"diferido|repetici[óo]n|repeti[çc][ãa]o|compacto|resumo|resumen|magazine|studio|preview|days\s+ago|"
-    r"sport\s+in\s+replay)\b)",
+    r"sport\s+in\s+replay|обзор|повтор)\b)",
     re.I,
 )
 
@@ -103,6 +104,7 @@ def _make_ed_sighting(
     source_key: str,
     raw_txt: str,
     source_kind: str = "editorial",
+    has_live_flag: bool = True,
 ) -> BroadcastSighting:
     dt_loc = dt_utc.astimezone(cfg.display_tz)
     t_raw_clean = _clean_unbalanced_parens(re.sub(r"\s+", " ", title).strip())
@@ -126,7 +128,7 @@ def _make_ed_sighting(
         source_kind=source_kind,  # type: ignore[arg-type]
         raw_text=raw_txt[:280],
         xmltv_previously_shown=False,
-        has_live_flag=True,
+        has_live_flag=has_live_flag,
         session_tag=extract_session_tag(f"{comp} {t_raw_clean} {t_clean} {raw_txt}", cfg.multi_session_tokens),
         pair=pair,
         venue_tokens=extract_venue_tokens(f"{comp} {t_raw_clean} {t_clean} {raw_txt}", sport),
@@ -218,7 +220,7 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     url = "https://www.wheresthematch.com/live-sport-on-tv/"
     html = await client.get_text(url, timeout=10.0, headers={"Accept-Language": "en-GB,en;q=0.9"}, impersonate=True)
     if not html or "wheresthematch" not in html.lower():
-        return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, ""))
+        return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, "risposta vuota"))
 
     sp = BeautifulSoup(html, "html.parser")
     ref_uk = cfg.now_local.astimezone(UK_TZ).date()
@@ -266,7 +268,7 @@ async def fetch_wheresthematch(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     return out, SourceReport(key="wheresthematch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
-# ── 1b. Live-FootballOnTV (risolve Championship + Sky Sports+ con squadre reali!) ──
+# ── 1b. Live-FootballOnTV (Championship + Sky Sports+) ───────────────────────
 async def fetch_live_footballontv_uk(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
@@ -598,6 +600,103 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     return out, SourceReport(key="bolanatv_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
+# ── 5. MAX Sport 1-4 (Bulgaria - scraper ufficiale maxsport.live!) ───────────
+_BG_LIVE_RE = re.compile(r"\b(?:пряко|на\s+живо|live)\b", re.I)
+
+
+async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
+    t0 = time.monotonic()
+    out: list[BroadcastSighting] = []
+    url = "https://maxsport.live/program/"
+    html = await client.get_text(url, timeout=10.0, impersonate=True)
+    if not html or len(html) < 400:
+        return out, SourceReport(
+            key="maxsport_bg",
+            kind="tv_source",
+            raw_items=0,
+            latency_ms=int((time.monotonic() - t0) * 1000),
+            error=client.last_errors.get(url, "risposta vuota"),
+        )
+
+    sp = BeautifulSoup(html, "html.parser")
+    ref_bg = cfg.now_local.astimezone(BG_TZ).date()
+    seen_sig: set[tuple[str, str, str]] = set()
+    cur_ch: ChannelConfig | None = None
+    cur_date = ref_bg
+
+    for el in sp.find_all(["h1", "h2", "h3", "h4", "button", "a", "li", "tr", "div"]):
+        if el.name == "div" and (el.find(["tr", "li", "div"]) or len(el.get_text(" ", strip=True)) > 260):
+            # Controlla se è un wrapper di tab con id/class esplicito (es. max-sport-1)
+            ident = f"{el.get('id') or ''} {' '.join(el.get('class') or [])}".lower()
+            m_tab = re.search(r"max[\s_-]*sport[\s_-]*([1-4])\b", ident)
+            if m_tab:
+                cur_ch = cfg.resolve_channel(f"MAX Sport {m_tab.group(1)}", country="Bulgaria")
+            continue
+
+        txt = _row_text_plain(el)
+        if not txt or len(txt) > 260:
+            continue
+
+        # Cambio canale dai titoli / tab
+        if len(txt) <= 28 and not re.search(r"\b\d{1,2}[:.]\d{2}\b", txt):
+            m_ch = re.match(r"^(?:max\s*sport|макс\s*спорт)\s*([1-4])\b", txt.strip(), re.I)
+            if m_ch:
+                cur_ch = cfg.resolve_channel(f"MAX Sport {m_ch.group(1)}", country="Bulgaria")
+                continue
+            if re.search(r"^max\s*(?:one|movie|cinema)\b", txt.strip(), re.I):
+                cur_ch = None
+                continue
+            # Cambio data (es. "30.12 Сряда", "31.12 Четвъртък")
+            m_d = re.match(r"^(\d{1,2})\.(\d{1,2})(?:\.(\d{4}))?\b", txt.strip())
+            if m_d:
+                dy, mo = int(m_d.group(1)), int(m_d.group(2))
+                if 1 <= dy <= 31 and 1 <= mo <= 12:
+                    yr = int(m_d.group(3)) if m_d.group(3) else (ref_bg.year + (1 if ref_bg.month == 12 and mo == 1 else (-1 if ref_bg.month == 1 and mo == 12 else 0)))
+                    try:
+                        cur_date = date(yr, mo, dy)
+                    except ValueError:
+                        pass
+                continue
+
+        if cur_ch is None or not _BG_LIVE_RE.search(txt):
+            continue
+        if _REPLAY_GUARD_RE.search(txt) or cfg.global_block_re.search(txt):
+            continue
+
+        mt = re.match(r"^(\d{1,2})[:.](\d{2})\s*[,:\-–—]?\s*(.+)$", txt)
+        if not mt:
+            continue
+        hh, mm, rest = int(mt.group(1)), int(mt.group(2)), mt.group(3).strip()
+        if not (0 <= hh <= 23 and 0 <= mm <= 59):
+            continue
+
+        dt_utc = datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=BG_TZ).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+
+        rest_clean = re.sub(r"^(?:пряко|на\s+живо|live)\s*[,:\-–—]?\s*", "", rest, flags=re.I).strip()
+        rest_tr = translate_text_it(rest_clean)
+        sport = classify_sport(rest_tr, f"{rest_clean} {rest_tr}", True, cfg.sports, cur_ch.name)
+        if not sport:
+            continue
+        ev_t = _clean_unbalanced_parens(rest_clean)
+        if not _has_meaningful_title(ev_t):
+            continue
+
+        k = (cur_ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+        if k not in seen_sig:
+            seen_sig.add(k)
+            out.append(_make_ed_sighting(cfg, cur_ch, dt_utc, sport, sport, ev_t, "maxsport_bg", txt, source_kind="api_trusted", has_live_flag=True))
+
+    return out, SourceReport(
+        key="maxsport_bg",
+        kind="tv_source",
+        raw_items=len(out),
+        latency_ms=int((time.monotonic() - t0) * 1000),
+        error=f"0 live trovati (html={len(html)}B)" if not out else "",
+    )
+
+
 async def fetch_all_eu_guides(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[BroadcastSighting], list[SourceReport]]:
@@ -607,6 +706,7 @@ async def fetch_all_eu_guides(
         fetch_tvsports_fr(client, cfg),
         fetch_futbolenlatv_es(client, cfg),
         fetch_bolanatv_pt(client, cfg),
+        fetch_maxsport_bg(client, cfg),
         return_exceptions=True,
     )
     sightings: list[BroadcastSighting] = []
