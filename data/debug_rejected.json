@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:42:14.469134Z",
+  "generated_at_utc": "2026-12-30T21:45:39.229418Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -574,6 +574,16 @@
     },
     {
       "date": "2026-12-30",
+      "time": "20:29",
+      "sport": "Calcio",
+      "title": "Foot · Premier League The Multiplex",
+      "channel": "Canal+ Foot",
+      "country": "Francia",
+      "source": "tvsports_fr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
       "time": "10:00",
       "sport": "Calcio",
       "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki",
@@ -737,16 +747,6 @@
       "time": "03:35",
       "sport": "Calcio",
       "title": "Paolo Maldini",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Atalanta - Mjällby",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
