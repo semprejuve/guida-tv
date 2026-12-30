@@ -4,8 +4,10 @@ from __future__ import annotations
 import re
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any
 
+import yaml
 from rapidfuzz import fuzz
 
 from pipeline.config import AppConfig
@@ -34,6 +36,7 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("CBS", "CBS", "USA"),
     ("FOX", "FOX", "USA"),
     ("ESPN2", "ESPN2", "USA"),
+    ("ESPN+", "ESPN+", "USA"),
     ("ESPN DEPORTES", "ESPN Deportes", "USA"),
     ("ESPN", "ESPN", "USA"),
     ("TNT", "TNT", "USA"),
@@ -41,6 +44,10 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("NBA TV", "NBA TV", "USA"),
     ("NFL NETWORK", "NFL Network", "USA"),
     ("NFL NET", "NFL Network", "USA"),
+    ("TSN 1", "TSN 1", "Canada"),
+    ("TSN 3", "TSN 3", "Canada"),
+    ("TSN+", "TSN+", "Canada"),
+    ("WILLOW TV", "Willow TV", "USA"),
     ("NETFLIX", "Netflix", "Italia"),
     ("PRIME VIDEO", "Prime Video IT", "Italia"),
     ("AMAZON", "Prime Video IT", "Italia"),
@@ -50,6 +57,8 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("RTS 2", "RTS 2", "Svizzera"),
     ("SPORTEUROPE.TV", "Sporteurope.TV", "Austria"),
     ("RAI SPORT", "Rai Sport", "Italia"),
+    ("SUPERTENNIS", "SuperTennis", "Italia"),
+    ("COMO TV", "Como TV", "Italia"),
     ("DAZN 1 IT", "DAZN 1 IT", "Italia"),
     ("DAZN IT", "DAZN IT", "Italia"),
     ("VBTV", "VBTV", "Italia"),
@@ -59,6 +68,7 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("SKY SPORT BASKET", "Sky Sport Basket", "Italia"),
     ("SKY SPORT UNO", "Sky Sport Uno", "Italia"),
     ("CIELO", "Cielo", "Italia"),
+    ("EUROLEAGUE TV", "EuroLeague TV", "Europa"),
 ]
 _ESPN_DISNEY_IT_NETS = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
 _WINTER_SPORTS = {
@@ -81,6 +91,7 @@ _WINTER_GENERIC_FALLBACK_CHANS = {
     "TNT Sports 1", "TNT Sports 2", "TNT Sports 4",
     "ČT sport", "JOJ Šport",
 }
+_CX_SERIES_TOKENS = ("superprestige", "x2o", "world cup", "coppa del mondo", "weltcup", "exact cross")
 _NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|park\s+city|whistler|calgary)\b", re.I)
 _ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
 _EXCLUDED_DIV_RE = re.compile(
@@ -94,6 +105,7 @@ _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
 _EUROLEAGUE_GENERIC_RE = re.compile(r"\b(?:eurolega|euroleague|evroliga|euroliga|ευρωλίγκα)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
+_GARBAGE_GENERIC_TITLE_RE = re.compile(r"^\s*(?:ball\s+match|match|game|premier\s+league)\s*$", re.I)
 _INTL_CUP_RE = re.compile(
     r"\b(?:champions\s+league|basketball\s+champions|fiba\s+champions|bcl|"
     r"krep[šs]inio\s+[čc]empion\w*|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b",
@@ -130,6 +142,29 @@ _REJECT_REASON_ORDER = [
     "block_keyword", "history_replay", "epg_conflict", "wrong_sport_match",
     "outside_fixture_window", "no_calendar_slot_today", "same_day_repeat",
 ]
+
+_COMP_DESCS_CACHE: list[tuple[str, str]] | None = None
+
+
+def _get_comp_desc(comp: str) -> str:
+    global _COMP_DESCS_CACHE
+    if _COMP_DESCS_CACHE is None:
+        cfg_path = Path(__file__).resolve().parent.parent / "config" / "competitions.yaml"
+        try:
+            data = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
+            raw = data.get("competition_descriptions") or {}
+            _COMP_DESCS_CACHE = sorted(
+                ((str(k).lower(), str(v).strip()) for k, v in raw.items() if k and v),
+                key=lambda x: len(x[0]),
+                reverse=True,
+            )
+        except Exception:
+            _COMP_DESCS_CACHE = []
+    c_low = (comp or "").lower()
+    for key, desc in _COMP_DESCS_CACHE:
+        if key in c_low:
+            return desc
+    return ""
 
 
 def _sport_slug(sport: str) -> str:
@@ -192,7 +227,14 @@ def _history_sig(sport: str, title: str, pair: tuple[str, str] | None, session_t
     return f"{sport.lower()}|{core}|{session_tag}"
 
 
-def _is_in_history(sig: str, start_utc: datetime, history_index: dict[str, list[datetime]], replay_after_min: int, has_pair: bool = True) -> bool:
+def _is_in_history(
+    sig: str,
+    start_utc: datetime,
+    history_index: dict[str, list[datetime]],
+    replay_after_min: int,
+    has_pair: bool = True,
+    allow_b2b_live: bool = False,
+) -> bool:
     if not has_pair:
         core = sig.split("|")[1] if "|" in sig else ""
         if core in _GENERIC_HISTORY_CORES:
@@ -200,7 +242,13 @@ def _is_in_history(sig: str, start_utc: datetime, history_index: dict[str, list[
     seen_dts = history_index.get(sig)
     if not seen_dts:
         return False
-    return any((start_utc - prev_dt).total_seconds() / 60.0 > replay_after_min for prev_dt in seen_dts)
+    for prev_dt in seen_dts:
+        gap_min = (start_utc - prev_dt).total_seconds() / 60.0
+        if gap_min > replay_after_min:
+            if allow_b2b_live and gap_min >= 20 * 60:
+                continue
+            return True
+    return False
 
 
 def _clean_comp_label(comp: str) -> str:
@@ -227,39 +275,69 @@ def _compose_fixture_note(fx: Fixture) -> str:
 
 
 def _enrich_missing_note(ev: ValidatedEvent) -> None:
-    if ev.note:
+    desc = _get_comp_desc(ev.competition)
+    if not ev.note:
+        low_all = f"{ev.competition} {ev.title}".lower()
+        if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
+            ev.note = "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF."
+        elif ev.sport == "Pallavolo" and ev.competition == "SuperLega":
+            ev.note = "SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN."
+        elif ev.sport == "Snooker & Darts" and "pdc" in low_all:
+            ev.note = desc or "Alexandra Palace, Londra."
+        elif ev.sport == "Tennis" and "six kings" in low_all:
+            ev.note = "ANB Arena, Riad • Diretta Netflix." if set(ev.broadcasts.keys()) == {"italia_netflix"} else "ANB Arena, Riad."
+        elif ev.sport == "Sci Alpino":
+            if "bormio" in low_all:
+                ev.note = "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia)."
+            elif "gosau" in low_all or "dachstein" in low_all:
+                ev.note = "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria)."
+            else:
+                ev.note = desc or f"Coppa del Mondo di Sci Alpino FIS • {ev.competition}."
+        elif ev.sport == "Salto con gli Sci":
+            if "oberstdorf" in low_all:
+                ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania)."
+            elif "garmisch" in low_all:
+                ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Große Olympiaschanze HS142, Garmisch-Partenkirchen (Germania)."
+            elif "innsbruck" in low_all or "bischofshofen" in low_all:
+                ev.note = f"75° Torneo dei 4 Trampolini (Vierschanzentournee) • {ev.competition}."
+            else:
+                ev.note = desc or f"Coppa del Mondo FIS di Salto con gli Sci • {ev.competition}."
+        elif ev.sport == "Biathlon & Fondo":
+            ev.note = desc or f"Coppa del Mondo {'IBU di Biathlon' if 'biathlon' in low_all else 'FIS di Sci di Fondo'} • {ev.competition}."
+        elif ev.sport == "Ciclismo" and "ciclocross" in low_all:
+            ev.note = desc or f"Coppa del Mondo UCI di Ciclocross • {ev.competition} (categoria Élite)."
+        elif desc:
+            ev.note = desc
+        elif ev.sport in _WINTER_SPORTS:
+            ev.note = f"Coppa del Mondo FIS • {ev.competition}."
         return
-    low_all = f"{ev.competition} {ev.title}".lower()
-    if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
-        ev.note = "Serie A1 Fineco: tutte su DAZN, 3/turno gratis su YouTube LVF."
-    elif ev.sport == "Pallavolo" and ev.competition == "SuperLega":
-        ev.note = "SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN."
-    elif ev.sport == "Snooker & Darts" and "pdc" in low_all:
-        ev.note = "Alexandra Palace, Londra."
-    elif ev.sport == "Tennis" and "six kings" in low_all:
-        ev.note = "ANB Arena, Riad • Diretta Netflix." if set(ev.broadcasts.keys()) == {"italia_netflix"} else "ANB Arena, Riad."
-    elif ev.sport == "Sci Alpino":
-        if "bormio" in low_all:
-            ev.note = "Coppa del Mondo di Sci Alpino FIS • Pista Stelvio, Bormio (Italia)."
-        elif "gosau" in low_all or "dachstein" in low_all:
-            ev.note = "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria)."
-        else:
-            ev.note = f"Coppa del Mondo di Sci Alpino FIS • {ev.competition}."
-    elif ev.sport == "Salto con gli Sci":
-        if "oberstdorf" in low_all:
-            ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania)."
-        elif "garmisch" in low_all:
-            ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Große Olympiaschanze HS142, Garmisch-Partenkirchen (Germania)."
-        elif "innsbruck" in low_all or "bischofshofen" in low_all:
-            ev.note = f"75° Torneo dei 4 Trampolini (Vierschanzentournee) • {ev.competition}."
-        else:
-            ev.note = f"Coppa del Mondo FIS di Salto con gli Sci • {ev.competition}."
-    elif ev.sport == "Biathlon & Fondo":
-        ev.note = f"Coppa del Mondo {'IBU di Biathlon' if 'biathlon' in low_all else 'FIS di Sci di Fondo'} • {ev.competition}."
-    elif ev.sport == "Ciclismo" and "ciclocross" in low_all:
-        ev.note = f"Coppa del Mondo UCI di Ciclocross • {ev.competition} (categoria Élite)."
-    elif ev.sport in _WINTER_SPORTS:
-        ev.note = f"Coppa del Mondo FIS • {ev.competition}."
+
+    if desc and desc.lower() not in ev.note.lower():
+        if not re.search(r"(?:Classifica:|Record:|Bowl/Playoff:|Coppa del Mondo|49ª Del Monte|98ª edizione)", ev.note) and len(ev.note) < 90:
+            ev.note = f"{desc} • {ev.note}"
+
+
+def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
+    c_low = ev.competition.lower()
+    if ev.sport == "Basket" and "liga endesa" in c_low:
+        ch = cfg.resolve_channel("DAZN App Gratis (PT)", country="Portogallo")
+        if ch:
+            ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="free", source_kind="editorial"))
+    elif ev.sport == "Cricket" and "big bash" in c_low:
+        ch = cfg.resolve_channel("Willow TV", country="USA")
+        if ch:
+            ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", source_kind="editorial"))
+    elif ev.sport == "Basket" and ("eurolega" in c_low or "eurocup" in c_low):
+        ch = cfg.resolve_channel("EuroLeague TV", country="Europa")
+        if ch:
+            ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", source_kind="editorial"))
+    elif ev.sport == "Tennis" and "united cup" in c_low:
+        ch_it = cfg.resolve_channel("SuperTennis", country="Italia")
+        if ch_it:
+            ev.add_broadcast(BroadcastRef(channel_id=ch_it.id, tier="free", source_kind="editorial"))
+        ch_ca = cfg.resolve_channel("TSN+", country="Canada")
+        if ch_ca:
+            ev.add_broadcast(BroadcastRef(channel_id=ch_ca.id, tier="pay", source_kind="editorial"))
 
 
 def _prune_unconfirmed_arena_clusters(ev: ValidatedEvent) -> None:
@@ -389,6 +467,18 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
         elif ev.validation == "editorial_live" and ev.sport == "Tennis" and set(ev.broadcasts.keys()) == {"italia_netflix"} and any(
             k_ev.sport == "Tennis" and k_ev.validation == "fixture_exact" and "six kings" in k_ev.competition.lower() and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 120 * 60
             for k_ev, _, _ in kept_meta
+        ):
+            continue
+        elif (
+            ev.validation == "editorial_live"
+            and not pair
+            and any(
+                k_ev.sport == ev.sport
+                and k_ev.validation == "fixture_exact"
+                and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 20 * 60
+                and bool(set(k_ev.broadcasts.keys()) & set(ev.broadcasts.keys()))
+                for k_ev, _, _ in kept_meta
+            )
         ):
             continue
         else:
@@ -578,10 +668,17 @@ def match_and_validate(
         if s.title.strip().lower() in ("femminile", "maschile", ""):
             _reject(s, "block_keyword")
             continue
+        # Guardia anti-fantasmi overflow Sky UK (es. Tennis/Golf: "Premier League") e titoli troncati ("ball Match")
+        if _GARBAGE_GENERIC_TITLE_RE.match(s.title) and not (
+            s.sport == "Calcio" and re.match(r"^\s*premier\s+league\s*$", s.title.strip(), re.I)
+        ):
+            _reject(s, "strict_no_fixture" if policy == "strict" else "block_keyword")
+            continue
         if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
             _reject(s, "wrong_sport_match")
             continue
-        if _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+        # Controllo divisioni escluse solo su competition + title (evita falsi positivi da raw_text)
+        if _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title}"):
             _reject(s, "excluded_division")
             continue
         if _is_hidden("", s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
@@ -639,7 +736,6 @@ def match_and_validate(
                 quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
                 continue
 
-            # FIX: incluso live_footballontv_uk tra le fonti api_trusted!
             trusted = set(sp_cfg.get("trusted_tv_sources") or [])
             if s.source_kind == "api_trusted" and s.source_key in ("fotmob_tv", "livesportsontv", "liveonsat", "live_footballontv_uk") and ("fotmob" in trusted or "livesportsontv" in trusted or s.source_key == "live_footballontv_uk") and s.pair:
                 conflict = _has_epg_conflict(s, s.sport, [s.pair])
@@ -647,7 +743,7 @@ def match_and_validate(
                     _reject(s, "epg_conflict", conflict)
                     continue
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
-                if _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=True):
+                if _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=True, allow_b2b_live=bool(s.has_live_flag and s.pair)):
                     _reject(s, "history_replay")
                     continue
                 ev_id = f"{_sport_slug(s.sport)}:{s.date_local}:{s.pair[0]}-{s.pair[1]}"
@@ -693,7 +789,18 @@ def match_and_validate(
                 _reject(s, "no_calendar_slot_today")
                 continue
 
-            if s.eurosport_strict and not s.has_live_flag and not s.venue_tokens:
+            cx_exact_ok = (
+                s.sport == "Ciclismo"
+                and s_subdisc == "cyclocross"
+                and any(
+                    sl.subdisc == "cyclocross"
+                    and sl.start_utc is not None
+                    and -15.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 10.0
+                    and any(ser in low_all and ser in f"{sl.competition} {sl.raw}".lower() for ser in _CX_SERIES_TOKENS)
+                    for sl in active_slots
+                )
+            )
+            if s.eurosport_strict and not s.has_live_flag and not s.venue_tokens and not cx_exact_ok:
                 _reject(s, "eurosport_unverified")
                 continue
 
@@ -705,6 +812,13 @@ def match_and_validate(
                     venue_ok = all(any(alias in low_all for alias in grp.split("|") if len(alias) >= 4) for grp in sl.venues)
                 elif s.venue_tokens:
                     venue_ok = bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
+                elif cx_exact_ok:
+                    cx_comp_low = f"{sl.competition} {sl.raw}".lower()
+                    venue_ok = (
+                        any(ser in low_all and ser in cx_comp_low for ser in _CX_SERIES_TOKENS)
+                        and sl.start_utc is not None
+                        and -15.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 10.0
+                    )
                 else:
                     venue_ok = any(v in low_all for v in sl.venues if len(v) >= 4)
                 if not venue_ok:
@@ -784,7 +898,7 @@ def match_and_validate(
             for x in group:
                 _reject(x, "low_quorum")
             continue
-        if _is_in_history(sig, rep.start_utc, history_index, replay_after_min, has_pair=(rep.pair is not None)):
+        if _is_in_history(sig, rep.start_utc, history_index, replay_after_min, has_pair=(rep.pair is not None), allow_b2b_live=bool(rep.has_live_flag and rep.pair)):
             for x in group:
                 _reject(x, "history_replay")
             continue
@@ -826,6 +940,7 @@ def match_and_validate(
         if _is_hidden(ev.id, ev.date_rome, ev.sport, ev.title, "", manual_hidden):
             continue
         _prune_unconfirmed_arena_clusters(ev)
+        _apply_confirmed_rights(cfg, ev)
         _enrich_missing_note(ev)
         final_list.append(ev)
 
