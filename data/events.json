@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:21:05.002034Z",
+  "generated_at_utc": "2026-12-30T22:24:05.798182Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 355,
@@ -5688,6 +5688,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:arkansasstateredwolves-jamesmadisondukes",
+      "start_utc": "2026-12-31T01:00:00Z",
+      "end_utc_est": "2026-12-31T03:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "02:00",
+      "sport": "Basket",
+      "competition": "NCAA Basket Femminile",
+      "title": "Arkansas State Red Wolves - James Madison Dukes",
+      "home": "Arkansas State Red Wolves",
+      "away": "James Madison Dukes",
+      "venue": "First National Bank Arena",
+      "note": "Record: James Madison Dukes (11-4) vs Arkansas State Red Wolves (12-3) • Impianto: Atlantic Union Bank Center (Harrisonburg)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-31:arizonastatesundevils-coloradobuffaloes",
       "start_utc": "2026-12-31T01:00:00Z",
       "end_utc_est": "2026-12-31T03:05:00Z",
@@ -7198,29 +7221,6 @@
       "away": "Tarleton State Texans",
       "venue": "Swisher Gymnasium",
       "note": "Record: Jacksonville Dolphins (6-5) vs Tarleton State Texans (9-4) • Impianto: Swisher Gymnasium (Jacksonville)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:arkansasstateredwolves-jamesmadisondukes",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc_est": "2026-12-31T21:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "20:00",
-      "sport": "Basket",
-      "competition": "NCAA Basket",
-      "title": "James Madison Dukes - Arkansas State Red Wolves",
-      "home": "James Madison Dukes",
-      "away": "Arkansas State Red Wolves",
-      "venue": "Atlantic Union Bank Center",
-      "note": "Record: James Madison Dukes (11-4) vs Arkansas State Red Wolves (12-3) • Impianto: Atlantic Union Bank Center (Harrisonburg)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

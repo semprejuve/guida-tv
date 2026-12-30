@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 23:22",
+  "aggiornato": "30/12/2026 23:25",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "Musetti inizia da Hong Kong il 2027: i principali avversari in tabellone",
+      "riassunto": "Dopo la vittoria di questa sera al Six Kings Slam, Lorenzo Musetti è pronto a tuffarsi nell’ ATP Tour 2027: proprio come nella scorsa stagione, l’annata agonistica sul circuito maggiore del tennista italiano inizierà dall’ ATP 250 di Hong Kong, previsto dal 4 al 10 gennaio.",
+      "url": "https://www.oasport.it/2026/12/musetti-inizia-da-hong-kong-il-2027-i-principali-avversari-in-tabellone/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "23:22",
+      "ts": 1798669329
+    },
     {
       "titolo": "Carter si accende nel finale, la Stella Rossa supera il Paris Basketball",
       "riassunto": "La Stella Rossa passa in casa del Paris Basketball e raggiunge il Panathinaikos a quota 13 vittorie – comprese le ultime 5 consecutive. 73-80 il finale, con i padroni di casa che rimontano uno svantaggio in doppia cifra e mettono il naso avanti nell’ultimo periodo. Nel finale 8 punti di Carter nel parziale di 9-2 che chiude la sfida.",
@@ -109,18 +121,6 @@
       "data_str": "30/12/2026",
       "ora_str": "22:31",
       "ts": 1798666260
-    },
-    {
-      "titolo": "LORENZO D’ARABIA! Musetti doma Djokovic al tie-break del terzo set e vince il Six Kings Slam!",
-      "riassunto": "C’è una sottile, meravigliosa ironia nel modo in cui Lorenzo Musetti ha scelto di chiudere il suo 2026. Approdato a Riad quasi in punta di piedi, ripescato in extremis dopo il forfait di Alex de Minaur e costretto a rinunciare al Natale in famiglia per inseguire un invito dorato, il carrarino si è preso l’intera scena sul cemento indoor...",
-      "url": "https://www.oasport.it/2026/12/lorenzo-darabia-musetti-doma-djokovic-al-tie-break-del-terzo-set-e-vince-il-six-kings-slam/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "22:28",
-      "ts": 1798666107
     },
     {
       "titolo": "Napoli Basketball, coach Repesa: “I ragazzi danno il 200% ma sono stanchi”",
@@ -375,6 +375,18 @@
       "ts": 1798642814
     },
     {
+      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vOF9mNmlxTUNUVno1ZHJBTVRsZU1ScWtyTUM2X0p2RjlFMXhMQ2dQTXFTS1BDbk9WeWsxQVJUUFkxbzVzbTVackptajdvNHFyY21NaE00RHM4OEZESUhsc293?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "15:34",
+      "ts": 1798641268
+    },
+    {
       "titolo": "Un anno della Millenium Brescia nelle parole di Emanuele Catania: “Faremo il massimo”",
       "riassunto": "Con il 2026 che volge al termine, Volley Millenium Brescia traccia il bilancio di un anno di particolare rilievo nella propria storia, segnato soprattutto dal ritorno in Serie A1, conquistato il 27 aprile davanti a oltre 3.600 persone al PalaGeorge, e dall’avvio di una stagione altrettanto impegnativa, densa di quelle nuove sfide che...",
       "url": "https://www.volleynews.it/un-anno-della-millenium-brescia-nelle-parole-di-emanuele-catania-faremo-il-massimo/",
@@ -414,7 +426,7 @@
       "titolo": "Kimi Antonelli tra i miti sportivi del 2026 secondo l’Equipe: solo Pogacar meglio del campione del mondo di F1",
       "riassunto": "C’è anche un po’ di Italia nella top10 maschile e femminile dei migliori sportivi del 2026 secondo L’Equipe. Il celebre quotidiano francese ha stilato come da tradizione la graduatoria degli atleti che hanno lasciato maggiormente il segno nel corso dell’anno solare, premiando in questo caso le due stelle più luminose del ciclismo...",
       "url": "https://www.oasport.it/2026/12/kimi-antonelli-tra-i-miti-sportivi-del-2026-secondo-lequipe-solo-pogacar-meglio-del-campione-del-mondo-di-f1/",
-      "fonte": "OA Sport • Ciclismo",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -565,18 +577,6 @@
       "data_str": "30/12/2026",
       "ora_str": "10:06",
       "ts": 1798621573
-    },
-    {
-      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TLWs2MkVuNU9TNzdtRmJqbnNQYXhxNll1WFQzZmdaeV9WTmMzNDRiNWxwN0pVeHBYWUI4OEtOaW1IbkgwVGV6Ukxua1lDSGRLX3hIWTJKWEl1b0JkUWFZ?oc=5",
-      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:49",
-      "ts": 1798620552
     },
     {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
