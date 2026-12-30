@@ -1,7 +1,31 @@
 {
-  "aggiornato": "30/12/2026 22:36",
+  "aggiornato": "30/12/2026 22:40",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "Musetti ha vinto al Six Kings il triplo dei soldi di tutto il 2026 e quasi un terzo dei premi in carriera!",
+      "riassunto": "La vittoria di questa sera nel Six Kings Slam consegna a Lorenzo Musetti un assegno da 6 milioni di dollari statunitensi, pari a circa 5,66 milioni di euro: nel resto del 2026 i premi nei tornei ATP vinti da Musetti erano pari a 2,05 milioni di dollari, pari a 1,93 milioni di euro.",
+      "url": "https://www.oasport.it/2026/12/musetti-ha-vinto-al-six-kings-il-triplo-dei-soldi-di-tutto-il-2026-e-quasi-un-terzo-dei-premi-in-carriera/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:40",
+      "ts": 1798666804
+    },
+    {
+      "titolo": "Basket, l’Olimpia Milano ne fa 100 a Bologna e sorpassa la Virtus in Eurolega",
+      "riassunto": "Nona vittoria consecutiva per l’Armani Olimpia Milano e un successo pesantissimo quello conquistato alla Unipol Hall di Bologna. Perché contro la Virtus era uno scontro diretto tra due squadre in forma e in corsa per i play-in, ma anche perché dopo il successo dell’andata ora i ragazzi di Banchi sono virtualmente davanti agli emiliani.",
+      "url": "https://www.oasport.it/2026/12/basket-lolimpia-milano-ne-fa-100-a-bologna-e-sorpassa-la-virtus-in-eurolega/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:31",
+      "ts": 1798666285
+    },
     {
       "titolo": "LORENZO D’ARABIA! Musetti doma Djokovic al tie-break del terzo set e vince il Six Kings Slam!",
       "riassunto": "C’è una sottile, meravigliosa ironia nel modo in cui Lorenzo Musetti ha scelto di chiudere il suo 2026. Approdato a Riad quasi in punta di piedi, ripescato in extremis dopo il forfait di Alex de Minaur e costretto a rinunciare al Natale in famiglia per inseguire un invito dorato, il carrarino si è preso l’intera scena sul cemento indoor...",
@@ -52,7 +76,7 @@
     },
     {
       "titolo": "Basket, Napoli torna alla vittoria in Eurocup battendo i lituani del Neptunas",
-      "riassunto": "Torna alla vittoria il Napoli Basket nell’Eurocup 2026-2027. Tra le mura amiche, i partenopei hanno sconfitto i lituani del Neptunas Kaunas per 82-73, conquistando il decimo successo e restando in vetta al Gruppo C.",
+      "riassunto": "Torna alla vittoria il Napoli Basket nell’Eurocup 2026-2027. Tra le mura amiche, i partenopei hanno sconfitto i lituani del Neptunas Klaipeda per 82-73, conquistando il decimo successo e restando in vetta al Gruppo C.",
       "url": "https://www.oasport.it/2026/12/basket-napoli-torna-alla-vittoria-in-eurocup-battendo-i-lituani-del-neptunas/",
       "fonte": "OA Sport • Basket",
       "categoria": "🤝 Sport di Squadra",
@@ -121,18 +145,6 @@
       "data_str": "30/12/2026",
       "ora_str": "21:22",
       "ts": 1798662165
-    },
-    {
-      "titolo": "Pubblico anti-sportivo con Musetti a Riad. Il tardivo intervento dell’arbitro",
-      "riassunto": "Episodio poco piacevole nella finale del Six Kings Slam, prestigioso torneo esibizione che mette in palio lo stratosferico montepremi di sei milioni di dollari. Nel corso del match decisivo tra Lorenzo Musetti e il serbo Novak Djokovic il pubblico di Riad ha tenuto un comportamento antisportivo nei confronti del giocatore azzurro.",
-      "url": "https://www.oasport.it/2026/12/pubblico-anti-sportivo-con-musetti-a-riyad-il-tardivo-intervento-dellarbitro/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "21:16",
-      "ts": 1798661811
     },
     {
       "titolo": "Biathlon, la Norvegia vince il World Team Challenge",
@@ -366,7 +378,7 @@
       "titolo": "Kimi Antonelli tra i miti sportivi del 2026 secondo l’Equipe: solo Pogacar meglio del campione del mondo di F1",
       "riassunto": "C’è anche un po’ di Italia nella top10 maschile e femminile dei migliori sportivi del 2026 secondo L’Equipe. Il celebre quotidiano francese ha stilato come da tradizione la graduatoria degli atleti che hanno lasciato maggiormente il segno nel corso dell’anno solare, premiando in questo caso le due stelle più luminose del ciclismo...",
       "url": "https://www.oasport.it/2026/12/kimi-antonelli-tra-i-miti-sportivi-del-2026-secondo-lequipe-solo-pogacar-meglio-del-campione-del-mondo-di-f1/",
-      "fonte": "OA Sport • Ciclismo",
+      "fonte": "OA Sport • Formula 1",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -519,18 +531,6 @@
       "ts": 1798621573
     },
     {
-      "titolo": "Pallamano, Bob Hanning: “Contento per la prova della squadra contro la Croazia, dobbiamo lavorare su un aspetto”",
-      "riassunto": "Un’amichevole vinta di fatto in trasferta, che fornisce indicazioni e positività per il prosieguo del lavoro verso gli imminenti Mondiali 2027.",
-      "url": "https://www.oasport.it/2026/12/pallamano-bob-hanning-dopo-la-vittoria-dellitalia-in-croazia-contento-per-la-prova-della-squadra-dobbiamo-lavorare-sulla-qualita-dei-tiri/",
-      "fonte": "OA Sport • Pallamano",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "09:39",
-      "ts": 1798619965
-    },
-    {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
       "riassunto": "Il titolo iridato vinto da Antonelli ha favorito il Circus a superare il tennis tra gli sport più seguiti dai giovani italiani nel 2026",
       "url": "https://www.formulapassion.it/f1/f1-news/sport-piu-seguiti-in-italia-f1-al-2-posto-tra-under-35-antonelli-sportivo-anno",
@@ -589,6 +589,18 @@
       "data_str": "29/12/2026",
       "ora_str": "23:53",
       "ts": 1798584839
+    },
+    {
+      "titolo": "Verso i Campionati Mondiali 2027 · L'Italia inizia con un sorriso: vittoria in amichevole sulla Croazia a Parenzo",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQkU5bUo5bDNfVXd0RGltVE15X3V5aVE3OW5NUkl1R05sNEpMTUFwdU42RHlBUm5iellaU3huWmc2WkU5S1ZzSTZpVy1LcTQ2SjJxX2diMTZ4alVvZG9rQXRKeDFMQVlYQUNWVVpXM2JOdGdqNS1WTVhFeHhVY0t6aXpudVMyQWJ3Q2lpTFQzTVpfemd0RXNwRWhqNHNhRFFMUGZobzdvUWFVQmc2NWw4dU5fbG56NHBBbEtwRGxDN2F0Tk02elcxcG9KMkVRY0Q4YjBwLWhyUDFSbDluSFU0?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "23:10",
+      "ts": 1798582209
     },
     {
       "titolo": "Basket: Maxima Roma esagerata contro il Siauliai in EuroCup",
@@ -735,28 +747,16 @@
       "ts": 1798481217
     },
     {
-      "titolo": "Pallamano: Italia, buone notizie dall’infermeria. Tre possibili recuperi per i Mondiali 2027",
-      "riassunto": "La marcia d’avvicinamento dell’ Italia della pallamano ai Mondiali 2027 è ufficialmente iniziata con il raduno di Porec, dove il gruppo guidato da Bob Hanning sosterrà peraltro domani, dalle ore 20.30, un test amichevole contro la Croazia padrona di casa.",
-      "url": "https://www.oasport.it/2026/12/pallamano-italia-buone-notizie-dallinfermeria-tre-possibili-recuperi-per-i-mondiali-2027/",
-      "fonte": "OA Sport • Pallamano",
+      "titolo": "La pallamano italiana piange la scomparsa di Heinz Gutweniger · Un minuto di silenzio in occasione della gara Italia - Cile",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmpMcXJ6Mklxbko5ZUYxUDhkQ0gzZ0p5RmFYc3N2dzJmOHhUM0ZMcjZFVG5aVmE0VTZKMVlyR09Fa3hJZVQ5OGxrTTdRQjFDbG1BVkNXbENNajJ2b0ZsMmZtZmZNaUkwUVhPcnNjU3NKS3hmMFpRT01vR0FPczhTWXh4bzBzOUtaSU50V3Q1X0VWVE56Z0E?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Pallamano",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "16:28",
-      "ts": 1798471684
-    },
-    {
-      "titolo": "Basket, i migliori italiani della tredicesima giornata di Serie A. Calzavara non evita la sconfitta di Udine, Mannion decisivo",
-      "riassunto": "Si è conclusa ieri con una ricca domenica la tredicesima giornata della Serie A di basket 2026-2027. Continua il suo percorso in testa alla classifica la Virtus Bologna a cui è servito un supplementare per battere Derthona nella sfida di Santo Stefano.",
-      "url": "https://www.oasport.it/2026/12/basket-i-migliori-italiani-della-tredicesima-giornata-di-serie-a-calzavara-non-evita-la-sconfitta-di-udine-mannion-decisivo/",
-      "fonte": "OA Sport • Basket",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "28/12/2026",
-      "ora_str": "15:00",
-      "ts": 1798466439
+      "ora_str": "17:01",
+      "ts": 1798473705
     },
     {
       "titolo": "Toto Wolff: “Ho cominciato a credere nel Mondiale di Antonelli già nel 2018. Sul nuovo regolamento…”",
@@ -853,6 +853,18 @@
       "data_str": "24/12/2026",
       "ora_str": "18:45",
       "ts": 1798134312
+    },
+    {
+      "titolo": "News - FIGH: Federazione Italiana Giuoco Handball",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03eXFoSEx2cjNwSmVrd3MxS19EMkxrX19rOHJaQldzSEhOTm9ZVVgzbFU5UVVfcWxqMW5JNnBJc3kwV2pKeWZFeUlBellzWDRyUWtxaFBnUTVjaDFGeGJV?oc=5",
+      "fonte": "FIGH: Federazione Italiana Giuoco Handball",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallamano",
+      "italia": true,
+      "data_str": "24/12/2026",
+      "ora_str": "09:56",
+      "ts": 1798102594
     },
     {
       "titolo": "Nuoto, l’esplosione di Sara Curtis e la crescita a rilento delle nuove leve nel 2026 dell’Italia",
@@ -973,18 +985,6 @@
       "data_str": "21/12/2026",
       "ora_str": "12:30",
       "ts": 1797852617
-    },
-    {
-      "titolo": "Pallamano, Serie A1: Erice resta in vetta, Brixen batte Cassano Magnago",
-      "riassunto": "Penultima giornata di Serie A1 in archivio con la conferma di AC Life Style Erice in controllo dopo un nuovo successo nei confronti di Sirio Toyota Teramo. Brixen Südtirol, dopo la gioia contro Jomi Salerno, resta agganciata alle big grazie all’importante sigillo contro Cassano Magnago.",
-      "url": "https://www.oasport.it/2026/12/pallamano-serie-a1-erice-resta-in-vetta-brixen-batte-cassano-magnago/",
-      "fonte": "OA Sport • Pallamano",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Pallamano",
-      "italia": false,
-      "data_str": "19/12/2026",
-      "ora_str": "22:44",
-      "ts": 1797716653
     },
     {
       "titolo": "Pallamano: Sassari continua la sua marcia in Serie A Gold, Chiaravalle batte Siracusa. Campionato in pausa",

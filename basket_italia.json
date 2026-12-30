@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 22:36",
+  "aggiornato": "30/12/2026 22:40",
   "totale": 30,
   "notizie": [
+    {
+      "titolo": "Basket, l’Olimpia Milano ne fa 100 a Bologna e sorpassa la Virtus in Eurolega",
+      "riassunto": "Nona vittoria consecutiva per l’Armani Olimpia Milano e un successo pesantissimo quello conquistato alla Unipol Hall di Bologna. Perché contro la Virtus era uno scontro diretto tra due squadre in forma e in corsa per i play-in, ma anche perché dopo il successo dell’andata ora i ragazzi di Banchi sono virtualmente davanti agli emiliani.",
+      "url": "https://www.oasport.it/2026/12/basket-lolimpia-milano-ne-fa-100-a-bologna-e-sorpassa-la-virtus-in-eurolega/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:31",
+      "ts": 1798666285
+    },
     {
       "titolo": "Nove volte Milano, il capolavoro è di Banchi",
       "riassunto": "Nove di fila. L’Olimpia vince anche a Bologna, si prende il derby italiano di Eurolega e allunga la striscia europea più lunga della sua storia. Finisce 84-100. Milano parte forte, tocca il +18 a inizio ripresa e poi soffre. La Virtus risale fino al meno 3 con Carr e Frazier. A ottobre questa squadra si sarebbe sciolta.",
@@ -40,7 +52,7 @@
     },
     {
       "titolo": "Basket, Napoli torna alla vittoria in Eurocup battendo i lituani del Neptunas",
-      "riassunto": "Torna alla vittoria il Napoli Basket nell’Eurocup 2026-2027. Tra le mura amiche, i partenopei hanno sconfitto i lituani del Neptunas Kaunas per 82-73, conquistando il decimo successo e restando in vetta al Gruppo C.",
+      "riassunto": "Torna alla vittoria il Napoli Basket nell’Eurocup 2026-2027. Tra le mura amiche, i partenopei hanno sconfitto i lituani del Neptunas Klaipeda per 82-73, conquistando il decimo successo e restando in vetta al Gruppo C.",
       "url": "https://www.oasport.it/2026/12/basket-napoli-torna-alla-vittoria-in-eurocup-battendo-i-lituani-del-neptunas/",
       "fonte": "OA Sport • Basket",
       "categoria": "🤝 Sport di Squadra",
@@ -313,18 +325,6 @@
       "data_str": "29/12/2026",
       "ora_str": "20:54",
       "ts": 1798574086
-    },
-    {
-      "titolo": "Basket: Virtus Bologna-Olimpia Milano, il derby d’Eurolega vale un pezzo di play-in",
-      "riassunto": "Il 2026 europeo si chiude con la partita più attesa. Mercoledì 30 dicembre, palla a due alle 20.30, la Virtus Bologna riceve l’Olimpia Milano alla Unipol Hall nella prima giornata di ritorno di EuroLega.",
-      "url": "https://www.oasport.it/2026/12/basket-virtus-bologna-olimpia-milano-il-derby-deurolega-vale-un-pezzo-di-play-in/",
-      "fonte": "OA Sport • Basket",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "17:00",
-      "ts": 1798560045
     },
     {
       "titolo": "Openjobmetis Varese, Matteo Librizzi out per una sindrome da impingement anteriore della caviglia destra",
