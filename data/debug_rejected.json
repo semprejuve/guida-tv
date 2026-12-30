@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:48:56.926458Z",
+  "generated_at_utc": "2026-12-30T21:52:35.036684Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -214,42 +214,42 @@
     },
     {
       "date": "2026-12-30",
-      "time": "19:30",
+      "time": "07:30",
       "sport": "Basket",
-      "title": "FIBA World Basketball",
-      "channel": "Alkass 1 (EN)",
-      "country": "MENA",
-      "source": "epg:MENA",
+      "title": "UAE Basketball League",
+      "channel": "Abu Dhabi Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "low_quorum"
     },
     {
       "date": "2026-12-30",
-      "time": "19:30",
+      "time": "09:00",
+      "sport": "Pallamano",
+      "title": "UAE Handball League",
+      "channel": "Abu Dhabi Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:00",
       "sport": "Basket",
-      "title": "FIBA World Basketball",
-      "channel": "Alkass 4 (EN)",
-      "country": "MENA",
-      "source": "epg:MENA",
+      "title": "UAE Basketball League",
+      "channel": "Abu Dhabi Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "low_quorum"
     },
     {
       "date": "2026-12-31",
-      "time": "15:30",
+      "time": "16:15",
       "sport": "Basket",
-      "title": "FIBA World Basketball",
-      "channel": "Alkass 1 (EN)",
-      "country": "MENA",
-      "source": "epg:MENA",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:30",
-      "sport": "Basket",
-      "title": "FIBA World Basketball",
-      "channel": "Alkass 4 (EN)",
-      "country": "MENA",
-      "source": "epg:MENA",
+      "title": "UAE Basketball League",
+      "channel": "Abu Dhabi Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "low_quorum"
     },
     {
@@ -604,6 +604,16 @@
     },
     {
       "date": "2026-12-30",
+      "time": "22:49",
+      "sport": "Hockey su ghiaccio",
+      "title": "Frölunda se utká o trofej na Spengler Cupu s americkým výběrem Collegiate Selects, který porazil švýcarský tým Langnau 5:1",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
       "time": "22:22",
       "sport": "Hockey su ghiaccio",
       "title": "Tampa Bay vyřadila z týmu kvůli nevhodnému chování svého nejproduktivnějšího hráče Nikitu Kučerova a chystá jeho výměnu do jiného týmu NHL",
@@ -737,16 +747,6 @@
       "time": "23:15",
       "sport": "Calcio",
       "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:35",
-      "sport": "Calcio",
-      "title": "Paolo Maldini",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2436,6 +2436,26 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-31",
+      "time": "19:10",
+      "sport": "Hockey su ghiaccio",
+      "title": "Eishockey: Svenska Hockeyligan: 27. Spieltag: HV71 – Örebro HK",
+      "channel": "Sport1",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:10",
+      "sport": "Hockey su ghiaccio",
+      "title": "Eishockey: Svenska Hockeyligan: 27. Spieltag: HV71 – Örebro HK",
+      "channel": "Sportdigital1+",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2026-12-30",
       "time": "16:45",
       "sport": "Sci Alpino",
@@ -2470,26 +2490,6 @@
       "time": "09:05",
       "sport": "Calcio",
       "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:55",
-      "sport": "Calcio",
-      "title": "Fußball: Premier League: 17. Spieltag: Hull City – Liverpool FC",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "14:00",
-      "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
