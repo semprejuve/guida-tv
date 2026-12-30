@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import re
 import time
 from datetime import datetime, timezone
 
@@ -25,6 +26,7 @@ _SOURCE_PRIORITY = {
     "iihf_u20": 0,
     "spengler_cup": 0,
     "six_kings_slam": 1,
+    "united_cup": 1,
     "verified_volley_cups": 1,
     "espn_api": 1,
     "espn_cricket": 1,
@@ -37,6 +39,12 @@ _SOURCE_PRIORITY = {
     "bbc_epcr": 2,
     "openligadb": 2,
 }
+
+_PLACEHOLDER_RE = re.compile(r"\b(?:vincente|winner|1[ªa]|2[ªa]|3[ªa])\b", re.I)
+
+
+def _has_placeholder(fx: Fixture) -> int:
+    return 1 if _PLACEHOLDER_RE.search(f"{fx.home} {fx.away}") else 0
 
 
 def _absorb_fixture(winner: Fixture, other: Fixture) -> None:
@@ -57,7 +65,7 @@ def _absorb_fixture(winner: Fixture, other: Fixture) -> None:
 def _merge_fixtures(fixtures: list[Fixture]) -> list[Fixture]:
     ordered = sorted(
         fixtures,
-        key=lambda fx: (_SOURCE_PRIORITY.get(fx.source, 9), -len(fx.extra_note), -len(fx.venue)),
+        key=lambda fx: (_has_placeholder(fx), _SOURCE_PRIORITY.get(fx.source, 9), -len(fx.extra_note), -len(fx.venue)),
     )
     by_id: dict[str, Fixture] = {}
     by_sport: dict[str, list[Fixture]] = {}
@@ -121,6 +129,8 @@ async def run_pipeline() -> int:
         epg_sightings, epg_reps = await fetch_all_xmltv_feeds(client, cfg)
 
     for rep in api_reps + cal_reps + [nfl_rep, free_rep] + agg_reps + eu_reps + ott_reps + epg_reps:
+        if rep.raw_items == 0 and not rep.error:
+            rep.error = "0 item (verifica HTTP/selettori o pausa stagionale)"
         health.record_source(rep)
 
     calendar_slots = api_slots + cal_slots
