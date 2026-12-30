@@ -1,18 +1,66 @@
 {
-  "aggiornato": "30/12/2026 20:13",
+  "aggiornato": "30/12/2026 20:58",
   "totale": 80,
   "notizie": [
     {
-      "titolo": "Lorenzo Bonicelli torna tra la sua gente! L’abbraccio della ginnastica italiana",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnVuRFdtUnBkc08zVEdVcFIxNDdfd0pYME9PbHVOeE1jWWNJMS1kaThMbUhtRy05OTAtTTl0cFV2UTBCM2tTRVM5ejdQRTZlb0FWWUhKMGxxS1NqU1hDNklNN0FyVERNUzBtQ1lvOEJlekpwNmJFbFRTTVBDa05FSDFoLURWTFc5VlpUNVZWZ0hCV2pzQzI4aWJuNndKbmJEYWQ4TWJvcEdZRkRqVnc?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Ginnastica",
+      "titolo": "Virtus Bologna-Olimpia Milano | fine 1Q: 14-28",
+      "riassunto": "Primo quarto: questi i due quintetti in campo per la palla a due, per l’Olimpia Milano: Thompson, Hall, Burnell, Ricci e Wright. I padroni di casa della Virtus partono con: Carr, Moore, Edwards, Abass e Diarra. Wright dall’angolo segna i primi punti della partita, Ricci poi lancia un contropiede e Wright segna il 4-0 Olimpia, azione...",
+      "url": "https://sportando.basketball/virtus-bologna-olimpia-milano-risultato-cronaca-euroleague-26-27/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
       "italia": true,
       "data_str": "30/12/2026",
-      "ora_str": "19:55",
-      "ts": 1798656936
+      "ora_str": "20:53",
+      "ts": 1798660380
+    },
+    {
+      "titolo": "A2 18a | CMT Orange Tools Pesaro – Lumos Pistoia 12-20 1°Q",
+      "riassunto": "1° QUARTO Si parte con De Nicolao, Jurkatamm, Mack, CHinellato e Miniotas per i padroni di casa. Gli ospiti rispondono con Schina, Mouaha, Walker, Ajayi e Zanotti. Paertenza subito in salita per gli uomini di Strobl che subiscono 8 punti consecutivi di Ajayi. Miniotas risveglia i suoi (10-12). Ma Strobl lo cambia e la Vuelle torna...",
+      "url": "https://sportando.basketball/a2-18a-cmt-orange-tools-pesaro-lumos-pistoia/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "20:51",
+      "ts": 1798660260
+    },
+    {
+      "titolo": "La felicità di Fils: “Essere il numero 1 di Francia era uno dei miei sogni. Sono molto felice di essere in Australia”",
+      "riassunto": "Mancano pochi giorni e sarà tempo di entrare in campo per inaugurare il 2027, anno in cui trovare importanti risposte sul piano della continuità e la definitiva consacrazione tra i giocatori di riferimento del panorama internazionale. Arthur Fils inizierà il suo cammino dalla United Cup. Il giocatore transalpino ha scelto la...",
+      "url": "https://www.oasport.it/2026/12/la-felicita-di-fils-essere-il-numero-1-di-francia-era-uno-dei-miei-sogni-sono-molto-felice-di-essere-in-australia/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "20:37",
+      "ts": 1798659477
+    },
+    {
+      "titolo": "Anna Trocker più precoce di Brignone e Goggia: il confronto alla stessa età",
+      "riassunto": "Anna Trocker sta entrando in una nuova dimensione dopo i risultati ottenuti nelle tappe di Courchevel (12ma in slalom) e Gosau (4a in gigante e 13ma in slalom), con l’azzurra che alle Finali di Coppa del Mondo dello scorso anno era stata nona in slalom ed ottava in gigante. La sciatrice italiana, infatti, ha compiuto 18 anni solamente...",
+      "url": "https://www.oasport.it/2026/12/anna-trocker-piu-precoce-di-brignone-e-goggia-il-confronto-alla-stessa-eta/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "20:27",
+      "ts": 1798658838
+    },
+    {
+      "titolo": "Valanga Efes: il Barcellona rimedia un sonoro KO ad Istanbul",
+      "riassunto": "L’Anadolu Efes Istanbul ha conquistato una netta vittoria nel Round 20 di EuroLeague contro il Barcellona, con il risultato di 101-75 che non lascia spazio ad interpretazioni. La squadra turca ha dominato la sfida sin dal primo periodo di gioco, trovando poi la fuga decisiva nel secondo quarto. Infatti il primo tempo si è concluso con...",
+      "url": "https://sportando.basketball/valanga-efes-il-barcellona-rimedia-un-sonoro-ko-ad-istanbul/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "20:23",
+      "ts": 1798658637
     },
     {
       "titolo": "Il velodromo di Montichiari riapre a tutti! Accordo decennale tra Comune e FCI. Dagnoni: “La nostra Coverciano”",
@@ -25,18 +73,6 @@
       "data_str": "30/12/2026",
       "ora_str": "19:51",
       "ts": 1798656706
-    },
-    {
-      "titolo": "Virtus Bologna-Olimpia Milano: i 12 di coach Mumbru’",
-      "riassunto": "La Virtus Bologna è pronta a scendere in campo nel derby d’Italia in EuroLeague contro l’Olimpia Milano. La palla a due è fissata alle ore 20.30, ufficiale il ritorno di Derrick Alston Jr, come vi avevamo già riportato nella giornata di ieri. Di seguito vi riportiamo i 12 giocatori che saranno a disposizione di coach Alex Mumbru’....",
-      "url": "https://sportando.basketball/virtus-bologna-olimpia-milano-i-12-di-coach-mumbru/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "19:45",
-      "ts": 1798656309
     },
     {
       "titolo": "In 20 anni il mondo dello sport italiano si è rovesciato. Immaginate un viaggio nel tempo nel 2006 e “What a time to be alive!”",
@@ -87,18 +123,6 @@
       "ts": 1798654236
     },
     {
-      "titolo": "Virtus Bologna-Olimpia Milano | Alle 20.30 il derby d’Italia di EuroLeague",
-      "riassunto": "Palla a due alle ore 20.30 Virtus Bologna-Olimpia Milano, round 20 e primi di ritorno di EuroLeague. Si gioca alla Virtus Hall, arbitrano Belosevic, Cortes e Manuel. Dove vederla in tv Diretta su Sky Sport Uno, Sky Sport Basket e NOW. Le probabili VIRTUS BOLOGNA Carr, Frazier, Hackett Moore, Bello Edwards, Abass Alston, Klintman...",
-      "url": "https://sportando.basketball/virtus-bologna-olimpia-milano-risultato-cronaca-euroleague-26-27/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "19:02",
-      "ts": 1798653720
-    },
-    {
       "titolo": "WEC | Saucy orgoglio McLaren: il talento costruito in casa che si è meritato la Hypercar",
       "riassunto": "Per un Costruttore, non c'è cosa più bella che vedere quanto gli investimenti su un programma portino frutto, specialmente quando si parla di giovani piloti. Inevitabilmente, infatti, c'è chi promette e non mantiente, chi parte piano e poi cresce senza però reggere pressioni, e chi affronta un percorso di maturazione senza bruciare le...",
       "url": "https://it.motorsport.com/wec/news/wec-saucy-orgoglio-mclaren-il-talento-costruito-in-casa-che-si-e-meritato-la-hypercar/10884017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
@@ -135,18 +159,6 @@
       "ts": 1798653298
     },
     {
-      "titolo": "Taekwondo, i ranking olimpici aggiornati: Vito Dell’Aquila in zona pass, Simone Alessio deve rimontare",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVM4RUlhTXo2VnFLZ3JuZjJlZGpWLVp0NmwwNWtvQzVIZUxjd3B3Z2xEdEJtRnVEQVlwT1ptLWVaSkpMY2xzY0w0SHluanVqaUcwUm9LTnZGRWlZMUZoREtLTGEzYlRhbGROVHE2ZmNTdl9qZVVySHBFbnZFa2xXZzFQWjVvX0VqVTlzcjlxSFVmVjJwVDNwV2gxNjFKdkUxSlJibi1EM0FtNjhJLXd5YTJnbWQ1eXNwY1FnaUZVdnpVRWVmVzB1eGp30gHPAUFVX3lxTE9JZTNhdG9mUnc5LTNXY1JuZ1VveHFxRHVtTF9CVDJZcDhUSUJIemtZb09zVXp6NDJJRGRiME96MjhKRzdWMHZsVUV0RW4yZVBpbklNcFFHSWtzT3hQVzlvTnRQelY5X3ZEZnY3RlQ0Z0ZDWTZZWlN4QlRhblZEa0hRS2hhRmh5U0dPQ2ZWUzlQUkx1ZDFTekRHanZpUnB4dmlxS3l0dzV5aUNiRDhlMThnMmdTVTN6ZkxBa0lLWlQ0Y0JwTXg0Q1BmR0J1LVZYUQ?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Combattimento Olimpico",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "18:42",
-      "ts": 1798652544
-    },
-    {
       "titolo": "Sara Casasola: “Ho fatto il massimo dopo il problema meccanico. Spero sia stata l’ultima giornata negativa della mia stagione”",
       "riassunto": "Dopo cinque vittorie ed un secondo posto nelle precedenti cinque gare della Coppa del Mondo di ciclocross 2026-2027, Sara Casasola è incappata in un passo falso non andando oltre la sesta piazza nella competizione andata in scena ieri a Besançon. L’azzurra, penalizzata da un problema tecnico durante il primo giro, ha avuto il merito...",
       "url": "https://www.oasport.it/2026/12/sara-casasola-ho-fatto-il-massimo-dopo-il-problema-meccanico-spero-sia-stata-lultima-giornata-negativa-della-mia-stagione/",
@@ -157,18 +169,6 @@
       "data_str": "30/12/2026",
       "ora_str": "18:13",
       "ts": 1798650823
-    },
-    {
-      "titolo": "Equitazione: Steve Guerdat saluta il 2026 vincendo nel salto ostacoli a Mechelen. Casadei chiude a centro gruppo",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVNIdGhtMzgwY2RWR1BIN1VNTHFQOFhjZXp5TTluQU1YbF96eS1hdUlJM2hOa3hrNTJTVHFVR2hBX05pb1NfcHdCdHF3dTdqUnkwT01hdXNVeUNiSWI1aFk4RjNLLXh5TWtISTJSR01FRmVhVElRQ1lSd2lWOEFMQlRJZUQtQmV3TjZ1bE9MM1hCbGhaSWxIVmd3Q2toTnM1TWxjVGplTUVzdmdjYTVKNGlySldXa205dTljXzdCN3pGLTZrWWRhemZRSnVXV3A3WnF1eWVEVTlSUdIB3wFBVV95cUxOV0NXdkF1aU1ZdDgzZ1M4cDFPQzJYQ05kdEp4d0JvYlRYcV9DWXc0Z205WmQ5bDB1WWhLc0VSaEVMcUFkZmc5N2MxTUw3TjNzbW91TDk2ZDhjQ3JaOUNTeE5LLUpRRTdxSVM1M3Z3V1h1VmUyc2JHd3MySW1saEZ3UXduTFk0Tm56V3RYRzlNRXZUOE1RLUVWbmYzSFhYQWxEbFZsd19TS3ZzOVNvVjlIZ0ttcEVmRnF4eVA4U2QzdmhEM1p0X1JBdUlXbWMwbmx6UE5Qdk9Qa09mZVNDMHJn?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Equitazione",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "18:00",
-      "ts": 1798650017
     },
     {
       "titolo": "WEC | Verso il 2030: cosa cambierà sulle nuove Hypercar rispetto a LMH e LMDh attuali",
@@ -183,18 +183,6 @@
       "ts": 1798649105
     },
     {
-      "titolo": "Alessandro Cappelletti, Hunter Hale, Wendell Moore, Charles Brown e Miro Bilan compongono il Dream Team UMANA del mese di dicembre",
-      "riassunto": "Sono Alessandro Cappelletti (Nutribullet Treviso Basket), Hunter Hale (Opnejobmetis Varese), Wendell Moore ( Virtus Costa Bologna), Charles Brown (Dolomiti Energia Trentino) e Miro Bilan (Maxima Roma) a comporre il Dream Team UMANA del mese di dicembre della LBA Serie A SisalClub 2026/27. I cinque giocatori si sono distinti per le...",
-      "url": "https://sportando.basketball/alessandro-cappelletti-hunter-hale-wendell-moore-charles-brown-e-miro-bilan-compongono-il-dream-team-umana-del-mese-di-dicembre/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "17:45",
-      "ts": 1798649100
-    },
-    {
       "titolo": "Jannik Sinner risponde alle domande dei fan: “Mi piacerebbe essere invisibile. Tendo a semplificare molto le cose”",
       "riassunto": "Jannik Sinner continua a sfruttare il tanto tempo libero a disposizione in questo periodo e, in attesa di tornare in campo non appena avrà completato il suo processo di riabilitazione dopo l’operazione al ginocchio del 24 novembre, ha risposto ad alcune domande dei fan sul popolare social network cinese RedNote dando continuità dunque...",
       "url": "https://www.oasport.it/2026/12/jannik-sinner-risponde-alle-domande-dei-fan-mi-piacerebbe-essere-invisibile-tendo-a-semplificare-molto-le-cose/",
@@ -207,22 +195,10 @@
       "ts": 1798648867
     },
     {
-      "titolo": "Virtus Bologna, su LBATV lo speciale dedicato alla nuova Unipol Hall",
-      "riassunto": "È disponibile su LBATV lo speciale “Virtus Bologna – La nuova casa”, dedicato all’ Unipol Hall e al rapporto tra il club bianconero e Bologna. L’episodio, curato da Alma Pellegrini, presenta il nuovo impianto da 10.500 posti, situato nel Quartiere Fieristico e sede delle partite interne della Virtus. Il debutto sul parquet è avvenuto...",
-      "url": "https://sportando.basketball/virtus-bologna-su-lbatv-lo-speciale-dedicato-alla-nuova-unipol-hall/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "17:17",
-      "ts": 1798647441
-    },
-    {
       "titolo": "MotoGP, Ducati si è guadagnata ‘il diritto di fallire’. Dopo un lustro di trionfi, non vincere nel 2027 non sarebbe un dramma",
       "riassunto": "A corollario di quanto scritto ieri su Aprilia, è bene fare il punto della situazione anche sull’ altra azienda italiana impegnata in MotoGP, ossia Ducati. Sino a prova contraria, la Casa di Noale appartiene alla categoria delle wannabe, mentre quella di Borgo Panigale si è affermata al punto tale da diventare la Stella Polare della...",
       "url": "https://www.oasport.it/2026/12/motogp-ducati-si-e-guadagnata-il-diritto-di-fallire-dopo-un-lustro-di-trionfi-non-vincere-nel-2027-non-sarebbe-un-dramma/",
-      "fonte": "OA Sport • MotoGP",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": true,
@@ -354,7 +330,7 @@
       "titolo": "Cristian Gabarrini: “È innegabile che la Ducati non fosse la miglior moto nel 2026. Bagnaia aveva perso fiducia”",
       "riassunto": "Ci sono figure che non salgono sul podio né rilasciano interviste a caldo nel parco chiuso, ma senza le quali i campioni non potrebbero scrivere la storia. Cristian Gabarrini incarna alla perfezione l’uomo dietro le quinte capace di spostare gli equilibri del Motomondiale: una mente tecnica silenziosa ma decisiva, vero e proprio...",
       "url": "https://www.oasport.it/2026/12/cristian-gabarrini-e-innegabile-che-la-ducati-non-fosse-la-miglior-moto-nel-2026-bagnaia-aveva-perso-fiducia/",
-      "fonte": "OA Sport • MotoGP",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": true,
@@ -378,7 +354,7 @@
       "titolo": "Kimi Antonelli tra i miti sportivi del 2026 secondo l’Equipe: solo Pogacar meglio del campione del mondo di F1",
       "riassunto": "C’è anche un po’ di Italia nella top10 maschile e femminile dei migliori sportivi del 2026 secondo L’Equipe. Il celebre quotidiano francese ha stilato come da tradizione la graduatoria degli atleti che hanno lasciato maggiormente il segno nel corso dell’anno solare, premiando in questo caso le due stelle più luminose del ciclismo...",
       "url": "https://www.oasport.it/2026/12/kimi-antonelli-tra-i-miti-sportivi-del-2026-secondo-lequipe-solo-pogacar-meglio-del-campione-del-mondo-di-f1/",
-      "fonte": "OA Sport • Ciclismo",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": true,
@@ -435,22 +411,10 @@
       "ts": 1798635627
     },
     {
-      "titolo": "Alessandro Cappelletti è l'MVP SisalClub del mese di dicembre della LBA Serie A SisalClub 2026/27",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qejFFeUNKX1JLZkRnXzZmYmc1bHMyVEQ1NzdHM1Q4cEYtem41YnlEay1TeUJFakR1UllhRmkwYkJPVFcxejN3TkFyM1ZfLU1jYlN2WFVITHRjU3p1Mmww?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "14:00",
-      "ts": 1798635600
-    },
-    {
       "titolo": "Pecco Bagnaia celebra il suo rapporto con Marc Marquez: “La rivalità con lui mi ha reso migliore”",
       "riassunto": "Si chiude il 2026 anche per Francesco Bagnaia. Il pilota nativo di Torino, ora trapiantato a Pesaro, si appresta a vivere le ultime ore da ducatista prima di dare il via ufficiale alla nuova avventura in Aprilia. Un cambio di casacca che, nelle speranze del tre volte campione del mondo, dovrebbe riportarlo in alto dopo due annate...",
       "url": "https://www.oasport.it/2026/12/pecco-bagnaia-celebra-il-suo-rapporto-con-marc-marquez-la-rivalita-con-lui-mi-ha-reso-migliore/",
-      "fonte": "OA Sport • MotoGP",
+      "fonte": "OA Sport • Motori",
       "categoria": "🏎️ Motori",
       "sotto_categoria": "MotoGP",
       "italia": true,
@@ -481,18 +445,6 @@
       "data_str": "30/12/2026",
       "ora_str": "13:11",
       "ts": 1798632712
-    },
-    {
-      "titolo": "Marco Spissu è il Sixth Man DOLE del mese di dicembre della LBA Serie A SisalClub 2026/27",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oTUVwTlprUWpCdk5XdXRmcXIyNGUydURtX29fcVpQMGhxSXBXMUVhank0ZnZCQ0lKUlVvU04yZmlXbTFUSE05R2F1UnNFRUV0dFVYVzl6UVFDU3VYUTNnejZQS1FsZUE?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "13:03",
-      "ts": 1798632196
     },
     {
       "titolo": "Yeman Crippa torna in gara dopo lo show di New York: BOclassic imperdibile",
@@ -543,18 +495,6 @@
       "ts": 1798629835
     },
     {
-      "titolo": "Antonelli campione ma per la F1 il top è Verstappen",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZm4tdkNiRFJqcE1UcVJlX21LX1RSNFZVWmZwUjlWdENnRFlDV29fbzNhbnFvVTVfSFc5RkFnNjFZN0JwZldnWUZGNjZodGt1WWlldkczbjVqRWxBQ0xiT3ZRd2l0TXhMekF4VmVnb3NZUmJ0aElBcERQcEsza2ZLMnJFVmJGVkE5cHNjNFduRGVZdzVLY2ZPNGs0WU1pZXlGQkdISEs5Z1ZPdGxoaTlyYWlB0gG0AUFVX3lxTE1FSzQyb0o2MUxVdEdEeVFYekRJcHpIejhTaXdNU0lPNlBzRXFXTU5RMXd5RzFCWm14czlzNEYtY3NvdUhIVmwyYnlxWURocGZxQ0VlXzhyMEFlWGdRcnd3TUJtclBNdnBhcmZiaTFDMlZrUFMydzU2MGNndi01dTZxT2JqNnZlRFZTYXJ4cXhralZYci04ckx6ME4yODJjeUZfdy1HTXdxbGhucW9KZFpMb1paYg?oc=5",
-      "fonte": "Tuttosport",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Formula 1",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "12:02",
-      "ts": 1798628554
-    },
-    {
       "titolo": "Salto con gli sci, Tournée dei 4 Trampolini maschile 2027. A Garmisch-Partenkirchen avremo i botti di inizio anno?",
       "riassunto": "Nei Paesi di lingua tedesca, la giornata di Capodanno ha due immancabili tradizioni. Il Concerto di Vienna e il Neujahrsspringen (“Il salto del nuovo anno”), ovvero la gara di salto con gli sci che, dal 1922, si tiene ogni 1° gennaio a Garmisch-Partenkirchen (Germania). La competizione è stata cooptata dalla Tournée dei quattro...",
       "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-tournee-dei-4-trampolini-maschile-2027-a-garmisch-partenkirchen-avremo-i-botti-di-inizio-anno/",
@@ -574,18 +514,6 @@
       "categoria": "🏎️ Motori",
       "sotto_categoria": "Formula 1",
       "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:00",
-      "ts": 1798628400
-    },
-    {
-      "titolo": "Momo Diouf è il Best Defensive Player Reale Mutua del mese di dicembre della LBA Serie A SisalClub 2026/27",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5McVlGMmZmT3lhelpaQmt1QTFfQW81Z01aSW5Nd1pTWnY4MGE1dU95c0trU0dZTDFaWFF5VkFfTFhTNFU2SmxHTU1abGVPZHphNXh0eTJFRW9XUjFJZEN2b0VwUVgybzRxZDhiZ3VB?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
       "data_str": "30/12/2026",
       "ora_str": "12:00",
       "ts": 1798628400
@@ -637,18 +565,6 @@
       "data_str": "30/12/2026",
       "ora_str": "11:00",
       "ts": 1798624812
-    },
-    {
-      "titolo": "Su LBATV una nuova puntata di \"Podcastelli\", il vodcast condotto da Mario Castelli",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uRS1wYTZTV2R3Rjh5VVdSbkdDLTkzZV9pWTZSU3ZLMU1yRUhkZ3l3ejJlMUE5eHpHZEV2cTZiSklUMEZUYi11dmQ3V2c5dnQwMnpCWUZlaTAtc2FZVmc?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "11:00",
-      "ts": 1798624800
     },
     {
       "titolo": "Moma Winter Cup: che festa per Vero Volley (vince U15, U17 e U19 maschili)!",
@@ -757,66 +673,6 @@
       "data_str": "30/12/2026",
       "ora_str": "09:20",
       "ts": 1798618841
-    },
-    {
-      "titolo": "UNA Hotels Reggio Emilia, la crescita di Ogbeide: \"Ora diamo continuità al risultato di Scafati\"",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GTk5ocXhOUGVOU1hHZUF0NXE1b0k5amV3Y3BTdTVlcVd6ZmtvMGNlNUtsM0FDanVUeWNxUWk1OVRQUkZOc2paRDRqbTJiM2R1TllxeUJ4bUVObXNHUnBLM3Myc29KdDlZRUhR?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:04",
-      "ts": 1798617852
-    },
-    {
-      "titolo": "F1 | Martini: \"Se fossi Antonelli andrei in Ferrari... ma dopo due titoli\"",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUdsZFRlT2xEc1UwMGh3dWZYWklzNDJ0bXIybHBjeDlXc2xSRE1mZEw2TlgxbmRtMVgwang0alREOUFIem5GOTl2ekZzMkJoUEVqOGdxWkhRM1g1Y0pWel9uRmRwVk1leExiNlpuRDJYRlhWR1dpUjZNSFJ2c1RZbHpxMVlUYmk4TWhTZ0dxOWNIR3A3end5TVhOTURzVGVqSjc2a3ZTaGI4VF9LeEk4?oc=5",
-      "fonte": "Motorsport.com",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Formula 1",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:02",
-      "ts": 1798617726
-    },
-    {
-      "titolo": "Olimpia Milano, coach Banchi e la sfida con Bologna: \"Il derby arriva nel momento migliore di entrambe le squadre\"",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZWNNNDBYdGd2dGltUkdCVEZ6cGlJbVdYYk91THhuRmd2YXRRMTVnX3kxeHhmWnFUclFIWm5INzNzSW8zX01RbmJzdHlrQlBxOVRCdWZIWHZGaDZOb2VWdA?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798617600
-    },
-    {
-      "titolo": "Pallacanestro Trieste, Michele Ruzzier non ha dubbi: \"L'ultima vittoria ci consente di giocare con più lucidità\"",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1F1ckdkOWhkMXZHYjVvUDExOHF6cFI3SkZ6bGI2NDVLUmhSdVc2Znl6eEVUVm5HV2pIblJMam5BbFRUbmdreHVWRGJma3ZFRW5qb3h4R051Z0N1QmtVZTF3UnRoaGczd3BfamZjeEVwc2h0U0NyY2JidU1RY3JwVV9Ed3dCZnN2b09wRw?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798617600
-    },
-    {
-      "titolo": "Miglior giocatore Virtus Costa Bologna vs Bertram Derthona Tortona 13° Giornata",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFNxblZVYkRaUmVPeDAyZ2FERjl2RXN1SzFNU1ZQbHV5V0JlU3dRN0FqV3VkM256eGNPMGw4cElzcGFqRlltdms3T0wxbGhLQm0zOXVDS1hBQzZnQXc5VnFxUXYxMjQ5QmVuTlFReVFmSHdmYUN2WEYxcHlKRXNqT0c1ZGE5aXp5MnNibW90dw?oc=5",
-      "fonte": "Lega Basket Serie A",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "08:54",
-      "ts": 1798617282
     },
     {
       "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
@@ -951,16 +807,160 @@
       "ts": 1798613074
     },
     {
-      "titolo": "Ginnastica artistica, l’incognita delle gemelle D’Amato per un’Italia che fissa l’obiettivo della qualificazione olimpica",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc1p3X1MtRnlIQnpxVEdOZk9rSjJOUk9jODBTb2ZtelkyZU1wYTJnR3dSTWtDS3hlU3JzYnQ1U1l3T2MySk5xbVdmXzNNYWxXS1hhWnRURjlmYzl4clhfQzJsQmpIQ0ZJWTJoUnRweW1CN254YVdNTDNQT3ExQnpRdG9vRmxMSm95TjFUQXZ0LW9EZXNxYVpiVmRocHRUakZrNWFRcVZJN0licGlQOXRHcnMyRUhyRURXS3d5QlN3VWZidENyRDljWnBxazFjX25oeXFWcHB5a2hHUlFMWVRLdDJ30gHnAUFVX3lxTE9NeGR1dGVaYWJpbzQxd1dYQmU0RnBXYlczeW5lNHdPWWlGeWVMYkNHcl9zMDVaYjZneDFJWVJOZGZZQ3podHlaQloxd3E2aVJTalFPaXllcWFfc0ZLaThnMGlDbURjaTlkWVJBQXZ2MEczeTBQWEtaZ1lQRTBWR0Radzg0bzEyQmU5cUw1eHlkYkNfTEV0LWhmNzRLSUh5em8zNkoxQ1ZXeWMxaEhtcWFFMUxCelJtT0stN0dBZGtCSEVpNnFjMng4cjRBQzBITzllaHh1UjdsZjJnRV9JYVFDRk5OZlRCMA?oc=5",
-      "fonte": "OA Sport",
+      "titolo": "Coppa del Mondo sci alpino Flachau 2027: programma, orari, tv, streaming. Gigante e slalom femminile in notturna",
+      "riassunto": "Il 2027 inizia all’insegna della continuità. Sarà infatti l ‘Austria, teatro delle ultime gare del 2026, a inaugurare il nuovo anno della Coppa del Mondo di sci alpino femminile. Flachau ospita il gigante di lunedì 4 gennaio e lo slalom di martedì 5. Entrambe le gare si disputeranno in notturna: lunedì le due manche scatteranno alle...",
+      "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-flachau-2027-programma-orari-tv-streaming-gigante-e-slalom-femminile-in-notturna/",
+      "fonte": "OA Sport • Invernali",
       "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Ginnastica",
+      "sotto_categoria": "Sport Invernali",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "05:10",
+      "ts": 1798603829
+    },
+    {
+      "titolo": "Calendario atletica: tutti gli eventi del 2027. Spiccano Europei a squadre e Mondiali a settembre",
+      "riassunto": "Il calendario 2027 dell’atletica si preannuncia particolarmente ricco di impegni. Una sequela di eventi di primaria importanza ci terrà compagnia per i prossimi dodici mesi. Spiccano indubbiamente i Mondiali, che si disputeranno a Pechino (Cina) dal 10 al 19 settembre e che rappresenteranno la manifestazione di riferimento lungo il...",
+      "url": "https://www.oasport.it/2026/12/calendario-atletica-tutti-gli-eventi-del-2027-spiccano-europei-a-squadre-e-mondiali-a-settembre/",
+      "fonte": "OA Sport • Atletica",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Atletica",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "04:00",
+      "ts": 1798599650
+    },
+    {
+      "titolo": "Calendario tennistavolo: tutti gli eventi del 2027: tutti i grandi appuntamenti, i Giochi Europei e le sfide dell’Italia",
+      "riassunto": "Il 2027 del tennistavolo a livello internazionale si preannuncia come un anno fondamentale. Il trampolino di lancio verso le Olimpiadi di Los Angeles 2028 passando per appuntamenti globali, continentali e nazionali, senza dimenticare la presenza della disciplina negli eventi multisport. A livello planetario, il momento più atteso...",
+      "url": "https://www.oasport.it/2026/12/calendario-tennistavolo-tutti-gli-eventi-del-2027-tutti-i-grandi-appuntamenti-i-giochi-europei-e-le-sfide-dellitalia/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennistavolo",
       "italia": true,
       "data_str": "30/12/2026",
-      "ora_str": "07:00",
-      "ts": 1798610444
+      "ora_str": "03:40",
+      "ts": 1798598433
+    },
+    {
+      "titolo": "Calendario nuoto: tutti gli eventi del 2027. Mondiali in estate, ma occhio alle qualificazioni olimpiche dei 50 metri!",
+      "riassunto": "Il 2027 si preannuncia come uno snodo cruciale nel quadriennio che conduce ai Giochi Olimpici di Los Angeles 2028. Si tratta di un’annata in cui la tradizionale ossatura agonistica si intreccia con l’apertura ufficiale della finestra di qualificazione a Cinque Cerchi, fissata per il 1° marzo, e con una svolta regolamentare destinata a...",
+      "url": "https://www.oasport.it/2026/12/calendario-nuoto-tutti-gli-eventi-del-2027-mondiali-in-estate-ma-occhio-alle-qualificazioni-olimpiche-dei-50-metri/",
+      "fonte": "OA Sport • Nuoto",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Nuoto & Tuffi",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "03:30",
+      "ts": 1798597831
+    },
+    {
+      "titolo": "Calendario ciclismo: tutti gli eventi del 2027. Le date di Classiche, Grandi Giri, Europei e Mondiali",
+      "riassunto": "La stagione 2027 di ciclismo si preannuncia particolarmente ricca e intensa con tantissimi appuntamenti in calendario: ci aspettano dieci mesi decisamente densi di eventi, tutti da seguire con grande attenzione. Tra Grandi Giri, Classiche Monumento, Mondiali, Europei, corse minori ci sarà davvero da divertirsi. Si inizierà a fine...",
+      "url": "https://www.oasport.it/2026/12/calendario-ciclismo-tutti-gli-eventi-del-2027-le-date-di-classiche-grandi-giri-europei-e-mondiali/",
+      "fonte": "OA Sport • Ciclismo",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Ciclismo",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "03:10",
+      "ts": 1798596602
+    },
+    {
+      "titolo": "Le parole di Mati e Boninfante (“È stata una partita molto nervosa”) dopo Piacenza-Modena",
+      "riassunto": "Nei quarti di finale di Coppa Italia arriva una vittoria pesantissima per Modena, che sbanca per 1-3 il PalaBancaSport, e può proseguire così la propria corsa nella competizione tricolore ai danni di Piacenza. La Final Four della manifestazione è in calendario a Roma il prossimo 6 e 7 febbraio. Decisivi per i gialli, che non...",
+      "url": "https://www.volleynews.it/le-parole-di-mati-e-boninfante-e-stata-una-partita-molto-nervosa-dopo-piacenza-modena/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallavolo",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "00:17",
+      "ts": 1798586244
+    },
+    {
+      "titolo": "Coppa Italia, Modena è la prima semifinalista: Piacenza si arrende al PalaBancaSport (1-3)",
+      "riassunto": "Due squadre, un solo posto e una sola partita per continuare il cammino nella Del Monte Coppa Italia SuperLega. E il cammino lo continua Valsa Group Modena che espugna il PalabancaSport e supera Gas Sales Bluenergy Volley Piacenza per 3-1 (25-19, 22-25, 28-26, 25-23) dopo quasi due ore di gioco. Una Gas Sales Bluenergy Volley Piacenza...",
+      "url": "https://www.volleynews.it/coppa-italia-modena-e-la-prima-semifinalista-piacenza-si-arrende-al-palabancasport-1-3/",
+      "fonte": "VolleyNews.it",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Pallavolo",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "23:53",
+      "ts": 1798584839
+    },
+    {
+      "titolo": "Mikaela Shiffrin non pensa alla Coppa del Mondo: “Niente slalom a Flachau, farò solo il gigante”",
+      "riassunto": "Pur avendo saltato tre dei primi cinque slalom stagionali, Mikaela Shiffrin sarebbe (il condizionale è d’obbligo) pienamente in corsa per la classifica generale della Coppa del Mondo 2026-2027 di sci alpino. I tanti passi falsi di Emma Aicher e la media punti tutt’altro che eccezionale in gigante di Lara Colturi stanno tenendo aperta...",
+      "url": "https://www.oasport.it/2026/12/mikaela-shiffrin-non-pensa-alla-coppa-del-mondo-niente-slalom-a-flachau-faro-solo-il-gigante/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "23:26",
+      "ts": 1798583188
+    },
+    {
+      "titolo": "Francesco Volpe: “400 e 800 sl le gare predilette. Acque libere? Divertenti…”",
+      "riassunto": "Francesco Volpe ha preso parte nelle vesti di ospite speciale all’ultima puntata di SwimZone, trasmissione visibile sul canale Youtube di OA Sport. Il diciottenne napoletano sta crescendo progressivamente e ha le carte in regola per diventare un punto fermo del nuoto italiano nelle distanze più lunghe dello stile libero (sicuramente...",
+      "url": "https://www.oasport.it/2026/12/francesco-volpe-400-e-800-sl-le-gare-predilette-acque-libere-divertenti/",
+      "fonte": "OA Sport • Nuoto",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Nuoto & Tuffi",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "22:45",
+      "ts": 1798580703
+    },
+    {
+      "titolo": "Basket: Maxima Roma esagerata contro il Siauliai in EuroCup",
+      "riassunto": "La Maxima Roma travolge, in tutti i sensi, il Siauliai nella dodicesima partita del girone B di EuroCup, facendo così un passo in avanti verso la stabilizzazione del quarto posto nel raggruppamento, che vale gli ottavi di finale. Esagerata la dimensione della vittoria sul Siauliai: 124-87 con 33 punti di Aaron Holiday a trascinare gli...",
+      "url": "https://www.oasport.it/2026/12/basket-maxima-roma-esagerata-contro-il-siauliai-in-eurocup/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "22:33",
+      "ts": 1798580037
+    },
+    {
+      "titolo": "Basket: Tortona domina a Rostock e fa un bel passo avanti in EuroCup",
+      "riassunto": "Vittoria enorme, e di importanti proporzioni anche in proiezione qualificazione nel girone A di EuroCup, per Tortona versione Baglietto. Mai in discussione il 58-86 nei confronti dei Rostock Seawolves, con la squadra di Mario Fioretti che manda cinque uomini in doppia cifra e Prentiss Hubb a quota 18. Per Rostock attacco quasi nullo...",
+      "url": "https://www.oasport.it/2026/12/basket-tortona-domina-a-rostock-e-fa-un-bel-passo-avanti-in-eurocup/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "22:16",
+      "ts": 1798578971
+    },
+    {
+      "titolo": "Basket, Venezia non si ferma più in EuroCup. La Reyer batte Tenerife e vince la quinta di fila",
+      "riassunto": "Continua il momento magico della Reyer Venezia in EuroCup. La squadra italiana ottiene la quinta vittoria consecutiva in campo europeo e si regala anche un finale d’anno davvero eccezionale, con il successo contro la capolista Tenerife. Al Taliercio finisce 83-79 per Venezia, che si porta al secondo posto in classifica nel gruppo B,...",
+      "url": "https://www.oasport.it/2026/12/basket-venezia-non-si-ferma-piu-in-eurocup-la-reyer-batte-tenerife-e-vince-la-quinta-di-fila/",
+      "fonte": "OA Sport • Basket",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "22:15",
+      "ts": 1798578915
+    },
+    {
+      "titolo": "F1, Verstappen preferito ad Antonelli dai team principal come miglior pilota del 2026",
+      "riassunto": "Come ogni anno, il sito ufficiale della Formula Uno ha chiesto a tutti i team principal di stilare una classifica dei migliori dieci piloti della stagione. Nel 2026 è stato premiato per la sesta volta consecutiva Max Verstappen, imbattuto in questa speciale graduatoria dal 2021 in poi, nonostante il fatto che il titolo mondiale sia...",
+      "url": "https://www.oasport.it/2026/12/f1-verstappen-preferito-ad-antonelli-dai-team-principal-come-miglior-pilota-del-2026/",
+      "fonte": "OA Sport • Motori",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Formula 1",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "22:12",
+      "ts": 1798578737
     }
   ]
 }

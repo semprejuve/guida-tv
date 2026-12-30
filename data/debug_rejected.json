@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T19:11:41.584265Z",
+  "generated_at_utc": "2026-12-30T19:54:50.902794Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -844,6 +844,26 @@
     },
     {
       "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
       "time": "14:30",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
@@ -978,26 +998,6 @@
       "sport": "Biathlon & Fondo",
       "title": "Sci di Fondo: Les Rousses: Sprint a tecnica classica",
       "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: HS137 uomini",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "17:45",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Besançon: Donne",
-      "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -1654,9 +1654,9 @@
     },
     {
       "date": "2026-12-30",
-      "time": "18:30",
+      "time": "16:00",
       "sport": "Pallavolo",
-      "title": "League | Foinikas Syrou – Panionios | 10i Agonistiki | Redi 19:30 • Athlitika / Pallavolo",
+      "title": "League | Olympiacos – Kifisia | 9i Agonistiki",
       "channel": "ERT 2",
       "country": "Grecia",
       "source": "ertflix_gr",
@@ -1664,9 +1664,9 @@
     },
     {
       "date": "2026-12-30",
-      "time": "16:00",
+      "time": "18:30",
       "sport": "Pallavolo",
-      "title": "League | Olympiacos – Kifisia | 9i Agonistiki",
+      "title": "League | Foinikas Syrou – Panionios | 10i Agonistiki | Redi",
       "channel": "ERT 2",
       "country": "Grecia",
       "source": "ertflix_gr",
