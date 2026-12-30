@@ -70,7 +70,7 @@
     header { padding:18px 16px 14px; text-align:center; background:var(--header-bg); border-bottom:1px solid var(--border-strong); box-shadow:0 6px 22px rgba(0,0,0,.35); }
     header h1 { display:inline-flex; align-items:center; justify-content:center; gap:10px; font-size:1.85rem; font-weight:900; letter-spacing:-.03em; margin-bottom:5px; color:#fff; }
     .title-gradient { background:linear-gradient(90deg,var(--title-color) 0%,var(--blue-light) 55%,var(--free) 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
-    .hero-desc { color:var(--text-dim); font-size:.87rem; max-width:820px; margin:0 auto; line-height:1.46; }
+    .hero-desc { color:var(--text-dim); font-size:.87rem; max-width:860px; margin:0 auto; line-height:1.46; }
     .hero-badges { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:7px; margin-top:9px; }
     .hero-pill { font-size:.74rem; font-weight:700; padding:3px 11px; border-radius:999px; display:inline-flex; align-items:center; gap:5px; }
     .creator-badge { color:var(--free); background:var(--free-bg); border:1px solid var(--free-border); }
@@ -121,6 +121,15 @@
     .type-pill.active[data-type="pay"] { background:var(--pay-bg); color:var(--pay); border-color:var(--pay); }
     .type-pill.active-live { background:var(--live-bg); color:var(--live); border-color:var(--live); }
     .type-pill.active-fav { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
+
+    .free-sec-row { display:grid; grid-template-columns:repeat(5,1fr); gap:7px; margin-bottom:10px; }
+    .free-sec-btn { background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 8px; font-size:.79rem; font-weight:800; cursor:pointer; text-align:center; transition:all .15s; white-space:nowrap; }
+    .free-sec-btn:hover { background:var(--surface-alt); color:var(--title-color); }
+    .free-sec-btn.active { background:var(--free-bg); color:var(--free); border-color:var(--free); }
+    .free-sec-btn[data-gsec="dazn_abema"].active { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
+    .free-sec-btn[data-gsec="youtube_free"].active { background:var(--live-bg); color:var(--live); border-color:var(--live); }
+    .free-sec-btn[data-gsec="fast_americas"].active { background:var(--amber-bg); color:var(--amber); border-color:var(--amber); }
+    @media (max-width:860px) { .free-sec-row { grid-template-columns:repeat(2,1fr); } .free-sec-btn:first-child { grid-column:1 / -1; } }
 
     .fav-rules-bar { display:none; flex-direction:column; gap:8px; padding:10px 13px; margin-bottom:10px; border-radius:11px; background:var(--surface); border:1px solid var(--dazn-border); }
     .fav-rules-bar.open { display:flex; }
@@ -319,7 +328,7 @@
   <header>
     <h1>📺 <span class="title-gradient">Guida TV Sportiva</span></h1>
     <p class="hero-desc">
-      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, <strong>RSI Svizzera</strong>, Europa, <strong>beIN MENA</strong>, <strong>Setanta Eurasia</strong>, <strong>ABEMA</strong>, <strong>ZEE5</strong>, <strong>DAZN</strong>, <strong>YouTube</strong>, <strong>FAST</strong> e Americhe in ora italiana.
+      Solo eventi sportivi in <strong>diretta verificata</strong> (Event-First v2, zero repliche): oggi e prossimi <strong>3 giorni</strong> con canali Italia, <strong>RSI Svizzera</strong>, Europa, <strong>Emirati / MENA</strong>, <strong>Sudafrica</strong>, <strong>Asia</strong>, <strong>ABEMA</strong>, <strong>DAZN Free</strong>, <strong>YouTube</strong> e <strong>FAST Americhe</strong> in ora italiana.
     </p>
     <div class="hero-badges">
       <span id="heroStatsPill" class="hero-pill guide-badge" style="display:none;"></span>
@@ -349,9 +358,11 @@
         <button type="button" class="quick-chip" data-qsport="ALL_INVERNALI">⛷️ Invernali</button>
         <button type="button" class="quick-chip" data-qcountry="ALL_ITALIA" data-qtype="free">🆓 Free IT</button>
         <button type="button" class="quick-chip" data-qcountry="ALL_DAZN">⚡ DAZN</button>
+        <button type="button" class="quick-chip" data-qcountry="ALL_YOUTUBE">▶️ YouTube</button>
+        <button type="button" class="quick-chip" data-qcountry="ALL_FAST">📺 FAST</button>
       </div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, RSI, VBTV, ZEE5, Ziggo, beIN, Setanta, YouTube, ABEMA)..." />
+        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, RSI, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Canal GOAT, Xsports, Golazo, Roku, Yahoo)..." />
         <button type="button" id="searchClear" class="search-clear" aria-label="Pulisci ricerca">✕</button>
       </div>
       <div class="filters-grid">
@@ -410,45 +421,58 @@
             <a href="https://www.sportitalia.it/" target="_blank" rel="noopener noreferrer">Sportitalia</a>
             <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener noreferrer">Lega Volley Femminile YT</a>
             <a href="https://www.youtube.com/@corrieredellosport" target="_blank" rel="noopener noreferrer">Corriere dello Sport TV YT</a>
+            <a href="https://www.youtube.com/@PallamanoTV" target="_blank" rel="noopener noreferrer">PallamanoTV YT</a>
             <a href="https://tv.comofootball.com/" target="_blank" rel="noopener noreferrer">Como TV</a>
             <a href="https://www.lbatv.com/" target="_blank" rel="noopener noreferrer">LBA TV</a>
             <a href="https://tv.volleyballworld.com/" target="_blank" rel="noopener noreferrer">VBTV</a>
             <a href="https://sport.sky.it/" target="_blank" rel="noopener noreferrer">Sky Sport / NOW</a>
-            <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener noreferrer">DAZN IT / DAZN 1 / NFL Game Pass</a>
+            <a href="https://www.dazn.com/it-IT/home" target="_blank" rel="noopener noreferrer">DAZN IT / NFL Game Pass</a>
             <a href="https://www.primevideo.com/" target="_blank" rel="noopener noreferrer">Prime Video / LaB Channel</a>
             <a href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer">Netflix</a>
             <a href="https://www.nba.com/watch/league-pass-stream" target="_blank" rel="noopener noreferrer">NBA League Pass</a>
-            <a href="https://www.disneyplus.com/" target="_blank" rel="noopener noreferrer">Disney+ IT</a>
           </div>
           <div class="dir-box">
             <h3>🇪🇺 Svizzera &amp; Europa Free/Pay</h3>
             <a href="https://www.rsi.ch/play/tv" target="_blank" rel="noopener noreferrer">RSI La 1 / La 2 / RSI Play (CH)</a>
             <a href="https://www.ziggosport.nl/" target="_blank" rel="noopener noreferrer">Ziggo Sport / ESPN NL (NL)</a>
             <a href="https://www.ceskatelevize.cz/ivysilani/" target="_blank" rel="noopener noreferrer">ČT sport / iVysílání (CZ)</a>
-            <a href="https://tv.nova.cz/sport" target="_blank" rel="noopener noreferrer">Nova Sport / Canal+ Sport (CZ)</a>
             <a href="https://www.ertflix.gr/" target="_blank" rel="noopener noreferrer">ERTFLIX / Nova Sports (GR)</a>
-            <a href="https://www.rtp.pt/play/" target="_blank" rel="noopener noreferrer">RTP Play / DAZN PT (PT)</a>
+            <a href="https://www.rtp.pt/play/" target="_blank" rel="noopener noreferrer">RTP Play / LiveModeTV (PT)</a>
             <a href="https://www.rtve.es/play/deportes/" target="_blank" rel="noopener noreferrer">RTVE Play / CayoTV (ES)</a>
             <a href="https://www.bbc.co.uk/iplayer/categories/sport/featured" target="_blank" rel="noopener noreferrer">BBC iPlayer / S4C / ITVX</a>
-            <a href="https://viaplay.dk/" target="_blank" rel="noopener noreferrer">TV 2 / TV3 / See (DK)</a>
-            <a href="https://www.tv4play.se/" target="_blank" rel="noopener noreferrer">TV4 / V Sport (SE)</a>
+            <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener noreferrer">Bundesliga YT (UK/IE/MM)</a>
             <a href="https://www.magentasport.de/" target="_blank" rel="noopener noreferrer">MagentaSport / Sport1 (DE)</a>
             <a href="https://on.orf.at/live" target="_blank" rel="noopener noreferrer">ORF SPORT + / Sporteurope.TV (AT)</a>
             <a href="https://www.digisport.ro/" target="_blank" rel="noopener noreferrer">Digi Sport / Prima Sport (RO)</a>
           </div>
           <div class="dir-box">
-            <h3>🌎 Mondo • MENA • Asia • Africa</h3>
-            <a href="https://www.beinsports.com/en-mena/tv-guide" target="_blank" rel="noopener noreferrer">beIN SPORTS MENA / TR</a>
-            <a href="https://app.setantasports.com/" target="_blank" rel="noopener noreferrer">Setanta Eurasia</a>
+            <h3>🌎 Americhe • YouTube • FAST</h3>
+            <a href="https://www.cbssports.com/watch/cbs-sports-golazo-network/" target="_blank" rel="noopener noreferrer">CBS Sports Golazo</a>
+            <a href="https://yahoosports.tv/" target="_blank" rel="noopener noreferrer">Yahoo Sports Network</a>
+            <a href="https://therokuchannel.roku.com/" target="_blank" rel="noopener noreferrer">The Roku Sports Channel</a>
+            <a href="https://tubitv.com/live" target="_blank" rel="noopener noreferrer">Tubi (FOX US)</a>
+            <a href="https://tubitv.com/es-mx" target="_blank" rel="noopener noreferrer">FOX (Tubi MX)</a>
+            <a href="https://pluto.tv/" target="_blank" rel="noopener noreferrer">Pluto TV Sports</a>
+            <a href="https://www.plus.fifa.com/" target="_blank" rel="noopener noreferrer">FIFA+</a>
+            <a href="https://www.telemundodeportes.com/" target="_blank" rel="noopener noreferrer">Telemundo Deportes Ahora</a>
+            <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener noreferrer">CazéTV (BR)</a>
+            <a href="https://www.youtube.com/@canalgoatbr" target="_blank" rel="noopener noreferrer">Canal GOAT (BR)</a>
+            <a href="https://www.youtube.com/@xsports.brasil" target="_blank" rel="noopener noreferrer">Xsports (BR)</a>
+            <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener noreferrer">GE TV (BR)</a>
+          </div>
+          <div class="dir-box">
+            <h3>🌏 MENA • Emirati • Asia • Africa</h3>
+            <a href="https://adtv.ae/" target="_blank" rel="noopener noreferrer">Abu Dhabi Sports (AE)</a>
+            <a href="https://www.dubaisports.ae/" target="_blank" rel="noopener noreferrer">Dubai Sports (AE)</a>
+            <a href="https://www.beinsports.com/en-mena/tv-guide" target="_blank" rel="noopener noreferrer">beIN SPORTS MENA / Alkass</a>
+            <a href="https://www.ontimesports.com/" target="_blank" rel="noopener noreferrer">ON Sport (EG)</a>
+            <a href="https://www.snrtlive.ma/" target="_blank" rel="noopener noreferrer">Arryadia / Al Aoula (MA)</a>
+            <a href="https://www.sabc-plus.com/" target="_blank" rel="noopener noreferrer">SABC Sport (ZA)</a>
+            <a href="https://www.sportytv.com/" target="_blank" rel="noopener noreferrer">SportyTV (Africa)</a>
             <a href="https://abema.tv/video/genre/sports" target="_blank" rel="noopener noreferrer">ABEMA (JP)</a>
             <a href="https://www.zee5.com/" target="_blank" rel="noopener noreferrer">ZEE5 (IN)</a>
             <a href="https://www.tvnz.co.nz/livetv" target="_blank" rel="noopener noreferrer">TVNZ+ / TVNZ Duke (NZ)</a>
-            <a href="https://www.espn.com/watch/" target="_blank" rel="noopener noreferrer">ESPN / ABC / Tubi / YES</a>
-            <a href="https://www.tennischannel.com/" target="_blank" rel="noopener noreferrer">Tennis Channel / Willow (US)</a>
-            <a href="https://tv.destinationcalcio.com/" target="_blank" rel="noopener noreferrer">Destination Calcio TV</a>
-            <a href="https://www.tsn.ca/live" target="_blank" rel="noopener noreferrer">TSN / Sportsnet (CA)</a>
-            <a href="https://www.youtube.com/@getv" target="_blank" rel="noopener noreferrer">GE TV / CazéTV / ESPN YT (BR)</a>
-            <a href="https://www.sportytv.com/" target="_blank" rel="noopener noreferrer">SportyTV (Africa)</a>
+            <a href="https://app.setantasports.com/" target="_blank" rel="noopener noreferrer">Setanta Eurasia</a>
           </div>
         </div>
       </div>
@@ -486,15 +510,18 @@
     <section id="tabDiritti" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="dirittiTickerBox" style="display:none;"><span class="news-ticker-badge">⚡ DIRITTI TV</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="dirittiTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca DAZN (EU/CA/JP), ABEMA, ZEE5, ProSieben, Sky, beIN, Dakar, Pluto TV..." /><button type="button" id="dirittiSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca DAZN, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Canal GOAT, Xsports, Pluto, Tubi, Roku, Sky..." /><button type="button" id="dirittiSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="dirittiFilters">
         <button type="button" class="news-chip active" data-dcat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip dazn-chip" data-dcat="DAZN_ABEMA">⚡ DAZN + ABEMA</button>
         <button type="button" class="news-chip ita-chip" data-dcat="ITA_ONLY">🇮🇹 Italia / Azzurri</button>
         <button type="button" class="news-chip" data-dcat="IT">🇮🇹 Mercato Italia</button>
         <button type="button" class="news-chip" data-dcat="COPPE">🇪🇺 Europa &amp; Coppe</button>
-        <button type="button" class="news-chip" data-dcat="EXTRA">🏅 Motori, Pallamano &amp; Altri</button>
-        <button type="button" class="news-chip" data-dcat="PLUTO">📺 Pluto TV &amp; FAST</button>
+        <button type="button" class="news-chip" data-dcat="ASIA">🌏 Asia Free</button>
+        <button type="button" class="news-chip" data-dcat="MENA_AFRICA">🌍 MENA &amp; Africa</button>
+        <button type="button" class="news-chip" data-dcat="LATAM">🇧🇷 LatAm</button>
+        <button type="button" class="news-chip" data-dcat="EXTRA">🏅 Motori &amp; Altri</button>
+        <button type="button" class="news-chip" data-dcat="PLUTO">📺 Pluto / Tubi / FAST</button>
         <button type="button" class="news-chip" data-dcat="MEDIA">📡 Media &amp; Streaming</button>
       </div>
       <div class="toolbar-row"><span id="dirittiStatus">Seleziona questa sezione per caricare i Diritti Sportivi...</span></div>
@@ -503,22 +530,16 @@
 
     <section id="tabGratis" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
-      <div class="news-ticker" id="gratisTickerBox" style="display:none;"><span class="news-ticker-badge free-b">🆓 SPORT GRATIS</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="gratisTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="gratisSearch" class="search-box" placeholder="🔍 Cerca partite gratis (es. Liga Endesa, Premier League, FA Cup, NBA, NFL, ABEMA, ZEE5)..." /><button type="button" id="gratisSearchClear" class="search-clear">✕</button></div>
-      <div class="news-chips" id="gratisFilters">
-        <button type="button" class="news-chip active" data-gcat="Tutti">🌍 Tutte</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇪🇸 DAZN ES">🇪🇸 DAZN ES</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇵🇹 DAZN PT">🇵🇹 DAZN PT</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇧🇪 DAZN BE">🇧🇪 DAZN BE</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇩🇪 DAZN DE">🇩🇪 DAZN DE</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇫🇷 DAZN FR">🇫🇷 DAZN FR</button>
-        <button type="button" class="news-chip ita-chip" data-gcat="🇮🇹 DAZN IT">🇮🇹 DAZN IT</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇨🇦 DAZN CA">🇨🇦 DAZN CA</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇯🇵 DAZN JP">🇯🇵 DAZN JP</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇯🇵 ABEMA JP">🇯🇵 ABEMA JP</button>
-        <button type="button" class="news-chip dazn-chip" data-gcat="🇬🇧 DAZN UK">🇬🇧 DAZN UK</button>
-        <button type="button" class="news-chip" data-gcat="🌍 Altri Free">🌍 Altri Free</button>
+      <div class="free-sec-row" id="gratisSectionBtns">
+        <button type="button" class="free-sec-btn active" data-gsec="all">🌍 Tutto Free</button>
+        <button type="button" class="free-sec-btn" data-gsec="dazn_abema">⚡ DAZN + ABEMA</button>
+        <button type="button" class="free-sec-btn" data-gsec="asia_free">🌏 Asia Free</button>
+        <button type="button" class="free-sec-btn" data-gsec="youtube_free">▶️ YouTube Free</button>
+        <button type="button" class="free-sec-btn" data-gsec="fast_americas">📺 FAST Americhe</button>
       </div>
+      <div class="news-ticker" id="gratisTickerBox" style="display:none;"><span class="news-ticker-badge free-b">🆓 SPORT GRATIS</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="gratisTickerTrack"></div></div></div>
+      <div class="search-wrap"><input type="text" id="gratisSearch" class="search-box" placeholder="🔍 Cerca partite gratis (es. DAZN, ABEMA, ZEE5, CazéTV, Canal GOAT, Xsports, CayoTV, Golazo, Yahoo, Roku, Tubi MX)..." /><button type="button" id="gratisSearchClear" class="search-clear">✕</button></div>
+      <div class="news-chips" id="gratisFilters"></div>
       <div class="toolbar-row"><span id="gratisStatus">Seleziona questa sezione per caricare la programmazione gratuita...</span></div>
       <div id="gratisContainer"></div>
     </section>
@@ -658,21 +679,23 @@
       "Boxe":"#dc2626","UFC & MMA":"#dc2626","Cricket":"#14b8a6","Snooker & Darts":"#14b8a6","Ciclismo":"#eab308","Hockey su ghiaccio":"#38bdf8"
     };
     const countryFlags = {
-      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","DAZN Free Spagna":"🇪🇸⚡","DAZN Free Belgio":"🇧🇪⚡","DAZN Free Germania":"🇩🇪⚡","DAZN Free Portogallo":"🇵🇹⚡","DAZN Free Canada":"🇨🇦⚡","DAZN Free Francia":"🇫🇷⚡","DAZN Free UK":"🇬🇧⚡","San Marino":"🇸🇲",
-      "Svizzera":"🇨🇭","Cipro":"🇨🇾","Russia":"🇷🇺","Israele":"🇮🇱","Giappone":"🇯🇵","India":"🇮🇳","Slovenia":"🇸🇮","Estonia":"🇪🇪","Lussemburgo":"🇱🇺","Islanda":"🇮🇸","Montenegro":"🇲🇪","Macedonia del Nord":"🇲🇰","Moldavia":"🇲🇩","Kosovo":"🇽🇰","Georgia":"🇬🇪","Azerbaigian":"🇦🇿","Kazakistan":"🇰🇿",
-      "MENA":"🇶🇦","Setanta Eurasia":"🌏","Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
+      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","DAZN Free Spagna":"🇪🇸⚡","DAZN Free Belgio":"🇧🇪⚡","DAZN Free Germania":"🇩🇪⚡","DAZN Free Portogallo":"🇵🇹⚡","DAZN Free Canada":"🇨🇦⚡","DAZN Free Giappone":"🇯🇵⚡","DAZN Free Francia":"🇫🇷⚡","DAZN Free UK":"🇬🇧⚡","San Marino":"🇸🇲",
+      "Svizzera":"🇨🇭","Cipro":"🇨🇾","Russia":"🇷🇺","Israele":"🇮🇱","Giappone":"🇯🇵","India":"🇮🇳","Indonesia":"🇮🇩","Corea del Sud":"🇰🇷","Hong Kong":"🇭🇰","Pakistan":"🇵🇰","Bangladesh":"🇧🇩","Sri Lanka":"🇱🇰","Thailandia":"🇹🇭","Malesia":"🇲🇾","Singapore":"🇸🇬","Myanmar":"🇲🇲","Tagikistan":"🇹🇯","Uzbekistan":"🇺🇿",
+      "Slovenia":"🇸🇮","Estonia":"🇪🇪","Lussemburgo":"🇱🇺","Islanda":"🇮🇸","Montenegro":"🇲🇪","Macedonia del Nord":"🇲🇰","Moldavia":"🇲🇩","Kosovo":"🇽🇰","Georgia":"🇬🇪","Azerbaigian":"🇦🇿","Kazakistan":"🇰🇿",
+      "MENA":"🇶🇦","Emirati Arabi":"🇦🇪","Kuwait":"🇰🇼","Iraq":"🇮🇶","Qatar":"🇶🇦","Egitto":"🇪🇬","Algeria":"🇩🇿","Marocco":"🇲🇦","Sudafrica":"🇿🇦",
+      "Setanta Eurasia":"🌏","Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
       "Spagna":"🇪🇸","Austria":"🇦🇹","Belgio":"🇧🇪","Olanda":"🇳🇱","Romania":"🇷🇴","Portogallo":"🇵🇹","Polonia":"🇵🇱",
       "Grecia":"🇬🇷","Bulgaria":"🇧🇬","Malta":"🇲🇹","Turchia":"🇹🇷","Rep. Ceca":"🇨🇿","Slovacchia":"🇸🇰","Ungheria":"🇭🇺",
       "Serbia":"🇷🇸","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱","Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰",
-      "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Brasile":"🇧🇷","Argentina":"🇦🇷","Africa":"🌍","Asia":"🌏","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿"
+      "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Messico":"🇲🇽","Brasile":"🇧🇷","Argentina":"🇦🇷","Africa":"🌍","Asia":"🌏","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿"
     };
 
     const ITALIA_COUNTRIES = ["Italia","DAZN Free Italia","San Marino"];
     const EU_COUNTRIES = ["Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Svizzera","Slovenia","Estonia","Lettonia","Lituania","Lussemburgo","Islanda","Montenegro","Macedonia del Nord","Moldavia","Kosovo","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo","DAZN Free Francia","DAZN Free UK"];
-    const ASIA_OCEANIA_COUNTRIES = ["MENA","Setanta Eurasia","Giappone","India","Asia","Israele","Georgia","Azerbaigian","Kazakistan","Australia","Nuova Zelanda"];
-    const NORTH_AMERICA_COUNTRIES = ["USA","Canada","DAZN Free Canada"];
+    const ASIA_OCEANIA_COUNTRIES = ["MENA","Emirati Arabi","Kuwait","Iraq","Qatar","Setanta Eurasia","Giappone","DAZN Free Giappone","Corea del Sud","Hong Kong","India","Indonesia","Pakistan","Bangladesh","Sri Lanka","Thailandia","Malesia","Singapore","Myanmar","Tagikistan","Uzbekistan","Asia","Israele","Georgia","Azerbaigian","Kazakistan","Australia","Nuova Zelanda"];
+    const NORTH_AMERICA_COUNTRIES = ["USA","Canada","DAZN Free Canada","Messico"];
     const SOUTH_AMERICA_COUNTRIES = ["Brasile","Argentina"];
-    const AFRICA_COUNTRIES = ["Africa"];
+    const AFRICA_COUNTRIES = ["Africa","Sudafrica","Egitto","Algeria","Marocco"];
 
     let channelsById = {}, allEvents = [], manualHidden = [], unmappedChannelCount = 0;
     let selectedSport="Tutti", selectedCountry="Tutti", selectedTimeSlot="tutti", selectedTipo="tutti", onlyFavorites=false, viewMode="cards", selectedDay="", searchQuery="", showConcluded=false, favKeys=new Set(), favRules=[];
@@ -751,11 +774,11 @@
       return "";
     }
 
-    function isFastCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return /\b(?:tubi|pluto|golazo|fast)\b|bein\s*sports?\s*xtra/.test(s); }
-    function isYouTubeCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return s.includes("youtube")||/\b(?:cayotv|ge\s*tv|caz[ée]\s*tv|rom[áa]rio\s*tv|jovem\s*pan|sportynet)\b/.test(s); }
+    function isFastCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return /\b(?:tubi|pluto|plex|roku|golazo|fast|fandango|fifa\+|destination\s+calcio)\b|yahoo\s+sports\s+network|yahoosports|telemundo\s+deportes\s+ahora|bein\s*sports?\s*xtra/.test(s); }
+    function isYouTubeCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return s.includes("youtube")||/\b(?:cayotv|ge\s*tv|caz[ée]\s*tv|canal\s*goat|xsports|rom[áa]rio\s*tv|jovem\s*pan|sportynet|livemode|t\s*sports|channel\s*eye)\b/.test(s); }
     function isDaznCh(c){ const s=`${c.name} ${c.country}`.toLowerCase(); return s.includes("dazn"); }
 
-    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="Svizzera"?3:(p==="MENA"?5:(EU_COUNTRIES.includes(p)?6:10))))); }
+    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="Svizzera"?3:(p==="MENA"||p==="Emirati Arabi"?5:(EU_COUNTRIES.includes(p)?6:10))))); }
     function hydrateEvent(ev){
       const chans = (ev.broadcasts||[]).map(b=>{
         const meta = channelsById[b.channel_id] || (unmappedChannelCount++, { id:b.channel_id, name:b.channel_id, country:"Europa", tier:b.tier||"pay", link:"#" });
@@ -870,8 +893,8 @@
       ["Tutti","🌍 Tutte le nazioni"],
       ["ALL_ITALIA","🇮🇹 Italia (free + pay)"],
       ["ALL_EU","🇪🇺 TV europee"],
-      ["ALL_ASIA_OCEANIA","🌏 TV Asia e Oceania"],
-      ["ALL_NORTH_AMERICA","🌎 TV nordamericane"],
+      ["ALL_ASIA_OCEANIA","🌏 TV Asia, MENA & Oceania"],
+      ["ALL_NORTH_AMERICA","🌎 TV nordamericane (+ MX)"],
       ["ALL_SOUTH_AMERICA","🌎 TV sudamericane"],
       ["ALL_AFRICA","🌍 TV africane"],
       ["ALL_FAST","📺 Canali FAST"],
@@ -1211,10 +1234,19 @@
     };
 
     // ===== SEZIONI NOTIZIE =====
-    let dirittiData=null, dirittiCat="Tutti", dirittiQ="", gratisData=null, gratisCat="Tutti", gratisQ="";
+    let dirittiData=null, dirittiCat="Tutti", dirittiQ="";
+    let gratisFeeds={dazn_abema:null,asia_free:null,youtube_free:null,fast_americas:null,legacy:null}, gratisLoaded=false, gratisSec="all", gratisCat="Tutti", gratisQ="";
     let notizieData=null, notizieCat="Tutti", notizieSub="Tutti", notizieQ="";
     let mercatoData=null, mercatoCat="Tutti", mercatoQ="", usaData=null, usaCat="Tutti", usaQ="", fantasyData=null, fantasyCat="Tutti", fantasyQ="", savedCat="Tutti", savedQ="";
     const NEWS_MESI_IT=["GEN","FEB","MAR","APR","MAG","GIU","LUG","AGO","SET","OTT","NOV","DIC"];
+    const DIRITTI_CAT_LABELS={IT:"🇮🇹 Mercato IT",COPPE:"🇪🇺 Europa & Coppe",ASIA:"🌏 Asia Free",MENA_AFRICA:"🌍 MENA & Africa",LATAM:"🇧🇷 LatAm",EXTRA:"🏅 Motori & Altri",MEDIA:"📡 Media"};
+    const GRATIS_SEC_META={
+      all:{label:"🌍 Tutto Free",file:""},
+      dazn_abema:{label:"⚡ DAZN + ABEMA",file:"dazn_abema.json"},
+      asia_free:{label:"🌏 Asia Free",file:"asia_free.json"},
+      youtube_free:{label:"▶️ YouTube Free",file:"youtube_free.json"},
+      fast_americas:{label:"📺 FAST Americhe",file:"fast_americas.json"}
+    };
 
     function formatNewsDateTime(x){ if(x.ts){ const m=Object.fromEntries(new Intl.DateTimeFormat("it-IT",{timeZone:"Europe/Rome",day:"2-digit",month:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date(Number(x.ts)*1000)).map(p=>[p.type,p.value])); return `${m.day} ${NEWS_MESI_IT[Math.max(0,parseInt(m.month,10)-1)]} • ${m.hour}:${m.minute}`; } return [x.data_str,x.ora_str].filter(Boolean).join(" • "); }
     function bmBtn(x){ const s=isBookmarked(x); return `<button type="button" class="news-bm-btn ${s?"saved":""}" data-bm-key="${escapeHtml(getBmKey(x))}">${s?"🔖 Salvato":"🔖 Salva"}</button>`; }
@@ -1238,8 +1270,8 @@
 
       box.querySelectorAll(".news-bm-btn").forEach(b=>b.onclick=()=>{ const it=map.get(b.dataset.bmKey); if(!it) return; const on=toggleBookmark(it,secLbl); if(secKey==="saved") renderSaved(); else { b.classList.toggle("saved",on); b.textContent=on?"🔖 Salvato":"🔖 Salva"; } });
     }
-    function renderTicker(bId,tId,items){ const b=document.getElementById(bId), t=document.getElementById(tId); if(b&&t&&items.length){ t.innerHTML=items.slice(0,6).map(x=>`<a href="${escapeHtml(safeUrl(x.url||x.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.titolo)}</a>`).join(" &nbsp;•&nbsp; "); b.style.display="flex"; } }
-    function rerenderAllLoadedNews(){ if(dirittiData) renderDiritti(); if(gratisData) renderGratis(); if(notizieData) renderNotizie(); if(mercatoData) renderMercato(); if(usaData) renderUsa(); if(fantasyData) renderFantasy(); renderSaved(); }
+    function renderTicker(bId,tId,items){ const b=document.getElementById(bId), t=document.getElementById(tId); if(b&&t){ if(items.length){ t.innerHTML=items.slice(0,6).map(x=>`<a href="${escapeHtml(safeUrl(x.url||x.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.titolo)}</a>`).join(" &nbsp;•&nbsp; "); b.style.display="flex"; } else { b.style.display="none"; } } }
+    function rerenderAllLoadedNews(){ if(dirittiData) renderDiritti(); if(gratisLoaded) renderGratis(); if(notizieData) renderNotizie(); if(mercatoData) renderMercato(); if(usaData) renderUsa(); if(fantasyData) renderFantasy(); renderSaved(); }
 
     async function fetchNewsFeed(file, statusId, containerId, onDone){
       const st=document.getElementById(statusId), box=document.getElementById(containerId);
@@ -1257,12 +1289,35 @@
       }
     }
 
+    async function loadGratisFeeds(){
+      const st=document.getElementById("gratisStatus");
+      if(st) st.textContent="⏳ Caricamento sezioni Sport Gratis...";
+      const v=cacheVersion||Date.now();
+      const loadOne=async file=>{
+        try{
+          const r=await fetch(`${file}?v=${v}`);
+          if(!r.ok) return null;
+          return JSON.parse(await r.text());
+        }catch(_){ return null; }
+      };
+      const [da,as,yt,fa,lg]=await Promise.all([
+        loadOne("dazn_abema.json"),
+        loadOne("asia_free.json"),
+        loadOne("youtube_free.json"),
+        loadOne("fast_americas.json"),
+        loadOne("sport_gratis.json")
+      ]);
+      gratisFeeds={dazn_abema:da,asia_free:as,youtube_free:yt,fast_americas:fa,legacy:lg};
+      gratisLoaded=true;
+      renderGratis();
+    }
+
     function activateTab(id){
       activeTab=id;
       document.querySelectorAll(".main-tab-btn").forEach(x=>x.classList.toggle("active",x.dataset.section===id));
       document.querySelectorAll(".tab-section").forEach(s=>s.classList.toggle("active",s.id===id));
       if(id==="tabDiritti"&&!dirittiData) fetchNewsFeed("diritti_tv.json","dirittiStatus","dirittiContainer",d=>{dirittiData=d;renderDiritti();});
-      if(id==="tabGratis"&&!gratisData) fetchNewsFeed("sport_gratis.json","gratisStatus","gratisContainer",d=>{gratisData=d;renderGratis();});
+      if(id==="tabGratis"&&!gratisLoaded) loadGratisFeeds();
       if(id==="tabNotizie"&&!notizieData) fetchNewsFeed("notizie_sport.json","notizieStatus","notizieContainer",d=>{notizieData=d;renderNotizie();});
       if(id==="tabMercato"&&!mercatoData) fetchNewsFeed("calciomercato.json","mercatoStatus","mercatoContainer",d=>{mercatoData=d;renderMercato();});
       if(id==="tabUsa"&&!usaData) fetchNewsFeed("sport_usa.json","usaStatus","usaContainer",d=>{usaData=d;renderUsa();});
@@ -1291,13 +1346,27 @@
         const blob=`${x.titolo} ${x.riassunto} ${x.fonte} ${(x.canali||[]).join(" ")}`;
         return {
           ...x,
-          _pl:/pluto\s*tv|tubi|fast\s+channel/i.test(blob),
+          _pl:/pluto\s*tv|tubi|roku|plex|golazo|yahoo\s+sports\s+network|fast\s+channel/i.test(blob),
           _da:/\b(?:dazn|abema)\b/i.test(blob),
         };
       });
-      const daCnt=all.filter(x=>x._da).length;
-      const daBtn=document.querySelector('#dirittiFilters [data-dcat="DAZN_ABEMA"]');
-      if(daBtn) daBtn.textContent=`⚡ DAZN + ABEMA${daCnt?` (${daCnt})`:""}`;
+      const counts={
+        Tutti:all.length,
+        DAZN_ABEMA:all.filter(x=>x._da).length,
+        ITA_ONLY:all.filter(x=>x.italia).length,
+        PLUTO:all.filter(x=>x._pl).length
+      };
+      all.forEach(x=>{ counts[x.categoria]=(counts[x.categoria]||0)+1; });
+      const baseLabels={
+        Tutti:"🌍 Tutte", DAZN_ABEMA:"⚡ DAZN + ABEMA", ITA_ONLY:"🇮🇹 Italia / Azzurri",
+        IT:"🇮🇹 Mercato Italia", COPPE:"🇪🇺 Europa & Coppe", ASIA:"🌏 Asia Free",
+        MENA_AFRICA:"🌍 MENA & Africa", LATAM:"🇧🇷 LatAm", EXTRA:"🏅 Motori & Altri",
+        PLUTO:"📺 Pluto / Tubi / FAST", MEDIA:"📡 Media & Streaming"
+      };
+      document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b=>{
+        const c=b.dataset.dcat;
+        if(baseLabels[c]) b.textContent=`${baseLabels[c]} (${counts[c]||0})`;
+      });
       renderTicker("dirittiTickerBox","dirittiTickerTrack",all);
       const items=all.filter(x=>{
         const catOk=dirittiCat==="Tutti"||(dirittiCat==="DAZN_ABEMA"?x._da:(dirittiCat==="ITA_ONLY"?x.italia:(dirittiCat==="PLUTO"?x._pl:x.categoria===dirittiCat)));
@@ -1306,28 +1375,71 @@
       });
       document.getElementById("dirittiStatus").textContent=`📡 ${items.length} notizie diritti TV • ${dirittiData.aggiornato||""}`;
       renderNewsInto("dirittiContainer",items,"diritti","Diritti",x=>({
-        label:x._da?"⚡ DAZN + ABEMA":(x._pl?"📺 Pluto TV & FAST":x.categoria),
+        label:x._da?"⚡ DAZN + ABEMA":(x._pl?"📺 FAST / Pluto / Tubi":(DIRITTI_CAT_LABELS[x.categoria]||x.categoria)),
         cls:x._da?"da":(x.categoria==="IT"?"it":"tv"),
       }));
     }
     bindNewsControls("#dirittiFilters","data-dcat","dirittiSearch","dirittiSearchClear",v=>{dirittiCat=v;},v=>{dirittiQ=v;},renderDiritti);
 
-    function renderGratis(){
-      if(!gratisData) return;
-      const q=normSearch(gratisQ.trim()), all=gratisData.notizie||[];
-      renderTicker("gratisTickerBox","gratisTickerTrack",all);
-      const cnt={};
-      all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; });
-      document.querySelectorAll("#gratisFilters [data-gcat]").forEach(b=>{
-        const c=b.dataset.gcat;
-        if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`;
-        else b.textContent=`${c} (${cnt[c]||0})`;
+    function getMergedAllGratis(){
+      const merged=[], seen=new Set();
+      ["dazn_abema","asia_free","youtube_free","fast_americas"].forEach(k=>{
+        const list=(gratisFeeds[k]&&gratisFeeds[k].notizie)||[];
+        list.forEach(it=>{ if(it.url&&!seen.has(it.url)){ seen.add(it.url); merged.push(it); } });
       });
-      const items=all.filter(x=>(gratisCat==="Tutti"||x.categoria===gratisCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x.categoria} ${(x.canali||[]).join(" ")}`).includes(q)));
-      document.getElementById("gratisStatus").textContent=`🆓 ${items.length} news programmazione gratuita • ${gratisData.aggiornato||""}`;
-      renderNewsInto("gratisContainer",items,"gratis","Gratis",x=>({label:x.categoria,cls:x.categoria==="🇮🇹 DAZN IT"?"it":"da"}));
+      if(!merged.length&&gratisFeeds.legacy&&Array.isArray(gratisFeeds.legacy.notizie)){
+        return gratisFeeds.legacy.notizie.slice();
+      }
+      merged.sort((a,b)=>(b.ts||0)-(a.ts||0));
+      return merged;
     }
-    bindNewsControls("#gratisFilters","data-gcat","gratisSearch","gratisSearchClear",v=>{gratisCat=v;},v=>{gratisQ=v;},renderGratis);
+
+    document.querySelectorAll("#gratisSectionBtns [data-gsec]").forEach(b=>b.onclick=()=>{
+      gratisSec=b.dataset.gsec;
+      gratisCat="Tutti";
+      document.querySelectorAll("#gratisSectionBtns [data-gsec]").forEach(x=>x.classList.toggle("active",x===b));
+      renderGratis();
+    });
+    const debGratis=debounce(renderGratis,120);
+    document.getElementById("gratisSearch").oninput=e=>{ gratisQ=e.target.value; document.getElementById("gratisSearchClear").classList.toggle("visible",!!e.target.value); debGratis(); };
+    document.getElementById("gratisSearchClear").onclick=()=>{ document.getElementById("gratisSearch").value=""; gratisQ=""; document.getElementById("gratisSearchClear").classList.remove("visible"); renderGratis(); };
+
+    function renderGratis(){
+      if(!gratisLoaded) return;
+      const allMerged=getMergedAllGratis();
+      const secCounts={
+        all:allMerged.length,
+        dazn_abema:((gratisFeeds.dazn_abema&&gratisFeeds.dazn_abema.notizie)||[]).length,
+        asia_free:((gratisFeeds.asia_free&&gratisFeeds.asia_free.notizie)||[]).length,
+        youtube_free:((gratisFeeds.youtube_free&&gratisFeeds.youtube_free.notizie)||[]).length,
+        fast_americas:((gratisFeeds.fast_americas&&gratisFeeds.fast_americas.notizie)||[]).length
+      };
+      document.querySelectorAll("#gratisSectionBtns [data-gsec]").forEach(b=>{
+        const k=b.dataset.gsec;
+        b.textContent=`${GRATIS_SEC_META[k].label} (${secCounts[k]||0})`;
+      });
+
+      const secList=gratisSec==="all"?allMerged:((gratisFeeds[gratisSec]&&gratisFeeds[gratisSec].notizie)||[]);
+      const upd=(gratisSec!=="all"&&gratisFeeds[gratisSec]?.aggiornato)||gratisFeeds.dazn_abema?.aggiornato||gratisFeeds.legacy?.aggiornato||"";
+      const catCnt={};
+      secList.forEach(x=>{ if(x.categoria) catCnt[x.categoria]=(catCnt[x.categoria]||0)+1; });
+      const cats=Object.keys(catCnt);
+      if(gratisCat!=="Tutti"&&!cats.includes(gratisCat)) gratisCat="Tutti";
+
+      const gf=document.getElementById("gratisFilters");
+      gf.innerHTML=`<button type="button" class="news-chip ${gratisCat==="Tutti"?"active":""}" data-gcat="Tutti">🌍 Tutte (${secList.length})</button>`+
+        cats.map(c=>{
+          const extraCls=c.includes("IT")?"ita-chip":(c.includes("DAZN")||c.includes("ABEMA")?"dazn-chip":"");
+          return `<button type="button" class="news-chip ${extraCls} ${gratisCat===c?"active":""}" data-gcat="${escapeHtml(c)}">${escapeHtml(c)} (${catCnt[c]})</button>`;
+        }).join("");
+      gf.querySelectorAll("[data-gcat]").forEach(b=>b.onclick=()=>{ gratisCat=b.dataset.gcat; renderGratis(); });
+
+      renderTicker("gratisTickerBox","gratisTickerTrack",secList);
+      const q=normSearch(gratisQ.trim());
+      const items=secList.filter(x=>(gratisCat==="Tutti"||x.categoria===gratisCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x.categoria} ${(x.canali||[]).join(" ")}`).includes(q)));
+      document.getElementById("gratisStatus").textContent=`${GRATIS_SEC_META[gratisSec].label}: ${items.length} news${upd?` • ${upd}`:""}`;
+      renderNewsInto("gratisContainer",items,"gratis","Gratis",x=>({label:x.categoria,cls:(x.categoria||"").includes("IT")?"it":((x.categoria||"").includes("DAZN")||(x.categoria||"").includes("ABEMA")?"da":"tv")}));
+    }
 
     function renderNotizie(){ if(!notizieData) return; const q=normSearch(notizieQ.trim()), all=notizieData.notizie||[]; renderTicker("notizieTickerBox","notizieTickerTrack",all); const cnt={}; all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; }); document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>{ const c=b.dataset.ncat; if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`; else if(c==="ITA_ONLY") b.textContent=`🇮🇹 Italia / Azzurri (${all.filter(x=>x.italia).length})`; else b.textContent=`${c} (${cnt[c]||0})`; }); const subRow=document.getElementById("notizieSubFilters"); if(["🏅 Sport Individuali","🏎️ Motori","🤝 Sport di Squadra"].includes(notizieCat)){ const subs=[...new Set(all.filter(x=>x.categoria===notizieCat&&x.sotto_categoria).map(x=>x.sotto_categoria))].sort(); subRow.style.display=subs.length?"flex":"none"; subRow.innerHTML=`<button type="button" class="news-chip sub ${notizieSub==="Tutti"?"active":""}" data-nsub="Tutti">Tutte</button>`+subs.map(s=>`<button type="button" class="news-chip sub ${notizieSub===s?"active":""}" data-nsub="${escapeHtml(s)}">${escapeHtml(s)}</button>`).join(""); subRow.querySelectorAll("[data-nsub]").forEach(sb=>sb.onclick=()=>{ notizieSub=sb.dataset.nsub; renderNotizie(); }); } else { subRow.style.display="none"; notizieSub="Tutti"; } const items=all.filter(x=>(notizieCat==="Tutti"||(notizieCat==="ITA_ONLY"?x.italia:x.categoria===notizieCat))&&(notizieSub==="Tutti"||x.sotto_categoria===notizieSub)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.sotto_categoria} ${x.fonte}`).includes(q))); document.getElementById("notizieStatus").textContent=`🏆 ${items.length} notizie sportive • ${notizieData.aggiornato||""}`; renderNewsInto("notizieContainer",items,"notizie","Notizie",x=>({label:x.sotto_categoria||x.categoria,cls:"it"})); }
     bindNewsControls("#notizieFilters","data-ncat","notizieSearch","notizieSearchClear",v=>{notizieCat=v;notizieSub="Tutti";},v=>{notizieQ=v;},renderNotizie);
