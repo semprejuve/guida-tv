@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T21:52:35.036684Z",
+  "generated_at_utc": "2026-12-30T21:55:51.579896Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 171,
@@ -1940,16 +1940,28 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "albania_supersport_6",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_espn_brasil_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_arena_sport_7_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
@@ -1961,7 +1973,13 @@
           "channel_id": "francia_canal_plus_live_6",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_golf",
@@ -1970,16 +1988,46 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sky_sport_255",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_6_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_8_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "usa_peacock",
