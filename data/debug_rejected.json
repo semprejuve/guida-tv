@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T18:56:56.634875Z",
+  "generated_at_utc": "2026-12-30T18:59:42.336333Z",
   "sample_count": 277,
   "rejected": [
     {
@@ -506,6 +506,16 @@
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
+      "title": "Premier League, Diretta Gol 18a giornata",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
@@ -737,16 +747,6 @@
       "time": "06:00",
       "sport": "Calcio",
       "title": "Atalanta - Mjällby",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:45",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
