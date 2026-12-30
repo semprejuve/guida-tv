@@ -54,7 +54,6 @@ SPORT_OR_COMP_RE = re.compile(
     re.I,
 )
 
-# Whitelist obbligatoria sui feed generalisti tedeschi/polacchi/olandesi (zero Helene Fischer / Vaiana 2 / Cuba!)
 GENERAL_TV_FEED_NAMES = {"DWDL.de", "DIGITAL FERNSEHEN", "SatKurier Media", "DDay.it", "Telecompaper", "Cord Cutters News"}
 MUST_BE_SPORTS_RE = re.compile(
     r"\b(?:sport|dazn|sky\s*sport|sport1|eurosport|magentasport|dyn\b|sportdigital|bein|canal\+|polsat\s*sport|eleven\s*sports|"
@@ -74,7 +73,6 @@ HARD_EXCLUDE_RE = re.compile(
     re.I,
 )
 
-# Fonti approvate (Tier 1 EN globali, Tier 1 IT, locali di qualità abbinati a channels.yaml)
 TRUSTED_GN_DOMAINS = {
     "advanced-television.com", "broadbandtvnews.com", "sportspro.com", "sportbusiness.com", "sportcal.com",
     "frontofficesports.com", "sportsmediawatch.com", "awfulannouncing.com", "sportico.com", "telecompaper.com",
@@ -91,7 +89,6 @@ TRUSTED_GN_DOMAINS = {
     "exchange4media.com", "thehindu.com", "channelnewsasia.com",
 }
 
-# Punteggio fonte + priorità esplicita INGLESE > ITALIANO > altre lingue locali
 _TIER_1_EN = ("sportspro", "sportbusiness", "sportcal", "broadband tv news", "advanced television", "reuters", "the athletic")
 _TIER_2_EN = ("front office sports", "sports media watch", "awful announcing", "sportico", "telecompaper", "sports video group", "isportconnect", "sport industry", "broadcastpro", "techcentral", "mybroadband", "sportsmint")
 _TIER_1_IT = ("digital-news", "simone salvador", "sportinmedia", "calcio e finanza", "sporteconomy", "sport in tv")
@@ -138,7 +135,6 @@ def _build_guide_channel_patterns():
 
 
 def _event_sig(item):
-    """Firma semantica (competizione + broadcaster/entità + sotto-tema) per fondere EN/FR/ES/PT/IT nello stesso cluster."""
     low = ascii_fold(f"{item.get('titolo_orig') or ''} {item.get('titolo') or ''}")
     comp = ""
     for k, pat in (
@@ -152,10 +148,8 @@ def _event_sig(item):
         if re.search(pat, low):
             comp = k
             break
-    # Tema DAZN vendita / IPO / partnership
-    if re.search(r"\bdazn\b", low) and re.search(r"\b(?:vendit|sale|ipo|fusion|merger|partnership|opzioni\s+strategiche|strategic\s+options)\b", low):
+    if re.search(r"\bdazn\b", low) and re.search(r"\b(?:vendit|sale|vente|venda|venta|verkauf|ipo|fusion|merger|partnership|opzioni\s+strategiche|strategic\s+options)\b", low):
         return ("dazn", "sale_ipo")
-    # Tema Ligue 1 + beIN / contestazione / Senato
     if comp == "ligue1" and re.search(r"\bbein\b", low):
         if re.search(r"\b(?:contest|reexam|riesam|revision|senat|senato|audition|udienz|labrune|bramly)\b", low):
             return ("ligue1", "bein_dispute")
@@ -191,18 +185,16 @@ def _categorizza_diritti_news(full_txt, fonte):
 
 def aggiorna():
     now = now_roma()
-    print("📰 Aggiorno Diritti Sportivi (priorità EN > IT > locali, feed diretti, zero rumore)...")
+    print("📰 Aggiorno Diritti Sportivi (priorità EN > IT > locali, feed diretti, veloce)...")
     guide_patterns = _build_guide_channel_patterns()
     transl_cache = load_transl_cache()
 
     rss_sources = [
-        # --- TIER 1 GLOBAL EN ---
         ("Broadband TV News", "https://www.broadbandtvnews.com/feed/"),
         ("Advanced Television", "https://www.advanced-television.com/feed/"),
         ("SportsPro", "https://www.sportspro.com/feed/"),
         ("SportBusiness", "https://www.sportbusiness.com/feed/"),
         ("Sportcal", "https://www.sportcal.com/feed/"),
-        # --- TIER 2 GLOBAL EN ---
         ("Front Office Sports", "https://frontofficesports.com/feed/"),
         ("Sports Media Watch", "https://www.sportsmediawatch.com/feed/"),
         ("Awful Announcing", "https://awfulannouncing.com/feed/"),
@@ -216,14 +208,12 @@ def aggiorna():
         ("BroadcastPro ME", "https://www.broadcastprome.com/feed/"),
         ("SportsMint Media", "https://sportsmintmedia.com/feed/"),
         ("DAZN Group Official", "https://dazngroup.com/feed/"),
-        # --- TIER 1 IT ---
         ("Digital-News", "https://www.digital-news.it/rss/"),
         ("Simone Salvador / SPORTinMEDIA", "https://www.simonesalvador.it/feed/"),
         ("Calcio e Finanza", "https://www.calcioefinanza.it/feed/"),
         ("Sporteconomy", "https://www.sporteconomy.it/feed/"),
         ("Sport in TV", "https://www.sportintv.eu/feed/"),
         ("DDay.it", "https://www.dday.it/rss"),
-        # --- LOCALI MIRATI SU channels.yaml ---
         ("DWDL.de", "https://www.dwdl.de/rss/allethemen.xml"),
         ("DIGITAL FERNSEHEN", "https://www.digitalfernsehen.de/feed/"),
         ("MediaSportif FR", "https://www.mediasportif.fr/feed/"),
@@ -244,8 +234,8 @@ def aggiorna():
 
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=12)
-    futs = {ex.submit(http_text, u, None, 10, False): src for src, u in rss_sources + gn_guide}
-    done, _ = concurrent.futures.wait(futs, timeout=52)
+    futs = {ex.submit(http_text, u, None, 8, False): src for src, u in rss_sources + gn_guide}
+    done, _ = concurrent.futures.wait(futs, timeout=25)
     for fut in done:
         src = futs[fut]
         try:
@@ -281,7 +271,6 @@ def aggiorna():
             continue
         if not RIGHTS_KW_RE.search(full) or not SPORT_OR_COMP_RE.search(full):
             continue
-        # Esclude pure guide "dove vedere partita X oggi" dal feed diritti TV business
         if re.search(r"^(?:dove\s+vedere|orari[o]?\s+e\s+dove|how\s+to\s+watch|d[óo]nde\s+ver|onde\s+assistir)\b", title, re.I):
             continue
 
@@ -297,7 +286,6 @@ def aggiorna():
             else 25 if any(k in src_l for k in _TIER_LOCAL)
             else 10
         )
-        # Priorità netta: EN > IT > locali, feed diretto > GN, presenza riassunto
         score = _LANG_PRIORITY.get(lang, 20) + tier_bonus + (0 if it.get("_is_gn") else 40) + (28 if len(desc_c) >= 60 else (10 if desc_c else 0))
 
         candidates.append({
@@ -309,29 +297,40 @@ def aggiorna():
             "_score": score, "_is_it_orig": is_it_orig, "_lang": lang,
         })
 
-    # Prima ordina per (score, ts) così nel clustering EN & Tier 1 vincono SEMPRE su FR/PT/ES!
+    # Ordina prima per (priorità EN/Tier, data) e pre-deduplica subito i cloni prima di tradurre
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
-    translated, seen_u = [], set()
+    pre, seen_u, seen_sig = [], set(), set()
     for item in candidates:
         if item["url"] in seen_u:
             continue
+        sig = _event_sig(item)
+        if sig and sig in seen_sig:
+            continue
         seen_u.add(item["url"])
-        if not item.get("_is_it_orig"):
-            tr_t = translate_text(item["titolo"], transl_cache)
-            if tr_t != item["titolo"]:
-                item["titolo_orig"] = item["titolo"]
-            item["titolo"] = tr_t
-        if item["riassunto"] and not looks_italian(item["riassunto"], url=item["url"], source=item["fonte"]):
-            item["riassunto"] = translate_text(item["riassunto"], transl_cache)
-        translated.append(item)
-        if len(translated) >= 160:
+        if sig:
+            seen_sig.add(sig)
+        pre.append(item)
+        if len(pre) >= 75:
             break
+
+    def _tr_item(it):
+        if not it.get("_is_it_orig"):
+            tr_t = translate_text(it["titolo"], transl_cache)
+            if tr_t != it["titolo"]:
+                it["titolo_orig"] = it["titolo"]
+            it["titolo"] = tr_t
+        if it["riassunto"] and not looks_italian(it["riassunto"], url=it["url"], source=it["fonte"]):
+            it["riassunto"] = translate_text(it["riassunto"], transl_cache)
+        return it
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as tex:
+        translated = list(tex.map(_tr_item, pre))
 
     deduped = dedup_translated(translated, sim_thr=0.40, window_days=7, sig_fn=_event_sig)
     deduped.sort(key=lambda x: x["ts"], reverse=True)
     results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in deduped[:45]]
 
-    enrich_missing_summaries(results, max_fetch=30, transl_cache=transl_cache)
+    enrich_missing_summaries(results, max_fetch=12, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
     print(f"📰 Salvate {len(results)} notizie Diritti Sportivi pulite (EN-first) in {OUTPUT_FILE}")
