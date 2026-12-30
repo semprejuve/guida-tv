@@ -1,4 +1,4 @@
-# pipeline/text_utils.p
+# pipeline/text_utils.py
 from __future__ import annotations
 
 import re
