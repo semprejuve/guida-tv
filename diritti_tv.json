@@ -1,5 +1,5 @@
 {
-  "aggiornato": "30/12/2026 21:04",
+  "aggiornato": "30/12/2026 21:08",
   "totale": 35,
   "notizie": [
     {
@@ -354,20 +354,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
-      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0I0eElSaEdnQVhUQ0dhX0pqcV8wNjdfOTlHYjJLMnAzSkhiM28yamloMGRMTlhTV3VQcmZTZkp5S3p2TjNPZEg3VVY4eW10ei1DMDFlXzU3b2JWWkZzd3Q1QXBmdGhFYzRqNWRTMEl2STFHUEJXZXl2WFNMRWRtbkFCcGh6NnRBWHZkMk9scVFkUUVwUF9mVVVFSkZKblVUMFVGRG1BWQ?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "17/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797494400,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Javier Tebas, presidente della Liga, ritiene che i diritti televisivi della Ligue 1 siano troppo bassi: “Un handicap per la Francia”",
       "titolo_orig": "Javier Tebas, le président de la Liga, estime que les droits TV de la Ligue 1 sont trop bas: « Un handicap pour la France »",
       "riassunto": "",
@@ -395,6 +381,20 @@
       "canali": [
         "beIN Sports"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diritti tv: la Scozia si offre un contratto record e si avvicina alle cifre annuali della Ligue 1",
+      "titolo_orig": "Droits TV: l'Écosse s'offre un contrat record et se rapproche des montants annuels de la Ligue 1",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0I0eElSaEdnQVhUQ0dhX0pqcV8wNjdfOTlHYjJLMnAzSkhiM28yamloMGRMTlhTV3VQcmZTZkp5S3p2TjNPZEg3VVY4eW10ei1DMDFlXzU3b2JWWkZzd3Q1QXBmdGhFYzRqNWRTMEl2STFHUEJXZXl2WFNMRWRtbkFCcGh6NnRBWHZkMk9scVFkUUVwUF9mVVVFSkZKblVUMFVGRG1BWQ?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797494400,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
