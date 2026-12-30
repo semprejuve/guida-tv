@@ -1,7 +1,19 @@
 {
-  "aggiornato": "30/12/2026 22:15",
+  "aggiornato": "30/12/2026 22:18",
   "totale": 85,
   "notizie": [
+    {
+      "titolo": "Quanti soldi ha guadagnato Musetti al Six Kings? Assegno superiore a tutti gli Slam! E il valore della racchetta d’oro…",
+      "riassunto": "Lorenzo Musetti ha vinto il Six Kings Slam, il prestigioso torneo di esibizione andato in scena sul cemento di Riad (Arabia Saudita).",
+      "url": "https://www.oasport.it/2026/12/musetti/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:12",
+      "ts": 1798665174
+    },
     {
       "titolo": "Basket, Napoli torna alla vittoria in Eurocup battendo i lituani del Neptunas",
       "riassunto": "Torna alla vittoria il Napoli Basket nell’Eurocup 2026-2027. Tra le mura amiche, i partenopei hanno sconfitto i lituani del Neptunas Kaunas per 82-73, conquistando il decimo successo e restando in vetta al Gruppo C.",
@@ -253,18 +265,6 @@
       "data_str": "30/12/2026",
       "ora_str": "17:11",
       "ts": 1798647062
-    },
-    {
-      "titolo": "Lorenzo Musetti rischia un tabellone da incubo a Melbourne: pericolo Alcaraz e Zverev già al terzo turno…",
-      "riassunto": "Lorenzo Musetti si presenterà tra un paio di settimane a Melbourne con ambizioni importanti, ma allo stesso tempo con la consapevolezza di poter fronteggiare un tabellone molto duro in occasione del primo Major stagionale.",
-      "url": "https://www.oasport.it/2026/12/lorenzo-musetti-rischia-un-tabellone-da-incubo-a-melbourne-pericolo-alcaraz-e-zverev-gia-al-terzo-turno/",
-      "fonte": "OA Sport • Tennis",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Tennis",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "16:09",
-      "ts": 1798643368
     },
     {
       "titolo": "La piattaforma di investimento Gamma Waves investe nella LOVB: un intervento a tinte tricolori",
@@ -798,7 +798,7 @@
       "titolo": "Paolo Barelli: “Gli azzurri saranno pronti per Los Angeles 2028. Rinnovamento per Settebello e Setterosa”",
       "riassunto": "Il presidente della FIN, la Federazione Italiana Nuoto, Paolo Barelli, ha parlato a Italpress degli obiettivi per il 2027 degli azzurri degli sport acquatici: spiccano l’avvicinamento a i Mondiali di Budapest ed alle qualificazioni alle Olimpiadi di Los Angeles 2028.",
       "url": "https://www.oasport.it/2026/12/paolo-barelli-gli-azzurri-saranno-pronti-per-los-angeles-2028-rinnovamento-per-settebello-e-setterosa/",
-      "fonte": "OA Sport • Pallanuoto",
+      "fonte": "OA Sport • Nuoto",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Pallanuoto",
       "italia": true,
