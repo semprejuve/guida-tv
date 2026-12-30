@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T22:14:02.791300Z",
+  "updated_at_utc": "2026-12-30T22:17:38.516261Z",
   "retention_days": 30,
-  "count": 704,
+  "count": 723,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1712,6 +1712,10 @@
       "start_utc": "2026-12-30T19:00:00Z"
     },
     {
+      "sig": "basket|culverstocktonwildcats-westernillinoisleathernecks|",
+      "start_utc": "2026-12-30T19:00:00Z"
+    },
+    {
       "sig": "basket|delawarebluehens-saintfrancisredwolves|w",
       "start_utc": "2026-12-30T19:00:00Z"
     },
@@ -1880,8 +1884,16 @@
       "start_utc": "2026-12-30T21:00:00Z"
     },
     {
+      "sig": "basket|lafayetteleopards-navymidshipmen|men",
+      "start_utc": "2026-12-30T21:00:00Z"
+    },
+    {
       "sig": "hockey su ghiaccio|newyorkislanders-washingtoncapitals|",
       "start_utc": "2026-12-30T21:00:00Z"
+    },
+    {
+      "sig": "basket|americanuniversityeagles-lehighmountainhawks|",
+      "start_utc": "2026-12-30T21:30:00Z"
     },
     {
       "sig": "basket|newhavenchargers-yalebulldogs|w",
@@ -2100,7 +2112,15 @@
       "start_utc": "2026-12-31T01:00:00Z"
     },
     {
+      "sig": "basket|arkansasstateredwolves-jamesmadisondukes|w",
+      "start_utc": "2026-12-31T01:00:00Z"
+    },
+    {
       "sig": "basket|georgewashingtonrevolutionaries-loyolachicagoramblers|",
+      "start_utc": "2026-12-31T01:00:00Z"
+    },
+    {
+      "sig": "basket|littlerocktrojans-stetsonhatters|",
       "start_utc": "2026-12-31T01:00:00Z"
     },
     {
@@ -2112,11 +2132,23 @@
       "start_utc": "2026-12-31T01:00:00Z"
     },
     {
+      "sig": "basket|stbonaventurebonnies-vcurams|",
+      "start_utc": "2026-12-31T01:00:00Z"
+    },
+    {
       "sig": "nba|bostonceltics-chicagobulls|",
       "start_utc": "2026-12-31T01:00:00Z"
     },
     {
       "sig": "basket|byucougars-kansasstatewildcats|w",
+      "start_utc": "2026-12-31T02:00:00Z"
+    },
+    {
+      "sig": "basket|lindenwoodlions-siuedwardsvillecougars|",
+      "start_utc": "2026-12-31T02:00:00Z"
+    },
+    {
+      "sig": "basket|moreheadstateeagles-utmartinskyhawks|",
       "start_utc": "2026-12-31T02:00:00Z"
     },
     {
@@ -2284,7 +2316,7 @@
       "start_utc": "2026-12-31T18:00:00Z"
     },
     {
-      "sig": "basket|arkansasstateredwolves-jamesmadisondukes|",
+      "sig": "basket|abilenechristianwildcats-northfloridaospreys|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2292,7 +2324,15 @@
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
+      "sig": "basket|austinpeaygovernors-queensuniversityroyals|w",
+      "start_utc": "2026-12-31T19:00:00Z"
+    },
+    {
       "sig": "basket|bellarmineknights-northalabamalions|",
+      "start_utc": "2026-12-31T19:00:00Z"
+    },
+    {
+      "sig": "basket|bellarmineknights-northalabamalions|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2301,6 +2341,10 @@
     },
     {
       "sig": "basket|clevelandstatevikings-greenbayphoenix|w",
+      "start_utc": "2026-12-31T19:00:00Z"
+    },
+    {
+      "sig": "basket|easternillinoispanthers-southeastmissouristateredhawks|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2316,7 +2360,7 @@
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
-      "sig": "basket|littlerocktrojans-stetsonhatters|w",
+      "sig": "basket|lipscombbisons-westgeorgiawolves|w",
       "start_utc": "2026-12-31T19:00:00Z"
     },
     {
@@ -2368,6 +2412,10 @@
       "start_utc": "2026-12-31T20:00:00Z"
     },
     {
+      "sig": "basket|georgiasoutherneagles-louisianaragincajuns|w",
+      "start_utc": "2026-12-31T20:00:00Z"
+    },
+    {
       "sig": "basket|jacksonvilledolphins-utarlingtonmavericks|",
       "start_utc": "2026-12-31T20:00:00Z"
     },
@@ -2377,6 +2425,10 @@
     },
     {
       "sig": "basket|memphistigers-tulsagoldenhurricane|w",
+      "start_utc": "2026-12-31T20:00:00Z"
+    },
+    {
+      "sig": "basket|northernarizonalumberjacks-weberstatewildcats|w",
       "start_utc": "2026-12-31T20:00:00Z"
     },
     {
@@ -2424,11 +2476,19 @@
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
+      "sig": "basket|calstatenorthridgematadors-sacramentostatehornets|w",
+      "start_utc": "2026-12-31T21:00:00Z"
+    },
+    {
       "sig": "basket|denverpioneers-santaclarabroncos|w",
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
       "sig": "basket|easternkentuckycolonels-westfloridaargonauts|",
+      "start_utc": "2026-12-31T21:00:00Z"
+    },
+    {
+      "sig": "basket|easternkentuckycolonels-westfloridaargonauts|w",
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
@@ -2456,6 +2516,10 @@
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
+      "sig": "basket|montanastatebobcats-portlandstatevikings|w",
+      "start_utc": "2026-12-31T21:00:00Z"
+    },
+    {
       "sig": "basket|northernarizonalumberjacks-weberstatewildcats|",
       "start_utc": "2026-12-31T21:00:00Z"
     },
@@ -2480,6 +2544,10 @@
       "start_utc": "2026-12-31T22:00:00Z"
     },
     {
+      "sig": "basket|calstatefullertontitans-ucsandiegotritons|w",
+      "start_utc": "2026-12-31T22:00:00Z"
+    },
+    {
       "sig": "basket|easternwashingtoneagles-southernutahthunderbirds|",
       "start_utc": "2026-12-31T22:00:00Z"
     },
@@ -2493,6 +2561,10 @@
     },
     {
       "sig": "basket|loyolamarymountlions-seattleuredhawks|w",
+      "start_utc": "2026-12-31T22:00:00Z"
+    },
+    {
+      "sig": "basket|olddominionmonarchs-ulmonroewarhawks|w",
       "start_utc": "2026-12-31T22:00:00Z"
     },
     {
@@ -2593,6 +2665,10 @@
     },
     {
       "sig": "basket|californiabaptistlancers-ucsantabarbaragauchos|",
+      "start_utc": "2027-01-01T02:00:00Z"
+    },
+    {
+      "sig": "basket|californiabaptistlancers-ucsantabarbaragauchos|w",
       "start_utc": "2027-01-01T02:00:00Z"
     },
     {
