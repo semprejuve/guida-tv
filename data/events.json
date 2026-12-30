@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T20:06:46.328142Z",
+  "generated_at_utc": "2026-12-30T20:59:47.546477Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 176,
+  "count": 173,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -1378,29 +1378,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-30:hapoelhaifa-maccabinetanya",
-      "start_utc": "2026-12-30T17:45:00Z",
-      "end_utc_est": "2026-12-30T19:45:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "18:45",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Haifa - Maccabi Netanya",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_live",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-30:lietkabelispanevezys-ratiopharmulm",
       "start_utc": "2026-12-30T18:00:00Z",
       "end_utc_est": "2026-12-30T20:05:00Z",
@@ -1420,29 +1397,6 @@
           "tier": "pay",
           "pre_game_min": 10,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-30:hapoelramatgan-hapoeltelaviv",
-      "start_utc": "2026-12-30T18:00:00Z",
-      "end_utc_est": "2026-12-30T20:00:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Ramat Gan - Hapoel Tel Aviv",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_4_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1499,6 +1453,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:bosnaroyal-romabasketball",
+      "start_utc": "2026-12-30T18:25:00Z",
+      "end_utc_est": "2026-12-30T20:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:25",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "Bosna Royal - Roma Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2026-12-30:basquetgirona-morabancandorra",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:35:00Z",
@@ -1516,29 +1493,6 @@
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-30:bosnaroyal-romabasketball",
-      "start_utc": "2026-12-30T18:30:00Z",
-      "end_utc_est": "2026-12-30T20:35:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:30",
-      "sport": "Basket",
-      "competition": "Eurocup",
-      "title": "Bosna Royal - Roma Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_mix",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -1587,35 +1541,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-30:hapoelbeersheva-maccabitelaviv",
-      "start_utc": "2026-12-30T18:30:00Z",
-      "end_utc_est": "2026-12-30T20:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:30",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Maccabi Tel Aviv - Hapoel Beer Sheva",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_live",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2075,12 +2000,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_6_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2185,12 +2104,6 @@
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_8_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -2522,12 +2435,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_2_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2654,12 +2561,6 @@
         },
         {
           "channel_id": "mena_bein_sports_5_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_5_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3143,7 +3044,7 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "mena_bein_sports_2_mena",
@@ -3161,7 +3062,7 @@
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_3_cz",
@@ -3273,7 +3174,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "finlandia_v_sport_1_fi",
