@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T22:07:10.763095Z",
-  "sample_count": 269,
+  "generated_at_utc": "2026-12-30T22:10:37.283865Z",
+  "sample_count": 274,
   "rejected": [
     {
       "date": "2026-12-30",
@@ -433,16 +433,6 @@
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2026-12-30",
-      "time": "19:55",
-      "sport": "Ciclismo",
-      "title": "Cyclocross: Superprestige: Rennen uomini",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "eurosport_unverified"
-    },
-    {
       "date": "2027-01-01",
       "time": "20:00",
       "sport": "Snooker & Darts",
@@ -497,6 +487,16 @@
       "time": "01:00",
       "sport": "Snooker & Darts",
       "title": "Snooker: UK Championship: Finale",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Ciclismo",
+      "title": "Cyclocross: Superprestige: Rennen donne",
       "channel": "Eurosport 2 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -1233,36 +1233,6 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2027-01-01",
-      "time": "13:25",
-      "sport": "Calcio",
-      "title": "Fußball: League Championship: FC Millwall – Wolverhampton Wanderers, 25. Spieltag",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:55",
-      "sport": "Calcio",
-      "title": "Fußball: League Championship: AFC Wrexham – Bolton Wanderers, 25. Spieltag",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "18:25",
-      "sport": "Calcio",
-      "title": "Fußball: League Championship: FC Burnley – Sheffield United, 25. Spieltag",
-      "channel": "Sky Sport Premier League",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2026-12-31",
       "time": "05:30",
       "sport": "Calcio",
@@ -1303,86 +1273,6 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2027-01-01",
-      "time": "13:25",
-      "sport": "Calcio",
-      "title": "Fußball: League Championship: FC Millwall – Wolverhampton Wanderers, 25. Spieltag",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:55",
-      "sport": "Calcio",
-      "title": "Fußball: League Championship: AFC Wrexham – Bolton Wanderers, 25. Spieltag",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Football : Coupe de France",
-      "channel": "beIN SPORTS 1 FR",
-      "country": "Francia",
-      "source": "epg:Francia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL League 2 Play-Off Final: 17/18",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL League 1 Play-Off Final: 17/18",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "EFL Cup RD4: Fleetwood v Arsenal",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2026-12-31",
       "time": "00:15",
       "sport": "Calcio",
@@ -1397,56 +1287,6 @@
       "time": "00:45",
       "sport": "Calcio",
       "title": "EFL League Two Goals Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "02:15",
-      "sport": "Calcio",
-      "title": "EFL League 1 Play-Off Final: 18/19",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Man City v Bradford",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:30",
-      "sport": "Calcio",
-      "title": "EFL Cup QF: Fleetwood v Everton",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "EFL League 2 Play-Off Final: 19/20",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "EFL League 1 Play-Off Final: 19/20",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
@@ -1473,13 +1313,173 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2027-01-01",
-      "time": "15:45",
+      "date": "2026-12-31",
+      "time": "00:15",
       "sport": "Calcio",
-      "title": "Live EFL: Acc Stanley v Shrewsbury",
+      "title": "EFL League One Goals: A round-up of goals from the competition",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "00:45",
+      "sport": "Calcio",
+      "title": "EFL League Two Goals: A round-up of goals from the competition",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:00",
+      "sport": "Calcio",
+      "title": "EFL League One Goals: A round-up of goals from the competition",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:30",
+      "sport": "Calcio",
+      "title": "EFL League Two Goals: A round-up of goals from the competition",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "01:30",
+      "sport": "Calcio",
+      "title": "DAZN LaLiga 2",
+      "channel": "DAZN LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:30",
+      "sport": "Calcio",
+      "title": "DAZN LaLiga 2",
+      "channel": "DAZN LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:30",
+      "sport": "Calcio",
+      "title": "DAZN LaLiga 2",
+      "channel": "DAZN LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "Movistar LaLiga 2",
+      "channel": "M+ LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "Movistar LaLiga 2",
+      "channel": "M+ LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "Movistar LaLiga 2",
+      "channel": "M+ LaLiga 2",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "02:00",
+      "sport": "Calcio",
+      "title": "League One Volleyball",
+      "channel": "USA Network",
+      "country": "USA",
+      "source": "epg:USA",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "bochoum - Cherta Verolinou : 2.Bundesliga 2026/27",
+      "channel": "Nova Sports Start",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Volfsbourg - Kaizerslaoutern : 2.Bundesliga 2026/27",
+      "channel": "Nova Sports Start",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:30",
+      "sport": "Calcio",
+      "title": "darmstad - Arminia bilefeld : 2.Bundesliga 2025/26",
+      "channel": "Nova Sports 2",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Volfsbourg - Magdemvourgo : 2.Bundesliga 2026/27",
+      "channel": "Nova Sports 2",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:00",
+      "sport": "Calcio",
+      "title": "Fortouna diseldorf - Kaizerslaoutern : 2.Bundesliga 2025/26",
+      "channel": "Nova Sports 2",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Arminia bilefeld - dinamo Dresdis : 2.Bundesliga 2026/27",
+      "channel": "Nova Sports 2",
+      "country": "Grecia",
+      "source": "epg:Grecia",
       "reason": "excluded_division"
     },
     {
@@ -1500,6 +1500,26 @@
       "channel": "CBS Sports Golazo",
       "country": "USA",
       "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "Tennis",
+      "title": "Premier League",
+      "channel": "Sky Sports Tennis",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "Golf",
+      "title": "Premier League",
+      "channel": "Sky Sports Golf",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "block_keyword"
     },
     {
@@ -1530,6 +1550,66 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "08:00",
+      "sport": "Pallavolo",
+      "title": "ball Match",
+      "channel": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:00",
+      "sport": "Pallavolo",
+      "title": "ball Match",
+      "channel": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "08:00",
+      "sport": "Pallavolo",
+      "title": "ball Match",
+      "channel": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Basket",
+      "title": "ball Match",
+      "channel": "Kuwait Sport",
+      "country": "Kuwait",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Basket",
+      "title": "ball Match",
+      "channel": "ON Sport 1 (EG)",
+      "country": "Egitto",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Basket",
+      "title": "ball Match",
+      "channel": "ON Sport 2 (EG)",
+      "country": "Egitto",
+      "source": "epg:Emirati Arabi",
       "reason": "block_keyword"
     },
     {
@@ -1651,36 +1731,6 @@
       "country": "Turchia",
       "source": "epg:Turchia",
       "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:00",
-      "sport": "Pallavolo",
-      "title": "Gynaikon | Panionios – AO Thiras | 11i Agonistiki",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:55",
-      "sport": "Hockey su ghiaccio",
-      "title": "IIHF MS juniorov 2027: Slovensko - USA",
-      "channel": "JOJ Šport",
-      "country": "Slovacchia",
-      "source": "epg:Slovacchia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:45",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
-      "channel": "Premier Sports 2 IE",
-      "country": "Irlanda",
-      "source": "epg:Irlanda",
-      "reason": "history_replay"
     },
     {
       "date": "2027-01-01",
