@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T02:50:39.743773Z",
+  "updated_at_utc": "2026-12-30T14:33:37.604798Z",
   "retention_days": 30,
-  "count": 494,
+  "count": 502,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1324,6 +1324,14 @@
       "start_utc": "2026-12-30T08:15:00Z"
     },
     {
+      "sig": "pallanuoto|croazia-italia|",
+      "start_utc": "2026-12-30T08:30:00Z"
+    },
+    {
+      "sig": "pallanuoto|croaziadipallanuoto-italia|",
+      "start_utc": "2026-12-30T08:30:00Z"
+    },
+    {
       "sig": "salto con gli sci|saltocongliscifisfourhillstournament|men",
       "start_utc": "2026-12-30T09:45:00Z"
     },
@@ -1404,6 +1412,14 @@
       "start_utc": "2026-12-30T17:30:00Z"
     },
     {
+      "sig": "pallavolo|aofoinikassyrou-panioniosgssbetsson|",
+      "start_utc": "2026-12-30T17:30:00Z"
+    },
+    {
+      "sig": "calcio|hapoelhaifa-maccabinetanya|",
+      "start_utc": "2026-12-30T17:45:00Z"
+    },
+    {
       "sig": "basket|lietkabelispanevezys-ratiopharmulm|",
       "start_utc": "2026-12-30T18:00:00Z"
     },
@@ -1433,6 +1449,18 @@
     },
     {
       "sig": "basket|basquetgironamorabancandorra|",
+      "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "basket|bcroma-kkbosna|",
+      "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "basket|bosnaroyal-romabasketball|",
+      "start_utc": "2026-12-30T18:30:00Z"
+    },
+    {
+      "sig": "basket|bosnasarajevo-romabasketball|",
       "start_utc": "2026-12-30T18:30:00Z"
     },
     {
@@ -1517,6 +1545,10 @@
     },
     {
       "sig": "pallavolo|cisterna-civitanova|finale",
+      "start_utc": "2026-12-30T19:30:00Z"
+    },
+    {
+      "sig": "pallavolo|coppaitaliaquartidifinale|finale",
       "start_utc": "2026-12-30T19:30:00Z"
     },
     {

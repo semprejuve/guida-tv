@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T02:50:39.743773Z",
-  "sample_count": 280,
+  "generated_at_utc": "2026-12-30T14:33:37.604798Z",
+  "sample_count": 278,
   "rejected": [
     {
       "date": "2026-12-30",
@@ -134,16 +134,6 @@
     },
     {
       "date": "2026-12-30",
-      "time": "09:20",
-      "sport": "Pallanuoto",
-      "title": "Pallanuoto: 3a giornata: Italia - Croazia",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-30",
       "time": "11:00",
       "sport": "Pallavolo",
       "title": "Maschile: Quarti: Piacenza - Modena",
@@ -250,6 +240,16 @@
       "channel": "Alkass 2 (EN)",
       "country": "MENA",
       "source": "epg:MENA",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "07:30",
+      "sport": "Basket",
+      "title": "UAE Basketball League",
+      "channel": "Abu Dhabi Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "low_quorum"
     },
     {
@@ -506,6 +506,16 @@
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
+      "title": "Premier League, Diretta Gol 18a giornata",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
@@ -574,6 +584,16 @@
     },
     {
       "date": "2026-12-30",
+      "time": "13:00",
+      "sport": "Football Americano",
+      "title": "Athlitika / Calcio",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-30",
       "time": "10:00",
       "sport": "Calcio",
       "title": "Calcio Salas | A' Ethniki | AEK – PAOK | 13i Agonistiki",
@@ -590,26 +610,6 @@
       "channel": "ERT 2",
       "country": "Grecia",
       "source": "ertflix_gr",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "23:12",
-      "sport": "Calcio",
-      "title": "Manchester City v anglické Premier League remizoval na hřišti Evertonu 0:0. Trenér hostů Maresca po chybách nepostavil brankáře Donnarummu",
-      "channel": "ČT sport Plus (iVysílání)",
-      "country": "Rep. Ceca",
-      "source": "ct_ivysilani_cz",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "22:31",
-      "sport": "Calcio",
-      "title": "Tottenham v 18. kole Premier League doma remizoval s Brightonem 1:1. Hosté ztratili body po sérii tří výher. Více v článku Tottenham s Kinským ukončil vítěznou sérii Brightonu, City ztratilo s Evertonem",
-      "channel": "ČT sport Plus (iVysílání)",
-      "country": "Rep. Ceca",
-      "source": "ct_ivysilani_cz",
       "reason": "strict_no_fixture"
     },
     {
@@ -754,22 +754,82 @@
     },
     {
       "date": "2026-12-30",
-      "time": "09:00",
-      "sport": "Cricket",
-      "title": "South Africa v England Test Match Cricket Day 5",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
+      "time": "18:30",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: donne élite",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
       "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-30",
-      "time": "09:00",
-      "sport": "Cricket",
-      "title": "South Africa v England Test Match Cricket Day 5",
-      "channel": "Sky Sports Cricket",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
+      "time": "18:30",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: donne élite",
+      "channel": "DAZN IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:30",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: donne élite",
+      "channel": "Discovery+",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:30",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: donne élite",
+      "channel": "HBO Max IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: uomini élite",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: uomini élite",
+      "channel": "DAZN IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: uomini élite",
+      "channel": "Discovery+",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "Ciclismo",
+      "title": "Ciclocross, Superprestige Diegem: uomini élite",
+      "channel": "HBO Max IT",
+      "country": "Italia",
+      "source": "oasport_rss",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -800,26 +860,6 @@
       "channel": "TNT Sports 2",
       "country": "Inghilterra",
       "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -964,46 +1004,6 @@
     },
     {
       "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: HS137 uomini",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "17:45",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Besançon: Donne",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "18:25",
-      "sport": "Ciclismo",
-      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "19:30",
-      "sport": "Ciclismo",
-      "title": "UCI Ciclocross: Coppa del mondo: Besançon: Uomini",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
       "time": "06:00",
       "sport": "Boxe",
       "title": "Format Boxe: Zuffa Boxing 6. Poids mi-lourds : Raphaël Monny - Suray Mahmutovic",
@@ -1017,6 +1017,16 @@
       "time": "06:00",
       "sport": "Boxe",
       "title": "Format Boxe: Zuffa Boxing 10. Poids mi-lourds : Joe Ward - Artjom Kasparian",
+      "channel": "RMC Sport 1",
+      "country": "Francia",
+      "source": "epg:Francia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Boxe",
+      "title": "Format Boxe: Zuffa Boxing 5. Poids plumes : Azat Hovhannisyan - Eduardo Baez",
       "channel": "RMC Sport 1",
       "country": "Francia",
       "source": "epg:Francia",
@@ -1243,16 +1253,6 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-31",
-      "time": "00:00",
-      "sport": "Boxe",
-      "title": "Boks: Wba Svjetsko Prvenstvo: Bailey – Bermudez",
-      "channel": "Arena Sport 8 HR",
-      "country": "Croazia",
-      "source": "epg:Croazia",
-      "reason": "missing_live_tag"
-    },
-    {
       "date": "2027-01-01",
       "time": "13:25",
       "sport": "Calcio",
@@ -1340,6 +1340,16 @@
       "channel": "Sky Sport Top Event",
       "country": "Germania",
       "source": "epg:Germania",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Football : Coupe de France",
+      "channel": "beIN SPORTS 1 FR",
+      "country": "Francia",
+      "source": "epg:Francia",
       "reason": "excluded_division"
     },
     {
@@ -1494,16 +1504,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "00:15",
-      "sport": "Calcio",
-      "title": "EFL League One Goals: A round-up of goals from the competition",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
       "time": "02:05",
       "sport": "Calcio",
       "title": "Kansas City Comets - St. Louis Ambush",
@@ -1554,7 +1554,7 @@
     },
     {
       "date": "2027-01-01",
-      "time": "02:00",
+      "time": "02:15",
       "sport": "Calcio",
       "title": "Melbourne City vs Auckland (Australian Football League – R10) 2026 / 2027",
       "channel": "Dubai Sports 2",
@@ -1564,7 +1564,7 @@
     },
     {
       "date": "2026-12-30",
-      "time": "09:30",
+      "time": "09:40",
       "sport": "Calcio",
       "title": "Brisbane Roar vs Perth Glory (Australian Football League – R10) 2026 / 2027",
       "channel": "Dubai Sports 1",
@@ -1598,16 +1598,6 @@
       "sport": "Pallamano",
       "title": "Die deutsche Handball-Nationalmannschaft gegen Joko & Klaas",
       "channel": "ProSieben",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Melbourne Victory – Wellington Phoenix (10. Spieltag)",
-      "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "block_keyword"
@@ -2437,17 +2427,7 @@
     },
     {
       "date": "2026-12-30",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "Corinthians vs Flamengo (Brazilian Football League – R8)",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "22:30",
+      "time": "22:45",
       "sport": "Calcio",
       "title": "Argentinian Apertura Football League 2026 – R3) Boca Juniors vs Newell's Old Boys",
       "channel": "Dubai Sports 2",
@@ -2457,7 +2437,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "15:00",
+      "time": "15:35",
       "sport": "Calcio",
       "title": "Fluminense vs Corinthians (Brazilian Football League – R9) 2026: Ep 20",
       "channel": "Dubai Sports 2",
@@ -2467,7 +2447,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "18:30",
+      "time": "19:00",
       "sport": "Calcio",
       "title": "Argentinian Apertura Football League 2026 – R3) Rosario Central vs River Plate",
       "channel": "Dubai Sports 2",
@@ -2496,8 +2476,8 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-30",
-      "time": "09:30",
+      "date": "2026-12-31",
+      "time": "11:00",
       "sport": "Sci Alpino",
       "title": "Ski alpin: Weltcup: Super-G uomini",
       "channel": "Eurosport 2 DE",
@@ -2507,10 +2487,20 @@
     },
     {
       "date": "2026-12-31",
-      "time": "11:00",
-      "sport": "Sci Alpino",
-      "title": "Ski alpin: Weltcup: Super-G uomini",
+      "time": "13:30",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
       "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:05",
+      "sport": "Calcio",
+      "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
+      "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "same_day_repeat"
@@ -2764,16 +2754,6 @@
       "country": "Ungheria",
       "source": "epg:Ungheria",
       "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "00:00",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: Vierschanzentournee: 1. Station: uomini (HS 137)",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "winter_off_hours"
     },
     {
       "date": "2026-12-30",

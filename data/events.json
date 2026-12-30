@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T02:50:39.743773Z",
+  "generated_at_utc": "2026-12-30T14:33:37.604798Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 169,
+  "count": 175,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -28,29 +28,6 @@
       ]
     },
     {
-      "id": "cricket:2026-12-30:australia-nuovazelanda",
-      "start_utc": "2026-12-29T23:00:00Z",
-      "end_utc_est": "2026-12-30T06:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "00:00",
-      "sport": "Cricket",
-      "competition": "New Zealand tour of Australia 2026/27 • Day 5",
-      "title": "Australia - Nuova Zelanda",
-      "home": "Australia",
-      "away": "Nuova Zelanda",
-      "venue": "Melbourne Cricket Ground",
-      "note": "Impianto: Melbourne Cricket Ground",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2026-12-30:canada-norvegia",
       "start_utc": "2026-12-29T23:00:00Z",
       "end_utc_est": "2026-12-30T01:35:00Z",
@@ -70,12 +47,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -150,7 +121,7 @@
       "home": "New York Rangers",
       "away": "Detroit Red Wings",
       "venue": "Madison Square Garden",
-      "note": "Record: New York Rangers (20-16-3) vs Detroit Red Wings (15-19-5) • Impianto: Madison Square Garden (New York)",
+      "note": "Record: New York Rangers (21-16-3) vs Detroit Red Wings (15-20-5) • Impianto: Madison Square Garden (New York)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -225,7 +196,7 @@
       "home": "Tampa Bay Lightning",
       "away": "Nashville Predators",
       "venue": "Benchmark International Arena",
-      "note": "Record: Tampa Bay Lightning (20-14-5) vs Nashville Predators (20-10-9) • Impianto: Benchmark International Arena (Tampa)",
+      "note": "Record: Tampa Bay Lightning (20-14-6) vs Nashville Predators (21-10-9) • Impianto: Benchmark International Arena (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -317,7 +288,7 @@
       "home": "Kansas Jayhawks",
       "away": "LSU New Orleans Privateers",
       "venue": "Allen Fieldhouse",
-      "note": "Record: #12 Kansas Jayhawks (11-2) vs LSU New Orleans Privateers (3-10) • Impianto: Allen Fieldhouse (Lawrence)",
+      "note": "Record: #12 Kansas Jayhawks (12-2) vs LSU New Orleans Privateers (3-11) • Impianto: Allen Fieldhouse (Lawrence)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -340,7 +311,7 @@
       "home": "Calgary Flames",
       "away": "San Jose Sharks",
       "venue": "Scotiabank Saddledome",
-      "note": "Record: Calgary Flames (15-20-4) vs San Jose Sharks (21-18-3) • Impianto: Scotiabank Saddledome (Calgary)",
+      "note": "Record: Calgary Flames (16-20-4) vs San Jose Sharks (21-19-3) • Impianto: Scotiabank Saddledome (Calgary)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -363,7 +334,7 @@
       "home": "Chicago Blackhawks",
       "away": "Vegas Golden Knights",
       "venue": "United Center",
-      "note": "Record: Chicago Blackhawks (14-21-2) vs Vegas Golden Knights (20-9-11) • Impianto: United Center (Chicago)",
+      "note": "Record: Chicago Blackhawks (14-22-2) vs Vegas Golden Knights (21-9-11) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -386,15 +357,9 @@
       "home": "Dallas Mavericks",
       "away": "Miami Heat",
       "venue": "American Airlines Center",
-      "note": "Record: Dallas Mavericks (19-11) vs Miami Heat (20-12) • Impianto: American Airlines Center (Dallas)",
+      "note": "Record: Dallas Mavericks (20-11) vs Miami Heat (20-13) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
@@ -423,13 +388,13 @@
           "channel_id": "italia_sky_sport_basket",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
@@ -463,7 +428,7 @@
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs",
       "venue": "FedExForum",
-      "note": "Record: Memphis Grizzlies (22-12) vs San Antonio Spurs (28-6) • Impianto: FedExForum (Memphis)",
+      "note": "Record: Memphis Grizzlies (22-13) vs San Antonio Spurs (29-6) • Impianto: FedExForum (Memphis)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -486,7 +451,7 @@
       "home": "Oklahoma City Thunder",
       "away": "Milwaukee Bucks",
       "venue": "Paycom Center",
-      "note": "Record: Oklahoma City Thunder (18-14) vs Milwaukee Bucks (5-28) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Record: Oklahoma City Thunder (19-14) vs Milwaukee Bucks (5-29) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -517,18 +482,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_magentasport_de",
@@ -562,7 +515,7 @@
       "home": "Oregon Ducks",
       "away": "Houston Cougars",
       "venue": "Alamodome",
-      "note": "Bowl/Playoff: Valero Alamo Bowl • Record: #17 Oregon Ducks (8-4) vs #18 Houston Cougars (9-3) • Impianto: Alamodome (San Antonio)",
+      "note": "Bowl/Playoff: Valero Alamo Bowl • Record: #17 Oregon Ducks (9-4) vs #18 Houston Cougars (9-4) • Impianto: Alamodome (San Antonio)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -597,7 +550,7 @@
       "home": "Colorado Avalanche",
       "away": "St. Louis Blues",
       "venue": "Ball Arena",
-      "note": "Record: Colorado Avalanche (22-10-5) vs St. Louis Blues (21-15-4) • Impianto: Ball Arena (Denver)",
+      "note": "Record: Colorado Avalanche (23-10-5) vs St. Louis Blues (21-16-4) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -605,12 +558,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -626,7 +573,7 @@
       "home": "Utah Mammoth",
       "away": "New Jersey Devils",
       "venue": "Delta Center",
-      "note": "Record: Utah Mammoth (20-15-5) vs New Jersey Devils (27-13-0) • Impianto: Delta Center (Salt Lake City)",
+      "note": "Record: Utah Mammoth (21-15-5) vs New Jersey Devils (27-14-0) • Impianto: Delta Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -649,7 +596,7 @@
       "home": "Seattle Kraken",
       "away": "Philadelphia Flyers",
       "venue": "Climate Pledge Arena",
-      "note": "Record: Seattle Kraken (15-14-7) vs Philadelphia Flyers (15-18-7) • Impianto: Climate Pledge Arena (Seattle)",
+      "note": "Record: Seattle Kraken (16-14-7) vs Philadelphia Flyers (15-19-7) • Impianto: Climate Pledge Arena (Seattle)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -672,7 +619,7 @@
       "home": "Utah Utes",
       "away": "Air Force Falcons",
       "venue": "Jon M. Huntsman Center",
-      "note": "Record: Utah Utes (7-6) vs Air Force Falcons (8-5) • Impianto: Jon M. Huntsman Center (Salt Lake City)",
+      "note": "Record: Utah Utes (7-7) vs Air Force Falcons (9-5) • Impianto: Jon M. Huntsman Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -695,7 +642,7 @@
       "home": "Anaheim Ducks",
       "away": "Toronto Maple Leafs",
       "venue": "Honda Center",
-      "note": "Record: Anaheim Ducks (19-18-3) vs Toronto Maple Leafs (12-21-7) • Impianto: Honda Center (Anaheim)",
+      "note": "Record: Anaheim Ducks (19-19-3) vs Toronto Maple Leafs (13-21-7) • Impianto: Honda Center (Anaheim)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -709,12 +656,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_2_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -730,7 +671,7 @@
       "home": "Portland Trail Blazers",
       "away": "Brooklyn Nets",
       "venue": "Moda Center",
-      "note": "Record: Portland Trail Blazers (17-15) vs Brooklyn Nets (12-20) • Impianto: Moda Center (Portland)",
+      "note": "Record: Portland Trail Blazers (18-15) vs Brooklyn Nets (12-21) • Impianto: Moda Center (Portland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -753,7 +694,7 @@
       "home": "Sacramento Kings",
       "away": "Philadelphia 76ers",
       "venue": "Golden 1 Center",
-      "note": "Record: Sacramento Kings (4-26) vs Philadelphia 76ers (21-11) • Impianto: Golden 1 Center (Sacramento)",
+      "note": "Record: Sacramento Kings (4-27) vs Philadelphia 76ers (22-11) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -782,15 +723,9 @@
       "home": "Los Angeles Lakers",
       "away": "Houston Rockets",
       "venue": "crypto.com Arena",
-      "note": "Record: Los Angeles Lakers (24-8) vs Houston Rockets (22-9) • Impianto: crypto.com Arena (Los Angeles)",
+      "note": "Record: Los Angeles Lakers (25-8) vs Houston Rockets (22-10) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
@@ -837,22 +772,16 @@
           "channel_id": "italia_sky_sport_basket",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_espn_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_6_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -902,13 +831,71 @@
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_1_nz",
           "tier": "pay",
           "pre_game_min": 45,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallanuoto:2026-12-30:croazia-italia",
+      "start_utc": "2026-12-30T08:30:00Z",
+      "end_utc_est": "2026-12-30T09:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "09:30",
+      "sport": "Pallanuoto",
+      "competition": "Sardinia Cup",
+      "title": "Italia - Croazia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallanuoto:2026-12-30:croaziadipallanuoto-italia",
+      "start_utc": "2026-12-30T08:30:00Z",
+      "end_utc_est": "2026-12-30T09:50:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "09:30",
+      "sport": "Pallanuoto",
+      "competition": "Pallanuoto",
+      "title": "Italia - Croazia di pallanuoto",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1346,7 +1333,7 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -1376,6 +1363,58 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-30:aofoinikassyrou-panioniosgssbetsson",
+      "start_utc": "2026-12-30T17:30:00Z",
+      "end_utc_est": "2026-12-30T19:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "AO Foinikas Syrou - Panionios GSS BETSSON",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "grecia_ert_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "grecia_ert_sports_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-30:hapoelhaifa-maccabinetanya",
+      "start_utc": "2026-12-30T17:45:00Z",
+      "end_utc_est": "2026-12-30T19:45:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "18:45",
+      "sport": "Calcio",
+      "competition": "Ligat ha'Al",
+      "title": "Hapoel Haifa - Maccabi Netanya",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "israele_sport_5_live",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1478,29 +1517,6 @@
       ]
     },
     {
-      "id": "basket:2026-12-30:bosnaroyal-romabasketball",
-      "start_utc": "2026-12-30T18:25:00Z",
-      "end_utc_est": "2026-12-30T20:30:00Z",
-      "date_rome": "2026-12-30",
-      "time_rome": "19:25",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "Bosna Royal - Roma Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_sky_sport_mix",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2026-12-30:basquetgirona-morabancandorra",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:35:00Z",
@@ -1524,6 +1540,75 @@
       ]
     },
     {
+      "id": "basket:2026-12-30:bosnaroyal-romabasketball",
+      "start_utc": "2026-12-30T18:30:00Z",
+      "end_utc_est": "2026-12-30T20:35:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:30",
+      "sport": "Basket",
+      "competition": "Eurocup",
+      "title": "Bosna Royal - Roma Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:bosnasarajevo-romabasketball",
+      "start_utc": "2026-12-30T18:30:00Z",
+      "end_utc_est": "2026-12-30T20:35:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:30",
+      "sport": "Basket",
+      "competition": "Eurocup • Giornata 12",
+      "title": "Bosna Sarajevo - Roma Basketball",
+      "home": "Bosna Sarajevo",
+      "away": "Roma Basketball",
+      "venue": "ZETRA ARENA",
+      "note": "Impianto: ZETRA ARENA",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2026-12-30:bcroma-kkbosna",
+      "start_utc": "2026-12-30T18:30:00Z",
+      "end_utc_est": "2026-12-30T20:35:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "19:30",
+      "sport": "Basket",
+      "competition": "Eurocup",
+      "title": "KK Bosna - BC Roma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_sky_sport_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "calcio:2026-12-30:hapoelbeersheva-maccabitelaviv",
       "start_utc": "2026-12-30T18:30:00Z",
       "end_utc_est": "2026-12-30T20:30:00Z",
@@ -1540,6 +1625,12 @@
       "broadcasts": [
         {
           "channel_id": "israele_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_live",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1623,7 +1714,7 @@
           "channel_id": "italia_sky_sport_max",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1898,13 +1989,13 @@
           "channel_id": "italia_sky_sport_basket",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "serbia_arena_sport_7_rs",
@@ -2195,7 +2286,7 @@
           "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "finlandia_v_sport_premium_fi",
@@ -2664,6 +2755,41 @@
       ]
     },
     {
+      "id": "pallavolo:2026-12-30:volleycoppaitaliaquartidifinale",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc_est": "2026-12-30T21:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "Coppa Italia SuperLega",
+      "title": "Coppa Italia: quarti di finale",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "pallavolo:2026-12-30:trento-verona",
       "start_utc": "2026-12-30T19:30:00Z",
       "end_utc_est": "2026-12-30T21:30:00Z",
@@ -2683,6 +2809,12 @@
           "tier": "free",
           "pre_game_min": 10,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_vbtv",
@@ -3006,7 +3138,7 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_2_mena",
@@ -3633,7 +3765,7 @@
       "home": "Phoenix Suns",
       "away": "Philadelphia 76ers",
       "venue": "Mortgage Matchup Center",
-      "note": "Record: Phoenix Suns (16-16) vs Philadelphia 76ers (21-11) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Record: Phoenix Suns (16-16) vs Philadelphia 76ers (22-11) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3732,7 +3864,7 @@
       "home": "Vancouver Canucks",
       "away": "Seattle Kraken",
       "venue": "Rogers Arena",
-      "note": "Record: Vancouver Canucks (8-31-2) vs Seattle Kraken (15-14-7) • Impianto: Rogers Arena (Vancouver)",
+      "note": "Record: Vancouver Canucks (8-31-2) vs Seattle Kraken (16-14-7) • Impianto: Rogers Arena (Vancouver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3755,7 +3887,7 @@
       "home": "Los Angeles Kings",
       "away": "Toronto Maple Leafs",
       "venue": "Crypto.com Arena",
-      "note": "Record: Los Angeles Kings (17-17-3) vs Toronto Maple Leafs (12-21-7) • Impianto: crypto.com Arena (Los Angeles)",
+      "note": "Record: Los Angeles Kings (17-17-3) vs Toronto Maple Leafs (13-21-7) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3784,7 +3916,7 @@
       "home": "Golden State Warriors",
       "away": "Houston Rockets",
       "venue": "Chase Center",
-      "note": "Record: Golden State Warriors (16-17) vs Houston Rockets (22-9) • Impianto: Chase Center (San Francisco)",
+      "note": "Record: Golden State Warriors (16-17) vs Houston Rockets (22-10) • Impianto: Chase Center (San Francisco)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4110,6 +4242,12 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "brasile_canal_goat_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "hong_kong_hoy_tv",
           "tier": "free",
           "pre_game_min": 0,
@@ -4261,6 +4399,12 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "brasile_canal_goat_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4398,7 +4542,7 @@
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs",
       "venue": "Spectrum Center",
-      "note": "Record: Charlotte Hornets (14-18) vs San Antonio Spurs (28-6) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Record: Charlotte Hornets (14-18) vs San Antonio Spurs (29-6) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4485,7 +4629,7 @@
       "home": "Detroit Red Wings",
       "away": "Carolina Hurricanes",
       "venue": "Little Caesars Arena",
-      "note": "Record: Detroit Red Wings (15-19-5) vs Carolina Hurricanes (30-6-3) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "Record: Detroit Red Wings (15-20-5) vs Carolina Hurricanes (30-6-3) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4549,7 +4693,7 @@
       "home": "Tampa Bay Lightning",
       "away": "Montréal Canadiens",
       "venue": "Benchmark International Arena",
-      "note": "Record: Tampa Bay Lightning (20-14-5) vs Montreal Canadiens (20-13-8) • Impianto: Benchmark International Arena (Tampa)",
+      "note": "Record: Tampa Bay Lightning (20-14-6) vs Montreal Canadiens (20-13-8) • Impianto: Benchmark International Arena (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4572,7 +4716,7 @@
       "home": "Vegas Golden Knights",
       "away": "St. Louis Blues",
       "venue": "T-Mobile Arena",
-      "note": "Record: Vegas Golden Knights (20-9-11) vs St. Louis Blues (21-15-4) • Impianto: T-Mobile Arena (Las Vegas)",
+      "note": "Record: Vegas Golden Knights (21-9-11) vs St. Louis Blues (21-16-4) • Impianto: T-Mobile Arena (Las Vegas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4607,7 +4751,7 @@
       "home": "Atlanta Hawks",
       "away": "Milwaukee Bucks",
       "venue": "State Farm Arena",
-      "note": "Record: Atlanta Hawks (19-13) vs Milwaukee Bucks (5-28) • Impianto: State Farm Arena (Atlanta)",
+      "note": "Record: Atlanta Hawks (19-13) vs Milwaukee Bucks (5-29) • Impianto: State Farm Arena (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4857,7 +5001,7 @@
       "home": "Utah Mammoth",
       "away": "Colorado Avalanche",
       "venue": "Rice-Eccles Stadium",
-      "note": "NHL Winter Classic • Record: Utah Mammoth (20-15-5) vs Colorado Avalanche (22-10-5) • Impianto: Rice-Eccles Stadium (Salt Lake City)",
+      "note": "NHL Winter Classic • Record: Utah Mammoth (21-15-5) vs Colorado Avalanche (23-10-5) • Impianto: Rice-Eccles Stadium (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4922,7 +5066,7 @@
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets",
       "venue": "Golden 1 Center",
-      "note": "Record: Sacramento Kings (4-26) vs Brooklyn Nets (12-20) • Impianto: Golden 1 Center (Sacramento)",
+      "note": "Record: Sacramento Kings (4-27) vs Brooklyn Nets (12-21) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5003,7 +5147,7 @@
       "home": "Calgary Flames",
       "away": "Winnipeg Jets",
       "venue": "Scotiabank Saddledome",
-      "note": "Record: Calgary Flames (15-20-4) vs Winnipeg Jets (20-16-5) • Impianto: Scotiabank Saddledome (Calgary)",
+      "note": "Record: Calgary Flames (16-20-4) vs Winnipeg Jets (20-16-5) • Impianto: Scotiabank Saddledome (Calgary)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5026,7 +5170,7 @@
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers",
       "venue": "Smoothie King Center",
-      "note": "Record: New Orleans Pelicans (8-26) vs Los Angeles Lakers (24-8) • Impianto: Smoothie King Center (New Orleans)",
+      "note": "Record: New Orleans Pelicans (8-26) vs Los Angeles Lakers (25-8) • Impianto: Smoothie King Center (New Orleans)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5049,7 +5193,7 @@
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat",
       "venue": "Paycom Center",
-      "note": "Record: Oklahoma City Thunder (18-14) vs Miami Heat (20-12) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Record: Oklahoma City Thunder (19-14) vs Miami Heat (20-13) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5081,6 +5225,12 @@
       "note": "Record: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1) • Impianto: Paycor Stadium (Cincinnati)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "francia_dazn_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "germania_rtl",
           "tier": "free",
@@ -5178,7 +5328,7 @@
       "home": "Dallas Stars",
       "away": "New York Rangers",
       "venue": "American Airlines Center",
-      "note": "Record: Dallas Stars (22-13-3) vs New York Rangers (20-16-3) • Impianto: American Airlines Center (Dallas)",
+      "note": "Record: Dallas Stars (22-13-3) vs New York Rangers (21-16-3) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5732,6 +5882,18 @@
       "note": "",
       "validation": "quorum_live",
       "broadcasts": [
+        {
+          "channel_id": "brasile_canal_goat_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_xsports_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
@@ -6296,6 +6458,18 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "brasile_canal_goat_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_xsports_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6497,6 +6671,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_football",
           "tier": "pay",
           "pre_game_min": 15,
@@ -6588,7 +6768,7 @@
       "home": "Nashville Predators",
       "away": "Florida Panthers",
       "venue": "Bridgestone Arena",
-      "note": "Record: Nashville Predators (20-10-9) vs Florida Panthers (23-11-5) • Impianto: Bridgestone Arena (Nashville)",
+      "note": "Record: Nashville Predators (21-10-9) vs Florida Panthers (23-11-5) • Impianto: Bridgestone Arena (Nashville)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6879,9 +7059,15 @@
       "home": "Chicago Blackhawks",
       "away": "Boston Bruins",
       "venue": "United Center",
-      "note": "Record: Chicago Blackhawks (14-21-2) vs Boston Bruins (21-17-1) • Impianto: United Center (Chicago)",
+      "note": "Record: Chicago Blackhawks (14-22-2) vs Boston Bruins (21-17-1) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_ontario",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "danimarca_tv3_sport_dk",
           "tier": "pay",
@@ -6972,7 +7158,7 @@
       "home": "Anaheim Ducks",
       "away": "New Jersey Devils",
       "venue": "Honda Center",
-      "note": "Record: Anaheim Ducks (19-18-3) vs New Jersey Devils (27-13-0) • Impianto: Honda Center (Anaheim)",
+      "note": "Record: Anaheim Ducks (19-19-3) vs New Jersey Devils (27-14-0) • Impianto: Honda Center (Anaheim)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7001,7 +7187,7 @@
       "home": "San Jose Sharks",
       "away": "Philadelphia Flyers",
       "venue": "SAP Center at San Jose",
-      "note": "Record: San Jose Sharks (21-18-3) vs Philadelphia Flyers (15-18-7) • Impianto: SAP Center at San Jose",
+      "note": "Record: San Jose Sharks (21-19-3) vs Philadelphia Flyers (15-19-7) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7024,7 +7210,7 @@
       "home": "Washington Wizards",
       "away": "San Antonio Spurs",
       "venue": "Capital One Arena",
-      "note": "Record: Washington Wizards (12-21) vs San Antonio Spurs (28-6) • Impianto: Capital One Arena (Washington)",
+      "note": "Record: Washington Wizards (12-21) vs San Antonio Spurs (29-6) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
