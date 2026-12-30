@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T14:33:37.604798Z",
+  "generated_at_utc": "2026-12-30T17:27:40.269016Z",
   "sample_count": 278,
   "rejected": [
     {
@@ -506,16 +506,6 @@
       "date": "2026-12-30",
       "time": "20:30",
       "sport": "Calcio",
-      "title": "Premier League, Diretta Gol 18a giornata",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "sport": "Calcio",
       "title": "Premier League",
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
@@ -580,16 +570,6 @@
       "channel": "Sky Sports Cricket",
       "country": "Inghilterra",
       "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "13:00",
-      "sport": "Football Americano",
-      "title": "Athlitika / Calcio",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
       "reason": "strict_no_fixture"
     },
     {
@@ -753,6 +733,26 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Atalanta - Mjällby",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:45",
+      "sport": "Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2026-12-30",
       "time": "18:30",
       "sport": "Ciclismo",
@@ -830,26 +830,6 @@
       "channel": "HBO Max IT",
       "country": "Italia",
       "source": "oasport_rss",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "12:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 4 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "12:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 4 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
       "reason": "venue_or_session_mismatch"
     },
     {
@@ -998,6 +978,26 @@
       "sport": "Biathlon & Fondo",
       "title": "Sci di Fondo: Les Rousses: Sprint a tecnica classica",
       "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Oberstdorf: HS137 uomini",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "17:45",
+      "sport": "Ciclismo",
+      "title": "UCI Ciclocross: Coppa del mondo: Besançon: Donne",
+      "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -2256,26 +2256,6 @@
       "reason": "no_calendar_slot_today"
     },
     {
-      "date": "2026-12-30",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 4 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 1",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Pool Taom Pro Cup Day 4 - Newcastle Under-Lyme",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "same_day_repeat"
-    },
-    {
       "date": "2026-12-31",
       "time": "22:20",
       "sport": "Tennis",
@@ -2500,6 +2480,26 @@
       "time": "09:05",
       "sport": "Calcio",
       "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "11:55",
+      "sport": "Calcio",
+      "title": "Fußball: Premier League: 17. Spieltag: Hull City – Liverpool FC",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Fußball: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
