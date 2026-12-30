@@ -16,6 +16,7 @@ defaults:
 
 # Parole chiave universali che indicano SEMPRE replica, sintesi, pre/post, magazine o non-diretta.
 global_block_keywords:
+  - "fiba world basketball"
   - "replica"
   - "differita"
   - "replay"
@@ -297,17 +298,15 @@ sports:
       - "basketball/wnba"
     official_feeds: ["euroleague_api", "lba_italy"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    # Basketball Champions League (BCL) e LBA restano ATTIVE — bloccate BSL Turchia, NBL Australia, Win2Day Austria e BBL Germania
+    # Rimosse le squadre tedesche che giocano anche EuroCup (Ulm, Chemnitz)
     extra_block_keywords:
       - "easycredit bbl"
       - "basketball bundesliga"
       - "bbl germania"
       - "veolia towers"
       - "hamburg towers"
-      - "ratiopharm ulm"
       - "telekom baskets"
       - "brose bamberg"
-      - "niners chemnitz"
       - "riesen ludwigsburg"
       - "ewe baskets"
       - "rasta vechta"
@@ -343,7 +342,7 @@ sports:
       - "illawarra hawks"
       - "new zealand breakers"
       - "nz breakers"
-    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "eurocup", "basketball champions league", "acb", "lba", "legabasket", "serie a basket", "serie a sisalclub", "sisalclub", "serie a unipol", "lba tv"]
+    epg_keywords: ["basket", "basketball", "baloncesto", "koszykówka", "košarka", "kosarka", "euroleague", "eurolega", "eurocup", "basketball champions league", "acb", "lba", "legabasket", "serie a basket", "serie a sisalclub", "sisalclub", "serie a unipol", "lba tv", "lnp pass"]
 
   Football Americano:
     policy: "strict"
@@ -362,9 +361,9 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api", "iihf_u20"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler", "shl", "svenska hockeyligan"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "world juniors", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "svenska hockeyligan", "world juniors", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
 
   Baseball:
     policy: "strict"
@@ -412,7 +411,7 @@ sports:
     espn_leagues: ["tennis/atp", "tennis/wta"]
     official_feeds: ["atp_wta_calendar"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["tennis", "tenis", "atp", "wta", "grand slam", "australian open", "roland garros", "wimbledon", "us open", "davis cup", "cupa davis", "six kings slam", "six kings"]
+    epg_keywords: ["tennis", "tenis", "atp", "wta", "grand slam", "australian open", "roland garros", "wimbledon", "us open", "davis cup", "cupa davis", "six kings slam", "six kings", "united cup"]
 
   Golf:
     policy: "calendar_venue"
@@ -553,3 +552,66 @@ sports:
     trusted_tv_sources: ["oasport"]
     extra_block_keywords: ["mascalzone latino"]
     epg_keywords: ["vela", "sailing", "sailgp", "sail gp", "america's cup"]
+
+# Descrizioni sintetiche per competizione (mostrate automaticamente sotto ogni evento)
+competition_descriptions:
+  "Serie A": "Massimo campionato italiano di calcio • 20 squadre"
+  "Serie BKT": "Campionato cadetto italiano di calcio • In chiaro all'estero su Destination Calcio"
+  "Serie C NOW": "Terza serie italiana di calcio professionistico"
+  "Premier League": "Massimo campionato inglese di calcio • 20 squadre"
+  "EFL Championship": "Seconda divisione inglese di calcio • 24 squadre"
+  "Scottish Premiership": "Massimo campionato scozzese di calcio"
+  "NIFL Premiership": "Massimo campionato nordirlandese di calcio"
+  "Cymru Premier": "Massimo campionato gallese di calcio"
+  "Liga Portugal": "Massimo campionato portoghese di calcio"
+  "Saudi Pro League": "Massimo campionato saudita di calcio"
+  "Jupiler Pro League": "Massimo campionato belga di calcio"
+  "Ligat ha'Al": "Massimo campionato israeliano di calcio"
+  "Leumit League": "Seconda divisione israeliana di calcio"
+  "Taca de Portugal": "Coppa nazionale portoghese di calcio"
+  "Taça de Portugal": "Coppa nazionale portoghese di calcio"
+  "NBA G League": "Lega di sviluppo ufficiale della NBA"
+  "NBA": "Regular Season del massimo campionato nordamericano di basket"
+  "NCAA Basket Femminile": "Basket universitario femminile statunitense (Division I)"
+  "NCAA Basket": "Basket universitario statunitense (Division I)"
+  "Eurolega": "Principale competizione europea per club di basket"
+  "Eurocup": "Seconda coppa europea per club di basket"
+  "Basketball Champions League": "Coppa europea per club organizzata dalla FIBA"
+  "Serie A SisalClub": "Massimo campionato italiano di basket maschile"
+  "Serie A2 LNP": "Seconda serie italiana di basket maschile"
+  "Liga Endesa": "Massimo campionato spagnolo di basket • 4 quarti da 10 min"
+  "LNB Pro A": "Massimo campionato francese di basket"
+  "NFL": "Massimo campionato professionistico USA di football americano"
+  "NCAA Football": "Football americano universitario USA (Bowl / Playoff CFP)"
+  "NHL": "Massimo campionato nordamericano di hockey su ghiaccio"
+  "Mondiali Hockey U20": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min"
+  "Coppa Spengler": "Storico torneo natalizio a inviti di hockey su ghiaccio • Davos (SUI)"
+  "ICE Hockey League": "Lega mitteleuropea di hockey con Milano HC, Bolzano e Val Pusteria"
+  "SHL": "Svenska Hockeyligan • massimo campionato svedese di hockey"
+  "EIHL": "Elite Ice Hockey League • massimo campionato britannico di hockey"
+  "Big Bash League": "Campionato australiano di cricket in formato rapido T20"
+  "Super Smash": "Campionato neozelandese di cricket T20"
+  "T20 Internazionale": "Match internazionale di cricket formato T20 (20 over per squadra)"
+  "Test Series": "Test match internazionale di cricket su più giornate"
+  "Coppa Italia SuperLega": "Coppa nazionale di pallavolo maschile (eliminazione diretta)"
+  "SuperLega": "Massimo campionato italiano di pallavolo maschile"
+  "Coppa Italia A1 Femminile": "Coppa nazionale di pallavolo femminile"
+  "Serie A1 Femminile": "Massimo campionato italiano di pallavolo femminile"
+  "PlusLiga": "Massimo campionato polacco di pallavolo maschile"
+  "Sardinia Cup": "Torneo internazionale di pallanuoto maschile"
+  "Mondiali PDC": "Campionato Mondiale di freccette PDC • Alexandra Palace, Londra"
+  "Six Kings Slam": "Torneo esibizione di tennis a inviti • Riad"
+  "United Cup": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney"
+  "4 Trampolini": "Vierschanzentournee • storico circuito di salto con gli sci tra DE e AT"
+  "World Team Challenge": "Classica esibizione natalizia di biathlon • Veltins-Arena, Schalke"
+  "Superprestige": "Storico circuito belga di ciclocross a punti • ~50-60 min"
+  "X2O Trofee": "Trofeo belga di ciclocross a tempo cumulativo • ~50-60 min"
+  "Coppa del Mondo di Ciclocross": "Tappa ufficiale UCI di Coppa del Mondo di ciclocross"
+  "Coppa del Mondo • Gosau": "Tappa di Coppa del Mondo FIS di Sci Alpino • Dachstein West / Gosau"
+  "Coppa del Mondo • Bormio": "Tappa di Coppa del Mondo FIS di Sci Alpino • Pista Stelvio, Bormio"
+  "Dakar 2027": "Rally raid internazionale a tappe quotidiane"
+  "WRC": "Campionato Mondiale Rally FIA"
+  "FIM X-Trial": "Campionato Mondiale indoor di trial"
+  "Top 14": "Massimo campionato francese di rugby"
+  "Premiership": "Massimo campionato inglese di rugby"
+  "United Rugby Championship": "Lega internazionale di rugby con Benetton Treviso e Zebre"
