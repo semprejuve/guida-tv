@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T17:27:40.269016Z",
+  "generated_at_utc": "2026-12-30T17:34:05.381838Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 175,
+  "count": 176,
   "events": [
     {
       "id": "basket:2026-12-30:delawarestatehornets-rutgersscarletknights",
@@ -1387,6 +1387,29 @@
           "pre_game_min": 0,
           "source_kind": "editorial"
         },
+        {
+          "channel_id": "grecia_ert_sports_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2026-12-30:athlitikapallavolo",
+      "start_utc": "2026-12-30T17:30:00Z",
+      "end_utc_est": "2026-12-30T19:30:00Z",
+      "date_rome": "2026-12-30",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "Athlitika / Pallavolo",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
         {
           "channel_id": "grecia_ert_sports_3",
           "tier": "free",
