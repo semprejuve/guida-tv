@@ -41,7 +41,6 @@ TRUSTED_USA_DOMAINS = {
     "nfl.com", "nba.com", "nhl.com", "mlb.com",
 }
 
-# Blocca Hoops Rumors, betting, fantasy, podcast, chat abbonati e rumore non editoriale
 BAD_USA_RE = re.compile(
     r"(?:hoopsrumors\.com|hoops\s+rumors|/betting/|/podcast/|/podcasts/|"
     r"\b(?:codic[ei]\s+sconto|promo\s+code|bonus\s+code|betting\s+promo\w*|sportsbooks?|coupon|black\s+friday|"
@@ -57,7 +56,7 @@ BAD_USA_RE = re.compile(
     re.I,
 )
 
-# Esclude gli aggiornamenti infortuni di routine (che stanno già in Fantasy USA!)
+# Infortuni di routine restano esclusivamente nella tab Fantasy USA
 _INJURY_NOISE_RE = re.compile(
     r"\b(?:injury\s+report|injury\s+update|injured\s+reserve|on\s+ir\b|placed\s+on\s+ir|"
     r"ruled\s+out|out\s+(?:indefinitely|for\s+the\s+season|tonight|wednesday|thursday|friday|saturday|sunday|monday|tuesday|\d+\s+weeks?)|"
@@ -72,7 +71,6 @@ _INJURY_NOISE_RE = re.compile(
     re.I,
 )
 
-# Premia storie, curiosità, analisi "perché ha vinto/perso", preview, statistiche e mercato macro
 USA_QUALITY_BOOST_RE = re.compile(
     r"\b(?:why|how|inside|story|history|legacy|rivalry|rivalit\w*|curiosit\w*|anecdote|retroscena|"
     r"breakdown|analysis|analisi|preview|anteprima|prediction|matchup|stats|statistiche|analytics|"
@@ -165,30 +163,30 @@ def _event_cap_key(item):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("🇺🇸 Aggiorno Sport USA (Storie, Analisi, Preview, Curiosità, Stats & Mercato Macro — zero infortuni di routine)...")
+    print("🇺🇸 Aggiorno Sport USA (IT/EU/USA, zero Hoops Rumors & infortuni di routine, traduzioni IT curate)...")
     sources = [
-        # --- ITALIA (IT originale) ---
-        ("Huddle Magazine", "https://www.huddle.org/feed/", "🏈 NFL", False, False),
+        # --- ITALIA ---
+        ("Huddle Magazine", "https://www.huddle.org/feed/", "🏈 NFL", False, True),
         ("GN Play.it USA", "https://news.google.com/rss/search?q=" + quote_plus('site:playitusa.com (NBA OR NFL OR MLB OR NHL OR NCAA) when:10d') + "&hl=it&gl=IT&ceid=IT:it", "", True, False),
         ("GN NBAPassion", "https://news.google.com/rss/search?q=" + quote_plus('site:nbapassion.com NBA when:7d') + "&hl=it&gl=IT&ceid=IT:it", "🏀 NBA", True, False),
         ("GN Dunkest NBA", "https://news.google.com/rss/search?q=" + quote_plus('site:dunkest.com NBA -cup -prezzi -"consigli nba giornata" when:7d') + "&hl=it&gl=IT&ceid=IT:it", "🏀 NBA", True, False),
         ("GN PianetaBasket NBA", "https://news.google.com/rss/search?q=" + quote_plus('site:pianetabasket.com NBA when:5d') + "&hl=it&gl=IT&ceid=IT:it", "🏀 NBA", True, False),
-        # --- EUROPA: FR (tradotta IT — ottime storie & curiosità NBA!) ---
+        # --- EUROPA: FR ---
         ("BasketUSA", "https://www.basketusa.com/feed/", "🏀 NBA", False, False),
         ("TrashTalk", "https://trashtalk.co/feed/", "🏀 NBA", False, False),
-        # --- EUROPA: ES (tradotta IT) ---
+        # --- EUROPA: ES ---
         ("GN Marca USA", "https://news.google.com/rss/search?q=" + quote_plus('site:marca.com (NBA OR NFL OR MLB OR NHL) -lesion -baja when:6d') + "&hl=es&gl=ES&ceid=ES:es", "", True, False),
         ("GN AS USA", "https://news.google.com/rss/search?q=" + quote_plus('site:as.com (NBA OR NFL OR MLB OR NHL) -lesion -baja when:6d') + "&hl=es&gl=ES&ceid=ES:es", "", True, False),
         ("GN Gigantes NBA", "https://news.google.com/rss/search?q=" + quote_plus('site:gigantes.com NBA -lesion when:6d') + "&hl=es&gl=ES&ceid=ES:es", "🏀 NBA", True, False),
-        # --- EUROPA: DE (tradotta IT — forte su NFL/NHL/NBA!) ---
+        # --- EUROPA: DE ---
         ("GN ran.de NFL/NBA", "https://news.google.com/rss/search?q=" + quote_plus('site:ran.de (NFL OR NBA OR NHL) -verletzt when:6d') + "&hl=de&gl=DE&ceid=DE:de", "", True, False),
         ("GN SPORT1 USA", "https://news.google.com/rss/search?q=" + quote_plus('site:sport1.de (NFL OR NBA OR NHL OR MLB) -verletzt when:6d') + "&hl=de&gl=DE&ceid=DE:de", "", True, False),
         ("GN SPOX / kicker USA", "https://news.google.com/rss/search?q=" + quote_plus('(site:spox.com OR site:kicker.de) (NFL OR NBA OR NHL) -verletzt when:6d') + "&hl=de&gl=DE&ceid=DE:de", "", True, False),
-        # --- EUROPA: UK (EN originale!) ---
+        # --- EUROPA: UK ---
         ("Sky Sports UK", "https://www.skysports.com/rss/12040", "", False, False),
         ("The Guardian • NFL", "https://www.theguardian.com/sport/nfl/rss", "🏈 NFL", False, False),
         ("The Guardian • US Sport", "https://www.theguardian.com/us/sport/rss", "", False, False),
-        # --- NORD AMERICA: Storytelling, Analisi, Statistiche, Preview, Mercato Macro (EN originale!) ---
+        # --- NORD AMERICA ---
         ("GN The Ringer USA", "https://news.google.com/rss/search?q=" + quote_plus('site:theringer.com (NBA OR NFL OR MLB OR NHL) when:10d') + "&hl=en-US&gl=US&ceid=US:en", "", True, False),
         ("CBS Sports • NFL", "https://www.cbssports.com/rss/headlines/nfl/", "🏈 NFL", False, False),
         ("CBS Sports • NBA", "https://www.cbssports.com/rss/headlines/nba/", "🏀 NBA", False, False),
@@ -203,7 +201,7 @@ def aggiorna():
         ("Baseball Prospectus", "https://www.baseballprospectus.com/feed/", "⚾ MLB", False, False),
         ("MLB.com", "https://www.mlb.com/feeds/news/rss.xml", "⚾ MLB", False, True),
         ("Sportsnet CA", "https://www.sportsnet.ca/feed/", "", False, False),
-        ("GN ESPN Analisi & Storie", "https://news.google.com/rss/search?q=" + quote_plus('site:espn.com (MLB OR NHL OR NBA OR NFL) (why OR breakdown OR stats OR preview OR history OR trade OR rankings OR takeaways) -injury -"fantasy" when:6d') + "&hl=en-US&gl=US&ceid=US:en", "", True, False),
+        ("GN ESPN Analisi & Storie", "https://news.google.com/rss/search?q=" + quote_plus('site:espn.com (MLB OR NHL OR NBA OR NFL) (why OR breakdown OR stats OR preview OR history OR trade OR rankings OR takeaways) -injury -fantasy when:6d') + "&hl=en-US&gl=US&ceid=US:en", "", True, False),
         ("The Athletic • NHL", "https://www.nytimes.com/athletic/rss/nhl/", "🏒 NHL", False, False),
         ("The Athletic • MLB", "https://www.nytimes.com/athletic/rss/mlb/", "⚾ MLB", False, False),
         ("The Athletic • NFL", "https://www.nytimes.com/athletic/rss/nfl/", "🏈 NFL", False, False),
@@ -242,7 +240,6 @@ def aggiorna():
         desc_c = clean_desc(it["desc"], title, it["source"], max_len=350)
         if BAD_USA_RE.search(f"{url} {it['source']} {title} {desc_c}"):
             continue
-        # Via infortuni di routine (restano solo in Fantasy USA!)
         if _INJURY_NOISE_RE.search(title):
             continue
         cat = it.get("_cat_hint") or _categorizza(title, desc_c, url)
@@ -250,28 +247,29 @@ def aggiorna():
             continue
         tier_pts = max((v for k, v in _TIER_USA.items() if k.lower() in it["source"].lower()), default=15)
         lang = detect_lang(title, url=url, source=it["source"])
-        skip_tr = lang in ("it", "en")
         score = (
-            tier_pts
+            (35 if not it.get("_is_gn") else 0)
+            + tier_pts
             + (18 if lang == "it" else (12 if lang in ("fr", "es", "de") else 6))
             + (24 if USA_QUALITY_BOOST_RE.search(f"{title} {desc_c}") else 0)
-            + (20 if len(desc_c) >= 70 else (6 if desc_c else 0))
+            + (22 if len(desc_c) >= 65 else (6 if desc_c else 0))
         )
         candidates.append({
             "_raw_title": title, "_raw_desc": desc_c, "url": url, "fonte": it["source"],
             "categoria": cat, "italia": is_italia_news(title, strict=True),
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
-            "_score": score, "_lang": lang, "_skip_tr": skip_tr,
+            "_score": score, "_lang": lang, "_is_it": (lang == "it"), "_is_gn": it.get("_is_gn", False),
         })
 
-    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
+    # Priorità ai feed diretti (con introduzione!) durante selezione e deduplica
+    candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["_raw_desc"]) >= 55 else 0, x["_score"], x["ts"]), reverse=True)
     translated, seen_u = [], set()
     for item in candidates:
         if item["url"] in seen_u:
             continue
         seen_u.add(item["url"])
         t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
-        tr_t = t_raw if item["_skip_tr"] else translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
+        tr_t = t_raw if item["_is_it"] else translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
         tr_d = d_raw if (not d_raw or not should_translate(d_raw, url=item["url"], source=item["fonte"])) else translate_text(d_raw, transl_cache, url=item["url"], source=item["fonte"])
         translated.append({
             "titolo": tr_t, "titolo_orig": "" if tr_t == t_raw else t_raw, "riassunto": tr_d,
@@ -304,7 +302,7 @@ def aggiorna():
             break
 
     picked.sort(key=lambda x: x["ts"], reverse=True)
-    enrich_missing_summaries(picked, max_fetch=24, transl_cache=transl_cache)
+    enrich_missing_summaries(picked, max_fetch=30, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(picked), "notizie": picked})
-    print(f"🇺🇸 Salvate {len(picked)} notizie Sport USA (generali/curiosità/analisi/stats, EN invariato) in {OUTPUT_FILE}")
+    print(f"🇺🇸 Salvate {len(picked)} notizie Sport USA (tradotte IT con cura) in {OUTPUT_FILE}")
