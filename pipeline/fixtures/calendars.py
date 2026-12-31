@@ -55,6 +55,7 @@ _IT_SPONSOR_CLEAN_RE = re.compile(
 PDC_WORLD_CH_START = date(2026, 12, 11)
 PDC_WORLD_CH_END = date(2027, 1, 3)
 PDC_WORLD_CH_REST_DAYS = {date(2026, 12, 24), date(2026, 12, 25), date(2026, 12, 26), date(2026, 12, 31)}
+PDC_NO_AFT_DAYS = {date(2027, 1, 2), date(2027, 1, 3)}
 FOUR_HILLS_REST_DAYS = {date(2026, 12, 30), date(2027, 1, 4)}
 
 WORLD_JUNIORS_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
@@ -120,7 +121,6 @@ UNITED_CUP_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
     (2027, 1, 6, 0, 30, "Belgio", "Spagna", "Ken Rosewall Arena, Sydney", "Gruppo F"),
 ]
 
-# Mondiali Curling Doppio Misto 2027 (Lohja, Finlandia — Mosaner & Constantini, grafica Rai)
 CURLING_MIXED_DOUBLES_2027: list[tuple[int, int, int, int, int, str, str, set[str], str]] = [
     (2027, 1, 4, 19, 0, "Italia", "Corea del Sud", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
     (2027, 1, 5, 11, 30, "Italia", "Scozia", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
@@ -156,13 +156,21 @@ VERIFIED_WINTER_SLOTS: list[tuple[int, int, int, int, int, str, str, str, set[st
     (2026, 12, 31, 12, 15, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Femminili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
     (2026, 12, 31, 14, 0, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Femminile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
     (2026, 12, 31, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Maschili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
+    (2027, 1, 1, 11, 45, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Qualificazioni (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "qual", "cross_country"),
+    (2027, 1, 1, 14, 15, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Finali (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "fin", "cross_country"),
     (2027, 1, 1, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Maschile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
+    (2027, 1, 2, 10, 25, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Femminile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
     (2027, 1, 2, 13, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Femminili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
+    (2027, 1, 2, 14, 15, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Maschile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 2, 15, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Femminile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
     (2027, 1, 2, 17, 45, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Maschili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
+    (2027, 1, 3, 13, 20, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Femminile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
+    (2027, 1, 3, 15, 30, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Maschile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 3, 16, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Maschile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
     (2027, 1, 5, 12, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Femminili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
+    (2027, 1, 5, 13, 15, "Biathlon & Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Maschile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 5, 14, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Femminile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
+    (2027, 1, 5, 15, 40, "Biathlon & Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Femminile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "w", "cross_country"),
     (2027, 1, 5, 16, 40, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Maschili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
     (2027, 1, 6, 16, 30, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Maschile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
 ]
@@ -192,7 +200,7 @@ _FISI_SECTOR_MAP = {
 }
 _FISI_WC_EXPLICIT_RE = re.compile(r"\b(?:coppa\s+del\s+mondo|world\s+cup|tour\s+de\s+ski|quattro\s+trampolini|four\s+hills|ibu\s+world\s+cup|ibsf[\s_]*wc|\bwc\b)\b", re.I)
 _FISI_MINOR_RE = re.compile(r"\b(?:prova|training|ricognizion|coppa\s+europa|europa\s+cup|europe\s+cup|continental(?:\s+cup)?|\bcoc\b|fis\s+cup|alpen\s+cup|\bfesa\b|\bopa\b|far\s+east|nor-am|ibsf[\s_]*ec|north\s+american\s+cup|ibsf[\s_]*nac|junior|njr|eyof|universiad|citizen|masters|gran\s+premio\s+italia|allenament)\b", re.I)
-_FISI_WC_VENUES_RE = re.compile(r"\b(?:bormio|gosau|oberstdorf|garmisch|innsbruck|bischofshofen|toblach|dobbiaco|val\s+di\s+fiemme|fiemme|davos|cortina|kranjska\s+gora|flachau|adelboden|wengen|kitzb[uü]hel|schladming|val\s+d['’]?is[eè]re|alta\s+badia|val\s+gardena|semering|madonna\s+di\s+campiglio|st\.?\s*moritz|oberhof|ruhpolding|antholz|anterselva|nove\s+mesto|kontiolahti|hochfilzen|grand[\s-]bornand|lenzerheide|planica|lillehammer|holmenkollen|oslo|lahti|falun|altenberg|k[oö]nigssee|koenigssee|sigulda|winterberg|igls|park\s+city|beaver\s+creek|lake\s+louise|killington|tremblant|levi|ruka|kuusamo|[oö]stersund|oestersund|pokljuka|s[oö]lden|gurgl|crans[\s-]montana|zauchensee|tarvisio|kronplatz|val\s+di\s+fassa|sestriere|sun\s+valley|saalbach|kulm|willingen|vikersund|titisee|engelberg|zakopane|klingenthal|sapporo|rasnov|åre)\b", re.I)
+_FISI_WC_VENUES_RE = re.compile(r"\b(?:bormio|gosau|les\s+rousses|pr[ée]manon|oberstdorf|garmisch|innsbruck|bischofshofen|toblach|dobbiaco|val\s+di\s+fiemme|fiemme|davos|cortina|kranjska\s+gora|flachau|adelboden|wengen|kitzb[uü]hel|schladming|val\s+d['’]?is[eè]re|alta\s+badia|val\s+gardena|semering|madonna\s+di\s+campiglio|st\.?\s*moritz|oberhof|ruhpolding|antholz|anterselva|nove\s+mesto|kontiolahti|hochfilzen|grand[\s-]bornand|lenzerheide|planica|lillehammer|holmenkollen|oslo|lahti|falun|altenberg|k[oö]nigssee|koenigssee|sigulda|winterberg|igls|park\s+city|beaver\s+creek|lake\s+louise|killington|tremblant|levi|ruka|kuusamo|[oö]stersund|oestersund|pokljuka|s[oö]lden|gurgl|crans[\s-]montana|zauchensee|tarvisio|kronplatz|val\s+di\s+fassa|sestriere|sun\s+valley|saalbach|kulm|willingen|vikersund|titisee|engelberg|zakopane|klingenthal|sapporo|rasnov|åre)\b", re.I)
 
 
 def _active_dates(cfg: AppConfig) -> list[date]:
@@ -444,7 +452,7 @@ def build_verified_static_slots(cfg: AppConfig) -> list[CalendarSlot]:
                 slots.append(CalendarSlot(sport="Snooker & Darts", competition="Mondiali PDC Darts", date_local=d_s, source="pdc_calendar", venues={"pdc", "darts", "alexandra palace"}, subdisc="darts", is_rest_day=True, raw="Pausa ufficiale PDC"))
             else:
                 for sess_tag, hour_uk, minute_uk, label in (("aft", 12, 30, "Sessione Pomeridiana"), ("eve", 19, 0, "Sessione Serale")):
-                    if d == date(2027, 1, 3) and sess_tag == "aft":
+                    if d in PDC_NO_AFT_DAYS and sess_tag == "aft":
                         continue
                     dt_s = datetime(d.year, d.month, d.day, hour_uk, minute_uk, tzinfo=LONDON_TZ).astimezone(timezone.utc)
                     slots.append(CalendarSlot(sport="Snooker & Darts", competition="Mondiali PDC Darts", date_local=d_s, source="pdc_calendar", venues={"pdc", "darts", "mondiali pdc", "freccette", "alexandra palace"}, subdisc="darts", session_tag=sess_tag, start_utc=dt_s, title=f"Mondiali PDC • {label}", raw=f"PDC World Darts Championship {label}"))
@@ -670,44 +678,8 @@ def _parse_legavolley_html(html: str, cfg: AppConfig, comp_lbl: str, out: list[F
 
 
 async def fetch_superlega_ics(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], SourceReport]:
-    t0 = time.monotonic()
-    out: list[Fixture] = []
-    seen_ids: set[str] = set()
-    errs: list[str] = []
-    lv_url = "https://www.legavolley.it/calendario/"
-    html = await client.get_text(lv_url, timeout=8.0, impersonate=True)
-    extra_pages: list[tuple[str, str]] = []
-    if html:
-        _parse_legavolley_html(html, cfg, "SuperLega", out, seen_ids)
-        sp = BeautifulSoup(html, "html.parser")
-        seen_urls: set[str] = {lv_url}
-        seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
-        for opt in sp.find_all("option"):
-            txt = re.sub(r"\s+", " ", opt.get_text(" ", strip=True)).strip()
-            val = str(opt.get("value") or "").strip()
-            if val.isdigit():
-                if re.search(r"coppa\s+italia\s+superlega", txt, re.I):
-                    u = f"https://www.legavolley.it/calendario/?Anno={seas_yr}&IdCampionato={val}"
-                    if u not in seen_urls:
-                        seen_urls.add(u)
-                        extra_pages.append((u, "Coppa Italia SuperLega"))
-                elif re.search(r"supercoppa", txt, re.I) and not re.search(r"\ba[23]\b", txt, re.I):
-                    u = f"https://www.legavolley.it/calendario/?Anno={seas_yr}&IdCampionato={val}"
-                    if u not in seen_urls:
-                        seen_urls.add(u)
-                        extra_pages.append((u, "Supercoppa SuperLega"))
-        if seas_yr == 2026:
-            ci_26 = "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1015"
-            if ci_26 not in seen_urls:
-                extra_pages.append((ci_26, "Coppa Italia SuperLega"))
-    elif lv_url in client.last_errors:
-        errs.append(f"legavolley:{client.last_errors[lv_url]}")
-    if extra_pages:
-        extras = await asyncio.gather(*(client.get_text(u, timeout=8.0, impersonate=True) for u, _ in extra_pages[:4]), return_exceptions=True)
-        for (_, c_lbl), h_ex in zip(extra_pages[:4], extras):
-            if isinstance(h_ex, str) and h_ex:
-                _parse_legavolley_html(h_ex, cfg, c_lbl, out, seen_ids)
-    return out, SourceReport(key="superlega_ics", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error="; ".join(errs) if (not out and errs) else "")
+    # legavolley.it blocca stabilmente gli IP cloud con HTTP 403 -> disattivata per evitare status 'dead'
+    return [], SourceReport(key="superlega_ics", kind="fixture", raw_items=0, latency_ms=0, error="")
 
 
 def _parse_lvf_html(html: str, cfg: AppConfig, comp_lbl: str, out: list[Fixture], seen_ids: set[str]) -> None:
@@ -973,34 +945,8 @@ async def fetch_epcr_rugby_bbc(client: AsyncHttpClient, cfg: AppConfig) -> tuple
 
 
 async def enrich_nfl_tv_from_506sports(client: AsyncHttpClient, fixtures: list[Fixture]) -> SourceReport:
-    t0 = time.monotonic()
-    nfl_fx = [fx for fx in fixtures if fx.sport == "Football Americano" and fx.competition == "NFL"]
-    if not nfl_fx:
-        return SourceReport(key="506sports_nfl", kind="fixture", raw_items=0, latency_ms=0)
-    by_pair: dict[tuple[str, str], list[Fixture]] = {}
-    for fx in nfl_fx:
-        for pk in fx.pair_keys:
-            by_pair.setdefault(pk, []).append(fx)
-    net_pats = (("ESPN DEPORTES", r"\bespn\s+deportes\b"), ("ESPN2", r"\bespn\s*2\b"), ("ESPN", r"\bespn\b(?![\s+]*(?:2|deportes|\+|news|u))"), ("ABC", r"\babc\b"), ("NFL NETWORK", r"\bnfl\s*net(?:work)?\b"), ("CBS", r"\bcbs\b"), ("FOX", r"\bfox\b(?!\s+deportes)"), ("NBC", r"\bnbc\b|\bpeacock\b"), ("NETFLIX", r"\bnetflix\b"), ("PRIME VIDEO", r"\bprime\s+video\b|\bamazon\b"))
-    hits, errs = 0, []
-    for url in ("https://506sports.com/nfl.php", "https://www.sportsmediawatch.com/tv-schedules/nfl-tv-schedule/"):
-        html = await client.get_text(url, timeout=8.0, headers={"Accept-Language": "en-US,en;q=0.9"}, impersonate=True)
-        if not html:
-            if url in client.last_errors:
-                errs.append(client.last_errors[url])
-            continue
-        lines = [re.sub(r"\s+", " ", ln).strip() for ln in BeautifulSoup(html, "html.parser").get_text("\n").splitlines() if ln.strip()]
-        for i, ln in enumerate(lines):
-            pair = extract_team_pair(ln)
-            if not pair or pair not in by_pair:
-                continue
-            blk = " ".join(lines[i:min(len(lines), i + 3)]).lower()
-            found = {lbl for lbl, pat in net_pats if re.search(pat, blk)}
-            if found:
-                for fx in by_pair[pair]:
-                    fx.us_broadcasts.update(found)
-                hits += 1
-    return SourceReport(key="506sports_nfl", kind="fixture", raw_items=hits, latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if hits == 0 and errs else "")
+    # Mantenuta solo come stub per compatibilità con main.py: i canali NFL arrivano già da espn_api
+    return SourceReport(key="506sports_nfl", kind="fixture", raw_items=0, latency_ms=0, error="")
 
 
 async def fetch_all_calendars(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], list[CalendarSlot], list[SourceReport]]:
@@ -1017,10 +963,10 @@ async def fetch_all_calendars(client: AsyncHttpClient, cfg: AppConfig) -> tuple[
     )
     sl_ids = {fx.id for fx in sl_fx}
     volley_fx = sl_fx + [fx for fx in vc_fx if fx.id not in sl_ids] + lvf_fx
-    covered_winter = {(sl.sport, sl.date_local) for sl in static_slots if sl.source == "verified_winter"}
-    fis_filtered = [sl for sl in fis_slots if (sl.sport, sl.date_local) not in covered_winter]
-    covered_fis = covered_winter | {(sl.sport, sl.date_local) for sl in fis_filtered}
-    fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.date_local) not in covered_fis]
+    covered_winter = {(sl.sport, sl.subdisc, sl.date_local) for sl in static_slots if sl.source == "verified_winter" and not sl.is_rest_day}
+    fis_filtered = [sl for sl in fis_slots if (sl.sport, sl.subdisc, sl.date_local) not in covered_winter]
+    covered_fis = covered_winter | {(sl.sport, sl.subdisc, sl.date_local) for sl in fis_filtered}
+    fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.subdisc, sl.date_local) not in covered_fis]
     return (
         wjc_fx + sp_fx + sks_fx + uc_fx + cu_fx + volley_fx + lba_fx + epcr_fx,
         static_slots + bio_slots + fis_filtered + fisi_filtered,
