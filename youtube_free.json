@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 00:08",
+  "aggiornato": "01/01/2027 00:17",
   "totale": 55,
   "notizie": [
     {
@@ -467,22 +467,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "GE TV trasmette la finale del Mondiale per Club tra PSG e Mamelodi Sundowns; scopri come guardare gratuitamente",
-      "titolo_orig": "GE TV transmite final do Mundial de Clubes entre PSG e Mamelodi Sundowns; veja como assistir de graça",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU250Z0VaanVXdnhwdWlQaTFuTE01TENXQVdiWHN2RVJ0Sm5pTHNqZTRMTjRLOUYyTXFWRkpRQm9pZUJUTkZTVEw0N3pyb1FVZkZuUGpXV3FVbXlHWlZXdG02TXlQUmM2Y2FDbGpjZktzV0pXYTFRRkdYWG8tUjdnUUNiM3NBWnNaeHRxUmFzaG5LVVcwWGVF?oc=5",
-      "fonte": "Revista Oeste",
-      "categoria": "🇧🇷 CazéTV / GE TV",
-      "canali": [
-        "CazéTV / GE TV (YT)"
-      ],
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "SportyNet trasmette questa settimana le partite decisive della Coppa Italia e gli scontri più importanti dei campionati europei",
       "titolo_orig": "SportyNet transmite jogos decisivos da Copa da Itália e confrontos de peso das ligas europeias nesta semana",
       "riassunto": "",
@@ -491,6 +475,22 @@
       "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
       "canali": [
         "YouTube Brasile"
+      ],
+      "italia": false,
+      "data_str": "15/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797321600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "GE TV trasmette la finale del Mondiale per Club tra PSG e Mamelodi Sundowns; scopri come guardare gratuitamente",
+      "titolo_orig": "GE TV transmite final do Mundial de Clubes entre PSG e Mamelodi Sundowns; veja como assistir de graça",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU250Z0VaanVXdnhwdWlQaTFuTE01TENXQVdiWHN2RVJ0Sm5pTHNqZTRMTjRLOUYyTXFWRkpRQm9pZUJUTkZTVEw0N3pyb1FVZkZuUGpXV3FVbXlHWlZXdG02TXlQUmM2Y2FDbGpjZktzV0pXYTFRRkdYWG8tUjdnUUNiM3NBWnNaeHRxUmFzaG5LVVcwWGVF?oc=5",
+      "fonte": "Revista Oeste",
+      "categoria": "🇧🇷 CazéTV / GE TV",
+      "canali": [
+        "CazéTV / GE TV (YT)"
       ],
       "italia": false,
       "data_str": "15/12/2026",
@@ -755,22 +755,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "CazéTV trasmetterà questo sabato Alcaraz x Guto Miguel e Naná Silva x Venus",
-      "titolo_orig": "CazéTV transmite Alcaraz x Guto Miguel e Naná Silva x Venus neste sábado",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGlCQUg2TlcySXVhM0ZRc2dFdzVmYlVMd0I4VVVMeXVwVXVBSGs2OTFwZkVxR2pWbTE1WVlXbXh2QXl5UXYxeENfTjVTZkhXMXppUnQ1OU0wNjcwSFE3Z1o2RDhNamMyMklON0MwOFpOY2t3MGJKd1M3bTI1OFdIaVB5Z25OV2QzOE91MnlFM3Q1UVE?oc=5",
-      "fonte": "Tenis News",
-      "categoria": "🇧🇷 CazéTV / GE TV",
-      "canali": [
-        "CazéTV / GE TV (YT)"
-      ],
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "SportyNet transmite final do Campeonato Mexicano e duelo entre Atlético de Madrid e Valencia nesta semana",
       "titolo_orig": "",
       "riassunto": "",
@@ -779,6 +763,22 @@
       "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
       "canali": [
         "YouTube Brasile"
+      ],
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "CazéTV trasmetterà questo sabato Alcaraz x Guto Miguel e Naná Silva x Venus",
+      "titolo_orig": "CazéTV transmite Alcaraz x Guto Miguel e Naná Silva x Venus neste sábado",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGlCQUg2TlcySXVhM0ZRc2dFdzVmYlVMd0I4VVVMeXVwVXVBSGs2OTFwZkVxR2pWbTE1WVlXbXh2QXl5UXYxeENfTjVTZkhXMXppUnQ1OU0wNjcwSFE3Z1o2RDhNamMyMklON0MwOFpOY2t3MGJKd1M3bTI1OFdIaVB5Z25OV2QzOE91MnlFM3Q1UVE?oc=5",
+      "fonte": "Tenis News",
+      "categoria": "🇧🇷 CazéTV / GE TV",
+      "canali": [
+        "CazéTV / GE TV (YT)"
       ],
       "italia": false,
       "data_str": "08/12/2026",
