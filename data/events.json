@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T10:48:55.442861Z",
+  "generated_at_utc": "2026-12-31T10:52:02.947026Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 188,
@@ -3190,6 +3190,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_como_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5183,6 +5189,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_como_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_sport_tv_3",
