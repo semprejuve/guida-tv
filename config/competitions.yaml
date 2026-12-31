@@ -14,7 +14,6 @@ defaults:
   fuzzy_team_threshold: 84      # soglia rapidfuzz (token_sort_ratio)
   eurosport_require_fixture_or_venue: true
 
-# Parole chiave universali che indicano SEMPRE replica, sintesi, pre/post, magazine o non-diretta.
 global_block_keywords:
   - "fiba world basketball"
   - "replica"
@@ -133,7 +132,6 @@ global_block_keywords:
   - "c.s.i"
   - "willy fog"
 
-# Segnali positivi di diretta nel titolo o tag nativo EPG.
 global_live_keywords:
   - "diretta"
   - "live"
@@ -154,7 +152,6 @@ global_live_keywords:
   - "élő"
   - "ζωντανά"
 
-# Token che distinguono sessioni diverse dello stesso evento/torneo nello storico anti-replica.
 multi_session_tokens:
   - "day 1"
   - "day 2"
@@ -209,11 +206,6 @@ multi_session_tokens:
   - "men"
   - "masculino"
   - "feminino"
-
-# Policy:
-#   strict:         match (home, away) in Livello A + finestra oraria stretta
-#   calendar_venue: match (data_oggi, torneo/località, disciplina) in calendario ufficiale
-#   quorum_only:    quorum >= 2 canali/paesi indipendenti (o fonte editoriale) + non in storico
 
 sports:
   Calcio:
@@ -298,7 +290,6 @@ sports:
       - "basketball/wnba"
     official_feeds: ["euroleague_api", "lba_italy"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    # Rimosse le squadre tedesche che giocano anche EuroCup (Ulm, Chemnitz)
     extra_block_keywords:
       - "easycredit bbl"
       - "basketball bundesliga"
@@ -493,6 +484,13 @@ sports:
     trusted_tv_sources: ["oasport"]
     epg_keywords: ["pattinaggio", "figure skating", "speed skating", "short track", "eiskunstlauf", "patinage"]
 
+  Curling:
+    policy: "calendar_venue"
+    default_duration_min: 180
+    official_feeds: ["world_curling"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["curling", "doppio misto", "mixed doubles", "mosaner", "constantini"]
+
   Ciclismo:
     policy: "calendar_venue"
     default_duration_min: 150
@@ -553,19 +551,21 @@ sports:
     extra_block_keywords: ["mascalzone latino"]
     epg_keywords: ["vela", "sailing", "sailgp", "sail gp", "america's cup"]
 
-# Descrizioni sintetiche per competizione (mostrate automaticamente sotto ogni evento)
 competition_descriptions:
   "Serie A": "Massimo campionato italiano di calcio • 20 squadre"
   "Serie BKT": "Campionato cadetto italiano di calcio • In chiaro all'estero su Destination Calcio"
   "Serie C NOW": "Terza serie italiana di calcio professionistico"
   "Premier League": "Massimo campionato inglese di calcio • 20 squadre"
   "EFL Championship": "Seconda divisione inglese di calcio • 24 squadre"
+  "FA Cup": "Storica Coppa d'Inghilterra a eliminazione diretta"
   "Scottish Premiership": "Massimo campionato scozzese di calcio"
   "NIFL Premiership": "Massimo campionato nordirlandese di calcio"
   "Cymru Premier": "Massimo campionato gallese di calcio"
   "Liga Portugal": "Massimo campionato portoghese di calcio"
   "Saudi Pro League": "Massimo campionato saudita di calcio"
   "Jupiler Pro League": "Massimo campionato belga di calcio"
+  "Lotto Super League": "Massimo campionato belga di calcio femminile (gratis su DAZN BE)"
+  "Women's Pro League": "Massimo campionato belga di calcio femminile (gratis su DAZN BE)"
   "Ligat ha'Al": "Massimo campionato israeliano di calcio"
   "Leumit League": "Seconda divisione israeliana di calcio"
   "Taca de Portugal": "Coppa nazionale portoghese di calcio"
@@ -600,9 +600,12 @@ competition_descriptions:
   "PlusLiga": "Massimo campionato polacco di pallavolo maschile"
   "Sardinia Cup": "Torneo internazionale di pallanuoto maschile"
   "Mondiali PDC": "Campionato Mondiale di freccette PDC • Alexandra Palace, Londra"
+  "Mondiali Curling Doppio Misto": "Campionato Mondiale di curling doppio misto • Lohja (Finlandia)"
+  "Curling": "Curling internazionale • partite da 8 end nel doppio misto"
   "Six Kings Slam": "Torneo esibizione di tennis a inviti • Riad"
   "United Cup": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney"
   "4 Trampolini": "Vierschanzentournee • storico circuito di salto con gli sci tra DE e AT"
+  "Coppa del Mondo Biathlon": "Tappa ufficiale di Coppa del Mondo IBU di Biathlon"
   "World Team Challenge": "Classica esibizione natalizia di biathlon • Veltins-Arena, Schalke"
   "Superprestige": "Storico circuito belga di ciclocross a punti • ~50-60 min"
   "X2O Trofee": "Trofeo belga di ciclocross a tempo cumulativo • ~50-60 min"
