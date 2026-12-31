@@ -47,8 +47,11 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("TSN 1", "TSN 1", "Canada"),
     ("TSN 3", "TSN 3", "Canada"),
     ("TSN+", "TSN+", "Canada"),
+    ("RDS2", "RDS2", "Canada"),
+    ("RDS", "RDS", "Canada"),
+    ("TVA SPORTS", "TVA Sports", "Canada"),
     ("TV4 HOCKEY", "TV4 Hockey", "Svezia"),
-    ("TV4 PLAY", "TV4 Sportkanalen", "Svezia"),
+    ("TV4 PLAY", "TV4 Play", "Svezia"),
     ("WILLOW TV", "Willow TV", "USA"),
     ("NETFLIX", "Netflix", "Italia"),
     ("PRIME VIDEO", "Prime Video IT", "Italia"),
@@ -99,14 +102,33 @@ _CX_SERIES_TOKENS = ("superprestige", "x2o", "world cup", "coppa del mondo", "we
 _NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|park\s+city|whistler|calgary)\b", re.I)
 _ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
 _EXCLUDED_DIV_RE = re.compile(
-    r"\b(?:league\s+one|league\s+two|national\s+league|serie\s*d|primavera|"
+    r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|national\s+league|serie\s*d|primavera|"
     r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2|"
+    r"cymru\s+premier|welsh\s+premier|eihl|elite\s+ice\s+hockey\s+league|"
+    r"leumit\s+league|primera\s+federaci[óo]n|i[\s-]league|"
     r"a-?league(?:\s+(?:men|women))?|indian\s+street\s+premier\s+league|ispl|major\s+arena\s+soccer|\bmasl\b)\b",
+    re.I,
+)
+_EIHL_CLUBS_RE = re.compile(
+    r"\b(?:glasgow\s+clan|dundee\s+stars|fife\s+flyers|belfast\s+giants|sheffield\s+steelers|"
+    r"cardiff\s+devils|nottingham\s+panthers|coventry\s+blaze|manchester\s+storm|guildford\s+flames)\b",
+    re.I,
+)
+_CYMRU_CLUBS_RE = re.compile(
+    r"\b(?:cardiff\s+met|barry\s+town|new\s+saints|penybont|connah'?s\s+quay|caernarfon|"
+    r"bala\s+town|haverfordwest|newtown|flint\s+town|colwyn\s+bay|llanelli|briton\s+ferry)\b",
+    re.I,
+)
+_MULTISTREAM_OTT_RE = re.compile(
+    r"(?:vidio|dazn|disney_plus|espn_plus|tsn_plus|peacock|ligue_1_plus|discovery_plus|"
+    r"hbo_max|nba_league_pass|tv4_play|viaplay_fi|mtv_katsomo|prime_video|apple_tv)",
     re.I,
 )
 _CRICKET_LIVE_CHANS = {"Sky Sports Cricket", "Sky Sports+", "Sky Sports Main Event", "Willow TV", "Willow 2", "7mate", "TVNZ Duke", "TVNZ+", "TNT Sports 1"}
 _IT_PRO_SOCCER_COMPS = {"Serie A", "Serie BKT", "Serie C NOW", "Coppa Italia"}
 _WJC_TITLE_RE = re.compile(r"\b(?:world\s+juniors?|u-?20|iihf|mondiali\s+hockey|msj|ms\s+u20)\b", re.I)
+_SPENGLER_TITLE_RE = re.compile(r"\b(?:spengler|coupe\s+spengler|coppa\s+spengler)\b", re.I)
+_SPENGLER_NON_FINAL_RE = re.compile(r"\b(?:semi[\s-]?fin\w*|polufinal\w*|quarter\w*|quarti|group|girone|ilves|scl\s*tigers|davos|canada|sparta|hifk)\b", re.I)
 _EUROLEAGUE_GENERIC_RE = re.compile(r"\b(?:eurolega|euroleague|evroliga|euroliga|ευρωλίγκα)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
 _GARBAGE_GENERIC_TITLE_RE = re.compile(r"^\s*(?:ball\s+match|match|game|premier\s+league)\s*$", re.I)
@@ -148,7 +170,22 @@ _REJECT_REASON_ORDER = [
     "outside_fixture_window", "no_calendar_slot_today", "same_day_repeat",
 ]
 
+_PDC_NO_AFT_DATES = {"2027-01-02", "2027-01-03"}
 _COMP_DESCS_CACHE: list[tuple[str, str]] | None = None
+
+
+def _is_ncaa_bb_playoff(dt_utc: datetime) -> bool:
+    """NCAA Basket / NCAAW ammessi solo durante March Madness / postseason."""
+    m, d = dt_utc.month, dt_utc.day
+    return (m == 3 and d >= 14) or (m == 4 and d <= 12)
+
+
+def _fix_cross_sport_team_alias(name: str, sport: str) -> str:
+    if sport == "Calcio":
+        name = re.sub(r"\bdundee\s+stars\b", "Dundee", name or "", flags=re.I)
+    if sport == "Basket":
+        name = re.sub(r"\bgalatasarai\b", "Galatasaray", name or "", flags=re.I)
+    return name
 
 
 def _get_comp_desc(comp: str) -> str:
@@ -182,6 +219,7 @@ def _clean_display_title(title: str, sport: str) -> str:
     t = re.sub(r"[\u2600-\u27bf\U0001f300-\U0001faff]+", " ", t)
     t = re.sub(r"\s+·\s+", " • ", t)
     t = translate_event_title_it(t, sport)
+    t = _fix_cross_sport_team_alias(t, sport)
     t = _TRAILING_NOISE_RE.sub("", t).strip(" -–—.,·")
     return re.sub(r"\s+", " ", t).strip()
 
@@ -346,13 +384,21 @@ def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
 
 
 def _prune_unconfirmed_arena_clusters(ev: ValidatedEvent) -> None:
-    for prefix in ("serbia_arena_", "croazia_arena_sport_", "bosnia_arena_", "slovenia_arena_sport_"):
+    """Elimina cluster multi-canale spammosi da tv_agg (Arena RS/HR/BA/SI e Sport 5 IL)."""
+    for prefix in ("serbia_arena_", "croazia_arena_sport_", "bosnia_arena_", "slovenia_arena_sport_", "israele_sport_5"):
         cluster = [(cid, ref) for cid, ref in ev.broadcasts.items() if cid.startswith(prefix)]
-        if len(cluster) <= 1 or not any(ref.source_kind == "epg_live" for _, ref in cluster):
+        if len(cluster) <= 1:
             continue
-        for cid, ref in cluster:
-            if ref.source_kind == "tv_agg":
-                ev.broadcasts.pop(cid, None)
+        has_epg = any(ref.source_kind == "epg_live" for _, ref in cluster)
+        if has_epg:
+            for cid, ref in cluster:
+                if ref.source_kind == "tv_agg":
+                    ev.broadcasts.pop(cid, None)
+        else:
+            tv_agg_items = [cid for cid, ref in cluster if ref.source_kind == "tv_agg"]
+            if len(tv_agg_items) >= 2:
+                for cid in tv_agg_items:
+                    ev.broadcasts.pop(cid, None)
 
 
 def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[str, ValidatedEvent]:
@@ -360,12 +406,16 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
     for fx in fixtures:
         if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
+        if fx.competition == "SHL" and fx.start_utc.astimezone(cfg.display_tz).hour < 10:
+            continue
         nets_u = {n.upper() for n in fx.us_broadcasts}
         if fx.competition in ("NCAA Basket", "NCAA Basket Femminile"):
-            if not (nets_u & _MAJOR_NCAA_BB_NETS):
+            if not _is_ncaa_bb_playoff(fx.start_utc) or not (nets_u & _MAJOR_NCAA_BB_NETS):
                 continue
 
         dt_loc = fx.start_utc.astimezone(cfg.display_tz)
+        h_clean = _fix_cross_sport_team_alias(fx.home, fx.sport)
+        a_clean = _fix_cross_sport_team_alias(fx.away, fx.sport)
         comp_base = _clean_comp_label(fx.competition)
         comp_lbl = f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base
         ev = ValidatedEvent(
@@ -376,11 +426,11 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
             time_rome=dt_loc.strftime("%H:%M"),
             sport=fx.sport,
             competition=comp_lbl,
-            title=f"{fx.home} - {fx.away}",
-            home=fx.home,
-            away=fx.away,
+            title=f"{h_clean} - {a_clean}",
+            home=h_clean,
+            away=a_clean,
             venue=fx.venue,
-            note=_compose_fixture_note(fx),
+            note=_compose_fixture_note(fx).replace(fx.home, h_clean).replace(fx.away, a_clean),
             validation="fixture_exact",
         )
         for net_key, ch_name, ch_country in _US_NET_MAP:
@@ -522,8 +572,15 @@ def match_and_validate(
     pair_list_by_sport: dict[str, list[tuple[str, str]]] = defaultdict(list)
     excluded_by_day_sport_pair: set[tuple[str, str, tuple[str, str]]] = set()
     wjc_fixtures: list[Fixture] = []
+    spengler_fixtures: list[Fixture] = []
 
     for fx in fixtures:
+        if fx.competition == "SHL" and fx.start_utc.astimezone(cfg.display_tz).hour < 10:
+            continue
+        if fx.competition in ("NCAA Basket", "NCAA Basket Femminile") and not _is_ncaa_bb_playoff(fx.start_utc):
+            for pk in fx.pair_keys:
+                excluded_by_day_sport_pair.add((fx.start_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d"), fx.sport, pk))
+            continue
         d_s = fx.start_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
         if fx.excluded:
             for pk in fx.pair_keys:
@@ -532,6 +589,8 @@ def match_and_validate(
         fx_by_sport[fx.sport].append(fx)
         if fx.source == "iihf_u20":
             wjc_fixtures.append(fx)
+        if "spengler" in f"{fx.id} {fx.competition}".lower():
+            spengler_fixtures.append(fx)
         for pk in fx.pair_keys:
             fx_by_sport_pair[(fx.sport, pk)].append(fx)
             pair_list_by_sport[fx.sport].append(pk)
@@ -549,6 +608,8 @@ def match_and_validate(
     slots_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
     rest_by_day_sport: dict[tuple[str, str], list[CalendarSlot]] = defaultdict(list)
     for sl in calendar_slots:
+        if sl.sport == "Snooker & Darts" and sl.date_local in _PDC_NO_AFT_DATES and sl.session_tag == "aft" and "pdc" in f"{sl.competition} {sl.title}".lower():
+            continue
         (rest_by_day_sport if sl.is_rest_day else slots_by_day_sport)[(sl.date_local, sl.sport)].append(sl)
 
     events_map: dict[str, ValidatedEvent] = _seed_events_from_fixtures(cfg, fixtures)
@@ -569,7 +630,7 @@ def match_and_validate(
         rejected_per_reason[reason].append(row)
 
     def _has_epg_conflict(s: BroadcastSighting, target_sport: str, target_pairs: list[tuple[str, str]]) -> str:
-        if s.source_key != "fotmob_tv":
+        if s.source_key != "fotmob_tv" or _MULTISTREAM_OTT_RE.search(s.channel_id):
             return ""
         t_list = list(set(target_pairs))
         thr = 40 if s.country == "Grecia" else 75
@@ -606,6 +667,18 @@ def match_and_validate(
         win_b = int(sp_cfg.get("window_min_before", cfg.defaults.get("strict_window_min_before", 45)))
         win_a = int(sp_cfg.get("window_min_after", cfg.defaults.get("strict_window_min_after", 20)))
 
+        # Spengler Cup: aggancia anche titoli generici ("SPENGLER CUP - Hokej na ledu", "Coupe Spengler. Finale.")
+        if (
+            s.sport == "Hockey su ghiaccio"
+            and spengler_fixtures
+            and _SPENGLER_TITLE_RE.search(f"{s.competition} {s.title} {s.raw_text}")
+            and not _SPENGLER_NON_FINAL_RE.search(f"{s.title} {s.raw_text}".lower())
+        ):
+            sp_hits = [(int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)), fx) for fx in spengler_fixtures if -win_b <= int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)) <= win_a]
+            if sp_hits:
+                d_b, fx_b = min(sp_hits, key=lambda x: abs(x[0]))
+                return fx_b, max(0, -d_b), ""
+
         if not s.pair:
             if s.sport == "Hockey su ghiaccio" and wjc_fixtures and _WJC_TITLE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
                 hits = [(int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)), fx) for fx in wjc_fixtures if -win_b <= int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)) <= win_a]
@@ -641,13 +714,16 @@ def match_and_validate(
         ev = events_map.get(fx.id)
         if ev is None:
             dt_loc = fx.start_utc.astimezone(cfg.display_tz)
+            h_clean = _fix_cross_sport_team_alias(fx.home, fx.sport)
+            a_clean = _fix_cross_sport_team_alias(fx.away, fx.sport)
             comp_base = _clean_comp_label(fx.competition)
             ev = ValidatedEvent(
                 id=fx.id, start_utc=fx.start_utc, end_utc_est=fx.end_utc_est,
                 date_rome=dt_loc.strftime("%Y-%m-%d"), time_rome=dt_loc.strftime("%H:%M"),
                 sport=fx.sport, competition=f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base,
-                title=f"{fx.home} - {fx.away}", home=fx.home, away=fx.away,
-                venue=fx.venue, note=_compose_fixture_note(fx), validation="fixture_exact",
+                title=f"{h_clean} - {a_clean}", home=h_clean, away=a_clean,
+                venue=fx.venue, note=_compose_fixture_note(fx).replace(fx.home, h_clean).replace(fx.away, a_clean),
+                validation="fixture_exact",
             )
             events_map[fx.id] = ev
         src_kind_out = "tv_agg" if s.source_kind == "api_trusted" else ("editorial" if s.source_kind == "editorial" else "epg_live")
@@ -664,14 +740,15 @@ def match_and_validate(
         sp_cfg = cfg.sports.get(s.sport) or {}
         policy = str(sp_cfg.get("policy") or "quorum_only")
         sp_block = cfg.sport_block_res.get(s.sport)
+        comb_ct = f"{s.competition} {s.title}"
 
         if s.xmltv_previously_shown:
             _reject(s, "xmltv_previously_shown")
             continue
-        if cfg.global_block_re.search(f"{s.competition} {s.title}") or (sp_block and sp_block.search(f"{s.competition} {s.title}")):
+        if cfg.global_block_re.search(comb_ct) or (sp_block and sp_block.search(comb_ct)):
             _reject(s, "block_keyword")
             continue
-        if has_past_year(f"{s.competition} {s.title}", cfg.now_local):
+        if has_past_year(comb_ct, cfg.now_local):
             _reject(s, "past_year")
             continue
         if s.title.strip().lower() in ("femminile", "maschile", ""):
@@ -682,10 +759,16 @@ def match_and_validate(
         ):
             _reject(s, "strict_no_fixture" if policy == "strict" else "block_keyword")
             continue
-        if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{s.competition} {s.title} {s.raw_text}"):
+        if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{comb_ct} {s.raw_text}"):
             _reject(s, "wrong_sport_match")
             continue
-        if _EXCLUDED_DIV_RE.search(f"{s.competition} {s.title}"):
+        if _EXCLUDED_DIV_RE.search(comb_ct):
+            _reject(s, "excluded_division")
+            continue
+        if s.sport == "Hockey su ghiaccio" and _EIHL_CLUBS_RE.search(f"{comb_ct} {s.raw_text}"):
+            _reject(s, "excluded_division")
+            continue
+        if s.sport == "Calcio" and _CYMRU_CLUBS_RE.search(comb_ct):
             _reject(s, "excluded_division")
             continue
         if _is_hidden("", s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
@@ -718,6 +801,9 @@ def match_and_validate(
 
         low_all = f"{s.competition} {s.title} {s.raw_text}".lower()
         if s.sport == "Basket" and infer_competition("Basket", s.title, f"{s.competition} {s.raw_text}") in ("BSL Turchia (Basket)", "BBL Germania (Basket)"):
+            _reject(s, "excluded_division")
+            continue
+        if s.sport == "Basket" and re.search(r"\bncaa\b", low_all) and not _is_ncaa_bb_playoff(s.start_utc):
             _reject(s, "excluded_division")
             continue
 
@@ -763,9 +849,7 @@ def match_and_validate(
                 source_matched[s.source_key] += 1
                 continue
 
-            # Permette a guide editoriali IT/EU affidabili (es. Goal.com -> Como TV / Sportitalia)
-            # di agganciarsi a partite già validate da FotMob (Saudi Pro League, Scottish Premiership, ecc.)
-            if s.source_kind == "editorial" and s.source_key in ("it_extra_guides", "oasport_rss", "bolanatv_pt", "futbolenlatv_es", "tvsports_fr") and s.pair:
+            if s.source_kind == "editorial" and s.source_key in ("it_extra_guides", "oasport_rss", "bolanatv_pt", "futbolenlatv_es", "tvsports_fr", "tv_sports_fr") and s.pair:
                 existing_ev = None
                 for ev_c in events_map.values():
                     if ev_c.sport != s.sport or abs((ev_c.start_utc - s.start_utc).total_seconds()) > 20 * 60:
@@ -798,7 +882,7 @@ def match_and_validate(
                     bucket = int(s.start_utc.timestamp() // (quorum_win_min * 60))
                     quorum_buckets[(s.date_local, s.sport, sig, bucket)].append(s)
                     continue
-                if s.source_kind == "editorial" and not s.eurosport_strict:
+                if s.source_kind == "editorial" and s.source_key != "ertflix_gr" and not s.eurosport_strict:
                     if not s.pair and len(re.findall(r"[a-zA-Z0-9À-ÿ]{3,}", s.title)) < 2:
                         _reject(s, "no_calendar_slot_today")
                         continue
@@ -884,7 +968,6 @@ def match_and_validate(
 
             scored_slots.sort(key=lambda x: (x[0], x[1]))
             matched_slot = scored_slots[0][2]
-            # Controlla orario solo su competition + title (evita falsi positivi da raw_text!)
             if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, f"{matched_slot.competition} {matched_slot.title} {s.title}"):
                 _reject(s, "winter_off_hours")
                 continue
@@ -914,8 +997,8 @@ def match_and_validate(
     for (d_loc, sp, sig, _bucket), group in quorum_buckets.items():
         uniq_channels = {x.channel_id for x in group}
         uniq_countries = {x.country for x in group}
-        has_trusted = any(x.source_kind in ("editorial", "api_trusted") for x in group)
-        rep = sorted(group, key=lambda x: (0 if x.source_kind == "editorial" else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
+        has_trusted = any(x.source_kind in ("editorial", "api_trusted") and x.source_key != "ertflix_gr" for x in group)
+        rep = sorted(group, key=lambda x: (0 if (x.source_kind == "editorial" and x.source_key != "ertflix_gr") else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
         is_intl_cup = bool(_INTL_CUP_RE.search(f"{rep.competition} {rep.title} {rep.raw_text}"))
         rep_hour_it = rep.start_utc.astimezone(cfg.display_tz).hour
         is_eu_night_replay = (sp != "Cricket") and (1 <= rep_hour_it <= 9)
@@ -924,7 +1007,6 @@ def match_and_validate(
             for x in group:
                 _reject(x, "low_quorum")
             continue
-        # Tornei internazionali (U20, IIHF, Spengler, Mondiali) non usano mai eccezione back-to-back
         allow_b2b = bool(rep.has_live_flag and rep.pair and not is_intl_cup)
         if _is_in_history(sig, rep.start_utc, history_index, replay_after_min, has_pair=(rep.pair is not None), allow_b2b_live=allow_b2b):
             for x in group:
@@ -936,7 +1018,7 @@ def match_and_validate(
         clean_comp = infer_competition(sp, rep.title, f"{rep.competition} {rep.raw_text}")
         if clean_comp == sp and rep.competition and rep.competition != sp:
             clean_comp = _clean_comp_label(rep.competition)
-        ev = events_map.setdefault(ev_id, ValidatedEvent(id=ev_id, start_utc=rep.start_utc, end_utc_est=rep.start_utc + timedelta(minutes=dur), date_rome=rep.date_local, time_rome=rep.time_local, sport=sp, competition=clean_comp, title=_clean_display_title(rep.title, sp), validation="editorial_live" if rep.source_kind == "editorial" else "quorum_live"))
+        ev = events_map.setdefault(ev_id, ValidatedEvent(id=ev_id, start_utc=rep.start_utc, end_utc_est=rep.start_utc + timedelta(minutes=dur), date_rome=rep.date_local, time_rome=rep.time_local, sport=sp, competition=clean_comp, title=_clean_display_title(rep.title, sp), validation="editorial_live" if (rep.source_kind == "editorial" and rep.source_key != "ertflix_gr") else "quorum_live"))
         for x in group:
             ev.add_broadcast(BroadcastRef(channel_id=x.channel_id, tier=x.tier, source_kind="editorial" if x.source_kind == "editorial" else ("tv_agg" if x.source_kind == "api_trusted" else "epg_live")))
             source_matched[x.source_key] += 1
