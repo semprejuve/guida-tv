@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T18:32:40.387948Z",
+  "updated_at_utc": "2026-12-31T18:38:21.461248Z",
   "retention_days": 30,
-  "count": 846,
+  "count": 855,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -3064,6 +3064,14 @@
       "start_utc": "2027-01-02T12:30:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|bern-geneveservettehc|",
+      "start_utc": "2027-01-02T12:55:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|cpberne-geneveservettehc|",
+      "start_utc": "2027-01-02T12:55:00Z"
+    },
+    {
       "sig": "calcio|atleticomadrid-rayovallecano|",
       "start_utc": "2027-01-02T13:00:00Z"
     },
@@ -3280,12 +3288,40 @@
       "start_utc": "2027-01-02T18:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|lugano-rapperswiljonalakers|",
+      "start_utc": "2027-01-02T18:15:00Z"
+    },
+    {
       "sig": "basket|kansasjayhawks-westvirginiamountaineers|",
       "start_utc": "2027-01-02T18:30:00Z"
     },
     {
       "sig": "biathlon & fondo|biathlonfondopokljuka|",
       "start_utc": "2027-01-02T18:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|ehcbielbienne-scltigers|",
+      "start_utc": "2027-01-02T18:40:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|ehckloten-hcfribourggotteron|",
+      "start_utc": "2027-01-02T18:40:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|evzug-zsclions|",
+      "start_utc": "2027-01-02T18:40:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|hcajoie-hcdavos|",
+      "start_utc": "2027-01-02T18:40:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|hcambripiotta-lausannehc|",
+      "start_utc": "2027-01-02T18:40:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|hclugano-rapperswiljonalakers|",
+      "start_utc": "2027-01-02T18:40:00Z"
     },
     {
       "sig": "basket|bcroma-reggioemilia|",

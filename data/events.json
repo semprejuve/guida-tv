@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T18:32:40.387948Z",
+  "generated_at_utc": "2026-12-31T18:38:21.461248Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 153,
+  "count": 164,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -475,6 +475,12 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
           "pre_game_min": 0,
@@ -790,6 +796,29 @@
       ]
     },
     {
+      "id": "calcio:2026-12-31:alettifaq-alfayha",
+      "start_utc": "2026-12-31T13:10:00Z",
+      "end_utc_est": "2026-12-31T15:10:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "14:10",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al Ettifaq - Al Fayha",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "venue": "Prince Mohammed Bin Fahd Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ettifaq 6ª (25 pt, -2) vs Al Fayha 13ª (15 pt, -7) • Impianto: Prince Mohammed Bin Fahd Stadium (Dammam)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "rugby:2026-12-31:28septembre20261512rugbylalnrsinquiteauprs_men",
       "start_utc": "2026-12-31T14:12:00Z",
       "end_utc_est": "2026-12-31T16:07:00Z",
@@ -809,6 +838,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2026-12-31:alhazem-alkholood",
+      "start_utc": "2026-12-31T15:10:00Z",
+      "end_utc_est": "2026-12-31T17:10:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "16:10",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al Kholood - Al Hazem",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "venue": "Al-Hazm Club Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Kholood 9ª (23 pt, -7) vs Al Hazem 11ª (16 pt, -7) • Impianto: Al-Hazm Club Stadium (Al-Rass)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -898,6 +950,12 @@
       "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ittihad 5ª (33 pt, +13) vs Al Taawoun 16ª (12 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "brasile_canal_goat_youtube",
           "tier": "free",
@@ -1470,6 +1528,12 @@
       "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
       "validation": "quorum_live",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
@@ -2435,6 +2499,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "hong_kong_hoy_tv",
           "tier": "free",
           "pre_game_min": 0,
@@ -2457,6 +2527,12 @@
       "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Neom SC 8ª (23 pt, +3) vs Al-Ahli 4ª (34 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "brasile_canal_goat_youtube",
           "tier": "free",
@@ -3158,6 +3234,12 @@
       "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +20) vs Al Hilal 1ª (43 pt, +33) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "brasile_canal_goat_youtube",
           "tier": "free",
@@ -5033,6 +5115,52 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2027-01-02:cpberne-geneveservettehc",
+      "start_utc": "2027-01-02T12:55:00Z",
+      "end_utc_est": "2027-01-02T15:30:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "13:55",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "Genève-Servette HC - CP Berne",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:bern-geneveservettehc",
+      "start_utc": "2027-01-02T12:55:00Z",
+      "end_utc_est": "2027-01-02T15:30:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "13:55",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "Genève-Servette HC - SC Bern",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:atleticomadrid-rayovallecano",
       "start_utc": "2027-01-02T13:00:00Z",
       "end_utc_est": "2027-01-02T15:00:00Z",
@@ -5202,6 +5330,12 @@
       "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 15ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "hong_kong_hoy_tv",
           "tier": "free",
@@ -5581,6 +5715,12 @@
       "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Diriyah 10ª (20 pt, -2) vs Al Shabab 7ª (24 pt, +8) • Impianto: Al-Awwal Park (King Fahd International Stadium)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
         {
           "channel_id": "brasile_canal_goat_youtube",
           "tier": "free",
@@ -6780,6 +6920,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
           "channel_id": "brasile_canal_goat_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -7639,6 +7785,179 @@
       ]
     },
     {
+      "id": "hockey_su_ghiaccio:2027-01-02:lugano-rapperswiljonalakers",
+      "start_utc": "2027-01-02T18:15:00Z",
+      "end_utc_est": "2027-01-02T20:50:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:15",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "SC Rapperswil-Jona Lakers - Lugano",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_10",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:ehcbielbienne-scltigers",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "EHC Biel-Bienne - SCL Tigers",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_mysports_7",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:ehckloten-hcfribourggotteron",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "EHC Kloten - HC Fribourg-Gottéron",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:hcajoie-hcdavos",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "HC Ajoie - HC Davos",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:hcambripiotta-lausannehc",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "HC Ambrì-Piotta - Lausanne HC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:hclugano-rapperswiljonalakers",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "SC Rapperswil-Jona Lakers - HC Lugano",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_6",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-02:evzug-zsclions",
+      "start_utc": "2027-01-02T18:40:00Z",
+      "end_utc_est": "2027-01-02T21:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "competition": "National League",
+      "title": "ZSC Lions - EV Zug",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_mysports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_mysports_8",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-02:bcroma-reggioemilia",
       "start_utc": "2027-01-02T19:00:00Z",
       "end_utc_est": "2027-01-02T21:05:00Z",
@@ -8013,6 +8332,12 @@
       "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
       "validation": "quorum_live",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "grecia_magenta_sport_5",
           "tier": "pay",
