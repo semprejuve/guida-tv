@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T18:22:52.431152Z",
+  "generated_at_utc": "2026-12-31T18:25:18.730376Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 154,
@@ -898,11 +898,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Al Ittihad - Al Taawoun",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "venue": "Prince Abdullah Al-Faisal Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ittihad 5ª (33 pt, +13) vs Al Taawoun 16ª (12 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "brasile_canal_goat_youtube",
@@ -913,7 +913,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -2446,11 +2446,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Abha - Al-Fateh",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Abha",
+      "away": "Al-Fateh",
+      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Abha 18ª (5 pt, -15) vs Al-Fateh 17ª (9 pt, -18) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "hong_kong_hoy_tv",
@@ -2469,11 +2469,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Neom SC - Al-Ahli",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Neom SC",
+      "away": "Al-Ahli",
+      "venue": "King Khalid Sport City Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Neom SC 8ª (23 pt, +3) vs Al-Ahli 4ª (34 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "brasile_canal_goat_youtube",
@@ -2490,7 +2490,7 @@
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -2508,7 +2508,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -3158,11 +3158,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Al Nassr - Al Hilal",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "venue": "Al-Awwal Park",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +20) vs Al Hilal 1ª (43 pt, +33) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "brasile_canal_goat_youtube",
@@ -3185,7 +3185,7 @@
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -3209,7 +3209,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -5230,12 +5230,12 @@
       "time_rome": "14:30",
       "sport": "Calcio",
       "competition": "Saudi Pro League",
-      "title": "Al-Faisaly - Al Riyadh",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "title": "Al Faisaly - Al Riyadh",
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "venue": "Al Majma'a Sport City Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 15ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "hong_kong_hoy_tv",
@@ -5610,11 +5610,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Al Diriyah - Al Shabab",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "venue": "Al-Awwal Park",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Diriyah 10ª (20 pt, -2) vs Al Shabab 7ª (24 pt, +8) • Impianto: Al-Awwal Park (King Fahd International Stadium)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "brasile_canal_goat_youtube",
@@ -6784,11 +6784,11 @@
       "sport": "Calcio",
       "competition": "Saudi Pro League",
       "title": "Al Qadsiah - Al Khaleej",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero",
-      "validation": "quorum_live",
+      "home": "Al Qadsiah",
+      "away": "Al Khaleej",
+      "venue": "Aramco Stadium",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Qadsiah 3ª (37 pt, +27) vs Al Khaleej 12ª (16 pt, -12) • Impianto: Aramco Stadium (Khobar)",
+      "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "brasile_canal_goat_youtube",
@@ -6799,7 +6799,7 @@
         {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {

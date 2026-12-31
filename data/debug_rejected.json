@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T18:22:52.431152Z",
+  "generated_at_utc": "2026-12-31T18:25:18.730376Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -533,41 +533,11 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Qui 31 Dez 17:00 hoje Al Ittihad - Al Taawoun",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "13:30",
       "sport": "Calcio",
       "title": "Sex 1 Jan 12:30 Millwall - Wolves Liga Inglaterra 2",
       "channel": "Sport TV 3",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "Sex 1 Jan 14:00 Neom - Al Ahli Jed",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Sex 1 Jan 16:30 Al Nassr - Al Hilal",
-      "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
@@ -747,6 +717,36 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Hall of Fame: Cesc Fàbregas",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:20",
+      "sport": "Calcio",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:30",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
