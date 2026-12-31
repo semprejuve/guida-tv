@@ -1,7 +1,20 @@
 {
-  "aggiornato": "01/01/2027 00:27",
-  "totale": 52,
+  "aggiornato": "01/01/2027 00:31",
+  "totale": 47,
   "notizie": [
+    {
+      "titolo": "Punti di atterraggio di Draymond Green: la classifica si adatta meglio al quattro volte campione NBA dopo lo scambio di Anthony Davis",
+      "titolo_orig": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
+      "riassunto": "Sia che i Wizards segua il percorso di buyout o scambio, sembra che non manterranno Green",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
+      "fonte": "CBS Sports • NBA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "00:28",
+      "ts": 1798759729,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Rams effettua mosse per 2 giocatori durante l'ultima disperata spinta ai playoff",
       "titolo_orig": "Rams make 2 player moves amid last ditch playoff push",
@@ -60,7 +73,7 @@
       "riassunto": "EL PASO, Texas – L'UCLA ha portato la sua stagione a 11. In una degna conclusione di un 2026 speciale, i Bruins n. 15 ha dominato l'SMU, impoverito di defezioni, 30-0, giovedì al Sun Bowl, ottenendo la sua undicesima vittoria, la più grande di qualsiasi stagione nella storia della scuola.",
       "url": "https://sports.yahoo.com/college-football/articles/ucla-notches-historic-victory-sun-224620468.html",
       "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
+      "categoria": "🎓 NCAA",
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "23:46",
@@ -94,6 +107,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Cris Collinsworth ha alcune cose molto positive da dire sulle possibilità del Super Bowl di Seahawks",
+      "titolo_orig": "Cris Collinsworth has some very positive things to say about Seahawks’ Super Bowl chances",
+      "riassunto": "La vittoria del giorno di Natale contro il rivale di divisione Los Angeles Rams è stata solo un'altra per i Seattle Seahawks, che ora ne hanno vinte quattro consecutive e sono supportati dall'analista e commentatore della NFL Cris Collinsworth come squadra a cui prestare attenzione con i playoff incombenti.",
+      "url": "https://sports.yahoo.com/nfl/articles/cris-collinsworth-very-positive-things-220000009.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:00",
+      "ts": 1798754400,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Kenny Atkinson ha due semplici propositi per il nuovo anno per Cavs",
       "titolo_orig": "Kenny Atkinson has two simple New Year’s resolutions for Cavs",
       "riassunto": "ent.ultime sette partite in vista dell'ultima partita del 2026, ma c'è ancora molto lavoro da fare. Si classificano al 27° posto nella valutazione difensiva e al 17° nel rimbalzo difensivo. Entrambe sono cose che il loro allenatore vuole vedere migliorare nel nuovo anno.",
@@ -109,7 +135,7 @@
     {
       "titolo": "Game Preview: Suns affronterà il campione in carica dell'NBA Knicks alla vigilia di Capodanno",
       "titolo_orig": "Game Preview: Suns face defending NBA Champion Knicks on New Year’s Eve",
-      "riassunto": "ent.. New York Knicks (17-16) Quando: 19:00 Ora dell'Arizona Dove: Mortgage Matchup Center - Phoenix, Arizona Guarda: Arizona's Family 3TV, Arizona's Family Sports, SUNS +, NBA TV Ascolta: KMVP 98.7 New York e Capodanno sono sinonimi. Times Square. La palla cade. Capodanno a dondolo.",
+      "riassunto": "ent.. New York Knicks (17-16) Quando: 19:00 Ora dell'Arizona Dove: Mortgage Matchup Center - Phoenix, Arizona Guarda: Arizona's Family 3TV, Arizona's Family Sports, SUNS+, NBA TV Ascolta: KMVP 98.7 New York e Capodanno sono sinonimi. Times Square. La palla cade. Capodanno a dondolo.",
       "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-face-defending-210000875.html",
       "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
@@ -143,19 +169,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:00",
       "ts": 1798750800,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Ex-Dodgers L'ex complesso di All-Star con pista da go kart viene venduto per una somma da capogiro",
-      "titolo_orig": "Ex-Dodgers All-Star’s former compound with Go Kart track sells for head-turning sum",
-      "riassunto": "L'ex complesso dell'ex giocatore Dodgers di Los Angeles Andre Ethier, con piste da go-kart, a Gilbert, Arizona, viene mostrato venerdì 14 novembre 2025. Il mercato immobiliare è andato fuori dai binari negli ultimi anni. Ma a volte la proprietà giustifica un prezzo di vendita.",
-      "url": "https://www.yahoo.com/lifestyle/food-drink/articles/ex-dodgers-star-former-compound-201337235.html",
-      "fonte": "Yahoo Sports • MLB",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "21:13",
-      "ts": 1798748017,
       "lingua": "Tradotta IT"
     },
     {
@@ -315,19 +328,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il meglio dei BP 2026: battute sul box score: i Red Sox prende fuoco(d)",
-      "titolo_orig": "Best of BP 2026: Box Score Banter: The Red Sox Get Fire(d)",
-      "riassunto": "(Questo articolo è stato pubblicato originariamente il 27 aprile 2026.) Benvenuto in Box Score Banter, la tua dose giornaliera dei giochi del giorno precedente, con un'anteprima di ciò che verrà. Tutte le statistiche della stagione menzionate si riferiscono alle partite di ieri. BSB è leggibile gratuitamente con un accesso di base, a cui puoi iscriverti qui o passare a un abbonamento a pagamento per supportare il lavoro di BP.",
-      "url": "https://www.baseballprospectus.com/news/article/112004/best-of-bp-2026-box-score-banter-the-red-sox-get-fired/",
-      "fonte": "Baseball Prospectus",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798714996,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "I 13 finalisti per la Pro Football Hall of Fame",
       "titolo_orig": "",
       "riassunto": "La corsa verso Canton entra nella sua fase decisiva. La Pro Football Hall of Fame ha annunciato i nomi dei 13 giocatori finalisti della Classe del 2027, riducendo ulteriormente l a lista dei 25 semifinalisti comunicata lo scorso 8 dicembre. Sono nove i rappresentanti dell’attacco e quattro quelli della difesa.",
@@ -416,19 +416,6 @@
       "data_str": "31/12/2026",
       "ora_str": "05:21",
       "ts": 1798690867,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Punti di atterraggio di Draymond Green: la classifica si adatta meglio al quattro volte campione NBA dopo lo scambio di Anthony Davis",
-      "titolo_orig": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "riassunto": "Sia che gli Wizards seguano la strada dell'acquisizione o del commercio, sembra che non manterranno il Green",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "fonte": "CBS Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "05:08",
-      "ts": 1798690135,
       "lingua": "Tradotta IT"
     },
     {
@@ -572,58 +559,6 @@
       "data_str": "30/12/2026",
       "ora_str": "14:14",
       "ts": 1798636479,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il meglio della BP 2026: il tentativo del vecchio college",
-      "titolo_orig": "Best of BP 2026: The Old College Try",
-      "riassunto": "(Questo articolo è stato originariamente pubblicato il 3 luglio 2026.) Ormai probabilmente hai visto o sentito che la MLB ha lanciato un sistema di draft amatoriale ribaltato nell'ultimo round di negoziati CBA: “La nostra proposta è progettata per sfruttare quello slancio a beneficio del gioco a livello di college, Minor League e Major League.",
-      "url": "https://www.baseballprospectus.com/news/article/111988/best-of-bp-2026-the-old-college-try/",
-      "fonte": "Baseball Prospectus",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798628634,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il meglio della BP 2026: Box Score Banter: Left Field, di Teoscar",
-      "titolo_orig": "Best of BP 2026: Box Score Banter: Left Field, By Teoscar",
-      "riassunto": "(Questo articolo è stato pubblicato originariamente il 15 maggio 2026.) Benvenuto in Box Score Banter, la tua dose giornaliera dei giochi del giorno precedente, con un'anteprima di ciò che verrà. Tutte le statistiche della stagione menzionate si riferiscono alle partite di ieri. Left Field, di Teoscar Los Angeles N.L. 5, San Francisco 2 AB R H RBI HR J.H.",
-      "url": "https://www.baseballprospectus.com/news/article/111990/best-of-bp-2026-box-score-banter-left-field-by-teoscar/",
-      "fonte": "Baseball Prospectus",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798628582,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il meglio della BP 2026: no, davvero, cosa c'è in un piano di gioco?",
-      "titolo_orig": "Best of BP 2026: No, Really, What Goes into a Game Plan?",
-      "riassunto": "(Questo pezzo è stato originariamente pubblicato il 27 maggio 2026.) Tutti sono pianificatori. Imposti una sveglia per svegliarti la mattina. C'è un timer sul tuo telefono per eliminare la luce blu e affaticare meno gli occhi durante la notte. Hai un ritmo nella tua giornata, che si tratti di quando usi il bagno al lavoro o di come scaglioni il pranzo con chiamate, riunioni o lezioni.",
-      "url": "https://www.baseballprospectus.com/news/article/111986/best-of-bp-2026-no-really-what-goes-into-a-game-plan/",
-      "fonte": "Baseball Prospectus",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798628580,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Efficacemente selvaggio episodio 2577: le storie che ci siamo persi nel 2026 (edizione AL)",
-      "titolo_orig": "Effectively Wild Episode 2577: The Stories We Missed in 2026 (AL Edition)",
-      "riassunto": "Ben Lindbergh e Meg Rowley Stat Blast sul fatto se le carriere della MLB abbiano maggiori probabilità di finire dopo che i giocatori raggiungono 10 anni di servizio e una pensione massima, scherzano sul fatto se i giochi dei veterani abbiano un cattivo marchio e perché non sono più comuni, e poi (21:53) discutono almeno un argomento nominato dagli ascoltatori su ciascuna squadra dell'American League che...",
-      "url": "https://blogs.fangraphs.com/effectively-wild-episode-2577-the-stories-we-missed-in-2026-al-edition/",
-      "fonte": "FanGraphs",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "11:47",
-      "ts": 1798627652,
       "lingua": "Tradotta IT"
     },
     {

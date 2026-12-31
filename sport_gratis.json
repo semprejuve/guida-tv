@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 00:26",
-  "totale": 91,
+  "aggiornato": "01/01/2027 00:30",
+  "totale": 92,
   "notizie": [
     {
       "titolo": "Xsports perde i diritti su Copinha 2027 per non aver pagato il contratto",
@@ -35,20 +35,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il Tempio dello Sport",
-      "titolo_orig": "",
+      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
+      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PMEE1aWZ5dGFLdTJ3cVdvZHpLcEhYSUlmemRDX2xQZ3haU0hBMmFEekYyTTEtNTBQeXI3LTlsbGV2M0ZMM2tWenNjS3R5QzlFNnJhbDhad2s5MHVobFFtYjNKXzRwc1VuaXY2U1NtWDl4VEk?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
+      "fonte": "Betarades",
+      "categoria": "🇬🇷 Grecia Free TV",
       "canali": [
-        "TV in chiaro Italia"
+        "TV in chiaro Grecia"
       ],
-      "italia": true,
+      "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "22:24",
-      "ts": 1798752268,
-      "lingua": "IT"
+      "ora_str": "22:15",
+      "ts": 1798751711,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Rugby, Sei Nazioni: il XV dell’Italia contro l’Inghilterra",
@@ -67,10 +67,10 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Atletica, Mondiali 2017 – Marco Lingua, il sogno dopo il riscatto: finale da cardiopalma per sorprendere tutti",
+      "titolo": "Il Tempio dello Sport",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuaXJIejRJMGU1eTB3eVdVMngtdlJZYS1hWTB5YTFWTE5TcGlpYVlYSWp4cU16MmJlQzhPSzBiWUtveGRnSnVfa0ZXS19HdXphWTBXbjJha1ZGdWFOdVhpdUd3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pLXgzRmtNWHdVRlVQSDhRV2dCcVBwbWRnRG9BSVh3aVp5YmVfWnFCTGRSRzVRR0hESmo3SmhRcWJQbXJxREEtOXNmZEU4cEh4UERzcXdhTEREY29yWU4zT013?oc=5",
       "fonte": "OA Sport",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
@@ -78,8 +78,8 @@
       ],
       "italia": true,
       "data_str": "31/12/2026",
-      "ora_str": "20:32",
-      "ts": 1798745526,
+      "ora_str": "21:17",
+      "ts": 1798748248,
       "lingua": "IT"
     },
     {
@@ -144,22 +144,6 @@
       "data_str": "31/12/2026",
       "ora_str": "16:35",
       "ts": 1798731322,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
-      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
-      "fonte": "Betarades",
-      "categoria": "🇬🇷 Grecia Free TV",
-      "canali": [
-        "TV in chiaro Grecia"
-      ],
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "15:08",
-      "ts": 1798726116,
       "lingua": "Tradotta IT"
     },
     {
@@ -275,22 +259,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "F1, Max Verstappen: “È stata una grande qualifica, ho dato il massimo”",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTjNlMXUzU2FpSmdmYkNsYkVqZ3MxVFpRMWJYWlRzVFRRNmhhajhaRGFUdlc0WkFPeWhwbEhfVWdONGtmdnY0ZzEwczlGYU9KUE1ZamZ2NTU?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "08:33",
-      "ts": 1798702413,
-      "lingua": "IT"
-    },
-    {
       "titolo": "A che ora e su quale canale guardare Charlotte Hornets - San Antonio Spurs nella NBA?",
       "titolo_orig": "A quelle heure et sur quelle chaîne voir Charlotte Hornets - San Antonio Spurs en NBA?",
       "riassunto": "",
@@ -339,22 +307,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Nuoto, Cerasuolo in finale col 1° tempo nei 50 rana degli Europei in vasca corta! Martinenghi in lotta per il podio",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlLTliRTcxU2tvX3ljdmI2ZEJVNGdjNXM4ei1nazVDbnM4X3IzWWlZU1hJT0tEdzMtNGhPR01udHRocUl2UmlFcHYyaTlsTGNHSkR0V3hRN0prUThxamhBUg?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "06:47",
-      "ts": 1798696071,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Volley, Gianluca Galassi: “Battere il Brasile è emozionante, Egitto da non sottovalutare: alle 9 non è facile…”",
       "titolo_orig": "",
       "riassunto": "",
@@ -368,6 +320,54 @@
       "data_str": "31/12/2026",
       "ora_str": "06:47",
       "ts": 1798696034,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "MotoGP, due indizi fanno una prova. Il monopolio Ducati mostra delle crepe. E la concorrenza rivitalizza l’interesse",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mMXZiVmVjNTA3VEZGT05YdGNtRFhORHVnUl9zTVQwbmZYeXhlVXNLb1RpZVJDZ21tNW9vVUg5MXlLTDgxTG5DQmJCQ2QxZVhIdm1TV2NZN1hsRXdySU9Ldw?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:46",
+      "ts": 1798695974,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Hockey ghiaccio, scudetto 2017: il Renon si conferma Campione d’Italia, Asiago superato in rimonta",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYOFp5X0V2YmRJUHhWS0hBMDZ3UHNGSlB3QWE0c2VNMEVJM2xwQklwdDlmS1FlSk01cXJLb0w3UjFiTFlGbm9vbUgzMmhWRXhhWnl1RHFyM2ZKSTV6Z3JxTUFB?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:42",
+      "ts": 1798695740,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Sport in TV oggi, giovedì 31 dicembre: Battocletti e Crippa alla BOclassic, salto e NBA",
+      "titolo_orig": "",
+      "riassunto": "Sport in TV oggi, giovedì 31 dicembre: l’anno dell’atletica si chiude a Bolzano con la BOclassic, la corsa di San Silvestro, con Nadia Battocletti e Yeman Crippa al via. In chiaro su Rai Sport HD e RaiPlay si parte alle 12:50 con i 10 km di Crippa, poi tocca ai 5 km di Battocletti, che",
+      "url": "https://simonesalvador.it/televisione/sport-in-tv-oggi-31-dicembre-2026",
+      "fonte": "🇮🇹 Italia Free TV",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798693200,
       "lingua": "IT"
     },
     {
@@ -1456,6 +1456,22 @@
       "data_str": "07/12/2026",
       "ora_str": "09:00",
       "ts": 1796630400,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "SBT e TNT Sports comunicano il programma delle trasmissioni del 6° turno di Champions League",
+      "titolo_orig": "SBT e TNT Sports divulgam agenda de transmissões da 6ª rodada da Champions League",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlUtel8yOXpfWkNmN2FTTTA3dTVETVVBZXBJbUNELVZpV2w3QktiMVhYX1RRUldveWliZDlvTHlIeEZDc0daUEI3eUpvc0ZGckpSQUdtZ0dSWmRKVng3M3JKbDhQeFBqQlpUSDVvNXpxaEhrSHRiZUdhakoxZTBOUDBFQjlmZXNtVUpEWVVuZ3RRdE84M25ZVDRwQUNYN20wSE5Bd0FLOGZlMmU0dlNqZjdLZzJvaDVUTkhJVzJ4MFZ6ZU9Sc3FBRlctTGJ6SGlvZXotbHJnT2F1ZElFMEE?oc=5",
+      "fonte": "Portal Mídia Esporte",
+      "categoria": "🇧🇷 TNT / ESPN / Jovem Pan YT",
+      "canali": [
+        "TNT/ESPN/JP BR (YT)"
+      ],
+      "italia": false,
+      "data_str": "03/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796284800,
       "lingua": "Tradotta IT"
     }
   ]
