@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T21:07:08.748911Z",
+  "generated_at_utc": "2026-12-31T21:12:39.294926Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 148,
+  "count": 155,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -112,18 +112,6 @@
       "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Boston Bruins (21-18-1) vs Edmonton Oilers (29-9-4) • Impianto: TD Garden (Boston)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
         {
           "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
@@ -240,12 +228,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "olanda_espn_1_nl",
@@ -2266,6 +2248,89 @@
       ]
     },
     {
+      "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_qualificazioni_cl_les_rousses_qual",
+      "start_utc": "2027-01-01T10:45:00Z",
+      "end_utc_est": "2027-01-01T12:15:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "11:45",
+      "sport": "Sci di Fondo",
+      "competition": "Tour de Ski • Les Rousses",
+      "title": "Tour de Ski: Sprint Qualificazioni (CL) - Les Rousses",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "finlandia_viaplay_3_urheilu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-01:millwall-wolverhampton",
       "start_utc": "2027-01-01T12:30:00Z",
       "end_utc_est": "2027-01-01T14:30:00Z",
@@ -2600,6 +2665,119 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_finali_cl_les_rousses_fin",
+      "start_utc": "2027-01-01T13:15:00Z",
+      "end_utc_est": "2027-01-01T14:45:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "14:15",
+      "sport": "Sci di Fondo",
+      "competition": "Tour de Ski • Les Rousses",
+      "title": "Tour de Ski: Sprint Finali (CL) - Les Rousses",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "finlandia_viaplay_3_urheilu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_1_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_joj_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4099,6 +4277,29 @@
       ]
     },
     {
+      "id": "biathlon:2027-01-01:coppa_del_mondo_pokljuka",
+      "start_utc": "2027-01-01T21:40:00Z",
+      "end_utc_est": "2027-01-01T23:10:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "22:40",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo • Pokljuka",
+      "title": "Biathlon - Pokljuka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "slovacchia_joj_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "nba:2027-01-01:sanantoniospurs-washingtonwizards",
       "start_utc": "2027-01-01T22:00:00Z",
       "end_utc_est": "2027-01-02T00:35:00Z",
@@ -4883,6 +5084,273 @@
       ]
     },
     {
+      "id": "sci_di_fondo:2027-01-02:tour_de_ski_20_km_mass_start_femminile_cl_les_rousses_w",
+      "start_utc": "2027-01-02T09:25:00Z",
+      "end_utc_est": "2027-01-02T10:55:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "10:25",
+      "sport": "Sci di Fondo",
+      "competition": "Tour de Ski • Les Rousses",
+      "title": "Tour de Ski: 20 km Mass Start Femminile (CL) - Les Rousses",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "finlandia_viaplay_3_urheilu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_zdf",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_2_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "biathlon:2027-01-02:coppa_del_mondo_pokljuka",
+      "start_utc": "2027-01-02T10:15:00Z",
+      "end_utc_est": "2027-01-02T11:45:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "11:15",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo • Pokljuka",
+      "title": "Biathlon - Pokljuka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "biathlon:2027-01-02:coppa_del_mondo_biathlon_pokljuka_m",
+      "start_utc": "2027-01-02T10:25:00Z",
+      "end_utc_est": "2027-01-02T11:55:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "11:25",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo Biathlon • Pokljuka",
+      "title": "Biathlon Pokljuka: Men 4x7.5km Relay",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Tappa ufficiale di Coppa del Mondo IBU di biathlon",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:cagliari-genoa",
       "start_utc": "2027-01-02T11:30:00Z",
       "end_utc_est": "2027-01-02T13:30:00Z",
@@ -5462,6 +5930,101 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "sci_di_fondo:2027-01-02:tour_de_ski_20_km_mass_start_maschile_cl_les_rousses_m",
+      "start_utc": "2027-01-02T13:15:00Z",
+      "end_utc_est": "2027-01-02T14:45:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "14:15",
+      "sport": "Sci di Fondo",
+      "competition": "Tour de Ski • Les Rousses",
+      "title": "Tour de Ski: 20 km Mass Start Maschile (CL) - Les Rousses",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "finlandia_viaplay_3_urheilu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_2_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },

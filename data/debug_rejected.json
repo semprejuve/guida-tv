@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T21:07:08.748911Z",
-  "sample_count": 294,
+  "generated_at_utc": "2026-12-31T21:12:39.294926Z",
+  "sample_count": 293,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -964,6 +964,16 @@
     },
     {
       "date": "2027-01-02",
+      "time": "00:35",
+      "sport": "Sci di Fondo",
+      "title": "Sci di Fondo",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
@@ -988,16 +998,6 @@
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci: 4 Trampolini - 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Quattro Trampolini: Oberstdorf",
-      "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -1084,7 +1084,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "09:50",
+      "time": "09:45",
       "sport": "Boxe",
       "title": "Boks: Gala MVP - waga superpiórkowa: Alycia Baumgardner - Bo Mi Re Shin",
       "channel": "FightKlub PL",
@@ -1094,7 +1094,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "16:20",
+      "time": "16:15",
       "sport": "Boxe",
       "title": "Kick-boxing: K-1 Dontaku",
       "channel": "FightKlub PL",
@@ -1694,32 +1694,22 @@
     },
     {
       "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Basket",
-      "title": "EuroLeague: Fenerbahce - Panathinaikos",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Basket",
-      "title": "Eirolīga",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
       "time": "08:00",
       "sport": "Basket",
       "title": "EuroLeague: Baskonia - Valencia",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "Eirolīga",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
       "reason": "history_replay"
     },
     {
@@ -2694,7 +2684,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "01:04",
+      "time": "13:30",
       "sport": "Snooker & Darts",
       "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
       "channel": "Eurosport 2 DE",
@@ -2804,16 +2794,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Turniej UK Championship - mecz finałowy: Judd Trump - Wu Yize",
-      "channel": "Eurosport 1 PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
       "time": "08:30",
       "sport": "Snooker & Darts",
       "title": "Snooker: Turniej English Open - mecz finałowy: Allister Carter - Mark Williams",
@@ -2824,20 +2804,10 @@
     },
     {
       "date": "2026-12-31",
-      "time": "01:00",
+      "time": "13:30",
       "sport": "Snooker & Darts",
       "title": "Snooker: Turniej Shanghai Masters - mecz finałowy: Judd Trump - Kyren Wilson",
       "channel": "Eurosport 2 PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:00",
-      "sport": "Snooker & Darts",
-      "title": "Darts raport",
-      "channel": "Canal+ Sport 5 PL",
       "country": "Polonia",
       "source": "epg:Polonia",
       "reason": "calendar_rest_day"
@@ -2890,6 +2860,26 @@
       "channel": "Eurosport 1 AT",
       "country": "Austria",
       "source": "epg:Austria",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:04",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: Shanghai Masters",
+      "channel": "Eurosport 2 AT",
+      "country": "Austria",
+      "source": "epg:Austria",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "03:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: UK Championship - finále",
+      "channel": "Eurosport 1 SK",
+      "country": "Slovacchia",
+      "source": "epg:Slovacchia",
       "reason": "calendar_rest_day"
     },
     {

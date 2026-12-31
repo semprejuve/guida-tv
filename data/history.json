@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T21:07:08.748911Z",
+  "updated_at_utc": "2026-12-31T21:12:39.294926Z",
   "retention_days": 30,
-  "count": 855,
+  "count": 862,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2756,6 +2756,10 @@
       "start_utc": "2027-01-01T09:00:00Z"
     },
     {
+      "sig": "sci di fondo|lesrousses-sprintqualificazioni|spri",
+      "start_utc": "2027-01-01T10:45:00Z"
+    },
+    {
       "sig": "basket|ballmatch|",
       "start_utc": "2027-01-01T11:15:00Z"
     },
@@ -2794,6 +2798,10 @@
     {
       "sig": "biathlon & fondo|biathlonfondopokljuka|",
       "start_utc": "2027-01-01T13:10:00Z"
+    },
+    {
+      "sig": "sci di fondo|lesrousses-sprintfinali|spri",
+      "start_utc": "2027-01-01T13:15:00Z"
     },
     {
       "sig": "calcio|alahli-neom|",
@@ -2944,6 +2952,10 @@
       "start_utc": "2027-01-01T21:00:00Z"
     },
     {
+      "sig": "biathlon|biathlonpokljuka|",
+      "start_utc": "2027-01-01T21:40:00Z"
+    },
+    {
       "sig": "basket|belmontbruins-uicflames|",
       "start_utc": "2027-01-01T22:00:00Z"
     },
@@ -3016,7 +3028,15 @@
       "start_utc": "2027-01-02T09:00:00Z"
     },
     {
+      "sig": "sci di fondo|20kmmassstartfemminile-lesrousses|w",
+      "start_utc": "2027-01-02T09:25:00Z"
+    },
+    {
       "sig": "biathlon & fondo|biathlonfondopokljuka|",
+      "start_utc": "2027-01-02T10:15:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljuka|",
       "start_utc": "2027-01-02T10:15:00Z"
     },
     {
@@ -3025,6 +3045,10 @@
     },
     {
       "sig": "biathlon & fondo|biathlonpokljukamen10kmsprint|m_spri",
+      "start_utc": "2027-01-02T10:25:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljukamen4x75kmrelay|m",
       "start_utc": "2027-01-02T10:25:00Z"
     },
     {
@@ -3094,6 +3118,10 @@
     {
       "sig": "biathlon & fondo|biathlonpokljukawomen75kmsprint|spri_w",
       "start_utc": "2027-01-02T13:10:00Z"
+    },
+    {
+      "sig": "sci di fondo|20kmmassstartmaschile-lesrousses|m",
+      "start_utc": "2027-01-02T13:15:00Z"
     },
     {
       "sig": "calcio|alfaisaly-alriyadh|",
