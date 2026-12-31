@@ -1,19 +1,19 @@
 {
-  "aggiornato": "31/12/2026 23:31",
+  "aggiornato": "31/12/2026 23:38",
   "totale": 44,
   "notizie": [
     {
-      "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
+      "titolo": "🏀 NBA Top Fantasy della notte: Victor Wembanyama (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 5) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910228",
+      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 5) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "20:00",
-      "ts": 1798756302,
+      "ora_str": "18:00",
+      "ts": 1798756716,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798756292,
+      "ts": 1798756706,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798756282,
+      "ts": 1798756696,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798756272,
+      "ts": 1798756686,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Rhamondre Stevenson downgraded to out of practice Thursday",
+      "titolo_orig": "",
+      "riassunto": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday. Stevenson was limited in Wednesday's practice due to a knee injury and he did not participate at all as the team continued preparing for Sunday night's game against the Broncos.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:34",
+      "ts": 1798756458,
+      "lingua": "EN"
     },
     {
       "titolo": "Josh Jacobs did not practice on Thursday",
@@ -126,20 +140,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:31",
       "ts": 1798752672,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jaguars list Travis Hunter, Jessie Bates as questionable to play on Saturday",
-      "titolo_orig": "",
-      "riassunto": "The Jaguars played without cornerback/wide receiver Travis Hunter in last Sunday's win over the Cowboys and his availability for Saturday's game against the Commanders is uncertain. Hunter was limited in practice all of this week and is listed as questionable to play due to a thumb injury.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:27",
-      "ts": 1798752460,
       "lingua": "EN"
     },
     {
@@ -238,6 +238,20 @@
       "data_str": "31/12/2026",
       "ora_str": "19:53",
       "ts": 1798743215,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jake Guentzel (head) back in lineup Thursday",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlRGN3Bma0NaajFVeEY0dkZFdEtvbmpiM2wwZjBPV2ZzeDRiUTc1SXpTWkpVWmdvVzZDbG84eDFfWURsQ21EdzM0RVdwS1BwUlVwXzZQVjVYSlZHQjNDYmNfMGZiZHI0SVJXUUUwRUM4TUl0cWQ4bXBTMWZLNzhmZWtMREVxOHRjanUybWdYNXLSAZYBQVVfeXFMTWNPcGdMZ2NDNW5lX0djd2hmUHRSRHFJWXY1Vmo1ZFRlTlI1UUZKNkhPQ0lQYXlZVm5wZTNxSW0wcWxoWWdxT1l2QTB6UnF4dWlkWnhfUUszQ2FXcFl4ZlgzM1prSVpRUXRIc3ZnZXBOelpGblYzRzNESUc0b3Z3U3pQR2g4RXFRWHNKVnl4aVdDMWNxTDdn?oc=5",
+      "fonte": "FantasyPros",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "19:17",
+      "ts": 1798741039,
       "lingua": "EN"
     },
     {
@@ -367,6 +381,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Darius Garland: Scores 23 points in return to Cleveland",
+      "titolo_orig": "",
+      "riassunto": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:34",
+      "ts": 1798684440,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Nickeil Alexander-Walker: Drops 32 points in win",
       "titolo_orig": "",
       "riassunto": "Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks.",
@@ -434,20 +462,6 @@
       "data_str": "31/12/2026",
       "ora_str": "02:50",
       "ts": 1798681800,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Week 17 Fantasy Football Injury Report: The Latest Updates On CeeDee Lamb, Jahmyr Gibbs, And All The Top Stars",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "21:50",
-      "ts": 1798663807,
       "lingua": "EN"
     },
     {
@@ -574,20 +588,6 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
       "lingua": "EN"
     },
     {
