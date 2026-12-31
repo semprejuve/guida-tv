@@ -28,6 +28,11 @@ try:
 except ImportError:
     LET = None
 
+_TEAM_SPORTS_DESC_PAIR = {
+    "Calcio", "NBA", "Basket", "Hockey su ghiaccio", "Football Americano",
+    "Rugby", "Pallavolo", "Pallamano", "Pallanuoto", "Cricket", "Baseball",
+}
+
 _NON_SPORT_CATS_RE = re.compile(
     r"\b(?:film|movie|cinema|comedy|drama|thriller|horror|serial|series|sitcom|telenovela|sinetron|sinema|"
     r"kids|children|cartoon|animation|bambini|ragazzi|jeunesse|kinder|music|muziek|musik|hiburan|"
@@ -45,15 +50,17 @@ _HARD_ARCHIVE_RE = re.compile(
 )
 _DESC_REPLAY_RE = re.compile(
     r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:in\s+replica|replica\s+d[ei]|in\s+differita|differita\s+d[ei]|"
-    r"replay|re-?run|re-?air|re-?live|as-?live|delayed|zeitversetzt|wiederholung|wdh\.?|rediff\w*|"
-    r"en\s+diff[ée]r[ée]|diferido|repetici[óo]n|repeti[çc][ãa]o|powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|"
+    r"replay|re-?run|re-?air|re-?live|as-?live|delayed|zeitversetzt|wiederhol\w*|wdh\.?|rediff\w*|"
+    r"en\s+diff[ée]r[ée]|diferido|repetici[óo]n|repeti[çc][ãa]o|powt[óo]rka|herhaling\w*|ism[ée]tl[ée]s|ism\.|[úu]jra|"
     r"tekrar\w*|reluare|snimka|repriza|z[áa]znam\w*|repr[íi]za|επαν[άα]ληψη|μαγνητοσκ[όο]πηση|повтор|إعادة)(?![\w]))",
     re.I,
 )
 _DESC_NOT_LIVE_RE = re.compile(r"\b(?:not\s+live|non\s+in\s+diretta|studio\s+live|live\s+from\s+the\s+studio)\b", re.I)
 _EXTRA_LIVE_WORDS_RE = re.compile(
-    r"\b(?:suora\s+l[äa]hetys|suora|direkts[äa]ndning|direkt|tie[šs]raide|tiesiogiai|"
-    r"canl[ıi]|élő|на\s+живо|пряко|во\s+живо|наживо|ζωνταν[άα]|siaran\s+langsung|生中継|생중계|直播)\b",
+    r"\b(?:suora\s+l[äa]hetys|suora|direkts[äa]ndning|direkt|en\s+direct|direct|en\s+vivo|directo|"
+    r"ao\s+vivo|direto|în\s+direct|izravno|u\s+[žz]ivo|direktno|na\s+[żz]ywo|live-?[üu]bertragung|"
+    r"tie[šs]raide|tiesiogiai|canl[ıi]|élő|на\s+живо|пряко|во\s+живо|наживо|ζωνταν[άα]|"
+    r"siaran\s+langsung|שידור\s+חי|ישיר|生中継|생중계|直播)\b",
     re.I,
 )
 _TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
@@ -103,6 +110,20 @@ def _parse_xmltv_start(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
         return None
 
 
+def _extract_pair_from_desc(desc: str, sport: str) -> tuple[str, str] | None:
+    if not desc or sport not in _TEAM_SPORTS_DESC_PAIR:
+        return None
+    head = desc[:180].strip()
+    for clause in re.split(r"[.!?;|\n]+", head):
+        cl = clause.strip()
+        if len(cl) < 7 or len(cl) > 100:
+            continue
+        p = extract_team_pair(cl, sport)
+        if p is not None:
+            return p
+    return None
+
+
 def _clear_elem(elem: object, root: object | None) -> None:
     elem.clear()  # type: ignore[attr-defined]
     if LET is not None:
@@ -118,8 +139,8 @@ def _parse_feed_bytes(
     raw_bytes: bytes,
     feed: EpgFeedConfig,
     cfg: AppConfig,
-) -> tuple[list[BroadcastSighting], int, int, int, list[str]]:
-    """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count, sample_ch_ids)."""
+) -> tuple[list[BroadcastSighting], int, int, int, list[str], list[str]]:
+    """Ritorna (sightings, matched_count, skipped_prev_shown, matched_channels_count, sample_ch_ids, sample_prog_titles)."""
     if raw_bytes[:2] != b"\x1f\x8b":
         head = raw_bytes[:300].decode("utf-8", errors="ignore").lstrip()
         if "<tv" not in head.lower() and "<?xml" not in head.lower():
@@ -144,7 +165,7 @@ def _parse_feed_bytes(
                     if ck not in compact_map:
                         compact_map[ck] = ch
                     elif prev_c is not None and prev_c.id != ch.id:
-                        compact_map[ck] = None  # ambiguo: ignora
+                        compact_map[ck] = None
 
     stream_obj: io.BufferedIOBase | io.BytesIO = io.BytesIO(raw_bytes)
     if raw_bytes[:2] == b"\x1f\x8b":
@@ -152,6 +173,7 @@ def _parse_feed_bytes(
 
     matched_ids: dict[str, ChannelConfig] = {}
     sample_ch_ids: list[str] = []
+    sample_prog_titles: list[str] = []
     sightings: list[BroadcastSighting] = []
     seen_idx: dict[tuple[str, str, str], int] = {}
     skipped_prev = 0
@@ -265,6 +287,9 @@ def _parse_feed_bytes(
                 desc = (elem.findtext("desc") or "").strip()
                 cats = " ".join((c.text or "") for c in elem.findall("category"))
 
+                if len(sample_prog_titles) < 4 and title:
+                    sample_prog_titles.append(f"{ch.name}:{title[:30]}")
+
                 if not title or (_NON_SPORT_CATS_RE.search(cats) and not ch.sport_only):
                     _clear_elem(elem, root)
                     continue
@@ -310,7 +335,7 @@ def _parse_feed_bytes(
                 if not ev_title:
                     _clear_elem(elem, root)
                     continue
-                pair = orig_pair or extract_team_pair(ev_title, sport)
+                pair = orig_pair or extract_team_pair(ev_title, sport) or _extract_pair_from_desc(desc, sport)
                 dt_loc = dt_utc.astimezone(cfg.display_tz)
 
                 item = BroadcastSighting(
@@ -351,7 +376,7 @@ def _parse_feed_bytes(
 
                 _clear_elem(elem, root)
 
-    return sightings, len(sightings), skipped_prev, len(matched_ids), sample_ch_ids
+    return sightings, len(sightings), skipped_prev, len(matched_ids), sample_ch_ids, sample_prog_titles
 
 
 async def _fetch_one_feed(
@@ -385,7 +410,7 @@ async def _fetch_one_feed(
         try:
             async with parse_sem:
                 t_parse = time.monotonic()
-                sightings, matched_cnt, skipped_prev, ch_cnt, samples = await asyncio.to_thread(
+                sightings, matched_cnt, skipped_prev, ch_cnt, samples, prog_samples = await asyncio.to_thread(
                     _parse_feed_bytes, raw_bytes, feed, cfg
                 )
                 parse_ms = int((time.monotonic() - t_parse) * 1000)
@@ -401,7 +426,11 @@ async def _fetch_one_feed(
                     raw_items=len(best_sightings),
                     latency_ms=total_ms,
                 )
-            extra = f" | sample={','.join(samples[:3])}" if ch_cnt == 0 and samples else ""
+            extra = (
+                f" | sample={','.join(samples[:3])}"
+                if ch_cnt == 0 and samples
+                else (f" | progs={','.join(prog_samples[:3])}" if ch_cnt > 0 and prog_samples else "")
+            )
             errs.append(f"{fname}: {matched_cnt} match (ch:{ch_cnt}, prev-shown:{skipped_prev}{extra})")
         except Exception as e:
             errs.append(f"{fname}: {type(e).__name__}: {e}")
