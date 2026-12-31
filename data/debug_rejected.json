@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T02:51:22.990964Z",
-  "sample_count": 289,
+  "generated_at_utc": "2026-12-31T08:46:44.844493Z",
+  "sample_count": 295,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -253,6 +253,16 @@
       "reason": "low_quorum"
     },
     {
+      "date": "2026-12-31",
+      "time": "17:40",
+      "sport": "Tennis",
+      "title": "Tennis : Serving Sunshine How Florida Built the Modern Game",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "eurosport_unverified"
+    },
+    {
       "date": "2027-01-01",
       "time": "02:00",
       "sport": "Ciclismo",
@@ -353,6 +363,16 @@
       "reason": "eurosport_unverified"
     },
     {
+      "date": "2026-12-31",
+      "time": "17:40",
+      "sport": "Tennis",
+      "title": "Tennis",
+      "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
       "date": "2027-01-01",
       "time": "20:00",
       "sport": "Snooker & Darts",
@@ -433,6 +453,36 @@
       "reason": "eurosport_unverified"
     },
     {
+      "date": "2026-12-31",
+      "time": "17:40",
+      "sport": "Tennis",
+      "title": "Serving Sunshine",
+      "channel": "Eurosport 1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "22:00",
+      "sport": "Tennis",
+      "title": "El partido que cambió el tenis",
+      "channel": "Eurosport 1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:00",
+      "sport": "Tennis",
+      "title": "Lo mejor del Open de Australia",
+      "channel": "Eurosport 1 ES",
+      "country": "Spagna",
+      "source": "epg:Spagna",
+      "reason": "eurosport_unverified"
+    },
+    {
       "date": "2027-01-01",
       "time": "03:00",
       "sport": "Snooker & Darts",
@@ -450,56 +500,6 @@
       "channel": "Eurosport 1 ES",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Masters de Shanghái de snooker",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Campeonato del Reino Unido de snooker",
-      "channel": "Eurosport 2 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:15",
-      "sport": "Ciclismo",
-      "title": "Superprestige de ciclocrós",
-      "channel": "Eurosport 2 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Abierto de Escocia de snooker",
-      "channel": "Eurosport 2 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "eurosport_unverified"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "02:00",
-      "sport": "Ciclismo",
-      "title": "Volta a França - Resumo",
-      "channel": "Eurosport 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
       "reason": "eurosport_unverified"
     },
     {
@@ -557,7 +557,7 @@
       "time": "13:30",
       "sport": "Calcio",
       "title": "Dundee FC - Dundee United",
-      "channel": "Arena Premium 2 RS",
+      "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "strict_no_fixture"
@@ -577,7 +577,7 @@
       "time": "13:30",
       "sport": "Calcio",
       "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 1 RS",
+      "channel": "Arena Premium 2 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "strict_no_fixture"
@@ -753,11 +753,171 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2026-12-31",
+      "time": "05:00",
+      "sport": "Tennis",
+      "title": "Wimbledon Official Film 2026",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "Sinner - Ruud, Finale Singolare",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:40",
+      "sport": "Tennis",
+      "title": "Finale Maschile",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:00",
+      "sport": "Tennis",
+      "title": "Sinner - Berrettini",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "04:50",
+      "sport": "Tennis",
+      "title": "Sinner - Ruud",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "Finale Doppio",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:35",
+      "sport": "Tennis",
+      "title": "Finale Maschile",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "12:00",
+      "sport": "Tennis",
+      "title": "Sinner - Zverev",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:50",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: Primo Per Sempre",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:45",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: C'e' Posto Per Uno Solo",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:05",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: Senza Rivali",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "20:00",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:55",
+      "sport": "Tennis",
+      "title": "Infinitamente Sinner: Ancora Wimbledon",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2027-01-01",
       "time": "14:35",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
       "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:55",
+      "sport": "Tennis",
+      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 1 - 1a parte",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:40",
+      "sport": "Tennis",
+      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 2 - 2a parte",
+      "channel": "Sky Sport 4K",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -838,166 +998,6 @@
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "02:00",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: 4 Trampolini - 1a tappa: Oberstdorf (Uomini)",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "14:15",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo: Les Rousses: Sprint a tecnica classica",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo: Les Rousses: 20 km Mass Start femminile (tecnica classica)",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "14:10",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo: Les Rousses: 20 km Mass Start maschile (tecnica classica)",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Quattro Trampolini: Oberstdorf",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "00:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "05:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Quattro Trampolini: Oberstdorf",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:40",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint TC: Qualificazioni",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:45",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 uomini: Qualificazioni",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "14:05",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "22:00",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "01:00",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "01:30",
-      "sport": "Salto con gli Sci",
-      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "05:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Super G",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "06:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "06:45",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
-      "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -1504,16 +1504,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "02:05",
-      "sport": "Calcio",
-      "title": "Kansas City Comets - St. Louis Ambush",
-      "channel": "CBS Sports Golazo",
-      "country": "USA",
-      "source": "livesportsontv",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
       "time": "22:05",
       "sport": "Calcio",
       "title": "St. Louis Ambush - Kansas City Comets",
@@ -1753,6 +1743,16 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Basket",
+      "title": "Türkiye Sigorta Basket Süper Ligi",
+      "channel": "beIN Sports Haber",
+      "country": "Turchia",
+      "source": "epg:Turchia",
+      "reason": "block_keyword"
+    },
+    {
       "date": "2027-01-02",
       "time": "02:00",
       "sport": "Hockey su ghiaccio",
@@ -1806,6 +1806,61 @@
     },
     {
       "date": "2027-01-02",
+      "time": "20:45",
+      "sport": "Calcio",
+      "title": "Monza - Milan",
+      "channel": "Vidio",
+      "country": "Indonesia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Lorient - Auxerre",
+      "channel": "Vidio",
+      "country": "Indonesia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Toulouse vs Angers : [LIVE] Ligue 1 Prancis 2026/27"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Monaco - Nice",
+      "channel": "Vidio",
+      "country": "Indonesia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Toulouse - Angers",
+      "channel": "Vidio",
+      "country": "Indonesia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Troyes - Rennes",
+      "channel": "Vidio",
+      "country": "Indonesia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
+    },
+    {
+      "date": "2027-01-02",
       "time": "18:00",
       "sport": "Calcio",
       "title": "Roma - Frosinone",
@@ -1833,6 +1888,16 @@
       "channel": "Arena Sport 8 HR",
       "country": "Croazia",
       "source": "epg:Croazia",
+      "reason": "wrong_sport_match"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:30",
+      "sport": "Boxe",
+      "title": "इलीट दिल्ली स्टेट बॉक्सिंग चैंपियनशिप",
+      "channel": "DD Sports",
+      "country": "India",
+      "source": "epg:India",
       "reason": "wrong_sport_match"
     },
     {
@@ -2086,36 +2151,6 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-31",
-      "time": "05:00",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud, Finale Singolare",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:40",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
       "date": "2027-01-01",
       "time": "00:00",
       "sport": "Motorsport",
@@ -2171,96 +2206,6 @@
       "sport": "Motorsport",
       "title": "Rookie",
       "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Tennis",
-      "title": "Sinner - Berrettini",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "04:50",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Tennis",
-      "title": "Finale Doppio",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:35",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Tennis",
-      "title": "Sinner - Zverev",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:50",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Primo Per Sempre",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:45",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: C'e' Posto Per Uno Solo",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:05",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Senza Rivali",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
-      "channel": "Sky Sport Tennis",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -2331,6 +2276,126 @@
       "sport": "Tennis",
       "title": "Aces: I numeri 1 del tennis: Senza Rivali",
       "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "23:35",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:40",
+      "sport": "Tennis",
+      "title": "Finale",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "03:15",
+      "sport": "Tennis",
+      "title": "Sinner - Fritz",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "Sinner - Berrettini",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00",
+      "sport": "Tennis",
+      "title": "Finale Doppio",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:30",
+      "sport": "Tennis",
+      "title": "Sinner - Zverev Finale Singolare Maschile",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:00",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: Primo Per Sempre",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:55",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: C'e' Posto Per Uno Solo",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:50",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: Senza Rivali",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:45",
+      "sport": "Tennis",
+      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:55",
+      "sport": "Tennis",
+      "title": "Infinitamente Sinner: Ancora Wimbledon",
+      "channel": "Sky Sport Tennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "03:00",
+      "sport": "Golf",
+      "title": "Danish Golf Championship: Giorno 4",
+      "channel": "Sky Sport Golf",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "no_calendar_slot_today"
@@ -2637,7 +2702,7 @@
     },
     {
       "date": "2026-12-31",
-      "time": "01:00",
+      "time": "01:04",
       "sport": "Snooker & Darts",
       "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
       "channel": "Eurosport 2 DE",

@@ -1,7 +1,21 @@
 {
-  "aggiornato": "31/12/2026 03:53",
+  "aggiornato": "31/12/2026 09:48",
   "totale": 22,
   "notizie": [
+    {
+      "titolo": "JioStar finalizza la vendita di sette canali al consorzio guidato da Rahul Johri",
+      "titolo_orig": "JioStar finalises sale of seven channels to Rahul Johri-led consortium",
+      "riassunto": "Un consorzio guidato dall’ex amministratore delegato del Board of Control for Cricket in India (BCCI) Rahul Johri ha accettato di acquisire sette canali televisivi da JioStar come parte della cessione richiesta dalla Competition Commission of India (CCI) a seguito della fusione delle attività Viacom18 di Reliance Industries e Star India di Walt Disney.",
+      "url": "https://www.broadcastprome.com/news/jiostar-finalises-sale-of-seven-channels-to-rahul-johri-led-consortium/",
+      "fonte": "BroadcastPro ME",
+      "categoria": "ASIA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "06:16",
+      "ts": 1798694177,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Calcio | Tolone-Montpellier: canale, streaming, dove vedere la partita e a che ora in Francia?",
       "titolo_orig": "Football | Toulon – Montpellier: Chaîne, streaming, où voir le match et à quelle heure en France?",
@@ -245,22 +259,6 @@
       "ts": 1797865223,
       "canali": [
         "SuperTennis"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Inter-Lazio, Supercoppa Italiana in chiaro su Canale 5: orario e telecronisti",
-      "titolo_orig": "",
-      "riassunto": "Inter-Lazio, Supercoppa Italiana, martedì 22 dicembre alle 21:00: in chiaro su Canale 5, telecronaca di Riccardo Trevisani e Massimo Paganin. L'articolo Inter-Lazio, Supercoppa Italiana in chiaro su Canale 5: orario e telecronisti proviene da SPORTinMEDIA.",
-      "url": "https://simonesalvador.it/televisione/inter-lazio-supercoppa-canale-5-orario-streaming",
-      "fonte": "Simone Salvador / SPORTinMEDIA",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "15:11",
-      "ts": 1797862270,
-      "canali": [
-        "Mediaset"
       ],
       "lingua": "IT"
     },

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 03:53",
+  "aggiornato": "31/12/2026 09:49",
   "totale": 35,
   "notizie": [
     {
@@ -92,6 +92,19 @@
       "data_str": "30/12/2026",
       "ora_str": "16:13",
       "ts": 1798643586
+    },
+    {
+      "titolo": "MERCATO - Moretto: \"Il Valencia vuole accelerare per Dovbyk per evitare la concorrenza\"",
+      "titolo_orig": "",
+      "riassunto": "MERCATO - Moretto: \"Il Valencia vuole accelerare per Dovbyk per evitare la concorrenza\" Napoli Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEtQQTRmV0lFM2lvX0w2S2t1QXQ2ajVlMHNiNE5HRVdCUjVZQm9fQWJ6TkVPVzBHVmljeU5FQklhMEZlYTdMMU13WjU0eDYzR2pkYXhDUVh3bXJNRDZCdXlkY1ZXLU4yT0pDalU1NlRPU3VwZUw2MWpWMUphY2lod25ZS3pLSEx1OUZOOXZ2d3BJb08wOG5FNW9UcmViQXhBcHlZS3I1TmlNNExWcHo2N05ZNVNJTnIyaXJRNW1QYUt5b0V5b09yaU4zZWR1bmlMVXc?oc=5",
+      "fonte": "Matteo Moretto",
+      "insider": "Matteo Moretto",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "16:00",
+      "ts": 1798642805
     },
     {
       "titolo": "Parma, da El Bilal Touré a Konaté: il punto sul mercato in uscita",
@@ -443,19 +456,6 @@
       "data_str": "28/12/2026",
       "ora_str": "14:16",
       "ts": 1798463767
-    },
-    {
-      "titolo": "Fabrizio Romano: \"Dopo André può esserci un ritorno a Napoli. E pronte 4 cessioni\"",
-      "titolo_orig": "",
-      "riassunto": "Fabrizio Romano: \"Dopo André può esserci un ritorno a Napoli. E pronte 4 cessioni\" CalcioNapoli24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXM1Yl9pMGNZSklEOUtzWnVyUDFyTDFNNU8xdVNYV2hkQWdrTHJLNXpfS1Z3NGQzdXBGcDBONmRqclI5bGt5eFZpaVhpeTZhX2NwTjJyOWdsbmNVRFl2aF9pdG1ON25HQk5OREZMaURhNmlyc05mMThoQkFEWTBnYkJ2SnBtOGJ1cTRqUThXeU9CR2FIS1RfUk1weDdtOVZHc0dwRjkzbzVfUHFvX1pmZFczRzF0Zjg?oc=5",
-      "fonte": "Fabrizio Romano",
-      "insider": "Fabrizio Romano",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "14:15",
-      "ts": 1798463701
     }
   ]
 }
