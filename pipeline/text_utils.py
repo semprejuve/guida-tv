@@ -446,14 +446,6 @@ _SOCCER_CLUB_U23_RE = re.compile(
     re.I,
 )
 
-_SWISS_NL_HOCKEY_RE = re.compile(
-    r"\b(?:hc\s+ajoie|hc\s+davos|hc\s+ambr[ìi][\s-]*piotta|ambr[ìi][\s-]*piotta|lausanne\s+hc|"
-    r"ehc\s+kloten|fribourg[\s-]*gott[ée]ron|rapperswil[\s-]*jona|hc\s+lugano|"
-    r"ehc\s+biel(?:[\s-]*bienne)?|scl\s+tigers|zsc\s+lions|ev\s+zug|ev\s+zoug|"
-    r"gen[èe]ve[\s-]*servette|sc\s+bern|cp\s+berne|slow\s+hockey)\b",
-    re.I,
-)
-
 _FOREIGN_EURO_BASKET_CLUBS_RE = re.compile(
     r"\b(?:buducnost|budu[ćc]nost|siauliai|[šs]iauliai|balkan\s+botevgrad|cedevita|turk\s*telekom|"
     r"cluj|london\s+lions|bourg|rostock|chemnitz|ulm|paris\s*basket|monaco|real\s+madrid|"
@@ -478,6 +470,12 @@ _SOCCER_DIV_GUARD_RE = re.compile(
 _CYMRU_CLUBS_RE = re.compile(
     r"\b(?:cardiff\s+met|barry\s+town|new\s+saints|penybont|connah'?s\s+quay|caernarfon|"
     r"bala\s+town|haverfordwest|newtown|flint\s+town|colwyn\s+bay|llanelli|briton\s+ferry)\b",
+    re.I,
+)
+
+_CYPRUS_CLUBS_RE = re.compile(
+    r"\b(?:anorthosis|apoel(?:\s+nicosia)?|omonia(?:\s+nicosia)?|aek\s+larnaca|pafos(?:\s+fc)?|"
+    r"apollon\s+limassol|aris\s+limassol|ael\s+limassol|nea\s+salamis|ethnikos\s+achnas|karmiotissa)\b",
     re.I,
 )
 
@@ -686,7 +684,7 @@ def extract_team_pair(text: str, sport: str = "") -> tuple[str, str] | None:
 
 def translate_event_title_it(title: str, sport: str = "") -> str:
     s = _strip_scraped_tail_noise(translate_text_it(title))
-    if sport in ("Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci", "Snowboard", "Bob & Skeleton", "Pattinaggio", "Ciclismo"):
+    if sport in ("Sci Alpino", "Biathlon", "Sci di Fondo", "Salto con gli Sci", "Snowboard", "Bob & Skeleton", "Pattinaggio", "Ciclismo"):
         return s
     raw_pair = _split_raw_pair(s)
     if not raw_pair:
@@ -703,13 +701,12 @@ def detect_subdisc(sport: str, text: str) -> str:
             return "darts"
         if re.search(r"\b(?:snooker|british\s+seniors|crucible|masters\s+snooker|world\s+snooker)\b", low):
             return "snooker"
-    elif sport == "Biathlon & Fondo":
-        if "biathlon" in low or "biatlon" in low or "ampumahiihto" in low:
-            return "biathlon"
+    elif sport == "Biathlon":
+        return "biathlon"
+    elif sport == "Sci di Fondo":
         if re.search(r"\b(?:combinata\s+nordica|nordic\s+combined|nordische\s+kombination|yhdistetty)\b", low):
             return "nordic_combined"
-        if re.search(r"\b(?:fondo|cross[\s-]*country|langlauf|ski\s+de\s+fond|tour\s+de\s+ski|maastohiihto|les\s+rousses)\b", low):
-            return "cross_country"
+        return "cross_country"
     elif sport == "Ciclismo":
         if CX_TROFEE_RE.search(low):
             return "cyclocross"
@@ -764,13 +761,15 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
     if sport == "Calcio":
         if _CYMRU_CLUBS_RE.search(low):
             return "Cymru Premier (Galles)"
+        if _CYPRUS_CLUBS_RE.search(low) or re.search(r"\bcyprus\s+(?:league|first\s+division)\b", low):
+            return "Cyprus League"
         if _ISRAELI_LEAGUE_CLUBS_RE.search(low) or "ligat ha'al" in low:
             return "Ligat ha'Al"
         if re.search(r"\b(?:saudi\s+(?:pro\s+)?league|roshn|al[\s-]*(?:nassr|hilal|ittihad|ahli|shabab|qadsiah|ettifaq|taawoun|fateh|okhdood|khaleej|riyadh|fayha|damac|kholood|orobah|raed|wehda|hazem|najma)|neom\s*sc)\b", low):
             return "Saudi Pro League"
         if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga|jupiler\s+pro\s+league)\b", low):
             return "Jupiler Pro League"
-        if re.search(r"\b(?:nifl|linfield|coleraine|glentoran|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers)\b", low):
+        if re.search(r"\b(?:nifl|linfield|coleraine|glentoran|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers|portadown)\b", low):
             return "NIFL Premiership"
     if sport == "Pallavolo" and not _SOCCER_CLUB_U23_RE.search(low):
         if re.search(r"\bcoppa\s+italia\b", low):
@@ -796,8 +795,6 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "EIHL (UK)"
         if re.search(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice)\b", low):
             return "ICE Hockey League"
-        if re.search(r"\bnational\s+league\b", low) or _SWISS_NL_HOCKEY_RE.search(low):
-            return "National League"
         if re.search(r"\b(?:shl|svenska\s+hockeyligan)\b", low):
             return "SHL"
     if sport == "Pallanuoto" and "sardinia cup" in low:
@@ -988,12 +985,6 @@ def classify_sport(
     if _SOCCER_CLUB_U23_RE.search(tl_noboxing):
         return "Calcio"
 
-    if _SWISS_NL_HOCKEY_RE.search(t_noboxing) or (
-        re.search(r"\bnational\s+league\b", t_noboxing)
-        and ("mysports" in ch_low or "hockey" in t_noboxing or "hokej" in t_noboxing)
-    ):
-        return "Hockey su ghiaccio"
-
     if _SOCCER_DIV_GUARD_RE.search(tl_noboxing) and not _NON_SOCCER_CHAMP_CTX_RE.search(tl_noboxing):
         return "Calcio"
 
@@ -1025,6 +1016,10 @@ def classify_sport(
         return "Curling"
     if re.search(r"\b(?:sci\s+alpino|ski\s+alpin|alpine\s+ski\w*|sci\s*[-–]\s*coppa\s+del\s+mondo|odermatt|discesa\s+libera|slalom\s+gigante|super[\s-]*g)\b", tl_noboxing):
         return "Sci Alpino"
+    if re.search(r"\b(?:biathlon|biatlon|ampumahiihto|world\s+team\s+challenge|biathlon\s+auf\s+schalke|pokljuka|ruhpolding|anterselva|antholz|hochfilzen|kontiolahti|nove\s+mesto|nov[ée]\s+m[ěe]sto|grand[\s-]bornand)\b", t_noboxing):
+        return "Biathlon"
+    if re.search(r"\b(?:sci\s+di\s+fondo|cross[\s-]*country|langlauf|ski\s+de\s+fond|maastohiihto|tour\s+de\s+ski|combinata\s+nordica|nordic\s+combined|nordische\s+kombination|yhdistetty|les\s+rousses)\b", t_noboxing):
+        return "Sci di Fondo"
 
     if _IT_VOLLEY_UNAMBIG_RE.search(tl_noboxing):
         return "Pallavolo"
@@ -1092,7 +1087,7 @@ def classify_sport(
         return "Basket"
 
     priority_order = [
-        "Bob & Skeleton", "Salto con gli Sci", "Biathlon & Fondo", "Sci Alpino", "Snowboard", "Pattinaggio", "Curling",
+        "Bob & Skeleton", "Salto con gli Sci", "Biathlon", "Sci di Fondo", "Sci Alpino", "Snowboard", "Pattinaggio", "Curling",
         "Ciclismo", "Snooker & Darts", "Cricket", "Rugby", "Football Americano", "Hockey su ghiaccio",
         "Baseball", "NBA", "Basket", "Pallavolo", "Pallamano", "Pallanuoto", "Tennis", "Golf",
         "UFC & MMA", "Boxe", "Motorsport", "Atletica", "Nuoto", "Vela", "Calcio",
