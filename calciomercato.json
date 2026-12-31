@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 22:36",
+  "aggiornato": "31/12/2026 22:40",
   "totale": 35,
   "notizie": [
     {
@@ -250,19 +250,6 @@
       "ts": 1798613407
     },
     {
-      "titolo": "Lucca al Genoa, accordo in prestito e firma attesa domani: formule discordanti tra Pedullà, Di Marzio e Romano",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OYW5nenJGWkoyajktSHd2LXZBTnlod0xUQ3lJNk84eVFXNFlPcGpMY0xzdms4cHN1UUdXTGNheG93aU1GSGNnZ052a1M1VnBXZVhaNnRaZGRVWHpIdEVEZlBuanRHWHViOGNKNjRORWY?oc=5",
-      "fonte": "Gianluca Di Marzio",
-      "insider": "Gianluca Di Marzio",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "29/12/2026",
-      "ora_str": "18:10",
-      "ts": 1798564230
-    },
-    {
       "titolo": "MERCATO - Moretto: \"Napoli, contatti con il Real Madrid per Mastantuono, ecco le ultime\"",
       "titolo_orig": "",
       "riassunto": "",
@@ -339,19 +326,6 @@
       "data_str": "28/12/2026",
       "ora_str": "22:39",
       "ts": 1798493970
-    },
-    {
-      "titolo": "Fabrizio Romano: ''Il Napoli ha prenotato André, operazione da 13 milioni di euro per gennaio''",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU0h1aDQtVllMMUdVUzJKYVlfRmFmbEJTeFVLYVRYbXE2bXJ4a3A0RjNlTFNUcGFtcWhPNjQzMDlaV09KYlVSNzUtRGxXQkJLNXlNeVJWajNRN0t6WEFPdndTNm5YbHQzcFI2bWwyU3pPOTMzcnVYT3pNSGYzenp4WUNUSFprdTVSbzB4aDJRc09ibHJPOVlkUkhXdUw3WmxWLXlwVEJ1VDVoN2JhY0tkdlFVZV96V09naGQwbVhWRmNtWk5TSnhCakIxd1BlZkhIOWl4SDZSSG9wcWhRaDMyYmlDS1gzVmV3OGw2Mw?oc=5",
-      "fonte": "Fabrizio Romano",
-      "insider": "Fabrizio Romano",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "19:43",
-      "ts": 1798483426
     },
     {
       "titolo": "Valencia, offerta alla Roma per Dovbyk: prestito gratuito con diritto di riscatto",
@@ -445,17 +419,43 @@
       "ts": 1798466876
     },
     {
-      "titolo": "Fabrizio Romano: \"Dopo André può esserci un ritorno a Napoli. E pronte 4 cessioni\"",
+      "titolo": "Napoli, il Besiktas è pronto per inoltrare la prima offerta ufficiale per Amir Rrahmani: la prima proposta dovrebbe essere di 3 milioni di euro.",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXM1Yl9pMGNZSklEOUtzWnVyUDFyTDFNNU8xdVNYV2hkQWdrTHJLNXpfS1Z3NGQzdXBGcDBONmRqclI5bGt5eFZpaVhpeTZhX2NwTjJyOWdsbmNVRFl2aF9pdG1ON25HQk5OREZMaURhNmlyc05mMThoQkFEWTBnYkJ2SnBtOGJ1cTRqUThXeU9CR2FIS1RfUk1weDdtOVZHc0dwRjkzbzVfUHFvX1pmZFczRzF0Zjg?oc=5",
-      "fonte": "Fabrizio Romano",
-      "insider": "Fabrizio Romano",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96UU1xcExtOHBkcUdQR2N2VzZNVG4tLTBmVmtsbThtS0Z6a1ItdnNrZWdDa0V6Ul9tVWxLbDhYRFJhQVJ6SFVUd0FPWnBWZ0JaVTFBM25paXBGVUtiYjkycFRn?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
       "categoria": "🇮🇹 Serie A",
       "italia": true,
       "data_str": "28/12/2026",
-      "ora_str": "14:15",
-      "ts": 1798463701
+      "ora_str": "11:32",
+      "ts": 1798453921
+    },
+    {
+      "titolo": "Moretto - Juve, occhio al PSG: ecco l'offerta che prepara per Yildiz! Su Dorgu e Sorloth...",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LMjNkZTdrYWtKVkk5M0ljczlvRDl5N2ZOSE5DMEN4QzdKYzQ0UDU1aVBWamlpRDNyTUNFTlZvcXZuRm9yWlhvaThremdBM0lfYUxyZWpoTGc0TjFickY3WkJPd005UTM3QTVWdERPVmtrUdIBd0FVX3lxTFBTbF9JUU51dGloc05ZdzRJWXJSSXQ3SUtCWGkxY19hTHpfNHIwb2M4MTIwRVZTNXJac2lQc2lhZTR6a0tLWEFlMmZva0YzZEtMX1lvbTQtNVJYbmlOc0NGNzZYTkZWRFowMmdyVWg4OWRiRENFSDlv?oc=5",
+      "fonte": "Matteo Moretto",
+      "insider": "Matteo Moretto",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "23:30",
+      "ts": 1798410639
+    },
+    {
+      "titolo": "Verona, Baroni: “Mulattieri è il giocatore che voglio. Mercato? Chi non vuol stare qui va via”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0swNm5GTFdBdGxWYjJWSkphdDNZdGxrb3dyWXppTlJ3YTVSVHdGdHd6bUVESlE5bVljOVhQMHpTUDEwcHhBVUpnQ2prVXBDeXpYQURabC12Zmc0ZHdIUE9GYTl4VnZuMlYzUGJVMUFNLWlRcHotUHVOeFFBeElyVllESHdGRDFPazdVZW4waFpVWGFDXzNRN0dR?oc=5",
+      "fonte": "Gianluca Di Marzio",
+      "insider": "Gianluca Di Marzio",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "22:09",
+      "ts": 1798405793
     }
   ]
 }

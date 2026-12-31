@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T21:34:18.270096Z",
+  "generated_at_utc": "2026-12-31T21:38:19.159687Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -1099,7 +1099,7 @@
       "home": "Columbus Blue Jackets",
       "away": "Washington Capitals",
       "venue": "Nationwide Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Columbus Blue Jackets (19-18-2) vs Washington Capitals (22-15-0) • Impianto: Nationwide Arena (Columbus)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Columbus Blue Jackets (19-19-2) vs Washington Capitals (23-15-0) • Impianto: Nationwide Arena (Columbus)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1169,7 +1169,7 @@
       "home": "Ottawa Senators",
       "away": "Pittsburgh Penguins",
       "venue": "Canadian Tire Centre",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Ottawa Senators (24-11-5) vs Pittsburgh Penguins (15-21-3) • Impianto: Canadian Tire Centre (Ottawa)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Ottawa Senators (25-11-5) vs Pittsburgh Penguins (15-22-3) • Impianto: Canadian Tire Centre (Ottawa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2967,6 +2967,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2999,6 +3005,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3037,6 +3049,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3063,6 +3081,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3095,6 +3119,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3115,6 +3145,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3141,6 +3177,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3161,6 +3203,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3270,6 +3318,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "israele_sport_1_il",
@@ -4304,7 +4358,7 @@
       "home": "Pittsburgh Penguins",
       "away": "Minnesota Wild",
       "venue": "PPG Paints Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-21-3) vs Minnesota Wild (25-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-22-3) vs Minnesota Wild (25-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
