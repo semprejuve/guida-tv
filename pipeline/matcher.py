@@ -105,7 +105,7 @@ _EXCLUDED_DIV_RE = re.compile(
     r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|national\s+league|serie\s*d|primavera|"
     r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2|"
     r"cymru\s+premier|welsh\s+premier|eihl|elite\s+ice\s+hockey\s+league|"
-    r"leumit\s+league|primera\s+federaci[óo]n|i[\s-]league|"
+    r"ligat\s+ha'?al|israeli\s+premier\s+league|leumit\s+league|primera\s+federaci[óo]n|i[\s-]league|"
     r"a-?league(?:\s+(?:men|women))?|indian\s+street\s+premier\s+league|ispl|major\s+arena\s+soccer|\bmasl\b)\b",
     re.I,
 )
@@ -117,6 +117,13 @@ _EIHL_CLUBS_RE = re.compile(
 _CYMRU_CLUBS_RE = re.compile(
     r"\b(?:cardiff\s+met|barry\s+town|new\s+saints|penybont|connah'?s\s+quay|caernarfon|"
     r"bala\s+town|haverfordwest|newtown|flint\s+town|colwyn\s+bay|llanelli|briton\s+ferry)\b",
+    re.I,
+)
+_ISRAELI_LEAGUE_CLUBS_RE = re.compile(
+    r"\b(?:maccabi\s+haifa|maccabi\s+netanya|maccabi\s+petach\s+tikva|maccabi\s+bnei\s+reineh|"
+    r"bnei\s+sakhnin|beitar\s+jerusalem|hapoel\s+haifa|hapoel\s+jerusalem|hapoel\s+beer\s+sheva|"
+    r"hapoel\s+hadera|hapoel\s+ironi\s+kiryat\s+shmona|ironi\s+tiberias|hapoel\s+ramat\s+gan|"
+    r"ms\s+ashdod|bnei\s+yehuda|hapoel\s+kfar\s+saba|hapoel\s+raanana|hapoel\s+afula|maccabi\s+herzliya)\b",
     re.I,
 )
 _MULTISTREAM_OTT_RE = re.compile(
@@ -318,7 +325,7 @@ def _compose_fixture_note(fx: Fixture) -> str:
 
 
 def _enrich_missing_note(ev: ValidatedEvent) -> None:
-    desc = _get_comp_desc(ev.competition)
+    desc = _get_comp_desc(ev.competition) or _get_comp_desc(ev.title)
     if not ev.note:
         low_all = f"{ev.competition} {ev.title}".lower()
         if ev.sport == "Pallavolo" and ev.competition == "Serie A1 Femminile":
@@ -335,7 +342,7 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
             elif "gosau" in low_all or "dachstein" in low_all:
                 ev.note = "Coppa del Mondo di Sci Alpino FIS • Tappa su Dachstein West / Gosau (Austria)."
             else:
-                ev.note = desc or f"Coppa del Mondo di Sci Alpino FIS • {ev.competition}."
+                ev.note = desc or f"Coppa del Mondo FIS di Sci Alpino • {ev.competition}."
         elif ev.sport == "Salto con gli Sci":
             if "oberstdorf" in low_all:
                 ev.note = "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Schattenbergschanze HS137, Oberstdorf (Germania)."
@@ -355,8 +362,9 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
             ev.note = f"Coppa del Mondo FIS • {ev.competition}."
         return
 
-    if desc and desc.lower() not in ev.note.lower():
-        if not re.search(r"(?:Classifica:|Record:|Bowl/Playoff:|Coppa del Mondo|49ª Del Monte|98ª edizione)", ev.note) and len(ev.note) < 90:
+    if desc:
+        head_desc = desc.split("•")[0].strip().lower()
+        if head_desc and head_desc not in ev.note.lower():
             ev.note = f"{desc} • {ev.note}"
 
 
@@ -667,7 +675,6 @@ def match_and_validate(
         win_b = int(sp_cfg.get("window_min_before", cfg.defaults.get("strict_window_min_before", 45)))
         win_a = int(sp_cfg.get("window_min_after", cfg.defaults.get("strict_window_min_after", 20)))
 
-        # Spengler Cup: aggancia anche titoli generici ("SPENGLER CUP - Hokej na ledu", "Coupe Spengler. Finale.")
         if (
             s.sport == "Hockey su ghiaccio"
             and spengler_fixtures
@@ -768,7 +775,7 @@ def match_and_validate(
         if s.sport == "Hockey su ghiaccio" and _EIHL_CLUBS_RE.search(f"{comb_ct} {s.raw_text}"):
             _reject(s, "excluded_division")
             continue
-        if s.sport == "Calcio" and _CYMRU_CLUBS_RE.search(comb_ct):
+        if s.sport == "Calcio" and (_CYMRU_CLUBS_RE.search(comb_ct) or _ISRAELI_LEAGUE_CLUBS_RE.search(comb_ct)):
             _reject(s, "excluded_division")
             continue
         if _is_hidden("", s.date_local, s.sport, s.title, s.channel_name, manual_hidden):
@@ -803,7 +810,7 @@ def match_and_validate(
         if s.sport == "Basket" and infer_competition("Basket", s.title, f"{s.competition} {s.raw_text}") in ("BSL Turchia (Basket)", "BBL Germania (Basket)"):
             _reject(s, "excluded_division")
             continue
-        if s.sport == "Basket" and re.search(r"\bncaa\b", low_all) and not _is_ncaa_bb_playoff(s.start_utc):
+        if s.sport == "Basket" and re.search(r"\b(?:ncaa|college\s+basketball|men'?s\s+college\s+basketball|women'?s\s+college\s+basketball)\b", low_all) and not _is_ncaa_bb_playoff(s.start_utc):
             _reject(s, "excluded_division")
             continue
 
