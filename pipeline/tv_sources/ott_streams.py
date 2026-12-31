@@ -1,4 +1,4 @@
-# pipeline/tv_sources/ott_streams.p
+# pipeline/tv_sources/ott_streams.py
 from __future__ import annotations
 
 import asyncio
