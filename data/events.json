@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T21:38:19.159687Z",
+  "generated_at_utc": "2026-12-31T21:42:26.682795Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -1210,7 +1210,7 @@
       "home": "Tampa Bay Lightning",
       "away": "Montréal Canadiens",
       "venue": "Benchmark International Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Tampa Bay Lightning (20-14-6) vs Montreal Canadiens (20-13-8) • Impianto: Benchmark International Arena (Tampa)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Tampa Bay Lightning (20-15-6) vs Montreal Canadiens (21-13-8) • Impianto: Benchmark International Arena (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5372,12 +5372,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5540,12 +5534,6 @@
         },
         {
           "channel_id": "belgio_play_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6091,12 +6079,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6512,12 +6494,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "bosnia_arena_premium_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "brasile_cazetv_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -6693,18 +6669,6 @@
         {
           "channel_id": "austria_sky_sport_austria_1",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_sport_4_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bulgaria_nova_bg",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -7824,12 +7788,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "brasile_cazetv_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -8092,12 +8050,6 @@
         },
         {
           "channel_id": "belgio_play_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -8758,12 +8710,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "bosnia_arena_premium_2_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "brasile_sportynet_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -9032,12 +8978,6 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -9502,12 +9442,6 @@
         },
         {
           "channel_id": "brasile_cazetv_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bulgaria_nova_bg",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

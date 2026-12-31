@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 22:41",
+  "aggiornato": "31/12/2026 22:45",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798753276,
+      "ts": 1798753507,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753266,
+      "ts": 1798753497,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753256,
+      "ts": 1798753487,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798753246,
+      "ts": 1798753477,
       "lingua": "IT"
     },
     {
@@ -353,20 +353,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Darius Garland: Will start Thursday",
-      "titolo_orig": "",
-      "riassunto": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "12:45",
-      "ts": 1798717500,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Best of BP 2026: The Stash List: Big Picture Numbers",
       "titolo_orig": "",
       "riassunto": "(This piece originally ran on November 25, 2026.) The end of the fantasy season always provides a welcome break to what, at that point, has become a well-worn routine. Stepping back and being able to think in a different lane, or from a different perspective, is a tiny but real relief.",
@@ -588,6 +574,20 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "08:05",
+      "ts": 1798527900,
       "lingua": "EN"
     },
     {
