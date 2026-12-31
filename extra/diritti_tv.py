@@ -30,12 +30,10 @@ OUTPUT_FILE = "diritti_tv.json"
 
 TRUSTED_RIGHTS_DOMAINS = {
     "broadbandtvnews.com", "advanced-television.com", "sportspro.com", "sportbusiness.com",
-    "sportcal.com", "sportsmediawatch.com", "broadcastprome.com", "frontofficesports.com",
-    "awfulannouncing.com", "sportico.com", "calcioefinanza.it", "digital-news.it",
-    "sportbuzzbusiness.fr", "isportconnect.com", "telecompaper.com",
+    "sportcal.com", "broadcastprome.com", "sportico.com", "calcioefinanza.it",
+    "digital-news.it", "sportbuzzbusiness.fr", "isportconnect.com", "telecompaper.com",
 }
 
-# Solo vere notizie di diritti TV, accordi streaming, broadcaster, lanci/cessioni/distribuzione
 _RIGHTS_RE = re.compile(
     r"\b(?:rights?|diritti\s+tv|diritti\s+audiovisiv\w*|media\s+rights|broadcast(?:ing|er)?|"
     r"sublicen[cs]e|licen[cs]e|distribution|carriage|deal|agreement|extension|extends?|renews?|renewal|"
@@ -63,11 +61,10 @@ _RIGHTS_SKIP_RE = re.compile(
     r"podcast|betting\s+promo|odds\b|parlay|sponsored|job\s+cuts?\s+at\s+openreach|6g\s+trials?|"
     r"video\s+calls?\s+via\s+laser|ad\s+solutions|trump|election|donald\s+trump|mps|generali|bpm|mentana|"
     r"assemblea\s+dei\s+soci|bilancio\s+del\s+milan|sponsor\s+tecnico|stadio\s+del\s+napoli|nuovo\s+san\s+siro|"
-    r"dove\s+vedere\s+[a-z]+\s+[a-z]+\s+in\s+tv|suck\s+my|wager\s+\$)\b",
+    r"dove\s+vedere\s+[a-z]+\s+[a-z]+\s+in\s+tv|awful\s*announcing|front\s*office\s*sports|sports\s*media\s*watch)\b",
     re.I,
 )
 
-# Tag canali mappati direttamente dal tuo config/channels.yaml
 _CHANNEL_TAGS = [
     ("DAZN", r"\bdazn\b"),
     ("Sky Sport", r"\bsky\s+sport(?:s)?\b"),
@@ -121,7 +118,7 @@ def _extract_channels(txt):
     return found
 
 
-def _categorizza(full, src_lbl, is_it_flag):
+def _categorizza(full, is_it_flag):
     low = ascii_fold(full)
     if is_it_flag or any(k in low for k in ("serie a", "serie b", "coppa italia", "rai sport", "lba tv", "calcio e finanza", "digital-news", "mediaset")):
         return "IT"
@@ -138,29 +135,23 @@ def _categorizza(full, src_lbl, is_it_flag):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("📡 Aggiorno Diritti TV (fonti EN di qualità + Calcio e Finanza RSS diretto + canali config)...")
+    print("📡 Aggiorno Diritti TV (senza AwfulAnnouncing / FrontOfficeSports / SportsMediaWatch, traduzioni IT curate)...")
 
     sources = [
-        # --- FEED RSS DIRETTI IN INGLESE (con riassunti già dentro!) ---
         ("Broadband TV News", "https://www.broadbandtvnews.com/feed/", False, False),
         ("Advanced Television", "https://advanced-television.com/feed/", False, False),
         ("SportsPro", "https://www.sportspro.com/feed/", False, True),
         ("SportBusiness", "https://www.sportbusiness.com/feed/", False, True),
         ("Sportcal", "https://www.sportcal.com/feed/", False, True),
-        ("Sports Media Watch", "https://www.sportsmediawatch.com/feed/", False, False),
         ("BroadcastPro ME", "https://www.broadcastprome.com/feed/", False, False),
-        ("Front Office Sports", "https://frontofficesports.com/feed/", False, True),
-        ("Awful Announcing", "https://awfulannouncing.com/feed", False, False),
-        # --- FEED RSS DIRETTO ITALIANO (con riassunti veri, non Google News!) ---
         ("Calcio e Finanza", "https://www.calcioefinanza.it/feed/", False, True),
-        # --- GOOGLE NEWS MIRATI IN INGLESE sui tuoi canali & piattaforme streaming ---
         (
             "GN Streaming & Canali EU",
             "https://news.google.com/rss/search?q="
             + quote_plus(
                 '(DAZN OR "Sky Sports" OR "TNT Sports" OR Eurosport OR "Discovery+" OR "HBO Max" OR "Disney+" OR "Prime Video" OR Viaplay OR "Eurovision Sport") '
                 '(rights OR deal OR broadcast OR sublicence OR extends OR renews OR sale OR distribution) '
-                'when:21d'
+                '-site:awfulannouncing.com -site:frontofficesports.com -site:sportsmediawatch.com when:21d'
             )
             + "&hl=en-GB&gl=GB&ceid=GB:en",
             True,
@@ -173,7 +164,7 @@ def aggiorna():
                 '(Netflix OR "Apple TV" OR ESPN OR Peacock OR YouTube OR "CazéTV" OR ABEMA OR Thmanyah OR StarzPlay OR beIN OR "CBS Sports" OR Tubi OR Roku OR "Pluto TV" OR Setanta) '
                 '(rights OR deal OR broadcast OR streaming OR "free-to-air" OR extends OR signs) '
                 '(sport OR NFL OR NBA OR NHL OR MLB OR WNBA OR football OR soccer OR "Serie A" OR LaLiga OR Champions) '
-                'when:21d'
+                '-site:awfulannouncing.com -site:frontofficesports.com -site:sportsmediawatch.com when:21d'
             )
             + "&hl=en-US&gl=US&ceid=US:en",
             True,
@@ -219,22 +210,17 @@ def aggiorna():
             continue
         desc_c = clean_desc(desc, title, src_lbl, max_len=350)
         full = f"{title} {desc_c}".strip()
-        if _RIGHTS_SKIP_RE.search(f"{full} {url}"):
+        if _RIGHTS_SKIP_RE.search(f"{full} {url} {src_lbl}"):
             continue
         if not (_RIGHTS_RE.search(full) and _SPORT_OR_CHANNEL_RE.search(full)):
             continue
-        # Awful Announcing pubblica anche polemiche/talk show: qui teniamo solo veri accordi media/diritti
-        if "awful announcing" in src_lbl.lower() and not re.search(r"\b(?:rights|deal|contract|joins|extends|renews|streaming|broadcast|simulcast|carriage|sublicen)\b", full, re.I):
-            continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
-        skip_tr = lang in ("it", "en")
         canali = _extract_channels(full)
         is_it_flag = is_italia_news(title, strict=True) or "calcio e finanza" in src_lbl.lower() or "digital-news" in src_lbl.lower()
-        cat = _categorizza(full, src_lbl, is_it_flag)
+        cat = _categorizza(full, is_it_flag)
         score = (
             (55 if not it.get("_is_gn") else 0)
-            + (22 if lang == "en" else (12 if lang == "it" else 0))
             + (20 if len(desc_c) >= 60 else 0)
             + (18 if canali else 0)
             + (12 if is_it_flag else 0)
@@ -253,7 +239,7 @@ def aggiorna():
             "canali": canali,
             "lingua": lang_label(lang),
             "_score": score,
-            "_skip_tr": skip_tr,
+            "_is_it_orig": (lang == "it"),
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -262,29 +248,29 @@ def aggiorna():
         if item["url"] in seen_u:
             continue
         seen_u.add(item["url"])
-        if not item.get("_skip_tr"):
+        if not item.get("_is_it_orig"):
             tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
             if tr_t != item["titolo"]:
                 item["titolo_orig"] = item["titolo"]
             item["titolo"] = tr_t
-        if item["riassunto"] and item["lingua"] not in ("IT", "EN") and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
+        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         translated.append(item)
-        if len(translated) >= 80:
+        if len(translated) >= 85:
             break
 
     deduped = dedup_translated(translated, sim_thr=0.45, window_days=7)
     picked, src_counts = [], defaultdict(int)
     for it in deduped:
-        if src_counts[it["fonte"]] >= 7:
+        if src_counts[it["fonte"]] >= 8:
             continue
         src_counts[it["fonte"]] += 1
         picked.append({k: v for k, v in it.items() if not k.startswith("_")})
-        if len(picked) >= 35:
+        if len(picked) >= 36:
             break
 
     picked.sort(key=lambda x: x["ts"], reverse=True)
-    enrich_missing_summaries(picked, max_fetch=25, transl_cache=transl_cache)
+    enrich_missing_summaries(picked, max_fetch=28, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(picked), "notizie": picked})
-    print(f"📡 Salvate {len(picked)} notizie Diritti TV (EN + Calcio e Finanza diretto) in {OUTPUT_FILE}")
+    print(f"📡 Salvate {len(picked)} notizie Diritti TV in {OUTPUT_FILE}")
