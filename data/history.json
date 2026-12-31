@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T13:07:01.732587Z",
+  "updated_at_utc": "2026-12-31T13:11:24.215893Z",
   "retention_days": 30,
-  "count": 833,
+  "count": 836,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2240,6 +2240,10 @@
       "start_utc": "2026-12-31T13:15:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|frolundahc-vaxjolakershc|",
+      "start_utc": "2026-12-31T14:15:00Z"
+    },
+    {
       "sig": "hockey su ghiaccio|dundee-glasgowclan|",
       "start_utc": "2026-12-31T14:45:00Z"
     },
@@ -2760,6 +2764,10 @@
       "start_utc": "2027-01-01T13:00:00Z"
     },
     {
+      "sig": "biathlon & fondo|biathlonfondopokljuka|",
+      "start_utc": "2027-01-01T13:10:00Z"
+    },
+    {
       "sig": "calcio|alahli-neom|",
       "start_utc": "2027-01-01T14:00:00Z"
     },
@@ -3233,6 +3241,10 @@
     },
     {
       "sig": "basket|kansasjayhawks-westvirginiamountaineers|",
+      "start_utc": "2027-01-02T18:30:00Z"
+    },
+    {
+      "sig": "biathlon & fondo|biathlonfondopokljuka|",
       "start_utc": "2027-01-02T18:30:00Z"
     },
     {
