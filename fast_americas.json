@@ -1,6 +1,6 @@
 {
-  "aggiornato": "31/12/2026 09:56",
-  "totale": 10,
+  "aggiornato": "31/12/2026 09:59",
+  "totale": 11,
   "notizie": [
     {
       "titolo": "Programma e dove guardare le partite della Premier League LIVE; OGGI 30 dicembre",
@@ -32,6 +32,22 @@
       "data_str": "30/12/2026",
       "ora_str": "12:44",
       "ts": 1798631049,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dove vedere Cristiano Ronaldo LIVE in Al-Nassr-Al-Wasl per la Champions League asiatica: TV e streaming",
+      "titolo_orig": "Dónde ver EN VIVO a Cristiano Ronaldo en Al-Nassr vs. Al-Wasl por la Champions League de Asia: TV y streaming",
+      "riassunto": "Dove vedere Cristiano Ronaldo LIVE in Al-Nassr-Al-Wasl per la Champions League asiatica: TV e streaming Bolavip México",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONGVhYTdPTm9OcGxSZWJHdzhMSnRuWUo0VU5jYnppWlVVWWNiTTd0MlIwcktTbmVTb1RNdmQ2WlFJcl9MME9pc2Q4TnNudmM0Wk1pN3BBY2YxVUNWY2ZxNlR0cWVVQ3k2RzdJOTRSWFdkbHgtR09ob1hjMThrRmxpaHdscnRWQ0lIRUgzWGdWV3Y2ekFHZ1hmVlBMRHQzY05MYTZqVlFoanlKMDVhZGthMXAtaVZ5dnhValNrMlVxVGFxbHJsR0wwbS00STdXc3lZaERlTUNGZTBPeW5iLWhIb3ZxVnF6d9IB6wFBVV95cUxPai1kVVFvQkVuRTE2aDhWRy03YkdYWm1qV3BiZ1ladTVxZmk2anM3bFd2OUpWTjRxUWdKWlhSSEo0UzdJOWJHMFEyZDNaUkhUTjZCdHZaMk5lRnlGTDE5bmNtQ2xZcG1vR0tULTEweVR6bmlFMVRNS3FHMmFhV25aWll4LUNCYWJmR3VpM1c1TkpsM0pHVUlMeFplVS1KdnplczUxUXUtTnRyUWdGd0JFa29TS0VHQ3hKUWFDUDRWM1UxRVhtYVQ0WUpOQzV0MC1iVE5OcUtsRl9ucDBFeks4dDdJeDl5ZWQxYmQ4?oc=5",
+      "fonte": "Bolavip México",
+      "categoria": "🌎 FAST LatAm",
+      "canali": [
+        "FAST Sud/Centro AM"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "13:51",
+      "ts": 1798375885,
       "lingua": "Tradotta IT"
     },
     {
@@ -83,22 +99,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Dove e come guardare gli sport gratuiti negli Stati Uniti con Fubo: NFL, La Liga spagnola, Liga MX e altro ancora",
-      "titolo_orig": "Dónde y cómo ver deportes gratis en Estados Unidos con Fubo: NFL, La Liga de España, Liga MX y más",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXh6d1lOaXctTW9CMTZnamRzWlU4enRTNGN4U1k0TlJodGdrY1VvRHJfeXlYSG1JVXdHWW8ycEQyc2xwR1pDSUFHSXhucllvRU9FWGttNFp4V1dWX2NFbEthbHZEMDNpSG4ydzNHSlRhMU5pejFOTHBMX2hrcmQ5b2Vqa0NIM1NsWldiSWhOU0kxbDJ0TlY4TXg4b2p1T1pzbUZIc08xLV9kQVllT0lRcnZXQjlQOHFfQVE?oc=5",
-      "fonte": "Sporting News",
-      "categoria": "🌎 FAST LatAm",
-      "canali": [
-        "FAST Sud/Centro AM"
-      ],
-      "italia": false,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Dove guardare la trasmissione in diretta del calcio della Liga MX in Messico",
       "titolo_orig": "Dónde ver en México transmisión en vivo de fútbol de Liga MX",
       "riassunto": "",
@@ -107,6 +107,22 @@
       "categoria": "🇲🇽 FOX en Tubi MX",
       "canali": [
         "FOX (Tubi MX)"
+      ],
+      "italia": false,
+      "data_str": "14/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797235200,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dove e come guardare gli sport gratuiti negli Stati Uniti con Fubo: NFL, La Liga spagnola, Liga MX e altro ancora",
+      "titolo_orig": "Dónde y cómo ver deportes gratis en Estados Unidos con Fubo: NFL, La Liga de España, Liga MX y más",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXh6d1lOaXctTW9CMTZnamRzWlU4enRTNGN4U1k0TlJodGdrY1VvRHJfeXlYSG1JVXdHWW8ycEQyc2xwR1pDSUFHSXhucllvRU9FWGttNFp4V1dWX2NFbEthbHZEMDNpSG4ydzNHSlRhMU5pejFOTHBMX2hrcmQ5b2Vqa0NIM1NsWldiSWhOU0kxbDJ0TlY4TXg4b2p1T1pzbUZIc08xLV9kQVllT0lRcnZXQjlQOHFfQVE?oc=5",
+      "fonte": "Sporting News",
+      "categoria": "🌎 FAST LatAm",
+      "canali": [
+        "FAST Sud/Centro AM"
       ],
       "italia": false,
       "data_str": "14/12/2026",
