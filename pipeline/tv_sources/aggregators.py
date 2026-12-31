@@ -379,8 +379,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     low = re.sub(r"\s+", " ", (raw_name or "").strip().lower())
     if not low:
         return None
-
-    # ── Balcani Ex-YU (parsing esatto prima di tutto) ────────────────────────
     if country in ("Serbia", "Croazia", "Bosnia", "Slovenia"):
         if re.search(r"arena\s*(?:cloud|fight|1x2|tenis|tennis|adrenalin|esport|e-?sport)", low):
             return None
@@ -412,7 +410,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             return _match_pats(cfg, low, country, [(r"\bbht\s*1\b", "BHT 1"), (r"\brtrs\b", "RTRS"), (r"\bftv\b", "FTV"), (r"nova\s*bh", "Nova BH")])
         return _match_pats(cfg, low, country, [(r"tv\s*slo\s*1|slo\s*1", "TV SLO 1"), (r"tv\s*slo\s*2|slo\s*2", "TV SLO 2"), (r"rtv\s*365", "RTV 365")])
 
-    # ── Israele (parsing esatto prima del fallback fuzzy) ────────────────────
     if country == "Israele":
         hit = _match_pats(cfg, low, country, [
             (r"\b(?:sport\s*)?5\s*plus\b|\bsport\s*5\+", "Sport 5 Plus"),
@@ -435,7 +432,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     if ch:
         return None if cfg.is_channel_blocked(ch.name, ch.country) else ch
 
-    # ── MENA / Medio Oriente / Nord Africa ───────────────────────────────────
     if country in _MENA_COUNTRIES:
         hit_m = _resolve_mena_shared(cfg, low)
         if hit_m:
@@ -446,7 +442,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             return _match_pats(cfg, low, country, [(r"mtv", "MTV Lebanon"), (r"\blbc", "LBCI"), (r"tele\s*liban|t[ée]l[ée]\s*liban", "Télé Liban"), (r"jadeed", "Al Jadeed")])
         return None
 
-    # ── Africa ───────────────────────────────────────────────────────────────
     if country == "Sudafrica":
         hit = _match_pats(cfg, low, country, [(r"sabc\s*sport", "SABC Sport"), (r"sabc\s*(?:\+|plus)", "SABC+"), (r"sabc\s*1", "SABC 1"), (r"sabc\s*2", "SABC 2"), (r"sabc\s*3|\bs3\b", "SABC 3")])
         if hit:
@@ -474,7 +469,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     if country == "Zambia" and "znbc" in low:
         return cfg.resolve_channel("ZNBC TV1", country="Zambia")
 
-    # ── Setanta Eurasia / Georgia / Est / Caucaso ────────────────────────────
     if country == "Setanta Eurasia":
         if "setanta" in low and not re.search(r"\b(?:kz|kazakh\w*)\b", low):
             m_st = re.search(r"setanta\s*(?:sports?)?\s*\b([12])\b", low)
@@ -492,7 +486,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     if country == "Azerbaigian":
         return _match_pats(cfg, low, country, [(r"[iİı]dman", "İdman TV"), (r"cbc\s*sport", "CBC Sport")])
 
-    # ── Europa Ovest / Centro / Nord / Sud ───────────────────────────────────
     if country == "Italia":
         return _match_pats(cfg, low, country, [
             (r"sky\s*sport\s*4k", "Sky Sport 4K"), (r"como\s*tv", "Como TV"),
@@ -687,7 +680,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             (r"virgin\s*media\s*three|virgin\s*media\s*3", "Virgin Media Three"),
         ])
 
-    # ── Americhe ─────────────────────────────────────────────────────────────
     if country == "USA":
         return _match_pats(cfg, low, country, [
             (r"espn\+|espn\s*plus", "ESPN+"), (r"prime\s*video|amazon", "Prime Video US"),
@@ -741,7 +733,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     if country == "Suriname" and "atv" in low:
         return cfg.resolve_channel("ATV Suriname", country="Suriname")
 
-    # ── Oceania ──────────────────────────────────────────────────────────────
     if country == "Australia":
         return _match_pats(cfg, low, country, [
             (r"7plus", "7plus"), (r"7two", "7two"), (r"7mate", "7mate"), (r"channel\s*7|seven", "Channel 7"),
@@ -758,7 +749,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
     if country == "Fiji":
         return _match_pats(cfg, low, country, [(r"viti\+|fbc", "VITI+"), (r"\bofc\b", "OFC (YouTube)")])
 
-    # ── Asia ─────────────────────────────────────────────────────────────────
     if country == "Indonesia":
         return _match_pats(cfg, low, country, [(r"\bvidio\b|champions\s*tv", "Vidio"), (r"indihome|useetv", "IndiHome"), (r"\bantv\b", "ANTV"), (r"gtv\s*sports|youtube.*gtv", "GTV Sports (YouTube)"), (r"\bgtv\b|global\s*tv", "GTV"), (r"\binews\b", "iNews"), (r"kompas", "Kompas TV"), (r"\bsctv\b", "SCTV"), (r"indosiar", "Indosiar"), (r"\bmoji\b", "Moji"), (r"\brcti", "RCTI"), (r"tvri", "TVRI Sport")])
     if country == "India":
@@ -884,13 +874,13 @@ def _norm_fr_team(name: str) -> str:
     return translate_team_it(n)
 
 
-async def fetch_tv_sports_fr_basket(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
+async def fetch_tv_sports_fr_basket(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport | None]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
     url = "https://tv-sports.fr/basket/"
     html = await client.get_text(url, timeout=12.0, headers={"Accept-Language": "fr-FR,fr;q=0.9"}, impersonate=True)
     if not html or len(html) < 500:
-        return out, SourceReport(key="tv_sports_fr", kind="tv_source", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, ""))
+        return out, None
 
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in BeautifulSoup(html, "html.parser").get_text("\n").splitlines() if ln.strip()]
     now_fr = cfg.now_local.astimezone(PARIS_TZ)
@@ -912,10 +902,7 @@ async def fetch_tv_sports_fr_basket(client: AsyncHttpClient, cfg: AppConfig) -> 
         if cur_date is None:
             continue
         mt = re.search(r"\b(\d{1,2})h(\d{2})\b", low)
-        if not mt or "direct" not in low or re.search(r"\brediff\w*|\bmagazine\b|\bstreaming\b", low):
-            continue
-        hh, mm = int(mt.group(1)), int(mt.group(2))
-        if not (0 <= hh <= 23 and 0 <= mm <= 59):
+        if not mt:
             continue
         chunk: list[str] = []
         for off in range(1, 8):
@@ -926,6 +913,12 @@ async def fetch_tv_sports_fr_basket(client: AsyncHttpClient, cfg: AppConfig) -> 
                 break
             chunk.append(nxt)
         if not chunk:
+            continue
+        head_low = f"{low} {' '.join(chunk[:2]).lower()}"
+        if "direct" not in head_low or re.search(r"\brediff\w*|\bmagazine\b", head_low):
+            continue
+        hh, mm = int(mt.group(1)), int(mt.group(2))
+        if not (0 <= hh <= 23 and 0 <= mm <= 59):
             continue
         joined = " | ".join(chunk)
         joined_low = joined.lower()
@@ -961,6 +954,8 @@ async def fetch_tv_sports_fr_basket(client: AsyncHttpClient, cfg: AppConfig) -> 
                         seen_sig.add(sig)
                         out.append(_make_sighting(cfg, ch, dt_utc, sport, comp_hint, ev_title, "tv_sports_fr", "editorial", f"{comp_hint} {ev_title} {joined}", True))
 
+    if not out:
+        return out, None
     return out, SourceReport(key="tv_sports_fr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
@@ -1041,105 +1036,6 @@ async def fetch_livesportsontv(client: AsyncHttpClient, cfg: AppConfig) -> tuple
         if isinstance(ch_list, list):
             out.extend(ch_list)
     return out, SourceReport(key="livesportsontv", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
-
-
-def _walk_ldjson_events(node: Any, out: list[tuple[str, str, str]], depth: int = 0) -> None:
-    if depth > 10:
-        return
-    if isinstance(node, list):
-        for item in node:
-            _walk_ldjson_events(item, out, depth + 1)
-    elif isinstance(node, dict):
-        tp = str(node.get("@type") or "").lower()
-        name = str(node.get("name") or "").strip()
-        start = str(node.get("startDate") or "").strip()
-        desc = str(node.get("description") or "").strip()
-        if name and start and "T" in start and ("event" in tp or "broadcast" in tp):
-            out.append((name, start, desc))
-        for v in node.values():
-            if isinstance(v, (dict, list)):
-                _walk_ldjson_events(v, out, depth + 1)
-
-
-async def fetch_trillertv_willow(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
-    t0 = time.monotonic()
-    out: list[BroadcastSighting] = []
-    willow_ch = cfg.resolve_channel("Willow TV", country="USA")
-    if not willow_ch:
-        return out, SourceReport(key="trillertv_willow", kind="tv_source", raw_items=0, latency_ms=0)
-    seed_urls = ["https://www.trillertv.com/schedule/cricket/", "https://www.trillertv.com/"]
-    seed_pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in seed_urls), return_exceptions=True)
-    extra_urls: list[str] = []
-    html_docs: list[str] = []
-    for base_u, html in zip(seed_urls, seed_pages):
-        if isinstance(html, str) and len(html) >= 400:
-            html_docs.append(html)
-            if base_u.endswith("/"):
-                for a_el in BeautifulSoup(html, "html.parser").find_all("a", href=True):
-                    href = str(a_el["href"]).strip()
-                    txt_a = a_el.get_text(" ", strip=True).lower()
-                    if ("willow" in href.lower() or "willow" in txt_a) and "/vl/" in href.lower():
-                        full_u = urljoin(base_u, href)
-                        if full_u not in extra_urls:
-                            extra_urls.append(full_u)
-    if extra_urls:
-        ex_pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in extra_urls[:2]), return_exceptions=True)
-        html_docs.extend(h for h in ex_pages if isinstance(h, str) and len(h) >= 400)
-    seen_sig: set[tuple[str, str]] = set()
-    now_et = cfg.now_local.astimezone(ET_TZ).date()
-    for html in html_docs:
-        sp = BeautifulSoup(html, "html.parser")
-        ld_evs: list[tuple[str, str, str]] = []
-        for sc in sp.find_all("script", type=re.compile(r"ld\+json", re.I)):
-            raw = sc.string or sc.get_text() or ""
-            if raw.strip():
-                try:
-                    _walk_ldjson_events(json.loads(raw), ld_evs)
-                except Exception:
-                    continue
-        for name, start_s, desc in ld_evs:
-            if not re.search(r"cricket|big\s+bash|\bbbl\b|\bt20|test|willow", f"{name} {desc}", re.I):
-                continue
-            if _ARCHIVE_RE.search(f"{name} {desc}") or cfg.global_block_re.search(name) or has_past_year(name, cfg.now_local):
-                continue
-            try:
-                dt_utc = datetime.fromisoformat(start_s.replace("Z", "+00:00")).astimezone(timezone.utc)
-            except ValueError:
-                continue
-            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            clean_name = re.sub(r"^(?:big\s+bash\s+league\s+202\d[-/]\d{2},?\s*match\s*\d+:?\s*)", "", name, flags=re.I).strip()
-            k = (dt_utc.strftime("%Y-%m-%d %H:%M"), clean_name.lower()[:40])
-            if k not in seen_sig:
-                seen_sig.add(k)
-                out.append(_make_sighting(cfg, willow_ch, dt_utc, "Cricket", "Big Bash League" if "big bash" in f"{name} {desc}".lower() else "Cricket", clean_name, "trillertv_willow", "api_trusted", f"{name} {desc}", True))
-        if not ld_evs:
-            txt_lines = [re.sub(r"\s+", " ", ln).strip() for ln in sp.get_text("\n").splitlines() if ln.strip()]
-            for i, ln in enumerate(txt_lines):
-                m_air = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s+(\d{1,2})\s*\|\s*(\d{1,2}):(\d{2})\s*(am|pm)\b", ln.lower())
-                if not m_air:
-                    continue
-                mo, dy, hh, mm = MESI_EN[m_air.group(1)], int(m_air.group(2)), int(m_air.group(3)), int(m_air.group(4))
-                if m_air.group(5) == "pm" and hh != 12:
-                    hh += 12
-                elif m_air.group(5) == "am" and hh == 12:
-                    hh = 0
-                try:
-                    dt_utc = datetime(now_et.year + (1 if now_et.month == 12 and mo == 1 else 0), mo, dy, hh, mm, tzinfo=ET_TZ).astimezone(timezone.utc)
-                except ValueError:
-                    continue
-                if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                    continue
-                blk = " ".join(txt_lines[i + 1:min(len(txt_lines), i + 4)])
-                if not blk or _ARCHIVE_RE.search(blk) or cfg.global_block_re.search(blk):
-                    continue
-                ev_t = re.split(r"\s+(?:Willow|Channel:|Category:)\b", re.sub(r"^(?:big\s+bash\s+league\s+202\d[-/]\d{2},?\s*match\s*\d+:?\s*)", "", blk, flags=re.I), maxsplit=1, flags=re.I)[0].strip(" -–—:.")
-                if len(ev_t) >= 6:
-                    k = (dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                    if k not in seen_sig:
-                        seen_sig.add(k)
-                        out.append(_make_sighting(cfg, willow_ch, dt_utc, "Cricket", "Big Bash League" if "big bash" in blk.lower() else "Cricket", ev_t, "trillertv_willow", "api_trusted", blk, True))
-    return out, SourceReport(key="trillertv_willow", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
 def _split_oa_event_and_channels(rest: str) -> tuple[str, str]:
@@ -1264,6 +1160,11 @@ def _parse_italian_guide_html(cfg: AppConfig, art_date: date | None, body: str, 
     return out
 
 
+async def _fill_it(client: AsyncHttpClient, link: str, art_date: date | None, body: str, req_v: bool) -> tuple[date | None, str, bool]:
+    txt = body if len(body) >= 300 else ((await client.get_text(link, timeout=8.0, impersonate=True)) or body)
+    return art_date, txt, req_v
+
+
 async def fetch_oasport_rss(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
@@ -1302,16 +1203,11 @@ async def fetch_oasport_rss(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
                 except ValueError:
                     pass
             articles.append((link, art_date, it.findtext("c:encoded", namespaces=ns) or ""))
-    filled = await asyncio.gather(*((lambda lnk, ad, b: _fill_it(client, lnk, ad, b, False))(a[0], a[1], a[2]) for a in articles[:10]), return_exceptions=True)
+    filled = await asyncio.gather(*(_fill_it(client, a[0], a[1], a[2], False) for a in articles[:10]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
             out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "oasport_rss"))
     return out, SourceReport(key="oasport_rss", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
-
-
-async def _fill_it(client: AsyncHttpClient, link: str, art_date: date | None, body: str, req_v: bool) -> tuple[date | None, str, bool]:
-    txt = body if len(body) >= 300 else ((await client.get_text(link, timeout=8.0, impersonate=True)) or body)
-    return art_date, txt, req_v
 
 
 async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
@@ -1393,8 +1289,11 @@ async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tupl
 
 
 async def fetch_all_tv_aggregators(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], list[SourceReport]]:
-    (fm, fm_rep), (ls, ls_rep), (tw, tw_rep), (oa, oa_rep), (ex, ex_rep), (fr, fr_rep) = await asyncio.gather(
-        fetch_fotmob_tv_guide(client, cfg), fetch_livesportsontv(client, cfg), fetch_trillertv_willow(client, cfg),
-        fetch_oasport_rss(client, cfg), fetch_it_extra_guides(client, cfg), fetch_tv_sports_fr_basket(client, cfg),
+    (fm, fm_rep), (ls, ls_rep), (oa, oa_rep), (ex, ex_rep), (fr, fr_rep) = await asyncio.gather(
+        fetch_fotmob_tv_guide(client, cfg),
+        fetch_livesportsontv(client, cfg),
+        fetch_oasport_rss(client, cfg),
+        fetch_it_extra_guides(client, cfg),
+        fetch_tv_sports_fr_basket(client, cfg),
     )
-    return fm + ls + tw + oa + ex + fr, [fm_rep, ls_rep, tw_rep, oa_rep, ex_rep, fr_rep]
+    return fm + ls + oa + ex + fr, [r for r in (fm_rep, ls_rep, oa_rep, ex_rep, fr_rep) if r is not None]
