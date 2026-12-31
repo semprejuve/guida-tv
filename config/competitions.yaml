@@ -141,16 +141,23 @@ global_live_keywords:
   - "directo"
   - "direto"
   - "in direto"
+  - "în direct"
   - "na żywo"
   - "na zywo"
   - "uživo"
   - "uzivo"
+  - "izravno"
   - "canlı"
   - "canli"
   - "přímý přenos"
   - "primy prenos"
   - "élő"
   - "ζωντανά"
+  - "пряко"
+  - "suora"
+  - "suora lähetys"
+  - "שידור חי"
+  - "ישיר"
 
 multi_session_tokens:
   - "day 1"
@@ -246,6 +253,13 @@ sports:
       - "mistrzostwa świata 2026"
       - "mistrzostwa swiata 2026"
       - "gol premier league"
+      - "cymru premier"
+      - "welsh premier"
+      - "leumit league"
+      - "primera federación"
+      - "primera federacion"
+      - "i-league"
+      - "i league"
       - "major arena soccer league"
       - "masl"
       - "san diego sockers"
@@ -352,9 +366,13 @@ sports:
     window_min_after: 20
     espn_leagues: ["hockey/nhl"]
     official_feeds: ["nhl_api", "iihf_u20"]
-    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler", "shl", "svenska hockeyligan"]
+    allow_sub_competitions_quorum: ["world juniors", "mondiali hockey u20", "iihf", "pwhl", "ms u20", "msj", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler", "shl", "svenska hockeyligan"]
     trusted_tv_sources: ["livesportsontv", "oasport"]
-    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "svenska hockeyligan", "world juniors", "icehl", "ice hockey league", "win2day ice", "eihl", "elite ice hockey", "spengler cup", "spengler"]
+    extra_block_keywords:
+      - "eihl"
+      - "elite ice hockey"
+      - "elite ice hockey league"
+    epg_keywords: ["nhl", "hockey", "hokej", "pwhl", "iihf", "khl", "shl", "svenska hockeyligan", "world juniors", "icehl", "ice hockey league", "win2day ice", "spengler cup", "spengler"]
 
   Baseball:
     policy: "strict"
@@ -454,7 +472,7 @@ sports:
     default_duration_min: 90
     official_feeds: ["ibu_api", "ibu_biathlon", "fis_official", "fis_cross_country", "fis_nordic_combined"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["biathlon", "world team challenge", "biathlon auf schalke", "schalke", "gelsenkirchen", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski"]
+    epg_keywords: ["biathlon", "world team challenge", "biathlon auf schalke", "schalke", "gelsenkirchen", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski", "les rousses"]
 
   Salto con gli Sci:
     policy: "calendar_venue"
@@ -508,7 +526,7 @@ sports:
   Pallavolo:
     policy: "quorum_only"
     default_duration_min: 120
-    official_feeds: ["superlega_ics", "lvf_a1_html"]
+    official_feeds: ["lvf_a1_html"]
     trusted_tv_sources: ["oasport", "volleynews"]
     epg_keywords: ["pallavolo", "volley", "volleyball", "siatkówka", "odbojka", "voleibol", "superlega", "del monte", "coppa italia superlega", "coppa italia a1", "coppa italia volley", "plusliga", "serie a1 femminile", "serie a1 fineco", "serie a1 tigota", "serie a1 tigotà", "serie a1 volley", "legavolley", "lvf", "vbtv", "cev", "cev cup", "challenge cup volley", "champions league volley", "volley champions league"]
 
@@ -560,20 +578,18 @@ competition_descriptions:
   "FA Cup": "Storica Coppa d'Inghilterra a eliminazione diretta"
   "Scottish Premiership": "Massimo campionato scozzese di calcio"
   "NIFL Premiership": "Massimo campionato nordirlandese di calcio"
-  "Cymru Premier": "Massimo campionato gallese di calcio"
   "Liga Portugal": "Massimo campionato portoghese di calcio"
   "Saudi Pro League": "Massimo campionato saudita di calcio"
   "Jupiler Pro League": "Massimo campionato belga di calcio"
   "Lotto Super League": "Massimo campionato belga di calcio femminile (gratis su DAZN BE)"
   "Women's Pro League": "Massimo campionato belga di calcio femminile (gratis su DAZN BE)"
   "Ligat ha'Al": "Massimo campionato israeliano di calcio"
-  "Leumit League": "Seconda divisione israeliana di calcio"
   "Taca de Portugal": "Coppa nazionale portoghese di calcio"
   "Taça de Portugal": "Coppa nazionale portoghese di calcio"
   "NBA G League": "Lega di sviluppo ufficiale della NBA"
   "NBA": "Regular Season del massimo campionato nordamericano di basket"
-  "NCAA Basket Femminile": "Basket universitario femminile statunitense (Division I)"
-  "NCAA Basket": "Basket universitario statunitense (Division I)"
+  "NCAA Basket Femminile": "Basket universitario femminile statunitense (solo Playoff March Madness)"
+  "NCAA Basket": "Basket universitario statunitense (solo Playoff March Madness)"
   "Eurolega": "Principale competizione europea per club di basket"
   "Eurocup": "Seconda coppa europea per club di basket"
   "Basketball Champions League": "Coppa europea per club organizzata dalla FIBA"
@@ -588,7 +604,6 @@ competition_descriptions:
   "Coppa Spengler": "Storico torneo natalizio a inviti di hockey su ghiaccio • Davos (SUI)"
   "ICE Hockey League": "Lega mitteleuropea di hockey con Milano HC, Bolzano e Val Pusteria"
   "SHL": "Svenska Hockeyligan • massimo campionato svedese di hockey"
-  "EIHL": "Elite Ice Hockey League • massimo campionato britannico di hockey"
   "Big Bash League": "Campionato australiano di cricket in formato rapido T20"
   "Super Smash": "Campionato neozelandese di cricket T20"
   "T20 Internazionale": "Match internazionale di cricket formato T20 (20 over per squadra)"
@@ -605,6 +620,7 @@ competition_descriptions:
   "Six Kings Slam": "Torneo esibizione di tennis a inviti • Riad"
   "United Cup": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney"
   "4 Trampolini": "Vierschanzentournee • storico circuito di salto con gli sci tra DE e AT"
+  "Tour de Ski": "Celebre competizione a tappe di Coppa del Mondo FIS di sci di fondo"
   "Coppa del Mondo Biathlon": "Tappa ufficiale di Coppa del Mondo IBU di Biathlon"
   "World Team Challenge": "Classica esibizione natalizia di biathlon • Veltins-Arena, Schalke"
   "Superprestige": "Storico circuito belga di ciclocross a punti • ~50-60 min"
