@@ -1,38 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T17:33:39.898374Z",
+  "generated_at_utc": "2026-12-31T17:35:46.071490Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 159,
+  "count": 157,
   "events": [
-    {
-      "id": "basket:2026-12-31:20inleagueplay-bothteamsenter",
-      "start_utc": "2026-12-30T23:00:00Z",
-      "end_utc_est": "2026-12-31T01:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "00:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "College Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_espn2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_fs1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
@@ -950,6 +921,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_fox_deportes",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -1440,29 +1417,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "basket:2026-12-31:gameskidafterfalli-northeasternaimstobreakatwo",
-      "start_utc": "2026-12-31T21:00:00Z",
-      "end_utc_est": "2026-12-31T23:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "22:00",
-      "sport": "Basket",
-      "competition": "Basket",
-      "title": "College Basketball",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_cbs_sports_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -3225,6 +3179,12 @@
         },
         {
           "channel_id": "turchia_s_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_fox_deportes",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6770,6 +6730,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "usa_fox_deportes",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -7681,12 +7647,6 @@
         },
         {
           "channel_id": "rep_ceca_nova_sport_6_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_sport_2_hu",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -8639,6 +8599,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "svezia_v_sport_1_se",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "turchia_bein_sports_2_tr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8708,12 +8674,6 @@
           "tier": "pay",
           "pre_game_min": 12,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_3",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "svezia_tv4_play",

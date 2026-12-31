@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T17:33:39.898374Z",
-  "sample_count": 294,
+  "generated_at_utc": "2026-12-31T17:35:46.071490Z",
+  "sample_count": 290,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -1823,50 +1823,6 @@
       "reason": "history_replay"
     },
     {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Al Ittihad - Al-Taawoun",
-      "channel": "FOX Deportes",
-      "country": "USA",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Fútbol Saudi Pro League"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Nassr - Al Hilal",
-      "channel": "FOX Deportes",
-      "country": "USA",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Fútbol Saudi Pro League"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Qadsiah - Al Khaleej",
-      "channel": "FOX Deportes",
-      "country": "USA",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Fútbol Saudi Pro League"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Troyes - Rennes",
-      "channel": "V Sport 1 SE",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Fotboll: Franska Ligue 1"
-    },
-    {
       "date": "2027-01-01",
       "time": "00:00",
       "sport": "Boxe",
@@ -2528,16 +2484,6 @@
     },
     {
       "date": "2027-01-02",
-      "time": "11:25",
-      "sport": "Pallanuoto",
-      "title": "Pallanuoto",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-02",
       "time": "23:40",
       "sport": "Calcio",
       "title": "Bordocam Inter - Napoli 2026/27",
@@ -2644,6 +2590,16 @@
       "channel": "SRF 2",
       "country": "Svizzera",
       "source": "epg:Svizzera",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Red Bull Bragantino vs Flamengo (Brazilian Football League – R9 2026: Ep 21",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
       "reason": "same_day_repeat"
     },
     {
