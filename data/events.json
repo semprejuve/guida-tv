@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T13:35:55.533734Z",
+  "generated_at_utc": "2026-12-31T14:45:13.355905Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 168,
@@ -449,13 +449,13 @@
           "channel_id": "inghilterra_sky_sports_cricket",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "nuova_zelanda_sky_sport_1_nz",
