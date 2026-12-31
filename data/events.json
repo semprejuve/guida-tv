@@ -1,44 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T23:42:32.411496Z",
+  "generated_at_utc": "2026-12-31T23:47:31.804423Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 206,
+  "count": 205,
   "events": [
-    {
-      "id": "basket:2027-01-01:baskonia-breogan",
-      "start_utc": "2026-12-31T23:00:00Z",
-      "end_utc_est": "2027-01-01T01:05:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "00:00",
-      "sport": "Basket",
-      "competition": "Liga Endesa ACB",
-      "title": "Baskonia - Breogán",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "estonia_go3_sport_1_ee",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
       "start_utc": "2026-12-31T23:00:00Z",
@@ -1209,12 +1174,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -2130,12 +2089,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",

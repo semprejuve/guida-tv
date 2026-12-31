@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T23:42:32.411496Z",
-  "sample_count": 278,
+  "generated_at_utc": "2026-12-31T23:47:31.804423Z",
+  "sample_count": 279,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -2782,6 +2782,16 @@
       "country": "Ungheria",
       "source": "epg:Ungheria",
       "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "sport": "Basket",
+      "title": "ACB league: Baskonia - Breogán",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "manual_hidden"
     }
   ]
 }

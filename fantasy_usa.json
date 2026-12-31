@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 00:45",
+  "aggiornato": "01/01/2027 00:50",
   "totale": 43,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798760722,
+      "ts": 1798760990,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798760712,
+      "ts": 1798760980,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798760702,
+      "ts": 1798760970,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798760692,
+      "ts": 1798760960,
       "lingua": "IT"
     },
     {
@@ -173,7 +173,7 @@
     {
       "titolo": "Leafs posto Nick Paul in lista infortunati (IR)",
       "titolo_orig": "Leafs place Nick Paul on injured reserve",
-      "riassunto": "I Toronto Maple Leafs vedranno la loro profondità centrale subire un duro colpo per almeno una settimana, poiché hanno piazzato Nick Paul in lista infortunati (IR), come riportato da David Alter di The Hockey News. Gli Maple Leafs hanno piazzato Nick Paul in lista infortunati (IR), tenendolo fuori dal programma per un minimo di 7 giorni.",
+      "riassunto": "I Toronto Maple Leafs vedranno la loro profondità centrale subire un duro colpo per almeno una settimana, poiché hanno piazzato Nick Paul in lista infortunati (IR), come riportato da David Alter di The Hockey News. Gli Maple Leafs hanno piazzato Nick Paul in lista infortunati (IR), tenendolo fuori dal lineup per un minimo di 7 giorni.",
       "url": "https://www.dailyfaceoff.com/news/nick-paul-toronto-maple-leafs-lower-body-injury-injured-reserve-nhl",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -563,20 +563,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Rapporto sugli infortuni della NFL, settimana 17: ultime notizie, aggiornamenti per CeeDee Lamb, Bijan Robinson, Geno Smith e altri giocatori per la settimana del campionato di fantasy football",
-      "titolo_orig": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPN2VDRmRiUHpWa2RNa01UTDg2WlN0eDQyR1AwTDBhY3RpRnR2LXlZejBTVzhFQVBaQ0ZoOFEwVXI2Z1JFZHotUFY1S2pvZGRiSFFqZ2VmZm1RXzhIalY1YWwwMl9BTU1OcUcwZ2laY3g1ZFZNU09TQVE1ZWpHeFdRS3ZtS1NVWGVSR1psMkptclhVNTlGY3BaNDRCZThiWl9nbmZKa3FuOC1ZN3VzU1NGb2F6UWFNOGFFUzVneGpfc3FVMlUzVGlNdGo4YVFzeTI5cllyNDNZOWZZalB2dUVuNHhHUWp2SVpCQUFSTnlTQnNIdnJqQ3hoa0JtZVFvanZBNjAxbU9jeGlsLVV6SFNlVDJwOW5EYWV2ajFDLXVYaGhaR2pVMlE?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "20:15",
-      "ts": 1798485320,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Aggiornamento sugli infortuni nel fantasy football: le stagioni di Davante Adams e Rams sono probabilmente finite",
       "titolo_orig": "Fantasy Football Injury Update: Davante Adams', Rams' Seasons are Likely Over",
       "riassunto": "",
@@ -588,6 +574,20 @@
       "data_str": "28/12/2026",
       "ora_str": "19:32",
       "ts": 1798482756,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Formazione perfetta del Fantasy Basketball High Score: Cooper Flagg apre la strada per la seconda settimana consecutiva",
+      "titolo_orig": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXkwaVlFbm1BeHlVaTJhZjBsbWhaa29TYzFySktUcXdRdDlTYmhKTlNkcmxiTDJlVHlfSEN2SlhwcWk2Wm9QSmlPdk56aU5XQllxV1dKNEw5SlJ4emlNaDdQTk5JVEF3NUhLSmVvSUwzM1lnYWxIcF85ZXMyejBPc0VYZkNhTDg2d2dqMGRMLTZWSDhiRUh0LTBxME43ZTJXS1ZjNnpnZ3ZYc0UxZkJoNUdwRTczOFdLRG1SWmpLQWZmeWROTzlyUG9UZDNOeHAwVzd0OVY1ZWw1NVVhMERKS3QtRGhKT28?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "18:33",
+      "ts": 1798479221,
       "lingua": "Tradotta IT"
     },
     {
