@@ -12,9 +12,13 @@ from extra.common import (
     enrich_missing_summaries,
     extract_rss_items,
     http_text,
+    load_transl_cache,
     now_roma,
     parse_pubdate,
+    save_transl_cache,
+    should_translate,
     strip_outlet_suffix,
+    translate_text,
     trusted_source,
     write_json_atomic,
 )
@@ -28,7 +32,6 @@ TRUSTED_FANTASY_DOMAINS = {
     "mlb.com", "nhl.com",
 }
 
-# Priorità: 1) Infortuni/disponibilità, 2) Waiver/buy-low/mercato, 3) Statistiche/linee/analytics
 FANTASY_FOCUS_RE = re.compile(
     r"\b(?:injury|injuries|injured|questionable|doubtful|ruled\s+out|ruled\s+in|cleared|active|inactive|"
     r"game-?time\s+decision|gtd\b|concussion|surgery|\bir\b|expected\s+to\s+play|out\s+\d|"
@@ -43,7 +46,6 @@ FANTASY_FOCUS_RE = re.compile(
     re.I,
 )
 
-# Blocca solo betting, promo, giveaway e spam commerciale (NON le statistiche!)
 BAD_FANTASY_RE = re.compile(
     r"\b(?:best\s+bets?|parlay|prop\s+bets?|props?\b|odds\b|promo\s+code|bonus\s+bet|sportsbooks?|"
     r"draftkings|fanduel|betmgm|caesars|dfs\s+picks?|dfs\s+lineup|heat\s+map|trophysmack|"
@@ -444,8 +446,8 @@ def _build_mlb_top_cards(now):
 
 
 def aggiorna():
-    now = now_roma()
-    print("🎮 Aggiorno Fantasy USA (100% EN su tutte le news — zero traduzioni — + 4 card Boxscore)...")
+    now, transl_cache = now_roma(), load_transl_cache()
+    print("🎮 Aggiorno Fantasy USA (traduzioni IT curate + protezione nomi + Boxscore ESPN)...")
 
     top_cards = []
     for builder in (_build_nba_top_cards, _build_nfl_top_cards, _build_nhl_top_cards, _build_mlb_top_cards):
@@ -512,23 +514,41 @@ def aggiorna():
         prio_pts = 35 if tipo == "Infortuni & Lineup" else (30 if tipo == "Mercato & Waiver" else 22)
         score = (0 if it["_is_gn"] else 50) + prio_pts + (20 if len(desc_c) >= 60 else 0)
         candidates.append({
-            "titolo": title,
-            "titolo_orig": "",
-            "riassunto": desc_c,
-            "url": it["url"],
-            "fonte": it["source"],
-            "categoria": cat,
-            "tipo_fantasy": tipo,
-            "italia": False,
-            "data_str": dt.strftime("%d/%m/%Y"),
-            "ora_str": dt.strftime("%H:%M"),
-            "ts": int(dt.timestamp()),
-            "lingua": "EN",
-            "_score": score,
+            "_raw_title": title, "_raw_desc": desc_c, "url": it["url"], "fonte": it["source"],
+            "categoria": cat, "tipo_fantasy": tipo,
+            "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"),
+            "ts": int(dt.timestamp()), "_score": score, "_is_gn": it["_is_gn"],
         })
 
-    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
-    deduped = dedup_translated(candidates, sim_thr=0.45, window_days=4)
+    # Precedenza ai feed diretti (con riassunto già pronto!) nella deduplica
+    candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["_raw_desc"]) >= 55 else 0, x["_score"], x["ts"]), reverse=True)
+    translated, seen_u = [], set()
+    for item in candidates:
+        if item["url"] in seen_u:
+            continue
+        seen_u.add(item["url"])
+        t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
+        tr_t = translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
+        tr_d = d_raw if (not d_raw or not should_translate(d_raw, url=item["url"], source=item["fonte"])) else translate_text(d_raw, transl_cache, url=item["url"], source=item["fonte"])
+        translated.append({
+            "titolo": tr_t,
+            "titolo_orig": "" if tr_t == t_raw else t_raw,
+            "riassunto": tr_d,
+            "url": item["url"],
+            "fonte": item["fonte"],
+            "categoria": item["categoria"],
+            "tipo_fantasy": item["tipo_fantasy"],
+            "italia": False,
+            "data_str": item["data_str"],
+            "ora_str": item["ora_str"],
+            "ts": item["ts"],
+            "lingua": "Tradotta IT",
+            "_score": item["_score"],
+        })
+        if len(translated) >= 120:
+            break
+
+    deduped = dedup_translated(translated, sim_thr=0.45, window_days=4)
     caps = {"🏈 Fantasy NFL": 12, "🏀 Fantasy NBA": 12, "🏒 Fantasy NHL": 10, "⚾ Fantasy MLB": 10}
     picked_news, cat_counts, src_counts = [], defaultdict(int), defaultdict(int)
     for it in deduped:
@@ -544,9 +564,9 @@ def aggiorna():
             break
 
     picked_news.sort(key=lambda x: x["ts"], reverse=True)
-    # transl_cache=None -> impossibile tradurre per sbaglio in italiano!
-    enrich_missing_summaries(picked_news, max_fetch=24, transl_cache=None)
+    enrich_missing_summaries(picked_news, max_fetch=26, transl_cache=transl_cache)
 
     results = top_cards + picked_news
+    save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🎮 Salvate {len(top_cards)} card Top Performer + {len(picked_news)} news Fantasy (100% EN) in {OUTPUT_FILE}")
+    print(f"🎮 Salvate {len(top_cards)} card Top Performer + {len(picked_news)} news Fantasy (tradotte IT con cura) in {OUTPUT_FILE}")
