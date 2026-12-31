@@ -53,7 +53,8 @@ _LEADING_COMP_PREFIX_RE = re.compile(
     r"^(?:[\(\[]?\s*(?:femminile\s+serie\s*a1|serie\s*a1(?:\s+femminile)?(?:\s+(?:tigot[àa]|fineco))?|"
     r"serie\s*a\s*(?:sisalclub|unipol|basket|volley)?|superlega(?:\s+credem\s+banca)?|"
     r"basket(?:\s+serie\s*a)?|pallavolo(?:\s+serie\s*a1)?|volley(?:\s+femminile)?|"
-    r"lba|lega\s+basket(?:\s+serie\s*a)?|eurolega|eurocup|bcl|six\s+kings\s+slam)\s*[\)\]]?\s*[:\-–—·]?\s*)+",
+    r"lba|lega\s+basket(?:\s+serie\s*a)?|eurolega|eurocup|bcl|six\s+kings\s+slam)\b"
+    r"(?:\s*[\)\]]\s*[:\-–—·]?\s*|\s*[:\-–—·]\s*|\s+))+",
     re.I,
 )
 
@@ -61,13 +62,14 @@ _TEAM_COMP_PREFIX_RE = re.compile(
     r"^(?:[\(\[]?\s*(?:femminile\s+serie\s*a1|serie\s*a1(?:\s+femminile)?(?:\s+(?:tigot[àa]|fineco))?|"
     r"serie\s*a\s*(?:sisalclub|unipol|basket|volley)?|superlega(?:\s+credem\s+banca)?|"
     r"del\s+monte|coppa\s+italia(?:\s+(?:volley|superlega|a1|frecciarossa))?|"
-    r"basket(?:\s+serie\s*a)?|pallavolo(?:\s+serie\s*a1)?|volley(?:\s+femminile)?|pallanuoto|water\s*polo|"
-    r"handball|pallamano|foot|futebol|f[úu]tbol|soccer|calcio|"
-    r"liga\s+portugal|liga\s+endesa(?:\s+acb)?|liga\s+regular|\bacb\b|"
+    r"basket(?:\s+serie\s*a)?|basketball|basketbols?|korvpall|pallavolo(?:\s+serie\s*a1)?|volley(?:\s+femminile)?|volleyball|"
+    r"pallanuoto|water\s*polo|handball|pallamano|foot|futebol|f[úu]tbol|soccer|calcio|"
+    r"liga\s+portugal|liga\s+endesa(?:\s+acb)?|liga\s+regular|\bacb\b|national\s+league|"
     r"premier\s+league|efl\s+championship|scottish\s+premiership|jupiler\s+pro\s+league|"
     r"eredivisie|la\s*liga|ligue\s*1|bundesliga|nba|nfl|nhl|"
     r"lba|lega\s+basket(?:\s+serie\s*a)?|eurolega|eurocup|bcl|six\s+kings\s+slam|"
-    r"1/4\s+de\s+final|octavos\s+de\s+final|semifinales)\s*[\)\]]?\s*[:\-–—·,]?\s*)+",
+    r"1/4\s+de\s+final|octavos\s+de\s+final|semifinales)\b"
+    r"(?:\s*[\)\]]\s*[:\-–—·,]?\s*|\s*[:\-–—·,]\s*|\s+))+",
     re.I,
 )
 
@@ -191,9 +193,14 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Brisbane Heat": ["brisbane.h", "brisbane h", "brisbaneh"], "Perth Scorchers": ["perth.s", "perth s", "perths"],
     "Melbourne Stars": ["melbourne.s", "melbourne s", "melbournes"], "Melbourne Renegades": ["melbourne.r", "melbourne r", "melbourner"],
     "Hobart Hurricanes": ["hobart.h", "hobart h", "hobarth"], "Adelaide Strikers": ["adelaide.s", "adelaide s", "adelaides"],
-    "Al-Ahli": ["al ahli saudi", "al-ahli saudi", "al ahli"],
+    "Al-Ahli": ["al ahli saudi", "al-ahli saudi", "al ahli", "al ahli jed", "al ahli jeddah"],
     "Al-Fateh": ["al fateh fc", "al fateh"],
     "Al Nassr": ["al nassr fc", "al-nassr"],
+    "Al Hilal": ["al hilal fc", "al-hilal", "al hilal sfc"],
+    "Al Ittihad": ["al ittihad fc", "al-ittihad", "al ittihad jeddah"],
+    "Al Taawoun": ["al taawoun fc", "al-taawoun", "al taawon"],
+    "Al Shabab": ["al shabab fc", "al-shabab"],
+    "Neom SC": ["neom", "neom s.c."],
     "Galatasaray": ["galatasarai"],
     "Frölunda HC": ["frolunda", "frolunda indians", "frölunda goteborg", "frölunda göteborg"],
     "Ilves Tampere": ["ilves", "tampereen ilves"],
@@ -311,7 +318,7 @@ _PHRASES_IT: list[tuple[str, str]] = [
     (r"\bameri[čc]ki\s+(?:fudbal|calcio)\b|\bamerick[ýy]\s+(?:fotbal|calcio)\b|\bfootball\s+am[ée]ricain\b|\bamerikkalainen\s+jalkapallo\b", "Football Americano"),
     (r"\bveldrijden\b", "Ciclocross"), (r"\bwielrennen\b", "Ciclismo"),
     (r"\bvoetbal\b|\bfotbal\b|\bfutbal\b|\bfudbal\b|\bnogomet\b|\bpi[łl]ka\s+no[żz]na\b|\bjalkapallo\b|\bfotbol\b|\bfutbol\b|\bכדורגל\b", "Calcio"),
-    (r"\bbasketbal\b|\bbasket-ball\b|\bkoripallo\b|\bko[šs]arka\b|\bkosarka\b|\bkoszyk[óo]wka\b|\bbaloncesto\b|\bbaschet\b|\bbasketbol\b|\bכדורסל\b", "Basket"),
+    (r"\bbasketbal\b|\bbasket-ball\b|\bkoripallo\b|\bkorvpall\b|\bko[šs]arka\b|\bkosarka\b|\bkoszyk[óo]wka\b|\bbaloncesto\b|\bbaschet\b|\bbasketbols?\b|\bכדורסל\b", "Basket"),
     (r"\bvolleybal\b|\bvolejbal\b|\bodbojka\b|\bsiatk[óo]wka\b|\bvoleibol\b|\bv[ôo]lei\b|\bvoleybol\b|\blentopallo\b|\bvolei\b|\bכדורעף\b", "Pallavolo"),
     (r"\bh[áa]zen[áa]\b|\brukomet\b|\bpi[łl]ka\s+r[ęe]czna\b|\bbalonmano\b|\bhandbal\b|\bk[äa]sipallo\b", "Pallamano"),
     (r"\bledn[íi]\s+hokej\b|\bhockey\s+sur\s+glace\b|\bj[äa][äa]kiekko\b|\bbuz\s+hokeyi\b|\bhochei\b|\bhokej\b|\bהוקי\b", "Hockey su ghiaccio"),
@@ -436,6 +443,14 @@ _DOCU_MAG_TITLE_RE = re.compile(
 
 _SOCCER_CLUB_U23_RE = re.compile(
     r"\b(?:juventus\s+next\s+gen|atalanta\s+u-?23|milan\s+futuro|inter\s+u-?23|serie\s*c)\b",
+    re.I,
+)
+
+_SWISS_NL_HOCKEY_RE = re.compile(
+    r"\b(?:hc\s+ajoie|hc\s+davos|hc\s+ambr[ìi][\s-]*piotta|ambr[ìi][\s-]*piotta|lausanne\s+hc|"
+    r"ehc\s+kloten|fribourg[\s-]*gott[ée]ron|rapperswil[\s-]*jona|hc\s+lugano|"
+    r"ehc\s+biel(?:[\s-]*bienne)?|scl\s+tigers|zsc\s+lions|ev\s+zug|ev\s+zoug|"
+    r"gen[èe]ve[\s-]*servette|sc\s+bern|cp\s+berne|slow\s+hockey)\b",
     re.I,
 )
 
@@ -632,7 +647,10 @@ def _split_raw_pair(text: str) -> tuple[str, str] | None:
     if not s:
         return None
     s = _TEAM_COMP_PREFIX_RE.sub("", s).strip()
-    s = re.sub(r"^(?:live:?|diretta:?|kfc\s+bbl|bbl|wbbl|nba|nfl|nhl|calcio|football|basket|volley|pallavolo|rugby|handball|cricket|tennis|curling)\s*[:·]?\s*", "", s, flags=re.I).strip()
+    s = re.sub(
+        r"^(?:live:?|diretta:?|kfc\s+bbl|bbl|wbbl|nba|nfl|nhl|calcio|football|basket|basketball|basketbols?|korvpall|volley|volleyball|pallavolo|rugby|handball|cricket|tennis|curling)\s*[:·]?\s*",
+        "", s, flags=re.I,
+    ).strip()
     s = _PROTECT_HYPHEN_RE.sub(lambda m: re.sub(r"\s*[-–—]\s*", " ", m.group(0)), s)
     sep_patterns = (
         r"\s+(?:vs\.?|–|—|-|/|x|×|@|\bgegen\b|\bcontro\b|\bsreshchu\b|\bat\b)\s+",
@@ -748,6 +766,8 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "Cymru Premier (Galles)"
         if _ISRAELI_LEAGUE_CLUBS_RE.search(low) or "ligat ha'al" in low:
             return "Ligat ha'Al"
+        if re.search(r"\b(?:saudi\s+(?:pro\s+)?league|roshn|al[\s-]*(?:nassr|hilal|ittihad|ahli|shabab|qadsiah|ettifaq|taawoun|fateh|okhdood|khaleej|riyadh|fayha|damac|kholood|orobah|raed|wehda|hazem|najma)|neom\s*sc)\b", low):
+            return "Saudi Pro League"
         if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga|jupiler\s+pro\s+league)\b", low):
             return "Jupiler Pro League"
         if re.search(r"\b(?:nifl|linfield|coleraine|glentoran|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers)\b", low):
@@ -776,6 +796,8 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "EIHL (UK)"
         if re.search(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice)\b", low):
             return "ICE Hockey League"
+        if re.search(r"\bnational\s+league\b", low) or _SWISS_NL_HOCKEY_RE.search(low):
+            return "National League"
         if re.search(r"\b(?:shl|svenska\s+hockeyligan)\b", low):
             return "SHL"
     if sport == "Pallanuoto" and "sardinia cup" in low:
@@ -882,7 +904,7 @@ def extract_venue_tokens(text: str, sport: str = "") -> set[str]:
 
 
 def has_past_year(text: str, now_local: datetime) -> bool:
-    for m in re.finditer(r"\b(\d{1,2})/(\d{1,2})/(202\d)\b", text or ""):
+    for m in re.finditer(r"\b(\d{1,2})[./](\d{1,2})[./](202\d)\b", text or ""):
         try:
             if datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date() < (now_local.date() - timedelta(days=1)):
                 return True
@@ -966,6 +988,12 @@ def classify_sport(
     if _SOCCER_CLUB_U23_RE.search(tl_noboxing):
         return "Calcio"
 
+    if _SWISS_NL_HOCKEY_RE.search(t_noboxing) or (
+        re.search(r"\bnational\s+league\b", t_noboxing)
+        and ("mysports" in ch_low or "hockey" in t_noboxing or "hokej" in t_noboxing)
+    ):
+        return "Hockey su ghiaccio"
+
     if _SOCCER_DIV_GUARD_RE.search(tl_noboxing) and not _NON_SOCCER_CHAMP_CTX_RE.search(tl_noboxing):
         return "Calcio"
 
@@ -1041,7 +1069,7 @@ def classify_sport(
 
     is_calcio_title = bool(
         re.search(
-            r"\b(?:ligue\s*1|efl\s+championship|premier\s+league|la\s*liga|laliga|"
+            r"\b(?:ligue\s*1|efl\s+championship|premier\s+league|la\s*liga|laliga|saudi\s+(?:pro\s+)?league|"
             r"(?<!basketball\s)bundesliga|fa\s+cup|scottish\s+premiership|jupiler\s+pro\s+league|"
             r"eredivisie|liga\s+portugal|coppa\s+italia|football|soccer|calcio|f[úu]tbol|futebol)\b",
             tl_noboxing,
@@ -1060,7 +1088,7 @@ def classify_sport(
     if _NBA_TEAM_HINT_RE.search(tl_all) and not _SOCCER_CTX_RE.search(f"{t_noboxing} {ch_low}") and not _NON_NBA_BASKET_CTX_RE.search(t_noboxing):
         return "NBA"
 
-    if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|euroligue|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
+    if re.search(r"\b(?:basket|basketball|basketbols?|korvpall|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|euroligue|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
         return "Basket"
 
     priority_order = [
