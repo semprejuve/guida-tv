@@ -18,7 +18,8 @@ _ASIA_JUNK_RE = re.compile(
     r"(?:\b(?:tvri\s+news|shuttle\s+bus|bus\s+navetta|bts\b|konser|concert|sertipikat|tanah|bedah\s+rumah|"
     r"angkutan\s+motor|mudik|makan\s+gratis|ruas\s+tol|pendidikan|mahasiswa|sunatan|circoncisione|asdp|logistik|"
     r"countdown\s+celebration|drama|드라마|ドラマ|放送大賞|방송대상|award|scholarship|tuition|itmo|"
-    r"golden\s+card|biglietto|황금\s*카드|평생\s*무료|ticket|tickets|the\s+scottish\s+sun|celtic\s+vs\s+motherwell|free\s+bets?)\b|"
+    r"golden\s+card|biglietto|황금\s*카드|평생\s*무료|ticket|tickets|the\s+scottish\s+sun|celtic\s+vs\s+motherwell|"
+    r"free\s+bets?|free\s+press\s+journal|killed|injured|uccis[eioa]|ferit[eioa]|lightning|fulmine|tragic|tragich[eia]?|dead|death|accident|crash)\b|"
     + NOT_FREE_TV_RE.pattern + ")",
     re.I,
 )
@@ -27,8 +28,8 @@ _ASIA_JUNK_RE = re.compile(
 def aggiorna():
     queries = [
         ("🇮🇩 Indonesia Free", "https://news.google.com/rss/search?q=" + quote_plus('(ANTV OR GTV OR "GTV Sports" OR iNews OR RCTI OR Indosiar OR Moji OR "TVRI Sport") ("Serie A" OR Bundesliga OR "Liga Inggris" OR "Shopee Cup" OR "BRI Super League" OR "AFC Champions" OR Livoli OR Proliga OR voli OR sepakbola) ("siaran langsung" OR gratis OR "live streaming") -BTS -mudik -makan -tol -sunatan -beasiswa when:14d') + "&hl=id&gl=ID&ceid=ID:id", "Free Indonesia"),
-        ("🇮🇳 India Free", "https://news.google.com/rss/search?q=" + quote_plus('(ZEE5 OR "DD Sports" OR "WAVES OTT") (Serie A OR Bundesliga OR cricket OR hockey OR football OR badminton OR tennis) (free OR live) -"free bets" -odds when:21d') + "&hl=en-IN&gl=IN&ceid=IN:en", "ZEE5 / DD Sports"),
-        ("🇵🇰 Pakistan Free", "https://news.google.com/rss/search?q=" + quote_plus('(Tamasha OR tapmad OR "PTV Sports" OR "A Sports") (Bundesliga OR cricket OR PSL OR squash OR football OR hockey) (free OR live) -"free bets" -bet -sbk -odds -Scottish when:14d') + "&hl=en-PK&gl=PK&ceid=PK:en", "Free Pakistan"),
+        ("🇮🇳 India Free", "https://news.google.com/rss/search?q=" + quote_plus('(ZEE5 OR "DD Sports" OR "WAVES OTT") (Serie A OR Bundesliga OR cricket OR hockey OR football OR badminton OR tennis) (free OR live) -"free bets" -odds -killed -lightning when:21d') + "&hl=en-IN&gl=IN&ceid=IN:en", "ZEE5 / DD Sports"),
+        ("🇵🇰 Pakistan Free", "https://news.google.com/rss/search?q=" + quote_plus('(Tamasha OR tapmad OR "PTV Sports" OR "A Sports") (Bundesliga OR cricket OR PSL OR squash OR football OR hockey) (free OR live) -"free bets" -bet -sbk -odds -Scottish -killed -lightning when:14d') + "&hl=en-PK&gl=PK&ceid=PK:en", "Free Pakistan"),
         ("🇧🇩 Bangladesh Free", "https://news.google.com/rss/search?q=" + quote_plus('("T Sports" OR "T Sports Football") (cricket OR football OR BFL OR BPL) (YouTube OR free OR live) -"free bets" when:14d') + "&hl=en-BD&gl=BD&ceid=BD:en", "T Sports (BD)"),
         ("🇹🇭 Thailandia Free", "https://news.google.com/rss/search?q=" + quote_plus('("PPTV HD 36" OR "Thairath TV") (Bundesliga OR LaLiga OR football OR volleyball OR "ฟุตบอล") ("ถ่ายทอดสด" OR "ดูฟรี") -countdown -concert when:14d') + "&hl=th&gl=TH&ceid=TH:th", "PPTV / Thairath (TH)"),
         ("🇸🇬🇲🇾 SG / MY Free", "https://news.google.com/rss/search?q=" + quote_plus('(mewatch OR "Sukan RTM" OR "RTM Klik") (ACL OR "Shopee Cup" OR Carabao OR football OR badminton) (free OR live) -"free bets" when:14d') + "&hl=en-SG&gl=SG&ceid=SG:en", "mewatch / RTM"),
