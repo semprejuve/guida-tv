@@ -37,7 +37,7 @@ FANTASY_FOCUS_RE = re.compile(
     r"game-?time\s+decision|gtd\b|concussion|surgery|\bir\b|expected\s+to\s+play|out\s+\d|"
     r"replaces?|replacement|takes?\s+over|backup|next\s+man\s+up|opens?\s+door|starting\s+in\s+place|"
     r"starting\s+goalie|starting\s+pitcher|probable|lineup|lines|rotation|minute\w*\s+limit|snap\w*|"
-    r"waiver|pickup\w*|must-?add|stash\w*|buy\s+low|sell\s+high|trade\s+(?:target|value|impact|candidate)|"
+    r"waiv(?:e|er)|pickup\w*|must-?add|stash\w*|buy\s+low|sell\s+high|trade\s+(?:target|value|impact|candidate)|"
     r"breakout|adds?|drop\w*|return(?:s|ing)?\s+from|limited\s+practice|full\s+practice|no\s+practice|dnp\b|"
     r"signed|signing|free\s+agent|contract|extension|prospect|call-?up|promoted|"
     r"stats?|analytics|usage|target\s+share|barrel|xwoba|statcast|velocity|whip|era\b|ops\b|xg\b|"
@@ -47,9 +47,10 @@ FANTASY_FOCUS_RE = re.compile(
 )
 
 BAD_FANTASY_RE = re.compile(
-    r"\b(?:best\s+bets?|parlay|prop\s+bets?|props?\b|odds\b|promo\s+code|bonus\s+bet|sportsbooks?|"
-    r"draftkings|fanduel|betmgm|caesars|dfs\s+picks?|dfs\s+lineup|heat\s+map|trophysmack|"
-    r"commemorate\s+your|sponsored|giveaway|anytime\s+touchdown|first\s+td|subscriber\s+chat)\b",
+    r"\b(?:effectively\s+wild\s+episode|podcast\b|patreon|best\s+bets?|parlay|prop\s+bets?|props?\b|odds\b|"
+    r"promo\s+code|bonus\s+bet|sportsbooks?|draftkings|fanduel|betmgm|caesars|dfs\s+picks?|dfs\s+lineup|"
+    r"heat\s+map|trophysmack|commemorate\s+your|sponsored|giveaway|anytime\s+touchdown|first\s+td|"
+    r"subscriber\s+chat|new\s+year['’]s\s+resolution|toxic\s+energy)\b",
     re.I,
 )
 
@@ -71,27 +72,35 @@ def _fmt_pt(val):
 
 
 def _categorizza_strict(title, desc, url="", fallback_cat=""):
-    """Classifica in modo rigoroso così una news NFL non finisce mai in NHL (o viceversa)."""
-    low = ascii_fold(f"{title} {desc}")
+    """Priorità assoluta a dominio/feed mono-sport (impedisce a FanGraphs MLB di finire in NHL per la parola 'wild'!)."""
     u = (url or "").lower()
+    if any(d in u for d in ("fangraphs.com", "baseballprospectus.com", "pitcherlist.com", "/mlb/", "/baseball/")):
+        return "⚾ Fantasy MLB"
+    if any(d in u for d in ("dailyfaceoff.com", "/nhl/", "/hockey/")):
+        return "🏒 Fantasy NHL"
+    if any(d in u for d in ("fftoday.com", "profootballtalk", "/nfl/", "/football/")):
+        return "🏈 Fantasy NFL"
+    if any(d in u for d in ("/nba/", "/basketball/")):
+        return "🏀 Fantasy NBA"
+    if fallback_cat:
+        return fallback_cat
 
-    if "/nhl/" in u or "/hockey/" in u or "dailyfaceoff.com" in u or re.search(
+    low = ascii_fold(f"{title} {desc}")
+    if re.search(
         r"\b(?:fantasy\s+hockey|\bnhl\b|goalie|goaltender|skater|shutout|power\s*play|hat\s+trick|"
-        r"defenseman|penalty\s+kill|saves?|faceoff|bruins|maple\s+leafs|oilers|canucks|flames|"
-        r"kraken|sabres|lightning|avalanche|penguins|capitals|red\s+wings|blackhawks|hurricanes|islanders|devils|wild|stars)\b",
+        r"defenseman|penalty\s+kill|faceoff|bruins|maple\s+leafs|oilers|canucks|flames|"
+        r"kraken|sabres|lightning|avalanche|penguins|capitals|red\s+wings|blackhawks|hurricanes|devils|islanders)\b",
         low,
     ):
         return "🏒 Fantasy NHL"
-
-    if "/mlb/" in u or any(d in u for d in ("fangraphs.com", "baseballprospectus.com", "pitcherlist.com")) or re.search(
+    if re.search(
         r"\b(?:fantasy\s+baseball|\bmlb\b|pitcher|batter|homer|home\s+run|innings?|bullpen|shortstop|"
         r"outfielder|catcher|infielder|closer|reliever|era\b|whip\b|ops\b|obp\b|rbi\b|strikeouts?|"
-        r"statcast|xwoba|barrel|spring\s+training|yankees|dodgers|padres|cubs|phillies|braves|mets|astros|red\s+sox|orioles|mariners|blue\s+jays)\b",
+        r"statcast|xwoba|barrel|spring\s+training|yankees|dodgers|padres|cubs|phillies|braves|mets|astros|red\s+sox)\b",
         low,
     ):
         return "⚾ Fantasy MLB"
-
-    if "/nfl/" in u or "fftoday.com" in u or "profootballtalk" in u or re.search(
+    if re.search(
         r"\b(?:fantasy\s+football|\bnfl\b|quarterback|\bqb\b|\brb\b|\bwr\b|\bte\b|tight\s+end|"
         r"wide\s+receiver|running\s+back|touchdown|rushing|passing|receiving|target\s+share|snap\s+count|"
         r"superflex|half-?ppr|full-?ppr|\bppr\b|week\s+\d+|chiefs|eagles|bills|49ers|cowboys|packers|"
@@ -99,23 +108,28 @@ def _categorizza_strict(title, desc, url="", fallback_cat=""):
         low,
     ):
         return "🏈 Fantasy NFL"
-
-    if "/nba/" in u or "/basketball/" in u or re.search(
+    if re.search(
         r"\b(?:fantasy\s+basketball|fantasy\s+hoops|\bnba\b|\bpg\b|\bsg\b|\bsf\b|\bpf\b|rebounds?|"
         r"triple-?double|double-?double|free\s+throws?|three-?pointers?|minutes?\s+limit|"
         r"lakers|celtics|warriors|bucks|nuggets|knicks|heat|suns|mavericks|sixers|76ers|raptors|wizards|thunder|spurs|blazers|nets|pistons|pacers|cavaliers|timberwolves|clippers|pelicans|magic|hawks|jazz|kings|grizzlies|hornets)\b",
         low,
     ):
         return "🏀 Fantasy NBA"
-
-    return fallback_cat or "🏈 Fantasy NFL"
+    return "🏈 Fantasy NFL"
 
 
 def _tipo_fantasy(title, desc):
-    low = ascii_fold(f"{title} {desc}")
-    if re.search(r"\b(?:injury|injuries|injured|questionable|doubtful|ruled\s+out|cleared|concussion|surgery|\bir\b|practice|dnp|gtd|game-?time|active|inactive|minute\w*\s+limit|starting\s+goalie|probable|lineup)\b", low):
+    low_t = ascii_fold(title)
+    if re.search(r"\b(?:who\s+should\s+i\s+start|start\s*[,/]\s*sit|start\s+sit|perfect\s+5|rankings?)\b", low_t):
+        return "Statistiche & Analisi"
+    if re.search(r"\b(?:injury|injuries|injured|questionable|doubtful|ruled\s+out|cleared|concussion|surgery|\bir\b|practice|dnp|gtd|game-?time|active|inactive|minute\w*\s+limit|starting\s+goalie|in\s+goal|probable|lineup|head|lower-?body|upper-?body|miss(?:es)?)\b", low_t):
         return "Infortuni & Lineup"
-    if re.search(r"\b(?:waiver|pickup|must-?add|stash|buy\s+low|sell\s+high|trade|add\b|drop\b|signed|signing|free\s+agent|prospect|call-?up)\b", low):
+    if re.search(r"\b(?:waiv(?:e|er)|pickup|must-?add|stash|buy\s+low|sell\s+high|trade|add\b|drop\b|signed|signing|free\s+agent|prospect|call-?up)\b", low_t):
+        return "Mercato & Waiver"
+    low_f = ascii_fold(desc)
+    if re.search(r"\b(?:injured\s+reserve|concussion|ruled\s+out|questionable|doubtful|did\s+not\s+practice|starting\s+goalie)\b", low_f):
+        return "Infortuni & Lineup"
+    if re.search(r"\b(?:waiver\s+wire|stash|buy\s+low|sell\s+high|trade\s+target)\b", low_f):
         return "Mercato & Waiver"
     return "Statistiche & Analisi"
 
@@ -348,7 +362,8 @@ def _build_nhl_top_cards(now):
                             if sa >= 15:
                                 goalies.append({"name": name, "team": tabbr, "eid": str(ev["id"]), "sv": sv, "ga": ga, "sa": sa, "pct": (sv / sa * 100.0) if sa else 0.0, "dt": dt})
                         elif "G" in labels and "A" in labels:
-                            g, ast, sog = int(_num(row.get("G"))), int(_num(row.get("A"))), int(_num(row.get("SOG") or row.get("S")))
+                            g, ast = int(_num(row.get("G"))), int(_num(row.get("A")))
+                            sog = int(_num(row.get("SOG") or row.get("S") or row.get("SHOTS")))
                             fp = g * 3.0 + ast * 2.0 + sog * 0.5
                             if (g + ast) >= 2 or fp >= 6.0:
                                 skaters.append({"name": name, "team": tabbr, "eid": str(ev["id"]), "g": g, "a": ast, "pts": g + ast, "sog": sog, "fp": fp, "dt": dt})
@@ -357,7 +372,12 @@ def _build_nhl_top_cards(now):
         return []
     skaters.sort(key=lambda x: (x["fp"], x["pts"], x["g"]), reverse=True)
     goalies.sort(key=lambda x: (x["ga"] == 0, x["sv"], x["pct"]), reverse=True)
-    parts = [f"{i+1}) {s['name']} ({s['team']}): {s['g']}G {s['a']}A ({s['sog']} SOG, {_fmt_pt(s['fp'])} FP)" for i, s in enumerate(skaters[:4])]
+    parts = [
+        f"{i+1}) {s['name']} ({s['team']}): {s['g']}G {s['a']}A ("
+        + (f"{s['sog']} SOG, " if s["sog"] > 0 else "")
+        + f"{_fmt_pt(s['fp'])} FP)"
+        for i, s in enumerate(skaters[:4])
+    ]
     if goalies:
         g0 = goalies[0]
         parts.append(f"Top Portiere: {g0['name']} ({g0['team']}) — {g0['sv']}/{g0['sa']} parate ({g0['pct']:.1f}%{' · SHUTOUT' if g0['ga'] == 0 else ''})")
@@ -447,7 +467,7 @@ def _build_mlb_top_cards(now):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("🎮 Aggiorno Fantasy USA (traduzioni IT curate + protezione nomi + Boxscore ESPN)...")
+    print("🎮 Aggiorno Fantasy USA (traduzioni IT curate, bug FanGraphs->NHL fixato, 0 SOG nascosto)...")
 
     top_cards = []
     for builder in (_build_nba_top_cards, _build_nfl_top_cards, _build_nhl_top_cards, _build_mlb_top_cards):
@@ -520,7 +540,6 @@ def aggiorna():
             "ts": int(dt.timestamp()), "_score": score, "_is_gn": it["_is_gn"],
         })
 
-    # Precedenza ai feed diretti (con riassunto già pronto!) nella deduplica
     candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["_raw_desc"]) >= 55 else 0, x["_score"], x["ts"]), reverse=True)
     translated, seen_u = [], set()
     for item in candidates:
@@ -542,7 +561,7 @@ def aggiorna():
             "data_str": item["data_str"],
             "ora_str": item["ora_str"],
             "ts": item["ts"],
-            "lingua": "Tradotta IT",
+            "lingua": "Tradotta IT" if tr_t != t_raw else "EN",
             "_score": item["_score"],
         })
         if len(translated) >= 120:
@@ -550,13 +569,17 @@ def aggiorna():
 
     deduped = dedup_translated(translated, sim_thr=0.45, window_days=4)
     caps = {"🏈 Fantasy NFL": 12, "🏀 Fantasy NBA": 12, "🏒 Fantasy NHL": 10, "⚾ Fantasy MLB": 10}
-    picked_news, cat_counts, src_counts = [], defaultdict(int), defaultdict(int)
+    picked_news, cat_counts, src_counts, start_sit_cnt = [], defaultdict(int), defaultdict(int), 0
     for it in deduped:
         cat = it["categoria"]
         if cat_counts[cat] >= caps.get(cat, 6):
             continue
         if src_counts[it["fonte"]] >= 6:
             continue
+        if "chi schierare" in it["titolo"].lower():
+            if start_sit_cnt >= 1:
+                continue
+            start_sit_cnt += 1
         cat_counts[cat] += 1
         src_counts[it["fonte"]] += 1
         picked_news.append({k: v for k, v in it.items() if not k.startswith("_")})
@@ -569,4 +592,4 @@ def aggiorna():
     results = top_cards + picked_news
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🎮 Salvate {len(top_cards)} card Top Performer + {len(picked_news)} news Fantasy (tradotte IT con cura) in {OUTPUT_FILE}")
+    print(f"🎮 Salvate {len(top_cards)} card Top Performer + {len(picked_news)} news Fantasy in {OUTPUT_FILE}")
