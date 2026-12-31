@@ -14,7 +14,6 @@ from extra.common import (
     extract_rss_items,
     http_text,
     is_italia_news,
-    lang_label,
     load_transl_cache,
     now_roma,
     parse_pubdate,
@@ -43,25 +42,24 @@ _RIGHTS_RE = re.compile(
     re.I,
 )
 
-_SPORT_OR_CHANNEL_RE = re.compile(
+# Deve contenere un vero termine sportivo (così Harry Potter su HBO Max o sondaggi VoD generici restano fuori!)
+_ACTUAL_SPORT_TERM_RE = re.compile(
     r"\b(?:sport\w*|calcio|football|soccer|nfl|nba|nhl|mlb|wnba|ncaa|cfp|f1|formula\s*1|motogp|tennis|"
-    r"cycling|ciclismo|biathlon|ski|rugby|cricket|volley|boxing|ufc|darts|golf|olympic\w*|world\s+cup|"
-    r"champions\s+league|europa\s+league|conference\s+league|serie\s*[ab]|premier\s+league|laliga|bundesliga|ligue\s*1|"
-    r"euroleague|eurolega|dazn|sky\s+sport\w*|tnt\s+sports?|eurosport|discovery\+?|hbo\s+max|disney\+?|espn\+?|"
-    r"prime\s+video|netflix|apple\s+tv|peacock|paramount\+?|tubi|pluto\s+tv|roku|fubo|golazo|destination\s+calcio|"
-    r"fifa\+?|nwsl\+?|eurovision\s+sport|bein|starzplay|thmanyah|alkass|abu\s+dhabi\s+sports?|dubai\s+sports?|"
-    r"viaplay|tv4|svt|nrk|dr\s*[12]|orf|servustv|ard|zdf|rtl|sport1|l['’]equipe|canal\+?|movistar|teledeporte|"
-    r"rtp|sport\s+tv|ziggo|nos\.nl|vrt|sporza|rtbf|rai|mediaset|supertennis|sportitalia|lba\s+tv|vbtv|"
-    r"setanta|sabc|sportytv|abema|tver|ptv\s+sports?|dd\s+sports?|t\s+sports|cbc|tsn|sportsnet|7plus|9now|sbs|tvnz|jiostar|youtube|caz[eé]tv)\b",
+    r"cycling|ciclismo|biathlon|ski|rugby|cricket|volley|boxing|boxe|ufc|darts|golf|olympic\w*|world\s+cup|"
+    r"mondiali|champions\s+league|europa\s+league|conference\s+league|serie\s*[ab]|premier\s+league|laliga|"
+    r"bundesliga|ligue\s*1|euroleague|eurolega|coupe\s+de\s+france|coppa\s+italia|supercoppa|six\s+nations|"
+    r"concacaf|dazn|sky\s+sport\w*|tnt\s+sports?|eurosport|espn\+?|bein\s+sports?|eurovision\s+sport|"
+    r"sport1|l['’]equipe|teledeporte|sport\s+tv|ziggo|sporza|supertennis|sportitalia|lba\s+tv|vbtv|setanta|sabc|sportytv|abema|tver|ptv\s+sports|dd\s+sports|t\s+sports|golazo|destination\s+calcio|fifa\+|nwsl\+|caz[eé]tv)\b",
     re.I,
 )
 
 _RIGHTS_SKIP_RE = re.compile(
-    r"\b(?:married\s+at\s+first\s+sight|masterchef|x-?factor|festival\s+di\s+sanremo|holiday|holidays|"
-    r"podcast|betting\s+promo|odds\b|parlay|sponsored|job\s+cuts?\s+at\s+openreach|6g\s+trials?|"
-    r"video\s+calls?\s+via\s+laser|ad\s+solutions|trump|election|donald\s+trump|mps|generali|bpm|mentana|"
-    r"assemblea\s+dei\s+soci|bilancio\s+del\s+milan|sponsor\s+tecnico|stadio\s+del\s+napoli|nuovo\s+san\s+siro|"
-    r"dove\s+vedere\s+[a-z]+\s+[a-z]+\s+in\s+tv|awful\s*announcing|front\s*office\s*sports|sports\s*media\s*watch)\b",
+    r"\b(?:harry\s+potter|marco\s+mengoni|colonna\s+sonora|performance\s+esclusiva|married\s+at\s+first\s+sight|"
+    r"masterchef|x-?factor|festival\s+di\s+sanremo|concert\w*|holiday|holidays|podcast|betting\s+promo|odds\b|"
+    r"parlay|sponsored|job\s+cuts?\s+at\s+openreach|6g\s+trials?|video\s+calls?\s+via\s+laser|ad\s+solutions|"
+    r"trump|election|donald\s+trump|mps|generali|bpm|mentana|assemblea\s+dei\s+soci|bilancio\s+del\s+milan|"
+    r"sponsor\s+tecnico|stadio\s+del\s+napoli|nuovo\s+san\s+siro|dove\s+vedere\s+[a-z]+\s+[a-z]+\s+in\s+tv|"
+    r"awful\s*announcing|front\s*office\s*sports|sports\s*media\s*watch)\b",
     re.I,
 )
 
@@ -135,7 +133,7 @@ def _categorizza(full, is_it_flag):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("📡 Aggiorno Diritti TV (senza AwfulAnnouncing / FrontOfficeSports / SportsMediaWatch, traduzioni IT curate)...")
+    print("📡 Aggiorno Diritti TV (solo sport/streaming reali, traduzioni IT curate)...")
 
     sources = [
         ("Broadband TV News", "https://www.broadbandtvnews.com/feed/", False, False),
@@ -173,7 +171,7 @@ def aggiorna():
         (
             "GN Digital-News IT",
             "https://news.google.com/rss/search?q="
-            + quote_plus('site:digital-news.it ("diritti tv" OR DAZN OR "Sky Sport" OR Rai OR Mediaset OR NOW OR "Prime Video" OR "HBO Max") when:21d')
+            + quote_plus('site:digital-news.it ("diritti tv" OR DAZN OR "Sky Sport" OR Rai OR Mediaset OR NOW OR "Prime Video" OR "HBO Max") -Mengoni -Sanremo when:21d')
             + "&hl=it&gl=IT&ceid=IT:it",
             True,
             False,
@@ -212,7 +210,7 @@ def aggiorna():
         full = f"{title} {desc_c}".strip()
         if _RIGHTS_SKIP_RE.search(f"{full} {url} {src_lbl}"):
             continue
-        if not (_RIGHTS_RE.search(full) and _SPORT_OR_CHANNEL_RE.search(full)):
+        if not (_RIGHTS_RE.search(full) and _ACTUAL_SPORT_TERM_RE.search(full)):
             continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
@@ -237,9 +235,10 @@ def aggiorna():
             "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
             "canali": canali,
-            "lingua": lang_label(lang),
+            "lingua": "IT" if lang == "it" else ("EN" if lang == "en" else "Tradotta IT"),
             "_score": score,
             "_is_it_orig": (lang == "it"),
+            "_lang": lang,
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -249,10 +248,14 @@ def aggiorna():
             continue
         seen_u.add(item["url"])
         if not item.get("_is_it_orig"):
-            tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
-            if tr_t != item["titolo"]:
-                item["titolo_orig"] = item["titolo"]
-            item["titolo"] = tr_t
+            orig_t = item["titolo"]
+            tr_t = translate_text(orig_t, transl_cache, url=item["url"], source=item["fonte"])
+            if tr_t != orig_t:
+                item["titolo_orig"] = orig_t
+                item["titolo"] = tr_t
+                item["lingua"] = "Tradotta IT"
+            else:
+                item["lingua"] = "EN" if item["_lang"] == "en" else "IT"
         if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         translated.append(item)
