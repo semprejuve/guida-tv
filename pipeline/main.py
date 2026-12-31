@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 from pipeline.config import AppConfig
 from pipeline.epg.xmltv_stream import fetch_all_xmltv_feeds
-from pipeline.fixtures.calendars import enrich_nfl_tv_from_506sports, fetch_all_calendars
+from pipeline.fixtures.calendars import fetch_all_calendars
 from pipeline.fixtures.sports_apis import fetch_all_sport_apis
 from pipeline.http_client import AsyncHttpClient
 from pipeline.matcher import match_and_validate
@@ -122,16 +122,14 @@ async def run_pipeline() -> int:
         )
 
         fixtures = _merge_fixtures(api_fx + cal_fx)
-        nfl_rep, (free_sightings, free_rep) = await asyncio.gather(
-            enrich_nfl_tv_from_506sports(client, fixtures),
-            fetch_free_promos(client, cfg, fixtures),
-        )
+        free_sightings, free_rep = await fetch_free_promos(client, cfg, fixtures)
 
         # Fase 2: Feed XMLTV isolati per non saturare la banda delle API
         epg_sightings, epg_reps = await fetch_all_xmltv_feeds(client, cfg)
 
-    for rep in api_reps + cal_reps + [nfl_rep, free_rep] + agg_reps + eu_reps + ott_reps + epg_reps:
-        health.record_source(rep)
+    for rep in api_reps + cal_reps + [free_rep] + agg_reps + eu_reps + ott_reps + epg_reps:
+        if rep is not None:
+            health.record_source(rep)
 
     calendar_slots = api_slots + cal_slots
     all_sightings = agg_sightings + eu_sightings + ott_sightings + epg_sightings + free_sightings
@@ -142,7 +140,7 @@ async def run_pipeline() -> int:
     print(
         f"📦 Raccolti: {health.fixtures_count} fixtures | {health.calendar_slots_count} slot calendario | "
         f"{len(agg_sightings)} aggregatori | {len(eu_sightings)} guide EU | {len(ott_sightings)} OTT streaming | "
-        f"{len(epg_sightings)} XMLTV | {len(free_sightings)} DAZN Free"
+        f"{len(epg_sightings)} XMLTV | {len(free_sightings)} Promo Free"
     )
 
     validated_events, rejected_log = match_and_validate(
