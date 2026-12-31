@@ -1,11 +1,11 @@
 {
-  "aggiornato": "31/12/2026 23:58",
+  "aggiornato": "01/01/2027 00:05",
   "totale": 44,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 5) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP",
+      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia) · 5) Evan Mobley (CLE): 21 PT, 10 REB, 4 AST, 2 STL, 3 BLK — 54,0 FP (Doppia Doppia)",
       "url": "https://www.espn.com/nba/boxscore/_/gameId/401910228",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
@@ -13,13 +13,13 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798757915,
+      "ts": 1798758297,
       "lingua": "IT"
     },
     {
       "titolo": "🏈 NFL Top Fantasy (Half-PPR): Samaje Perine (30,1 FP) · Top Yard: Caleb Douglas (180 YDS)",
       "titolo_orig": "",
-      "riassunto": "1) Samaje Perine (CIN): 137 rush YDS, 1 TD · 3 ric, 29 YDS, 1 TD — 30,1 FP | 2) George Pickens (DAL): 10 ric, 93 YDS, 2 TD — 26,3 FP | 3) Josh Allen (BUF): 291 pass YDS, 3 TD · 25 rush YDS — 26,1 FP | 4) Ashton Jeanty (LV): 101 rush YDS, 1 TD · 6 ric, 56 YDS — 24,7 FP",
+      "riassunto": "1) Samaje Perine (CIN): 137 rush YDS, 1 TD · 3 ric, 29 YDS, 1 TD — 30,1 FP | 2) George Pickens (DAL): 10 ric, 93 YDS, 2 TD — 26,3 FP | 3) Ashton Jeanty (LV): 101 rush YDS, 1 TD · 6 ric, 56 YDS — 24,7 FP | 4) Spencer Rattler (NO): 293 pass YDS, 3 TD · 8 rush YDS — 24,5 FP",
       "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873145",
       "fonte": "Boxscore ESPN • NFL",
       "categoria": "🏈 Fantasy NFL",
@@ -27,35 +27,35 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757905,
+      "ts": 1798758287,
       "lingua": "IT"
     },
     {
-      "titolo": "🏈 NFL Leader Yard (Passaggi & Corsa): Bo Nix (311 YDS) · Caleb Douglas (180 YDS scrimmage)",
+      "titolo": "🏈 NFL Leader Yard (Passaggi & Corsa): Spencer Rattler (293 YDS) · Caleb Douglas (180 YDS scrimmage)",
       "titolo_orig": "",
-      "riassunto": "Miglior QB: Bo Nix (DEN): 311 pass YDS, 1 TD — 16,4 FP | Miglior RB/WR/TE per yard totali: Caleb Douglas (MIA): 8 ric, 180 YDS — 22,0 FP",
-      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873142",
+      "riassunto": "Miglior QB: Spencer Rattler (NO): 293 pass YDS, 3 TD · 8 rush YDS — 24,5 FP | Miglior RB/WR/TE per yard totali: Caleb Douglas (MIA): 8 ric, 180 YDS — 22,0 FP",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148",
       "fonte": "Boxscore ESPN • NFL",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757895,
+      "ts": 1798758277,
       "lingua": "IT"
     },
     {
-      "titolo": "🏒 NHL Top Fantasy della notte: Pierre-Luc Dubois (2G 1A)",
+      "titolo": "🏒 NHL Top Fantasy della notte: Aliaksei Protas (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Pierre-Luc Dubois (WSH): 2G 1A (0 SOG, 8,0 FP) · 2) Aliaksei Protas (WSH): 2G 1A (0 SOG, 8,0 FP) · 3) Dylan Strome (WSH): 2G 1A (0 SOG, 8,0 FP) · 4) Drake Batherson (OTT): 1G 2A (0 SOG, 7,0 FP) · Top Portiere: Ilya Sorokin (NYI) — 35/38 parate (92.1%)",
-      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893030",
+      "riassunto": "1) Aliaksei Protas (WSH): 2G 1A (0 SOG, 8,0 FP) · 2) Dylan Strome (WSH): 2G 1A (0 SOG, 8,0 FP) · 3) Drake Batherson (OTT): 1G 2A (0 SOG, 7,0 FP) · 4) Shane Pinto (OTT): 1G 2A (0 SOG, 7,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893038",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "21:00",
-      "ts": 1798757885,
+      "data_str": "31/12/2026",
+      "ora_str": "19:00",
+      "ts": 1798758267,
       "lingua": "IT"
     },
     {
@@ -353,20 +353,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Devin Cooley: Affrontare gli infortuni",
-      "titolo_orig": "Devin Cooley: Dealing with injury",
-      "riassunto": "Cooley (non divulgato) salterà la partita di giovedì contro Winnipeg.",
-      "url": "https://www.rotowire.com//hockey/player/devin-cooley-6360",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "11:40",
-      "ts": 1798713600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Efficacemente selvaggio episodio 2578: le storie che ci siamo persi nel 2026 (edizione NL)",
       "titolo_orig": "Effectively Wild Episode 2578: The Stories We Missed in 2026 (NL Edition)",
       "riassunto": "Questa è un'anteprima gratuita di un episodio a pagamento. Per saperne di più, visita il nostro Patreon. Ben Lindbergh e Meg Rowley approfondiscono la questione della ridenominazione delle partite dei veterani e l'importanza di raggiungere 10 anni di servizio, indagano se ogni club MLB ha avuto una stagione di successo in base agli obiettivi fissati dagli ospiti nella serie di anteprime della stagione del podcast, e poi...",
@@ -392,6 +378,20 @@
       "data_str": "31/12/2026",
       "ora_str": "05:53",
       "ts": 1798692784,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Laurent Brossoit: In porta venerdì",
+      "titolo_orig": "Laurent Brossoit: In goal Friday",
+      "riassunto": "Brossoit proteggerà il goal casalingo venerdì contro i Devils, riferisce Derek Lee di The Hockey News.",
+      "url": "https://www.rotowire.com//hockey/player/laurent-brossoit-4334",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "04:02",
+      "ts": 1798686120,
       "lingua": "Tradotta IT"
     },
     {

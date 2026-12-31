@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:53:11.681529+00:00",
+  "generated_at_utc": "2026-12-31T23:02:06.906882+00:00",
   "channels": [
     {
       "id": "africa_afrosport_tv",
@@ -3390,6 +3390,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.ardmediathek.de/live"
+    },
+    {
+      "id": "germania_dazn_free_de",
+      "name": "Dazn free (DE)",
+      "country": "Germania",
+      "tz": "Europe/Rome",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.google.com/search?q=Dazn%20free%20(DE)%20live"
     },
     {
       "id": "germania_dyn",

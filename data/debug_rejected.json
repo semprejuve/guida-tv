@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T22:53:11.681529Z",
-  "sample_count": 293,
+  "generated_at_utc": "2026-12-31T23:02:06.906882Z",
+  "sample_count": 278,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -13,41 +13,91 @@
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "12:00",
+      "date": "2027-01-03",
+      "time": "16:00",
       "sport": "Pallavolo",
-      "title": "Civitanova - Trentino",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
+      "title": "League | Panionios – OFI | 11i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "14:35",
-      "sport": "Pallamano",
-      "title": "Croazia - Italia",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:45",
+      "date": "2027-01-01",
+      "time": "06:00",
       "sport": "Basket",
-      "title": "Virtus Bologna - Derthona Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:15",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:40",
+      "sport": "Basket",
+      "title": "Napoli Basketball - Neptunas Klaipeda",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "06:25",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "sport": "Basket",
+      "title": "Napoli Basketball - Neptunas Klaipeda",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "00:40",
+      "sport": "Basket",
+      "title": "Napoli Basketball - Neptunas Klaipeda",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:05",
+      "sport": "Basket",
+      "title": "Napoli Basketball - Neptunas Klaipeda",
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Pallavolo",
-      "title": "Conegliano - Novara",
-      "channel": "Sky Sport Mix",
+      "date": "2027-01-02",
+      "time": "04:05",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "low_quorum"
@@ -73,16 +123,6 @@
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "sport": "Pallanuoto",
-      "title": "Pallanuoto",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
       "date": "2027-01-01",
       "time": "08:40",
       "sport": "Pallanuoto",
@@ -100,116 +140,6 @@
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Pallavolo",
-      "title": "Maschile: Quarti: Itas Trentino – Rana Verona",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "sport": "Pallanuoto",
-      "title": "Pallanuoto: 3a giornata: Italia - Croazia",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:15",
-      "sport": "Pallavolo",
-      "title": "Finale: Reyer - Schio",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:15",
-      "sport": "Pallavolo",
-      "title": "Mai Molar - Stag. 2026 Ep. 4",
-      "channel": "DAZN 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:11",
-      "sport": "Pallavolo",
-      "title": "Mai Molar - Stag. 2026 Ep. 5",
-      "channel": "DAZN 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "02:05",
-      "sport": "Hockey su ghiaccio",
-      "title": "Coppa Spengler 2026: Semifinale 1: Frölunda HC - Ilves",
-      "channel": "RSI La 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Coupe Spengler 2026: Semifinale 1: Frölunda HC - Ilves",
-      "channel": "RTS 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:20",
-      "sport": "Basket",
-      "title": "Basketball: Fenerbahçe Istanbul - Panathinaikos Athens",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Basket",
-      "title": "Thibaut Petit : \"le basket suisse doit revoir ses infrastructures\"",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:25",
-      "sport": "Basket",
-      "title": "Basketball: Partizan Belgrade - Zalgiris Kaunas",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:55",
-      "sport": "Basket",
-      "title": "Adrien Moerman, un double vainqueur de l'EuroLeague en Suisse",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
@@ -253,14 +183,74 @@
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:40",
-      "sport": "Tennis",
-      "title": "Tennis : Serving Sunshine How Florida Built the Modern Game",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "eurosport_unverified"
+      "date": "2027-01-01",
+      "time": "11:10",
+      "sport": "Basket",
+      "title": "Basketball: Fenerbahçe Istanbul - Panathinaikos Athen",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:40",
+      "sport": "Basket",
+      "title": "Basketball: Paris Basketball - KK Roter Stern Belgrad",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:15",
+      "sport": "Basket",
+      "title": "WASL BASKETBALL Al: Arabi (Qatar) × Al",
+      "channel": "Alkass 5 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:15",
+      "sport": "Basket",
+      "title": "WASL BASKETBALL Al: Arabi (Qatar) × Al",
+      "channel": "Alkass 7 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "07:00",
+      "sport": "Basket",
+      "title": "WASL BASKETBALL SHAHRDARI IRAN VS ULA SAUDI",
+      "channel": "Alkass 5 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "07:00",
+      "sport": "Basket",
+      "title": "WASL BASKETBALL SHAHRDARI IRAN VS ULA SAUDI",
+      "channel": "Alkass 7 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:00",
+      "sport": "Basket",
+      "title": "wasl basketball Al: Hikma (Lebanon) vs. Al",
+      "channel": "Alkass 5 (EN)",
+      "country": "MENA",
+      "source": "epg:MENA",
+      "reason": "low_quorum"
     },
     {
       "date": "2027-01-01",
@@ -363,13 +353,13 @@
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:40",
-      "sport": "Tennis",
-      "title": "Tennis",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
+      "date": "2027-01-03",
+      "time": "00:00",
+      "sport": "Ciclismo",
+      "title": "Tour de France: Episodio 62",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "eurosport_unverified"
     },
     {
@@ -387,6 +377,16 @@
       "time": "20:00",
       "sport": "Snooker & Darts",
       "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
+      "channel": "Eurosport 1 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "eurosport_unverified"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "20:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: English Open: Finale: Ali Carter – Mark Williams",
       "channel": "Eurosport 1 DE",
       "country": "Germania",
       "source": "epg:Germania",
@@ -453,33 +453,33 @@
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:40",
-      "sport": "Tennis",
-      "title": "Serving Sunshine",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
+      "date": "2027-01-03",
+      "time": "14:10",
+      "sport": "Ciclismo",
+      "title": "Cyclocross: Weltcup: Rennen donne",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2026-12-31",
-      "time": "22:00",
-      "sport": "Tennis",
-      "title": "El partido que cambió el tenis",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
+      "date": "2027-01-03",
+      "time": "14:50",
+      "sport": "Ciclismo",
+      "title": "Radsport: Cycling Show: Aktuelles und Hintergründe aus der Radsport-Welt",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2026-12-31",
-      "time": "23:00",
-      "sport": "Tennis",
-      "title": "Lo mejor del Open de Australia",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "sport": "Ciclismo",
+      "title": "Cyclocross: Weltcup: Rennen uomini",
+      "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
       "reason": "eurosport_unverified"
     },
     {
@@ -504,6 +504,96 @@
     },
     {
       "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Monopoli-Team Altamura",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Savoia-Picerno",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "12:30",
+      "sport": "Calcio",
+      "title": "Cavese-Bari",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "12:30",
+      "sport": "Calcio",
+      "title": "Foggia-Crotone",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "12:30",
+      "sport": "Calcio",
+      "title": "Lumezzane-Ospitaletto",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "14:30",
+      "sport": "Calcio",
+      "title": "Gubbio-Guidonia",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Carpi-Union Brescia",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Ravenna-Reggiana",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Le Mans - Lyon",
+      "channel": "Sport TV 3",
+      "country": "Portogallo",
+      "source": "bolanatv_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Liverpool - Coventry",
@@ -513,13 +603,13 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "01:25",
+      "date": "2027-01-03",
+      "time": "19:00",
       "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
+      "title": "Gil Vicente - Sp. Braga",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
     },
     {
@@ -563,91 +653,21 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "03:35",
+      "date": "2027-01-03",
+      "time": "01:15",
       "sport": "Calcio",
-      "title": "Paolo Maldini",
-      "channel": "Sky Sport Calcio",
+      "title": "Tutti I Gol Di Shevchenko In Champions League",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "06:00",
+      "date": "2027-01-03",
+      "time": "01:30",
       "sport": "Calcio",
-      "title": "Atalanta - Mjällby",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:45",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "09:15",
-      "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "09:45",
-      "sport": "Calcio",
-      "title": "Tokyo",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:35",
-      "sport": "Calcio",
-      "title": "Napoli - Club Bruges",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "17:45",
-      "sport": "Calcio",
-      "title": "Forti come un leone",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Calcio",
-      "title": "Hall of Fame: Cesc Fàbregas",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
@@ -734,230 +754,10 @@
     },
     {
       "date": "2027-01-01",
-      "time": "20:25",
-      "sport": "Calcio",
-      "title": "Sheva il Re dell'est",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "00:00",
-      "sport": "Calcio",
-      "title": "Champions League: Messi tutti i gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "06:00",
-      "sport": "Ciclismo",
-      "title": "Tour de France 2026",
-      "channel": "ČT sport",
-      "country": "Rep. Ceca",
-      "source": "ct_ivysilani_cz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "05:00",
-      "sport": "Tennis",
-      "title": "Wimbledon Official Film 2026",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud, Finale Singolare",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:40",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Tennis",
-      "title": "Sinner - Berrettini",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "04:50",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Tennis",
-      "title": "Finale Doppio",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:35",
-      "sport": "Tennis",
-      "title": "Finale Maschile",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Tennis",
-      "title": "Sinner - Zverev",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:50",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Primo Per Sempre",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:45",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: C'e' Posto Per Uno Solo",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:05",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: Senza Rivali",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:55",
-      "sport": "Tennis",
-      "title": "Infinitamente Sinner: Ancora Wimbledon",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
       "time": "14:35",
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
       "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:00",
-      "sport": "Tennis",
-      "title": "News",
-      "channel": "SuperTennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "17:55",
-      "sport": "Tennis",
-      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 1 - 1a parte",
-      "channel": "Sky Sport 4K",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "18:40",
-      "sport": "Tennis",
-      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 2 - 2a parte",
-      "channel": "Sky Sport 4K",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:40",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -1003,6 +803,206 @@
       "reason": "venue_or_session_mismatch"
     },
     {
+      "date": "2027-01-03",
+      "time": "02:10",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "02:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 4 Trampolini - 1a tappa: Oberstdorf (Uomini)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Quattro Trampolini: Oberstdorf",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:45",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 uomini: Qualificazioni",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:45",
+      "sport": "Sci di Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "22:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "01:00",
+      "sport": "Sci di Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "01:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "05:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Super G",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "06:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "06:45",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Bormio, Uomini: Discesa",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Innsbruck: HS128 donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "00:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Innsbruck: HS128 donne",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova maschile",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:15",
+      "sport": "Sci di Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2027-01-02",
       "time": "20:30",
       "sport": "Boxe",
@@ -1013,13 +1013,13 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-31",
-      "time": "06:00",
+      "date": "2027-01-03",
+      "time": "00:30",
       "sport": "Boxe",
-      "title": "Format Boxe: Zuffa Boxing 10. Poids mi-lourds : Joe Ward - Artjom Kasparian",
-      "channel": "RMC Sport 1",
-      "country": "Francia",
-      "source": "epg:Francia",
+      "title": "Knock Out",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "missing_live_tag"
     },
     {
@@ -1033,16 +1033,6 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-31",
-      "time": "19:00",
-      "sport": "Boxe",
-      "title": "Winning Moments 2026",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "missing_live_tag"
-    },
-    {
       "date": "2027-01-02",
       "time": "00:00",
       "sport": "Boxe",
@@ -1050,16 +1040,6 @@
       "channel": "DAZN 1 ES",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Boxe",
-      "title": "Boks: Walka o pasy IBF World, IBO World i WBC World w Cardiff - waga półśrednia: Lauren Price - Michaela Kotaskova",
-      "channel": "Canal+ Sport PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
       "reason": "missing_live_tag"
     },
     {
@@ -1078,26 +1058,6 @@
       "sport": "Boxe",
       "title": "Boks: Road to Glory Fight Night",
       "channel": "Canal+ Sport PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "09:45",
-      "sport": "Boxe",
-      "title": "Boks: Gala MVP - waga superpiórkowa: Alycia Baumgardner - Bo Mi Re Shin",
-      "channel": "FightKlub PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:15",
-      "sport": "Boxe",
-      "title": "Kick-boxing: K-1 Dontaku",
-      "channel": "FightKlub PL",
       "country": "Polonia",
       "source": "epg:Polonia",
       "reason": "missing_live_tag"
@@ -1143,6 +1103,46 @@
       "reason": "missing_live_tag"
     },
     {
+      "date": "2027-01-03",
+      "time": "02:05",
+      "sport": "Boxe",
+      "title": "Boks: BKFC Fight Night: Newcastle",
+      "channel": "FightKlub PL",
+      "country": "Polonia",
+      "source": "epg:Polonia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "10:05",
+      "sport": "Boxe",
+      "title": "Boks: BKFC 90: Birmingham",
+      "channel": "FightKlub PL",
+      "country": "Polonia",
+      "source": "epg:Polonia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:05",
+      "sport": "Boxe",
+      "title": "Boks: BKFC KnuckleMania VI w Filadelfii",
+      "channel": "FightKlub PL",
+      "country": "Polonia",
+      "source": "epg:Polonia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "20:40",
+      "sport": "Boxe",
+      "title": "Boks: BKFC 92: Boston",
+      "channel": "FightKlub PL",
+      "country": "Polonia",
+      "source": "epg:Polonia",
+      "reason": "missing_live_tag"
+    },
+    {
       "date": "2027-01-01",
       "time": "04:00",
       "sport": "Boxe",
@@ -1180,16 +1180,6 @@
       "channel": "Canal+ Sport 5 PL",
       "country": "Polonia",
       "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:00",
-      "sport": "Boxe",
-      "title": "Boks: Wba Svjetsko Prvenstvo: Bailey – Bermudez",
-      "channel": "Arena Sport 8 HR",
-      "country": "Croazia",
-      "source": "epg:Croazia",
       "reason": "missing_live_tag"
     },
     {
@@ -1333,26 +1323,6 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2026-12-31",
-      "time": "19:55",
-      "sport": "Calcio",
-      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
-      "channel": "MySports 10",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:25",
-      "sport": "Calcio",
-      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
-      "channel": "MySports 10",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2027-01-02",
       "time": "19:15",
       "sport": "Calcio",
@@ -1360,26 +1330,6 @@
       "channel": "MySports 10",
       "country": "Svizzera",
       "source": "epg:Svizzera",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "NCAA: Richmond - George Mason",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "22:00",
-      "sport": "Basket",
-      "title": "NCAA: Duke - Georgia Tech",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
       "reason": "excluded_division"
     },
     {
@@ -1403,26 +1353,6 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "sport": "Basket",
-      "title": "NCAA: Virginia - Clemson",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Basket",
-      "title": "NCAA: Duke - Georgia Tech",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2027-01-01",
       "time": "12:00",
       "sport": "Basket",
@@ -1440,6 +1370,66 @@
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "sport": "Basket",
+      "title": "NCAA. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "06:00",
+      "sport": "Basket",
+      "title": "NCAA. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "NCAA. 2026/2027",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:30",
+      "sport": "Basket",
+      "title": "NCAA. 2026/2027",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "NCAA. Gardner-Webb - Kentucky",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "epg:Lituania",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "sport": "Basket",
+      "title": "NCAA. Virginia - Clemson",
+      "channel": "Go3 Sport 1 LT",
+      "country": "Lituania",
+      "source": "epg:Lituania",
       "reason": "excluded_division"
     },
     {
@@ -1513,13 +1503,13 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "22:05",
+      "date": "2027-01-03",
+      "time": "19:15",
       "sport": "Calcio",
-      "title": "St. Louis Ambush - Kansas City Comets",
-      "channel": "CBS Sports Golazo",
-      "country": "USA",
-      "source": "livesportsontv",
+      "title": "Hapoel Beer Sheva - Hapoel Petah Tikva",
+      "channel": "Sport 2 IL",
+      "country": "Israele",
+      "source": "fotmob_tv",
       "reason": "block_keyword"
     },
     {
@@ -1543,23 +1533,13 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Pallavolo",
-      "title": "Maschile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:15",
-      "sport": "Pallavolo",
-      "title": "femminile",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "sport": "NBA",
+      "title": "Long Island Nets - Maine Celtics",
+      "channel": "NBA TV",
+      "country": "USA",
+      "source": "livesportsontv",
       "reason": "block_keyword"
     },
     {
@@ -1593,16 +1573,6 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:15",
-      "sport": "Hockey su ghiaccio",
-      "title": "Slow Hockey: National League",
-      "channel": "MySports 1",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
       "date": "2027-01-01",
       "time": "17:00",
       "sport": "Hockey su ghiaccio",
@@ -1623,11 +1593,11 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "02:55",
+      "date": "2027-01-03",
+      "time": "00:15",
       "sport": "Hockey su ghiaccio",
-      "title": "Coppa Spengler 2026: Semifinale 2: SCL Tigers - US Collegiate Selects",
-      "channel": "RSI La 2",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "block_keyword"
@@ -1663,16 +1633,6 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:15",
-      "sport": "Hockey su ghiaccio",
-      "title": "Slow Hockey",
-      "channel": "MySports 10",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
       "date": "2027-01-01",
       "time": "17:00",
       "sport": "Hockey su ghiaccio",
@@ -1693,43 +1653,103 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-03",
+      "time": "03:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
       "time": "08:00",
-      "sport": "Basket",
-      "title": "EuroLeague: Baskonia - Valencia",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "history_replay"
+      "sport": "Pallavolo",
+      "title": "Volleyball Match",
+      "channel": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "time": "08:00",
-      "sport": "Basket",
-      "title": "Eirolīga",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
+      "sport": "Pallavolo",
+      "title": "Volleyball Match",
+      "channel": "Sharjah Sports",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "11:20",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Relay: Uomini",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
       "reason": "history_replay"
     },
     {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Basket",
-      "title": "ACB league: Barcelona - Real Madrid",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Relay: Donne",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
       "reason": "history_replay"
     },
     {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Basket",
-      "title": "ACB league. 2026/2027",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Relay: Donne",
+      "channel": "Eurosport 2 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:00",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Relay: Uomini",
+      "channel": "Eurosport 2 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "14:05",
+      "sport": "Biathlon",
+      "title": "Biathlon: SP Slovinsko",
+      "channel": "ČT sport",
+      "country": "Rep. Ceca",
+      "source": "epg:Rep. Ceca",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:30",
+      "sport": "Biathlon",
+      "title": "Biathlon Világkupa Pokljuka",
+      "channel": "Eurosport 2 HU",
+      "country": "Ungheria",
+      "source": "epg:Ungheria",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "11:20",
+      "sport": "Biathlon",
+      "title": "Biathlon Világkupa Pokljuka",
+      "channel": "Eurosport 1 HU",
+      "country": "Ungheria",
+      "source": "epg:Ungheria",
       "reason": "history_replay"
     },
     {
@@ -1758,46 +1778,6 @@
       "sport": "Basket",
       "title": "EuroLeague: Partizan - Zalgiris Kaunas",
       "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:00",
-      "sport": "Basket",
-      "title": "EuroLeague: Partizan - Zalgiris Kaunas",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:00",
-      "sport": "Basket",
-      "title": "Eirolīga",
-      "channel": "Go3 Sport 2",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Basket",
-      "title": "EuroLeague: Fenerbahce - Panathinaikos",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "EuroLeague: Baskonia - Valencia",
-      "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
       "reason": "history_replay"
@@ -1833,6 +1813,36 @@
       "reason": "history_replay"
     },
     {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "EuroLeague: ASVEL - Olympiacos",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "Eirolīga",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "22:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Anadolu Efes - FC Barcelona",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
       "date": "2027-01-02",
       "time": "02:00",
       "sport": "Basket",
@@ -1851,6 +1861,37 @@
       "country": "Lettonia",
       "source": "epg:Lettonia",
       "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "02:30",
+      "sport": "Basket",
+      "title": "Španska liga: Real Madrid - Tenerife",
+      "channel": "Arena Premium 1 RS",
+      "country": "Serbia",
+      "source": "epg:Serbia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "02:30",
+      "sport": "Basket",
+      "title": "Real Madritis - Tenerifi",
+      "channel": "Magenta Sport 4",
+      "country": "Grecia",
+      "source": "epg:Grecia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Le Mans - Lione",
+      "channel": "Nova Sport 2 CZ",
+      "country": "Rep. Ceca",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Motorsport: Le Mans FC - Olympique Lyon"
     },
     {
       "date": "2027-01-01",
@@ -1873,46 +1914,6 @@
       "reason": "wrong_sport_match"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Boxe",
-      "title": "इलीट दिल्ली स्टेट बॉक्सिंग चैंपियनशिप",
-      "channel": "DD Sports",
-      "country": "India",
-      "source": "epg:India",
-      "reason": "wrong_sport_match"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Tennis",
-      "title": "Tennis – United Cup: Croazia-Kazakistan",
-      "channel": "SuperTennis",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:55",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Uno",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
       "date": "2027-01-02",
       "time": "23:15",
       "sport": "Calcio",
@@ -1923,21 +1924,11 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-31",
-      "time": "12:20",
-      "sport": "Calcio",
-      "title": "Aston Villa - Liverpool",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:15",
-      "sport": "Calcio",
-      "title": "Fulham - Arsenal",
-      "channel": "Sky Sport Calcio",
+      "date": "2027-01-03",
+      "time": "02:00",
+      "sport": "Rugby",
+      "title": "Edinburgh - Benetton Rugby",
+      "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
@@ -1953,51 +1944,21 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Basket",
-      "title": "Napoli Basketball - Neptunas Klaipeda",
-      "channel": "Sky Sport Basket",
+      "date": "2027-01-03",
+      "time": "00:50",
+      "sport": "Calcio",
+      "title": "Torino - Venezia",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "Efes - Barcellona",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:00",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "13:35",
-      "sport": "NBA",
-      "title": "Denver Nuggets - Minnesota Timberwolves",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "00:15",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Basket",
+      "date": "2027-01-03",
+      "time": "01:05",
+      "sport": "Calcio",
+      "title": "Monza - Milan",
+      "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
@@ -2007,16 +1968,6 @@
       "time": "02:25",
       "sport": "NBA",
       "title": "Denver Nuggets - Minnesota Timberwolves",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:40",
-      "sport": "Basket",
-      "title": "Napoli Basketball - Neptunas Klaipeda",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2034,26 +1985,6 @@
     },
     {
       "date": "2027-01-02",
-      "time": "06:25",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:00",
-      "sport": "Basket",
-      "title": "Napoli Basketball - Neptunas Klaipeda",
-      "channel": "Sky Sport Basket",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-02",
       "time": "11:30",
       "sport": "NBA",
       "title": "Houston Rockets - Dallas Mavericks",
@@ -2063,21 +1994,11 @@
       "reason": "outside_fixture_window"
     },
     {
-      "date": "2027-01-01",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "Aston Villa - Liverpool",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "Fulham - Arsenal",
-      "channel": "Sky Sport Max",
+      "date": "2027-01-03",
+      "time": "03:30",
+      "sport": "NBA",
+      "title": "Houston Rockets - Dallas Mavericks",
+      "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
@@ -2088,26 +2009,6 @@
       "sport": "Rugby",
       "title": "Zebre - Glasgow Warriors",
       "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:05",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "04:05",
-      "sport": "Basket",
-      "title": "Napoli Basketball - Neptunas Klaipeda",
-      "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
@@ -2124,13 +2025,173 @@
     },
     {
       "date": "2027-01-02",
-      "time": "04:05",
-      "sport": "Basket",
-      "title": "Virtus Bologna - Olimpia Milano",
+      "time": "20:20",
+      "sport": "Calcio",
+      "title": "Arsenal - Ipswich Town",
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:45",
+      "sport": "Calcio",
+      "title": "Monza - Milan",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Torino - Venezia",
+      "channel": "Sky Sport 251",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:55",
+      "sport": "Calcio",
+      "title": "Monza - Milan",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "01:45",
+      "sport": "Calcio",
+      "title": "Torino - Venezia",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Hokeja sports. NHL .. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "sport": "Calcio",
+      "title": "Futbols: Serie A. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "01:00",
+      "sport": "Calcio",
+      "title": "Futbols: Serie A. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:50",
+      "sport": "Hockey su ghiaccio",
+      "title": "Hokeja sports. NHL .. 2026/2027",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:45",
+      "sport": "NBA",
+      "title": "Basket. NBA",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Futbols: LaLiga. 2026/2027",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "01:00",
+      "sport": "NBA",
+      "title": "Basket. NBA",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:30",
+      "sport": "Calcio",
+      "title": "Futbols: LaLiga. 2026/2027",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "03:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Hokeja sports. NHL .. 2026/2027",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:00",
+      "sport": "Tennis",
+      "title": "Brisbane International",
+      "channel": "Tennis Channel",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "23:00",
+      "sport": "Tennis",
+      "title": "ASB Classic",
+      "channel": "Tennis Channel",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "19:00",
+      "sport": "Golf",
+      "title": "The Bay Golf Club - New York Golf Club",
+      "channel": "ESPN",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "no_calendar_slot_today"
     },
     {
       "date": "2027-01-01",
@@ -2354,60 +2415,10 @@
     },
     {
       "date": "2027-01-02",
-      "time": "22:45",
-      "sport": "Tennis",
-      "title": "Aces: I numeri 1 del tennis: La Generazione D'oro",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "23:55",
-      "sport": "Tennis",
-      "title": "Infinitamente Sinner: Ancora Wimbledon",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Golf",
-      "title": "Danish Golf Championship: Giorno 4",
-      "channel": "Sky Sport Golf",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "no_calendar_slot_today"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "22:20",
-      "sport": "Tennis",
-      "title": "Sinner - Ruud, Finale Singolare",
-      "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-02",
       "time": "16:45",
       "sport": "Tennis",
       "title": "Sinner - Fritz",
       "channel": "Sky Sport Tennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:15",
-      "sport": "Motorsport",
-      "title": "Kimi Antonelli - From Here: San Marino",
-      "channel": "Sky Sport F1",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
@@ -2433,10 +2444,10 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "NBA",
-      "title": "Los Angeles Lakers - Houston Rockets",
+      "date": "2027-01-01",
+      "time": "08:25",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
       "channel": "Sky Sport Basket",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2453,6 +2464,26 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Basket",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "Napoli Basketball - Neptunas Klaipeda",
+      "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2027-01-01",
       "time": "17:45",
       "sport": "Rugby",
@@ -2463,11 +2494,11 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "21:15",
-      "sport": "Calcio",
-      "title": "Roma - Juventus",
-      "channel": "Sky Sport 4K",
+      "date": "2027-01-02",
+      "time": "09:55",
+      "sport": "Basket",
+      "title": "Virtus Bologna - Olimpia Milano",
+      "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
@@ -2493,16 +2524,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "22:56",
-      "sport": "Motorsport",
-      "title": "IMOLA - GT ENDURANCE - Gara",
-      "channel": "ACI Sport TV",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
       "date": "2027-01-02",
       "time": "02:18",
       "sport": "Motorsport",
@@ -2518,46 +2539,6 @@
       "sport": "Calcio",
       "title": "Bordocam Inter - Napoli 2026/27",
       "channel": "DAZN 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:30",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "09:30",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "23:00",
-      "sport": "Sci Alpino",
-      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 1a manche",
-      "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "same_day_repeat"
@@ -2624,263 +2605,63 @@
     },
     {
       "date": "2027-01-01",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Red Bull Bragantino vs Flamengo (Brazilian Football League – R9 2026: Ep 21",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "time": "16:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Jäähoki: U20 maailmameistrivõistlused: Latvia - Czechia",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
+      "date": "2027-01-03",
+      "time": "21:00",
+      "sport": "Basket",
+      "title": "ACB league. 2026/2027",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: English Open - Finale",
-      "channel": "Eurosport 1 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:04",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Shanghai Masters: Finale",
-      "channel": "Eurosport 2 IT",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: English Open: Finale: Ali Carter – Mark Williams",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-03",
       "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: UK Championship: Finale",
-      "channel": "Eurosport 1 DE",
+      "sport": "Hockey su ghiaccio",
+      "title": "Eishockey: Svenska Hockeyligan: 28. Spieltag: Rögle BK – Brynäs IF",
+      "channel": "Sport1",
       "country": "Germania",
       "source": "epg:Germania",
-      "reason": "calendar_rest_day"
+      "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "13:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
-      "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Snooker & Darts",
-      "title": "Darts Gold: Van Gerwen v Barneveld",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:45",
-      "sport": "Snooker & Darts",
-      "title": "Darts Gold: Lloyd v Van Barneveld",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "04:00",
-      "sport": "Snooker & Darts",
-      "title": "World Darts Championship Hlts",
-      "channel": "Sky Sports Mix",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "22:00",
-      "sport": "Snooker & Darts",
-      "title": "Ultimate Pool: Action from Group A of the last eight of the Ultimate Pool Women's Champions League",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "23:30",
-      "sport": "Snooker & Darts",
-      "title": "Ultimate Pool: Action from Group B of the last eight of the Ultimate Pool Women's Champions League",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Snooker & Darts",
-      "title": "Campeonato del Reino Unido de snooker",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "Abierto de Inglaterra de snooker",
-      "channel": "Eurosport 1 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Masters de Shanghái de snooker",
-      "channel": "Eurosport 2 ES",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Home Nations Series, Open do País de Gales - Final Sessão 2",
-      "channel": "Eurosport 1 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker Masters de Xangai - Final Sessão 2",
-      "channel": "Eurosport 2 PT",
-      "country": "Portogallo",
-      "source": "epg:Portogallo",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Turniej English Open - mecz finałowy: Allister Carter - Mark Williams",
-      "channel": "Eurosport 1 PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "13:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Turniej Shanghai Masters - mecz finałowy: Judd Trump - Kyren Wilson",
-      "channel": "Eurosport 2 PL",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: UK Championship: Finale",
-      "channel": "Eurosport 1 NL",
-      "country": "Olanda",
-      "source": "epg:Olanda",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Ali Carter - Mark Williams",
-      "channel": "Eurosport 1 NL",
-      "country": "Olanda",
-      "source": "epg:Olanda",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:06",
-      "sport": "Snooker & Darts",
-      "title": "World Snooker Tour: Shanghai Masters",
-      "channel": "Eurosport 2 NL",
-      "country": "Olanda",
-      "source": "epg:Olanda",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: English Open",
-      "channel": "Eurosport 1 AT",
-      "country": "Austria",
-      "source": "epg:Austria",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-03",
       "time": "20:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: UK Championship",
-      "channel": "Eurosport 1 AT",
-      "country": "Austria",
-      "source": "epg:Austria",
-      "reason": "calendar_rest_day"
+      "sport": "Hockey su ghiaccio",
+      "title": "Eishockey: Svenska Hockeyligan: 28. Spieltag: Rögle BK – Brynäs IF",
+      "channel": "Sportdigital1+",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "01:04",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Shanghai Masters",
-      "channel": "Eurosport 2 AT",
-      "country": "Austria",
-      "source": "epg:Austria",
-      "reason": "calendar_rest_day"
+      "date": "2027-01-01",
+      "time": "11:30",
+      "sport": "Calcio",
+      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: UK Championship - finále",
-      "channel": "Eurosport 1 SK",
-      "country": "Slovacchia",
-      "source": "epg:Slovacchia",
-      "reason": "calendar_rest_day"
+      "date": "2027-01-01",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
     },
     {
       "date": "2027-01-02",
@@ -2900,6 +2681,46 @@
       "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "03:15",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Kranjska Gora, Uomini, Slalom Gigante: 2a manche",
+      "channel": "RSI La 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "05:00",
+      "sport": "Sci Alpino",
+      "title": "Men's Alpine Skiing World Cup: Action from run one of the giant slalom in Kranjska Gora, Slovenia",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "05:30",
+      "sport": "Sci Alpino",
+      "title": "Men's Alpine Skiing World Cup: Action from run two of the giant slalom in Kranjska Gora, Slovenia",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "06:00",
+      "sport": "Biathlon",
+      "title": "Biathlon World Cup: Action from the women's sprint race in Pokljuka, Slovenia",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
       "reason": "winter_off_hours"
     },
     {
@@ -2930,6 +2751,36 @@
       "channel": "Eurosport 1 PT",
       "country": "Portogallo",
       "source": "epg:Portogallo",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "01:30",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Sprint: Uomini",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "04:00",
+      "sport": "Biathlon",
+      "title": "IBU Wereldbeker Biathlon: Pokljuka: Sprint: Donne",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
+      "reason": "winter_off_hours"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "01:30",
+      "sport": "Biathlon",
+      "title": "Biathlon Világkupa Pokljuka",
+      "channel": "Eurosport 1 HU",
+      "country": "Ungheria",
+      "source": "epg:Ungheria",
       "reason": "winter_off_hours"
     }
   ]

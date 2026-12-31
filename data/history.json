@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T22:53:11.681529Z",
+  "updated_at_utc": "2026-12-31T23:02:06.906882Z",
   "retention_days": 30,
-  "count": 862,
+  "count": 951,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2936,6 +2936,10 @@
       "start_utc": "2027-01-01T21:00:00Z"
     },
     {
+      "sig": "basket|lietkabelis-ulm|",
+      "start_utc": "2027-01-01T21:00:00Z"
+    },
+    {
       "sig": "basket|presbyterianbluehose-radfordhighlanders|",
       "start_utc": "2027-01-01T21:00:00Z"
     },
@@ -2966,6 +2970,10 @@
     {
       "sig": "nba|sanantoniospurs-washingtonwizards|",
       "start_utc": "2027-01-01T22:00:00Z"
+    },
+    {
+      "sig": "basket|napoli-neptunas|",
+      "start_utc": "2027-01-01T23:00:00Z"
     },
     {
       "sig": "hockey su ghiaccio|minnesotawild-pittsburghpenguins|",
@@ -3450,6 +3458,354 @@
     {
       "sig": "hockey su ghiaccio|iihfmsjuniorov2027-stvrtfinale2|",
       "start_utc": "2027-01-02T22:35:00Z"
+    },
+    {
+      "sig": "tennis|argentina-belgio|",
+      "start_utc": "2027-01-02T23:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|bostonbruins-columbusbluejackets|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|buffalosabres-tampabaylightning|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|calgaryflames-winnipegjets|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|carolinahurricanes-nashvillepredators|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|minnesotawild-stlouisblues|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|ottawasenators-washingtoncapitals|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|sanjosesharks-torontomapleleafs|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "nba|indianapacers-minnesotatimberwolves|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "nba|miamiheat-neworleanspelicans|",
+      "start_utc": "2027-01-03T00:00:00Z"
+    },
+    {
+      "sig": "football americano|iowastatecyclones-lsutigers|",
+      "start_utc": "2027-01-03T00:30:00Z"
+    },
+    {
+      "sig": "nba|atlantahawks-dallasmavericks|",
+      "start_utc": "2027-01-03T00:30:00Z"
+    },
+    {
+      "sig": "football americano|kansaschiefs-losangeleschargers|",
+      "start_utc": "2027-01-03T01:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|chicagoblackhawks-dallasstars|",
+      "start_utc": "2027-01-03T01:00:00Z"
+    },
+    {
+      "sig": "nba|chicagobulls-losangeleslakers|",
+      "start_utc": "2027-01-03T01:00:00Z"
+    },
+    {
+      "sig": "nba|oklahomathunder-utahjazz|",
+      "start_utc": "2027-01-03T01:00:00Z"
+    },
+    {
+      "sig": "nba|brooklynnets-goldenstatewarriors|",
+      "start_utc": "2027-01-03T01:30:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|losangeleskings-newjerseydevils|",
+      "start_utc": "2027-01-03T02:00:00Z"
+    },
+    {
+      "sig": "nba|phoenixsuns-sacramentokings|men",
+      "start_utc": "2027-01-03T02:00:00Z"
+    },
+    {
+      "sig": "tennis|germania-svizzera|",
+      "start_utc": "2027-01-03T02:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|coloradoavalanche-vegasgoldenknights|",
+      "start_utc": "2027-01-03T03:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|newyorkislanders-seattlekraken|",
+      "start_utc": "2027-01-03T03:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|utahmammoth-vancouvercanucks|",
+      "start_utc": "2027-01-03T03:00:00Z"
+    },
+    {
+      "sig": "nba|bostonceltics-portlandtrailblazers|",
+      "start_utc": "2027-01-03T03:00:00Z"
+    },
+    {
+      "sig": "tennis|australia-granbretagna|",
+      "start_utc": "2027-01-03T06:30:00Z"
+    },
+    {
+      "sig": "basket|sportsnews|",
+      "start_utc": "2027-01-03T08:45:00Z"
+    },
+    {
+      "sig": "sci alpino|kranjskagora-scialpino|",
+      "start_utc": "2027-01-03T09:00:00Z"
+    },
+    {
+      "sig": "tennis|canada-italia|",
+      "start_utc": "2027-01-03T09:00:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljuka|",
+      "start_utc": "2027-01-03T10:20:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljukamen10kmsprint|m_spri",
+      "start_utc": "2027-01-03T10:35:00Z"
+    },
+    {
+      "sig": "basket|napoli-virtusbologna|",
+      "start_utc": "2027-01-03T11:00:00Z"
+    },
+    {
+      "sig": "calcio|inter-sassuolo|",
+      "start_utc": "2027-01-03T11:30:00Z"
+    },
+    {
+      "sig": "calcio|celtic-rangers|",
+      "start_utc": "2027-01-03T12:00:00Z"
+    },
+    {
+      "sig": "sci di fondo|15kmpursuitfemminile-lesrousses|w",
+      "start_utc": "2027-01-03T12:20:00Z"
+    },
+    {
+      "sig": "basket|anadolouefes-karsigiaka|",
+      "start_utc": "2027-01-03T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossdonnelitezonhoven|w",
+      "start_utc": "2027-01-03T12:40:00Z"
+    },
+    {
+      "sig": "calcio|siviglia-villarreal|",
+      "start_utc": "2027-01-03T13:00:00Z"
+    },
+    {
+      "sig": "calcio|atalanta-udinese|",
+      "start_utc": "2027-01-03T14:00:00Z"
+    },
+    {
+      "sig": "calcio|chelsea-newcastle|",
+      "start_utc": "2027-01-03T14:00:00Z"
+    },
+    {
+      "sig": "calcio|como-lecce|",
+      "start_utc": "2027-01-03T14:00:00Z"
+    },
+    {
+      "sig": "calcio|lemanslione|",
+      "start_utc": "2027-01-03T14:00:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrossuominilitezonhoven|m",
+      "start_utc": "2027-01-03T14:10:00Z"
+    },
+    {
+      "sig": "calcio|aberdeen-stmirren|",
+      "start_utc": "2027-01-03T14:30:00Z"
+    },
+    {
+      "sig": "sci di fondo|15kmpursuitmaschile-lesrousses|m",
+      "start_utc": "2027-01-03T14:30:00Z"
+    },
+    {
+      "sig": "rugby|northamptonsaints-salesharks|",
+      "start_utc": "2027-01-03T15:00:00Z"
+    },
+    {
+      "sig": "calcio|getafe-realmadrid|",
+      "start_utc": "2027-01-03T15:15:00Z"
+    },
+    {
+      "sig": "calcio|academica-farense|",
+      "start_utc": "2027-01-03T15:30:00Z"
+    },
+    {
+      "sig": "calcio|academicodeviseu-moreirense|",
+      "start_utc": "2027-01-03T15:30:00Z"
+    },
+    {
+      "sig": "salto con gli sci|garamaschilehs128-innsbruck|m",
+      "start_utc": "2027-01-03T15:30:00Z"
+    },
+    {
+      "sig": "basket|derthonatortona-trieste|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|cisterna-padova|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "calcio|lehavre-paris|",
+      "start_utc": "2027-01-03T16:15:00Z"
+    },
+    {
+      "sig": "calcio|lille-strasbourg|",
+      "start_utc": "2027-01-03T16:15:00Z"
+    },
+    {
+      "sig": "basket|cantu-treviso|",
+      "start_utc": "2027-01-03T16:30:00Z"
+    },
+    {
+      "sig": "calcio|mancity-tottenham|",
+      "start_utc": "2027-01-03T16:30:00Z"
+    },
+    {
+      "sig": "basket|udine-venezia|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "calcio|napoli-parma|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|civitanova-cuneo|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|monza-pratadipordenone|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "calcio|athleticbilbao-racingsantander|",
+      "start_utc": "2027-01-03T17:30:00Z"
+    },
+    {
+      "sig": "calcio|elche-malaga|",
+      "start_utc": "2027-01-03T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|trento-verona|",
+      "start_utc": "2027-01-03T17:30:00Z"
+    },
+    {
+      "sig": "basket|barcellona-baskonia|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "calcio|braga-gilvicente|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|atlantafalcons-neworleanssaints|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|buffalobills-miamidolphins|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|carolinapanthers-seattleseahawks|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|clevelandbrowns-indianapoliscolts|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|dallascowboys-newyorkgiants|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|losangelesrams-tampabaybuccaneers|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|minnesotavikings-newyorkjets|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|nflredzone|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "football americano|pittsburghsteelers-tennesseetitans|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|modena-piacenza|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "snooker & darts|mondialipdcsessioneserale|eve",
+      "start_utc": "2027-01-03T19:00:00Z"
+    },
+    {
+      "sig": "calcio|juventus-virtusbologna|",
+      "start_utc": "2027-01-03T19:45:00Z"
+    },
+    {
+      "sig": "calcio|lens-psg|",
+      "start_utc": "2027-01-03T19:45:00Z"
+    },
+    {
+      "sig": "calcio|celtavigo-deportivo|",
+      "start_utc": "2027-01-03T20:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|edmontonoilers-pittsburghpenguins|",
+      "start_utc": "2027-01-03T20:00:00Z"
+    },
+    {
+      "sig": "rugby|montpellierherault-toulon|",
+      "start_utc": "2027-01-03T20:05:00Z"
+    },
+    {
+      "sig": "calcio|rioave-vitoriadeguimaraes|",
+      "start_utc": "2027-01-03T20:30:00Z"
+    },
+    {
+      "sig": "football americano|arizonacardinals-lasvegasraiders|",
+      "start_utc": "2027-01-03T21:05:00Z"
+    },
+    {
+      "sig": "football americano|chicagobears-detroitlions|",
+      "start_utc": "2027-01-03T21:25:00Z"
+    },
+    {
+      "sig": "football americano|philadelphiaeagles-sanfrancisco49ers|",
+      "start_utc": "2027-01-03T21:25:00Z"
+    },
+    {
+      "sig": "calcio|americagame-underarmournextall|",
+      "start_utc": "2027-01-03T22:00:00Z"
+    },
+    {
+      "sig": "nba|denvernuggets-detroitpistons|",
+      "start_utc": "2027-01-03T22:00:00Z"
+    },
+    {
+      "sig": "nba|charlottehornets-milwaukeebucks|",
+      "start_utc": "2027-01-03T22:30:00Z"
     }
   ]
 }

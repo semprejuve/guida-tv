@@ -1,7 +1,35 @@
 {
-  "aggiornato": "31/12/2026 23:56",
+  "aggiornato": "01/01/2027 00:04",
   "totale": 60,
   "notizie": [
+    {
+      "titolo": "Come spendono le big i propri soldi? Dal miliardo e mezzo dello United ai 780 dell'Inter",
+      "titolo_orig": "",
+      "riassunto": "INTER Inter, spesi 780 milioni e cessioni per 668,6.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/spendono-big-propri-soldi-miliardo-united-780-inter-2308413",
+      "fonte": "TuttoMercatoWeb",
+      "insider": "TuttoMercatoWeb",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "23:57",
+      "ts": 1798757865,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Napoli, alla fine André lo allena Allegri. Ufficiale il primo colpo di gennaio, con lo sconto",
+      "titolo_orig": "",
+      "riassunto": "Il Napoli chiude il 2026 con il primo acquisto del mercato invernale.",
+      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-andre-allena-allegri-ufficiale-colpo-gennaio-sconto-2308718",
+      "fonte": "TuttoMercatoWeb",
+      "insider": "TuttoMercatoWeb",
+      "categoria": "✅ Ufficiale",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "23:52",
+      "ts": 1798757520,
+      "lingua": "IT"
+    },
     {
       "titolo": "Porto e Sporting super a vendere, Benfica ancora di più: 1 miliardo dalle cessioni",
       "titolo_orig": "",
@@ -31,20 +59,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Liverpool, 1,2 miliardi spesi nel progetto. Ma Fenway non spende senza sostenibilità",
-      "titolo_orig": "",
-      "riassunto": "Come opera il Liverpool sul mercato? Il club inglese ha una strategia diversa rispetto alle grandi potenze europee: investe quando individua profili funzionali al progetto, cerca di anticipare la concorrenza e, soprattutto, prova a vendere al momento...",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/liverpool-1-2-spesi-progetto-fenway-spende-sostenibilita-2308406",
-      "fonte": "TuttoMercatoWeb",
-      "insider": "TuttoMercatoWeb",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:15",
-      "ts": 1798755320,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Rinnovo Calhanoglu-Inter: perché il club punta sulla qualità nonostante gli infortuni",
       "titolo_orig": "",
       "riassunto": "50 giorni d'assenza, 12 partite saltate tra Inter e Turchia: si chiude così l'anno solare 2026 per il centrocampista turco Hakan Calhanoglu, considerando soltanto quanto avvenuto nella stagione 2026-2027 (il computo salirebbe a 13 presenze analizzando...",
@@ -70,20 +84,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:08",
       "ts": 1798754882,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Manchester United, Pochettino chiude alle voci su Rashford: \"Non pensiamo a una sua partenza\"",
-      "titolo_orig": "",
-      "riassunto": "Il futuro di Marcus Rashford continua a far discutere, ma Mauricio Pochettino ha lasciato intendere che l'attaccante inglese resta parte integrante dei suoi piani al Manchester United, nonostante le voci di mercato in vista della finestra di gennaio.",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-pochettino-chiude-voci-rashford-non-pensiamo-partenza-2308719",
-      "fonte": "TuttoMercatoWeb",
-      "insider": "TuttoMercatoWeb",
-      "categoria": "🌍 Estero & Altri",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:00",
-      "ts": 1798754425,
       "lingua": "IT"
     },
     {
@@ -182,20 +182,6 @@
       "data_str": "31/12/2026",
       "ora_str": "18:25",
       "ts": 1798737936,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Brutte notizie per Endrick: il Real lo perde per 4-5 mesi",
-      "titolo_orig": "",
-      "riassunto": "Brutte notizie per Endrick: il Real Madrid lo perde per 4-5 mesi. Infortunio al metatarso del piede, il brasiliano è stato al centro di una telenovela di mercato con il Milan senza alcun margine di manovra per la chiusura totale del Real.",
-      "url": "https://www.alfredopedulla.com/brutte-notizie-per-endrick-real-lo-perde-per-4-5-mesi/",
-      "fonte": "Alfredo Pedullà",
-      "insider": "Alfredo Pedullà",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "18:22",
-      "ts": 1798737737,
       "lingua": "IT"
     },
     {
@@ -479,6 +465,20 @@
       "lingua": "IT"
     },
     {
+      "titolo": "Ufficiale: Aaron Ramsey è il nuovo allenatore del Bristol City",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFcydTdscV9EZzRiU2tqNWFPdmtQbFRWM05OdWlyVGlEaFp2UUtGY2F1RFBNRmdsN3NMWUh1OTY0Y3dSeVRVeld4MWxleHhjMG5ZUTNUMl8wWU9wcEtMU3RYQzY0QXhRRXhLdmVKVGhhTVVaRHhVVVgtVV9lRDJlZVVhNEZhS2o4TG5hRzhZUE5PNVE1NFdRUA?oc=5",
+      "fonte": "Alfredo Pedullà",
+      "insider": "Alfredo Pedullà",
+      "categoria": "✅ Ufficiale",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "19:34",
+      "ts": 1798655690,
+      "lingua": "IT"
+    },
+    {
       "titolo": "Stankovic ha accettato il Pisa: accordo tra le parti. Si lavora per i dettagli burocratici",
       "titolo_orig": "",
       "riassunto": "",
@@ -518,20 +518,6 @@
       "data_str": "30/12/2026",
       "ora_str": "16:13",
       "ts": 1798643586,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "sampdoria mercato Calciomercato Sampdoria, Nicolò Schira: il Frosinone vuole Facundo Gonzalez",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04ODVyYzRXRUhPOExQSC1ZQU1GRUhIUGRoMnFPT0tOczY4dk9BVkRhYTc1V1BETDZncGhBS2FyNkdGNkdIeEctNk5hVDF5RnRnSExibGtHZjhqZnJJd0lXR3VhdUQ3cVc1SWxlRjY4VmVLQVFvTl9R?oc=5",
-      "fonte": "Nicolò Schira",
-      "insider": "Nicolò Schira",
-      "categoria": "🇮🇹 Serie B",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "13:42",
-      "ts": 1798634524,
       "lingua": "IT"
     },
     {
@@ -617,6 +603,20 @@
       "ora_str": "07:45",
       "ts": 1798613101,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Scelta Pisa: Stankovic per risalire",
+      "titolo_orig": "",
+      "riassunto": "Veloso ha ottenuto solo 1 punto in 3 gare. La gestione Comolli delude: ora avanti con il mercato",
+      "url": "https://www.tuttosport.com/news/calcio/serie-b/2026/12/30-153579410/scelta_pisa_stankovic_per_risalire/",
+      "fonte": "Tuttosport",
+      "insider": "Tuttosport",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "06:15",
+      "ts": 1798607700,
+      "lingua": "IT"
     },
     {
       "titolo": "Lucca al Genoa, accordo in prestito e firma attesa domani: formule discordanti tra Pedullà, Di Marzio e Romano",
