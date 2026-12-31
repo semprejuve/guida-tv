@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 22:49",
+  "aggiornato": "31/12/2026 22:53",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798753784,
+      "ts": 1798753972,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753774,
+      "ts": 1798753962,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753764,
+      "ts": 1798753952,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798753754,
+      "ts": 1798753942,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
+      "titolo_orig": "",
+      "riassunto": "The Vikings added left tackle Christian Darrisaw to their injury report on Thursday. Darrisaw was a limited participant due to an ankle injury. The team will update Darrisaw's status and issue injury designations for their game against the Jets on Friday.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "22:50",
+      "ts": 1798753838,
+      "lingua": "EN"
     },
     {
       "titolo": "CeeDee Lamb remains out of practice with a concussion",
@@ -143,17 +157,17 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Kyler Gordon, Jonah Jackson miss Thursday's Bears practice",
+      "titolo": "CeeDee Lamb misses practice Thursday",
       "titolo_orig": "",
-      "riassunto": "The Bears remained without cornerback Kyler Gordon and right guard Jonah Jackson at practice on Thursday. Gordon has missed the last two games with a hamstring injury and missing the first two days of practice this week suggests it will be three in a row when they face the Lions. Jackson has been sidelined for a back injury.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-jonah-jackson-miss-thursdays-bears-practice",
-      "fonte": "ProFootballTalk",
+      "riassunto": "Concussion For a second straight day, Cowboys WR CeeDee Lamb didn’t practice today and remains in concussion protocol. ( Adam Schefter on X ) FF Today's Take: Lamb is going to have a difficult time clearing concussion protocol this week. He'll need to practice on Friday and be symptom free.",
+      "url": "https://www.fftoday.com/news/index.php?Item=17267",
+      "fonte": "FFToday",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "21:38",
-      "ts": 1798749494,
+      "ora_str": "21:26",
+      "ts": 1798748760,
       "lingua": "EN"
     },
     {
@@ -339,20 +353,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Jalen Brunson: Questionable Thursday",
-      "titolo_orig": "",
-      "riassunto": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "13:05",
-      "ts": 1798718700,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Best of BP 2026: The Stash List: Big Picture Numbers",
       "titolo_orig": "",
       "riassunto": "(This piece originally ran on November 25, 2026.) The end of the fantasy season always provides a welcome break to what, at that point, has become a well-worn routine. Stepping back and being able to think in a different lane, or from a different perspective, is a tiny but real relief.",
@@ -423,6 +423,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Kyshawn George: Ruled out for Friday",
+      "titolo_orig": "",
+      "riassunto": "George (right groin strain) is out for Friday's game against the Spurs.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "02:50",
+      "ts": 1798681800,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Brian Thomas: Ruled out for Saturday's game",
       "titolo_orig": "",
       "riassunto": "Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports.",
@@ -434,20 +448,6 @@
       "data_str": "31/12/2026",
       "ora_str": "02:37",
       "ts": 1798681020,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "CeeDee Lamb: Still not practicing",
-      "titolo_orig": "",
-      "riassunto": "Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys' official site reports.",
-      "url": "https://www.rotowire.com//football/player/ceedee-lamb-14411",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "02:25",
-      "ts": 1798680300,
       "lingua": "EN"
     },
     {
