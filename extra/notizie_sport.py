@@ -2,10 +2,13 @@ import concurrent.futures
 import html as html_lib
 import re
 from collections import defaultdict
-from datetime import timedelta
-from urllib.parse import quote_plus
+from datetime import datetime, timedelta
+from urllib.parse import quote_plus, urljoin
+
+from bs4 import BeautifulSoup
 
 from extra.common import (
+    TZ_ROMA,
     ascii_fold,
     clean_desc,
     enrich_missing_summaries,
@@ -27,21 +30,23 @@ OUTPUT_BASKET_IT = "basket_italia.json"
 TRUSTED_SPORT_NEWS_DOMAINS = {
     "oasport.it", "coni.it", "fisi.org", "fidal.it", "federscherma.it", "federvolley.it", "legavolley.it",
     "legavolleyfemminile.it", "federnuoto.it", "federugby.it", "federciclismo.it", "fisg.it", "federhandball.it",
-    "fibs.it", "federhockey.it", "crickitalia.org", "gazzetta.it", "corrieredellosport.it", "tuttosport.com",
-    "raisport.rai.it", "rainews.it", "sport.sky.it", "eurosport.it", "ansa.it", "agi.it", "repubblica.it", "corriere.it",
-    "volleynews.it", "ivolleymagazine.it", "onrugby.it", "pianetabasket.com", "sportando.basketball",
-    "backdoorpodcast.com", "basketinside.com", "legabasket.it", "formulapassion.it", "motorsport.com", "it.motorsport.com",
+    "fibs.it", "federhockey.it", "crickitalia.org", "neveitalia.it", "gazzetta.it", "corrieredellosport.it",
+    "tuttosport.com", "raisport.rai.it", "rainews.it", "sport.sky.it", "eurosport.it", "ansa.it", "agi.it",
+    "repubblica.it", "corriere.it", "volleynews.it", "ivolleymagazine.it", "onrugby.it", "pianetabasket.com",
+    "sportando.basketball", "backdoorpodcast.com", "basketinside.com", "legabasket.it", "formulapassion.it",
+    "motorsport.com", "it.motorsport.com",
 }
 
 SPORT_NEWS_EXCL_RE = re.compile(
     r"(?:^\s*live\b|^\s*video\s*[-–:]|^\s*portale\b|^\s*news\s*[-–]|^\s*home\b|\bgestionale\s+federnuoto\b|"
-    r"\bfiocco\s+(?:rosa|azzurro)\b|\b[èe]\s+nat[oa]\b|\bprimogenit[oa]\b|"
+    r"\bgalleria\s+fotografica\b|\bfiocco\s+(?:rosa|azzurro)\b|\b[èe]\s+nat[oa]\b|\bprimogenit[oa]\b|"
+    r"\bwhat\s+a\s+time\s+to\s+be\s+alive\b|\boscar\s+20\d{2}\b|\bviaggio\s+nel\s+tempo\b|"
     r"\bdiretta\s+(?:testuale|live)\b|\bin\s+diretta\b|"
     r"\bfine\s+[1-4]\s*°?\s*q\b|\b[1-4]\s*°?\s*q\s*$|\b\d{1,3}\s*[-–]\s*\d{1,3}\s+[1-4]\s*°?\s*q\b|"
     r"\bpodcast(?:elli)?\b|\bvodcast\b|\bdream\s+team\s+umana\b|\bsixth\s+man\s+dole\b|\bbest\s+ita\s+fastweb\b|"
     r"\bbest\s+defensive\s+player\b|\bmiglior\s+giocatore\b.*\bgiornata\b|\bmvp\s+sisalclub\b|\broadshow\s+trophy\b|"
     r"\bsu\s+lbatv\s+lo\s+speciale\b|\bvs\.?\s+.*?\b\d+°?\s+giornata\s*$|"
-    r"\bdove\s+veder(?:la|lo|e)\b|\ba\s+che\s+ora\b|\borari[o]?\s+(?:e|finale|tv|canale|streaming)\b|"
+    r"\bsu\s+che\s+canale\s+vedere\b|\bdove\s+veder(?:la|lo|e)\b|\ba\s+che\s+ora\b|\borari[o]?\s+(?:e|finale|tv|canale|streaming)\b|"
     r"\bprogramma\s+tv\b|\bpalinsesto\b|\bsport\s+in\s+tv\b|\boggi\s+in\s+tv\b|"
     r"\balle\s+\d{1,2}[:.]\d{2}\s+su\b|\bstasera\b.{0,40}\bsu\s+(?:sky|dazn|rai|eurosport)\b|"
     r"\bdettaglio\s+gare\b|\btop\s+dunk\b|\bteam\s+lead\b|\bcagiva\s+varese\b|\bfontanafredda\s+siena\b|"
@@ -70,6 +75,7 @@ _RSS_FEED_CLASS_MAP = {
     "OA Sport • Pallanuoto": ("🤝 Sport di Squadra", "Pallanuoto"),
     "OA Sport • Pallamano": ("🤝 Sport di Squadra", "Pallamano"),
     "OA Sport • Invernali": ("🏅 Sport Individuali", "Sport Invernali"),
+    "NeveItalia": ("🏅 Sport Individuali", "Sport Invernali"),
     "OA Sport • Tennis": ("🏅 Sport Individuali", "Tennis"),
     "OA Sport • Atletica": ("🏅 Sport Individuali", "Atletica"),
     "OA Sport • Nuoto": ("🏅 Sport Individuali", "Nuoto & Tuffi"),
@@ -81,13 +87,13 @@ _RSS_FEED_CLASS_MAP = {
 
 INDIVIDUALI_SUBS = [
     ("Tennistavolo", r"\b(?:tennistavolo|table\s+tennis|ping\s+pong|\bwtt\b|ittf|fitet)\b"),
-    ("Combattimento Olimpico", r"\b(?:judo|taekwondo|lotta\s+(?:greco|libera|olimpica)|karate|pugilato\s+olimpico|boxe\s+olimpica|ijf|uww|fijlkam)\b"),
+    ("Combattimento Olimpico", r"\b(?:judo|taekwondo|lotta\s+(?:greco|libera|olimpica)|karate|pugilato\s+olimpico|boxe\s+olimpica|ijf|uww|fijlkam|bellandi|pirelli)\b"),
     ("Tennis", r"\b(?:tennis|atp|wta|slam|davis|billie\s+jean|sinner|musetti|berrettini|paolini|alcaraz|djokovic|swiatek|sabalenka|cobolli|draper|maestrelli|australian\s+open)\b"),
-    ("Atletica", r"\b(?:atletica|fidal|diamond\s+league|boclassic|cross|campestre|maratona|mezza\s+maratona|battocletti|crippa|tamberi|jacobs|furlani|100m|400m)\b"),
+    ("Atletica", r"\b(?:atletica|fidal|diamond\s+league|boclassic|cross|campestre|maratona|mezza\s+maratona|battocletti|crippa|tamberi|jacobs|furlani|100m|400m|staffett\w*)\b"),
     ("Nuoto & Tuffi", r"\b(?:nuoto|tuffi|world\s+aquatics|vasca\s+corta|federnuoto|dorso|stile\s+libero|rana|farfalla|paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci)\b"),
-    ("Scherma", r"\b(?:scherma|fioretto|spada|sciabola|federscherma|macchi|marini|errigo|volpi|favaretto)\b"),
-    ("Sport Invernali", r"\b(?:sci\s+alpino|sci\s+di\s+fondo|biathlon|snowboard|freestyle|skicross|slittino|\bbob\b|skeleton|salto\s+con\s+gli\s+sci|combinata\s+nordica|tour\s+de\s+ski|quattro\s+trampolini|4\s+trampolini|goggia|brignone|trocker|dominik\s+paris|vinatzer|giacomel|vittozzi|wierer|fischnaller|moioli|deromedis|pellegrino|odermatt|shiffrin|prevc)\b"),
-    ("Ciclismo", r"\b(?:ciclismo|ciclocross|giro\s+d['’]italia|tour\s+de\s+france|vuelta|pogacar|vingegaard|van\s+der\s+poel|ganna|casasola|viezzi|pozzovivo|federciclismo)\b"),
+    ("Scherma", r"\b(?:scherma|fioretto|spada|sciabola|federscherma|macchi|marini|errigo|volpi|favaretto|caserta)\b"),
+    ("Sport Invernali", r"\b(?:sci\s+alpino|sci\s+di\s+fondo|biathlon|snowboard|freestyle|skicross|slittino|\bbob\b|skeleton|salto\s+con\s+gli\s+sci|\bsalto\b|combinata\s+nordica|tour\s+de\s+ski|quattro\s+trampolini|4\s+trampolini|slalom|gigante|discesa|super-?g|flachau|gosau|bormio|pokljuka|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|giacomel|vittozzi|wierer|fischnaller|moioli|deromedis|pellegrino|odermatt|shiffrin|prevc|ljutic|robinson|kasper)\b"),
+    ("Ciclismo", r"\b(?:ciclismo|ciclocross|giro\s+d['’]italia|tour\s+de\s+france|vuelta|namur|gavere|pogacar|vingegaard|van\s+der\s+poel|van\s+aert|ganna|casasola|viezzi|pozzovivo|brand|federciclismo)\b"),
     ("Pattinaggio", r"\b(?:pattinaggio|short[\s-]*track|speed\s+skating|figure\s+skating|fisg|fontana|ghiott\w*|guignard)\b"),
     ("Arrampicata", r"\b(?:arrampicata|climbing|ifsc|boulder|lead|speed\s+climbing)\b"),
     ("Surf", r"\b(?:surf|surfing|wsl|fioravanti|pipe\s+masters)\b"),
@@ -105,41 +111,93 @@ MOTORI_SUBS = [
     ("Endurance & Altro", r"\b(?:wec\b|le\s+mans|hypercar|indycar|formula\s*e|formula\s*2|\bf2\b|\bf3\b|dtm\b)\b"),
 ]
 SQUADRA_SUBS = [
-    ("Basket (Serie A & Eurolega)", r"\b(?:lba\b|serie\s*a\s+basket|lega\s+basket|eurolega|euroleague|eurocup|italbasket|sisalclub|virtus\s+bologna|olimpia\s+milano|reyer\s+venezia|derthona|tortona|dinamo\s+sassari|brescia\s+basket|aquila\s+trento|trapani\s+shark|trieste|cremona|reggio\s+emilia|treviso|scafati|pistoia|cantu|udine|napoli\s+basketball|bc\s+roma|maxima\s+roma)\b"),
-    ("Pallavolo", r"\b(?:pallavolo|volley|lovb|superlega|serie\s*a1\s+(?:femminile|tigot|volley|fineco)|lvf\b|conegliano|perugia|civitanova|modena|piacenza|verona|scandicci|novara|chieri|egonu|antropova|velasco|de\s+giorgi|fipav|vero\s+volley|millenium)\b"),
-    ("Pallanuoto", r"\b(?:pallanuoto|water\s*polo|pro\s+recco|an\s+brescia|rn\s+savona|posillipo|ortigia|sis\s+roma|ekipe|settebello|setterosa|serie\s*a1\s+pallanuoto|len\s+champions)\b"),
-    ("Pallamano", r"\b(?:pallamano|handball|serie\s*a\s+gold|ehf\s+(?:champions|european|euro)|ihf\b|figh\b|federhandball|cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano)\b"),
+    ("Basket (Serie A & Eurolega)", r"\b(?:lba\b|serie\s*a2?\s+(?:basket|old\s+wild)|serie\s*b\s+nazionale|lega\s+basket|eurolega|euroleague|eurocup|italbasket|sisalclub|virtus\s+bologna|olimpia\s+milano|reyer|derthona|tortona|dinamo\s+sassari|brescia\s+basket|aquila\s+trento|trapani\s+shark|trieste|cremona|reggio\s+emilia|reggiana|treviso|scafati|pistoia|cantu|cant[ùu]|udine|napoli\s+basketball|bc\s+roma|maxima\s+roma|virtus\s+roma|forl[ìi]|cividale|avellino|schio|banchi|magro)\b"),
+    ("Pallavolo", r"\b(?:pallavolo|volley|lovb|superlega|serie\s*a1\s+(?:femminile|tigot|volley|fineco)|lvf\b|cev\b|conegliano|perugia|civitanova|modena|piacenza|verona|scandicci|novara|chieri|egonu|antropova|velasco|de\s+giorgi|fipav|vero\s+volley|millenium|cisterna|cuneo|padova|prata|michieletto|italvolley)\b"),
+    ("Pallanuoto", r"\b(?:pallanuoto|water\s*polo|pro\s+recco|an\s+brescia|rn\s+savona|posillipo|ortigia|sis\s+roma|ekipe|settebello|setterosa|serie\s*a1\s+pallanuoto|len\s+champions|sardinia\s+cup)\b"),
+    ("Pallamano", r"\b(?:pallamano|handball|serie\s*a\s+gold|ehf\s+(?:champions|european|euro)|ihf\b|figh\b|federhandball|cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|erice)\b"),
     ("Cricket", r"\b(?:cricket|crickitalia|icc\b|t20\s+world|coppa\s+del\s+mondo\s+di\s+cricket|italcricket)\b"),
     ("Hockey su prato", r"\b(?:hockey\s+su\s+prato|field\s+hockey|fih\b|federhockey)\b"),
     ("Baseball", r"\b(?:baseball\s+(?:italiano|serie\s*a|nazionale)|serie\s*a\s+baseball|fibs\b|nazionale\s+italiana\s+baseball)\b"),
-    ("Rugby", r"\b(?:rugby|italrugby|sei\s+nazioni|six\s+nations|serie\s*a\s*[eé]lite|urc\b|united\s+rugby|benetton\s+rugby|zebre|petrarca|rovigo|viadana|valorugby)\b"),
+    ("Rugby", r"\b(?:rugby|italrugby|sei\s+nazioni|six\s+nations|serie\s*a\s*[eé]lite|urc\b|united\s+rugby|champions\s+cup|challenge\s+cup|benetton\s+rugby|zebre|petrarca|rovigo|viadana|valorugby)\b"),
 ]
 
 _SUB_CAPS = {
-    "Pallanuoto": 6,
-    "Rugby": 6,
-    "Pallamano": 6,
-    "Cricket": 4,
-    "Pallavolo": 6,
-    "Basket (Serie A & Eurolega)": 9,
-    "Scherma": 6,
-    "Nuoto & Tuffi": 6,
-    "Atletica": 6,
-    "Tennis": 6,
-    "Sport Invernali": 6,
-    "Ciclismo": 5,
-    "Formula 1": 5,
-    "MotoGP": 4,
-    "Endurance & Altro": 2,
-    "Superbike": 2,
-    "Dakar & Rally": 3,
+    "Pallanuoto": 7, "Rugby": 7, "Pallamano": 6, "Cricket": 4, "Pallavolo": 7,
+    "Basket (Serie A & Eurolega)": 9, "Scherma": 6, "Nuoto & Tuffi": 6, "Atletica": 6,
+    "Tennis": 6, "Sport Invernali": 8, "Ciclismo": 6, "Formula 1": 5, "MotoGP": 4,
+    "Endurance & Altro": 2, "Superbike": 2, "Dakar & Rally": 2,
 }
-_NICHE_PRIORITY = {"Pallanuoto", "Rugby", "Pallamano", "Cricket", "Scherma", "Nuoto & Tuffi", "Atletica", "Pallavolo"}
+_NICHE_PRIORITY = {"Pallanuoto", "Rugby", "Pallamano", "Cricket", "Scherma", "Nuoto & Tuffi", "Atletica", "Pallavolo", "Sport Invernali", "Ciclismo"}
 _ITALIAN_LEAGUE_OR_NT_RE = re.compile(
     r"\b(?:nazionale|azzurr[oaie]|italia\s*team|settebello|setterosa|italrugby|italbasket|italvolley|italnuoto|"
-    r"serie\s*a1?|serie\s*a\s+gold|serie\s*a\s*[eé]lite|superlega|lba\b|coppa\s+italia|fidal|federnuoto|federscherma|federhandball|federugby|crickitalia)\b",
+    r"serie\s*a1?|serie\s*a2|serie\s*a\s+gold|serie\s*a\s*[eé]lite|superlega|lba\b|coppa\s+italia|"
+    r"eurolega|eurocup|champions\s+cup|challenge\s+cup|len\s+champions|ehf|cev|urc\b|sei\s+nazioni|"
+    r"fidal|federnuoto|federscherma|federhandball|federugby|crickitalia|coni)\b",
     re.I,
 )
+
+_IT_MONTHS = {
+    "gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6,
+    "luglio": 7, "agosto": 8, "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12,
+}
+
+
+def _fetch_coni_archive(cutoff_dt):
+    """Legge i bollettini quotidiani ufficiali da coni.it/it/archivio-dal-mondo-sportivo.html."""
+    html = http_text("https://www.coni.it/it/archivio-dal-mondo-sportivo.html", timeout=12, impersonate=True)
+    if not html:
+        return []
+    out = []
+    date_re = re.compile(r"(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(\d{4})", re.I)
+    try:
+        sp = BeautifulSoup(html, "html.parser")
+        seen = set()
+        for a in sp.find_all("a", href=True):
+            txt = " ".join(a.get_text(" ", strip=True).split())
+            if len(txt) < 24 or len(txt) > 220:
+                continue
+            href = urljoin("https://www.coni.it", a["href"])
+            if href in seen or "/it/news/" not in href:
+                continue
+            # Risale al contenitore card/item per leggere data e sport
+            block_txt = ""
+            node = a.parent
+            for _ in range(3):
+                if node is None:
+                    break
+                cand = " ".join(node.get_text(" | ", strip=True).split())
+                if date_re.search(cand) and len(cand) < 420:
+                    block_txt = cand
+                    break
+                node = node.parent
+            if not block_txt:
+                continue
+            m = date_re.search(block_txt)
+            if not m:
+                continue
+            dt = datetime(int(m.group(3)), _IT_MONTHS[m.group(2).lower()], int(m.group(1)), 12, 0, tzinfo=TZ_ROMA)
+            if dt < cutoff_dt:
+                continue
+            # Rimuove la data e il titolo dal blocco per ricavare lo sport (es. "Pallanuoto", "Sci Alpino")
+            sport_lbl = block_txt.replace(txt, "").replace(m.group(0), "")
+            sport_lbl = re.sub(r"[\s|•–—-]+", " ", sport_lbl).strip()
+            clean_title = txt.strip()
+            if sport_lbl and len(sport_lbl) <= 28 and sport_lbl.lower() not in clean_title.lower():
+                clean_title = f"{sport_lbl}: {clean_title}"
+            seen.add(href)
+            out.append({
+                "title": clean_title,
+                "desc": "",
+                "url": href,
+                "pub": dt.isoformat(),
+                "source": "CONI • Dal mondo sportivo",
+                "source_url": "https://www.coni.it",
+                "_feed_src": "CONI",
+                "_is_gn": False,
+            })
+    except Exception:
+        pass
+    return out
 
 
 def _classify_from_url(url):
@@ -169,31 +227,32 @@ def _classify_sport_news(title, full_txt, url="", src_lbl="", feed_hint=None):
     if um:
         return um, us
 
-    # Federazioni ufficiali prima di tutto (evita "Dakar" olimpico giovanile -> Dakar & Rally!)
     if "federazione italiana nuoto" in low_s or "federnuoto" in low_s:
-        if re.search(r"\bpallanuoto|settebello|setterosa\b", low_f):
-            return "🤝 Sport di Squadra", "Pallanuoto"
-        return "🏅 Sport Individuali", "Nuoto & Tuffi"
+        return ("🤝 Sport di Squadra", "Pallanuoto") if re.search(r"\bpallanuoto|settebello|setterosa\b", low_f) else ("🏅 Sport Individuali", "Nuoto & Tuffi")
     if "federscherma" in low_s:
         return "🏅 Sport Individuali", "Scherma"
     if "figh" in low_s or "federhandball" in low_s:
         return "🤝 Sport di Squadra", "Pallamano"
     if "federugby" in low_s or "onrugby" in low_s:
         return "🤝 Sport di Squadra", "Rugby"
+    if "neveitalia" in low_s:
+        return "🏅 Sport Individuali", "Sport Invernali"
 
-    if re.search(r"\btennistavolo\b", low_t):
-        return "🏅 Sport Individuali", "Tennistavolo"
-    if re.search(r"\bpallanuoto|settebello|setterosa\b", low_t):
-        return "🤝 Sport di Squadra", "Pallanuoto"
-    if re.search(r"\bpallamano|handball\b", low_t):
-        return "🤝 Sport di Squadra", "Pallamano"
-    if re.search(r"\bcricket\b", low_t):
-        return "🤝 Sport di Squadra", "Cricket"
-    if re.search(r"\b(?:nuoto|tuffi|dorso|stile\s+libero|rana|farfalla)\b", low_t):
-        return "🏅 Sport Individuali", "Nuoto & Tuffi"
+    # Priorità assoluta al TITOLO (risolve mis-tag di OA Sport su articoli cross-pubblicati!)
+    for sub, pat in SQUADRA_SUBS:
+        if re.search(pat, low_t):
+            if sub == "Basket (Serie A & Eurolega)" and not (re.search(r"\b(?:eurolega|euroleague|eurocup)\b", low_f) or is_italia_news(full_txt)):
+                return None, None
+            return "🤝 Sport di Squadra", sub
+    for sub, pat in INDIVIDUALI_SUBS:
+        if re.search(pat, low_t):
+            return "🏅 Sport Individuali", sub
+    if not re.search(r"\bgiochi\s+olimpici\b", low_t):
+        for sub, pat in MOTORI_SUBS:
+            if re.search(pat, low_t):
+                return "🏎️ Motori", sub
 
-    # Controlla feed_hint per sport specifici prima di MOTORI_SUBS
-    if feed_hint is not None and feed_hint[0] != "🏎️ Motori":
+    if feed_hint is not None:
         macro, sub = feed_hint
         if macro == "🤝 Sport di Squadra":
             is_euro, is_it = bool(re.search(r"\b(?:eurolega|euroleague|eurocup)\b", low_f)), is_italia_news(full_txt)
@@ -203,30 +262,15 @@ def _classify_sport_news(title, full_txt, url="", src_lbl="", feed_hint=None):
                 return None, None
         return macro, sub
 
-    if not re.search(r"\bgiochi\s+olimpici\b", low_t):
-        for sub, pat in MOTORI_SUBS:
-            if re.search(pat, low_t):
-                return "🏎️ Motori", sub
-
-    if feed_hint is not None:
-        return feed_hint
-
     for sub, pat in SQUADRA_SUBS:
-        if re.search(pat, low_t) or re.search(pat, low_f):
-            is_euro, is_it = bool(re.search(r"\b(?:eurolega|euroleague|eurocup)\b", low_f)), is_italia_news(full_txt)
-            if sub == "Basket (Serie A & Eurolega)":
-                if not (is_euro or is_it):
-                    return None, None
-            elif sub == "Cricket":
-                pass
-            else:
-                if _FOREIGN_CLUB_LEAGUE_RE.search(low_f) and not is_it:
-                    return None, None
-                if not is_it and not re.search(r"\b(?:sei\s+nazioni|six\s+nations|superlega|serie\s*a1|urc\b|ehf\b|ihf\b|len\s+champions)\b", low_f):
-                    return None, None
+        if re.search(pat, low_f):
+            if sub == "Basket (Serie A & Eurolega)" and not (re.search(r"\b(?:eurolega|euroleague|eurocup)\b", low_f) or is_italia_news(full_txt)):
+                return None, None
+            if sub != "Cricket" and _FOREIGN_CLUB_LEAGUE_RE.search(low_f) and not is_italia_news(full_txt):
+                return None, None
             return "🤝 Sport di Squadra", sub
     for sub, pat in INDIVIDUALI_SUBS:
-        if re.search(pat, low_t) or re.search(pat, low_f):
+        if re.search(pat, low_f):
             return "🏅 Sport Individuali", sub
     if not re.search(r"\bgiochi\s+olimpici\b", low_f):
         for sub, pat in MOTORI_SUBS:
@@ -235,7 +279,7 @@ def _classify_sport_news(title, full_txt, url="", src_lbl="", feed_hint=None):
     return None, None
 
 
-def _select_balanced(deduped, max_total=85):
+def _select_balanced(deduped, max_total=90):
     by_sub = defaultdict(list)
     for it in deduped:
         by_sub[it["sotto_categoria"]].append(it)
@@ -266,11 +310,13 @@ def _select_balanced(deduped, max_total=85):
 
 def aggiorna():
     now = now_roma()
-    print("🏆 Aggiorno Notizie Sportive (bilanciato Squadra/Individuali + Azzurri + nicchie)...")
+    cutoff_dt, future_limit = now - timedelta(days=14), now + timedelta(days=1)
+    print("🏆 Aggiorno Notizie Sportive (CONI + NeveItalia + Europee/Nazionali + Azzurri)...")
     rss_sport = [
         ("OnRugby", "https://www.onrugby.it/feed/"),
         ("VolleyNews.it", "https://www.volleynews.it/feed/"),
         ("Sportando", "https://sportando.basketball/feed/"),
+        ("NeveItalia", "https://www.neveitalia.it/rss.php"),
         ("OA Sport • Pallanuoto", "https://www.oasport.it/category/pallanuoto/feed/"),
         ("OA Sport • Pallamano", "https://www.oasport.it/category/pallamano/feed/"),
         ("OA Sport • Rugby", "https://www.oasport.it/category/rugby/feed/"),
@@ -288,16 +334,18 @@ def aggiorna():
         ("Motorsport IT", "https://it.motorsport.com/rss/all/news/"),
     ]
     gn_queries = [
-        ("GN Pallanuoto", '(site:federnuoto.it OR pallanuoto OR Settebello OR Setterosa OR "Pro Recco" OR "AN Brescia" OR "RN Savona") (pallanuoto OR acqua OR A1 OR Champions OR azzurr OR Mondiale) -gestionale -portale -"oggi in tv" -"in diretta" when:14d'),
-        ("GN Pallamano", '(site:federhandball.it OR pallamano OR "Serie A Gold" OR "Cassano Magnago" OR Conversano OR Albatro) (Italia OR azzurr OR Serie OR EHF OR Coppa OR Mondiale) -"News - FIGH" -"oggi in tv" -"in diretta" when:14d'),
-        ("GN Rugby IT", '(site:federugby.it OR site:onrugby.it OR Italrugby OR "Serie A Elite" OR "Benetton Rugby" OR Zebre OR Petrarca OR Rovigo) -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Pallanuoto", '(site:federnuoto.it OR pallanuoto OR Settebello OR Setterosa OR "Pro Recco" OR "AN Brescia" OR "LEN Champions") (pallanuoto OR acqua OR A1 OR Champions OR azzurr OR Mondiale OR "Sardinia Cup") -gestionale -portale -galleria -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Pallamano", '(site:federhandball.it OR pallamano OR "Serie A Gold" OR "Cassano Magnago" OR Conversano OR Albatro OR "EHF Champions") (Italia OR azzurr OR Serie OR EHF OR Coppa OR Mondiale) -"News - FIGH" -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Rugby EU & IT", '(site:federugby.it OR site:onrugby.it OR Italrugby OR "Serie A Elite" OR "Benetton Rugby" OR Zebre OR "Investec Champions Cup" OR "Challenge Cup" OR "Sei Nazioni") -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Volley EU & IT", '(site:volleynews.it OR "CEV Champions League" OR "SuperLega" OR "Italvolley" OR Conegliano OR Perugia OR Civitanova OR Modena OR Trento) (vittoria OR finale OR semifinale OR Champions OR Coppa OR azzurr) -"oggi in tv" -"in diretta" when:14d'),
+        ("GN NeveItalia", 'site:neveitalia.it (Coppa OR azzurr OR Trocker OR Brignone OR Goggia OR Pirovano OR Franzoni OR Casse OR Vinatzer OR podio OR vittoria) when:14d'),
         ("GN Cricket", '(cricket (Italia OR azzurr OR crickitalia OR "World Cup" OR "Champions Trophy" OR T20)) -"oggi in tv" -"in diretta" when:21d'),
-        ("GN Scherma & Nuoto", '(site:federscherma.it OR (site:federnuoto.it nuoto) OR scherma OR fioretto OR spada OR sciabola) (Italia OR azzurr OR Coppa OR Mondiale OR Europeo) -"fiocco rosa" -gestionale -portale -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Scherma & Nuoto", '(site:federscherma.it OR (site:federnuoto.it nuoto) OR scherma OR fioretto OR spada OR sciabola) (Italia OR azzurr OR Coppa OR Mondiale OR Europeo) -"fiocco rosa" -gestionale -portale -galleria -"oggi in tv" -"in diretta" when:14d'),
         ("GN Individuali-Olimpici", '(arrampicata OR surf OR pattinaggio OR judo OR taekwondo OR "sollevamento pesi" OR equitazione OR canottaggio OR vela OR ginnastica OR tennistavolo) (Italia OR azzurr OR Mondiale OR Europeo OR Coppa) -"in diretta" -"oggi in tv" when:14d'),
-        ("GN Basket IT & Eurolega", '(site:pianetabasket.com OR site:basketinside.com OR site:legabasket.it) (LBA OR "Serie A" OR Eurolega OR Italbasket OR Virtus OR Olimpia OR Reyer OR Derthona) -NBA -ACB -BSL -"dettaglio gare" -"Team Lead" -"Podcastelli" -"Dream Team UMANA" -"Sixth Man" -"Best Defensive" -"Best ITA" -"Roadshow" -"Video -" when:7d'),
+        ("GN Basket IT & Eurolega", '(site:pianetabasket.com OR site:basketinside.com OR site:legabasket.it) (LBA OR "Serie A" OR Eurolega OR EuroCup OR Italbasket OR Virtus OR Olimpia OR Reyer OR Derthona) -NBA -ACB -BSL -"dettaglio gare" -"Team Lead" -"Podcastelli" -"Dream Team UMANA" -"Sixth Man" -"Best Defensive" -"Best ITA" -"Roadshow" -"Video -" when:7d'),
     ]
     gn_urls = [(lbl, f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=it&gl=IT&ceid=IT:it") for lbl, q in gn_queries]
-    raw_items = []
+    raw_items = _fetch_coni_archive(cutoff_dt)
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=12)
     futs = {ex.submit(http_text, u, None, 10, False): src for src, u in rss_sport + gn_urls}
     done, _ = concurrent.futures.wait(futs, timeout=45)
@@ -311,7 +359,6 @@ def aggiorna():
             pass
     ex.shutdown(wait=False, cancel_futures=True)
 
-    cutoff_dt, future_limit = now - timedelta(days=14), now + timedelta(days=1)
     candidates = []
     for it in raw_items:
         raw_t, desc, url = it["title"], it["desc"], it["url"]
@@ -333,9 +380,13 @@ def aggiorna():
         macro, sub = _classify_sport_news(title, f"{src_lbl} {full}", url=url, src_lbl=src_lbl, feed_hint=_RSS_FEED_CLASS_MAP.get(it.get("_feed_src", "")))
         if not macro:
             continue
-        is_it = is_italia_news(title, strict=True) or bool(re.search(r"(?:federnuoto|federscherma|federhandball|federugby|crickitalia|onrugby|legabasket)", (it.get("source_url") or url).lower()))
+        is_it = (
+            it.get("_feed_src") == "CONI"
+            or is_italia_news(title, strict=True)
+            or bool(re.search(r"(?:federnuoto|federscherma|federhandball|federugby|crickitalia|onrugby|legabasket|neveitalia)", (it.get("source_url") or url).lower()))
+        )
         sel_score = (
-            (0 if it.get("_is_gn") else 30)
+            (38 if it.get("_feed_src") == "CONI" else (30 if not it.get("_is_gn") else 0))
             + (20 if len(desc_c) >= 60 else (8 if desc_c else 0))
             + (35 if is_it else 0)
             + (25 if _ITALIAN_LEAGUE_OR_NT_RE.search(title) else 0)
@@ -361,7 +412,7 @@ def aggiorna():
         seen_toks.append((item["_toks"], item["ts"]))
         deduped.append(item)
 
-    picked = _select_balanced(deduped, max_total=85)
+    picked = _select_balanced(deduped, max_total=90)
     results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in picked]
     enrich_missing_summaries(results, max_fetch=28)
 
