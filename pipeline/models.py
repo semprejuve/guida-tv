@@ -130,11 +130,14 @@ class ValidatedEvent:
         if prev is None:
             self.broadcasts[ref.channel_id] = ref
             return
-        # Priorità alla fonte più affidabile, ma preserva sempre pre_game_min reale dall'EPG
         prio = {"manual": 0, "fixture_api": 1, "tv_agg": 2, "editorial": 3, "epg_live": 4}
         ref_wins = prio.get(ref.source_kind, 9) < prio.get(prev.source_kind, 9)
         best_src = ref.source_kind if ref_wins else prev.source_kind
         best_tier = ref.tier if ref_wins else prev.tier
+        if (ref.tier == "free" and ref.source_kind in ("manual", "tv_agg", "editorial")) or (
+            prev.tier == "free" and prev.source_kind in ("manual", "tv_agg", "editorial")
+        ):
+            best_tier = "free"
         if prev.source_kind == "epg_live" and prev.pre_game_min > 0:
             best_pre = prev.pre_game_min
         elif ref.source_kind == "epg_live" and ref.pre_game_min > 0:
