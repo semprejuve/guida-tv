@@ -3,6 +3,7 @@ import html as html_lib
 import json
 import os
 import re
+import sys
 import time
 from collections import defaultdict
 from datetime import timedelta
@@ -28,11 +29,12 @@ from extra.common import (
     extract_rss_items,
     http_text,
     is_italia_news,
+    lang_label,
     load_transl_cache,
-    looks_italian,
     now_roma,
     parse_pubdate,
     save_transl_cache,
+    should_translate,
     strip_outlet_suffix,
     translate_text,
     write_json_atomic,
@@ -120,7 +122,6 @@ def _build_sport_gratis_guides():
         full = f"{title} {desc_c}".strip()
         if _GUIDE_BLOCK_RE.search(f"{full} {url} {src_lbl}"):
             continue
-        # Regole dedicate per i 2 feed diretti misti (Simone Salvador & MediaSportif)
         if not it.get("_is_gn") and it["_cat"] == "🇮🇹 Italia Free TV":
             if not (_IT_GUIDE_RE.search(title) and _IT_FTA_RE.search(full)):
                 continue
@@ -131,9 +132,9 @@ def _build_sport_gratis_guides():
             continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
-        is_it = (lang == "it")
+        skip_tr = lang in ("it", "en")
         is_eu_priority = it["_cat"].startswith(("🇮🇹", "🇩🇪", "🇫🇷", "🇪🇸", "🇵🇹", "🇬🇷"))
-        score = (0 if it.get("_is_gn") else 45) + (20 if is_eu_priority else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if is_it else 0)
+        score = (0 if it.get("_is_gn") else 45) + (20 if is_eu_priority else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
             "titolo": title,
             "titolo_orig": "",
@@ -146,9 +147,9 @@ def _build_sport_gratis_guides():
             "data_str": dt.strftime("%d/%m/%Y"),
             "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
-            "lingua": "IT" if is_it else "Tradotta IT",
+            "lingua": lang_label(lang),
             "_score": score,
-            "_is_it_orig": is_it,
+            "_skip_tr": skip_tr,
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -162,13 +163,13 @@ def _build_sport_gratis_guides():
             break
 
     def _tr(item):
-        if not item.get("_is_it_orig"):
-            tr_t = translate_text(item["titolo"], transl_cache)
+        if not item.get("_skip_tr"):
+            tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
             if tr_t != item["titolo"]:
                 item["titolo_orig"] = item["titolo"]
             item["titolo"] = tr_t
-        if item["riassunto"] and not looks_italian(item["riassunto"], url=item["url"], source=item["fonte"]):
-            item["riassunto"] = translate_text(item["riassunto"], transl_cache)
+        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
+            item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         return item
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as tex:
@@ -176,7 +177,6 @@ def _build_sport_gratis_guides():
 
     deduped = dedup_translated(translated, sim_thr=0.45, window_days=4)
 
-    # Aggiunge anche le voci già pulite da asia_free, youtube_free e fast_americas (NO dazn_abema che ha la sua tab!)
     for path in (asia_free.OUTPUT_FILE, youtube_free.OUTPUT_FILE, fast_americas.OUTPUT_FILE):
         if not os.path.exists(path):
             continue
@@ -189,7 +189,6 @@ def _build_sport_gratis_guides():
         except Exception:
             pass
 
-    # Cap per Paese/categoria per tenere l'hub equilibrato (Europa visibile insieme ad Americhe/Asia)
     caps_default = 6
     caps_map = {
         "🇮🇹 Italia Free TV": 10,
@@ -240,12 +239,18 @@ def main():
         ("sport_usa", sport_usa.aggiorna),
         ("fantasy_usa", fantasy_usa.aggiorna),
     ]
+    failed = []
     for name, fn in jobs:
         try:
             fn()
         except Exception as exc:
+            failed.append(f"{name}: {type(exc).__name__}: {exc}")
             print(f"⚠️ Errore nel modulo {name}: {type(exc).__name__}: {exc}")
-    print(f"✅ Sezioni extra completate in {time.monotonic() - t0:.1f}s")
+    elapsed = time.monotonic() - t0
+    if failed:
+        print(f"⚠️ Sezioni extra completate con errori in {elapsed:.1f}s -> {', '.join(failed)}")
+        sys.exit(1)
+    print(f"✅ Sezioni extra completate in {elapsed:.1f}s")
 
 
 if __name__ == "__main__":
