@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 22:53",
+  "aggiornato": "31/12/2026 22:59",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798753972,
+      "ts": 1798754368,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753962,
+      "ts": 1798754358,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798753952,
+      "ts": 1798754348,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798753942,
+      "ts": 1798754338,
       "lingua": "IT"
     },
     {
@@ -339,20 +339,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "OG Anunoby: Ruled out Thursday",
-      "titolo_orig": "",
-      "riassunto": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "13:05",
-      "ts": 1798718700,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Best of BP 2026: The Stash List: Big Picture Numbers",
       "titolo_orig": "",
       "riassunto": "(This piece originally ran on November 25, 2026.) The end of the fantasy season always provides a welcome break to what, at that point, has become a well-worn routine. Stepping back and being able to think in a different lane, or from a different perspective, is a tiny but real relief.",
@@ -423,6 +409,34 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Audric Estime: DNP again Thursday",
+      "titolo_orig": "",
+      "riassunto": "Estime (illness) was a non-participant at Thursday's practice.",
+      "url": "https://www.rotowire.com//football/player/audric-estime-17788",
+      "fonte": "RotoWire • NFL",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "02:55",
+      "ts": 1798682100,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Alex Sarr: Iffy for Friday",
+      "titolo_orig": "",
+      "riassunto": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
+      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "02:53",
+      "ts": 1798681980,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Kyshawn George: Ruled out for Friday",
       "titolo_orig": "",
       "riassunto": "George (right groin strain) is out for Friday's game against the Spurs.",
@@ -434,20 +448,6 @@
       "data_str": "31/12/2026",
       "ora_str": "02:50",
       "ts": 1798681800,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Brian Thomas: Ruled out for Saturday's game",
-      "titolo_orig": "",
-      "riassunto": "Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports.",
-      "url": "https://www.rotowire.com//football/player/brian-thomas-17716",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "02:37",
-      "ts": 1798681020,
       "lingua": "EN"
     },
     {
