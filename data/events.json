@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T12:46:39.691080Z",
+  "generated_at_utc": "2026-12-31T12:52:48.793783Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 193,
+  "count": 186,
   "events": [
     {
       "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
@@ -230,12 +230,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
           "pre_game_min": 0,
@@ -258,6 +252,12 @@
       "note": "Record: Toronto Raptors (14-19) vs Washington Wizards (12-22) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_rds2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -841,29 +841,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-31:barry-cardiffmet",
-      "start_utc": "2026-12-31T12:30:00Z",
-      "end_utc_est": "2026-12-31T14:30:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "13:30",
-      "sport": "Calcio",
-      "competition": "Cymru Premier (Galles)",
-      "title": "Cardiff Met FC - Barry Town",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato gallese di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_bbc_iplayer",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2404,6 +2381,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "finlandia_viaplay_tv_finland",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "germania_sky_sport_premier_league",
           "tier": "pay",
           "pre_game_min": 5,
@@ -2426,12 +2409,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_1_mena",
@@ -2691,75 +2668,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-01:bneiyehudatelaviv-hapoelironiakko",
-      "start_utc": "2027-01-01T13:00:00Z",
-      "end_utc_est": "2027-01-01T15:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:00",
-      "sport": "Calcio",
-      "competition": "Leumit League",
-      "title": "Bnei Yehuda Tel Aviv - Hapoel Ironi Akko",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Seconda divisione israeliana di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_live",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:hapoelkfarsaba-maccabiherzliya",
-      "start_utc": "2027-01-01T13:00:00Z",
-      "end_utc_est": "2027-01-01T15:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:00",
-      "sport": "Calcio",
-      "competition": "Leumit League",
-      "title": "Hapoel Kfar Saba - Maccabi Herzliya",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Seconda divisione israeliana di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:hapoelafula-hapoelraanana",
-      "start_utc": "2027-01-01T13:00:00Z",
-      "end_utc_est": "2027-01-01T15:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:00",
-      "sport": "Calcio",
-      "competition": "Leumit League",
-      "title": "Hapoel Raanana - Hapoel Afula",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Seconda divisione israeliana di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-01:alahli-neom",
       "start_utc": "2027-01-01T14:00:00Z",
       "end_utc_est": "2027-01-01T16:00:00Z",
@@ -2797,12 +2705,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sportitalia",
@@ -2945,6 +2847,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2977,6 +2885,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3015,6 +2929,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3041,6 +2961,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3073,6 +2999,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3093,6 +3025,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3119,6 +3057,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3139,6 +3083,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3250,16 +3200,16 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "israele_sport_1_il",
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
+          "channel_id": "israele_sport_1_il",
+          "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "mena_bein_sports_1_mena",
@@ -3470,12 +3420,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "italia_sportitalia",
           "tier": "free",
           "pre_game_min": 0,
@@ -3569,35 +3513,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:caernarfon-colwynbay",
-      "start_utc": "2027-01-01T17:15:00Z",
-      "end_utc_est": "2027-01-01T19:15:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "18:15",
-      "sport": "Calcio",
-      "competition": "Cymru Premier (Galles)",
-      "title": "Colwyn Bay - Caernarfon",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato gallese di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_bbc_iplayer",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_s4c",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -3699,12 +3614,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -5162,6 +5071,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "finlandia_viaplay_tv_finland",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "francia_canal_plus",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5317,12 +5232,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 5,
@@ -5425,35 +5334,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:chanmari-realkashmir",
-      "start_utc": "2027-01-02T13:00:00Z",
-      "end_utc_est": "2027-01-02T15:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "14:00",
-      "sport": "Calcio",
-      "competition": "I League",
-      "title": "Chanmari FC - Real Kashmir FC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "india_dd_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "india_waves_ott",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:hapoelironikiryatshmona-maccabihaifa",
       "start_utc": "2027-01-02T13:00:00Z",
       "end_utc_est": "2027-01-02T15:00:00Z",
@@ -5529,12 +5409,6 @@
         },
         {
           "channel_id": "estonia_go3_sport_1_ee",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_one",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -7170,12 +7044,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7482,12 +7350,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_como_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "italia_sportitalia",
           "tier": "free",
           "pre_game_min": 0,
@@ -7496,29 +7358,6 @@
         {
           "channel_id": "usa_fox_deportes",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-02:gimnastic-rayomajadahonda",
-      "start_utc": "2027-01-02T16:30:00Z",
-      "end_utc_est": "2027-01-02T18:30:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "17:30",
-      "sport": "Calcio",
-      "competition": "Primera Federación",
-      "title": "Gimnàstic - Rayo Majadahonda",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "spagna_esport3",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
@@ -8307,12 +8146,6 @@
         },
         {
           "channel_id": "croazia_sportklub_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_one",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -9251,12 +9084,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "israele_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_dazn_1_it",

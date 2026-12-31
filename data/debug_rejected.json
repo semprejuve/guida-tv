@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T12:46:39.691080Z",
+  "generated_at_utc": "2026-12-31T12:52:48.793783Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -753,26 +753,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
       "date": "2026-12-31",
       "time": "05:00",
       "sport": "Tennis",
@@ -997,6 +977,26 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:25",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:40",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1563,32 +1563,12 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2027-01-01",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "Kuwait Sport",
-      "country": "Kuwait",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
       "date": "2027-01-02",
       "time": "12:15",
       "sport": "Basket",
       "title": "ball Match",
       "channel": "Kuwait Sport",
       "country": "Kuwait",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "ON Sport 1 (EG)",
-      "country": "Egitto",
       "source": "epg:Emirati Arabi",
       "reason": "block_keyword"
     },
@@ -1633,8 +1613,28 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "time": "09:00",
+      "sport": "Calcio",
+      "title": "(Western Sydney Wanderers vs Macarthur ) Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "05:00",
+      "sport": "Calcio",
+      "title": "Wellington Phoenix vs Newcastle Jets Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 2",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
       "sport": "Calcio",
       "title": "Central Coast Mariners vs Melbourne City (Australian Football League) 2026 / 2027",
       "channel": "Dubai Sports 1",
@@ -1647,6 +1647,36 @@
       "time": "23:00",
       "sport": "Calcio",
       "title": "Western Sydney Wanderers vs Newcastle Jets (Australian Football League – R10) 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:45",
+      "sport": "Calcio",
+      "title": "(Western Sydney Wanderers vs Macarthur ) Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:40",
+      "sport": "Calcio",
+      "title": "Sydney vs Brisbane Roar Australian Football League 2026 / 2027",
+      "channel": "Dubai Sports 1",
+      "country": "Emirati Arabi",
+      "source": "epg:Emirati Arabi",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Brisbane Roar vs Perth Glory (Australian Football League – R10) 2026 / 2027",
       "channel": "Dubai Sports 1",
       "country": "Emirati Arabi",
       "source": "epg:Emirati Arabi",
@@ -1720,36 +1750,6 @@
       "channel": "GOL PLAY",
       "country": "Spagna",
       "source": "epg:Spagna",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:55",
-      "sport": "Calcio",
-      "title": "Calcio: Mistrzostwa świata 2026 - mecz finałowy: Hiszpania - Argentyna",
-      "channel": "TVP Sport",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "MASL Soccer",
-      "channel": "CBS Sports Golazo",
-      "country": "USA",
-      "source": "epg:USA",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:00",
-      "sport": "Basket",
-      "title": "Türkiye Sigorta Basket Süper Ligi",
-      "channel": "beIN Sports Haber",
-      "country": "Turchia",
-      "source": "epg:Turchia",
       "reason": "block_keyword"
     },
     {
@@ -2578,20 +2578,10 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2026-12-31",
-      "time": "15:35",
+      "date": "2027-01-01",
+      "time": "17:00",
       "sport": "Calcio",
-      "title": "Fluminense vs Corinthians (Brazilian Football League – R9) 2026: Ep 20",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Argentinian Apertura Football League 2026 – R3) Rosario Central vs River Plate",
+      "title": "Red Bull Bragantino vs Flamengo (Brazilian Football League – R9 2026: Ep 21",
       "channel": "Dubai Sports 2",
       "country": "Emirati Arabi",
       "source": "epg:Emirati Arabi",
@@ -2642,6 +2632,16 @@
       "time": "11:30",
       "sport": "Calcio",
       "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:45",
+      "sport": "Calcio",
+      "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
       "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
