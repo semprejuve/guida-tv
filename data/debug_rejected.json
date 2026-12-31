@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T13:26:58.939866Z",
-  "sample_count": 292,
+  "generated_at_utc": "2026-12-31T13:31:15.943127Z",
+  "sample_count": 294,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -524,6 +524,16 @@
     },
     {
       "date": "2026-12-31",
+      "time": "07:33",
+      "sport": "Calcio",
+      "title": "12 septembre 2026 | 07:33 et la Liga s'unissent pour lutter contre le piratage audiovisuel dans 50 pays",
+      "channel": "Canal+",
+      "country": "Francia",
+      "source": "tvsports_fr",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
       "time": "12:00",
       "sport": "Calcio",
       "title": "Qui 31 Dez 11:00 hoje Felgueiras - E. Amadora",
@@ -744,13 +754,23 @@
     },
     {
       "date": "2027-01-01",
-      "time": "09:45",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-31",
@@ -977,26 +997,6 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:40",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1253,26 +1253,6 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-31",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Cymru Premier",
-      "channel": "BBC iPlayer",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "EIHL",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2027-01-02",
       "time": "13:55",
       "sport": "Calcio",
@@ -1495,6 +1475,26 @@
     {
       "date": "2026-12-31",
       "time": "16:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Duke - Georgia Tech",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Richmond - George Mason",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "14:00",
       "sport": "Basket",
       "title": "Korvpall: NCAA: Duke - Georgia Tech",
       "channel": "Go3 Sport 2 EE",
@@ -1800,6 +1800,26 @@
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:00",
+      "sport": "Basket",
+      "title": "Korvpall: ACB league: Baskonia - Breogán",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:00",
+      "sport": "Basket",
+      "title": "bols: ACB league. 2026/2027",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
       "reason": "history_replay"
     },
     {
