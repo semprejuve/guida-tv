@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T21:02:18.008034Z",
+  "generated_at_utc": "2026-12-31T21:04:54.797461Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -963,26 +963,6 @@
       "reason": "venue_or_session_mismatch"
     },
     {
-      "date": "2027-01-01",
-      "time": "14:15",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "00:35",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
       "date": "2027-01-02",
       "time": "02:20",
       "sport": "Salto con gli Sci",
@@ -993,11 +973,31 @@
       "reason": "venue_or_session_mismatch"
     },
     {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
+      "date": "2026-12-31",
+      "time": "08:40",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "02:00",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 4 Trampolini - 1a tappa: Oberstdorf (Uomini)",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:30",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Quattro Trampolini: Oberstdorf",
+      "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -2623,16 +2623,6 @@
       "reason": "same_day_repeat"
     },
     {
-      "date": "2027-01-02",
-      "time": "14:05",
-      "sport": "Biathlon & Fondo",
-      "title": "FIS Skilanglauf Weltcup: Tour de Ski / Les Rousses, 20km Massenstart uomini klassisch",
-      "channel": "SRF 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "same_day_repeat"
-    },
-    {
       "date": "2027-01-01",
       "time": "17:00",
       "sport": "Calcio",
@@ -2640,6 +2630,16 @@
       "channel": "Dubai Sports 2",
       "country": "Emirati Arabi",
       "source": "epg:Emirati Arabi",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Jäähoki: U20 maailmameistrivõistlused: Latvia - Czechia",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "same_day_repeat"
     },
     {

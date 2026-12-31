@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T21:02:18.008034Z",
+  "generated_at_utc": "2026-12-31T21:04:54.797461Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 149,
+  "count": 148,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -4879,107 +4879,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "biathlon_fondo:2027-01-02:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-02T10:15:00Z",
-      "end_utc_est": "2027-01-02T11:45:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "11:15",
-      "sport": "Biathlon & Fondo",
-      "competition": "Coppa del Mondo • Pokljuka",
-      "title": "Biathlon & Fondo - Pokljuka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_orf_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_1_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_2_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
