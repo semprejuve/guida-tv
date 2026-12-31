@@ -105,6 +105,7 @@ _SPORT_TEAM_OVERRIDES: dict[str, dict[str, str]] = {
     "Calcio": {
         "cardiff": "cardiffcity", "spurs": "tottenham", "wolves": "wolverhampton",
         "milan": "milan", "inter": "inter", "lione": "lione", "lyon": "lione",
+        "dundee": "dundee",
     },
     "Rugby": {"cardiff": "cardiffrugby", "lyon": "lourugby", "lione": "lourugby"},
     "NBA": {"kings": "sacramentokings", "spurs": "sanantoniospurs", "wolves": "minnesotatimberwolves"},
@@ -141,6 +142,7 @@ _SPORT_TEAM_OVERRIDES: dict[str, dict[str, str]] = {
         "bilbao": "surnebilbaobasket", "bilbaobasket": "surnebilbaobasket",
         "bosnasarajevo": "kkbosna", "bosnaroyal": "kkbosna", "bosna": "kkbosna",
         "romabasketball": "bcroma", "romabasket": "bcroma",
+        "galatasarai": "galatasaray",
     },
 }
 
@@ -192,9 +194,7 @@ _SQUADRE_RAW: dict[str, list[str]] = {
     "Al-Ahli": ["al ahli saudi", "al-ahli saudi", "al ahli"],
     "Al-Fateh": ["al fateh fc", "al fateh"],
     "Al Nassr": ["al nassr fc", "al-nassr"],
-    "Glasgow Clan": ["glasgow"],
-    "Belfast Giants": ["belfast"],
-    "Dundee Stars": ["dundee"],
+    "Galatasaray": ["galatasarai"],
     "Frölunda HC": ["frolunda", "frolunda indians", "frölunda goteborg", "frölunda göteborg"],
     "Ilves Tampere": ["ilves", "tampereen ilves"],
     "U.S. Collegiate Selects": ["us collegiate selects", "collegiate selects"],
@@ -302,39 +302,39 @@ CRICKET_TEAMS_IT: dict[str, str] = {
 }
 
 _TRAILING_LIVE_TAG_RE = re.compile(
-    r"\s*\(\s*(?:diretta|direto|directo|direct|en\s+direct|en\s+directo|live|na\s+[żz]ywo|u[žz]ivo|canl[ıi])\s*\)\s*$",
+    r"\s*\(\s*(?:diretta|direto|directo|direct|en\s+direct|en\s+directo|live|na\s+[żz]ywo|u[žz]ivo|canl[ıi]|suora|în\s+direct)\s*\)\s*$",
     re.I,
 )
 
 _PHRASES_IT: list[tuple[str, str]] = [
-    (r"\b(?:sporza|rechtstreeks|live)\s*:\s*", ""),
-    (r"\bameri[čc]ki\s+(?:fudbal|calcio)\b|\bamerick[ýy]\s+(?:fotbal|calcio)\b", "Football Americano"),
+    (r"\b(?:sporza|rechtstreeks|live|en\s+direct|în\s+direct|suora\s+l[äa]hetys|canl[ıi]\s+yay[ıi]n)\s*:?\s*", ""),
+    (r"\bameri[čc]ki\s+(?:fudbal|calcio)\b|\bamerick[ýy]\s+(?:fotbal|calcio)\b|\bfootball\s+am[ée]ricain\b|\bamerikkalainen\s+jalkapallo\b", "Football Americano"),
     (r"\bveldrijden\b", "Ciclocross"), (r"\bwielrennen\b", "Ciclismo"),
-    (r"\bvoetbal\b", "Calcio"), (r"\bbasketbal\b", "Basket"), (r"\bvolleybal\b", "Pallavolo"),
-    (r"\bvrouwen\b|\bdames\b", "Donne"), (r"\bmannen\b|\bheren\b", "Uomini"),
+    (r"\bvoetbal\b|\bfotbal\b|\bfutbal\b|\bfudbal\b|\bnogomet\b|\bpi[łl]ka\s+no[żz]na\b|\bjalkapallo\b|\bfotbol\b|\bfutbol\b|\bכדורגל\b", "Calcio"),
+    (r"\bbasketbal\b|\bbasket-ball\b|\bkoripallo\b|\bko[šs]arka\b|\bkosarka\b|\bkoszyk[óo]wka\b|\bbaloncesto\b|\bbaschet\b|\bbasketbol\b|\bכדורסל\b", "Basket"),
+    (r"\bvolleybal\b|\bvolejbal\b|\bodbojka\b|\bsiatk[óo]wka\b|\bvoleibol\b|\bv[ôo]lei\b|\bvoleybol\b|\blentopallo\b|\bvolei\b|\bכדורעף\b", "Pallavolo"),
+    (r"\bh[áa]zen[áa]\b|\brukomet\b|\bpi[łl]ka\s+r[ęe]czna\b|\bbalonmano\b|\bhandbal\b|\bk[äa]sipallo\b", "Pallamano"),
+    (r"\bledn[íi]\s+hokej\b|\bhockey\s+sur\s+glace\b|\bj[äa][äa]kiekko\b|\bbuz\s+hokeyi\b|\bhochei\b|\bhokej\b|\bהוקי\b", "Hockey su ghiaccio"),
+    (r"\bvrouwen\b|\bdames\b|\bnaiset\b", "Donne"), (r"\bmannen\b|\bheren\b|\bmiehet\b", "Uomini"),
     (r"\bποδόσφαιρο\b", "Calcio"), (r"\bμπάσκετ|καλαθοσφαίριση\b", "Basket"),
     (r"\bβόλεϊ|πετοσφαίριση\b", "Pallavolo"), (r"\bτένις\b", "Tennis"), (r"\bυδατοσφαίριση\b|\bπόλο\b", "Pallanuoto"),
-    (r"\bπρέμιερ\s+λιγκ\b", "Premier League"), (r"\bευρωλίγκα\b", "Eurolega"),
+    (r"\bπρέμιερ\s+λιγκ\b", "Premier League"), (r"\bευρωλίγκα\b|\beuroligue\b", "Eurolega"),
     (r"\bολυμπιακός\b", "Olympiacos"), (r"\bπαναθηναϊκός\b", "Panathinaikos"),
     (r"\b(?:футбол|хоккей|баскетбол|волейбол|теннис|гандбол|прямой\s+эфир|пряко|на\s+живо|во\s+живо|наживо)\b\.?", ""),
     (r"\bкупа\s+италия\b", "Coppa Italia"),
     (r"\bлига\s+чемпионов\b", "Champions League"), (r"\bлига\s+европы\b", "Europa League"),
     (r"\bкубок\s+мира\b", "Coppa del Mondo"), (r"\bнхл\b", "NHL"), (r"\bнба\b", "NBA"),
-    (r"\bvoleybol\b", "Pallavolo"), (r"\bbasketbol\b", "Basket"), (r"\bfutbol\b", "Calcio"), (r"\bcanl[ıi]\b", ""),
-    (r"\bledn[íi]\s+hokej\b|\bhokej\b", "Hockey su ghiaccio"),
-    (r"\bfotbal\b|\bfutbal\b|\bfudbal\b|\bnogomet\b|\bpi[łl]ka\s+no[żz]na\b", "Calcio"),
-    (r"\bbasketbal\b|\bko[šs]arka\b|\bkosarka\b|\bkoszyk[óo]wka\b|\bbaloncesto\b", "Basket"),
-    (r"\bvolejbal\b|\bodbojka\b|\bsiatk[óo]wka\b|\bvoleibol\b|\bv[ôo]lei\b", "Pallavolo"),
-    (r"\bh[áa]zen[áa]\b|\brukomet\b|\bpi[łl]ka\s+r[ęe]czna\b|\bbalonmano\b", "Pallamano"),
-    (r"\bcyklokros\b", "Ciclocross"), (r"\bbiatlon\b", "Biathlon"),
-    (r"\bskoky\s+na\s+ly[žz][íi]ch\b|\bsaut\s+[àa]\s+ski\b|\bskispringen\b", "Salto con gli Sci"),
-    (r"\bseversk[áa]\s+kombinace\b|\bcombin[ée]\s+nordique\b|\bnordische\s+kombination\b", "Combinata Nordica"),
-    (r"\bb[ěe]h\s+na\s+ly[žz][íi]ch\b|\bski\s+de\s+fond\b|\blanglauf\b", "Sci di Fondo"),
+    (r"\bcanl[ıi]\b", ""),
+    (r"\bcyklokros\b", "Ciclocross"), (r"\bbiatlon\b|\bampumahiihto\b", "Biathlon"),
+    (r"\bskoky\s+na\s+ly[žz][íi]ch\b|\bsaut\s+[àa]\s+ski\b|\bskispringen\b|\bm[äa]kihyppy\b", "Salto con gli Sci"),
+    (r"\bseversk[áa]\s+kombinace\b|\bcombin[ée]\s+nordique\b|\bnordische\s+kombination\b|\byhdistetty\b", "Combinata Nordica"),
+    (r"\bb[ěe]h\s+na\s+ly[žz][íi]ch\b|\bski\s+de\s+fond\b|\blanglauf\b|\bmaastohiihto\b", "Sci di Fondo"),
+    (r"\balppihiihto\b", "Sci Alpino"),
     (r"\b(?:der\s+)?(?:herren|m[äa]nner|mu[šs]karci|mu[žz]i)\b", "uomini"),
     (r"\b(?:der\s+)?(?:damen|frauen|[žz]ene|[žz]eny)\b", "donne"),
     (r"\b[čc]tvrtfin[áa]le\b|\bviertelfinale\b|\bquarter-?final\w*\b|\bčetvrtfinale\b", "Quarti di finale"),
     (r"\bsemifin[áa]le\b|\bhalbfinale\b|\bdemi-?finale\b|\bpolufinale\b", "Semifinale"),
-    (r"\bp[řr][íi]m[ýy]\s+p[řr]enos\b|\bdirektan\s+prenos\b|\bizravni\s+prijenos\b|\bna\s+[żz]ywo\b|\bu[žz]ivo\b", ""),
+    (r"\bp[řr][íi]m[ýy]\s+p[řr]enos\b|\bdirektan\s+prenos\b|\bizravni\s+prijenos\b|\bna\s+[żz]ywo\b|\bu[žz]ivo\b|\bשידור\s+חי\b", ""),
     (r"\bms\s*(?:v\s+hokeji\s*)?u-?20\b|\bmsj\b", "Mondiali Hockey U20"),
     (r"\b(?:česko|ceska|tschechien|rep\.\s*ceca)\b", "Repubblica Ceca"), (r"\bnorsko\b", "Norvegia"),
     (r"\bšvédsko\b|\bsvedsko\b", "Svezia"), (r"\bfinsko\b", "Finlandia"),
@@ -347,6 +347,7 @@ WINTER_KNOWN_VENUES: tuple[str, ...] = (
     "alta badia", "la villa", "gran risa", "courchevel", "madonna di campiglio", "campiglio",
     "bormio", "stelvio", "gosau", "dachstein", "dachstein west", "semmering", "kranjska gora",
     "adelboden", "wengen", "kitzbühel", "kitzbuhel", "schladming", "cortina", "tofane",
+    "les rousses", "premanon", "prémanon", "les tuffes",
     "san candido", "innsbruck", "bergisel", "dobbiaco", "toblach", "val di fiemme", "tesero", "cermis",
     "davos", "engelberg", "oberstdorf", "schattenberg", "schattenbergschanze",
     "garmisch", "olympiaschanze", "bischofshofen", "ausserleitner", "kontiolahti",
@@ -371,6 +372,7 @@ _VENUE_ALIAS_MAP: dict[str, str] = {
     "gelsenkirchen": "schalke", "veltins": "schalke", "holmenkollen": "oslo",
     "tesero": "val di fiemme", "cermis": "val di fiemme", "la villa": "alta badia",
     "gran risa": "alta badia", "tofane": "cortina", "st anton": "st. anton", "åre": "are",
+    "premanon": "les rousses", "prémanon": "les rousses", "les tuffes": "les rousses",
     "vierschanzentournee": "4 trampolini", "four hills": "4 trampolini", "kisakallio": "lohja",
 }
 
@@ -625,7 +627,7 @@ def _split_raw_pair(text: str) -> tuple[str, str] | None:
     s = re.sub(r"^(?:live:?|diretta:?|kfc\s+bbl|bbl|wbbl|nba|nfl|nhl|calcio|football|basket|volley|pallavolo|rugby|handball|cricket|tennis|curling)\s*[:·]?\s*", "", s, flags=re.I).strip()
     s = _PROTECT_HYPHEN_RE.sub(lambda m: re.sub(r"\s*[-–—]\s*", " ", m.group(0)), s)
     sep_patterns = (
-        r"\s+(?:vs\.?|–|—|-|x|×|@|\bgegen\b|\bcontro\b|\bsreshchu\b|\bat\b)\s+",
+        r"\s+(?:vs\.?|–|—|-|/|x|×|@|\bgegen\b|\bcontro\b|\bsreshchu\b|\bat\b)\s+",
         r"\s+[-–—](?=[A-Za-zÀ-ÿ])",
         r"\s+[vV]\.?\s+",
         r"(?<=[A-Za-zÀ-ÿ0-9])-(?=[A-Za-zÀ-ÿ])",
@@ -676,11 +678,11 @@ def detect_subdisc(sport: str, text: str) -> str:
         if re.search(r"\b(?:snooker|british\s+seniors|crucible|masters\s+snooker|world\s+snooker)\b", low):
             return "snooker"
     elif sport == "Biathlon & Fondo":
-        if "biathlon" in low or "biatlon" in low:
+        if "biathlon" in low or "biatlon" in low or "ampumahiihto" in low:
             return "biathlon"
-        if re.search(r"\b(?:combinata\s+nordica|nordic\s+combined|nordische\s+kombination)\b", low):
+        if re.search(r"\b(?:combinata\s+nordica|nordic\s+combined|nordische\s+kombination|yhdistetty)\b", low):
             return "nordic_combined"
-        if re.search(r"\b(?:fondo|cross[\s-]*country|langlauf|ski\s+de\s+fond|tour\s+de\s+ski)\b", low):
+        if re.search(r"\b(?:fondo|cross[\s-]*country|langlauf|ski\s+de\s+fond|tour\s+de\s+ski|maastohiihto|les\s+rousses)\b", low):
             return "cross_country"
     elif sport == "Ciclismo":
         if CX_TROFEE_RE.search(low):
@@ -708,7 +710,7 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "NBA G League"
         if re.search(r"\b(?:basketball\s+champions\s+league|krep[šs]inio\s+[čc]empion[ųu]\s+lyga|\bbcl\b)\b", low):
             return "Basketball Champions League"
-        if re.search(r"\b(?:eurolega|euroleague)\b", low):
+        if re.search(r"\b(?:eurolega|euroleague|euroligue)\b", low):
             return "Eurolega"
         if re.search(r"\beurocup\b", low):
             return "Eurocup"
@@ -844,9 +846,9 @@ def extract_session_tag(text: str, multi_session_tokens: tuple[str, ...] = ()) -
         m_q = re.search(r"\b(fp[123]|qualif\w*|sprint)\b", low)
         if m_q:
             tags.append(m_q.group(1)[:4])
-    if re.search(r"\b(?:donne|women|femminil\w*|damen|frauen|feminino)\b", low):
+    if re.search(r"\b(?:donne|women|femminil\w*|damen|frauen|feminino|naiset)\b", low):
         tags.append("w")
-    elif re.search(r"\b(?:uomini|men|maschil\w*|herren|masculino)\b", low):
+    elif re.search(r"\b(?:uomini|men|maschil\w*|herren|masculino|miehet)\b", low):
         tags.append("m")
     if not tags and multi_session_tokens:
         for tok in multi_session_tokens:
@@ -951,7 +953,6 @@ def classify_sport(
     tl_noboxing = re.sub(r"\bboxing\s+day\b", " ", tl_all)
     t_noboxing = re.sub(r"\bboxing\s+day\b", " ", t_all)
 
-    # Guardia anti-Serie C U23 (es. "Novara - Juventus Next Gen" -> mai Pallavolo!)
     if _SOCCER_CLUB_U23_RE.search(tl_noboxing):
         return "Calcio"
 
@@ -990,7 +991,7 @@ def classify_sport(
     if _IT_VOLLEY_UNAMBIG_RE.search(tl_noboxing):
         return "Pallavolo"
 
-    if re.search(r"\bnba\b", tl_all) and not re.search(r"\b(?:eurolega|euroleague|acb|lba|endesa)\b", tl_noboxing):
+    if re.search(r"\bnba\b", tl_all) and not re.search(r"\b(?:eurolega|euroleague|euroligue|acb|lba|endesa)\b", tl_noboxing):
         return "NBA"
 
     if _BASKET_BBL_NBL_RE.search(tl_all) or _BASKET_BBL_NBL_RE.search(t_all):
@@ -1049,7 +1050,7 @@ def classify_sport(
     if _NBA_TEAM_HINT_RE.search(tl_all) and not _SOCCER_CTX_RE.search(f"{t_noboxing} {ch_low}") and not _NON_NBA_BASKET_CTX_RE.search(t_noboxing):
         return "NBA"
 
-    if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
+    if re.search(r"\b(?:basket|basketball|baloncesto|koszyk[óo]wka|ko[šs]arka|kosarka|eurolega|euroleague|euroligue|eurocup|basketball\s+champions\s+league|\bbcl\b|liga\s+endesa|\bacb\b)\b", tl_noboxing) or _IT_BASKET_HINT_RE.search(tl_noboxing):
         return "Basket"
 
     priority_order = [
