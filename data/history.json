@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T10:53:54.767944Z",
+  "updated_at_utc": "2026-12-31T10:58:18.401994Z",
   "retention_days": 30,
-  "count": 822,
+  "count": 830,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1960,6 +1960,10 @@
       "start_utc": "2026-12-30T23:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|frolundahc-vaxjolakershc|",
+      "start_utc": "2026-12-30T23:05:00Z"
+    },
+    {
       "sig": "basket|ballstatecardinals-fresnostatebulldogs|w",
       "start_utc": "2026-12-30T23:30:00Z"
     },
@@ -3036,6 +3040,18 @@
       "start_utc": "2027-01-02T14:00:00Z"
     },
     {
+      "sig": "hockey su ghiaccio|djurgardensif-ifmalmoredhawks|",
+      "start_utc": "2027-01-02T14:15:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|farjestad-timraik|",
+      "start_utc": "2027-01-02T14:15:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|ifbjorkloven-luleahf|",
+      "start_utc": "2027-01-02T14:15:00Z"
+    },
+    {
       "sig": "salto con gli sci|garafemminilehs128-innsbruck|w",
       "start_utc": "2027-01-02T14:30:00Z"
     },
@@ -3141,6 +3157,22 @@
     },
     {
       "sig": "hockey su ghiaccio|bostonfleet-ottawacharge|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|brynasif-rogle|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|frolundahc-linkopinghc|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|hv71-vaxjolakershc|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
+      "sig": "hockey su ghiaccio|orebro-skellefteaaik|",
       "start_utc": "2027-01-02T17:00:00Z"
     },
     {

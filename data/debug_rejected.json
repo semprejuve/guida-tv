@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T10:53:54.767944Z",
+  "generated_at_utc": "2026-12-31T10:58:18.401994Z",
   "sample_count": 295,
   "rejected": [
     {
@@ -763,6 +763,26 @@
       "reason": "venue_or_session_mismatch"
     },
     {
+      "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2026-12-31",
       "time": "05:00",
       "sport": "Tennis",
@@ -977,26 +997,6 @@
       "time": "00:35",
       "sport": "Biathlon & Fondo",
       "title": "Sci di Fondo",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:20",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2620,26 +2620,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "19:10",
-      "sport": "Hockey su ghiaccio",
-      "title": "Eishockey: Svenska Hockeyligan: 27. Spieltag: HV71 – Örebro HK",
-      "channel": "Sport1",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:10",
-      "sport": "Hockey su ghiaccio",
-      "title": "Eishockey: Svenska Hockeyligan: 27. Spieltag: HV71 – Örebro HK",
-      "channel": "Sportdigital1+",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
       "time": "11:00",
       "sport": "Sci Alpino",
       "title": "Ski alpin: Weltcup: Super-G uomini",
@@ -2654,6 +2634,26 @@
       "sport": "Snooker & Darts",
       "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
       "channel": "Eurosport 2 DE",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "11:30",
+      "sport": "Calcio",
+      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
+      "channel": "Sportdigital",
       "country": "Germania",
       "source": "epg:Germania",
       "reason": "same_day_repeat"
