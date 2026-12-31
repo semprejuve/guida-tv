@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:16:48.999461Z",
+  "generated_at_utc": "2026-12-31T22:20:22.094503Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -1286,7 +1286,7 @@
       "home": "Atlanta Hawks",
       "away": "Milwaukee Bucks",
       "venue": "State Farm Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Atlanta Hawks (19-13) vs Milwaukee Bucks (5-29) • Impianto: State Farm Arena (Atlanta)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Atlanta Hawks (20-13) vs Milwaukee Bucks (5-30) • Impianto: State Farm Arena (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2665,6 +2665,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3568,6 +3574,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",
@@ -4569,7 +4581,7 @@
       "home": "Milwaukee Bucks",
       "away": "Philadelphia 76ers",
       "venue": "Fiserv Forum",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-29) vs Philadelphia 76ers (22-12) • Impianto: Fiserv Forum (Milwaukee)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-30) vs Philadelphia 76ers (22-12) • Impianto: Fiserv Forum (Milwaukee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
