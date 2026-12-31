@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:20:22.094503Z",
+  "generated_at_utc": "2026-12-31T22:26:28.991843Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -1309,7 +1309,7 @@
       "home": "Cleveland Cavaliers",
       "away": "Los Angeles Clippers",
       "venue": "Rocket Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Cleveland Cavaliers (15-18) vs Los Angeles Clippers (6-26) • Impianto: Rocket Arena (Cleveland)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Cleveland Cavaliers (16-18) vs Los Angeles Clippers (6-27) • Impianto: Rocket Arena (Cleveland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1332,7 +1332,7 @@
       "home": "Indiana Pacers",
       "away": "Orlando Magic",
       "venue": "Gainbridge Fieldhouse",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Indiana Pacers (15-18) vs Orlando Magic (17-15) • Impianto: Gainbridge Fieldhouse (Indianapolis)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Indiana Pacers (15-19) vs Orlando Magic (18-15) • Impianto: Gainbridge Fieldhouse (Indianapolis)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2665,12 +2665,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -3574,12 +3568,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",
@@ -4488,7 +4476,7 @@
       "home": "Detroit Pistons",
       "away": "Orlando Magic",
       "venue": "Little Caesars Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs Orlando Magic (17-15) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs Orlando Magic (18-15) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4511,7 +4499,7 @@
       "home": "Toronto Raptors",
       "away": "Los Angeles Clippers",
       "venue": "Scotiabank Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-26) • Impianto: Scotiabank Arena (Toronto)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-27) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8526,7 +8514,7 @@
       "home": "Charlotte Hornets",
       "away": "Cleveland Cavaliers",
       "venue": "Spectrum Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-19) vs Cleveland Cavaliers (15-18) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-19) vs Cleveland Cavaliers (16-18) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

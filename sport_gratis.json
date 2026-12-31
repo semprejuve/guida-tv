@@ -1,6 +1,6 @@
 {
-  "aggiornato": "31/12/2026 23:23",
-  "totale": 92,
+  "aggiornato": "31/12/2026 23:28",
+  "totale": 91,
   "notizie": [
     {
       "titolo": "Xsports perde i diritti su Copinha 2027 per non aver pagato il contratto",
@@ -35,10 +35,26 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il Tempio dello Sport",
+      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
+      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
+      "fonte": "Betarades",
+      "categoria": "🇬🇷 Grecia Free TV",
+      "canali": [
+        "TV in chiaro Grecia"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "22:15",
+      "ts": 1798751711,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Rugby, Sei Nazioni: il XV dell’Italia contro l’Inghilterra",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoYWpMVjM2U1I3dzc0WWhzMm80NVdocUdmbmY2TUNtV01XQmpGQ3ppSGdSRjBfTjNoMExCb3RFNTJPdTRZU0w2WXVSNFBVTEF0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhb0tWY29BT0RjWlFmM2gwYUstY2VlMmxBeXVDblRjRVNldlhHSV9qVmd4MzI4YlpoX1lSYVVteDVoNjRuNzJXOVFmOXVQNkxy?oc=5",
       "fonte": "OA Sport",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
@@ -46,8 +62,56 @@
       ],
       "italia": true,
       "data_str": "31/12/2026",
-      "ora_str": "21:08",
-      "ts": 1798747707,
+      "ora_str": "22:14",
+      "ts": 1798751661,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Volley, l’Italia lotta fino all’ultimo, ma la Francia vola in finale all’Europeo U18: decisivo il tie-break",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53UkVqam5JOFRuNFU2MEpQZlplbUZONEowbXRYaUt4Mmh1Vi1STkZVZklORkFFNXNlQW5CTG5kTExaOG5DZTcyUldNcHAwM1NQTTZVR2oxZHJYMjl6MnVJ?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "21:16",
+      "ts": 1798748176,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Il Tempio dello Sport",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1remJta3NvYjBLQXhFa09rUHJqQ0pQWkRDcmlaQVh2djRXcVhFcDZ0XzBFUXJGQnZFOWRwZVVNTDhhNjctNnpvSG85cTRUQU9jd0g0OWFqNlFQc2RORlFlNA?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "20:56",
+      "ts": 1798746997,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Biathlon, definito il quartetto dell’Italia per la staffetta maschile. Nicola Romanin si conquista il posto!",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUW9RSHRRa2R4OVR6dVlPUnZkQVZDbWEtZURUblg3bmNhU09RQTVnN3o4S2Z0VWlCTThfbWhMRUxpMUFhWG95VlNmUWxGRnZ3S1VVYl8wQ2doVl9PQ0NMVA?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "19:53",
+      "ts": 1798743218,
       "lingua": "IT"
     },
     {
@@ -64,6 +128,22 @@
       "data_str": "31/12/2026",
       "ora_str": "19:28",
       "ts": 1798741724,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "F1, Lewis Hamilton ultimo in qualifica a Las Vegas: “Non sono riuscito a mettere insieme il giro”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5VG5QSkd0THd4bjdCdmg0VmZjZFhXUGRpdTktbzhyc014OGtmdUtEdXZBM2Z4LUVyRUx1VkNKVnF1aHI0UUlyUkRBSC1KNEVMaWhfY3pGanVQTS1qYlh1Tw?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "19:01",
+      "ts": 1798740088,
       "lingua": "IT"
     },
     {
@@ -115,22 +195,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
-      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
-      "fonte": "Betarades",
-      "categoria": "🇬🇷 Grecia Free TV",
-      "canali": [
-        "TV in chiaro Grecia"
-      ],
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "15:08",
-      "ts": 1798726116,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "URC rugby live streams: How to watch the 2026-27 season on TV, online",
       "titolo_orig": "",
       "riassunto": "",
@@ -144,7 +208,7 @@
       "data_str": "31/12/2026",
       "ora_str": "11:15",
       "ts": 1798712152,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "FC Nantes: Poirier alle corde, l'ombra di Aristouy incombe ancora sulle Canarie dopo 61 partite senza vittorie",
@@ -161,6 +225,22 @@
       "ora_str": "10:47",
       "ts": 1798710420,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Tennis, WTA Budapest 2018: Alison Van Uytvanck batte in tre set Dominika Cibulkova e si prende il titolo",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yZTJUX0NrcEs1N0xMUlh1a3hFZk1saTRjNFRpc29lbDdabXJwdnRLN2RrMF9kZ05aQlpzMHdXSkxFR3J5QlBGa0NXVFlHQTJ1N0lDVk94NnJSV2xZX1RWcDV3?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "10:33",
+      "ts": 1798709593,
+      "lingua": "IT"
     },
     {
       "titolo": "Il programma della Novibet Volley League fino alla 15a giornata – Quando si svolgerà il derby dei tempi",
@@ -208,7 +288,7 @@
       "data_str": "31/12/2026",
       "ora_str": "09:10",
       "ts": 1798704624,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Programma della Serie A in diretta su ANTV Domenica 3 gennaio 2027, i tifosi del Duo Milanese si incontrano!",
@@ -227,10 +307,10 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "MotoGP, Pedro Acosta: “Il lay-out di Motegi ci aiuta tra frenate e trazione ritrovata”",
+      "titolo": "F1, il GP d’Ungheria 2024 su TV8: programmazione e orari in chiaro dal 19 al 21 luglio",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XNzdlblFVVGRkNEJkSUVrQlJjbkVMb3JDRmRXNVI3RExCOXVreUZwbHBXTGY3ck5WbjRGdWMtVFdqTEZzWWl6RnpZSkdmLTI5azJiVWhuS2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZ2ZobGxsYzFXb0RCX2lHenRYYzZSSkpibHNMVWxVN19uY2JUSVBTZnQwSTlReHFTNHZkNnU2YWZHbzdKZDhqblhZUFJkYUtOa2ZITHBiaXViZw?oc=5",
       "fonte": "OA Sport",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
@@ -238,24 +318,8 @@
       ],
       "italia": true,
       "data_str": "31/12/2026",
-      "ora_str": "08:34",
-      "ts": 1798702486,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "F1, Max Verstappen: “È stata una grande qualifica, ho dato il massimo”",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTjNlMXUzU2FpSmdmYkNsYkVqZ3MxVFpRMWJYWlRzVFRRNmhhajhaRGFUdlc0WkFPeWhwbEhfVWdONGtmdnY0ZzEwczlGYU9KUE1ZamZ2NTU?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "08:33",
-      "ts": 1798702413,
+      "ora_str": "08:41",
+      "ts": 1798702916,
       "lingua": "IT"
     },
     {
@@ -304,70 +368,6 @@
       "data_str": "31/12/2026",
       "ora_str": "06:48",
       "ts": 1798696131,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Nuoto, Cerasuolo in finale col 1° tempo nei 50 rana degli Europei in vasca corta! Martinenghi in lotta per il podio",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlLTliRTcxU2tvX3ljdmI2ZEJVNGdjNXM4ei1nazVDbnM4X3IzWWlZU1hJT0tEdzMtNGhPR01udHRocUl2UmlFcHYyaTlsTGNHSkR0V3hRN0prUThxamhBUg?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "06:47",
-      "ts": 1798696071,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Volley, Gianluca Galassi: “Battere il Brasile è emozionante, Egitto da non sottovalutare: alle 9 non è facile…”",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBydURaemdRanBXdVFkWWxEQzFzYUMwc2tQRjF0Q3VyTGRtdS1iRHF3dzNKNW5WSGllWmV4QTJYVHhNTjV5cUdQX2JvNzBPRTAwclc5UXFKYks?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "06:47",
-      "ts": 1798696034,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Hockey ghiaccio, scudetto 2017: il Renon si conferma Campione d’Italia, Asiago superato in rimonta",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYOFp5X0V2YmRJUHhWS0hBMDZ3UHNGSlB3QWE0c2VNMEVJM2xwQklwdDlmS1FlSk01cXJLb0w3UjFiTFlGbm9vbUgzMmhWRXhhWnl1RHFyM2ZKSTV6Z3JxTUFB?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "06:42",
-      "ts": 1798695740,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Sport in TV oggi, giovedì 31 dicembre: Battocletti e Crippa alla BOclassic, salto e NBA",
-      "titolo_orig": "",
-      "riassunto": "Sport in TV oggi, giovedì 31 dicembre: l’anno dell’atletica si chiude a Bolzano con la BOclassic, la corsa di San Silvestro, con Nadia Battocletti e Yeman Crippa al via. In chiaro su Rai Sport HD e RaiPlay si parte alle 12:50 con i 10 km di Crippa, poi tocca ai 5 km di Battocletti, che",
-      "url": "https://simonesalvador.it/televisione/sport-in-tv-oggi-31-dicembre-2026",
-      "fonte": "🇮🇹 Italia Free TV",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "06:00",
-      "ts": 1798693200,
       "lingua": "IT"
     },
     {
@@ -448,7 +448,7 @@
       "data_str": "30/12/2026",
       "ora_str": "19:00",
       "ts": 1798653600,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Programma e dove guardare le partite della Premier League LIVE; OGGI 30 dicembre",
@@ -608,7 +608,7 @@
       "data_str": "29/12/2026",
       "ora_str": "17:41",
       "ts": 1798562465,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Mondiali di pallamano: gli Azzurri in chiaro su L'Équipe, ma non prima del 21 gennaio",
@@ -656,7 +656,7 @@
       "data_str": "28/12/2026",
       "ora_str": "12:58",
       "ts": 1798459128,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "LiveMode TV: come guardare il calcio online gratuitamente",
@@ -688,7 +688,7 @@
       "data_str": "28/12/2026",
       "ora_str": "03:19",
       "ts": 1798424365,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
@@ -720,11 +720,11 @@
       "data_str": "27/12/2026",
       "ora_str": "19:38",
       "ts": 1798396730,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Siaran Langsung AFC Champions League Elite Al Nassr vs Al Wasl Malam Ini, Cek Jam Tayang RCTI dan Kick-off - Suara Merdeka",
-      "titolo_orig": "",
+      "titolo": "Trasmissione in diretta di AFC Champions League Elite Al Nassr vs Al Wasl stasera, controlla gli orari degli spettacoli RCTI e il calcio d'inizio - Suara Merdeka",
+      "titolo_orig": "Siaran Langsung AFC Champions League Elite Al Nassr vs Al Wasl Malam Ini, Cek Jam Tayang RCTI dan Kick-off - Suara Merdeka",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSWFqNWF2cElBR1FOUUpSbGVnSEZLMkJWNF80ZzM4UlB4LWhpbmZaVzB1ZHR1cGI3UXFJV2EwVlUyblpQdzBUbUJpMW5nMUcyYmFBdktNLU9JcUg0TkRsRXZYQnN3N1Q4Q1ItZ2NwU3YwQTZDd3ZJYTRnLWtXSUQ1NGppS2Z4ZmRHQTdOLUtPREZPYUdnSE54OHdnMlltdHRJci1jdUw2MWotYWN0bGVEaHI2czloa2hlTHR2R1F2ZWdDdTNLQ2RZMnZNZWxYRGkzb1VYeWUtZ2Z2MWxfLVZ0ckhwN1bSAeoBQVVfeXFMUDFKTXNScnp1TTZlZGZlMkdQaUNMZWYzUEVkNVg0SHRNWklCTzk4ZHN0NERLVDdqOWpKSTl4ZkJHSENRMXl2RkhnTU4wUTFTeFlBNkFGMkRrczBjcy1PT29LM0tGYm5BcEQ1ZTZEalBNR2hfOXlRb2k2M3BIUWRYbUF4WWp4UE9WUDU4clBLY0gzNU82V195QTFCRVMxLVMxQlpDd2hKdlpMOHY1d1VMVjdMamdlbVJCNlFGbU8xQm41UGVvM1YtejZpS1k3cTZ4UmxFTEc4TTFpalFIUmlIMXhYTVlvRTd5TjFR?oc=5",
       "fonte": "Suara Merdeka",
@@ -736,7 +736,7 @@
       "data_str": "27/12/2026",
       "ora_str": "14:25",
       "ts": 1798377930,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Dove vedere Cristiano Ronaldo LIVE in Al-Nassr-Al-Wasl per la Champions League asiatica: TV e streaming",
@@ -784,7 +784,7 @@
       "data_str": "27/12/2026",
       "ora_str": "12:03",
       "ts": 1798369380,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Olimpia Milano-Maxima Roma, Serie A di basket: dove vedere la partita in tv e in streaming",
@@ -800,7 +800,7 @@
       "data_str": "27/12/2026",
       "ora_str": "11:43",
       "ts": 1798368180,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "BC Roma-Cantù, Serie A di basket: dove vedere la partita in tv e in streaming",
@@ -816,7 +816,7 @@
       "data_str": "27/12/2026",
       "ora_str": "11:29",
       "ts": 1798367340,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "A che ora e su quale canale guardare Stade Toulousain – Tolone nella Top 14?",
@@ -896,7 +896,7 @@
       "data_str": "26/12/2026",
       "ora_str": "08:45",
       "ts": 1798271100,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "[Campionato] Streaming live gratuito di tutte le 47 partite, dalla partita di apertura, Horikoshi vs. Mie, alla finale. Come visualizzare il calendario e lo streaming dei tornei nazionali | 105° Campionato nazionale di calcio delle scuole superiori",
@@ -1011,8 +1011,8 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "CBS Sports Golazo Network is building a home for U.S. soccer fans",
-      "titolo_orig": "",
+      "titolo": "CBS Sports Golazo Network sta costruendo una casa per i tifosi di calcio statunitensi",
+      "titolo_orig": "CBS Sports Golazo Network is building a home for U.S. soccer fans",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXJKUm5ERXJjRGdDZUhPVHJrYnluQXNkNDREcUZmdEJMTGVOUDNLaTdNdlBqV3BGNVVFeWhtcE5MVFNCQmIwbUVpa3lIWWcwYS1PTzdBdEZHYWtFZVBBNUhxaEctazBMZzdMRjIzaS1LdzE3NGw5RnJ2RWtiVjhXUVozZw?oc=5",
       "fonte": "Awful Announcing",
@@ -1024,7 +1024,7 @@
       "data_str": "23/12/2026",
       "ora_str": "14:05",
       "ts": 1798031122,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Posso guardare la trasmissione in diretta di Hakone Ekiden 2027 sul mio smartphone? Presentazione di come guardare la TV online e terrestre",
@@ -1043,22 +1043,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Live Streaming Persib Hari Ini Lawan Bhayangkara FC, Nonton Gratis BRI Super League di Indosiar",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGZtbUlfLVdNcWZlSVV0QmJ1N25jdnpxY3g2bHZRczY4RnVncEpnWkZRY3RiWEktczhNVzA0QmUtX2hUdHlHREZ1emdEZE9IX2ZrVHNZUFBIby04cGVkdm83R1hkVHB3TFhfd0Rha3NLNW9neTdmS0hoWldVUk9PWmZFMF9vZ0g0NVRVdWVJYmF2VktBWUNpVDdUejFNckJ3SVBlMTdQdjlDN2YxNjRPM3h4cmhlX29LaWNfcmVOeExlSTJOVVNuQ01wRzhqZUl2OFZZZi1nZ3NNUWs1?oc=5",
-      "fonte": "Pikiran-Rakyat.com",
-      "categoria": "🇮🇩 Indonesia Free",
-      "canali": [
-        "Free Indonesia"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "12:30",
-      "ts": 1798025400,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Grand National most bet on sport event in 2026, smashing World Cup wagers",
       "titolo_orig": "",
       "riassunto": "",
@@ -1072,7 +1056,7 @@
       "data_str": "23/12/2026",
       "ora_str": "11:31",
       "ts": 1798021860,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "NFL: quando e dove guardare la vigilia di Natale e le partite di Natale DAL VIVO?",
@@ -1091,8 +1075,8 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Patriots vs. Chiefs FREE Live Stream (12/21) | Time, TV Channel for Monday Night Football",
-      "titolo_orig": "",
+      "titolo": "Patriots vs. Chiefs Streaming live GRATUITO (21/12) | Time, canale televisivo per il calcio del lunedì sera",
+      "titolo_orig": "Patriots vs. Chiefs FREE Live Stream (12/21) | Time, TV Channel for Monday Night Football",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1R1V01Yd3NMR2xKWlAtNFlFaGw0MWc0S3ZLZUdINW1XWjQyR3IzUkxycFhXN0ZHNGV0UXBGQ2lmNlBHX1BfQ2QxT09NTmppaXpia0VKbElsNDBrNXBqV3ptZU11amNmWndGdzd1TXdvX0VIdFM5cWJSOElqOURFUkp0UGtwVnJ2MERkMk1vVkxpWXQzOUh5N0NUcF9MUDMzSTFocEZ5Qlg4NFhDdGNnTVNwTVg0ZzMtODJYZ3FESWY?oc=5",
       "fonte": "MassLive",
@@ -1104,7 +1088,7 @@
       "data_str": "22/12/2026",
       "ora_str": "20:04",
       "ts": 1797966240,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Guida allo sport di Dubai: grandi combattimenti, calcio della Pro League, basket di Dubai e altro",
@@ -1120,6 +1104,22 @@
       "data_str": "22/12/2026",
       "ora_str": "13:40",
       "ts": 1797943209,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diretta streaming di Persijap Jepara contro Persija Jakarta oggi, guarda la BRI Super League gratuitamente su Indosiar",
+      "titolo_orig": "Live Streaming Persijap Jepara Lawan Persija Jakarta Hari Ini, Nonton Gratis BRI Super League di Indosiar",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNzllVUpMZF9LY3d2MjBRUEROcG8zVHpfaFRCTGUwclVaMmtXOHowcDVGNXl1LTdFVExwUmpLRE1JbG9OcHBwTEM3QXhFR0FtVmp5VEo3SFgwbzdCQlUxRUI4QW9IUkxGZ0k1NGVpUW5oLW9KRU1zMFBhOUNBVTViSXptZnhfTS16YTAxbjVlb3NrYjFWaTlBcWVuUF9YVi1odjlQSUM0TDVxcGI0ZThtMzlTMWloemxUN2ZBeWc0T3dlbk80ZFlqbEk3SUtTeDM0ZjFiSUhpemY3ampzZ2Fqc0lyR1NNZ1lVNlE?oc=5",
+      "fonte": "Pikiran-Rakyat.com",
+      "categoria": "🇮🇩 Indonesia Free",
+      "canali": [
+        "Free Indonesia"
+      ],
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "12:30",
+      "ts": 1797939000,
       "lingua": "Tradotta IT"
     },
     {
@@ -1139,8 +1139,8 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Jadwal Siaran Langsung Final Livoli Divisi 1 Hari Ini di MOJI, Cek Jam Tayang dan Link Streaming - Suara Merdeka",
-      "titolo_orig": "",
+      "titolo": "Programma della trasmissione in diretta finale della Livoli Division 1 oggi su MOJI, controlla gli orari degli spettacoli e i collegamenti in streaming - Suara Merdeka",
+      "titolo_orig": "Jadwal Siaran Langsung Final Livoli Divisi 1 Hari Ini di MOJI, Cek Jam Tayang dan Link Streaming - Suara Merdeka",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVNjbDlYUlhPOVkzRC10Uzd5TVBQT3JzUFJjN3kyeVNHZVMyZS1XTEZfSmtRLXEzX0hYNVNfRzk4VTNVYUdWQWd5MDAxV1lLTlZyWng1R0tLUzh4TTJ4Ylc0dktOamlsdHlUWUtCbW5ZZzVkcERyQ1pXc1ptaDloYWFERWJDZFV3ZlFqTThudExlSUVvWC01YU10YjNsU05YT0ppUnpZMzl3cThWRkdFeTR0TjBVU29VMnpkbWpJZ1hVOERUNjl4SUVMV3RUVkUwZWw2MzhrQVI1ZGdG0gHiAUFVX3lxTE1BQUxCUXFPamhHM0d6SW5LdTlNQUlmSlJPQ0Z5aU5qMTFGRlNYb0ZVSWpNdi04UW9JWGlxclFBTm5KVllEdkplcUswSWhaMVlKS0RXTVdkbWZFdjdjTFRGSGVfY3JIUEdEYVlPRnRWVFd1STdHVnFqc201dU9tRUdZbWxGSFRSRHB2VTd3U2tZX3pyS2dvdUtoVUVheG9sWjAyS1RJVktOVEhEQk5tQWxkTTE2YUZBaVM5SEVtTEpKYnNXLXFjb3NZNmROdV9JTEtCQ0RwWk5JNzcyQ25GSmxlcEE?oc=5",
       "fonte": "Suara Merdeka",
@@ -1152,7 +1152,7 @@
       "data_str": "22/12/2026",
       "ora_str": "07:55",
       "ts": 1797922500,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Guarda dal vivo | EuroLeague Basket | Besiktas x Fenerbahçe (Xsports)",
@@ -1184,11 +1184,11 @@
       "data_str": "22/12/2026",
       "ora_str": "04:55",
       "ts": 1797911729,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Sportsnet to Stream 4 NHL Showcase Events on YouTube in Canada",
-      "titolo_orig": "",
+      "titolo": "Sportsnet trasmetterà in streaming 4 eventi vetrina NHL su YouTube in Canada",
+      "titolo_orig": "Sportsnet to Stream 4 NHL Showcase Events on YouTube in Canada",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KcENka0k2Y19qYTBsb1NPbFBXdFlWSWxmM1dqRDVaZW9xaDhaVjdVa3kwZ1d4MDFzVWpjUloyc1ZJMUsxRWR3X1hqNlQ0V2xRMFVqWlJXSXJZMnlURTFQZ244NHVOMldEVmo1TnRkTWJNLTdLVEE5dXhKMGVOZw?oc=5",
       "fonte": "iPhone in Canada",
@@ -1200,7 +1200,7 @@
       "data_str": "21/12/2026",
       "ora_str": "09:00",
       "ts": 1797840000,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "A1 volley femminile oggi in tv: orari partite 20 dicembre, canali, streaming",
@@ -1216,7 +1216,7 @@
       "data_str": "20/12/2026",
       "ora_str": "09:00",
       "ts": 1797753600,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Programma sportivo di questa domenica, 20 dicembre 2026",
@@ -1248,7 +1248,7 @@
       "data_str": "19/12/2026",
       "ora_str": "22:12",
       "ts": 1797714764,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "TNT Sports definisce le prime trasmissioni della Copa Sudamericana su YouTube; vedi date e orari",
@@ -1280,7 +1280,7 @@
       "data_str": "17/12/2026",
       "ora_str": "09:00",
       "ts": 1797494400,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Il TDT propone due serate di calcio gratis con Barcellona e Valencia in Copa del Rey",
@@ -1424,7 +1424,7 @@
       "data_str": "11/12/2026",
       "ora_str": "09:00",
       "ts": 1796976000,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Pattinaggio, basket, tennis, atletica, ciclocross: tanti sport in diretta questo fine settimana al NOS",
@@ -1456,22 +1456,6 @@
       "data_str": "07/12/2026",
       "ora_str": "09:00",
       "ts": 1796630400,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "SBT e TNT Sports comunicano il programma delle trasmissioni del 6° turno di Champions League",
-      "titolo_orig": "SBT e TNT Sports divulgam agenda de transmissões da 6ª rodada da Champions League",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlUtel8yOXpfWkNmN2FTTTA3dTVETVVBZXBJbUNELVZpV2w3QktiMVhYX1RRUldveWliZDlvTHlIeEZDc0daUEI3eUpvc0ZGckpSQUdtZ0dSWmRKVng3M3JKbDhQeFBqQlpUSDVvNXpxaEhrSHRiZUdhakoxZTBOUDBFQjlmZXNtVUpEWVVuZ3RRdE84M25ZVDRwQUNYN20wSE5Bd0FLOGZlMmU0dlNqZjdLZzJvaDVUTkhJVzJ4MFZ6ZU9Sc3FBRlctTGJ6SGlvZXotbHJnT2F1ZElFMEE?oc=5",
-      "fonte": "Portal Mídia Esporte",
-      "categoria": "🇧🇷 TNT / ESPN / Jovem Pan YT",
-      "canali": [
-        "TNT/ESPN/JP BR (YT)"
-      ],
-      "italia": false,
-      "data_str": "03/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796284800,
       "lingua": "Tradotta IT"
     }
   ]
