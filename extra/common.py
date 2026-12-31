@@ -39,9 +39,14 @@ _THREAD_LOCAL = threading.local()
 _PREVIEW_LOCK = threading.Lock()
 _DECODE_SEMAPHORE = threading.Semaphore(3)
 
+
+def has_pro_translator():
+    return bool((os.environ.get("DEEPL_API_KEY") or "").strip() or (os.environ.get("GEMINI_API_KEY") or "").strip())
+
+
 _ITALIA_HIGHLIGHT_RE = re.compile(
     r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|figc|fipav|fip\b|fis\b|fci\b|fise\b|"
-    r"fijlkam|fitet|fipe|fic\b|federnuoto|federscherma|federhandball|federugby|federciclismo|crickitalia|f\.i\.n\.|fir\b|figh\b|fibs\b|fih\b|"
+    r"fijlkam|fitet|fipe|fic\b|federnuoto|federscherma|federhandball|federugby|federciclismo|crickitalia|fir\b|figh\b|fibs\b|fih\b|"
     r"serie\s*a2?|serie\s*b|coppa\s+italia|supercoppa\s+italiana|rai\s*(?:sport|1|2|3|play)?|mediaset|tv8|"
     r"sky\s+italia|dazn\s+italia|sportitalia|supertennis|corriere\s+dello\s+sport|lba|lbatv|superlega|settebello|setterosa|"
     r"italrugby|italbasket|italvolley|italnuoto|nazionale\s+italiana|"
@@ -51,13 +56,10 @@ _ITALIA_HIGHLIGHT_RE = re.compile(
     r"virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|dinamo\s+sassari|aquila\s+trento|trento|"
     r"varese|trieste|trapani|cremona|reggio\s+emilia|treviso|udine|bc\s+roma|maxima\s+roma|virtus\s+roma|banchi|magro|schio|pesaro|forl[ìi]|cividale|avellino|"
     r"galbiati|scariolo|trinchieri|messina|poeta|spagnolo|procida|tonut|melli|pajola|polonara|spissu|mannion|ricci|fontecchio|banchero|gallinari|"
-    r"benetton|zebre|petrarca|rovigo|viadana|valorugby|"
-    r"conegliano|scandicci|novara|chieri|civitanova|lube|perugia|piacenza|vero\s+volley|millenium|cisterna|cuneo|padova|prata|"
+    r"benetton|zebre|petrarca|rovigo|viadana|valorugby|conegliano|scandicci|novara|chieri|civitanova|lube|perugia|piacenza|vero\s+volley|millenium|cisterna|cuneo|padova|prata|"
     r"velasco|de\s+giorgi|egonu|antropova|orro|sylla|danesi|fahr|cambi|nervini|giovannini|piomboni|bracchi|"
     r"giannelli|michieletto|lavia|balaso|roman[òo]|galassi|bottolo|sbertoli|bovolenta|rychlicki|sanguinetti|"
-    r"pro\s+recco|an\s+brescia|rn\s+savona|savona|posillipo|ortigia|de\s+akker|sis\s+roma|ekipe|"
-    r"cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|erice|"
-    r"bolzano|ancona|montichiari|bormio|cortina|firenze|milano|genova|bergamo|pisano|trentino|friulano|carrarino|lucano|romagnolo|"
+    r"pro\s+recco|an\s+brescia|rn\s+savona|savona|posillipo|ortigia|de\s+akker|sis\s+roma|ekipe|cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|erice|"
     r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|bagnis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci|"
@@ -66,26 +68,7 @@ _ITALIA_HIGHLIGHT_RE = re.compile(
     re.I,
 )
 
-_ITALIA_STRONG_RE = re.compile(
-    r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s+team|nazionale\s+italiana|settebello|setterosa|"
-    r"italrugby|italbasket|italvolley|italnuoto|crickitalia|"
-    r"serie\s*a2?|serie\s*b|coppa\s+italia|supercoppa\s+italiana|lba|lbatv|lnp|superlega|serie\s*a\s+gold|serie\s*a\s*[eé]lite|"
-    r"fidal|fisi|federnuoto|federscherma|federhandball|federugby|federciclismo|fci|fipav|fip|figh|fir|fibs|fisg|coni|"
-    r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
-    r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|battocletti|crippa|tamberi|jacobs|furlani|"
-    r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|macchi|marini|"
-    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|"
-    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|ducati|aprilia|"
-    r"galbiati|scariolo|trinchieri|messina|poeta|banchi|magro|spagnolo|procida|tonut|melli|pajola|polonara|spissu|mannion|ricci|fontecchio|banchero|"
-    r"velasco|de\s+giorgi|egonu|antropova|orro|sylla|danesi|fahr|cambi|nervini|giovannini|piomboni|bracchi|"
-    r"giannelli|michieletto|lavia|balaso|roman[òo]|galassi|bottolo|sbertoli|bovolenta|rychlicki|sanguinetti|"
-    r"virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|cant[ùu]|pistoia|trieste|reggio\s+emilia|"
-    r"trento|venezia|treviso|udine|bc\s+roma|maxima\s+roma|virtus\s+roma|schio|varese|pesaro|forl[ìi]|milano-cortina|"
-    r"benetton\s+rugby|benetton|zebre|petrarca|rovigo|viadana|pro\s+recco|an\s+brescia|rn\s+savona|vero\s+volley|millenium|conegliano|scandicci|perugia|civitanova|modena|piacenza|cisterna|cuneo|"
-    r"juventus|juve|inter|milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|calcio\s+como|como\s+1907|il\s+como|del\s+como|al\s+como|"
-    r"parma|genoa|cagliari|udinese|verona|lecce|pisa|sampdoria|mantova|palermo|monza|avellino|carrarese|juve\s+stabia|cassano\s+magnago|erice|sassari|brixen)\b",
-    re.I,
-)
+_ITALIA_STRONG_RE = _ITALIA_HIGHLIGHT_RE
 
 _STOPWORDS = {
     "il", "lo", "la", "i", "gli", "le", "di", "del", "della", "dei", "degli", "delle", "da", "dal", "in", "nel",
@@ -106,9 +89,12 @@ BAD_TRANSL_CACHE_VALUES = {
 _BAD_CACHE_SUBSTR_RE = re.compile(
     r"(?:rotowire\.com\s+per\s+ulteriori|antipasto\s+previsto|guardia\s+della\s+porta|eccoci\s+qui!|artemi\s+shooter|"
     r"lista\s+degli\s+sfortunati|lista\s+sfortunati|potenziali\s+bersagli\s+cablati|il\s+pi[uù]\s+grande\s+scambio|"
-    r"diverse\s+line\s+in\s+victory|partenza/sedenza|mine\s+antiuomo|giochi\s+di\s+bocce|"
-    r"obiettivi\s+commerciali|discorsi\s+commerciali|lucca\s+al\s+genova|"
+    r"partenza/sedenza|mine\s+antiuomo|giochi\s+di\s+bocce|obiettivi\s+commerciali|discorsi\s+commerciali|lucca\s+al\s+genova|"
+    r"altri\s+scambio|di\s+non\s+segnalare|carta\s+wild|l['’]offesa\s+di|nello\s+roster|"
+    r"dei\s+senatori|i\s+senatori|tra\s+i\s+lupi|mitigatore\s+in|nelle\s+sparatorie|la\s+williams\s+ottiene|"
+    r"lo\s+trade\s+deadline|lo\s+winter\s+classic|lo\s+pro\s+bowl|dello\s+pro\s+bowl|"
     r"potenziali\s+clienti|ormeggi\s+post-stagionali|ormeggi\s+playoff|parate\s+in\s+cambio|"
+    r"\bgli\s+(?:bengals|ravens|celtics|broncos|rams|pacers|lightning|wizards|bills|packers|chiefs|kings|leafs|maple\s+leafs|sharks|dodgers)\b|"
     r"\b(?:lo|dello|allo|nello|sullo)\s+(?:warriors|lakers|celtics|knicks|nets|bulls|bucks|sixers|76ers|clippers|"
     r"suns|mavericks|mavs|rockets|pelicans|heat|magic|cavaliers|cavs|nuggets|jazz|kings|hawks|raptors|blazers|"
     r"grizzlies|pistons|pacers|hornets|spurs|thunder|timberwolves|wolves|bills|chargers|commanders|wizards|giants|saints|"
@@ -123,19 +109,14 @@ OUTLET_TAIL_RE = re.compile(
     r"calcio\s+e\s+finanza|sporteconomy|dday(?:\.it)?|dwdl|digital\s*fernsehen|quotenmeter|l['’]?[eé]quipe|rmc\s*sport|"
     r"reuters|bbc|sky\s+sports|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|the\s+ringer|hoops\s+rumors|"
     r"2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|"
-    r"sportico|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|free\s+press\s+journal|"
-    r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|sportmediaset|tuttomercatoweb|tmw|calciomercato\.com|alfredo\s+pedull[aà]|"
-    r"rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|neveitalia|cyclingnews|tuttobiciweb|spaziociclismo|"
-    r"huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|trashtalk|play\.?it\s*usa|nba\s*passion|ran\.de|sport1|spox|kicker|"
-    r"daily\s+faceoff|fangraphs|baseball\s+prospectus|pitcher\s+list|backdoorpodcast(?:\.com)?|"
-    r"lega\s+basket\s+serie\s+a|sports\s+illustrated|gigantes\s+del\s+basket|basketeurope|bolavip|tribunnews|mind-?rakyat|pikiran-?rakyat|"
+    r"sportico|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|sportmediaset|"
+    r"tuttomercatoweb|tmw|calciomercato\.com|alfredo\s+pedull[aà]|rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|"
+    r"neveitalia|cyclingnews|tuttobiciweb|spaziociclismo|huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|trashtalk|play\.?it\s*usa|nba\s*passion|"
+    r"ran\.de|sport1|spox|kicker|daily\s+faceoff|fangraphs|baseball\s+prospectus|pitcher\s+list|backdoorpodcast(?:\.com)?|"
+    r"lega\s+basket\s+serie\s+a|sports\s+illustrated|gigantes\s+del\s+basket|basketeurope|bolavip|tribunnews|pikiran-?rakyat|"
     r"cbs\s+sports|nbc\s+sports|fox\s+sports|volley\s*news|gianluca\s+di\s+marzio|nicol[oò]\s+schira|fabrizio\s+romano|matteo\s+moretto|"
-    r"the\s+real\s+champs|madrid\s+universal|calcionapoli24|notizie\s+napoli\s+calcio|napoli\s+magazine|radio\s+rossonera|voce\s+giallorossa|giallorossi\.net|"
-    r"pianeta\s*basket|sportando|rotowire|fantasypros|rotoballer|fftoday|indian\s+television|sportsmint|profootballtalk|abema\s*times|"
-    r"kompas|bolasport|detik|geo\s+super|ary\s+news|dawn|pptv|daily\s+star|channel\s*news\s*asia|cord\s*cutters|"
-    r"isportconnect|sport\s+industry|broadcastpro|sportbuzzbusiness|mirror\s+us|empire\s+of\s+the\s+kop|suara\s+merdeka|"
-    r"antenados\s+na\s+tv|dazn\s+notizie|footballr\.at|footballtransfers|livescore|caughtoffside|teamtalk|the\s+scottish\s+sun|sbk|"
-    r"diario\s+de\s+santiago|la\s+opini[oó]n\s+de\s+m[aá]laga|l['’]opinione\s+di\s+malaga|pianeta\s+serie\s+b|augsburger\s+allgemeine|xataka\s+smart\s+home|estenerife|maistecnologia|la\s+nueva\s+tendencia|la\s+nuova\s+tendenza)",
+    r"pianeta\s*basket|sportando|rotowire|fantasypros|rotoballer|fftoday|profootballtalk|abema\s*times|kompas|bolasport|detik|"
+    r"isportconnect|broadcastpro|sportbuzzbusiness|suara\s+merdeka|dazn\s+notizie|footballr\.at|pianeta\s+serie\s+b|augsburger\s+allgemeine)",
     re.I,
 )
 
@@ -179,145 +160,90 @@ _NON_NAME_HEADS = {
     "nfl", "nba", "mlb", "nhl", "ncaa", "wnba", "cfb", "breaking", "update", "updates", "injury", "injuries",
     "trade", "trades", "fantasy", "report", "reports", "source", "sources", "preview", "recap", "analysis",
     "stats", "week", "watch", "live", "video", "podcast", "free", "official", "confirmed", "exclusive",
-    "mercato", "basket", "volley", "tennis", "ciclismo", "notice", "note", "notes", "more", "latest",
-    "inside", "why", "how", "top", "who", "what", "where", "when", "here", "transfer", "transfers",
-    "diritti", "news", "flash", "rapid", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday",
-    "sunday", "quick", "final", "round", "game", "playoffs", "draft", "deadline", "morning", "evening",
-    "fantasy football", "fantasy basketball", "fantasy hockey", "fantasy baseball", "breaking news", "latest news",
-    "trade deadline", "injury update", "injury report", "power rankings", "start sit",
-    "the bounce", "nfl wake-up call", "pro bowl", "world juniors", "here we go", "outgoing", "best of bp",
+    "mercato", "basket", "volley", "tennis", "ciclismo", "sunday notes", "game preview", "the bounce",
+    "power rankings", "injury report", "injury update", "trade deadline", "pro bowl", "world juniors",
 }
 
 _PROTECT_LEADING_NAME_RE = re.compile(
     r"^([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+(?:\s+(?:[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+|de|del|la|van|von|Jr\.|Sr\.|II|III|IV)){1,3})\s*:"
 )
 
-# Ogni sostituzione pre-traduzione viene TOKENIZZATA così Google Translate non la storpia mai più!
-_PRE_REWRITES_EN = [
-    (r"\bwaiv(?:e|er)\s+wire\s+pickups?\b", "obiettivi al waiver wire"),
-    (r"\bwaiv(?:e|er)\s+wire\s+targets?\b", "obiettivi al waiver wire"),
-    (r"\bwaiv(?:e|er)\s+wire\b", "waiver wire"),
-    (r"\boff\s+(?:the\s+)?injury\s+report\b", "disponibile (fuori dal report infortuni)"),
-    (r"\bon\s+injured\s+reserve\b", "in lista infortunati (IR)"),
-    (r"\boff\s+injured\s+reserve\b", "dalla lista infortunati (IR)"),
-    (r"\binjured\s+reserve\b", "lista infortunati (IR)"),
-    (r"\btrade\s+targets?\b", "obiettivi di scambio"),
-    (r"\btrade\s+talks?\b", "voci di scambio"),
-    (r"\btrade\s+rumors?\b", "voci di scambio"),
-    (r"\btrade\s+value\b", "valore di scambio"),
-    (r"\btrade\s+impact\b", "impatto dello scambio"),
-    (r"\btrade\s+candidates?\b", "candidati a uno scambio"),
-    (r"\bblockbuster\s+trade\b", "maxi-scambio"),
-    (r"\bmock\s+trade\b", "ipotesi di scambio"),
-    (r"\btraded\b", "ceduto in uno scambio"),
-    (r"\btrade\b", "scambio"),
-    (r"\bplayoff\s+berths?\b", "posti ai playoff"),
-    (r"\bpostseason\s+berths?\b", "posti ai playoff"),
-    (r"\bplayoff\s+picture\b", "quadro playoff"),
-    (r"\bbowl\s+games?\b", "Bowl"),
-    (r"\bdraft\s+prospects?\b", "prospetti del Draft"),
-    (r"\bprospects?\b", "prospetti"),
-    (r"\blineup\s+landmines?\b", "rischi di formazione"),
-    (r"\bsmash\s+starts?\b", "scelte top di giornata"),
-    (r"\bwho\s+should\s+i\s+start\b", "chi schierare"),
-    (r"\bstart\s*(?:/|and|,)\s*sit\b|\bstart\s*'em,?\s*sit\s*'em\b", "Start/Sit"),
-    (r"\bmust-?start\b", "titolare fisso"),
-    (r"\bmust-?sit\b", "da lasciare in panchina"),
-    (r"\bmust-?add\b", "priorità al waiver wire"),
-    (r"\bcut\s+list\b", "lista tagli"),
-    (r"\bbench\s+stash(?:es)?\b", "colpo da panchina"),
-    (r"\bgame-?time\s+decision\b", "decisione pre-partita (GTD)"),
-    (r"\bday-?to-?day\b", "valutato giorno per giorno"),
-    (r"\bweek-?to-?week\b", "valutato settimana per settimana"),
-    (r"\bruled\s+out\b", "dichiarato indisponibile"),
-    (r"\bruled\s+in\b", "dichiarato disponibile"),
-    (r"\bquestionable\b", "in dubbio"),
-    (r"\bdoubtful\b", "improbabile"),
-    (r"\bfull\s+practice\b", "allenamento completo"),
-    (r"\blimited\s+(?:in\s+)?practice\b", "allenamento limitato"),
-    (r"\bdid\s+not\s+practice\b|\bno\s+practice\b", "nessun allenamento"),
-    (r"\bminutes?\s+restriction\b", "limitazione di minuti"),
-    (r"\bshut(?:s)?\s+down\b", "ferma"),
-    (r"\bshootouts?\b", "rigori (shootout)"),
-    (r"\bin\s+return\b", "al rientro"),
-    (r"\bpoints?\s+mark\b", "punti in carriera"),
-    (r"\brelievers?\b", "rilievo"),
-    (r"\bholds?\s+off\b", "supera di misura"),
-    (r"\bon\s+the\s+hot\s+seat\b", "a rischio esonero"),
-    (r"\(\s*head\s*\)", "(testa)"),
-    (r"\(\s*back\s*\)", "(schiena)"),
-    (r"\bfree-?to-?air\b", "in chiaro"),
-    (r"\bmedia\s+rights\b", "diritti TV e media"),
-    (r"\bbroadcast(?:ing)?\s+rights\b", "diritti televisivi"),
-    (r"\brights\s+deal\b", "accordo sui diritti TV"),
-    (r"\bcommercial\s+deal\b", "accordo commerciale"),
-    (r"\bsublicen[cs]e\b", "sublicenza"),
-    (r"\bcarriage\s+deal\b", "accordo di distribuzione"),
-    (r"\bFAST\s+channel\b", "canale FAST"),
-]
-_PRE_REWRITES_FR = [
-    (r"\bs['’]offre\b", "si aggiudica"),
-    (r"\bdroits\s+t[ée]l[ée]\b", "diritti TV"),
-    (r"\ben\s+clair\b", "in chiaro"),
+# Disambiguazione IN INGLESE prima di Google GTX (zero parole italiane mescolate!)
+_EN_DISAMBIG = [
+    (r"(?<!Ottawa )\bSenators\b", "Ottawa Senators"),
+    (r"(?<!Timber)\bWolves\b", "Timberwolves"),
+    (r"(?<!Maple )\bLeafs\b", "Maple Leafs"),
+    (r"\bCavs\b", "Cavaliers"),
+    (r"\bMavs\b", "Mavericks"),
+    (r"\bBucs\b", "Buccaneers"),
+    (r"\brelievers?\b", "relief pitcher"),
+    (r"\bshootouts?\b", "penalty shootout"),
+    (r"\bto\s+not\s+report\b", "to stay away from the team"),
+    (r"\bwild\s+card\s+spot\b", "wild-card playoff spot"),
+    (r"\blineup\s+landmines?\b", "risky lineup picks"),
+    (r"\bwho\s+should\s+i\s+start\b", "best players to start"),
+    (r"\bplayoff\s+berths?\b", "playoff spots"),
+    (r"\bpostseason\s+berths?\b", "playoff spots"),
+    (r"\bon\s+the\s+hot\s+seat\b", "facing firing pressure"),
+    (r"\bholds?\s+off\b", "narrowly beats"),
+    (r"\bpoints?\s+mark\b", "career points"),
+    (r"\bwaiv(?:e|er)\s+wire\s+targets?\b", "waiver-wire additions"),
+    (r"\bwaiv(?:e|er)\s+wire\b", "waiver-wire"),
+    (r"\bblockbuster\s+trade\b", "major player swap"),
+    (r"\bmock\s+trade\b", "hypothetical player swap"),
+    (r"\btrade\s+targets?\b", "swap targets"),
+    (r"\bother\s+trades?\b", "other swaps"),
 ]
 
-_PROTECT_TERMS = [
+# Solo sigle e brand davvero invariabili vengono tokenizzati
+_INVAR_TOKENS = [
     (r"\bHere\s+we\s+go\b", "Here we go"),
-    (r"\bStart/Sit\b", "Start/Sit"),
+    (r"\bStart\s*(?:/|,|and)\s*Sit\b", "Start/Sit"),
     (r"\btrade\s+deadline\b", "trade deadline"),
-    (r"\bwaiver\s+wire\b", "waiver wire"),
+    (r"\bwaiver[-\s]+wire\b", "waiver wire"),
     (r"\bpower\s+play\b", "power play"),
-    (r"\bpenalty\s+kill\b", "penalty kill"),
-    (r"\bplay-?in\b", "Play-In"),
-    (r"\bpower\s+rankings?\b", "Power Rankings"),
-    (r"\bstarting\s+pitcher\b", "starting pitcher"),
-    (r"\bbullpen\b", "bullpen"),
-    (r"\bshutout\b", "shutout"),
-    (r"\bhat\s+trick\b", "hat trick"),
-    (r"\btouchdowns?\b", "touchdown"),
-    (r"\bfield\s+goals?\b", "field goal"),
-    (r"\bpick-?six\b", "pick-six"),
-    (r"\bhome\s+runs?\b", "home run"),
-    (r"\bfumbles?\b", "fumble"),
-    (r"\bsacks?\b", "sack"),
-    (r"\broster\b", "roster"),
-    (r"\bhandcuffs?\b", "handcuff"),
-    (r"\bsleepers?\b", "sleeper"),
-    (r"\bstreamers?\b", "streamer"),
-    (r"\bSuperflex\b", "Superflex"),
-    (r"\bHalf-?PPR\b", "Half-PPR"),
-    (r"\bFull-?PPR\b", "Full-PPR"),
-    (r"\bPPR\b", "PPR"),
-    (r"\bFAAB\b", "FAAB"),
-    (r"\bDynasty\b", "Dynasty"),
-    (r"\bD/ST\b", "D/ST"),
-    (r"\bStatcast\b", "Statcast"),
-    (r"\bxwOBA\b", "xwOBA"),
-    (r"\bWHIP\b", "WHIP"),
-    (r"\bGTD\b", "GTD"),
-    (r"\bDNP\b", "DNP"),
-    (r"\bIR\b", "IR"),
-    (r"\bMCL\b", "MCL"),
-    (r"\bACL\b", "ACL"),
-    (r"\bLCL\b", "LCL"),
-    (r"\bPCL\b", "PCL"),
-    (r"\bbuy-?low\b", "buy-low"),
-    (r"\bsell-?high\b", "sell-high"),
-    (r"\bWorld\s+Juniors?\b", "World Juniors"),
+    (r"\bPower\s+Rankings?\b", "Power Rankings"),
     (r"\bWinter\s+Classic\b", "Winter Classic"),
     (r"\bPro\s+Bowl\b", "Pro Bowl"),
     (r"\bAll-?Star\b", "All-Star"),
     (r"\bHall\s+of\s+Fame\b", "Hall of Fame"),
-    (r"\bFree\s+Agenc(?:y|ies)\b", "Free Agency"),
-    (r"\bFree\s+Agents?\b", "Free Agent"),
-    (r"\b(?:Genoa|DAZN|ABEMA|TVer|Caz[ée]TV|Canal\s+GOAT|Xsports|GE\s+TV|SportyNet|Eurovision\s+Sport|Sky\s+Sports|TNT\s+Sports|RotoWire|RotoBaller|FantasyPros|FFToday|FanGraphs|Baseball\s+Prospectus|Daily\s+Faceoff|CBS\s+Sports|ESPN|BBC|ITV)\b", None),
-    (rf"\b(?:{_US_TEAMS_ALT})\b", None),
+    (r"\bWorld\s+Juniors?\b", "World Juniors"),
+    (r"\bPPR\b", "PPR"),
+    (r"\bFAAB\b", "FAAB"),
+    (r"\bGTD\b", "GTD"),
+    (r"\bIR\b", "IR"),
+    (r"\bGenoa\b", "Genoa"),
 ]
 
-_TEAM_ARTICLE_RE = re.compile(
-    rf"\b(lo|il|la|dello|del|della|allo|al|alla|nello|nel|nella|sullo|sul|sulla|dallo|dal|dalla)\s+({_US_TEAMS_ALT})\b",
+_ART_PLUR_MAP = {
+    "il": ("i", "gli"), "lo": ("i", "gli"), "la": ("i", "gli"), "i": ("i", "gli"), "gli": ("i", "gli"), "le": ("i", "gli"),
+    "del": ("dei", "degli"), "dello": ("dei", "degli"), "della": ("dei", "degli"), "dei": ("dei", "degli"), "degli": ("dei", "degli"),
+    "al": ("ai", "agli"), "allo": ("ai", "agli"), "alla": ("ai", "agli"), "ai": ("ai", "agli"), "agli": ("ai", "agli"),
+    "nel": ("nei", "negli"), "nello": ("nei", "negli"), "nella": ("nei", "negli"), "nei": ("nei", "negli"), "negli": ("nei", "negli"),
+    "sul": ("sui", "sugli"), "sullo": ("sui", "sugli"), "sulla": ("sui", "sugli"), "sui": ("sui", "sugli"), "sugli": ("sui", "sugli"),
+    "dal": ("dai", "dagli"), "dallo": ("dai", "dagli"), "dalla": ("dai", "dagli"), "dai": ("dai", "dagli"), "dagli": ("dai", "dagli"),
+}
+
+_TEAM_ART_RE = re.compile(
+    rf"\b(il|lo|la|i|gli|le|del|dello|della|dei|degli|al|allo|alla|ai|agli|nel|nello|nella|nei|negli|sul|sullo|sulla|sui|sugli|dal|dallo|dalla|dai|dagli)\s+({_US_TEAMS_ALT})\b",
     re.I,
 )
+_CITY_TEAM_ART_RE = re.compile(
+    rf"\b(il|lo|la|del|dello|della|al|allo|alla|nel|nello|nella|sul|sullo|sulla|dal|dallo|dalla)\s+((?:New\s+York|New\s+England|New\s+Orleans|New\s+Jersey|Los\s+Angeles|San\s+Francisco|San\s+Antonio|San\s+Diego|Golden\s+State|Tampa\s+Bay|Kansas\s+City|Green\s+Bay|Las\s+Vegas|Utah|Oklahoma\s+City|Salt\s+Lake|Colorado|Minnesota|Detroit|Chicago|Boston|Buffalo|Denver|Seattle|Miami|Houston|Dallas|Atlanta|Arizona|Philadelphia|Pittsburgh|Baltimore|Cleveland|Cincinnati|Tennessee|Indianapolis|Jacksonville|Carolina|Washington|Toronto|Montreal|Ottawa|Vancouver|Calgary|Edmonton|Memphis|Charlotte|Milwaukee|Brooklyn|Sacramento|Phoenix|Portland|Indiana|Orlando|Nashville)\s+(?:{_US_TEAMS_ALT}))\b",
+    re.I,
+)
+_VERB_SG_TO_PL = [
+    ("ha", "hanno"), ("è", "sono"), ("può", "possono"), ("deve", "devono"), ("sta", "stanno"), ("fa", "fanno"),
+    ("va", "vanno"), ("dice", "dicono"), ("cerca", "cercano"), ("vuole", "vogliono"), ("segue", "seguono"),
+    ("segua", "seguano"), ("consente", "consentono"), ("concede", "concedono"), ("effettua", "effettuano"),
+    ("ottiene", "ottengono"), ("sospende", "sospendono"), ("piazza", "piazzano"), ("elenca", "elencano"),
+    ("adotta", "adottano"), ("mantiene", "mantengono"), ("attiva", "attivano"), ("si muove", "si muovono"),
+]
+_VERB_PL_RE = re.compile(
+    rf"\b({_US_TEAMS_ALT})\s+(" + "|".join(re.escape(sg) for sg, _ in _VERB_SG_TO_PL) + r")\b",
+    re.I,
+)
+_VERB_PL_MAP = dict(_VERB_SG_TO_PL)
 
 FREE_PROG_KW_RE = re.compile(
     r"(?:\b(?:gratis|gratuit[oaie]?|gratuitement|en\s+abierto|in\s+chiaro|kostenlos|frei\s+empfangbar|"
@@ -349,42 +275,35 @@ BIG_COMP_RE = re.compile(
 _CONSENT_HOST_RE = re.compile(r"(?:news\.google\.com|consent\.google\.|accounts\.google\.|privacy\.|cookie)", re.I)
 
 
+def _is_gli_word(word):
+    w = word.lower().strip()
+    if w.startswith(("sh", "th", "ph", "ch", "wh")):
+        return False
+    return bool(re.match(r"^(?:[aeiou]|s[bcdfglmnprtvw]|z|ps|gn|x)", w))
+
+
+def _pick_plur_art(art, next_word):
+    pair = _ART_PLUR_MAP.get(art.lower())
+    if not pair:
+        return art
+    out = pair[1] if _is_gli_word(next_word) else pair[0]
+    return out.capitalize() if art[0].isupper() else out
+
+
 def _fix_italian_articles(text):
-    def _is_gli_word(word):
-        w = word.lower()
-        return bool(re.match(r"^(?:[aeiou]|s[bcdfglmnprtvw]|z|ps|gn|x)", w))
+    t = _CITY_TEAM_ART_RE.sub(lambda m: f"{_pick_plur_art(m.group(1), m.group(2))} {m.group(2)}", text)
+    t = _TEAM_ART_RE.sub(lambda m: f"{_pick_plur_art(m.group(1), m.group(2))} {m.group(2)}", t)
+    t = _VERB_PL_RE.sub(lambda m: f"{m.group(1)} {_VERB_PL_MAP.get(m.group(2).lower(), m.group(2))}", t)
 
-    def _repl(m):
-        art, team = m.group(1), m.group(2)
-        low_a = art.lower()
-        is_gli = _is_gli_word(team)
-        mapping = {
-            "lo": "gli" if is_gli else "i",
-            "il": "gli" if is_gli else "i",
-            "la": "gli" if is_gli else "i",
-            "dello": "degli" if is_gli else "dei",
-            "del": "degli" if is_gli else "dei",
-            "della": "degli" if is_gli else "dei",
-            "allo": "agli" if is_gli else "ai",
-            "al": "agli" if is_gli else "ai",
-            "alla": "agli" if is_gli else "ai",
-            "nello": "negli" if is_gli else "nei",
-            "nel": "negli" if is_gli else "nei",
-            "nella": "negli" if is_gli else "nei",
-            "sullo": "sugli" if is_gli else "sui",
-            "sul": "sugli" if is_gli else "sui",
-            "sulla": "sugli" if is_gli else "sui",
-            "dallo": "dagli" if is_gli else "dai",
-            "dal": "dagli" if is_gli else "dai",
-            "dalla": "dagli" if is_gli else "dai",
-        }
-        new_a = mapping.get(low_a, art)
-        if art[0].isupper():
-            new_a = new_a.capitalize()
-        return f"{new_a} {team}"
-
-    t = _TEAM_ARTICLE_RE.sub(_repl, text)
     fixes = [
+        (r"\b(?:lo|il)\s+trade\s+deadline\b", "la trade deadline"),
+        (r"\b(?:dello|del)\s+trade\s+deadline\b", "della trade deadline"),
+        (r"\blo\s+Winter\s+Classic\b", "il Winter Classic"),
+        (r"\bdello\s+Winter\s+Classic\b", "del Winter Classic"),
+        (r"\b(?:lo|il)\s+Pro\s+Bowl\b", "il Pro Bowl"),
+        (r"\bdello\s+Pro\s+Bowl\b", "del Pro Bowl"),
+        (r"\bnello\s+roster\b", "nel roster"),
+        (r"\blo\s+roster\b", "il roster"),
         (r"\b(?:lo|il)\s+qualificazione\s+playoff\b", "la qualificazione playoff"),
         (r"\b(?:il|gli)\s+diritti\s+TV\b", "i diritti TV"),
         (r"\blista\s+degli\s+sfortunati\b", "lista infortunati"),
@@ -395,6 +314,17 @@ def _fix_italian_articles(text):
         (r"\bgiochi\s+di\s+bocce\b", "Bowl"),
         (r"\bormeggi\s+post-stagionali\b", "posti ai playoff"),
         (r"\bormeggi\s+playoff\b", "posti ai playoff"),
+        (r"\bcarta\s+wild\b", "wild card"),
+        (r"\bl['’]offesa\s+di\b", "l'attacco di"),
+        (r"\boffesa\s+di\b", "attacco di"),
+        (r"\baltri\s+scambio\b", "altri scambi"),
+        (r"\buno\s+maxi-scambio\b", "un maxi-scambio"),
+        (r"\bdi\s+non\s+segnalare\b", "di non presentarsi"),
+        (r"\bmitigatore\b", "rilievo"),
+        (r"\bsparatorie\b", "rigori"),
+        (r"\b(?:dei|i)\s+senatori\b", "degli Ottawa Senators"),
+        (r"\btra\s+i\s+Lupi\b", "tra i Timberwolves"),
+        (r"\bla\s+Williams\s+ottiene\b", "Williams ottiene"),
         (r"\bpartenza/sedenza\b", "Start/Sit"),
         (r"\bChi\s+dovrei\s+iniziare\b", "Chi schierare"),
         (r"\bChi\s+dovrei\s+sedermi\b", "Chi lasciare in panchina"),
@@ -406,13 +336,57 @@ def _fix_italian_articles(text):
         (r"\bfornito\s+quattro\s+valide\b", "messo a segno quattro cariche (hits)"),
         (r"\bpropone\s+i\s+Mondiali\b", "si aggiudica i Mondiali"),
         (r"\bLucca\s+al\s+Genova\b", "Lucca al Genoa"),
-        (rf"\b({_US_TEAMS_ALT})\s+ha\b", r"\1 hanno"),
-        (rf"\b({_US_TEAMS_ALT})\s+è\s+andat[oa]\b", r"\1 sono andati"),
-        (rf"\b({_US_TEAMS_ALT})\s+sospende\b", r"\1 sospendono"),
+        (r"\bil\s+franchise\b", "la franchigia"),
+        (r"\bdel\s+franchise\b", "della franchigia"),
+        (r"\bdi\s+se\s+i\s+senatori\b", "degli Ottawa Senators"),
+        (r"\bdagli\s+Senators\b", "dagli Ottawa Senators"),
+        (r"\bè\s+andata\s+a\s+segno\s+il\s+swap\b", "si è concluso lo scambio"),
+        (r"\bswap\b", "scambio"),
     ]
     for pat, repl in fixes:
         t = re.sub(pat, repl, t, flags=re.I)
     return t
+
+
+def _translate_deepl(txt, api_key):
+    url = "https://api-free.deepl.com/v2/translate" if api_key.endswith(":fx") else "https://api.deepl.com/v2/translate"
+    try:
+        r = requests.post(
+            url,
+            headers={"Authorization": f"DeepL-Auth-Key {api_key}", "Content-Type": "application/json"},
+            json={"text": [txt[:1500]], "target_lang": "IT"},
+            timeout=10,
+        )
+        if r.status_code == 200:
+            tr = ((r.json().get("translations") or [{}])[0]).get("text") or ""
+            return html_lib.unescape(re.sub(r"\s+", " ", tr).strip())
+    except Exception:
+        pass
+    return ""
+
+
+def _translate_gemini(txt, api_key):
+    model = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    prompt = (
+        "Traduci il seguente testo sportivo in italiano giornalistico naturale, fluido e corretto. "
+        "Mantieni invariati i nomi di atleti, allenatori e squadre USA (es. Warriors, Lakers, Celtics, Senators, Timberwolves — al plurale con verbi plurali). "
+        "Mantieni in inglese i termini tecnici consolidati (trade deadline, waiver wire, power play, bullpen, shutout, Start/Sit, Bowl, wild card, roster, IR, GTD). "
+        "Rispondi SOLO con la traduzione:\n\n" + txt[:1500]
+    )
+    try:
+        r = requests.post(
+            url,
+            headers={"Content-Type": "application/json"},
+            json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1}},
+            timeout=12,
+        )
+        if r.status_code == 200:
+            parts = (((r.json().get("candidates") or [{}])[0]).get("content") or {}).get("parts") or []
+            return html_lib.unescape(re.sub(r"\s+", " ", "".join(p.get("text", "") for p in parts)).strip())
+    except Exception:
+        pass
+    return ""
 
 
 def http_get(url, headers=None, timeout=12, impersonate=False):
@@ -425,8 +399,7 @@ def http_get(url, headers=None, timeout=12, impersonate=False):
             sess = cffi_requests.Session(impersonate="chrome")
             _THREAD_LOCAL.cffi_sess = sess
         try:
-            cffi_hdrs = {k: v for k, v in hdrs.items() if k.lower() != "user-agent"}
-            r = sess.get(url, headers=cffi_hdrs, timeout=timeout, allow_redirects=True)
+            r = sess.get(url, headers={k: v for k, v in hdrs.items() if k.lower() != "user-agent"}, timeout=timeout, allow_redirects=True)
             if r.status_code not in (403, 500, 502, 503, 504):
                 return r
         except Exception:
@@ -450,8 +423,7 @@ def now_roma():
 
 
 def is_italia_news(txt, strict=False):
-    pat = _ITALIA_STRONG_RE if strict else _ITALIA_HIGHLIGHT_RE
-    return bool(pat.search(txt or ""))
+    return bool((_ITALIA_STRONG_RE if strict else _ITALIA_HIGHLIGHT_RE).search(txt or ""))
 
 
 def http_text(url, headers=None, timeout=12, impersonate=False):
@@ -481,10 +453,7 @@ def load_preview_cache():
             with open(CACHE_PREVIEW_FILE, "r", encoding="utf-8") as f:
                 d = json.load(f)
                 cutoff = int(time.time()) - 25 * 86400
-                return {
-                    k: v for k, v in d.items()
-                    if isinstance(k, str) and isinstance(v, dict) and v.get("ts", 0) >= cutoff
-                }
+                return {k: v for k, v in d.items() if isinstance(k, str) and isinstance(v, dict) and v.get("ts", 0) >= cutoff}
         except Exception:
             pass
     return {}
@@ -493,8 +462,7 @@ def load_preview_cache():
 def save_preview_cache(cache):
     try:
         if len(cache) > 3000:
-            items = sorted(cache.items(), key=lambda kv: kv[1].get("ts", 0), reverse=True)[:2200]
-            cache = dict(items)
+            cache = dict(sorted(cache.items(), key=lambda kv: kv[1].get("ts", 0), reverse=True)[:2200])
         write_json_atomic(CACHE_PREVIEW_FILE, cache)
     except Exception:
         pass
@@ -601,61 +569,40 @@ def detect_lang(text, url="", source=""):
         return "other"
     host = urlparse(url).netloc.lower() if url and "://" in url else ""
     if "news.google.com" not in host:
-        if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in (
-            "huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball", "backdoorpodcast.com",
-            "playitusa.com", "nbapassion.com", "tuttomercatoweb.com", "alfredopedulla.com",
-            "calciomercato.com", "corrieredellosport.it", "tuttosport.com", "sportmediaset.mediaset.it",
-            "tuttobiciweb.it", "spaziociclismo.it", "oasport.it", "volleynews.it", "onrugby.it", "neveitalia.it",
-            "calcioefinanza.it", "digital-news.it",
-        )):
+        if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in ("huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball", "backdoorpodcast.com", "playitusa.com", "nbapassion.com", "tuttomercatoweb.com", "alfredopedulla.com", "calciomercato.com", "corrieredellosport.it", "tuttosport.com", "sportmediaset.mediaset.it", "tuttobiciweb.it", "spaziociclismo.it", "oasport.it", "volleynews.it", "onrugby.it", "neveitalia.it", "calcioefinanza.it", "digital-news.it", "simonesalvador.it")):
             return "it"
-        if any(d in host for d in (
-            "sportspro.com", "sportbusiness.com", "sportcal.com", "broadbandtvnews.com", "advanced-television.com",
-            "sportico.com", "telecompaper.com", "sportsvideo.org", "isportconnect.com", "sportindustry.co.uk",
-            "nytimes.com", "theringer.com", "bbc.co.uk", "bbc.com", "theguardian.com", "reuters.com", "espn.com",
-            "cbssports.com", "nbcsports.com", "sportsnet.ca", "skysports.com", "sports.yahoo.com",
-            "nfl.com", "nba.com", "nhl.com", "mlb.com", "dailyfaceoff.com", "fangraphs.com",
-            "baseballprospectus.com", "pitcherlist.com", "cyclingnews.com", "broadcastprome.com",
-            "sportsmintmedia.com", "dazngroup.com", "cordcuttersnews.com", "techcentral.co.za", "mybroadband.co.za",
-            "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com", "si.com",
-        )):
+        if any(d in host for d in ("sportspro.com", "sportbusiness.com", "sportcal.com", "broadbandtvnews.com", "advanced-television.com", "sportico.com", "telecompaper.com", "nytimes.com", "theringer.com", "bbc.co.uk", "bbc.com", "theguardian.com", "espn.com", "cbssports.com", "nbcsports.com", "sportsnet.ca", "skysports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com", "dailyfaceoff.com", "fangraphs.com", "baseballprospectus.com", "cyclingnews.com", "broadcastprome.com", "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com")):
             return "en"
         if host.endswith(".fr") or any(d in host for d in ("lequipe.fr", "mediasportif.fr", "sportbuzzbusiness.fr", "basketusa.com", "trashtalk.co")):
             return "fr"
-        if host.endswith(".de") or any(d in host for d in ("dwdl.de", "digitalfernsehen.de", "quotenmeter.de", "ran.de", "sport1.de", "spox.com", "kicker.de")):
+        if host.endswith(".de") or any(d in host for d in ("dwdl.de", "ran.de", "sport1.de", "spox.com", "kicker.de")):
             return "de"
-        if host.endswith(".es") or any(d in host for d in ("mundoplus.tv", "2playbook.com", "palco23.com", "marca.com", "uecdn.es", "as.com", "mundodeportivo.com", "gigantes.com")):
+        if host.endswith(".es") or any(d in host for d in ("marca.com", "uecdn.es", "as.com", "mundodeportivo.com", "gigantes.com")):
             return "es"
-        if host.endswith(".br") or host.endswith(".pt") or "maquinadoesporte" in host or "mktesportivo" in host:
+        if host.endswith(".br") or host.endswith(".pt"):
             return "pt"
-        if host.endswith(".pl") or "satkurier.pl" in host:
-            return "pl"
-        if host.endswith(".nl") or "totaaltv.nl" in host:
-            return "nl"
     low = f" {ascii_fold(txt)} "
     scores = {
-        "it": sum(1 for w in (" il ", " lo ", " gli ", " della ", " dello ", " dei ", " delle ", " alla ", " nel ", " sul ", " che ", " non ", " piu ", " diritti ", " chiaro ", " esclusiva ", " rinnova ", " acquisisce ", " accordo ", " ufficiale ", " trattativa ", " mercato ", " azzurr", " diretta ", " squadra ", " sfida ", " contro ", " giornata ", " partita ", " ecco ", " oggi ") if w in low),
-        "en": sum(1 for w in (" the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " extends ", " renews ", " matches ", " stream ", " streaming ", " free-to-air ", " injury ", " trade ", " week ", " rankings ", " season ", " reports ", " reportedly ", " agrees ", " signs ", " strikes ", " to ", " in ", " of ", " vs ", " game ", " player ", " team ", " coach ", " starts ", " expected ", " questionable ", " doubtful ", " waiver ", " practice ", " saves ", " points ", " win ", " loss ") if w in low),
-        "fr": sum(1 for w in (" droits ", " diffusion ", " chaine ", " clair ", " gratuit ", " gratuitement ", " des ", " les ", " dans ", " pour ", " avec ", " sur ", " s'offre ", " offre ", " evenement ", " suivre ", " diffuseur ", " championnat ", " mais ", " est ", " une ", " face ", " match ") if w in low),
-        "es": sum(1 for w in (" derechos ", " adquiere ", " compra ", " cadena ", " los ", " las ", " para ", " abierto ", " hoy ", " donde ", " ver ", " partido ", " jornada ", " gratis ", " atraves ", " horario ", " por ", " con ", " del ", " una ") if w in low),
-        "pt": sum(1 for w in (" direitos ", " transmissao ", " aberto ", " nao ", " pela ", " pelo ", " com ", " hoje ", " assistir ", " ao vivo ", " libera ", " grade ", " completa ", " jogos ", " onde ", " gratis ") if w in low),
-        "de": sum(1 for w in (" ubertragungsrechte ", " fernsehrechte ", " sichert ", " fur ", " kostenlos ", " spiel ", " heute ", " quoten ", " und ", " mit ", " der ", " die ", " das ", " im ", " tv ", " free-tv ", " nach ", " gegen ", " saison ", " verletzt ") if w in low),
-        "pl": sum(1 for w in (" prawa ", " transmisje ", " transmisja ", " kanal ", " kanaly ", " ogladac ", " gdzie ", " oraz ", " dla ", " przez ", " sezon ") if w in low),
-        "nl": sum(1 for w in (" rechten ", " uitzendrechten ", " kijken ", " gratis ", " vandaag ", " bij ", " van ", " het ", " voor ", " en ", " met ", " zijn ") if w in low),
+        "it": sum(1 for w in (" il ", " lo ", " gli ", " della ", " dello ", " dei ", " delle ", " alla ", " nel ", " sul ", " che ", " non ", " piu ", " diritti ", " chiaro ", " esclusiva ", " rinnova ", " accordo ", " ufficiale ", " mercato ", " azzurr", " diretta ", " sfida ", " contro ", " giornata ", " partita ", " ecco ", " oggi ", " orari ", " canale ", " vedere ", " tabellone ", " semifinali ") if w in low),
+        "en": sum(1 for w in (" the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " extends ", " renews ", " matches ", " stream ", " streaming ", " free-to-air ", " injury ", " trade ", " week ", " rankings ", " season ", " reports ", " agrees ", " signs ", " to ", " in ", " of ", " vs ", " game ", " player ", " team ", " coach ", " starts ", " expected ", " waiver ", " practice ", " saves ", " points ", " win ", " loss ") if w in low),
+        "fr": sum(1 for w in (" droits ", " diffusion ", " chaine ", " clair ", " gratuit ", " des ", " les ", " dans ", " pour ", " avec ", " sur ", " s'offre ", " suivre ", " match ", " entre ") if w in low),
+        "es": sum(1 for w in (" derechos ", " adquiere ", " cadena ", " los ", " las ", " para ", " abierto ", " hoy ", " donde ", " ver ", " partido ", " jornada ", " gratis ", " horario ", " por ", " con ", " del ") if w in low),
+        "pt": sum(1 for w in (" direitos ", " transmissao ", " aberto ", " nao ", " pela ", " pelo ", " com ", " hoje ", " assistir ", " ao vivo ", " jogos ", " onde ", " gratis ") if w in low),
+        "de": sum(1 for w in (" ubertragungsrechte ", " sichert ", " fur ", " kostenlos ", " spiel ", " heute ", " und ", " mit ", " der ", " die ", " das ", " im ", " free-tv ", " nach ", " gegen ") if w in low),
     }
     best_lang, best_score = max(scores.items(), key=lambda kv: kv[1])
     if best_score >= 2 or (best_lang in ("it", "en") and best_score >= 1 and scores["fr"] == 0 and scores["es"] == 0 and scores["pt"] == 0 and scores["de"] == 0):
         return best_lang
     src_low = (source or "").lower()
-    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "pedull", "tuttomercatoweb", "calciomercato", "corriere dello sport", "sportmediaset", "tuttosport", "milano finanza", "gazzetta", "huddle", "dunkest", "play.it", "nbapassion", "sky sport it", "coni", "neveitalia", "tuttobiciweb", "backdoorpodcast")):
+    if any(k in src_low for k in ("oa sport", "neveitalia", "di marzio", "schira", "moretto", "pedull", "tuttomercatoweb", "calciomercato", "corriere dello sport", "sportmediaset", "tuttosport", "gazzetta", "huddle", "dunkest", "play.it", "nbapassion", "coni", "digital-news", "calcio e finanza", "simone salvador", "backdoorpodcast")):
         return "it"
-    if any(k in src_low for k in ("rotowire", "rotoballer", "fantasypros", "fftoday", "cbs ", "espn", "yahoo", "athletic", "ringer", "bbc", "guardian", "sky sports uk", "sportsnet", "fangraphs", "baseball prospectus", "daily faceoff", "profootballtalk", "cyclingnews", "pitcher list", "sports illustrated", "rotoworld", "nbc sports", "broadband tv news", "advanced television", "sportspro", "sportbusiness", "sportcal", "broadcastpro", "sportico", "mlb", "nhl", "nfl", "nba")):
+    if any(k in src_low for k in ("rotowire", "rotoballer", "fantasypros", "fftoday", "cbs ", "espn", "yahoo", "athletic", "ringer", "bbc", "guardian", "sky sports uk", "sportsnet", "fangraphs", "baseball prospectus", "daily faceoff", "profootballtalk", "cyclingnews", "broadband tv news", "advanced television", "sportspro", "sportbusiness", "sportcal", "broadcastpro")):
         return "en"
-    if any(k in src_low for k in ("trashtalk", "basketusa", "equipe", "mediasportif", "sportbuzzbusiness")):
+    if any(k in src_low for k in ("trashtalk", "basketusa", "equipe", "mediasportif")):
         return "fr"
     if any(k in src_low for k in ("marca", "diario as", "mundo deportivo", "gigantes")):
         return "es"
-    if any(k in src_low for k in ("ran.de", "sport1", "spox", "kicker", "dwdl")):
+    if any(k in src_low for k in ("ran.de", "sport1", "spox", "kicker")):
         return "de"
     return "en" if scores["en"] >= 1 else "other"
 
@@ -686,7 +633,7 @@ def load_transl_cache():
                         continue
                     if ks.lower() == vs.lower() and not looks_italian(ks):
                         continue
-                    if re.search(r"__TOK_|ZXQ\d+", vs) or _BAD_CACHE_SUBSTR_RE.search(vs):
+                    if re.search(r"__TOK_|ZXQ\d+|XPN\d+X", vs) or _BAD_CACHE_SUBSTR_RE.search(vs):
                         continue
                     out[ks] = vs
                 return out
@@ -714,43 +661,45 @@ def translate_text(text, cache, *, url="", source="", force=False):
     if txt in cache:
         return _fix_italian_articles(cache[txt])
 
+    deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
+    if deepl_key:
+        tr_pro = _translate_deepl(txt, deepl_key)
+        if tr_pro and tr_pro.lower() != txt.lower():
+            cache[txt] = tr_pro
+            return _fix_italian_articles(tr_pro)
+
+    gemini_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if gemini_key:
+        tr_pro = _translate_gemini(txt, gemini_key)
+        if tr_pro and tr_pro.lower() != txt.lower():
+            cache[txt] = tr_pro
+            return _fix_italian_articles(tr_pro)
+
+    # Pre-disambiguazione nella STESSA lingua di partenza (zero miscuglio EN+IT!)
     pre = txt[:950]
     used = []
     idx = 0
 
-    def _add_tok(val):
+    def _tok(val):
         nonlocal idx
-        tok = f"ZXQ{idx:02d}"
+        t = f"XPN{idx}X"
         idx += 1
-        used.append((tok, val))
-        return tok
+        used.append((t, val))
+        return t
 
-    # 1) Protegge "Nome Cognome:" iniziale
     m_name = _PROTECT_LEADING_NAME_RE.match(pre)
     if m_name and m_name.group(1).strip().lower() not in _NON_NAME_HEADS:
-        tok = _add_tok(m_name.group(1).strip())
-        pre = f"{tok}:{pre[m_name.end():]}"
+        pre = f"{_tok(m_name.group(1).strip())}:{pre[m_name.end():]}"
 
-    # 2) Riscritture idiomatiche TOKENIZZATE (Google Translate NON può più ri-tradurre l'italiano!)
     if lang == "en":
-        if re.search(r"\b(?:nhl|hockey|goal|shot|puck|panthers|oilers|bruins|rangers|maple\s+leafs|sabres)\b", pre, re.I):
-            if re.search(r"\bfour\s+hits\b", pre, re.I):
-                pre = re.sub(r"\bfour\s+hits\b", _add_tok("quattro cariche (hits)"), pre, flags=re.I)
-        for pat, repl in _PRE_REWRITES_EN:
-            if re.search(pat, pre, re.I):
-                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
+        for pat, repl in _EN_DISAMBIG:
+            pre = re.sub(pat, repl, pre, flags=re.I)
     elif lang == "fr":
-        for pat, repl in _PRE_REWRITES_FR:
-            if re.search(pat, pre, re.I):
-                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
+        pre = re.sub(r"\bs['’]offre\b", "acquiert", pre, flags=re.I)
 
-    # 3) Protegge brand, squadre USA e sigle tecniche
-    for pat, repl in _PROTECT_TERMS:
-        if repl is None:
-            pre = re.sub(pat, lambda m: _add_tok(m.group(0)), pre, flags=re.I)
-        else:
-            if re.search(pat, pre, re.I):
-                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
+    for pat, repl in _INVAR_TOKENS:
+        if re.search(pat, pre, re.I):
+            pre = re.sub(pat, lambda _, r=repl: _tok(r), pre, flags=re.I)
 
     sl = lang if lang in ("en", "fr", "es", "de", "pt", "nl", "pl") else "auto"
     endpoint = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl=it&dt=t&q={quote_plus(pre)}"
@@ -763,9 +712,9 @@ def translate_text(text, cache, *, url="", source="", force=False):
             arr = json.loads(raw)
             tr = html_lib.unescape(re.sub(r"\s+", " ", "".join(seg[0] for seg in arr[0] if isinstance(seg, list) and seg and seg[0])).strip())
             for tok, repl in used:
-                tr = re.sub(rf"\b{re.escape(tok)}\b", repl, tr, flags=re.I)
+                tr = re.sub(re.escape(tok), repl, tr, flags=re.I)
             tr = _fix_italian_articles(tr)
-            if tr and tr.lower() not in BAD_TRANSL_CACHE_VALUES and not re.search(r"ZXQ\d+", tr):
+            if tr and tr.lower() not in BAD_TRANSL_CACHE_VALUES and not re.search(r"XPN\d+X", tr):
                 if tr.strip().lower() != txt.strip().lower():
                     cache[txt] = tr
                 return tr
@@ -794,8 +743,7 @@ def parse_pubdate(s):
 
 def sanitize_xml(xml_text):
     s = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", xml_text or "")
-    s = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)", "&amp;", s)
-    return s.strip()
+    return re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)", "&amp;", s).strip()
 
 
 def extract_rss_items(xml_text):
@@ -830,9 +778,9 @@ def extract_rss_items(xml_text):
             elif t in ("pubdate", "date", "published", "updated") and ch.text and not pub:
                 pub = ch.text.strip()
             elif t == "source" and ch.text:
-                cand_src = clean_html(ch.text)
-                if not cand_src.startswith("http"):
-                    source = cand_src
+                cs = clean_html(ch.text)
+                if not cs.startswith("http"):
+                    source = cs
                 source_url = (ch.attrib.get("url") or "").strip()
         if title and link:
             items.append({"title": title, "desc": desc, "url": link, "pub": pub, "source": source, "source_url": source_url})
@@ -848,8 +796,7 @@ def _extract_jsonld_desc(soup):
             data = json.loads(raw)
         except Exception:
             continue
-        nodes = data if isinstance(data, list) else [data]
-        for node in nodes:
+        for node in (data if isinstance(data, list) else [data]):
             if not isinstance(node, dict):
                 continue
             cand = node.get("description") or node.get("articleBody") or ""
@@ -917,16 +864,12 @@ def clean_desc(desc, title, src_lbl, max_len=350):
     m_tail = re.search(rf"\s+(?:{OUTLET_TAIL_RE.pattern})\s*[-–—|•.]*\s*$", d, flags=re.I)
     if m_tail:
         d = d[:m_tail.start()].strip()
-
     d_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(d))
     s_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(src_lbl))
     t_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(title))
     if not d_fold or (s_fold and d_fold == s_fold):
         return ""
-    if t_fold and (
-        d_fold == t_fold
-        or (len(d_fold) <= len(t_fold) + 28 and (t_fold[:24] in d_fold or d_fold[:24] in t_fold))
-    ):
+    if t_fold and (d_fold == t_fold or (len(d_fold) <= len(t_fold) + 28 and (t_fold[:24] in d_fold or d_fold[:24] in t_fold))):
         return ""
     if len(d) <= len(title) + 40 and jaccard(title_tokens(d), title_tokens(title)) >= 0.65:
         return ""
@@ -934,9 +877,7 @@ def clean_desc(desc, title, src_lbl, max_len=350):
         return ""
     if len(d) > len(title) + 25 and ascii_fold(d[:len(title)]) == ascii_fold(title):
         d = d[len(title):].lstrip(" -–—:.,|")
-    if len(d.split()) <= 5:
-        return ""
-    return smart_truncate(d, max_len)
+    return "" if len(d.split()) <= 5 else smart_truncate(d, max_len)
 
 
 def enrich_missing_summaries(results, max_fetch=40, transl_cache=None):
@@ -973,16 +914,10 @@ def dedup_translated(items, *, sim_thr=0.45, window_days=7, sig_fn=None):
         toks = title_tokens(t_it)
         if u in seen_u or (t_norm and t_norm in seen_t):
             continue
-        if sig_fn is not None:
-            sig = sig_fn(item)
-            if sig and sig in seen_sigs:
-                continue
-        else:
-            sig = None
-        if len(toks) >= 2 and any(
-            jaccard(toks, ot) >= sim_thr and abs(ots - item["ts"]) <= window_days * 86400
-            for ot, ots in seen_toks
-        ):
+        sig = sig_fn(item) if sig_fn is not None else None
+        if sig and sig in seen_sigs:
+            continue
+        if len(toks) >= 2 and any(jaccard(toks, ot) >= sim_thr and abs(ots - item["ts"]) <= window_days * 86400 for ot, ots in seen_toks):
             continue
         seen_u.add(u)
         if t_norm:
@@ -994,29 +929,11 @@ def dedup_translated(items, *, sim_thr=0.45, window_days=7, sig_fn=None):
     return picked
 
 
-def run_gn_news_section(
-    *,
-    label,
-    output_file,
-    queries,
-    sport_re,
-    kw_re=FREE_PROG_KW_RE,
-    block_re=NOT_FREE_TV_RE,
-    days=18,
-    max_items=50,
-    enrich_max=35,
-    default_ita=False,
-    extra_rss=None,
-    sim_thr=0.45,
-):
+def run_gn_news_section(*, label, output_file, queries, sport_re, kw_re=FREE_PROG_KW_RE, block_re=NOT_FREE_TV_RE, days=18, max_items=50, enrich_max=35, default_ita=False, extra_rss=None, sim_thr=0.45):
     now = now_roma()
     transl_cache = load_transl_cache()
     print(f"{label} -> aggiorno {output_file}...")
-
-    all_calls = [(cat, u, ch_hint, True) for cat, u, ch_hint in queries]
-    if extra_rss:
-        all_calls += [(cat, u, ch_hint, False) for cat, u, ch_hint in extra_rss]
-
+    all_calls = [(cat, u, ch_hint, True) for cat, u, ch_hint in queries] + ([(cat, u, ch_hint, False) for cat, u, ch_hint in extra_rss] if extra_rss else [])
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
     futs = {ex.submit(http_text, u, None, 10, not is_gn): (cat, ch_hint, is_gn) for cat, u, ch_hint, is_gn in all_calls}
@@ -1025,9 +942,7 @@ def run_gn_news_section(
         cat, ch_hint, is_gn = futs[fut]
         try:
             for it in extract_rss_items(fut.result()):
-                it["_cat"] = cat
-                it["_ch_hint"] = ch_hint
-                it["_is_gn"] = is_gn
+                it["_cat"], it["_ch_hint"], it["_is_gn"] = cat, ch_hint, is_gn
                 raw_items.append(it)
         except Exception:
             pass
@@ -1057,20 +972,11 @@ def run_gn_news_section(
         lang = detect_lang(title, url=url, source=src_lbl)
         score = (0 if it.get("_is_gn") else 55) + (20 if BIG_COMP_RE.search(full) else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
-            "titolo": title,
-            "titolo_orig": "",
-            "riassunto": desc_c,
-            "url": url,
-            "fonte": src_lbl,
-            "categoria": it["_cat"],
-            "canali": [it["_ch_hint"]],
+            "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url, "fonte": src_lbl,
+            "categoria": it["_cat"], "canali": [it["_ch_hint"]],
             "italia": default_ita or is_italia_news(title, strict=True),
-            "data_str": dt.strftime("%d/%m/%Y"),
-            "ora_str": dt.strftime("%H:%M"),
-            "ts": int(dt.timestamp()),
-            "lingua": lang_label(lang),
-            "_score": score,
-            "_is_it_orig": (lang == "it"),
+            "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
+            "lingua": lang_label(lang), "_score": score, "_is_it_orig": (lang == "it"),
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -1097,7 +1003,6 @@ def run_gn_news_section(
     deduped = dedup_translated(translated, sim_thr=sim_thr, window_days=5)
     deduped.sort(key=lambda x: x["ts"], reverse=True)
     results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in deduped[:max_items]]
-
     enrich_missing_summaries(results, max_fetch=enrich_max, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(output_file, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
