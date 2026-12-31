@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T23:28:52.031889Z",
+  "generated_at_utc": "2026-12-31T23:33:30.677856Z",
   "sample_count": 278,
   "rejected": [
     {
@@ -613,16 +613,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Tennessee Titans @ Las Vegas Raiders",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "19:40",
       "sport": "Calcio",
@@ -754,43 +744,13 @@
     },
     {
       "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:50",
-      "sport": "Cricket",
-      "title": "Wellington Firebirds v Volts",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "16:35",
-      "sport": "Cricket",
-      "title": "Canterbury Magicians v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
+      "time": "18:15",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2027-01-01",
@@ -997,6 +957,46 @@
       "time": "03:00",
       "sport": "Salto con gli Sci",
       "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen: HS142 donne",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:15",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova femminile",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:00",
+      "sport": "Ciclismo",
+      "title": "Cyclo-cross Superprestige: Diegem: Prova maschile",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:15",
+      "sport": "Sci di Fondo",
+      "title": "FIS Sci di fondo Coppa del Mondo: Les Rousses: Sprint a squadre miste",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Salto con gli Sci",
+      "title": "FIS Salto con gli sci Coppa del Mondo: Garmisch Partenkirchen, Uomini: HS142",
       "channel": "Eurosport 2 IT",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1914,26 +1914,6 @@
       "reason": "wrong_sport_match"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Indianapolis Colts @ Cleveland Browns",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "09:21",
-      "sport": "Football Americano",
-      "title": "Los Angeles Rams @ Tampa Bay Buccaneers",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
       "date": "2027-01-02",
       "time": "23:15",
       "sport": "Calcio",
@@ -2158,6 +2138,26 @@
       "time": "01:00",
       "sport": "NBA",
       "title": "Basket. NBA",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:30",
+      "sport": "Calcio",
+      "title": "Futbols: LaLiga. 2026/2027",
+      "channel": "Go3 Sport 3",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "03:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Hokeja sports. NHL .. 2026/2027",
       "channel": "Go3 Sport 3",
       "country": "Lettonia",
       "source": "epg:Lettonia",
