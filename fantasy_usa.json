@@ -1,11 +1,11 @@
 {
-  "aggiornato": "31/12/2026 23:15",
+  "aggiornato": "31/12/2026 23:19",
   "totale": 44,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Victor Wembanyama (62,1 FP) · Top scorer Jaylen Brown (36 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 3) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 4) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP · 5) Karl-Anthony Towns (NY): 20 PT, 13 REB, 8 AST — 51,6 FP (Doppia Doppia)",
+      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 3) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 4) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP · 5) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia)",
       "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798755320,
+      "ts": 1798755558,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798755310,
+      "ts": 1798755548,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798755300,
+      "ts": 1798755538,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798755290,
+      "ts": 1798755528,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+      "titolo_orig": "",
+      "riassunto": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice. The Lions listed Gibbs as a non-participant due to an ankle injury on the club’s injury report. Gibbs missed one game earlier this month with an ankle issue. But he has been back for each of the last two games, receiving a combined 58 touches in that span.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:15",
+      "ts": 1798755353,
+      "lingua": "EN"
     },
     {
       "titolo": "DJ Moore, Dawson Knox remain out of Bills' practice",
@@ -126,20 +140,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:21",
       "ts": 1798752083,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Geno Smith limited in Jets practice again on Thursday",
-      "titolo_orig": "",
-      "riassunto": "There was no change in Jets quarterback Geno Smith's practice status on Thursday. Smith was listed as a limited participant for the second straight day. Smith is dealing with a knee injury he suffered early in last Sunday's win over the Patriots.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:13",
-      "ts": 1798751613,
       "lingua": "EN"
     },
     {
@@ -409,17 +409,17 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Jahmyr Gibbs: DNP due to ankle injury",
+      "titolo": "Josh Jacobs: Tending to quad issue",
       "titolo_orig": "",
-      "riassunto": "Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports.",
-      "url": "https://www.rotowire.com//football/player/jahmyr-gibbs-16808",
+      "riassunto": "Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports.",
+      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
       "fonte": "RotoWire • NFL",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "03:10",
-      "ts": 1798683000,
+      "ora_str": "03:16",
+      "ts": 1798683360,
       "lingua": "EN"
     },
     {
@@ -577,6 +577,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "08:05",
+      "ts": 1798527900,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Effectively Wild Episode 2576: The Major Leaguers We Met Along the Way",
       "titolo_orig": "",
       "riassunto": "Ben Lindbergh and Meg Rowley discuss the state of the thumb Meg injured prior to the preceding episode, lament the loss of late EW legend (and A’s pitcher) Bobby Shantz and provide an update on living EW legend (and A’s pitcher) John Brebbia, and (10:35) break down the distortions and contradictions in Rob Manfred’s written response to a...",
@@ -588,20 +602,6 @@
       "data_str": "29/12/2026",
       "ora_str": "06:05",
       "ts": 1798520727,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXkwaVlFbm1BeHlVaTJhZjBsbWhaa29TYzFySktUcXdRdDlTYmhKTlNkcmxiTDJlVHlfSEN2SlhwcWk2Wm9QSmlPdk56aU5XQllxV1dKNEw5SlJ4emlNaDdQTk5JVEF3NUhLSmVvSUwzM1lnYWxIcF85ZXMyejBPc0VYZkNhTDg2d2dqMGRMLTZWSDhiRUh0LTBxME43ZTJXS1ZjNnpnZ3ZYc0UxZkJoNUdwRTczOFdLRG1SWmpLQWZmeWROTzlyUG9UZDNOeHAwVzd0OVY1ZWw1NVVhMERKS3QtRGhKT28?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "18:33",
-      "ts": 1798479221,
       "lingua": "EN"
     },
     {
