@@ -1,7 +1,55 @@
 {
-  "aggiornato": "31/12/2026 10:24",
+  "aggiornato": "31/12/2026 11:18",
   "totale": 30,
   "notizie": [
+    {
+      "titolo": "Cantù, Flavio Vanetti sul cambio societario: «Roberto Allievi giubilato senza troppi complimenti»",
+      "riassunto": "Il trattamento riservato a Roberto Allievi è al centro dell’intervento di Flavio Vanetti sul Corriere della Sera Milano. Il giornalista analizza la scelta della Pallacanestro Cantù di affidarsi all’amministratore unico Andrea Tagliabue.",
+      "url": "https://sportando.basketball/cantu-flavio-vanetti-sul-cambio-societario-roberto-allievi-giubilato-senza-troppi-complimenti/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "11:12",
+      "ts": 1798711978
+    },
+    {
+      "titolo": "Cantù, Davide Moretti e Riccardo Moraschini ancora fuori contro Treviso",
+      "riassunto": "La Pallacanestro Cantù dovrà affrontare Treviso senza Davide Moretti e Riccardo Moraschini. Lo riporta la Tribuna di Treviso nella presentazione della partita in programma domenica al PalaDesio. Entrambi sono indicati come indisponibili per infortunio.",
+      "url": "https://sportando.basketball/cantu-davide-moretti-e-riccardo-moraschini-ancora-fuori-contro-treviso/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "11:11",
+      "ts": 1798711891
+    },
+    {
+      "titolo": "Scaligera Verona, la Final Eight si decide in 80 minuti: prima Trento, poi Maxima Roma",
+      "riassunto": "Due partite separano la Tezenis Verona dal possibile ritorno alla Final Eight di Coppa Italia. La squadra di Alessandro Ramagli, settima con un bilancio di 7-6, affronterà prima Trento in trasferta e poi Maxima Roma in casa.",
+      "url": "https://sportando.basketball/scaligera-verona-la-final-eight-si-decide-in-80-minuti-prima-trento-poi-maxima-roma/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "11:05",
+      "ts": 1798711509
+    },
+    {
+      "titolo": "Aquila Trento, Selom Mawugbe invita a reagire: «Abbiamo ancora due partite di EuroCup»",
+      "riassunto": "La Dolomiti Energia Trentino può ancora conquistare i playoff di EuroCup dopo il 99-80 subito a Podgorica. A due giornate dalla fine, Trento condivide quota 12 punti con Chemnitz e Bourg-en-Bresse nella corsa al quarto posto.",
+      "url": "https://sportando.basketball/aquila-trento-selom-mawugbe-invita-a-reagire-abbiamo-ancora-due-partite-di-eurocup/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "10:58",
+      "ts": 1798711114
+    },
     {
       "titolo": "EuroLeague Round#20",
       "riassunto": "Sasha Vezenkov guida il quintetto ideale di Sportando dell’ultimo turno del 2026. Cinque protagonisti delle squadre vincenti, per un totale di 149 di valutazione. Matthew Strazel Anadolu Efes 19 punti, 2 rimbalzi e 5 assist nella vittoria per 101-75 sul Barcellona. Chiude con 30 di valutazione, il miglior dato della sua squadra.",
@@ -21,7 +69,7 @@
       "fonte": "Sportando",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
+      "italia": true,
       "data_str": "31/12/2026",
       "ora_str": "09:51",
       "ts": 1798707060
@@ -49,78 +97,6 @@
       "data_str": "31/12/2026",
       "ora_str": "09:46",
       "ts": 1798706778
-    },
-    {
-      "titolo": "Treviso Basket, Federico Pasquini sulla Final Eight: «C’è anche un ritorno economico»",
-      "riassunto": "La prima qualificazione della Nutribullet Treviso alla Final Eight porta benefici anche sul piano economico. Lo conferma Federico Pasquini nell’intervista al Gazzettino: « Sì, non altissimo ma c’è. Preferisco non quantificare ». Il ritorno dipenderà anche dal percorso nella competizione.",
-      "url": "https://sportando.basketball/treviso-basket-federico-pasquini-sulla-final-eight-ce-anche-un-ritorno-economico/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "09:37",
-      "ts": 1798706228
-    },
-    {
-      "titolo": "Reyer Venezia, contro Udine il primo match point per la Final Eight",
-      "riassunto": "La Reyer Venezia può conquistare domenica il pass per la Final Eight di Coppa Italia. Secondo il quadro illustrato dalla Nuova Venezia, un successo contro l’APU Udine al Taliercio metterebbe al sicuro la qualificazione. Gli orogranata hanno 14 punti, due in più dei friulani.",
-      "url": "https://sportando.basketball/reyer-venezia-contro-udine-il-primo-match-point-per-la-final-eight/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "09:36",
-      "ts": 1798706182
-    },
-    {
-      "titolo": "Olimpia Milano, Leandro Bolmaro ha ripreso l’attività: Roma nel mirino per il rientro",
-      "riassunto": "Leandro Bolmaro ha ripreso l’attività, ma il ritorno in partita dovrà ancora attendere. È l’aggiornamento riportato dalla Gazzetta dello Sport, dopo l’assenza dell’argentino nel derby europeo vinto dall’ Olimpia Milano a Bologna.",
-      "url": "https://sportando.basketball/olimpia-milano-leandro-bolmaro-ha-ripreso-lattivita-roma-nel-mirino-per-il-rientro/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "09:10",
-      "ts": 1798704627
-    },
-    {
-      "titolo": "APU Udine, prudenza per Zan Mark Sisko: il rientro potrebbe slittare oltre metà gennaio",
-      "riassunto": "Restano incerti i tempi di recupero di Zan Mark Sisko. Secondo il Messaggero Veneto, il playmaker dell’APU Udine continua a svolgere lavoro differenziato e difficilmente sarà disponibile contro Reggio Emilia il 9 gennaio. Lo staff procede con cautela per evitare ricadute.",
-      "url": "https://sportando.basketball/apu-udine-prudenza-per-zan-mark-sisko-il-rientro-potrebbe-slittare-oltre-meta-gennaio/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "09:08",
-      "ts": 1798704529
-    },
-    {
-      "titolo": "Treviso Basket, DeWayne Russell, Ike Anigbogu e Filippo Miaschi tornano ad allenarsi",
-      "riassunto": "La Nutribullet Treviso ritrova DeWayne Russell, Ike Anigbogu e Filippo Miaschi. I tre giocatori, assenti nella vittoria di Varese, hanno ripreso ad allenarsi in vista della trasferta di domenica a Desio contro Cantù. « Ho un po’ di paura a dirlo, ma ci siamo allenati al completo », racconta Federico Pasquini al Gazzettino.",
-      "url": "https://sportando.basketball/treviso-basket-dewayne-russell-ike-anigbogu-e-filippo-miaschi-tornano-ad-allenarsi/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "09:07",
-      "ts": 1798704460
-    },
-    {
-      "titolo": "Pallacanestro Cantù, Simone Giofrè verso l’uscita: si cerca un accordo con la proprietà",
-      "riassunto": "Potrebbe proseguire con l’uscita di Simone Giofrè la riorganizzazione societaria della Pallacanestro Cantù. Secondo la Tribuna di Treviso, il dirigente dovrebbe trovare un accordo con la proprietà per lasciare il club. Il quotidiano riferisce che Simone Giofrè, secondo alcune ricostruzioni, sarebbe stato sfiduciato.",
-      "url": "https://sportando.basketball/pallacanestro-cantu-simone-giofre-verso-luscita-si-cerca-un-accordo-con-la-proprieta/",
-      "fonte": "Sportando",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "09:06",
-      "ts": 1798704409
     },
     {
       "titolo": "Umana Reyer Venezia, un solo risultato possibile contro Udine per qualificarsi in questo weekend alla Frecciarossa Final Eight 2027",
@@ -361,6 +337,30 @@
       "data_str": "29/12/2026",
       "ora_str": "16:00",
       "ts": 1798556400
+    },
+    {
+      "titolo": "Andrea Bargnani (LBA Executive Advisor): \"La IBSA NextGen Cup una competizione che continua a crescere\"",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMkxzRDRqVG1DYTYwdGJRWWdBbzFCblVJb2dVd3ZlOXRBYlMzQnRtZHRKczFUSHV2VkdjeVlENFpDMVdoYzNKRUp1NjhIeTZzSm1xd0ZKUnJJRzRGQk1UeEtUbkpTOGNu?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "11:00",
+      "ts": 1798538400
+    },
+    {
+      "titolo": "Virtus Costa Bologna, la carica di Frazier: \"Siamo affamati e abbiamo la faccia tosta per giocarcela con chiunque\"",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbS0xUG94RmRBdS1vdm4wN3VzSDk3djg5RmhSeUtLcjEwSXljZnZ5U29JQkNQNkJNWDYwU2tUQm82RDIzTUExamVZVkYwNVk4azNWQnlQcWdDc3BZa3NOOGcyVQ?oc=5",
+      "fonte": "Lega Basket Serie A",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798531200
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 10:24",
+  "aggiornato": "31/12/2026 11:19",
   "totale": 35,
   "notizie": [
     {
@@ -25,8 +25,8 @@
       "categoria": "🇮🇹 Serie A",
       "italia": true,
       "data_str": "30/12/2026",
-      "ora_str": "18:45",
-      "ts": 1798652748
+      "ora_str": "19:46",
+      "ts": 1798656394
     },
     {
       "titolo": "Stankovic ha accettato il Pisa: accordo tra le parti. Si lavora per i dettagli burocratici",
@@ -118,6 +118,19 @@
       "data_str": "30/12/2026",
       "ora_str": "13:56",
       "ts": 1798635414
+    },
+    {
+      "titolo": "Accordo raggiunto con l'Arsenal per Antonio Nusa mentre Fabrizio Romano rivela un aggiornamento \"serio\" sulla firma di gennaio",
+      "titolo_orig": "Arsenal agreement struck for Antonio Nusa as Fabrizio Romano reveals 'serious' update on January signing",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdNTERDN3FqYTlqblcxZXFkd1pYYVNHcGxELWRnTlppNG82NU13N0hubnJBQXNJelZIUTU4aDJ5b3Q4c2ZwSFRVUElVQWh3QnFnYnA5T3FYMlhBNkwwUHJNWjBvbl9Ub2Vjc2VIQ3lKbC1EVFI3VUsxQ25yaDJlX3F0RzdWbzVJRGxvbVo1dnFsdUlxeGsxWkZSNEowVGdZYWp3bmZDVjE2Y2lL?oc=5",
+      "fonte": "Fabrizio Romano",
+      "insider": "Fabrizio Romano",
+      "categoria": "🌍 Estero & Altri",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "13:11",
+      "ts": 1798632701
     },
     {
       "titolo": "Fabrizio Romano gives latest update on Barcelona signing Lisandro Martinez",
@@ -380,6 +393,19 @@
       "ts": 1798536637
     },
     {
+      "titolo": "🇹⚠️ Un club di PremierLeague è pronto a presentare un'offerta ufficiale al Monza per tentare di ingaggiare Varela. calciomercato",
+      "titolo_orig": "",
+      "riassunto": "🇵🇹⚠️ Un club di #PremierLeague è pronto a presentare un'offerta ufficiale al #Monza per tentare di ingaggiare #Varela. #calciomercato 📲 @NicoSchira 👇 Come abbiamo detto, quando ci si mette la #PremierLeague poi diventa molto difficile. Altro mondo, ec",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PNWg1Qk1MTjlYeWM0aThZN1VWQVNSQlhoY3VtMk12TmVpNWlxNHJuWm1CTmxNVkN1VjRvZ3p3cUlMSFNqRHFFdUg4b01JZm5zUXJuYjQ3bkZZMWFHWVhMWXo1QWlYN28?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "23:11",
+      "ts": 1798495905
+    },
+    {
       "titolo": "Valencia, offerta alla Roma per Dovbyk: prestito gratuito con diritto di riscatto",
       "titolo_orig": "",
       "riassunto": "",
@@ -430,32 +456,6 @@
       "data_str": "28/12/2026",
       "ora_str": "14:15",
       "ts": 1798463701
-    },
-    {
-      "titolo": "Zirkzee, il Man Utd non apre al prestito. Il Como resta interessato",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlRzd010aFN1WWFaREdJcW1UQ0JOTnZKdVZDYmMwZjJ0ZGREcjRkTFFNNDNTaE5FR2dLeWxKb3laMTNOSDFxTXJVVzhHSWxoUGpERHFPZVY1dzJjZ1QzMjNRSFlydDBHb0dVLXJjR3dsbV9Zd0RvLUlXaE9RUEZpMldGUmZvYXJISGhwV0p4aUFDTHM1aHRFaTFXRmpIQ0NlNzlxRFZn?oc=5",
-      "fonte": "Gianluca Di Marzio",
-      "insider": "Gianluca Di Marzio",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "14:03",
-      "ts": 1798462990
-    },
-    {
-      "titolo": "💰Napoli, il Besiktas è pronto per inoltrare la prima offerta ufficiale per Amir Rrahmani: la prima proposta dovrebbe essere di 3 milioni di euro.",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96UU1xcExtOHBkcUdQR2N2VzZNVG4tLTBmVmtsbThtS0Z6a1ItdnNrZWdDa0V6Ul9tVWxLbDhYRFJhQVJ6SFVUd0FPWnBWZ0JaVTFBM25paXBGVUtiYjkycFRn?oc=5",
-      "fonte": "Nicolò Schira",
-      "insider": "Nicolò Schira",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "11:32",
-      "ts": 1798453921
     }
   ]
 }

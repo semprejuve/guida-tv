@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T09:22:10.925950Z",
+  "generated_at_utc": "2026-12-31T10:16:48.374244Z",
   "sample_count": 295,
   "rejected": [
     {
@@ -557,7 +557,7 @@
       "time": "13:30",
       "sport": "Calcio",
       "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 1 RS",
+      "channel": "Arena Premium 2 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "strict_no_fixture"
@@ -577,7 +577,7 @@
       "time": "13:30",
       "sport": "Calcio",
       "title": "Dundee FC - Dundee United",
-      "channel": "Arena Premium 2 RS",
+      "channel": "Arena Sport 1 RS",
       "country": "Serbia",
       "source": "fotmob_tv",
       "reason": "strict_no_fixture"
@@ -1902,6 +1902,16 @@
     },
     {
       "date": "2026-12-31",
+      "time": "03:00",
+      "sport": "Tennis",
+      "title": "Tennis – United Cup: Croazia-Kazakistan",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2026-12-31",
       "time": "01:55",
       "sport": "Basket",
       "title": "Virtus Bologna - Olimpia Milano",
@@ -2135,16 +2145,6 @@
       "time": "04:05",
       "sport": "Basket",
       "title": "Virtus Bologna - Olimpia Milano",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "20:20",
-      "sport": "Calcio",
-      "title": "Arsenal - Ipswich Town",
       "channel": "Sky Sport Arena",
       "country": "Italia",
       "source": "epg:Italia",
