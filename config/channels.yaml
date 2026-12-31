@@ -972,7 +972,7 @@ countries:
 
   Islanda:
     tz: "Atlantic/Reykjavik"
-    epg_url: "https://iptv-epg.org/files/epg-is.xml.gz"
+    epg_url: ""
     timeout_sec: 18
     channels:
       "RÚV": {tier: free, link: "https://www.ruv.is/sjonvarp/beint/ruv", aliases: ["ruv", "ruv 1", "is - ruv"], ids: ["RUV.is", "ruv.is"]}
