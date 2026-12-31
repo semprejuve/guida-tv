@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T18:18:20.190334Z",
+  "generated_at_utc": "2026-12-31T18:20:21.799570Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 150,
@@ -6564,6 +6564,12 @@
         {
           "channel_id": "brasile_xsports_youtube",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
