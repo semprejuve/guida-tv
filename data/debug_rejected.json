@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T17:14:51.049926Z",
+  "generated_at_utc": "2026-12-31T17:33:39.898374Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -616,7 +616,7 @@
       "date": "2027-01-02",
       "time": "16:00",
       "sport": "Calcio",
-      "title": "Sab 2 Jan 15:00 rpool - Coventry Liga Inglaterra",
+      "title": "Sab 2 Jan 15:00 Liverpool - Coventry Liga Inglaterra",
       "channel": "DAZN 2 PT",
       "country": "Portogallo",
       "source": "rtp_play_pt",
@@ -706,7 +706,7 @@
       "date": "2026-12-31",
       "time": "09:15",
       "sport": "Calcio",
-      "title": "rpool, Football and Music",
+      "title": "Liverpool, Football and Music",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -751,26 +751,6 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-31",
@@ -997,6 +977,26 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:25",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:40",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1940,7 +1940,7 @@
       "date": "2026-12-31",
       "time": "12:20",
       "sport": "Calcio",
-      "title": "Aston Villa - rpool",
+      "title": "Aston Villa - Liverpool",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2080,7 +2080,7 @@
       "date": "2027-01-01",
       "time": "09:30",
       "sport": "Calcio",
-      "title": "Aston Villa - rpool",
+      "title": "Aston Villa - Liverpool",
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
