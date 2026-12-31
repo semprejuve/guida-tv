@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T10:43:51.321800Z",
+  "updated_at_utc": "2026-12-31T10:46:25.455884Z",
   "retention_days": 30,
-  "count": 819,
+  "count": 820,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2981,6 +2981,10 @@
     },
     {
       "sig": "calcio|brighton-manutd|",
+      "start_utc": "2027-01-02T12:30:00Z"
+    },
+    {
+      "sig": "calcio|dundeestars-dundeeutd|",
       "start_utc": "2027-01-02T12:30:00Z"
     },
     {

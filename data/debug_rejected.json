@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T10:43:51.321800Z",
-  "sample_count": 295,
+  "generated_at_utc": "2026-12-31T10:46:25.455884Z",
+  "sample_count": 297,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -503,166 +503,6 @@
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sky Sports Main Event",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sport TV 3",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Digi Sport 4",
-      "country": "Romania",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Premium 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 2 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 1 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Premium 5 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 1 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "SportKlub 3 HR",
-      "country": "Croazia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 1 BA",
-      "country": "Bosnia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Arena Sport 2 SI",
-      "country": "Slovenia",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "CBS Sports Network",
-      "country": "USA",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sport 5 Stars",
-      "country": "Israele",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Dundee FC - Dundee United",
-      "channel": "Sport 5",
-      "country": "Israele",
-      "source": "fotmob_tv",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "15:00",
       "sport": "Calcio",
@@ -750,6 +590,166 @@
       "channel": "Sky Sport Uno",
       "country": "Italia",
       "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Dundee-Dundee United Campionato scozzese",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Zona Serie A",
+      "channel": "DAZN IT",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Arsenal-Ipswich Premier League",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Liverpool-Coventry Premier League",
+      "channel": "Sky Sport Max",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Monopoli-Team Altamura Serie C",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Savoia-Picerno Serie C",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Qadsiah-Al Khaleej Saudi League",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Qadsiah-Al Khaleej Saudi League",
+      "channel": "Como TV",
+      "country": "Italia",
+      "source": "it_extra_guides",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Cymru Premier",
+      "channel": "BBC iPlayer",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "EIHL",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:50",
+      "sport": "Hockey su ghiaccio",
+      "title": "Jiří Kulich svým sedmým gólem v aktuální sezoně NHL neodvrátil prohru Buffala 3:4 po samostatných nájezdech na ledě Floridy",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:00",
+      "sport": "Calcio",
+      "title": "Calcio Souček: Jsem moc rád, že jsem za tento úžasný klub odehrál 300 zápasů Včera v 11:00",
+      "channel": "ČT sport Plus (iVysílání)",
+      "country": "Rep. Ceca",
+      "source": "ct_ivysilani_cz",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:25",
+      "sport": "Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "sport": "Calcio",
+      "title": "Sky Calcio Club - La Visione Di Orsato",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:30",
+      "sport": "Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Uno",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "strict_no_fixture"
     },
     {
@@ -1753,6 +1753,26 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2027-01-01",
+      "time": "13:30",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Glasgow v Dundee",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:30",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
+      "channel": "Premier Sports 2 IE",
+      "country": "Irlanda",
+      "source": "epg:Irlanda",
+      "reason": "history_replay"
+    },
+    {
       "date": "2027-01-02",
       "time": "02:00",
       "sport": "Hockey su ghiaccio",
@@ -1773,6 +1793,26 @@
       "reason": "history_replay"
     },
     {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Glasgow v Dundee",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
+      "channel": "Premier Sports 2 IE",
+      "country": "Irlanda",
+      "source": "epg:Irlanda",
+      "reason": "history_replay"
+    },
+    {
       "date": "2026-12-31",
       "time": "15:20",
       "sport": "Hockey su ghiaccio",
@@ -1781,28 +1821,6 @@
       "country": "Slovacchia",
       "source": "epg:Slovacchia",
       "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:30",
-      "sport": "Calcio",
-      "title": "Sporting Lisbona - Santa Clara",
-      "channel": "Sport TV 1",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Liga Portugal Betclic - Sporting Clube de Portugal x Santa Clara"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Brest - Marsiglia",
-      "channel": "Sport TV 2",
-      "country": "Portogallo",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Ligue 1 - Brest x Marselha"
     },
     {
       "date": "2027-01-02",
