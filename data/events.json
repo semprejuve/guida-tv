@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T13:02:11.803053Z",
+  "generated_at_utc": "2026-12-31T13:07:01.732587Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 163,
+  "count": 162,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -2397,29 +2397,6 @@
       ]
     },
     {
-      "id": "biathlon_fondo:2027-01-01:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-01T13:10:00Z",
-      "end_utc_est": "2027-01-01T14:40:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:10",
-      "sport": "Biathlon & Fondo",
-      "competition": "Coppa del Mondo • Pokljuka",
-      "title": "Biathlon & Fondo - Pokljuka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Coppa del Mondo • Pokljuka.",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_rsi_la_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-01:alahli-neom",
       "start_utc": "2027-01-01T14:00:00Z",
       "end_utc_est": "2027-01-01T16:00:00Z",
@@ -3589,8 +3566,14 @@
         {
           "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -4440,6 +4423,107 @@
       ]
     },
     {
+      "id": "biathlon_fondo:2027-01-02:coppa_del_mondo_pokljuka",
+      "start_utc": "2027-01-02T10:15:00Z",
+      "end_utc_est": "2027-01-02T11:45:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "11:15",
+      "sport": "Biathlon & Fondo",
+      "competition": "Coppa del Mondo • Pokljuka",
+      "title": "Biathlon & Fondo - Pokljuka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • Coppa del Mondo • Pokljuka.",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_1_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_1_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_eurosport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:cagliari-genoa",
       "start_utc": "2027-01-02T11:30:00Z",
       "end_utc_est": "2027-01-02T13:30:00Z",
@@ -4583,7 +4667,7 @@
       ]
     },
     {
-      "id": "basket:2027-01-02:fenerbahce-galatasarai",
+      "id": "basket:2027-01-02:fenerbahce-galatasaray",
       "start_utc": "2027-01-02T12:30:00Z",
       "end_utc_est": "2027-01-02T14:35:00Z",
       "date_rome": "2027-01-02",
@@ -4755,7 +4839,7 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:dundeestars-dundeeutd",
+      "id": "calcio:2027-01-02:dundee-dundeeutd",
       "start_utc": "2027-01-02T12:30:00Z",
       "end_utc_est": "2027-01-02T14:30:00Z",
       "date_rome": "2027-01-02",
@@ -4804,6 +4888,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_sport_tv_3",
@@ -5808,6 +5898,137 @@
       ]
     },
     {
+      "id": "calcio:2027-01-02:fulham-nottinghamforest",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "end_utc_est": "2027-01-02T17:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "16:00",
+      "sport": "Calcio",
+      "competition": "Premier League • Giornata 19",
+      "title": "Nottingham Forest - Fulham",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "venue": "The City Ground",
+      "note": "Classifica: Nottingham Forest 13ª (19 pt, -6) vs Fulham 18ª (13 pt, -13) • Impianto: The City Ground (Nottingham)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "albania_supersport_6",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "austria_sky_sport_austria_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_sport_5_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_espn_brasil_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "croazia_arena_sport_8_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "danimarca_tv3_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_9",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "germania_sky_sport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "grecia_nova_sports_start",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_sky_sport_259",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_6_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_6_nz",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "portogallo_dazn_4_pt",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_7_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_premium_5_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "svezia_v_sport_extra",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_peacock",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:coventry-liverpool",
       "start_utc": "2027-01-02T15:00:00Z",
       "end_utc_est": "2027-01-02T17:00:00Z",
@@ -5815,11 +6036,11 @@
       "time_rome": "16:00",
       "sport": "Calcio",
       "competition": "Premier League • Giornata 19",
-      "title": "Liverpool - Coventry City",
-      "home": "Liverpool",
+      "title": "Rpool - Coventry City",
+      "home": "Rpool",
       "away": "Coventry City",
       "venue": "Anfield",
-      "note": "Classifica: Liverpool 4ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
+      "note": "Classifica: Rpool 4ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5855,7 +6076,7 @@
         {
           "channel_id": "danimarca_tv3_plus_dk",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -6001,137 +6222,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-02:fulham-nottinghamforest",
-      "start_utc": "2027-01-02T15:00:00Z",
-      "end_utc_est": "2027-01-02T17:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "Premier League • Giornata 19",
-      "title": "Nottingham Forest - Fulham",
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "venue": "The City Ground",
-      "note": "Classifica: Nottingham Forest 13ª (19 pt, -6) vs Fulham 18ª (13 pt, -13) • Impianto: The City Ground (Nottingham)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "albania_supersport_6",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "austria_sky_sport_austria_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_sport_5_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "brasile_espn_brasil_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_8_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "danimarca_tv3_sport_dk",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_canal_plus_live_9",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "germania_sky_sport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_nova_sports_start",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_259",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_6_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_6_nz",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_dazn_4_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "rep_ceca_canal_plus_sport_7_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_5_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_extra",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_peacock",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -7519,6 +7609,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "inghilterra_s4c",
           "tier": "free",
           "pre_game_min": 15,
@@ -7541,6 +7637,12 @@
       "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Edinburgh (LLLWL) vs Benetton Treviso (WWWTW) • Impianto: Hive Stadium (Edinburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "irlanda_premier_sports_2_ie",
           "tier": "pay",
@@ -7704,113 +7806,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "biathlon_fondo:2027-01-02:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-02T18:30:00Z",
-      "end_utc_est": "2027-01-02T20:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:30",
-      "sport": "Biathlon & Fondo",
-      "competition": "Coppa del Mondo • Pokljuka",
-      "title": "Biathlon & Fondo - Pokljuka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Coppa del Mondo • Pokljuka.",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_orf_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_1_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_2_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },

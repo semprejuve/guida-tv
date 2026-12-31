@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T13:02:11.803053Z",
+  "generated_at_utc": "2026-12-31T13:07:01.732587Z",
   "sample_count": 283,
   "rejected": [
     {
@@ -616,7 +616,7 @@
       "date": "2026-12-31",
       "time": "09:15",
       "sport": "Calcio",
-      "title": "Liverpool, Football and Music",
+      "title": "rpool, Football and Music",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1826,7 +1826,7 @@
       "date": "2026-12-31",
       "time": "12:20",
       "sport": "Calcio",
-      "title": "Aston Villa - Liverpool",
+      "title": "Aston Villa - rpool",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1966,7 +1966,7 @@
       "date": "2027-01-01",
       "time": "09:30",
       "sport": "Calcio",
-      "title": "Aston Villa - Liverpool",
+      "title": "Aston Villa - rpool",
       "channel": "Sky Sport Max",
       "country": "Italia",
       "source": "epg:Italia",
@@ -2423,6 +2423,56 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom gigante, Donne: 1a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "09:30",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:00",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 1a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:15",
+      "sport": "Sci Alpino",
+      "title": "FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche",
+      "channel": "Eurosport 2 IT",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2027-01-01",
       "time": "22:00",
       "sport": "Ciclismo",
@@ -2463,6 +2513,16 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2027-01-02",
+      "time": "14:05",
+      "sport": "Biathlon & Fondo",
+      "title": "FIS Skilanglauf Weltcup: Tour de Ski / Les Rousses, 20km Massenstart uomini klassisch",
+      "channel": "SRF 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2027-01-01",
       "time": "17:00",
       "sport": "Calcio",
@@ -2470,66 +2530,6 @@
       "channel": "Dubai Sports 2",
       "country": "Emirati Arabi",
       "source": "epg:Emirati Arabi",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "16:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Jäähoki: U20 maailmameistrivõistlused: Latvia - Czechia",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:00",
-      "sport": "Sci Alpino",
-      "title": "Ski alpin: Weltcup: Super-G uomini",
-      "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "13:30",
-      "sport": "Snooker & Darts",
-      "title": "Snooker: Shanghai Masters: Finale: Judd Trump – Kyren Wilson",
-      "channel": "Eurosport 2 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:30",
-      "sport": "Calcio",
-      "title": "Fußball: Scottish Premiership: Dundee United – Celtic Glasgow (21. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:45",
-      "sport": "Calcio",
-      "title": "90in30: Scottish Premiership: Heart of Midlothian – FC Hibernian (20. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
       "reason": "same_day_repeat"
     },
     {

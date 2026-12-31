@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T13:02:11.803053Z",
+  "updated_at_utc": "2026-12-31T13:07:01.732587Z",
   "retention_days": 30,
   "count": 833,
   "entries": [
@@ -2760,10 +2760,6 @@
       "start_utc": "2027-01-01T13:00:00Z"
     },
     {
-      "sig": "biathlon & fondo|biathlonfondopokljuka|",
-      "start_utc": "2027-01-01T13:10:00Z"
-    },
-    {
       "sig": "calcio|alahli-neom|",
       "start_utc": "2027-01-01T14:00:00Z"
     },
@@ -2976,6 +2972,10 @@
       "start_utc": "2027-01-02T09:00:00Z"
     },
     {
+      "sig": "biathlon & fondo|biathlonfondopokljuka|",
+      "start_utc": "2027-01-02T10:15:00Z"
+    },
+    {
       "sig": "biathlon & fondo|biathlonbiathlonpokljukamen10kmsprint|m_spri",
       "start_utc": "2027-01-02T10:25:00Z"
     },
@@ -2997,6 +2997,10 @@
     },
     {
       "sig": "calcio|brighton-manutd|",
+      "start_utc": "2027-01-02T12:30:00Z"
+    },
+    {
+      "sig": "calcio|dundee-dundeeutd|",
       "start_utc": "2027-01-02T12:30:00Z"
     },
     {
@@ -3229,10 +3233,6 @@
     },
     {
       "sig": "basket|kansasjayhawks-westvirginiamountaineers|",
-      "start_utc": "2027-01-02T18:30:00Z"
-    },
-    {
-      "sig": "biathlon & fondo|biathlonfondopokljuka|",
       "start_utc": "2027-01-02T18:30:00Z"
     },
     {
