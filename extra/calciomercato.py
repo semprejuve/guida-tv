@@ -1,6 +1,4 @@
 import concurrent.futures
-import json
-import os
 import re
 from datetime import timedelta
 from urllib.parse import quote_plus
@@ -11,7 +9,6 @@ from extra.common import (
     dedup_translated,
     enrich_missing_summaries,
     extract_rss_items,
-    http_get,
     http_text,
     is_italia_news,
     load_transl_cache,
@@ -32,7 +29,6 @@ MERCATO_KEEP_RE = re.compile(
     r"affare\s+fatto|visite\s+mediche|done\s+deal|transfer|signing|scambio|prolunga\w*|mirino|interesse|contatti|pole)\b",
     re.I,
 )
-# Blocca spam, articoli di bilancio fine anno e clickbait senza sostanza
 MERCATO_SKIP_RE = re.compile(
     r"(?:懂球帝|howl\.link|cittaceleste|👇👇|\bsulla\s+situazione\s+#|\b(?:espuls[oa]|espulsione|cartellino\s+rosso|"
     r"pagelle|cronaca\s+(?:della\s+)?partita|risultato\s+finale|highlights|formazioni\s+ufficiali|"
@@ -42,6 +38,7 @@ MERCATO_SKIP_RE = re.compile(
     r"top\s+\d+\s+degli?\s+acquisti|storie\s+di\s+calciomercato|faces?\s+questions\s+over|affronta\s+domande|"
     r"drops?\s+(?:massive|dream|exciting)|teases?\s+potential|season-defining|che\s+definir[àa]\s+la\s+stagione|"
     r"new\s+summer\s+transfer\s+may\s+be\s+on|prepared\s+to\s+pay|pronti\s+a\s+pagare|"
+    r"first\s+\"here\s+we\s+go\"|primo\s+\"here\s+we\s+go\"|19-year-old\s+real\s+madrid|talento\s+del\s+centrocampo|"
     r"grande\s+giocatore|top\s+player|colpo\s+a\s+sorpresa|mister\s*x|nome\s+a\s+sorpresa|dream\s+\w+\s+transfer|"
     r"uno\s+da\s+tenere\s+d['’]occhio|one\s+to\s+watch|rumoured\s+.*transfer\s+target)\b)",
     re.I,
@@ -57,7 +54,7 @@ _SERIE_A_CLUBS_RE = re.compile(
     re.I,
 )
 _SERIE_B_CLUBS_RE = re.compile(
-    r"\b(?:serie\s*b(?:kt)?|palermo|sampdoria|spezia|modena|bari|brescia|cesena|"
+    r"\b(?:serie\s*b(?:kt)?|palermo|sampdoria|spezia|modena|bari|brescia|cesena|avellino|"
     r"catanzaro|salernitana|frosinone|reggiana|cosenza|carrarese|mantova|juve\s+stabia|s[üu]dtirol)\b",
     re.I,
 )
@@ -70,24 +67,28 @@ _KNOWN_CLUBS_RE = re.compile(
     re.I,
 )
 
-# Token mai validi come nome proprio di un calciatore nella verifica anti-clickbait
 _NON_PLAYER_CAPS = {
     "fabrizio", "romano", "gianluca", "di", "marzio", "nicolò", "nicolo", "schira", "matteo", "moretto",
     "pedullà", "pedulla", "alfredo", "x", "twitter", "here", "we", "go", "done", "deal", "breaking", "exclusive",
     "esclusiva", "ufficiale", "calciomercato", "mercato", "transfer", "transfers", "news", "update", "report", "reports",
     "january", "gennaio", "summer", "estate", "winter", "inverno", "premier", "league", "serie", "laliga", "bundesliga",
     "ligue", "arsenal", "chelsea", "liverpool", "everton", "tottenham", "spurs", "real", "madrid", "barcelona", "barcellona",
-    "valencia", "man", "utd", "united", "city", "bayern", "munich", "monaco", "psg", "newcastle", "sunderland",
+    "valencia", "man", "utd", "united", "city", "bayern", "munich", "monaco", "psg", "newcastle", "sunderland", "racing", "santander",
     "juventus", "juve", "inter", "milan", "napoli", "roma", "lazio", "atalanta", "bologna", "fiorentina", "torino",
     "como", "parma", "genoa", "cagliari", "udinese", "verona", "lecce", "pisa", "sampdoria", "mantova", "monza",
     "palermo", "bari", "modena", "spezia", "sassuolo", "venezia", "empoli", "corinthians", "besiktas", "galatasaray",
-    "italy", "italia", "spain", "england", "france", "germany", "brazil", "prepared", "pay", "pronti", "pagare",
-    "confirms", "conferma", "reveals", "rivela", "insists", "insiste", "faces", "questions", "affronta", "domande",
-    "new", "nuovo", "agreement", "accordo", "signing", "firmare", "firma", "loan", "prestito", "official", "ci", "siamo",
-    "potrebbe", "esserci", "il", "la", "le", "lo", "gli", "un", "una", "per", "con", "su", "del", "della", "dei", "dopo",
-    "the", "and", "for", "with", "from", "about", "after", "over", "fans", "club", "star", "target", "move", "plan",
-    "serious", "january", "contract", "contratto", "offerta", "offer", "villa", "stuart", "natale", "christmas", "dream",
-    "notizie", "aggiornamento", "tutto", "confermato", "punto", "sul", "mercoledì", "giovedì", "domani", "oggi",
+    "italy", "italia", "spain", "england", "france", "germany", "brazil", "brazilian", "french", "spanish", "english",
+    "german", "italian", "portuguese", "dutch", "polish", "argentine", "belgian", "swedish", "norwegian", "croatian",
+    "serbian", "turkish", "greek", "austrian", "swiss", "danish", "american", "mexican", "talent", "talento",
+    "midfielder", "striker", "winger", "defender", "goalkeeper", "forward", "champs", "universal", "magazine", "voce",
+    "prepared", "pay", "pronti", "pagare", "confirms", "conferma", "reveals", "rivela", "insists", "insiste",
+    "faces", "questions", "affronta", "domande", "new", "nuovo", "agreement", "accordo", "signing", "firmare", "firma",
+    "loan", "prestito", "official", "ci", "siamo", "potrebbe", "esserci", "il", "la", "le", "lo", "gli", "un", "una",
+    "per", "con", "su", "del", "della", "dei", "dopo", "the", "and", "for", "with", "from", "about", "after", "over",
+    "fans", "tifosi", "club", "star", "target", "move", "plan", "serious", "contract", "contratto", "offerta", "offer",
+    "villa", "stuart", "natale", "christmas", "dream", "notizie", "aggiornamento", "tutto", "confermato", "punto",
+    "sul", "mercoledì", "giovedì", "domani", "oggi", "first", "primo", "prima", "window", "finestra", "seal", "sigla",
+    "secure", "assicura", "calcionapoli24", "giallorossi", "giallorossa", "rossonera", "radio", "notizie", "calcio",
 }
 _NOISY_INSIDER_TOKENS = {
     "fabrizio", "romano", "nicolo", "schira", "gianluca", "marzio", "nicoschira", "matteo", "moretto",
@@ -116,18 +117,10 @@ def _clean_mercato_title(t):
     return re.sub(r"\s+", " ", s).strip(" -–—:•")
 
 
-def _has_specific_player(title, desc=""):
-    """Regola dura anti-clickbait: deve comparire almeno 1 cognome/nome proprio reale oltre a club e insider."""
-    def _extract_names(txt):
-        words = re.findall(r"\b[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ'’-]{2,}\b", txt or "")
-        return [w for w in words if ascii_fold(w) not in _NON_PLAYER_CAPS and w.lower() not in _NON_PLAYER_CAPS]
-
-    if _extract_names(title):
-        return True
-    # Tollera nome solo nel riassunto se c'è "here we go" / "ufficiale" e riassunto vero
-    if desc and len(desc) >= 40 and _extract_names(desc):
-        return True
-    return False
+def _has_specific_player(title):
+    """Controllo SOLO sul titolo ripulito: deve contenere almeno un cognome/nome proprio reale."""
+    words = re.findall(r"\b[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ'’-]{2,}\b", title or "")
+    return any(ascii_fold(w) not in _NON_PLAYER_CAPS and w.lower() not in _NON_PLAYER_CAPS for w in words)
 
 
 def _extract_topic_sig(title_it):
@@ -147,54 +140,6 @@ def _extract_topic_sig(title_it):
     return (club, words[0])
 
 
-def _fetch_optional_x_posts(cutoff_dt):
-    """Opzionale: legge i post diretti da X API v2 SOLO se il secret X_BEARER_TOKEN è configurato."""
-    token = os.getenv("X_BEARER_TOKEN", "").strip()
-    if not token:
-        return []
-    handles = [
-        ("FabrizioRomano", "Fabrizio Romano"),
-        ("DiMarzio", "Gianluca Di Marzio"),
-        ("MatteMoretto", "Matteo Moretto"),
-        ("NicoSchira", "Nicolò Schira"),
-    ]
-    out = []
-    headers = {"Authorization": f"Bearer {token}"}
-    for handle, display in handles:
-        try:
-            r_u = http_get(f"https://api.x.com/2/users/by/username/{handle}", headers=headers, timeout=8)
-            if r_u is None or r_u.status_code != 200:
-                continue
-            uid = (r_u.json().get("data") or {}).get("id")
-            if not uid:
-                continue
-            r_t = http_get(
-                f"https://api.x.com/2/users/{uid}/tweets?max_results=10&exclude=retweets,replies&tweet.fields=created_at,text",
-                headers=headers,
-                timeout=8,
-            )
-            if r_t is None or r_t.status_code != 200:
-                continue
-            for tw in (r_t.json().get("data") or []):
-                txt = re.sub(r"\s*https://t\.co/\w+\s*", " ", tw.get("text") or "").strip()
-                dt = parse_pubdate(tw.get("created_at"))
-                if not txt or dt is None or dt < cutoff_dt:
-                    continue
-                out.append({
-                    "title": txt[:200],
-                    "desc": txt,
-                    "url": f"https://x.com/{handle}/status/{tw['id']}",
-                    "pub": tw.get("created_at"),
-                    "source": f"{display} (X)",
-                    "_orig_src": display,
-                    "_is_gn": False,
-                    "_from_x": True,
-                })
-        except Exception:
-            continue
-    return out
-
-
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
     cutoff_dt, future_limit = now - timedelta(days=7), now + timedelta(days=1)
@@ -207,7 +152,7 @@ def aggiorna():
         ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR trattativa OR prestito) -cittaceleste when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
         ("GN Fabrizio Romano EN", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" ("here we go" OR "done deal" OR exclusive OR agrees OR signs OR bid) -caughtoffside -footballtransfers -givemesport -empireofthekop -livescore when:7d') + "&hl=en-GB&gl=GB&ceid=GB:en", True, False),
     ]
-    raw_items = _fetch_optional_x_posts(cutoff_dt)
+    raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
     futs = {ex.submit(http_text, u, None, 12, imp): (src, is_gn) for src, u, is_gn, imp in sources}
     done, _ = concurrent.futures.wait(futs, timeout=28)
@@ -228,7 +173,7 @@ def aggiorna():
             continue
         if MERCATO_SKIP_RE.search(f"{raw_t} {url} {it.get('source', '')}"):
             continue
-        title, _ = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
+        title, tail = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
         title = _clean_mercato_title(title)
         if len(title) < 18:
             continue
@@ -236,12 +181,11 @@ def aggiorna():
         dt = parse_pubdate(it.get("pub"))
         if not insider or dt is None or dt < cutoff_dt or dt > future_limit:
             continue
-        desc_c = clean_desc(desc, title, insider, max_len=340)
+        desc_c = clean_desc(desc, title, tail or it.get("source", "") or insider, max_len=340)
         full_txt = f"{title} {desc_c}"
         if not MERCATO_KEEP_RE.search(full_txt):
             continue
-        # BLOCCO ANTI-CLICKBAIT: scarta titoli vaghi senza nome esplicito del calciatore!
-        if not _has_specific_player(title, desc_c):
+        if not _has_specific_player(title):
             continue
 
         is_it = looks_italian(title, url=url, source=it.get("source", ""))
@@ -250,11 +194,10 @@ def aggiorna():
         has_serie_b = bool(_SERIE_B_CLUBS_RE.search(full_txt))
         cat = "✅ Ufficiale" if is_official else ("🇮🇹 Serie A" if has_serie_a else ("🇮🇹 Serie B" if has_serie_b else "🌍 Estero & Altri"))
         is_it_flag = has_serie_a or has_serie_b or is_italia_news(title, strict=True)
-        score = (80 if it.get("_from_x") else (65 if not it.get("_is_gn") else 0)) + (25 if len(desc_c) >= 60 else 0) + (20 if cat == "✅ Ufficiale" else 0) + (15 if is_it else 0)
+        score = (65 if not it.get("_is_gn") else 0) + (25 if len(desc_c) >= 60 else 0) + (20 if cat == "✅ Ufficiale" else 0) + (15 if is_it else 0)
         candidates.append({
             "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url,
-            "fonte": f"{insider} (X)" if it.get("_from_x") else insider,
-            "insider": insider, "categoria": cat, "italia": is_it_flag,
+            "fonte": insider, "insider": insider, "categoria": cat, "italia": is_it_flag,
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
             "_score": score, "_is_it_orig": is_it,
         })
