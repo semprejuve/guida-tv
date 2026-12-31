@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T13:11:24.215893Z",
-  "sample_count": 283,
+  "generated_at_utc": "2026-12-31T13:22:15.205338Z",
+  "sample_count": 292,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -524,12 +524,42 @@
     },
     {
       "date": "2026-12-31",
-      "time": "11:00",
+      "time": "12:00",
       "sport": "Calcio",
-      "title": "Calcio Souček: Jsem moc rád, že jsem za tento úžasný klub odehrál 300 zápasů Včera v 11:00",
-      "channel": "ČT sport Plus (iVysílání)",
-      "country": "Rep. Ceca",
-      "source": "ct_ivysilani_cz",
+      "title": "Qui 31 Dez 11:00 hoje Felgueiras - E. Amadora",
+      "channel": "Canal 11",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Qui 31 Dez 17:00 hoje Al Ittihad - Al Taawoun",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "sport": "Calcio",
+      "title": "Sex 1 Jan 14:00 Neom - Al Ahli Jed",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Sex 1 Jan 16:30 Al Nassr - Al Hilal",
+      "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
     },
     {
@@ -717,36 +747,6 @@
       "time": "09:45",
       "sport": "Calcio",
       "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:15",
-      "sport": "Calcio",
-      "title": "Parte 1",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:15",
-      "sport": "Calcio",
-      "title": "Parte 2",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "18:15",
-      "sport": "Calcio",
-      "title": "Globe Soccer Awards",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1753,6 +1753,100 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2026-12-31",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "Korvpall: ACB league: Barcelona - Real Madrid",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "bols: ACB league. 2026/2027",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "02:00",
+      "sport": "Basket",
+      "title": "Korvpall: ACB league: Tenerife - Bilbao Basket",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "02:00",
+      "sport": "Basket",
+      "title": "bols: ACB league. 2026/2027",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Basket",
+      "title": "Korvpall: ACB league: Barcelona - Real Madrid",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:00",
+      "sport": "Calcio",
+      "title": "Al Ittihad - Al-Taawoun",
+      "channel": "FOX Deportes",
+      "country": "USA",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Fútbol Saudi Pro League"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Nassr - Al Hilal",
+      "channel": "FOX Deportes",
+      "country": "USA",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Fútbol Saudi Pro League"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "sport": "Calcio",
+      "title": "Al Qadsiah - Al Khaleej",
+      "channel": "FOX Deportes",
+      "country": "USA",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Fútbol Saudi Pro League"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Troyes - Rennes",
+      "channel": "V Sport 1 SE",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Fotboll: Franska Ligue 1"
+    },
+    {
       "date": "2027-01-01",
       "time": "00:00",
       "sport": "Boxe",
@@ -2414,6 +2508,16 @@
     },
     {
       "date": "2027-01-02",
+      "time": "11:25",
+      "sport": "Pallanuoto",
+      "title": "Pallanuoto",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-02",
       "time": "23:40",
       "sport": "Calcio",
       "title": "Bordocam Inter - Napoli 2026/27",
@@ -2520,16 +2624,6 @@
       "channel": "SRF 2",
       "country": "Svizzera",
       "source": "epg:Svizzera",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:00",
-      "sport": "Calcio",
-      "title": "Red Bull Bragantino vs Flamengo (Brazilian Football League – R9 2026: Ep 21",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
       "reason": "same_day_repeat"
     },
     {
@@ -2764,22 +2858,22 @@
     },
     {
       "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Snooker & Darts",
-      "title": "Darts: PDC-világbajnokság, 17. nap, ism., HD",
-      "channel": "Sport 1 HU",
-      "country": "Ungheria",
-      "source": "epg:Ungheria",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
       "time": "01:45",
       "sport": "Snooker & Darts",
       "title": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
       "channel": "Sport 2 HU",
       "country": "Ungheria",
       "source": "epg:Ungheria",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "03:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: UK Championship - finále",
+      "channel": "Eurosport 1 SK",
+      "country": "Slovacchia",
+      "source": "epg:Slovacchia",
       "reason": "calendar_rest_day"
     },
     {

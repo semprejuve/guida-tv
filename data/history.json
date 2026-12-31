@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T13:11:24.215893Z",
+  "updated_at_utc": "2026-12-31T13:22:15.205338Z",
   "retention_days": 30,
-  "count": 836,
+  "count": 841,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -1920,6 +1920,10 @@
       "start_utc": "2026-12-30T23:00:00Z"
     },
     {
+      "sig": "basket|collegebasketball|",
+      "start_utc": "2026-12-30T23:00:00Z"
+    },
+    {
       "sig": "basket|duquesnedukes-richmondspiders|w",
       "start_utc": "2026-12-30T23:00:00Z"
     },
@@ -2186,6 +2190,10 @@
     {
       "sig": "cricket|perthscorchers-sydneythunder|d2",
       "start_utc": "2026-12-31T08:15:00Z"
+    },
+    {
+      "sig": "basket|obradoiro-ucammurcia|",
+      "start_utc": "2026-12-31T09:00:00Z"
     },
     {
       "sig": "pallavolo|aothiras-panionios|",
@@ -2504,6 +2512,10 @@
       "start_utc": "2026-12-31T21:00:00Z"
     },
     {
+      "sig": "basket|collegebasketball|",
+      "start_utc": "2026-12-31T21:00:00Z"
+    },
+    {
       "sig": "basket|denverpioneers-santaclarabroncos|w",
       "start_utc": "2026-12-31T21:00:00Z"
     },
@@ -2598,6 +2610,10 @@
     {
       "sig": "basket|saintmarysgaels-sandiegotoreros|w",
       "start_utc": "2026-12-31T22:00:00Z"
+    },
+    {
+      "sig": "basket|baskonia-breogan|",
+      "start_utc": "2026-12-31T23:00:00Z"
     },
     {
       "sig": "basket|kennesawstateowls-westernkentuckyhilltoppers|",
@@ -2938,6 +2954,10 @@
     {
       "sig": "nba|losangelesclippers-torontoraptors|",
       "start_utc": "2027-01-02T00:30:00Z"
+    },
+    {
+      "sig": "basket|baskonia-breogan|",
+      "start_utc": "2027-01-02T01:00:00Z"
     },
     {
       "sig": "football americano|texaslonghorns-wakeforestdemondeacons|",

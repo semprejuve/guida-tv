@@ -1,9 +1,38 @@
 {
-  "generated_at_utc": "2026-12-31T13:11:24.215893Z",
+  "generated_at_utc": "2026-12-31T13:22:15.205338Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 164,
+  "count": 168,
   "events": [
+    {
+      "id": "basket:2026-12-31:20inleagueplay-bothteamsenter",
+      "start_utc": "2026-12-30T23:00:00Z",
+      "end_utc_est": "2026-12-31T01:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "College Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_espn2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_fs1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
       "start_utc": "2026-12-31T00:00:00Z",
@@ -254,6 +283,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "olanda_espn_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -437,25 +472,31 @@
       ]
     },
     {
-      "id": "calcio:2026-12-31:estreladaamadora-felgueiras",
-      "start_utc": "2026-12-31T11:00:00Z",
-      "end_utc_est": "2026-12-31T13:00:00Z",
+      "id": "basket:2026-12-31:obradoiro-ucammurcia",
+      "start_utc": "2026-12-31T09:00:00Z",
+      "end_utc_est": "2026-12-31T11:05:00Z",
       "date_rome": "2026-12-31",
-      "time_rome": "12:00",
-      "sport": "Calcio",
-      "competition": "Taca de Portugal",
-      "title": "Felgueiras 1932 - Estrela da Amadora",
+      "time_rome": "10:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Obradoiro - UCAM Murcia",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa nazionale portoghese di calcio",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
       "validation": "quorum_live",
       "broadcasts": [
         {
-          "channel_id": "portogallo_canal_11",
-          "tier": "free",
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -947,12 +988,6 @@
         },
         {
           "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_fox_deportes",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1450,6 +1485,29 @@
       ]
     },
     {
+      "id": "basket:2026-12-31:gameskidafterfalli-northeasternaimstobreakatwo",
+      "start_utc": "2026-12-31T21:00:00Z",
+      "end_utc_est": "2026-12-31T23:05:00Z",
+      "date_rome": "2026-12-31",
+      "time_rome": "22:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "College Basketball",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "usa_cbs_sports_network",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "nba:2026-12-31:denvernuggets-minnesotatimberwolves",
       "start_utc": "2026-12-31T21:00:00Z",
       "end_utc_est": "2026-12-31T23:35:00Z",
@@ -1475,6 +1533,35 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-01:baskonia-breogan",
+      "start_utc": "2026-12-31T23:00:00Z",
+      "end_utc_est": "2027-01-01T01:05:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "00:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Baskonia - Breogán",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -3213,12 +3300,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "usa_fox_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "usa_fs2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3448,6 +3529,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
@@ -4076,6 +4163,35 @@
       ]
     },
     {
+      "id": "basket:2027-01-02:baskonia-breogan",
+      "start_utc": "2027-01-02T01:00:00Z",
+      "end_utc_est": "2027-01-02T03:05:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "02:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Baskonia - Breogán",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_2_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "football_americano:2027-01-02:texaslonghorns-wakeforestdemondeacons",
       "start_utc": "2027-01-02T01:00:00Z",
       "end_utc_est": "2027-01-02T04:20:00Z",
@@ -4174,6 +4290,12 @@
         },
         {
           "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5079,7 +5201,7 @@
         {
           "channel_id": "lettonia_go3_sport_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -5117,6 +5239,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
@@ -5412,7 +5540,7 @@
         {
           "channel_id": "lettonia_go3_sport_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -6560,7 +6688,7 @@
         {
           "channel_id": "lettonia_go3_sport_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -6604,6 +6732,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
@@ -6752,6 +6886,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "malta_tvmsport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "mena_bein_sports_8_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6838,12 +6978,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "usa_fox_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -7014,7 +7148,7 @@
         {
           "channel_id": "lettonia_go3_sport_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -7566,6 +7700,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "romania_prima_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7787,6 +7927,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_sport_2_hu",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -7924,6 +8070,12 @@
         },
         {
           "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "ungheria_sport_1_hu",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -8079,7 +8231,7 @@
         {
           "channel_id": "lettonia_go3_sport_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -8278,6 +8430,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "malta_tvmsport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "mena_bein_sports_4_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8405,7 +8563,7 @@
         {
           "channel_id": "lettonia_go3_sport_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -8455,6 +8613,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -8718,12 +8882,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "svezia_v_sport_1_se",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "turchia_bein_sports_2_tr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8793,6 +8951,12 @@
           "tier": "pay",
           "pre_game_min": 12,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_digi_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "svezia_tv4_play",
