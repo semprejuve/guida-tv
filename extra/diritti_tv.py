@@ -64,11 +64,13 @@ MUST_BE_SPORTS_RE = re.compile(
 
 HARD_EXCLUDE_RE = re.compile(
     r"\b(?:ascolti|auditel|share\b|ratings?|viewership|viewers|quoten|fabelquoten|rekord|tagessieger|einschaltquoten|hype\s+mehr|"
+    r"pi[ùu]\s+visti\s+in\s+tv|top\s+100\s+degli\s+eventi|sport\s+in\s+tv\s+oggi|orario\s+e\s+telecronisti|telecronaca\s+di|"
+    r"cha[îi]ne,\s*streaming|o[ùu]\s+voir\s+le\s+match|in\s+diretta\s+a\s+natale|christmas\s+day\s+on|"
     r"moana|vaiana|frozen|miss\s+marple|tatort|heute-?show|tagesschau|dsds|promi|bachelor|schlager|wetter|doku-?soap|reality\s*show|talkshow|krimi|silvester|traumschiff|weihnachtssingen|disney-?filme|helene\s+fischer|jauch|horst\s+lichter|harry\s+potter|south\s+park|kevin\s+sam\s+w\s+domu|"
     r"probabili\s+formazioni|pagelle|voti|moviola|fantacalcio|pronostico|quote\s+scommesse|best\s+bets|parlay|odds\b|bonus\s+bet|promo\s+code|"
     r"podcast|sporticast|data\s+viz|announcer\s+rankings?|hof\s+induction|snubs\b|sports\s+cards?|repacks?|concerts?|live\s+nation|cricviz|dataco|goalkeeper\.com|analytics\s+partner|team\s+sales|m&a\s+deals|"
     r"kuba|cuba|angriff|militär|trump\b|biden\b|election|"
-    r"batte\s+\w+\s+e\s+vola\s+in\s+semifinale|il\s+programma\s+del\s+six\s+kings|directe\s+a\s+natale|christmas\s+day\s+on|what\s+.*?fans\s+can\s+expect|"
+    r"batte\s+\w+\s+e\s+vola\s+in\s+semifinale|il\s+programma\s+del\s+six\s+kings|what\s+.*?fans\s+can\s+expect|"
     r"emirates\s+signs|visa\s+enters|kit\s+deal|shirt\s+sponsor|fashion\s+sponsor|sponsorship|in\s+review:\s+the\s+sports\s+business)\b",
     re.I,
 )
@@ -148,7 +150,7 @@ def _event_sig(item):
         if re.search(pat, low):
             comp = k
             break
-    if re.search(r"\bdazn\b", low) and re.search(r"\b(?:vendit|sale|vente|venda|venta|verkauf|ipo|fusion|merger|partnership|opzioni\s+strategiche|strategic\s+options)\b", low):
+    if re.search(r"\bdazn\b", low) and re.search(r"\b(?:vendit\w*|sales?|ventes?|vendas?|ventas?|verkauf\w*|ipo\b|fusion\w*|mergers?|partnerships?|opzioni\s+strategiche|strategic\s+options)\b", low):
         return ("dazn", "sale_ipo")
     if comp == "ligue1" and re.search(r"\bbein\b", low):
         if re.search(r"\b(?:contest|reexam|riesam|revision|senat|senato|audition|udienz|labrune|bramly)\b", low):
@@ -185,7 +187,7 @@ def _categorizza_diritti_news(full_txt, fonte):
 
 def aggiorna():
     now = now_roma()
-    print("📰 Aggiorno Diritti Sportivi (priorità EN > IT > locali, feed diretti, veloce)...")
+    print("📰 Aggiorno Diritti Sportivi (priorità EN > IT > locali, pure news business, veloce)...")
     guide_patterns = _build_guide_channel_patterns()
     transl_cache = load_transl_cache()
 
@@ -225,17 +227,17 @@ def aggiorna():
         ("MktEsportivo BR", "https://www.mktesportivo.com/feed/"),
     ]
     gn_guide = [
-        ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('(site:simonesalvador.it OR site:digital-news.it OR site:calcioefinanza.it) ("diritti tv" OR "diritti sportivi" OR "in chiaro" OR DAZN OR Sky OR Mediaset OR Rai OR Sportitalia OR "LBA TV" OR "LaB Channel") -ascolti -auditel -"dove vedere" when:21d') + "&hl=it&gl=IT&ceid=IT:it"),
-        ("Google News EN", "https://news.google.com/rss/search?q=" + quote_plus('(site:advanced-television.com OR site:broadbandtvnews.com OR site:sportspro.com OR site:sportbusiness.com OR site:sportcal.com OR site:reuters.com) ("rights" OR "to stream" OR "sale" OR "deal") (LaLiga OR "Serie A" OR Premier OR Bundesliga OR "Ligue 1" OR DAZN OR Viaplay OR Ziggo OR "Arena Sport" OR "Digi Sport" OR ABEMA OR Disney OR Netflix OR UEFA OR NFL) when:21d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
-        ("Google News EU-Local", "https://news.google.com/rss/search?q=" + quote_plus('(site:totaaltv.nl OR site:mundoplus.tv OR site:palco23.com OR site:2playbook.com OR site:lequipe.fr OR site:abola.pt) ("rights" OR "droits tv" OR "derechos" OR "direitos" OR "uitzendrechten" OR "Ziggo" OR "Movistar" OR "Sport TV" OR "beIN" OR "Canal+") when:21d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+        ("Google News IT", "https://news.google.com/rss/search?q=" + quote_plus('(site:simonesalvador.it OR site:digital-news.it OR site:calcioefinanza.it) ("diritti tv" OR "diritti sportivi" OR "in chiaro" OR DAZN OR Sky OR Mediaset OR Rai OR Sportitalia OR "LBA TV" OR "LaB Channel") -ascolti -auditel -"dove vedere" -"Sport in TV oggi" when:30d') + "&hl=it&gl=IT&ceid=IT:it"),
+        ("Google News EN", "https://news.google.com/rss/search?q=" + quote_plus('(site:advanced-television.com OR site:broadbandtvnews.com OR site:sportspro.com OR site:sportbusiness.com OR site:sportcal.com OR site:reuters.com) ("rights" OR "to stream" OR "sale" OR "deal") (LaLiga OR "Serie A" OR Premier OR Bundesliga OR "Ligue 1" OR DAZN OR Viaplay OR Ziggo OR "Arena Sport" OR "Digi Sport" OR ABEMA OR Disney OR Netflix OR UEFA OR NFL) when:30d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
+        ("Google News EU-Local", "https://news.google.com/rss/search?q=" + quote_plus('(site:totaaltv.nl OR site:mundoplus.tv OR site:palco23.com OR site:2playbook.com OR site:lequipe.fr OR site:abola.pt) ("rights" OR "droits tv" OR "derechos" OR "direitos" OR "uitzendrechten" OR "Ziggo" OR "Movistar" OR "Sport TV" OR "beIN" OR "Canal+") when:30d') + "&hl=en-GB&gl=GB&ceid=GB:en"),
         ("Google News MENA-Africa", "https://news.google.com/rss/search?q=" + quote_plus('(SABC OR SuperSport OR DStv OR SportyTV OR "ON Sport" OR Arryadia OR StarzPlay OR Thmanyah OR "Abu Dhabi Sports" OR Alkass) (rights OR broadcast OR deal OR UEFA OR "Serie A" OR Bundesliga OR Supercopa) when:30d') + "&hl=en-US&gl=US&ceid=US:en"),
         ("Google News ASIA-Rights", "https://news.google.com/rss/search?q=" + quote_plus('(ABEMA OR TVer OR Vidio OR ZEE5 OR "DD Sports" OR "WAVES OTT" OR Tamasha OR tapmad OR "PPTV HD" OR Qazsport OR Varzish OR "TVNZ+") ("rights" OR "free-to-air" OR "broadcast" OR "deal") when:30d') + "&hl=en-US&gl=US&ceid=US:en"),
     ]
 
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=12)
-    futs = {ex.submit(http_text, u, None, 8, False): src for src, u in rss_sources + gn_guide}
-    done, _ = concurrent.futures.wait(futs, timeout=25)
+    futs = {ex.submit(http_text, u, None, 10, False): src for src, u in rss_sources + gn_guide}
+    done, _ = concurrent.futures.wait(futs, timeout=35)
     for fut in done:
         src = futs[fut]
         try:
@@ -248,7 +250,7 @@ def aggiorna():
             pass
     ex.shutdown(wait=False, cancel_futures=True)
 
-    cutoff_dt, future_limit = now - timedelta(days=25), now + timedelta(days=1)
+    cutoff_dt, future_limit = now - timedelta(days=30), now + timedelta(days=1)
     candidates = []
     for it in raw_items:
         raw_t, desc, url = it["title"], it["desc"], it["url"]
@@ -271,7 +273,7 @@ def aggiorna():
             continue
         if not RIGHTS_KW_RE.search(full) or not SPORT_OR_COMP_RE.search(full):
             continue
-        if re.search(r"^(?:dove\s+vedere|orari[o]?\s+e\s+dove|how\s+to\s+watch|d[óo]nde\s+ver|onde\s+assistir)\b", title, re.I):
+        if re.search(r"(?:dove\s+vedere|orari[o]?\s+e\s+(?:dove|telecronisti)|how\s+to\s+watch|d[óo]nde\s+ver|onde\s+assistir|o[ùu]\s+voir\s+le\s+match|sport\s+in\s+tv\s+oggi)", title, re.I):
             continue
 
         matched_chs = list(dict.fromkeys(lbl for lbl, pat in guide_patterns if re.search(pat, full, re.I)))
@@ -297,7 +299,6 @@ def aggiorna():
             "_score": score, "_is_it_orig": is_it_orig, "_lang": lang,
         })
 
-    # Ordina prima per (priorità EN/Tier, data) e pre-deduplica subito i cloni prima di tradurre
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
     pre, seen_u, seen_sig = [], set(), set()
     for item in candidates:
@@ -330,7 +331,7 @@ def aggiorna():
     deduped.sort(key=lambda x: x["ts"], reverse=True)
     results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in deduped[:45]]
 
-    enrich_missing_summaries(results, max_fetch=12, transl_cache=transl_cache)
+    enrich_missing_summaries(results, max_fetch=16, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
     print(f"📰 Salvate {len(results)} notizie Diritti Sportivi pulite (EN-first) in {OUTPUT_FILE}")
