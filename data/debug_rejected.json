@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T17:11:48.956008Z",
+  "generated_at_utc": "2026-12-31T17:14:51.049926Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -753,6 +753,26 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2026-12-31",
       "time": "05:00",
       "sport": "Tennis",
@@ -977,26 +997,6 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:40",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1503,6 +1503,56 @@
       "reason": "excluded_division"
     },
     {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Maccabi Haifa - Hapoel Ironi Kiryat Shmona",
+      "channel": "Sport 4 IL",
+      "country": "Israele",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:30",
+      "sport": "Calcio",
+      "title": "Maccabi Netanya - Hapoel Ramat Gan",
+      "channel": "Sport 4 IL",
+      "country": "Israele",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Bnei Sakhnin - Hapoel Haifa",
+      "channel": "Sport 5 Stars",
+      "country": "Israele",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Hapoel Jerusalem FC - Ironi Tiberias",
+      "channel": "Sport 5 Live",
+      "country": "Israele",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Maccabi Petach Tikva - Beitar Jerusalem",
+      "channel": "Sport 3 IL",
+      "country": "Israele",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
       "date": "2026-12-31",
       "time": "22:05",
       "sport": "Calcio",
@@ -1700,56 +1750,6 @@
       "channel": "ProSieben",
       "country": "Germania",
       "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:55",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "05:30",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:40",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Sydney FC – Brisbane Roar (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "A-League Women: Western Sydney Wanderers Women v Adelaide United Women (Kick-off 7.00am)",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "13:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Dundee v Fife",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
       "reason": "block_keyword"
     },
     {

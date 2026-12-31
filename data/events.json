@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T17:11:48.956008Z",
+  "generated_at_utc": "2026-12-31T17:14:51.049926Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 165,
+  "count": 160,
   "events": [
     {
       "id": "basket:2026-12-31:20inleagueplay-bothteamsenter",
@@ -430,7 +430,7 @@
       "home": "Adelaide Strikers",
       "away": "Melbourne Stars",
       "venue": "Adelaide Oval",
-      "note": "Campionato australiano di cricket in formato rapido T20 • Impianto: Adelaide Oval",
+      "note": "Massimo campionato australiano di cricket in formato rapido T20 (20 over per squadra) • Impianto: Adelaide Oval",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -471,7 +471,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min • 1 gara/turno gratis su DAZN PT",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -824,7 +824,7 @@
       "home": "Frölunda HC",
       "away": "Växjö Lakers HC",
       "venue": "Vida Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Vida Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Vida Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -918,7 +918,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -1000,7 +1000,7 @@
       "home": "Lettonia",
       "away": "Svizzera",
       "venue": "Rogers Place, Edmonton",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min • Impianto: Rogers Place, Edmonton",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • 3 tempi da 20 min • Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1367,7 +1367,7 @@
       "home": "Finlandia",
       "away": "Slovacchia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • 3 tempi da 20 min • Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1507,7 +1507,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min • 1 gara/turno gratis su DAZN PT",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -1536,7 +1536,7 @@
       "home": "Repubblica Ceca",
       "away": "Canada",
       "venue": "Rogers Place, Edmonton",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min • Impianto: Rogers Place, Edmonton",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • 3 tempi da 20 min • Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1864,7 +1864,7 @@
       "home": "Stati Uniti",
       "away": "Svezia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • 3 tempi da 20 min • Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1981,7 +1981,7 @@
       "home": "Croazia",
       "away": "Kazakistan",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2022,7 +2022,7 @@
       "home": "Melbourne Renegades",
       "away": "Sydney Sixers",
       "venue": "Melbourne Cricket Ground",
-      "note": "Campionato australiano di cricket in formato rapido T20 • Impianto: Melbourne Cricket Ground",
+      "note": "Massimo campionato australiano di cricket in formato rapido T20 (20 over per squadra) • Impianto: Melbourne Cricket Ground",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2057,7 +2057,7 @@
       "home": "Brisbane Heat",
       "away": "Hobart Hurricanes",
       "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-      "note": "Campionato australiano di cricket in formato rapido T20 • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "note": "Massimo campionato australiano di cricket in formato rapido T20 (20 over per squadra) • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2092,7 +2092,7 @@
       "home": "Polonia",
       "away": "Svizzera",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2359,7 +2359,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Trofeo belga di ciclocross a tempo cumulativo • ~50-60 min",
+      "note": "Trofeo belga di ciclocross a classifica a tempo cumulativo • gare Élite ~50-60 min",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2448,7 +2448,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2471,7 +2471,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2536,7 +2536,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Trofeo belga di ciclocross a tempo cumulativo • ~50-60 min",
+      "note": "Trofeo belga di ciclocross a classifica a tempo cumulativo • gare Élite ~50-60 min",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2639,12 +2639,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2677,12 +2671,6 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2721,12 +2709,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2753,12 +2735,6 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2791,12 +2767,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2817,12 +2787,6 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2849,12 +2813,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2875,12 +2833,6 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2990,12 +2942,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "israele_sport_1_il",
@@ -3160,7 +3106,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -3813,7 +3759,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Lega di sviluppo ufficiale della NBA",
+      "note": "Lega di sviluppo ufficiale della NBA statunitense",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -4017,7 +3963,7 @@
       "home": "Francia",
       "away": "Gran Bretagna",
       "venue": "Ken Rosewall Arena, Sydney",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4221,7 +4167,7 @@
       "home": "Italia",
       "away": "Danimarca",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4279,7 +4225,7 @@
       "home": "Repubblica Ceca",
       "away": "Grecia",
       "venue": "Ken Rosewall Arena, Sydney",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4308,7 +4254,7 @@
       "home": "Sydney Thunder",
       "away": "Perth Scorchers",
       "venue": "Sydney Showground Stadium",
-      "note": "Campionato australiano di cricket in formato rapido T20 • Impianto: Sydney Showground Stadium",
+      "note": "Massimo campionato australiano di cricket in formato rapido T20 (20 over per squadra) • Impianto: Sydney Showground Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4343,7 +4289,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo di Sci Alpino FIS • Coppa del Mondo • Kranjska Gora.",
+      "note": "Tappa ufficiale di Coppa del Mondo FIS di Sci Alpino • Podkoren, Kranjska Gora (Slovenia)",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4474,7 +4420,7 @@
       "home": "Stati Uniti",
       "away": "Kazakistan",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4503,7 +4449,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Coppa del Mondo • Pokljuka.",
+      "note": "Tappa ufficiale di Coppa del Mondo IBU di Biathlon • Altopiano di Pokljuka (Slovenia)",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -5008,29 +4954,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:hapoelironikiryatshmona-maccabihaifa",
-      "start_utc": "2027-01-02T13:00:00Z",
-      "end_utc_est": "2027-01-02T15:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "14:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Maccabi Haifa - Hapoel Ironi Kiryat Shmona",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato israeliano di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_4_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:atleticomadrid-rayovallecano",
       "start_utc": "2027-01-02T13:00:00Z",
       "end_utc_est": "2027-01-02T15:00:00Z",
@@ -5197,7 +5120,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5476,7 +5399,7 @@
       "home": "Djurgårdens IF",
       "away": "IF Malmö Redhawks",
       "venue": "Hovet, Johanneshov",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Hovet, Johanneshov",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Hovet, Johanneshov",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5499,7 +5422,7 @@
       "home": "Färjestad BK",
       "away": "Timrå IK",
       "venue": "Löfbergs Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Löfbergs Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Löfbergs Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5522,7 +5445,7 @@
       "home": "Luleå HF",
       "away": "IF Björklöven",
       "venue": "Coop Norrbotten Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Coop Norrbotten Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Coop Norrbotten Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5616,7 +5539,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -5639,7 +5562,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Massimo campionato cipriota di calcio (First Division)",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -6419,7 +6342,7 @@
       "home": "Scarlets",
       "away": "Dragons",
       "venue": "Parc y Scarlets",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Scarlets (LLLLL) vs Dragons (WLWLW) • Impianto: Parc y Scarlets (Llanelli)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Scarlets (LLLLL) vs Dragons (WLWLW) • Impianto: Parc y Scarlets (Llanelli)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6442,7 +6365,7 @@
       "home": "Sharks",
       "away": "Lions",
       "venue": "Hollywoodbets Kings Park",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Sharks (LWWWW) vs Lions (LLWLL) • Impianto: Hollywoodbets Kings Park (Durban)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Sharks (LWWWW) vs Lions (LLWLL) • Impianto: Hollywoodbets Kings Park (Durban)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6500,7 +6423,7 @@
       "home": "Saracens",
       "away": "Bath Rugby",
       "venue": "StoneX Stadium",
-      "note": "Massimo campionato inglese di rugby • Forma: Saracens (LWLWW) vs Bath Rugby (LWWLW) • Impianto: StoneX Stadium (London)",
+      "note": "Massimo campionato inglese di rugby a 15 • Forma: Saracens (LWLWW) vs Bath Rugby (LWWLW) • Impianto: StoneX Stadium (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6673,29 +6596,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:hapoelramatgan-maccabinetanya",
-      "start_utc": "2027-01-02T15:30:00Z",
-      "end_utc_est": "2027-01-02T17:30:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "16:30",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Maccabi Netanya - Hapoel Ramat Gan",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato israeliano di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_4_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-02:olimpiamilano-varese",
       "start_utc": "2027-01-02T16:00:00Z",
       "end_utc_est": "2027-01-02T18:05:00Z",
@@ -6707,7 +6607,7 @@
       "home": "Olimpia Milano",
       "away": "Varese",
       "venue": "Unipol Forum",
-      "note": "Massimo campionato italiano di basket maschile • Impianto: Unipol Forum",
+      "note": "Massimo campionato italiano di basket maschile • Tutte su LBA TV, selezioni Sky Sport / Cielo • Impianto: Unipol Forum",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6715,29 +6615,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-02:bneisakhnin-hapoelhaifa",
-      "start_utc": "2027-01-02T16:00:00Z",
-      "end_utc_est": "2027-01-02T18:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "17:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Bnei Sakhnin - Hapoel Haifa",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato israeliano di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -6765,12 +6642,6 @@
         {
           "channel_id": "brasile_xsports_youtube",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_arena_sport_3_hr",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6831,29 +6702,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:hapoeljerusalem-ironitiberias",
-      "start_utc": "2027-01-02T16:00:00Z",
-      "end_utc_est": "2027-01-02T18:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "17:00",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Hapoel Jerusalem FC - Ironi Tiberias",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato israeliano di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_5_live",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:alkhaleej-alqadsiah",
       "start_utc": "2027-01-02T16:30:00Z",
       "end_utc_est": "2027-01-02T18:30:00Z",
@@ -6865,7 +6713,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato saudita di calcio",
+      "note": "Massimo campionato saudita di calcio • In chiaro su Canal GOAT (YouTube BR) e selezioni in Italia",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -7173,7 +7021,7 @@
       "home": "Linköping HC",
       "away": "Frölunda HC",
       "venue": "Saab Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Saab Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Saab Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7219,7 +7067,7 @@
       "home": "Rögle BK",
       "away": "Brynäs IF",
       "venue": "Catena Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Catena Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Catena Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7254,7 +7102,7 @@
       "home": "Skellefteå AIK",
       "away": "Örebro HK",
       "venue": "Skellefteå Kraft Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Skellefteå Kraft Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Skellefteå Kraft Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7277,7 +7125,7 @@
       "home": "Växjö Lakers HC",
       "away": "HV 71",
       "venue": "Vida Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey • Impianto: Vida Arena",
+      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Vida Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7300,7 +7148,7 @@
       "home": "Connacht",
       "away": "Munster",
       "venue": "Dexcom Stadium",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Connacht (LWWWL) vs Munster (WWWWL) • Impianto: Dexcom Stadium (Galway)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Connacht (LWWWL) vs Munster (WWWWL) • Impianto: Dexcom Stadium (Galway)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7491,29 +7339,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:beitarjerusalem-maccabipetachtikva",
-      "start_utc": "2027-01-02T17:30:00Z",
-      "end_utc_est": "2027-01-02T19:30:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:30",
-      "sport": "Calcio",
-      "competition": "Ligat ha'Al",
-      "title": "Maccabi Petach Tikva - Beitar Jerusalem",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato israeliano di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "israele_sport_3_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:osasuna-realsociedad",
       "start_utc": "2027-01-02T17:30:00Z",
       "end_utc_est": "2027-01-02T19:30:00Z",
@@ -7656,7 +7481,7 @@
       "home": "Cardiff Rugby",
       "away": "Ospreys",
       "venue": "Cardiff Arms Park",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Cardiff Rugby (LWLLW) vs Ospreys (WLWLL) • Impianto: Cardiff Arms Park",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Cardiff Rugby (LWLLW) vs Ospreys (WLWLL) • Impianto: Cardiff Arms Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7685,7 +7510,7 @@
       "home": "Edinburgh",
       "away": "Benetton Treviso",
       "venue": "Hive Stadium",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Edinburgh (LLLWL) vs Benetton Treviso (WWWTW) • Impianto: Hive Stadium (Edinburgh)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Edinburgh (LLLWL) vs Benetton Treviso (WWWTW) • Impianto: Hive Stadium (Edinburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7855,7 +7680,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Lega di sviluppo ufficiale della NBA",
+      "note": "Lega di sviluppo ufficiale della NBA statunitense",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -7878,7 +7703,7 @@
       "home": "Reggio Emilia",
       "away": "BC Roma",
       "venue": "PalaBigi",
-      "note": "Massimo campionato italiano di basket maschile • Impianto: PalaBigi",
+      "note": "Massimo campionato italiano di basket maschile • Tutte su LBA TV, selezioni Sky Sport / Cielo • Impianto: PalaBigi",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7907,7 +7732,7 @@
       "home": "Trento",
       "away": "Verona",
       "venue": "BTS Arena",
-      "note": "Massimo campionato italiano di basket maschile • Impianto: BTS Arena",
+      "note": "Massimo campionato italiano di basket maschile • Tutte su LBA TV, selezioni Sky Sport / Cielo • Impianto: BTS Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8001,7 +7826,7 @@
       "home": "Maxima Roma",
       "away": "Scafati",
       "venue": "Palazzetto dello Sport",
-      "note": "Massimo campionato italiano di basket maschile • Impianto: Palazzetto dello Sport",
+      "note": "Massimo campionato italiano di basket maschile • Tutte su LBA TV, selezioni Sky Sport / Cielo • Impianto: Palazzetto dello Sport",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8209,7 +8034,7 @@
       "home": "Leinster",
       "away": "Ulster",
       "venue": "Laya Arena",
-      "note": "Lega internazionale di rugby con Benetton Treviso e Zebre • Forma: Leinster (LWLWW) vs Ulster (WWWWL) • Impianto: Laya Arena (Dublin)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Leinster (LWLWW) vs Ulster (WWWWL) • Impianto: Laya Arena (Dublin)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8238,7 +8063,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min",
+      "note": "Massimo campionato spagnolo di basket • 4 quarti da 10 min • 1 gara/turno gratis su DAZN PT",
       "validation": "quorum_live",
       "broadcasts": [
         {
