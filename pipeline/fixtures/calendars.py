@@ -158,26 +158,26 @@ VERIFIED_WINTER_SLOTS: list[tuple[int, int, int, int, int, str, str, str, set[st
     (2026, 12, 29, 11, 30, "Sci Alpino", "Coppa del Mondo • Bormio", "Super-G Maschile - Bormio", {"bormio", "stelvio", "super-g", "super g"}, "m", ""),
     (2026, 12, 29, 13, 0, "Sci Alpino", "Coppa del Mondo • Gosau", "Slalom Femminile (2ª Manche) - Dachstein West / Gosau", {"gosau", "dachstein", "dachstein west", "slalom"}, "run2", ""),
     (2026, 12, 29, 16, 30, "Salto con gli Sci", "4 Trampolini • Oberstdorf", "4 Trampolini: Gara Maschile HS137 - Oberstdorf", {"oberstdorf", "schattenberg", "4 trampolini", "four hills", "vierschanzentournee", "hs137"}, "m", ""),
-    (2026, 12, 30, 18, 15, "Biathlon & Fondo", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Mass Start - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_ms", "biathlon"),
-    (2026, 12, 30, 19, 12, "Biathlon & Fondo", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Pursuit - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_pu", "biathlon"),
+    (2026, 12, 30, 18, 15, "Biathlon", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Mass Start - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_ms", "biathlon"),
+    (2026, 12, 30, 19, 12, "Biathlon", "World Team Challenge • Schalke", "Biathlon World Team Challenge: Pursuit - Gelsenkirchen", {"schalke", "gelsenkirchen", "veltins", "world team challenge", "biathlon auf schalke"}, "wtc_pu", "biathlon"),
     (2026, 12, 31, 12, 15, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Femminili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
     (2026, 12, 31, 14, 0, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Femminile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
     (2026, 12, 31, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Qualificazioni Maschili HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
-    (2027, 1, 1, 11, 45, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Qualificazioni (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "qual", "cross_country"),
-    (2027, 1, 1, 14, 15, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Finali (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "fin", "cross_country"),
+    (2027, 1, 1, 11, 45, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Qualificazioni (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "qual", "cross_country"),
+    (2027, 1, 1, 14, 15, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: Sprint Finali (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "fin", "cross_country"),
     (2027, 1, 1, 16, 30, "Salto con gli Sci", "4 Trampolini • Garmisch-Partenkirchen", "4 Trampolini: Gara Maschile HS142 - Garmisch", {"garmisch", "partenkirchen", "olympiaschanze", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
-    (2027, 1, 2, 10, 25, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Femminile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
+    (2027, 1, 2, 10, 25, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Femminile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
     (2027, 1, 2, 13, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Femminili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
-    (2027, 1, 2, 14, 15, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Maschile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
+    (2027, 1, 2, 14, 15, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 20 km Mass Start Maschile (CL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 2, 15, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Femminile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
     (2027, 1, 2, 17, 45, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Qualificazioni Maschili HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
-    (2027, 1, 3, 13, 20, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Femminile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
-    (2027, 1, 3, 15, 30, "Biathlon & Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Maschile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
+    (2027, 1, 3, 13, 20, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Femminile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "w", "cross_country"),
+    (2027, 1, 3, 15, 30, "Sci di Fondo", "Tour de Ski • Les Rousses", "Tour de Ski: 15 km Pursuit Maschile (TL) - Les Rousses", {"les rousses", "premanon", "les tuffes", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 3, 16, 30, "Salto con gli Sci", "4 Trampolini • Innsbruck", "4 Trampolini: Gara Maschile HS128 - Innsbruck", {"innsbruck", "bergisel", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
     (2027, 1, 5, 12, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Femminili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w_qual", ""),
-    (2027, 1, 5, 13, 15, "Biathlon & Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Maschile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "m", "cross_country"),
+    (2027, 1, 5, 13, 15, "Sci di Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Maschile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "m", "cross_country"),
     (2027, 1, 5, 14, 15, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Femminile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "w", ""),
-    (2027, 1, 5, 15, 40, "Biathlon & Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Femminile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "w", "cross_country"),
+    (2027, 1, 5, 15, 40, "Sci di Fondo", "Tour de Ski • Oberstdorf", "Tour de Ski: 15 km Mass Start Femminile (CL) - Oberstdorf", {"oberstdorf", "tour de ski"}, "w", "cross_country"),
     (2027, 1, 5, 16, 40, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Qualificazioni Maschili HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m_qual", ""),
     (2027, 1, 6, 16, 30, "Salto con gli Sci", "4 Trampolini • Bischofshofen", "4 Trampolini: Gara Maschile HS142 - Bischofshofen", {"bischofshofen", "ausserleitner", "4 trampolini", "four hills", "vierschanzentournee"}, "m", ""),
 ]
@@ -197,12 +197,12 @@ VERIFIED_SEASONAL_WINDOWS: list[tuple[date, date, str, str, set[str], str]] = [
 ]
 
 _FIS_WC_SECTORS: tuple[tuple[str, str, str], ...] = (
-    ("AL", "Sci Alpino", ""), ("CC", "Biathlon & Fondo", "cross_country"),
-    ("JP", "Salto con gli Sci", ""), ("NK", "Biathlon & Fondo", "nordic_combined"), ("SB", "Snowboard", ""),
+    ("AL", "Sci Alpino", ""), ("CC", "Sci di Fondo", "cross_country"),
+    ("JP", "Salto con gli Sci", ""), ("NK", "Sci di Fondo", "nordic_combined"), ("SB", "Snowboard", ""),
 )
 _FISI_SECTOR_MAP = {
-    "sci alpino": "Sci Alpino", "sci di fondo": "Biathlon & Fondo", "biathlon": "Biathlon & Fondo",
-    "salto con gli sci": "Salto con gli Sci", "salto": "Salto con gli Sci", "combinata nordica": "Biathlon & Fondo",
+    "sci alpino": "Sci Alpino", "sci di fondo": "Sci di Fondo", "biathlon": "Biathlon",
+    "salto con gli sci": "Salto con gli Sci", "salto": "Salto con gli Sci", "combinata nordica": "Sci di Fondo",
     "snowboard": "Snowboard", "freestyle": "Snowboard", "slittino": "Bob & Skeleton", "bob": "Bob & Skeleton", "skeleton": "Bob & Skeleton",
 }
 _FISI_WC_EXPLICIT_RE = re.compile(r"\b(?:coppa\s+del\s+mondo|world\s+cup|tour\s+de\s+ski|quattro\s+trampolini|four\s+hills|ibu\s+world\s+cup|ibsf[\s_]*wc|\bwc\b)\b", re.I)
@@ -482,9 +482,9 @@ async def fetch_biathlon_ics(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
         summary = m_sum.group(1).replace("\\,", ",").strip()
         m_loc = re.search(r"LOCATION(?:;[^:\r\n]+)?:([^\r\n]+)", body)
         venue = m_loc.group(1).replace("\\,", ",").strip() if m_loc else ""
-        v_toks = extract_venue_tokens(f"{venue} {summary}", "Biathlon & Fondo") | ({venue.lower()} if venue else set())
+        v_toks = extract_venue_tokens(f"{venue} {summary}", "Biathlon") | ({venue.lower()} if venue else set())
         clean_tit = summary if "biathlon" in summary.lower() else f"Biathlon {summary}"
-        slots.append(CalendarSlot(sport="Biathlon & Fondo", competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon", date_local=d_loc, source="biathlon_ics", venues=v_toks, subdisc="biathlon", session_tag=extract_session_tag(summary), start_utc=dt_utc, title=clean_tit, raw=f"{clean_tit} {venue}".strip()))
+        slots.append(CalendarSlot(sport="Biathlon", competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon", date_local=d_loc, source="biathlon_ics", venues=v_toks, subdisc="biathlon", session_tag=extract_session_tag(summary), start_utc=dt_utc, title=clean_tit, raw=f"{clean_tit} {venue}".strip()))
     return slots, SourceReport(key="biathlon_ics", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
@@ -600,7 +600,6 @@ async def fetch_fisi_db(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[C
     return slots, SourceReport(key="fisi_db", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
-# ── Parser universale tabelle ufficiali Lega Volley (SuperLega + LVF A1) ─────
 def _parse_legavolley_html(
     html: str, cfg: AppConfig, *, comp_lbl: str, source_key: str, id_prefix: str,
     default_nets: set[str], allow_lvf_yt: bool, out: list[Fixture], seen_ids: set[str],
@@ -630,7 +629,6 @@ def _parse_legavolley_html(
                 cur_time = _parse_it_time_str(row_txt) or cur_time
             continue
 
-        # Nota / TV / Variazioni (anche alt text delle icone broadcaster dentro la riga!)
         img_alts = " ".join(str(img.get("alt") or img.get("title") or img.get("src") or "") for img in el.find_all("img"))
         note_col = cols[-1] if len(cols) >= 4 else ""
         row_date = _parse_it_date_str(note_col, cfg.now_local.year) or _parse_it_date_str(row_txt, cfg.now_local.year) or cur_date
@@ -641,7 +639,6 @@ def _parse_legavolley_html(
         if not (cfg.window_start_utc - timedelta(hours=6) <= dt_utc <= cfg.window_end_utc + timedelta(hours=6)):
             continue
 
-        # Layout A (SuperLega & Coppa Italia): [#, Casa, Ris., Ospite, Arbitri, Impianto, Note]
         match_pair: tuple[str, str] | None = None
         for idx_ris in (2, 1):
             if idx_ris + 1 < len(cols) and re.fullmatch(r"(?:\d{1,2}\s*[-–:]\s*\d{1,2}|vs\.?|-|0-0)", cols[idx_ris], re.I):
@@ -649,7 +646,6 @@ def _parse_legavolley_html(
                 if len(c_h) >= 3 and len(c_a) >= 3 and not re.search(r"casa|ospite|arbitr|impianto", f"{c_h} {c_a}", re.I):
                     match_pair = (c_h, c_a)
                     break
-        # Layout B: una colonna unica "Casa - Ospite"
         if not match_pair:
             match_pair = next((c for c in (_split_match_safe(col) for col in cols[:3] if not re.search(r"giornata|arbitri|impianto", col, re.I)) if c and len(c[0]) >= 3 and len(c[1]) >= 3), None)
         if not match_pair:
@@ -665,8 +661,7 @@ def _parse_legavolley_html(
         venue = cols[-2] if len(cols) >= 6 else (cols[-1] if len(cols) >= 5 else "")
         if re.search(r"^\d{1,2}/\d{1,2}|ore\s+\d", venue, re.I):
             venue = ""
-        tv_tags = _extract_it_tv_tags(f"{note_col} {img_alts} {row_txt}", allow_vbtv=True, allow_lvf_yt=allow_lvf_yt) or set(default_nets)
-        tv_tags |= set(default_nets)
+        tv_tags = (_extract_it_tv_tags(f"{note_col} {img_alts} {row_txt}", allow_vbtv=True, allow_lvf_yt=allow_lvf_yt) or set(default_nets)) | set(default_nets)
 
         if fx_id not in seen_ids:
             seen_ids.add(fx_id)
@@ -700,8 +695,7 @@ def _enrich_volley_from_rss_xml(xml_txt: str, cfg: AppConfig, out: list[Fixture]
                 cur_time = t_hit or cur_time
             elif t_hit and len(ln) <= 35:
                 cur_time = t_hit
-            eff_d = d_hit or cur_date
-            eff_t = t_hit or cur_time
+            eff_d, eff_t = d_hit or cur_date, t_hit or cur_time
             if not eff_d or not eff_t:
                 continue
             m_pair = re.search(r"([A-Za-zÀ-ÿ0-9.'’\-\s]{4,48}?)\s+[–—-]\s+([A-Za-zÀ-ÿ0-9.'’\-\s]{4,48}?)(?:\s*\(([^)]+)\)|\s*$)", ln)
