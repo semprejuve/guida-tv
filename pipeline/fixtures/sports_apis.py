@@ -24,6 +24,7 @@ from pipeline.text_utils import (
 )
 
 SE_TZ = ZoneInfo("Europe/Stockholm")
+AT_TZ = ZoneInfo("Europe/Vienna")
 
 _ESPN_META: dict[str, tuple[str, str, str]] = {
     "soccer/ita.1": ("Calcio", "Serie A", ""),
@@ -165,8 +166,8 @@ _SHL_LEAGUE_RE = re.compile(r"\b(?:swedish\s+hockey\s+league|\bshl\b|svenska\s+h
 _SHL_SKIP_ROW_RE = re.compile(r"\b(?:postponed|cancelled|canceled|uppskjuten|inst[äa]lld|tbd|tba)\b", re.I)
 _ICEHL_LEAGUE_RE = re.compile(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice|austrian\s+ice|ebel)\b", re.I)
 _ICEHL_CLUB_RE = re.compile(
-    r"\b(?:bolzano|s[üu]dtirol|pustertal|val\s+pusteria|asiago|milano\s+hc|salzburg|red\s+bull\s+salzburg|"
-    r"klagenfurt|\bkac\b|vienna\s+capitals|black\s+wings\s+linz|villach|\bvsv\b|innsbruck|graz\s*99ers|"
+    r"\b(?:bolzano|s[üu]dtirol|bozen|pustertal|val\s+pusteria|asiago|milano\s+hc|salzburg|red\s+bull\s+salzburg|"
+    r"klagenfurt|\bkac\b|vienna\s+capitals|black\s+wings\s+linz|linz|villach|\bvsv\b|innsbruck|graz\s*99ers|"
     r"olimpija\s+ljubljana|feh[ée]rv[áa]r|pioneers\s+vorarlberg|ftc[\s-]*telekom)\b",
     re.I,
 )
@@ -869,7 +870,7 @@ async def fetch_nhl_official(
 async def fetch_shl_swehockey(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], SourceReport]:
-    """SHL Svezia: stats.swehockey.se (/Overview/ -> /Schedule/) + fallback TheSportsDB."""
+    """SHL Svezia: stats.swehockey.se (data STRICT sulla riga) + fallback TheSportsDB."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
@@ -895,18 +896,15 @@ async def fetch_shl_swehockey(
     if sched_url:
         html = await client.get_text(sched_url, timeout=10.0, impersonate=True)
         if html:
-            cur_date = ""
             for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
                 row_txt = re.sub(r"\s+", " ", tr.get_text(" ", strip=True)).strip()
-                md = re.search(r"\b(202\d-\d{2}-\d{2})\b", row_txt)
-                if md:
-                    cur_date = md.group(1)
-                if not cur_date or " - " not in row_txt or _SHL_SKIP_ROW_RE.search(row_txt):
+                if " - " not in row_txt or _SHL_SKIP_ROW_RE.search(row_txt):
                     continue
                 cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip() for td in tr.find_all("td")]
-                # Estrai l'orario SOLO da una cella dedicata HH:MM ed escludi 00:xx-10:xx (evita 00:05 da tempi/recuperi!)
+                # Data e ora DEVONO essere in celle dedicate della riga (evita qualsiasi bleed da header/tabelle vicine!)
+                row_date = next((c for c in cols if re.fullmatch(r"202\d-\d{2}-\d{2}", c)), "")
                 time_col = next((c for c in cols if re.fullmatch(r"\d{2}:\d{2}", c)), "")
-                if not time_col:
+                if not row_date or not time_col:
                     continue
                 hh, mm = int(time_col[:2]), int(time_col[3:])
                 if not (11 <= hh <= 22):
@@ -919,7 +917,7 @@ async def fetch_shl_swehockey(
                     continue
                 h_raw, a_raw = [x.strip() for x in match_col.split(" - ", 1)]
                 try:
-                    dt_utc = datetime.strptime(f"{cur_date} {hh:02d}:{mm:02d}", "%Y-%m-%d %H:%M").replace(tzinfo=SE_TZ).astimezone(timezone.utc)
+                    dt_utc = datetime.strptime(f"{row_date} {hh:02d}:{mm:02d}", "%Y-%m-%d %H:%M").replace(tzinfo=SE_TZ).astimezone(timezone.utc)
                 except ValueError:
                     continue
                 if not _in_buffer(cfg, dt_utc):
@@ -1007,34 +1005,39 @@ async def fetch_shl_swehockey(
 
 async def fetch_icehl_thesportsdb(
     client: AsyncHttpClient, cfg: AppConfig
-) -> tuple[list[Fixture], SourceReport]:
-    """win2day ICE Hockey League (Bolzano, Val Pusteria, Milano HC, Austria/SLO/HUN) via TheSportsDB."""
+) -> tuple[list[Fixture], SourceReport | None]:
+    """win2day ICE Hockey League: Game Center ufficiale eishockey.at + fallback TheSportsDB."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
-    days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
-    dates = [(cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days_ahead)]
-    urls = [f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={d_s}&s=Ice_Hockey" for d_s in dates]
-    res = await asyncio.gather(*(client.get_json(u, timeout=8.0) for u in urls), return_exceptions=True)
-    for data in res:
-        if not isinstance(data, dict):
-            continue
-        for ev in (data.get("events") or []):
-            if not isinstance(ev, dict):
+
+    # A) Game Center ufficiale ÖEHV eishockey.at (SSR HTML con date DD.MM.YYYY · HH:MM)
+    gc_url = "https://www.eishockey.at/game-center/win2day-ice-hockey-league"
+    gc_html = await client.get_text(gc_url, timeout=9.0, impersonate=True)
+    if gc_html and len(gc_html) >= 500:
+        lines = [re.sub(r"\s+", " ", ln).strip() for ln in BeautifulSoup(gc_html, "html.parser").get_text("\n").splitlines() if ln.strip()]
+        for i, ln in enumerate(lines):
+            mdt = re.search(r"\b(\d{2})\.(\d{2})\.(202\d)\s*[·•,|-]?\s*(\d{2}):(\d{2})\b", ln)
+            if not mdt:
                 continue
-            lg = str(ev.get("strLeague") or "").strip()
-            h_raw = str(ev.get("strHomeTeam") or "").strip()
-            a_raw = str(ev.get("strAwayTeam") or "").strip()
-            if not h_raw or not a_raw:
+            try:
+                dt_utc = datetime(int(mdt.group(3)), int(mdt.group(2)), int(mdt.group(1)), int(mdt.group(4)), int(mdt.group(5)), tzinfo=AT_TZ).astimezone(timezone.utc)
+            except ValueError:
                 continue
-            if not (_ICEHL_LEAGUE_RE.search(lg) or _ICEHL_CLUB_RE.search(f"{h_raw} {a_raw}")):
+            if not _in_buffer(cfg, dt_utc):
                 continue
-            dt_s = str(ev.get("strTimestamp") or "").strip()
-            if not dt_s and ev.get("dateEvent"):
-                dt_s = f"{ev['dateEvent']}T{str(ev.get('strTime') or '18:15:00')[:8]}Z"
-            dt_utc = _parse_iso_utc(dt_s)
-            if not dt_utc or not _in_buffer(cfg, dt_utc):
+            # Cerca i nomi delle due squadre nelle righe vicine
+            blk = lines[max(0, i - 1):min(len(lines), i + 7)]
+            teams_cand: list[str] = []
+            for c_ln in blk:
+                if _ICEHL_CLUB_RE.search(c_ln) and not re.search(r"\d{2}\.\d{2}\.202\d|\b\d{1,2}\s*:\s*\d{1,2}\b", c_ln):
+                    if c_ln not in teams_cand:
+                        teams_cand.append(c_ln)
+                if len(teams_cand) == 2:
+                    break
+            if len(teams_cand) < 2:
                 continue
+            h_raw, a_raw = teams_cand[0], teams_cand[1]
             pair = canon_pair(h_raw, a_raw, "Hockey su ghiaccio")
             if not pair:
                 continue
@@ -1043,7 +1046,6 @@ async def fetch_icehl_thesportsdb(
             if fx_id in seen_ids:
                 continue
             seen_ids.add(fx_id)
-            venue = str(ev.get("strVenue") or "").strip()
             out.append(
                 Fixture(
                     id=fx_id,
@@ -1053,12 +1055,63 @@ async def fetch_icehl_thesportsdb(
                     duration_min=_duration_for(cfg, "Hockey su ghiaccio"),
                     home=h_raw,
                     away=a_raw,
-                    venue=venue,
                     source="icehl_api",
                     pair_keys=[pair],
-                    extra_note=f"Impianto: {venue}" if venue else "",
                 )
             )
+
+    # B) Fallback TheSportsDB
+    if not out:
+        days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
+        dates = [(cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days_ahead)]
+        urls = [f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={d_s}&s=Ice_Hockey" for d_s in dates]
+        res = await asyncio.gather(*(client.get_json(u, timeout=8.0) for u in urls), return_exceptions=True)
+        for data in res:
+            if not isinstance(data, dict):
+                continue
+            for ev in (data.get("events") or []):
+                if not isinstance(ev, dict):
+                    continue
+                lg = str(ev.get("strLeague") or "").strip()
+                h_raw = str(ev.get("strHomeTeam") or "").strip()
+                a_raw = str(ev.get("strAwayTeam") or "").strip()
+                if not h_raw or not a_raw:
+                    continue
+                if not (_ICEHL_LEAGUE_RE.search(lg) or _ICEHL_CLUB_RE.search(f"{h_raw} {a_raw}")):
+                    continue
+                dt_s = str(ev.get("strTimestamp") or "").strip()
+                if not dt_s and ev.get("dateEvent"):
+                    dt_s = f"{ev['dateEvent']}T{str(ev.get('strTime') or '18:15:00')[:8]}Z"
+                dt_utc = _parse_iso_utc(dt_s)
+                if not dt_utc or not _in_buffer(cfg, dt_utc):
+                    continue
+                pair = canon_pair(h_raw, a_raw, "Hockey su ghiaccio")
+                if not pair:
+                    continue
+                d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                fx_id = f"hockey_su_ghiaccio:{d_rome}:icehl_{pair[0]}-{pair[1]}"
+                if fx_id in seen_ids:
+                    continue
+                seen_ids.add(fx_id)
+                venue = str(ev.get("strVenue") or "").strip()
+                out.append(
+                    Fixture(
+                        id=fx_id,
+                        sport="Hockey su ghiaccio",
+                        competition="ICE Hockey League",
+                        start_utc=dt_utc,
+                        duration_min=_duration_for(cfg, "Hockey su ghiaccio"),
+                        home=h_raw,
+                        away=a_raw,
+                        venue=venue,
+                        source="icehl_api",
+                        pair_keys=[pair],
+                        extra_note=f"Impianto: {venue}" if venue else "",
+                    )
+                )
+
+    if not out:
+        return out, None
     return out, SourceReport(key="icehl_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
