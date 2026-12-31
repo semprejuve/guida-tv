@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:38:47.984897Z",
+  "generated_at_utc": "2026-12-31T20:51:04.841022Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -1204,6 +1204,66 @@
     },
     {
       "date": "2026-12-31",
+      "time": "19:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Reto Berra - La rockstar chez l'underdog",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:50",
+      "sport": "Hockey su ghiaccio",
+      "title": "Reto Berra - La rockstar chez l'underdog",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Inside plus: Le phénomène Lars Leuenberger",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Reto Berra - La rockstar chez l'underdog",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:55",
+      "sport": "Hockey su ghiaccio",
+      "title": "Reto Berra - Der Rockstar beim Underdog",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:30",
+      "sport": "Hockey su ghiaccio",
+      "title": "Reto Berra - La rockstar tra l'outsider",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
       "time": "20:00",
       "sport": "Basket",
       "title": "NCAA: Richmond - George Mason",
@@ -1380,66 +1440,6 @@
       "channel": "Go3 Sport 1 LT",
       "country": "Lituania",
       "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "08:00",
-      "sport": "Basket",
-      "title": "NCAA. Gardner-Webb - Kentucky",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:00",
-      "sport": "Basket",
-      "title": "NCAA. Virginia - Clemson",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "04:00",
-      "sport": "Basket",
-      "title": "NCAA. Gardner-Webb - Kentucky",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "05:55",
-      "sport": "Basket",
-      "title": "NCAA. Virginia - Clemson",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "05:30",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: 1. FC Kaiserslautern – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: 1. FC Nürnberg – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
       "reason": "excluded_division"
     },
     {
