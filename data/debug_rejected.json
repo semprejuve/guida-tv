@@ -1,22 +1,12 @@
 {
-  "generated_at_utc": "2026-12-31T19:08:34.650792Z",
+  "generated_at_utc": "2026-12-31T19:11:24.695846Z",
   "sample_count": 295,
   "rejected": [
     {
       "date": "2026-12-31",
       "time": "10:00",
       "sport": "Pallavolo",
-      "title": "Gynaikon | Panionios – AO Thiras | 11i Agonistiki",
-      "channel": "ERT 2",
-      "country": "Grecia",
-      "source": "ertflix_gr",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:00",
-      "sport": "Pallavolo",
-      "title": "Gynaikon | PAOK – Olympiacos | 10i Agonistiki",
+      "title": "Pebti 31/12",
       "channel": "ERT 2",
       "country": "Grecia",
       "source": "ertflix_gr",
@@ -247,6 +237,16 @@
       "time": "03:25",
       "sport": "Basket",
       "title": "Basketball: Partizan Belgrade - Zalgiris Kaunas",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:55",
+      "sport": "Basket",
+      "title": "Adrien Moerman, un double vainqueur de l'EuroLeague en Suisse",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -533,60 +533,10 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-01",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Sex 1 Jan 12:30 Millwall - Wolves Liga Inglaterra 2",
-      "channel": "Sport TV 3",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Sex 1 Jan 20:00 Leeds - Everton Liga Inglaterra",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Sab 2 Jan 12:30 Brighton - Man. United Liga Inglaterra",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "14:00",
-      "sport": "Calcio",
-      "title": "Sab 2 Jan 13:00 Rayo Val. - Atl. Madrid",
-      "channel": "DAZN 3 PT",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-02",
       "time": "16:00",
       "sport": "Calcio",
-      "title": "Sab 2 Jan 15:00 Arsenal - Ipswich Liga Inglaterra",
-      "channel": "DAZN 1 PT",
-      "country": "Portogallo",
-      "source": "rtp_play_pt",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Sab 2 Jan 15:00 Liverpool - Coventry Liga Inglaterra",
+      "title": "Liverpool - Coventry",
       "channel": "DAZN 2 PT",
       "country": "Portogallo",
       "source": "rtp_play_pt",
@@ -751,6 +701,76 @@
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:10",
+      "sport": "Calcio",
+      "title": "Roma - Barcellona 10/04/18",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Milan - Inter",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:15",
+      "sport": "Calcio",
+      "title": "Parte 1",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "11:15",
+      "sport": "Calcio",
+      "title": "Parte 2",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
     },
     {
       "date": "2026-12-31",
@@ -977,26 +997,6 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:40",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
