@@ -162,6 +162,7 @@ _EUROLEAGUE_TEAM_PATTERNS: list[tuple[str, str]] = [
 ]
 
 _SHL_LEAGUE_RE = re.compile(r"\b(?:swedish\s+hockey\s+league|\bshl\b|svenska\s+hockeyligan)\b", re.I)
+_SHL_SKIP_ROW_RE = re.compile(r"\b(?:postponed|cancelled|canceled|uppskjuten|inst[äa]lld|tbd|tba)\b", re.I)
 _ICEHL_LEAGUE_RE = re.compile(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice|austrian\s+ice|ebel)\b", re.I)
 _ICEHL_CLUB_RE = re.compile(
     r"\b(?:bolzano|s[üu]dtirol|pustertal|val\s+pusteria|asiago|milano\s+hc|salzburg|red\s+bull\s+salzburg|"
@@ -177,6 +178,10 @@ _LIMITED_OVERS_CRICKET_RE = re.compile(r"\b(?:big\s*bash|bbl|wbbl|super\s+smash|
 _COMMON_SURNAMES = {"wang", "chen", "zhang", "zhao", "liu", "wu", "yang", "li", "kim", "park", "lee", "garcia", "lopez", "perez", "diaz", "martinez", "gomez", "silva"}
 
 
+def _is_ncaa_bb_window(now_local: datetime) -> bool:
+    return (now_local.month == 3 and now_local.day >= 13) or (now_local.month == 4 and now_local.day <= 12)
+
+
 def _canon_euroleague_name(raw_name: str) -> str:
     low = (raw_name or "").lower().strip()
     for pat, label in _EUROLEAGUE_TEAM_PATTERNS:
@@ -189,6 +194,7 @@ def _active_espn_leagues(cfg: AppConfig) -> list[tuple[str, str, str, str]]:
     out: list[tuple[str, str, str, str]] = []
     seen: set[str] = set()
     cur_month = cfg.now_local.month
+    ncaa_bb_ok = _is_ncaa_bb_window(cfg.now_local)
     for sp_cfg in cfg.sports.values():
         for path in (sp_cfg.get("espn_leagues") or []):
             p = str(path).strip()
@@ -196,12 +202,16 @@ def _active_espn_leagues(cfg: AppConfig) -> list[tuple[str, str, str, str]]:
                 continue
             if p == "baseball/mlb" and cur_month in (12, 1):
                 continue
+            if p in ("basketball/mens-college-basketball", "basketball/womens-college-basketball") and not ncaa_bb_ok:
+                continue
             seen.add(p)
             sp, comp_lbl, eq = _ESPN_META[p]
             out.append((p, sp, comp_lbl, eq))
     if not out:
         for p, (sp, comp_lbl, eq) in _ESPN_META.items():
             if p == "baseball/mlb" and cur_month in (12, 1):
+                continue
+            if p in ("basketball/mens-college-basketball", "basketball/womens-college-basketball") and not ncaa_bb_ok:
                 continue
             out.append((p, sp, comp_lbl, eq))
     return out
@@ -490,6 +500,10 @@ def _parse_espn_payload(
                 added += 1
             continue
 
+        season_type = (ev.get("season") or {}).get("type")
+        if comp_lbl in ("NCAA Basket", "NCAA Basket Femminile") and season_type != 3:
+            continue
+
         comps = ev.get("competitions") or []
         if not dt_ev or not _in_buffer(cfg, dt_ev) or not comps:
             continue
@@ -534,9 +548,10 @@ def _parse_espn_payload(
             )
 
         wk_num = (ev.get("week") or {}).get("number")
-        season_type = (ev.get("season") or {}).get("type")
         if comp_lbl == "NCAA Football" and season_type == 3:
             rnd = "Bowl / Playoff"
+        elif comp_lbl in ("NCAA Basket", "NCAA Basket Femminile") and season_type == 3:
+            rnd = "Playoff"
         elif wk_num and sport == "Football Americano":
             rnd = f"Week {wk_num}"
         elif sport in ("NBA", "Hockey su ghiaccio", "Baseball"):
@@ -886,10 +901,16 @@ async def fetch_shl_swehockey(
                 md = re.search(r"\b(202\d-\d{2}-\d{2})\b", row_txt)
                 if md:
                     cur_date = md.group(1)
-                mt = re.search(r"\b(\d{2}):(\d{2})\b", row_txt)
-                if not cur_date or not mt or " - " not in row_txt:
+                if not cur_date or " - " not in row_txt or _SHL_SKIP_ROW_RE.search(row_txt):
                     continue
                 cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip() for td in tr.find_all("td")]
+                # Estrai l'orario SOLO da una cella dedicata HH:MM ed escludi 00:xx-10:xx (evita 00:05 da tempi/recuperi!)
+                time_col = next((c for c in cols if re.fullmatch(r"\d{2}:\d{2}", c)), "")
+                if not time_col:
+                    continue
+                hh, mm = int(time_col[:2]), int(time_col[3:])
+                if not (11 <= hh <= 22):
+                    continue
                 match_col = next(
                     (c for c in cols if re.search(r"^[A-Za-zÅÄÖåäöéÉ.\-0-9\s]+\s+-\s+[A-Za-zÅÄÖåäöéÉ.\-0-9\s]+$", c) and len(c) >= 8),
                     "",
@@ -898,7 +919,7 @@ async def fetch_shl_swehockey(
                     continue
                 h_raw, a_raw = [x.strip() for x in match_col.split(" - ", 1)]
                 try:
-                    dt_utc = datetime.strptime(f"{cur_date} {mt.group(1)}:{mt.group(2)}", "%Y-%m-%d %H:%M").replace(tzinfo=SE_TZ).astimezone(timezone.utc)
+                    dt_utc = datetime.strptime(f"{cur_date} {hh:02d}:{mm:02d}", "%Y-%m-%d %H:%M").replace(tzinfo=SE_TZ).astimezone(timezone.utc)
                 except ValueError:
                     continue
                 if not _in_buffer(cfg, dt_utc):
@@ -924,12 +945,11 @@ async def fetch_shl_swehockey(
                         venue=venue,
                         source="shl_swehockey",
                         pair_keys=[pair],
-                        us_broadcasts={"TV4 HOCKEY", "TV4 PLAY"},
+                        us_broadcasts={"TV4 PLAY"},
                         extra_note=f"Impianto: {venue}" if venue else "",
                     )
                 )
 
-    # Fallback TheSportsDB (evita 0 gare/dead se il layout swehockey cambia)
     if not out:
         days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
         dates = [(cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days_ahead)]
@@ -954,6 +974,8 @@ async def fetch_shl_swehockey(
                 dt_utc = _parse_iso_utc(dt_s)
                 if not dt_utc or not _in_buffer(cfg, dt_utc):
                     continue
+                if not (11 <= dt_utc.astimezone(SE_TZ).hour <= 22):
+                    continue
                 pair = canon_pair(h_raw, a_raw, "Hockey su ghiaccio")
                 if not pair:
                     continue
@@ -975,7 +997,7 @@ async def fetch_shl_swehockey(
                         venue=venue,
                         source="shl_swehockey",
                         pair_keys=[pair],
-                        us_broadcasts={"TV4 HOCKEY", "TV4 PLAY"},
+                        us_broadcasts={"TV4 PLAY"},
                         extra_note=f"Impianto: {venue}" if venue else "",
                     )
                 )
