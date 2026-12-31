@@ -13,7 +13,6 @@ from extra.common import (
     extract_rss_items,
     http_text,
     is_italia_news,
-    lang_label,
     load_transl_cache,
     now_roma,
     parse_pubdate,
@@ -47,13 +46,20 @@ MERCATO_SKIP_RE = re.compile(
     r"tiktok|reels?|iscriviti\s+al\s+canale|lancia\s+la\s+bomba|l['’]originale.*torna\s+su\s+sky|"
     r"calciomercato\s+live\s*:|tutte\s+le\s+notizie\s+di\s+giornata|top\s+\d+\s+degli?\s+acquisti|"
     r"storie\s+di\s+calciomercato|lancia\s+l['’]ultimatum|oroscopo|podcast|tabellone\s+mercato|"
-    r"diretta\s+testuale|live\s+calciomercato|voto\s+al\s+mercato|fantacalcio)\b)",
+    r"diretta\s+testuale|live\s+calciomercato|voto\s+al\s+mercato|fantacalcio|"
+    r"partnership\s+commerciale|sponsor\b|official\s+.*?partner|canali\s+ufficiali|motivo\s+di\s+orgoglio|"
+    r"formula\s*1|\bf1\b|motogp|ferrari|aston\s+martin|leclerc|verstappen|hamilton|antonelli|bagnaia|"
+    r"infortunio\s+[a-z]+,\s*il\s+comunicato\s+ufficiale)\b)",
     re.I,
 )
 MERCATO_OFFICIAL_RE = re.compile(
     r"(?:\bcomunicato\s+ufficiale\b|\b[èe]\s+ufficiale\b|\bufficiale\s*:|\bha\s+firmato\b|"
     r"\bfirma\s+ufficiale\b|\bcontratto\s+depositato\b|\bannuncio\s+ufficiale\b|"
     r"(?<!offerta\s)(?<!proposta\s)(?<!richiesta\s)(?<!nota\s)\bufficiale\b)",
+    re.I,
+)
+_NOT_YET_OFFICIAL_RE = re.compile(
+    r"\b(?:offerta|proposta|richiesta|nota|contatti)\s+ufficial[ei]\b|\b(?:vicin[oa]|verso|attes[oa]|manca|arriva)\s+[^.]{0,25}\b(?:annuncio\s+)?ufficiale\b",
     re.I,
 )
 _SERIE_A_CLUBS_RE = re.compile(
@@ -168,9 +174,8 @@ def _extract_topic_sig(title_it):
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
     cutoff_dt, future_limit = now - timedelta(days=7), now + timedelta(days=1)
-    print("🔁 Aggiorno Calciomercato (Romano, Moretto, Pedullà, Di Marzio, Schira garantiti + TMW, Calciomercato.com, Gazzetta, Sky, CdS)...")
+    print("🔁 Aggiorno Calciomercato (Romano, Moretto, Pedullà, Di Marzio, Schira garantiti + TMW/CdS/SportMediaset puliti)...")
     sources = [
-        # --- FEED RSS DIRETTI ---
         ("Alfredo Pedullà", "https://www.alfredopedulla.com/feed/", False, True),
         ("Gianluca Di Marzio", "https://gianlucadimarzio.com/it/feed", False, True),
         ("Sky Sport Calciomercato", "https://sport.sky.it/rss/sport_calciomercato.xml", False, True),
@@ -179,7 +184,6 @@ def aggiorna():
         ("Corriere dello Sport", "https://www.corrieredellosport.it/rss/", False, False),
         ("SportMediaset", "https://www.sportmediaset.mediaset.it/rss", False, False),
         ("Tuttosport • Serie B", "https://www.tuttosport.com/rss/calcio/serie-b", False, False),
-        # --- GOOGLE NEWS TIER-1 (Romano, Moretto, Schira, Di Marzio, Pedullà, Calciomercato.com) ---
         ("GN Fabrizio Romano IT", "https://news.google.com/rss/search?q=" + quote_plus('"Fabrizio Romano" (calciomercato OR "here we go" OR accordo OR ufficiale OR prestito OR offerta OR milioni OR rinnovo) -cittaceleste when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
         ("GN Moretto", "https://news.google.com/rss/search?q=" + quote_plus('"Matteo Moretto" (calciomercato OR mercato OR accordo OR ufficiale OR prestito OR rinnovo OR offerta OR milioni) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
         ("GN Pedullà", "https://news.google.com/rss/search?q=" + quote_plus('(site:alfredopedulla.com OR "Alfredo Pedullà") (calciomercato OR accordo OR ufficiale OR prestito OR offerta OR milioni OR rinnovo) when:7d') + "&hl=it&gl=IT&ceid=IT:it", True, False),
@@ -207,7 +211,9 @@ def aggiorna():
         raw_t, desc, url = it["title"], it["desc"], it["url"]
         if not raw_t or not url or re.search(r"(?:instagram\.com|facebook\.com|tiktok\.com)/", url, re.I):
             continue
-        if MERCATO_SKIP_RE.search(f"{raw_t} {url} {it.get('source', '')}"):
+        if re.search(r"/(?:formula1|motogp|attualit)/", url, re.I):
+            continue
+        if MERCATO_SKIP_RE.search(f"{raw_t} {desc} {url} {it.get('source', '')}"):
             continue
         title, tail = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
         title = _clean_mercato_title(title)
@@ -225,15 +231,11 @@ def aggiorna():
             continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
-        is_official = bool(
-            MERCATO_OFFICIAL_RE.search(full_txt)
-            and not re.search(r"\b(?:offerta|proposta|richiesta|nota)\s+ufficiale\b", full_txt, re.I)
-        )
+        is_official = bool(MERCATO_OFFICIAL_RE.search(title) and not _NOT_YET_OFFICIAL_RE.search(title))
         has_serie_b = bool(_SERIE_B_CLUBS_RE.search(full_txt))
         has_serie_a = bool(_SERIE_A_CLUBS_RE.search(full_txt))
         cat = "✅ Ufficiale" if is_official else ("🇮🇹 Serie A" if has_serie_a else ("🇮🇹 Serie B" if has_serie_b else "🌍 Estero & Altri"))
         is_it_flag = has_serie_a or has_serie_b or is_italia_news(title, strict=True)
-        # Tier-1 insider (Di Marzio, Romano, Moretto, Schira, Pedullà, Sky) vincono SEMPRE sui doppioni TMW/giornali!
         tier_pts = 75 if src_lbl in _TIER1_INSIDERS else 0
         direct_pts = 35 if not it.get("_is_gn") else 0
         score = (
@@ -248,7 +250,8 @@ def aggiorna():
             "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url,
             "fonte": src_lbl, "insider": src_lbl, "categoria": cat, "italia": is_it_flag,
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
-            "lingua": lang_label(lang), "_score": score, "_is_it_orig": (lang == "it"),
+            "lingua": "IT" if lang == "it" else ("EN" if lang == "en" else "Tradotta IT"),
+            "_score": score, "_is_it_orig": (lang == "it"), "_lang": lang,
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -258,17 +261,20 @@ def aggiorna():
             continue
         seen_u.add(item["url"])
         if not item.get("_is_it_orig"):
-            tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
-            if tr_t != item["titolo"]:
-                item["titolo_orig"] = item["titolo"]
-            item["titolo"] = tr_t
+            orig_t = item["titolo"]
+            tr_t = translate_text(orig_t, transl_cache, url=item["url"], source=item["fonte"])
+            if tr_t != orig_t:
+                item["titolo_orig"] = orig_t
+                item["titolo"] = tr_t
+                item["lingua"] = "Tradotta IT"
+            else:
+                item["lingua"] = "EN" if item["_lang"] == "en" else "IT"
         if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         translated.append(item)
 
     deduped = dedup_translated(translated, sim_thr=0.40, window_days=4, sig_fn=lambda x: _extract_topic_sig(x["titolo"]))
 
-    # Quota garantita ai Tier-1 (così Romano/Moretto/Pedullà/Schira/Di Marzio sono SEMPRE presenti!)
     picked, seen_picked, src_counts = [], set(), defaultdict(int)
     for insider in _TIER1_INSIDERS:
         tier_items = [it for it in deduped if it["fonte"] == insider]
@@ -278,7 +284,6 @@ def aggiorna():
                 picked.append(it)
                 src_counts[it["fonte"]] += 1
 
-    # Poi riempiamo fino a 60 con le migliori news di TMW, Calciomercato.com, Gazzetta, CdS, SportMediaset, Tuttosport
     for it in deduped:
         if len(picked) >= 60:
             break
@@ -296,4 +301,4 @@ def aggiorna():
     enrich_missing_summaries(results, max_fetch=38, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_FILE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🔁 Salvate {len(results)} notizie Calciomercato (con Tier-1 garantiti) in {OUTPUT_FILE}")
+    print(f"🔁 Salvate {len(results)} notizie Calciomercato in {OUTPUT_FILE}")
