@@ -1,7 +1,21 @@
 {
-  "aggiornato": "31/12/2026 11:24",
-  "totale": 10,
+  "aggiornato": "31/12/2026 11:21",
+  "totale": 12,
   "notizie": [
+    {
+      "titolo": "JioStar finalizza la vendita di sette canali al consorzio guidato da Rahul Johri",
+      "titolo_orig": "JioStar finalises sale of seven channels to Rahul Johri-led consortium",
+      "riassunto": "Un consorzio guidato dall’ex amministratore delegato del Board of Control for Cricket in India (BCCI) Rahul Johri ha accettato di acquisire sette canali televisivi da JioStar come parte della cessione richiesta dalla Competition Commission of India (CCI) a seguito della fusione delle attività Viacom18 di Reliance Industries e Star India di Walt Disney.",
+      "url": "https://www.broadcastprome.com/news/jiostar-finalises-sale-of-seven-channels-to-rahul-johri-led-consortium/",
+      "fonte": "BroadcastPro ME",
+      "categoria": "ASIA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "06:16",
+      "ts": 1798694177,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Disney+ UK per trasmettere in streaming tutte le partite della Liga",
       "titolo_orig": "Disney+ UK to stream all LaLiga matches",
@@ -17,6 +31,22 @@
         "Disney+",
         "ESPN",
         "Premier Sports"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "StarzPlay e Thmanyah siglano un accordo per la trasmissione in Serie A",
+      "titolo_orig": "StarzPlay and Thmanyah strike Serie A broadcasting deal",
+      "riassunto": "StarzPlay ha stretto una partnership strategica con la società di media saudita Thmanyah, concedendole una licenza per trasmettere la competizione calcistica di Serie A italiana in Arabia Saudita e Bahrein, espandendo la distribuzione del campionato in tutto il Medio Oriente.",
+      "url": "https://www.broadcastprome.com/news/starzplay-and-thmanyah-strike-serie-a-broadcasting-deal/",
+      "fonte": "BroadcastPro ME",
+      "categoria": "MENA_AFRICA",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "09:41",
+      "ts": 1798620093,
+      "canali": [
+        "StarzPlay / Thmanyah"
       ],
       "lingua": "Tradotta IT"
     },
