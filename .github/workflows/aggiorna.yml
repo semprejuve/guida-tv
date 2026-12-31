@@ -133,11 +133,13 @@ jobs:
           FORCE_REFRESH: ${{ steps.meta.outputs.force }}
         run: python -u -m pipeline.main
 
-      - name: Esegui sezioni extra
+      - name: Controllo sintassi ed esecuzione sezioni extra
         run: |
           if [ -f sezioni_extra.py ]; then
-            if ! python -u sezioni_extra.py; then
-              echo "⚠️ Errore parziale in sezioni_extra.py (non bloccante)" >> "$GITHUB_STEP_SUMMARY"
+            if ! python -m py_compile sezioni_extra.py extra/*.py; then
+              echo "❌ Errore di sintassi in sezioni_extra.py o extra/*.py (controllare i log)" >> "$GITHUB_STEP_SUMMARY"
+            elif ! python -u sezioni_extra.py; then
+              echo "⚠️ Errore parziale in sezioni_extra.py (controllare i log)" >> "$GITHUB_STEP_SUMMARY"
             fi
           fi
 
