@@ -50,16 +50,19 @@ _ITALIA_HIGHLIGHT_RE = re.compile(
     r"frosinone|reggiana|cosenza|carrarese|mantova|juve\s+stabia|s[üu]dtirol|empoli|venezia|monza|scafati|pistoia|cant[ùu]|"
     r"virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|dinamo\s+sassari|aquila\s+trento|trento|"
     r"varese|trieste|trapani|cremona|reggio\s+emilia|treviso|udine|bc\s+roma|maxima\s+roma|virtus\s+roma|banchi|magro|schio|pesaro|forl[ìi]|cividale|avellino|"
+    r"galbiati|scariolo|trinchieri|messina|poeta|spagnolo|procida|tonut|melli|pajola|polonara|spissu|mannion|ricci|fontecchio|banchero|gallinari|"
     r"benetton|zebre|petrarca|rovigo|viadana|valorugby|"
     r"conegliano|scandicci|novara|chieri|civitanova|lube|perugia|piacenza|vero\s+volley|millenium|cisterna|cuneo|padova|prata|"
+    r"velasco|de\s+giorgi|egonu|antropova|orro|sylla|danesi|fahr|cambi|nervini|giovannini|piomboni|bracchi|"
+    r"giannelli|michieletto|lavia|balaso|roman[òo]|galassi|bottolo|sbertoli|bovolenta|rychlicki|sanguinetti|"
     r"pro\s+recco|an\s+brescia|rn\s+savona|savona|posillipo|ortigia|de\s+akker|sis\s+roma|ekipe|"
     r"cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|erice|"
     r"bolzano|ancona|montichiari|bormio|cortina|firenze|milano|genova|bergamo|pisano|trentino|friulano|carrarino|lucano|romagnolo|"
     r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|bagnis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci|"
-    r"egonu|antropova|velasco|de\s+giorgi|fioravanti|macchi|marini|errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|"
-    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|banchero|fontecchio|antonelli|bagnaia|bulega|gabarrini|ducati|aprilia)\b",
+    r"fioravanti|macchi|marini|errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|"
+    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|gabarrini|ducati|aprilia)\b",
     re.I,
 )
 
@@ -70,10 +73,14 @@ _ITALIA_STRONG_RE = re.compile(
     r"fidal|fisi|federnuoto|federscherma|federhandball|federugby|federciclismo|fci|fipav|fip|figh|fir|fibs|fisg|coni|"
     r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|battocletti|crippa|tamberi|jacobs|furlani|"
-    r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|egonu|antropova|macchi|marini|"
-    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|"
-    r"ducati|aprilia|virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|cant[ùu]|pistoia|trieste|reggio\s+emilia|"
-    r"trento|venezia|treviso|udine|banchi|magro|bc\s+roma|maxima\s+roma|virtus\s+roma|schio|varese|pesaro|forl[ìi]|milano-cortina|"
+    r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|macchi|marini|"
+    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|"
+    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|ducati|aprilia|"
+    r"galbiati|scariolo|trinchieri|messina|poeta|banchi|magro|spagnolo|procida|tonut|melli|pajola|polonara|spissu|mannion|ricci|fontecchio|banchero|"
+    r"velasco|de\s+giorgi|egonu|antropova|orro|sylla|danesi|fahr|cambi|nervini|giovannini|piomboni|bracchi|"
+    r"giannelli|michieletto|lavia|balaso|roman[òo]|galassi|bottolo|sbertoli|bovolenta|rychlicki|sanguinetti|"
+    r"virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|cant[ùu]|pistoia|trieste|reggio\s+emilia|"
+    r"trento|venezia|treviso|udine|bc\s+roma|maxima\s+roma|virtus\s+roma|schio|varese|pesaro|forl[ìi]|milano-cortina|"
     r"benetton\s+rugby|benetton|zebre|petrarca|rovigo|viadana|pro\s+recco|an\s+brescia|rn\s+savona|vero\s+volley|millenium|conegliano|scandicci|perugia|civitanova|modena|piacenza|cisterna|cuneo|"
     r"juventus|juve|inter|milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|calcio\s+como|como\s+1907|il\s+como|del\s+como|al\s+como|"
     r"parma|genoa|cagliari|udinese|verona|lecce|pisa|sampdoria|mantova|palermo|monza|avellino|carrarese|juve\s+stabia|cassano\s+magnago|erice|sassari|brixen)\b",
@@ -111,13 +118,13 @@ _BAD_CACHE_SUBSTR_RE = re.compile(
 OUTLET_TAIL_RE = re.compile(
     r"(?:sport\s*in\s*tv|sport\s*in\s*media|sportinmedia|sportcal|sportbusiness|sportspro|broadband\s+tv\s+news|advanced\s+television|digital-?news(?:\.it)?|"
     r"calcio\s+e\s+finanza|sporteconomy|dday(?:\.it)?|dwdl|digital\s*fernsehen|quotenmeter|l['’]?[eé]quipe|rmc\s*sport|"
-    r"reuters|bbc|sky\s+sports|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|hoops\s+rumors|2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|"
-    r"mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|sportico|front\s+office\s+sports|awful\s+announcing|"
-    r"sports\s+media\s+watch|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|free\s+press\s+journal|"
+    r"reuters|bbc|sky\s+sports|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|the\s+ringer|hoops\s+rumors|"
+    r"2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|"
+    r"sportico|front\s+office\s+sports|awful\s+announcing|sports\s+media\s+watch|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|free\s+press\s+journal|"
     r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|sportmediaset|tuttomercatoweb|tmw|calciomercato\.com|alfredo\s+pedull[aà]|"
     r"rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|neveitalia|cyclingnews|tuttobiciweb|spaziociclismo|"
     r"huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|trashtalk|play\.?it\s*usa|nba\s*passion|ran\.de|sport1|spox|kicker|"
-    r"daily\s+faceoff|fangraphs|baseball\s+prospectus|pitcher\s+list|"
+    r"daily\s+faceoff|fangraphs|baseball\s+prospectus|pitcher\s+list|backdoorpodcast(?:\.com)?|"
     r"lega\s+basket\s+serie\s+a|sports\s+illustrated|gigantes\s+del\s+basket|basketeurope|bolavip|tribunnews|mind-?rakyat|pikiran-?rakyat|"
     r"cbs\s+sports|nbc\s+sports|fox\s+sports|volley\s*news|gianluca\s+di\s+marzio|nicol[oò]\s+schira|fabrizio\s+romano|matteo\s+moretto|"
     r"the\s+real\s+champs|madrid\s+universal|calcionapoli24|notizie\s+napoli\s+calcio|napoli\s+magazine|radio\s+rossonera|voce\s+giallorossa|giallorossi\.net|"
@@ -357,7 +364,7 @@ def decode_gn_url(url, preview_cache=None):
         return url
     with _DECODE_SEMAPHORE:
         try:
-            res = gnewsdecoder(url, interval=0.35)
+            res = gnewsdecoder(url, interval=0.25)
             if isinstance(res, dict) and res.get("status") and res.get("decoded_url"):
                 dec = str(res["decoded_url"]).strip()
                 if dec.startswith("http") and not _CONSENT_HOST_RE.search(dec):
@@ -448,18 +455,19 @@ def detect_lang(text, url="", source=""):
     host = urlparse(url).netloc.lower() if url and "://" in url else ""
     if "news.google.com" not in host:
         if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in (
-            "huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball",
+            "huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball", "backdoorpodcast.com",
             "playitusa.com", "nbapassion.com", "tuttomercatoweb.com", "alfredopedulla.com",
             "calciomercato.com", "corrieredellosport.it", "tuttosport.com", "sportmediaset.mediaset.it",
             "tuttobiciweb.it", "spaziociclismo.it", "oasport.it", "volleynews.it", "onrugby.it", "neveitalia.it",
+            "calcioefinanza.it", "digital-news.it",
         )):
             return "it"
         if any(d in host for d in (
             "sportspro.com", "sportbusiness.com", "sportcal.com", "broadbandtvnews.com", "advanced-television.com",
             "frontofficesports.com", "sportsmediawatch.com", "awfulannouncing.com", "sportico.com", "telecompaper.com",
-            "sportsvideo.org", "isportconnect.com", "sportindustry.co.uk", "nytimes.com", "bbc.co.uk", "bbc.com",
-            "theguardian.com", "reuters.com", "espn.com", "cbssports.com", "nbcsports.com", "sportsnet.ca",
-            "skysports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com",
+            "sportsvideo.org", "isportconnect.com", "sportindustry.co.uk", "nytimes.com", "theringer.com",
+            "bbc.co.uk", "bbc.com", "theguardian.com", "reuters.com", "espn.com", "cbssports.com", "nbcsports.com",
+            "sportsnet.ca", "skysports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com",
             "dailyfaceoff.com", "fangraphs.com", "baseballprospectus.com", "pitcherlist.com", "cyclingnews.com",
             "broadcastprome.com", "sportsmintmedia.com", "dazngroup.com", "cordcuttersnews.com", "techcentral.co.za",
             "mybroadband.co.za", "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com", "si.com",
@@ -492,9 +500,9 @@ def detect_lang(text, url="", source=""):
     if best_score >= 2 or (best_lang in ("it", "en") and best_score >= 1 and scores["fr"] == 0 and scores["es"] == 0 and scores["pt"] == 0 and scores["de"] == 0):
         return best_lang
     src_low = (source or "").lower()
-    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "pedull", "tuttomercatoweb", "calciomercato", "corriere dello sport", "sportmediaset", "tuttosport", "milano finanza", "gazzetta", "huddle", "dunkest", "play.it", "nbapassion", "sky sport it", "coni", "neveitalia", "tuttobiciweb")):
+    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "pedull", "tuttomercatoweb", "calciomercato", "corriere dello sport", "sportmediaset", "tuttosport", "milano finanza", "gazzetta", "huddle", "dunkest", "play.it", "nbapassion", "sky sport it", "coni", "neveitalia", "tuttobiciweb", "backdoorpodcast")):
         return "it"
-    if any(k in src_low for k in ("rotowire", "rotoballer", "fantasypros", "fftoday", "cbs ", "espn", "yahoo", "athletic", "bbc", "guardian", "sky sports uk", "sportsnet", "fangraphs", "baseball prospectus", "daily faceoff", "profootballtalk", "cyclingnews", "pitcher list", "mlb", "nhl", "nfl", "nba")):
+    if any(k in src_low for k in ("rotowire", "rotoballer", "fantasypros", "fftoday", "cbs ", "espn", "yahoo", "athletic", "ringer", "bbc", "guardian", "sky sports uk", "sportsnet", "fangraphs", "baseball prospectus", "daily faceoff", "profootballtalk", "cyclingnews", "pitcher list", "sports illustrated", "rotoworld", "nbc sports", "broadband tv news", "advanced television", "sportspro", "sportbusiness", "sportcal", "sports media watch", "broadcastpro", "front office sports", "awful announcing", "sportico", "mlb", "nhl", "nfl", "nba")):
         return "en"
     if any(k in src_low for k in ("trashtalk", "basketusa", "equipe", "mediasportif", "sportbuzzbusiness")):
         return "fr"
@@ -510,7 +518,7 @@ def looks_italian(text, url="", source=""):
 
 
 def should_translate(text, url="", source=""):
-    """Regola editoriale globale: IT ed EN restano in originale; tutte le altre lingue vengono tradotte in IT."""
+    """Regola globale: IT ed EN restano in originale; tutte le altre lingue vengono tradotte in IT."""
     return detect_lang(text, url=url, source=source) not in ("it", "en")
 
 
@@ -664,7 +672,28 @@ def extract_rss_items(xml_text):
     return items
 
 
-def _fetch_article_preview(url, preview_cache=None, timeout=7):
+def _extract_jsonld_desc(soup):
+    for sc in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
+        raw = sc.string or sc.get_text() or ""
+        if not raw.strip():
+            continue
+        try:
+            data = json.loads(raw)
+        except Exception:
+            continue
+        nodes = data if isinstance(data, list) else [data]
+        for node in nodes:
+            if not isinstance(node, dict):
+                continue
+            cand = node.get("description") or node.get("articleBody") or ""
+            if isinstance(cand, str) and len(cand.strip()) >= 55:
+                val = strip_photo_boilerplate(clean_html(cand))
+                if len(val) >= 50 and not re.search(r"cookie|privacy|javascript|accedi|abbonati|subscribe", val, re.I):
+                    return smart_truncate(val, 350)
+    return ""
+
+
+def _fetch_article_preview(url, preview_cache=None, timeout=8):
     if not url or not url.startswith("http"):
         return "", url
     if preview_cache is not None:
@@ -682,7 +711,7 @@ def _fetch_article_preview(url, preview_cache=None, timeout=7):
         return "", real_url
     found_desc = ""
     try:
-        sp = BeautifulSoup(html[:160000], "html.parser")
+        sp = BeautifulSoup(html[:180000], "html.parser")
         for attrs in ({"property": "og:description"}, {"name": "twitter:description"}, {"name": "description"}):
             meta = sp.find("meta", attrs=attrs)
             if meta and meta.get("content"):
@@ -691,9 +720,11 @@ def _fetch_article_preview(url, preview_cache=None, timeout=7):
                     found_desc = smart_truncate(val, 350)
                     break
         if not found_desc:
+            found_desc = _extract_jsonld_desc(sp)
+        if not found_desc:
             for p in sp.find_all("p"):
                 txt = strip_photo_boilerplate(clean_html(p.get_text(" ", strip=True)))
-                if len(txt) >= 75 and not re.search(r"cookie|privacy|all rights reserved|riproduzione riservata|©|newsletter|abbonati|subscribe", txt, re.I):
+                if len(txt) >= 70 and not re.search(r"cookie|privacy|all rights reserved|riproduzione riservata|©|newsletter|abbonati|subscribe", txt, re.I):
                     found_desc = smart_truncate(txt, 350)
                     break
     except Exception:
@@ -741,14 +772,14 @@ def clean_desc(desc, title, src_lbl, max_len=350):
     return smart_truncate(d, max_len)
 
 
-def enrich_missing_summaries(results, max_fetch=30, transl_cache=None):
+def enrich_missing_summaries(results, max_fetch=35, transl_cache=None):
     missing = [it for it in results if len((it.get("riassunto") or "").strip()) < 45 and it.get("url")][:max_fetch]
     if not missing:
         return
     preview_cache = load_preview_cache()
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=4)
-    futs = {ex.submit(_fetch_article_preview, it["url"], preview_cache, 7): it for it in missing}
-    done, _ = concurrent.futures.wait(futs, timeout=45)
+    futs = {ex.submit(_fetch_article_preview, it["url"], preview_cache, 8): it for it in missing}
+    done, _ = concurrent.futures.wait(futs, timeout=55)
     for fut in done:
         it = futs[fut]
         try:
@@ -757,7 +788,11 @@ def enrich_missing_summaries(results, max_fetch=30, transl_cache=None):
                 it["url"] = real_url
             desc = clean_desc(raw_desc or "", it.get("titolo", ""), it.get("fonte", ""), max_len=350)
             if desc:
-                if transl_cache is not None and should_translate(desc, url=it.get("url", ""), source=it.get("fonte", "")):
+                if (
+                    transl_cache is not None
+                    and it.get("lingua") not in ("IT", "EN")
+                    and should_translate(desc, url=it.get("url", ""), source=it.get("fonte", ""))
+                ):
                     desc = translate_text(desc, transl_cache, url=it.get("url", ""), source=it.get("fonte", ""))
                 it["riassunto"] = desc
         except Exception:
@@ -806,7 +841,7 @@ def run_gn_news_section(
     block_re=NOT_FREE_TV_RE,
     days=18,
     max_items=50,
-    enrich_max=28,
+    enrich_max=32,
     default_ita=False,
     extra_rss=None,
     sim_thr=0.45,
@@ -821,8 +856,8 @@ def run_gn_news_section(
 
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
-    futs = {ex.submit(http_text, u, None, 10, False): (cat, ch_hint, is_gn) for cat, u, ch_hint, is_gn in all_calls}
-    done, _ = concurrent.futures.wait(futs, timeout=40)
+    futs = {ex.submit(http_text, u, None, 10, not is_gn): (cat, ch_hint, is_gn) for cat, u, ch_hint, is_gn in all_calls}
+    done, _ = concurrent.futures.wait(futs, timeout=45)
     for fut in done:
         cat, ch_hint, is_gn = futs[fut]
         try:
@@ -856,7 +891,7 @@ def run_gn_news_section(
             continue
         lang = detect_lang(title, url=url, source=src_lbl)
         skip_tr = lang in ("it", "en")
-        score = (0 if it.get("_is_gn") else 45) + (20 if BIG_COMP_RE.search(full) else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
+        score = (0 if it.get("_is_gn") else 55) + (20 if BIG_COMP_RE.search(full) else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
             "titolo": title,
             "titolo_orig": "",
@@ -891,7 +926,7 @@ def run_gn_news_section(
             if tr_t != item["titolo"]:
                 item["titolo_orig"] = item["titolo"]
             item["titolo"] = tr_t
-        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
+        if item["riassunto"] and item["lingua"] not in ("IT", "EN") and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         translated.append(item)
 
