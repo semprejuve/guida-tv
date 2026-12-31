@@ -26,7 +26,7 @@ OUTPUT_FILE = "fantasy_usa.json"
 
 TRUSTED_FANTASY_DOMAINS = {
     "rotowire.com", "fantasypros.com", "fftoday.com", "rotoballer.com",
-    "espn.com", "cbssports.com", "sports.yahoo.com", "nbcsports.com",
+    "espn.com", "cbssports.com", "sports.yahoo.com", "nbcsports.com", "si.com",
 }
 FANTASY_KW_RE = re.compile(
     r"\b(?:fantasy|waiver|sleepers?|start\s*(?:/|and)?\s*sit|rankings?|trade\s+value|buy\s+low|sell\s+high|"
@@ -36,7 +36,7 @@ FANTASY_KW_RE = re.compile(
 BAD_FANTASY_RE = re.compile(
     r"\b(?:best\s+bets?|parlay|prop\s+bets?|props?\b|picks?\s+and\s+predictions?|odds\b|promo\s+code|bonus\s+bet|"
     r"same\s+game\s+parlay|draftkings|fanduel\s+promo|dfs\s+picks?|dfs\s+lineup|heat\s+map|premium\s+content|"
-    r"trophysmack|commemorate\s+your|championship\s+hardware|sponsored|giveaway|nfl\s+power\s+rankings?|"
+    r"trophysmack|commemorate\s+your|championship\s+hardware|sponsored|giveaway|(?:nfl|nba|nhl|mlb)?\s*power\s+rankings?|"
     r"anytime\s+touchdown|first\s+td|expert\s+league\s+recap|who\s+should\s+i\s+start\s+for\s+week)\b",
     re.I,
 )
@@ -61,7 +61,6 @@ def _categorizza(txt, feed_cat=""):
 
 
 def _is_listicle_spam(title):
-    # Blocca titoli con 5+ giocatori separati da virgole tipo "Start: A, B, C, D, E, F"
     return title.count(",") >= 4
 
 
@@ -69,7 +68,6 @@ def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
     print("🎮 Aggiorno Fantasy USA (RotoWire, FantasyPros, FFToday, CBS, ESPN — bilanciato e no spam)...")
     sources = [
-        # Feed diretti verticali di alto livello
         ("RotoWire • NFL", "🏈 Fantasy NFL", "https://www.rotowire.com/rss/news.php?sport=NFL", False),
         ("RotoWire • NBA", "🏀 Fantasy NBA", "https://www.rotowire.com/rss/news.php?sport=NBA", False),
         ("RotoWire • MLB", "⚾ Fantasy MLB", "https://www.rotowire.com/rss/news.php?sport=MLB", False),
@@ -82,7 +80,7 @@ def aggiorna():
         ("ESPN • MLB", "⚾ Fantasy MLB", "https://www.espn.com/espn/rss/mlb/news", False),
         ("ESPN • NHL", "🏒 Fantasy NHL", "https://www.espn.com/espn/rss/nhl/news", False),
         ("GN Fantasy NBA", "🏀 Fantasy NBA", "https://news.google.com/rss/search?q=" + quote_plus('fantasy basketball (waiver OR injury OR rankings OR trade OR stash) -odds -parlay -premium when:5d') + "&hl=en-US&gl=US&ceid=US:en", True),
-        ("GN Fantasy NHL", "🏒 Fantasy NHL", "https://news.google.com/rss/search?q=" + quote_plus('fantasy hockey (waiver OR injury OR rankings OR goalie) -odds -parlay -dfs -premium when:7d') + "&hl=en-US&gl=US&ceid=US:en", True),
+        ("GN Fantasy NHL", "🏒 Fantasy NHL", "https://news.google.com/rss/search?q=" + quote_plus('fantasy hockey (waiver OR injury OR rankings OR goalie) -odds -parlay -dfs -premium -"power rankings" when:7d') + "&hl=en-US&gl=US&ceid=US:en", True),
     ]
     raw_items = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
