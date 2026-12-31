@@ -32,11 +32,18 @@ from pipeline.text_utils import (
 
 _US_NET_MAP: list[tuple[str, str, str]] = [
     ("ABC", "ABC", "USA"), ("NBC", "NBC", "USA"), ("CBS", "CBS", "USA"), ("FOX", "FOX", "USA"),
-    ("ESPN2", "ESPN2", "USA"), ("ESPN+", "ESPN+", "USA"), ("ESPN DEPORTES", "ESPN Deportes", "USA"), ("ESPN", "ESPN", "USA"),
+    ("ESPN2", "ESPN2", "USA"), ("ESPN+", "ESPN+", "USA"), ("HULU", "ESPN+", "USA"),
+    ("ESPN DEPORTES", "ESPN Deportes", "USA"), ("ESPN", "ESPN", "USA"),
     ("TNT", "TNT", "USA"), ("PEACOCK", "Peacock", "USA"), ("NBA TV", "NBA TV", "USA"),
     ("NFL NETWORK", "NFL Network", "USA"), ("NFL NET", "NFL Network", "USA"),
+    ("NHL NETWORK", "NHL Network", "USA"), ("TENNIS CHANNEL", "Tennis Channel", "USA"),
     ("TSN 1", "TSN 1", "Canada"), ("TSN 3", "TSN 3", "Canada"), ("TSN+", "TSN+", "Canada"),
-    ("RDS2", "RDS2", "Canada"), ("RDS", "RDS", "Canada"), ("TVA SPORTS", "TVA Sports", "Canada"),
+    ("RDS2", "RDS2", "Canada"), ("RDS", "RDS", "Canada"),
+    ("TVAS2", "TVA Sports 2", "Canada"), ("TVAS", "TVA Sports", "Canada"), ("TVA SPORTS", "TVA Sports", "Canada"),
+    ("SN1", "Sportsnet One", "Canada"), ("SN360", "Sportsnet 360", "Canada"),
+    ("SNE", "Sportsnet East", "Canada"), ("SNW", "Sportsnet West", "Canada"),
+    ("SNP", "Sportsnet Pacific", "Canada"), ("SNO", "Sportsnet Ontario", "Canada"),
+    ("SN", "Sportsnet Ontario", "Canada"),
     ("TV4 HOCKEY", "TV4 Hockey", "Svezia"), ("TV4 PLAY", "TV4 Play", "Svezia"),
     ("WILLOW TV", "Willow TV", "USA"), ("NETFLIX", "Netflix", "Italia"),
     ("PRIME VIDEO", "Prime Video IT", "Italia"), ("AMAZON", "Prime Video IT", "Italia"),
@@ -46,14 +53,23 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("RAI SPORT", "Rai Sport", "Italia"), ("RAIPLAY", "RaiPlay", "Italia"),
     ("SUPERTENNIS", "SuperTennis", "Italia"), ("COMO TV", "Como TV", "Italia"),
     ("DAZN 1 IT", "DAZN 1 IT", "Italia"), ("DAZN IT", "DAZN IT", "Italia"),
+    ("DAZN APP GRATIS IT", "DAZN App Gratis (IT)", "DAZN Free Italia"),
     ("VBTV", "VBTV", "Italia"), ("LVF YT IT", "Lega Volley Femminile (YouTube IT)", "Italia"),
     ("LBA TV", "LBA TV", "Italia"), ("SKY SPORT 4K", "Sky Sport 4K", "Italia"),
     ("SKY SPORT BASKET", "Sky Sport Basket", "Italia"), ("SKY SPORT UNO", "Sky Sport Uno", "Italia"),
     ("CIELO", "Cielo", "Italia"), ("EUROLEAGUE TV", "EuroLeague TV", "Europa"),
+    ("SKY SPORTS TENNIS", "Sky Sports Tennis", "Inghilterra"),
+    ("SKY SPORTS MAIN EVENT", "Sky Sports Main Event", "Inghilterra"),
+    ("SKY SPORT 2 NZ", "Sky Sport 2 NZ", "Nuova Zelanda"),
+    ("ELEVEN SPORTS 2 PL", "Eleven Sports 2 PL", "Polonia"),
+    ("MAX SPORT 2 BG", "MAX Sport 2", "Bulgaria"),
+    ("SPORT 5 PLUS", "Sport 5 Plus", "Israele"),
+    ("BEIN SPORTS 2 FR", "beIN SPORTS 2 FR", "Francia"),
+    ("DIGI SPORT 2 RO", "Digi Sport 2", "Romania"),
 ]
 _MAJOR_NCAA_BB_NETS = {"ABC", "NBC", "CBS", "FOX", "ESPN", "ESPN2", "TNT", "TRUTV", "PEACOCK", "NBA TV"}
 _ESPN_DISNEY_IT_NETS = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
-_WINTER_SPORTS = {"Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci", "Snowboard", "Bob & Skeleton", "Pattinaggio"}
+_WINTER_SPORTS = {"Sci Alpino", "Biathlon", "Sci di Fondo", "Salto con gli Sci", "Snowboard", "Bob & Skeleton", "Pattinaggio"}
 _WINTER_GENERIC_FALLBACK_CHANS = {
     "Rai 2", "Rai Sport", "Peacock", "CBC Gem",
     "Eurosport 1 IT", "Eurosport 2 IT", "Eurosport 1 DE", "Eurosport 2 DE",
@@ -68,11 +84,20 @@ _CX_SERIES_TOKENS = ("superprestige", "x2o", "world cup", "coppa del mondo", "we
 _NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|park\s+city|whistler|calgary)\b", re.I)
 _ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
 _EXCLUDED_DIV_RE = re.compile(
-    r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|serie\s*d|primavera|"
+    r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|national\s+league|serie\s*d|primavera|"
     r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2|"
-    r"cymru\s+premier|welsh\s+premier|eihl|elite\s+ice\s+hockey\s+league|"
+    r"cymru\s+premier|welsh\s+premier|eihl|elite\s+ice\s+hockey\s+league|\bpwhl\b|"
+    r"nba\s+g[\s-]*league|\bg[\s-]*league\b|nifl(?:\s+premiership)?|cyprus\s+(?:league|first\s+division)|"
     r"ligat\s+ha'?al|israeli\s+premier\s+league|leumit\s+league|primera\s+federaci[óo]n|i[\s-]league|"
     r"a-?league(?:\s+(?:men|women))?|indian\s+street\s+premier\s+league|ispl|major\s+arena\s+soccer|\bmasl\b)\b",
+    re.I,
+)
+_EXCLUDED_CLUBS_EXTRA_RE = re.compile(
+    r"\b(?:ottawa\s+charge|montr[ée]al\s+victoire|toronto\s+sceptres|boston\s+fleet|minnesota\s+frost|new\s+york\s+sirens|"
+    r"anorthosis|apoel|omonia|aek\s+larnaca|pafos|apollon\s+limassol|aris\s+limassol|ael\s+limassol|"
+    r"linfield|glentoran|coleraine|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers|portadown|"
+    r"hc\s+ajoie|hc\s+davos|ambr[ìi][\s-]*piotta|lausanne\s+hc|ehc\s+kloten|fribourg[\s-]*gott[ée]ron|"
+    r"rapperswil[\s-]*jona|hc\s+lugano|ehc\s+biel|scl\s+tigers|zsc\s+lions|ev\s+zug|ev\s+zoug|gen[èe]ve[\s-]*servette|sc\s+bern|cp\s+berne)\b",
     re.I,
 )
 _EIHL_CLUBS_RE = re.compile(
@@ -104,7 +129,10 @@ _SPENGLER_TITLE_RE = re.compile(r"\b(?:spengler|coupe\s+spengler|coppa\s+spengle
 _SPENGLER_NON_FINAL_RE = re.compile(r"\b(?:semi[\s-]?fin\w*|polufinal\w*|quarter\w*|quarti|group|girone|ilves|scl\s*tigers|davos|canada|sparta|hifk)\b", re.I)
 _EUROLEAGUE_GENERIC_RE = re.compile(r"\b(?:eurolega|euroleague|evroliga|euroliga|ευρωλίγκα)\b", re.I)
 _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio|wanderers|burnley|premier\s+league|bolton)\b", re.I)
-_GARBAGE_GENERIC_TITLE_RE = re.compile(r"^\s*(?:ball\s+match|match|game|premier\s+league)\s*$", re.I)
+_GARBAGE_GENERIC_TITLE_RE = re.compile(
+    r"^\s*(?:(?:ball|basket(?:ball)?|volley(?:ball)?|pallavolo|pallamano|handball|water\s*polo|pallanuoto|football|soccer|calcio|hockey|tennis|rugby|cricket|sport)\s+)?(?:match|game)\s*$|^\s*premier\s+league\s*$",
+    re.I,
+)
 _INTL_CUP_RE = re.compile(
     r"\b(?:champions\s+league|basketball\s+champions|fiba\s+champions|bcl|"
     r"krep[šs]inio\s+[čc]empion\w*|euroleague|eurocup|champions\s+cup|challenge\s+cup|"
@@ -299,8 +327,10 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
                 ev.note = f"75° Torneo dei 4 Trampolini (Vierschanzentournee) • {ev.competition}."
             else:
                 ev.note = desc or f"Coppa del Mondo FIS di Salto con gli Sci • {ev.competition}."
-        elif ev.sport == "Biathlon & Fondo":
-            ev.note = desc or f"Coppa del Mondo {'IBU di Biathlon' if 'biathlon' in low_all else 'FIS di Sci di Fondo'} • {ev.competition}."
+        elif ev.sport == "Biathlon":
+            ev.note = desc or f"Coppa del Mondo IBU di Biathlon • {ev.competition}."
+        elif ev.sport == "Sci di Fondo":
+            ev.note = desc or f"Coppa del Mondo FIS di Sci di Fondo • {ev.competition}."
         elif ev.sport == "Ciclismo" and "ciclocross" in low_all:
             ev.note = desc or f"Coppa del Mondo UCI di Ciclocross • {ev.competition} (categoria Élite)."
         elif desc:
@@ -321,6 +351,10 @@ def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
         ch_sa = cfg.resolve_channel("Thmanyah", country="Arabia Saudita")
         if ch_sa:
             ev.add_broadcast(BroadcastRef(channel_id=ch_sa.id, tier="free", source_kind="editorial"))
+    elif ev.sport == "Snooker & Darts" and "pdc" in c_low and ev.date_rome <= "2027-01-03":
+        ch_dazn = cfg.resolve_channel("DAZN App Gratis (IT)", country="DAZN Free Italia")
+        if ch_dazn:
+            ev.add_broadcast(BroadcastRef(channel_id=ch_dazn.id, tier="free", source_kind="editorial"))
     elif ev.sport == "Basket" and "liga endesa" in c_low:
         ch = cfg.resolve_channel("DAZN App Gratis (PT)", country="DAZN Free Portogallo")
         if ch:
@@ -334,12 +368,17 @@ def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
         if ch:
             ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="pay", source_kind="editorial"))
     elif ev.sport == "Tennis" and "united cup" in c_low:
-        ch_it = cfg.resolve_channel("SuperTennis", country="Italia")
-        if ch_it:
-            ev.add_broadcast(BroadcastRef(channel_id=ch_it.id, tier="free", source_kind="editorial"))
-        ch_ca = cfg.resolve_channel("TSN+", country="Canada")
-        if ch_ca:
-            ev.add_broadcast(BroadcastRef(channel_id=ch_ca.id, tier="pay", source_kind="editorial"))
+        for ch_n, ch_c, tr in (
+            ("SuperTennis", "Italia", "free"), ("TSN+", "Canada", "pay"),
+            ("Tennis Channel", "USA", "pay"), ("Sky Sports Tennis", "Inghilterra", "pay"),
+            ("Sky Sports Main Event", "Inghilterra", "pay"), ("Sky Sport 2 NZ", "Nuova Zelanda", "pay"),
+            ("Eleven Sports 2 PL", "Polonia", "pay"), ("MAX Sport 2", "Bulgaria", "pay"),
+            ("Sport 5 Plus", "Israele", "pay"), ("beIN SPORTS 2 FR", "Francia", "pay"),
+            ("Digi Sport 2", "Romania", "free"),
+        ):
+            ch_u = cfg.resolve_channel(ch_n, country=ch_c)
+            if ch_u:
+                ev.add_broadcast(BroadcastRef(channel_id=ch_u.id, tier=tr, source_kind="editorial"))
 
 
 def _prune_unconfirmed_arena_clusters(ev: ValidatedEvent) -> None:
@@ -365,6 +404,8 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
         if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
         if fx.competition == "SHL" and fx.start_utc.astimezone(cfg.display_tz).hour < 10:
+            continue
+        if fx.competition == "NBA G League":
             continue
         nets_u = {n.upper() for n in fx.us_broadcasts}
         if fx.competition in ("NCAA Basket", "NCAA Basket Femminile"):
@@ -524,7 +565,7 @@ def match_and_validate(
                 excluded_by_day_sport_pair.add((fx.start_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d"), fx.sport, pk))
             continue
         d_s = fx.start_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-        if fx.excluded:
+        if fx.excluded or fx.competition == "NBA G League":
             for pk in fx.pair_keys:
                 excluded_by_day_sport_pair.add((d_s, fx.sport, pk))
             continue
@@ -694,7 +735,7 @@ def match_and_validate(
         if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{comb_ct} {s.raw_text}"):
             _reject(s, "wrong_sport_match")
             continue
-        if _EXCLUDED_DIV_RE.search(comb_ct) or (s.sport == "Calcio" and re.search(r"\bnational\s+league\b", comb_ct, re.I)):
+        if _EXCLUDED_DIV_RE.search(comb_ct) or _EXCLUDED_CLUBS_EXTRA_RE.search(f"{comb_ct} {s.raw_text}"):
             _reject(s, "excluded_division")
             continue
         if s.sport == "Hockey su ghiaccio" and _EIHL_CLUBS_RE.search(f"{comb_ct} {s.raw_text}"):
@@ -732,7 +773,10 @@ def match_and_validate(
                 continue
 
         low_all = f"{s.competition} {s.title} {s.raw_text}".lower()
-        if s.sport == "Basket" and infer_competition("Basket", s.title, f"{s.competition} {s.raw_text}") in ("BSL Turchia (Basket)", "BBL Germania (Basket)"):
+        if s.sport == "Calcio" and infer_competition("Calcio", s.title, f"{s.competition} {s.raw_text}") in ("NIFL Premiership", "Cymru Premier (Galles)", "Ligat ha'Al"):
+            _reject(s, "excluded_division")
+            continue
+        if s.sport in ("NBA", "Basket") and infer_competition(s.sport, s.title, f"{s.competition} {s.raw_text}") in ("BSL Turchia (Basket)", "BBL Germania (Basket)", "NBA G League"):
             _reject(s, "excluded_division")
             continue
         if s.sport == "Basket" and re.search(r"\b(?:ncaa|college\s+basketball|men'?s\s+college\s+basketball|women'?s\s+college\s+basketball)\b", low_all) and not _is_ncaa_bb_playoff(s.start_utc):
@@ -858,7 +902,7 @@ def match_and_validate(
                     continue
                 if sl.start_utc is not None:
                     delta_m = (s.start_utc - sl.start_utc).total_seconds() / 60.0
-                    max_before = 90.0 if sl.source == "espn_cricket_test" else 60.0
+                    max_before = 105.0 if s.sport in ("Sci di Fondo", "Biathlon") else (90.0 if sl.source == "espn_cricket_test" else 60.0)
                     max_after = 55.0 if sl.subdisc == "cyclocross" else (120.0 if sl.source == "espn_cricket_test" else 90.0)
                     if not (-max_before <= delta_m <= max_after):
                         continue
@@ -872,10 +916,10 @@ def match_and_validate(
                 gen_ok = [
                     sl for sl in active_slots
                     if (not sl.subdisc or not s_subdisc or sl.subdisc == s_subdisc)
-                    and (not sl.start_utc or -60.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 90.0)
+                    and (not sl.start_utc or -105.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 90.0)
                     and _winter_hour_ok(s.start_utc, cfg, f"{sl.competition} {sl.title} {s.title}")
                     and (s.has_live_flag or s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem"))
-                    and re.search(r"\b(?:coppa\s+del\s+mondo|world\s+cup|slalom|downhill|super[\s-]?g|discesa|gigante|salto|ski\s+jumping|ciclocross|tour\s+de\s+ski)\b", low_all)
+                    and re.search(r"\b(?:coppa\s+del\s+mondo|world\s+cup|slalom|downhill|super[\s-]?g|discesa|gigante|salto|ski\s+jumping|ciclocross|tour\s+de\s+ski|biathlon)\b", low_all)
                 ]
                 if len(gen_ok) > 1:
                     if re.search(r"\b(?:donne|femminile|women|ladies)\b", low_all):
@@ -922,7 +966,7 @@ def match_and_validate(
         rep = sorted(group, key=lambda x: (0 if (x.source_kind == "editorial" and x.source_key != "ertflix_gr") else (1 if x.source_kind == "api_trusted" else 2), x.start_utc))[0]
         is_intl_cup = bool(_INTL_CUP_RE.search(f"{rep.competition} {rep.title} {rep.raw_text}"))
         rep_hour_it = rep.start_utc.astimezone(cfg.display_tz).hour
-        is_eu_night_replay = (sp != "Cricket") and (1 <= rep_hour_it <= 9)
+        is_eu_night_replay = (sp != "Cricket") and (0 <= rep_hour_it <= 9)
         known_domestic_live = rep.has_live_flag and rep.sport_only and rep.pair is not None and not is_intl_cup and not is_eu_night_replay and sp in ("Basket", "Pallavolo", "Hockey su ghiaccio", "Pallamano", "Pallanuoto", "Cricket")
         if not has_trusted and not known_domestic_live and (len(uniq_channels) < quorum_min_ch or len(uniq_countries) < quorum_min_countries):
             for x in group:
