@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:35",
+  "aggiornato": "31/12/2026 23:41",
   "totale": 55,
   "notizie": [
     {
@@ -691,6 +691,22 @@
       "lingua": "IT"
     },
     {
+      "titolo": "GE TV supera CazéTV e chiude Brasileirão con un record di ascolti su YouTube",
+      "titolo_orig": "GE TV supera CazéTV e termina Brasileirão com recorde de audiência no YouTube",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTh5M09TZ2lyUTVYY280SGdybk4wSWxJcmo1YnV6Mm9jUkxUYnNNbndqV3JZajBBdEV2dHNGd1h3d25vNnFld2FISC1GcnpGSkpoaUFyUGhGemlmSlJRTm93ODNtRS1rWGF3SGlKTXUxNm5TTnhRZjJWTDNDbnpvQXZHRkpvNmVOLTVOcDRpSW9kaHhjTW5EMS1mRk9IbVBJd0lJdTBRVGNmYlho?oc=5",
+      "fonte": "Portal Making Of",
+      "categoria": "🇧🇷 CazéTV / GE TV",
+      "canali": [
+        "CazéTV / GE TV (YT)"
+      ],
+      "italia": false,
+      "data_str": "09/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796803200,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "A1 volley femminile oggi in tv: orari partite mercoledì 9 dicembre, canali, streaming",
       "titolo_orig": "",
       "riassunto": "",
@@ -717,22 +733,6 @@
         "YouTube Italia"
       ],
       "italia": true,
-      "data_str": "09/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796803200,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "GE TV supera CazéTV e chiude Brasileirão con un record di ascolti su YouTube",
-      "titolo_orig": "GE TV supera CazéTV e termina Brasileirão com recorde de audiência no YouTube",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTh5M09TZ2lyUTVYY280SGdybk4wSWxJcmo1YnV6Mm9jUkxUYnNNbndqV3JZajBBdEV2dHNGd1h3d25vNnFld2FISC1GcnpGSkpoaUFyUGhGemlmSlJRTm93ODNtRS1rWGF3SGlKTXUxNm5TTnhRZjJWTDNDbnpvQXZHRkpvNmVOLTVOcDRpSW9kaHhjTW5EMS1mRk9IbVBJd0lJdTBRVGNmYlho?oc=5",
-      "fonte": "Portal Making Of",
-      "categoria": "🇧🇷 CazéTV / GE TV",
-      "canali": [
-        "CazéTV / GE TV (YT)"
-      ],
-      "italia": false,
       "data_str": "09/12/2026",
       "ora_str": "09:00",
       "ts": 1796803200,
