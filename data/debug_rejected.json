@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:51:04.841022Z",
+  "generated_at_utc": "2026-12-31T20:54:49.032294Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -504,26 +504,6 @@
     },
     {
       "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Monopoli-Team Altamura",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Savoia-Picerno",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
       "time": "16:00",
       "sport": "Calcio",
       "title": "Liverpool - Coventry",
@@ -747,6 +727,26 @@
       "time": "18:15",
       "sport": "Calcio",
       "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:25",
+      "sport": "Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1464,16 +1464,6 @@
     },
     {
       "date": "2027-01-02",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "APOEL Nicosia - Anorthosis",
-      "channel": "Arena Sport 6 RS",
-      "country": "Serbia",
-      "source": "fotmob_tv",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
       "time": "14:00",
       "sport": "Calcio",
       "title": "Maccabi Haifa - Hapoel Ironi Kiryat Shmona",
@@ -1685,6 +1675,16 @@
     {
       "date": "2026-12-31",
       "time": "17:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
       "sport": "Hockey su ghiaccio",
       "title": "Slow Hockey: National League",
       "channel": "MySports 1",

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:51:04.841022Z",
+  "generated_at_utc": "2026-12-31T20:54:49.032294Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 149,
@@ -2649,12 +2649,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_sportitalia",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
@@ -3368,12 +3362,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_sportitalia",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "polonia_polsat_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3855,8 +3843,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5068,7 +5056,7 @@
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -5232,8 +5220,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5680,7 +5668,7 @@
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -5835,7 +5823,7 @@
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -6104,8 +6092,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6265,8 +6253,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6286,7 +6274,7 @@
           "channel_id": "italia_sky_sport_mix",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "mena_bein_sports_4_mena",
@@ -6450,8 +6438,8 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6477,7 +6465,7 @@
           "channel_id": "italia_sky_sport_max",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -6760,8 +6748,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -7250,12 +7238,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_sportitalia",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "usa_fox_deportes",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7419,7 +7401,7 @@
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -7677,8 +7659,8 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "islanda_syn",
-          "tier": "free",
+          "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -8359,13 +8341,13 @@
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
