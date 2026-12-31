@@ -7,6 +7,10 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
+
+from bs4 import BeautifulSoup
 
 from pipeline.config import AppConfig
 from pipeline.http_client import AsyncHttpClient
@@ -18,6 +22,8 @@ from pipeline.text_utils import (
     norm_team,
     translate_team_it,
 )
+
+SE_TZ = ZoneInfo("Europe/Stockholm")
 
 _ESPN_META: dict[str, tuple[str, str, str]] = {
     "soccer/ita.1": ("Calcio", "Serie A", ""),
@@ -155,10 +161,18 @@ _EUROLEAGUE_TEAM_PATTERNS: list[tuple[str, str]] = [
     (r"\bbosna\b", "Bosna Sarajevo"),
 ]
 
+_ICEHL_LEAGUE_RE = re.compile(r"\b(?:icehl|ice\s+hockey\s+league|win2day\s+ice|austrian\s+ice|ebel)\b", re.I)
+_ICEHL_CLUB_RE = re.compile(
+    r"\b(?:bolzano|s[üu]dtirol|pustertal|val\s+pusteria|asiago|milano\s+hc|salzburg|red\s+bull\s+salzburg|"
+    r"klagenfurt|\bkac\b|vienna\s+capitals|black\s+wings\s+linz|villach|\bvsv\b|innsbruck|graz\s*99ers|"
+    r"olimpija\s+ljubljana|feh[ée]rv[áa]r|pioneers\s+vorarlberg|ftc[\s-]*telekom)\b",
+    re.I,
+)
+
 _SKIP_NA_PRIME_NETS = {"PRIME VIDEO", "AMAZON PRIME VIDEO", "AMAZON", "PRIME"}
 
 _EXCLUDED_CRICKET_RE = re.compile(r"\b(?:indian\s+street\s+premier\s+league|ispl|street\s+premier)\b", re.I)
-_LIMITED_OVERS_CRICKET_RE = re.compile(r"\b(?:big\s*bash|bbl|wbbl|super\s+smash|t20|odi|cpl|ipl|psl|sa20|ilt20|hundred)\b", re.I)
+_LIMITED_OVERS_CRICKET_RE = re.compile(r"\b(?:big\s*bash|bbl|wbbl|super\s+smash|t20i?|odi|cpl|ipl|psl|sa20|ilt20|hundred)\b", re.I)
 _COMMON_SURNAMES = {"wang", "chen", "zhang", "zhao", "liu", "wu", "yang", "li", "kim", "park", "lee", "garcia", "lopez", "perez", "diaz", "martinez", "gomez", "silva"}
 
 
@@ -660,11 +674,14 @@ async def fetch_espn_all(
                 t2 = translate_team_it(t2_raw, is_cricket=True)
                 pair = canon_pair(t1, t2, "Cricket")
                 venue = str((c0.get("venue") or {}).get("fullName") or "").strip()
-                ev_meta_txt = f"{lg_name} {ev.get('name') or ''} {ev.get('shortName') or ''} {c0.get('description') or ''} {(c0.get('type') or {}).get('text') or ''}"
+                # FIX: include matchFormat/class e alza la soglia Test a >= 72h (evita di chiamare "Day 1" i T20I/ODI!)
+                ev_class_txt = str(((ev.get("class") or {}).get("generalClassCard") or (ev.get("class") or {}).get("name") or ""))
+                ev_fmt_txt = str(ev.get("matchFormat") or c0.get("format") or "")
+                ev_meta_txt = f"{lg_name} {ev_class_txt} {ev_fmt_txt} {ev.get('name') or ''} {ev.get('shortName') or ''} {c0.get('description') or ''} {(c0.get('type') or {}).get('text') or ''}"
                 is_test = bool(re.search(r"\btest\b", ev_meta_txt, re.I)) or (
                     not _LIMITED_OVERS_CRICKET_RE.search(ev_meta_txt)
                     and dt_end is not None
-                    and (dt_end - dt_c).total_seconds() >= 20 * 3600
+                    and (dt_end - dt_c).total_seconds() >= 72 * 3600
                 )
                 state = str(((c0.get("status") or {}).get("type") or {}).get("state") or "").lower()
 
@@ -715,17 +732,18 @@ async def fetch_espn_all(
                 if not _in_buffer(cfg, dt_c):
                     continue
                 d_rome = dt_c.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+                fmt_lbl = "T20 Internazionale" if re.search(r"\bt20i?\b", ev_meta_txt, re.I) and "big bash" not in lg_name.lower() and "super smash" not in lg_name.lower() else lg_name
                 slots.append(
                     CalendarSlot(
                         sport="Cricket",
-                        competition=lg_name,
+                        competition=fmt_lbl,
                         date_local=d_rome,
                         source="espn_cricket",
                         venues={norm_team(t1, "Cricket"), norm_team(t2, "Cricket"), lg_name.lower()},
                         session_tag=extract_session_tag(str(ev.get("name") or "")),
                         start_utc=dt_c,
                         title=f"{t1} - {t2}",
-                        raw=f"{lg_name} {t1} {t2}",
+                        raw=f"{fmt_lbl} {t1} {t2}",
                     )
                 )
                 if pair:
@@ -733,7 +751,7 @@ async def fetch_espn_all(
                         Fixture(
                             id=f"cricket:{d_rome}:{pair[0]}-{pair[1]}",
                             sport="Cricket",
-                            competition=lg_name,
+                            competition=fmt_lbl,
                             start_utc=dt_c,
                             duration_min=_duration_for(cfg, "Cricket"),
                             home=t1,
@@ -831,6 +849,137 @@ async def fetch_nhl_official(
                     )
                 )
     return out, SourceReport(key="nhl_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err if not out else "")
+
+
+async def fetch_shl_swehockey(
+    client: AsyncHttpClient, cfg: AppConfig
+) -> tuple[list[Fixture], SourceReport]:
+    """SHL Svezia (Svenska Hockeyligan) direttamente da stats.swehockey.se (auto-risolve ID stagione!)."""
+    t0 = time.monotonic()
+    out: list[Fixture] = []
+    home_url = "https://stats.swehockey.se/"
+    home_html = await client.get_text(home_url, timeout=10.0, impersonate=True)
+    if not home_html:
+        return out, SourceReport(key="shl_swehockey", kind="fixture", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(home_url, "nessuna risposta"))
+
+    sched_url = ""
+    for a_el in BeautifulSoup(home_html, "html.parser").find_all("a", href=True):
+        txt = re.sub(r"\s+", " ", a_el.get_text(" ", strip=True)).strip()
+        href = str(a_el["href"]).strip()
+        if re.search(r"^SHL\b", txt, re.I) and "/ScheduleAndResults/Schedule/" in href and not re.search(r"\b(?:sdhl|u20|j20|play\s*off)\b", txt, re.I):
+            sched_url = urljoin(home_url, href)
+            break
+    if not sched_url:
+        return out, SourceReport(key="shl_swehockey", kind="fixture", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error="link SHL non trovato su stats.swehockey.se")
+
+    html = await client.get_text(sched_url, timeout=10.0, impersonate=True)
+    if not html:
+        return out, SourceReport(key="shl_swehockey", kind="fixture", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(sched_url, "errore schedule SHL"))
+
+    seen_ids: set[str] = set()
+    cur_date: str = ""
+    for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
+        row_txt = re.sub(r"\s+", " ", tr.get_text(" ", strip=True)).strip()
+        md = re.search(r"\b(202\d-\d{2}-\d{2})\b", row_txt)
+        if md:
+            cur_date = md.group(1)
+        mt = re.search(r"\b(\d{2}):(\d{2})\b", row_txt)
+        if not cur_date or not mt or " - " not in row_txt:
+            continue
+        cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip() for td in tr.find_all("td")]
+        match_col = next((c for c in cols if re.search(r"^[A-Za-zÅÄÖåäöéÉ.\s0-9]+\s+-\s+[A-Za-zÅÄÖåäöéÉ.\s0-9]+$", c) and len(c) >= 8), "")
+        if not match_col:
+            continue
+        h_raw, a_raw = [x.strip() for x in match_col.split(" - ", 1)]
+        try:
+            dt_utc = datetime.strptime(f"{cur_date} {mt.group(1)}:{mt.group(2)}", "%Y-%m-%d %H:%M").replace(tzinfo=SE_TZ).astimezone(timezone.utc)
+        except ValueError:
+            continue
+        if not _in_buffer(cfg, dt_utc):
+            continue
+        pair = canon_pair(h_raw, a_raw, "Hockey su ghiaccio")
+        if not pair:
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        fx_id = f"hockey_su_ghiaccio:{d_rome}:shl_{pair[0]}-{pair[1]}"
+        if fx_id in seen_ids:
+            continue
+        seen_ids.add(fx_id)
+        venue = cols[-1] if len(cols) >= 4 and len(cols[-1]) >= 4 and not re.search(r"\d{2}:\d{2}|\(\d+-\d+\)", cols[-1]) else ""
+        out.append(
+            Fixture(
+                id=fx_id,
+                sport="Hockey su ghiaccio",
+                competition="SHL",
+                start_utc=dt_utc,
+                duration_min=_duration_for(cfg, "Hockey su ghiaccio"),
+                home=h_raw,
+                away=a_raw,
+                venue=venue,
+                source="shl_swehockey",
+                pair_keys=[pair],
+                us_broadcasts={"TV4 HOCKEY", "TV4 PLAY"},
+                extra_note=f"Impianto: {venue}" if venue else "",
+            )
+        )
+    return out, SourceReport(key="shl_swehockey", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+
+
+async def fetch_icehl_thesportsdb(
+    client: AsyncHttpClient, cfg: AppConfig
+) -> tuple[list[Fixture], SourceReport]:
+    """win2day ICE Hockey League (Bolzano, Val Pusteria, Milano HC, Austria/SLO/HUN) via TheSportsDB."""
+    t0 = time.monotonic()
+    out: list[Fixture] = []
+    seen_ids: set[str] = set()
+    days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
+    dates = [(cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days_ahead)]
+    urls = [f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={d_s}&s=Ice_Hockey" for d_s in dates]
+    res = await asyncio.gather(*(client.get_json(u, timeout=8.0) for u in urls), return_exceptions=True)
+    for data in res:
+        if not isinstance(data, dict):
+            continue
+        for ev in (data.get("events") or []):
+            if not isinstance(ev, dict):
+                continue
+            lg = str(ev.get("strLeague") or "").strip()
+            h_raw = str(ev.get("strHomeTeam") or "").strip()
+            a_raw = str(ev.get("strAwayTeam") or "").strip()
+            if not h_raw or not a_raw:
+                continue
+            if not (_ICEHL_LEAGUE_RE.search(lg) or _ICEHL_CLUB_RE.search(f"{h_raw} {a_raw}")):
+                continue
+            dt_s = str(ev.get("strTimestamp") or "").strip()
+            if not dt_s and ev.get("dateEvent"):
+                dt_s = f"{ev['dateEvent']}T{str(ev.get('strTime') or '18:15:00')[:8]}Z"
+            dt_utc = _parse_iso_utc(dt_s)
+            if not dt_utc or not _in_buffer(cfg, dt_utc):
+                continue
+            pair = canon_pair(h_raw, a_raw, "Hockey su ghiaccio")
+            if not pair:
+                continue
+            d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+            fx_id = f"hockey_su_ghiaccio:{d_rome}:icehl_{pair[0]}-{pair[1]}"
+            if fx_id in seen_ids:
+                continue
+            seen_ids.add(fx_id)
+            venue = str(ev.get("strVenue") or "").strip()
+            out.append(
+                Fixture(
+                    id=fx_id,
+                    sport="Hockey su ghiaccio",
+                    competition="ICE Hockey League",
+                    start_utc=dt_utc,
+                    duration_min=_duration_for(cfg, "Hockey su ghiaccio"),
+                    home=h_raw,
+                    away=a_raw,
+                    venue=venue,
+                    source="icehl_api",
+                    pair_keys=[pair],
+                    extra_note=f"Impianto: {venue}" if venue else "",
+                )
+            )
+    return out, SourceReport(key="icehl_api", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
 async def fetch_mlb_official(
@@ -1111,18 +1260,27 @@ async def fetch_jolpica_f1(
 async def fetch_all_sport_apis(
     client: AsyncHttpClient, cfg: AppConfig
 ) -> tuple[list[Fixture], list[CalendarSlot], list[SourceReport]]:
-    espn_task = fetch_espn_all(client, cfg)
-    nhl_task = fetch_nhl_official(client, cfg)
-    mlb_task = fetch_mlb_official(client, cfg)
-    el_task = fetch_euroleague_api(client, cfg)
-    oldb_task = fetch_openligadb(client, cfg)
-    f1_task = fetch_jolpica_f1(client, cfg)
-
-    (espn_fx, espn_slots, espn_rep), (nhl_fx, nhl_rep), (mlb_fx, mlb_rep), (el_fx, el_rep), (oldb_fx, oldb_rep), (f1_slots, f1_rep) = await asyncio.gather(
-        espn_task, nhl_task, mlb_task, el_task, oldb_task, f1_task
+    (
+        (espn_fx, espn_slots, espn_rep),
+        (nhl_fx, nhl_rep),
+        (shl_fx, shl_rep),
+        (icehl_fx, icehl_rep),
+        (mlb_fx, mlb_rep),
+        (el_fx, el_rep),
+        (oldb_fx, oldb_rep),
+        (f1_slots, f1_rep),
+    ) = await asyncio.gather(
+        fetch_espn_all(client, cfg),
+        fetch_nhl_official(client, cfg),
+        fetch_shl_swehockey(client, cfg),
+        fetch_icehl_thesportsdb(client, cfg),
+        fetch_mlb_official(client, cfg),
+        fetch_euroleague_api(client, cfg),
+        fetch_openligadb(client, cfg),
+        fetch_jolpica_f1(client, cfg),
     )
 
-    all_fx = espn_fx + nhl_fx + mlb_fx + el_fx + oldb_fx
+    all_fx = espn_fx + nhl_fx + shl_fx + icehl_fx + mlb_fx + el_fx + oldb_fx
     all_slots = espn_slots + f1_slots
-    reports = [r for r in (espn_rep, nhl_rep, mlb_rep, el_rep, oldb_rep, f1_rep) if r is not None]
+    reports = [r for r in (espn_rep, nhl_rep, shl_rep, icehl_rep, mlb_rep, el_rep, oldb_rep, f1_rep) if r is not None]
     return all_fx, all_slots, reports
