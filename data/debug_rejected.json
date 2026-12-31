@@ -1,7 +1,27 @@
 {
-  "generated_at_utc": "2026-12-31T12:52:48.793783Z",
-  "sample_count": 294,
+  "generated_at_utc": "2026-12-31T12:57:43.398228Z",
+  "sample_count": 283,
   "rejected": [
+    {
+      "date": "2026-12-31",
+      "time": "10:00",
+      "sport": "Pallavolo",
+      "title": "Gynaikon | Panionios – AO Thiras | 11i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00",
+      "sport": "Pallavolo",
+      "title": "Gynaikon | PAOK – Olympiacos | 10i Agonistiki",
+      "channel": "ERT 2",
+      "country": "Grecia",
+      "source": "ertflix_gr",
+      "reason": "low_quorum"
+    },
     {
       "date": "2026-12-31",
       "time": "12:00",
@@ -227,26 +247,6 @@
       "time": "04:30",
       "sport": "Basket",
       "title": "Sur le Kanap de Natan Jurkovitz",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "05:00",
-      "sport": "Basket",
-      "title": "ball: Fenerbahçe Istanbul - Panathinaikos Athens",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "08:30",
-      "sport": "Basket",
-      "title": "Thibaut Petit : \"le basket suisse doit revoir ses infrastructures\"",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -524,26 +524,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "13:30",
-      "sport": "Calcio",
-      "title": "Cymru Premier",
-      "channel": "BBC iPlayer",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "EIHL",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
       "time": "11:00",
       "sport": "Calcio",
       "title": "Calcio Souček: Jsem moc rád, že jsem za tento úžasný klub odehrál 300 zápasů Včera v 11:00",
@@ -747,6 +727,26 @@
       "time": "10:15",
       "sport": "Calcio",
       "title": "Parte 1",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "11:15",
+      "sport": "Calcio",
+      "title": "Parte 2",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:15",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1253,6 +1253,26 @@
       "reason": "missing_live_tag"
     },
     {
+      "date": "2026-12-31",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Cymru Premier",
+      "channel": "BBC iPlayer",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "EIHL",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
       "date": "2027-01-02",
       "time": "13:55",
       "sport": "Calcio",
@@ -1424,82 +1444,62 @@
     },
     {
       "date": "2026-12-31",
-      "time": "05:30",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: 1. FC Kaiserslautern – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Richmond - George Mason",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "excluded_division"
     },
     {
       "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: 1. FC Nürnberg – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:30",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: Hertha BSC – Hinrunde 26-27",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:15",
-      "sport": "Calcio",
-      "title": "Fußball: 2. Bundesliga: Dein Spieltags-Sprint (34)",
-      "channel": "Sky Sport Top Event",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:15",
-      "sport": "Calcio",
-      "title": "EFL League One Goals Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:45",
-      "sport": "Calcio",
-      "title": "EFL League Two Goals Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
+      "time": "22:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Duke - Georgia Tech",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "excluded_division"
     },
     {
       "date": "2027-01-01",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "EFL League One Goals Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
+      "time": "10:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Gardner-Webb - Kentucky",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "excluded_division"
     },
     {
       "date": "2027-01-01",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "EFL League Two Goals Show",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Virginia - Clemson",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Virginia - Clemson",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:00",
+      "sport": "Basket",
+      "title": "Korvpall: NCAA: Duke - Georgia Tech",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "excluded_division"
     },
     {
@@ -1751,121 +1751,6 @@
       "country": "Spagna",
       "source": "epg:Spagna",
       "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:30",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow v Dundee",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:30",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
-      "channel": "Premier Sports 2 IE",
-      "country": "Irlanda",
-      "source": "epg:Irlanda",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow v Belfast",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow Clan v Belfast Giants",
-      "channel": "Premier Sports 2 IE",
-      "country": "Irlanda",
-      "source": "epg:Irlanda",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow v Dundee",
-      "channel": "Premier Sports 2",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Elite Ice Hockey League: Glasgow Clan v Dundee Stars",
-      "channel": "Premier Sports 2 IE",
-      "country": "Irlanda",
-      "source": "epg:Irlanda",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "20:45",
-      "sport": "Calcio",
-      "title": "Monza - Milan",
-      "channel": "Vidio",
-      "country": "Indonesia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Lorient - Auxerre",
-      "channel": "Vidio",
-      "country": "Indonesia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Toulouse vs Angers : [LIVE] Ligue 1 Prancis 2026/27"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Monaco - Nice",
-      "channel": "Vidio",
-      "country": "Indonesia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Toulouse - Angers",
-      "channel": "Vidio",
-      "country": "Indonesia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Troyes - Rennes",
-      "channel": "Vidio",
-      "country": "Indonesia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
     },
     {
       "date": "2027-01-01",

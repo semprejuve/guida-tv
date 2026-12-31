@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T12:52:48.793783Z",
+  "updated_at_utc": "2026-12-31T12:57:43.398228Z",
   "retention_days": 30,
-  "count": 830,
+  "count": 831,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2985,6 +2985,10 @@
     },
     {
       "sig": "basket|fenerbahce-galatasarai|",
+      "start_utc": "2027-01-02T12:30:00Z"
+    },
+    {
+      "sig": "basket|fenerbahce-galatasaray|",
       "start_utc": "2027-01-02T12:30:00Z"
     },
     {
