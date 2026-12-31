@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T20:28:17.641877Z",
+  "generated_at_utc": "2026-12-31T20:38:47.984897Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 149,
+  "count": 150,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -959,7 +959,7 @@
       "home": "Nebraska Cornhuskers",
       "away": "Florida Gators",
       "venue": "Raymond James Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: ReliaQuest Bowl • Record: Nebraska Cornhuskers (7-5) vs #19 Florida Gators (8-4) • Impianto: Raymond James Stadium (Tampa)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: ReliaQuest Bowl • Record: Nebraska Cornhuskers (8-5) vs #19 Florida Gators (8-5) • Impianto: Raymond James Stadium (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1041,7 +1041,7 @@
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs",
       "venue": "Spectrum Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs San Antonio Spurs (29-6) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-19) vs San Antonio Spurs (30-6) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3978,7 +3978,7 @@
       "home": "Washington Wizards",
       "away": "San Antonio Spurs",
       "venue": "Capital One Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-22) vs San Antonio Spurs (29-6) • Impianto: Capital One Arena (Washington)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-22) vs San Antonio Spurs (30-6) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7691,7 +7691,7 @@
       "home": "Charlotte Hornets",
       "away": "Cleveland Cavaliers",
       "venue": "Spectrum Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs Cleveland Cavaliers (15-18) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-19) vs Cleveland Cavaliers (15-18) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7863,6 +7863,47 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:milanovolley-perugia",
+      "start_utc": "2027-01-02T19:30:00Z",
+      "end_utc_est": "2027-01-02T21:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Perugia - Milano",
+      "home": "Perugia",
+      "away": "Milano",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "albania_supersport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "serbia_arena_sport_4_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
