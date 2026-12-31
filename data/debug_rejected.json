@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T10:58:18.401994Z",
-  "sample_count": 295,
+  "generated_at_utc": "2026-12-31T12:46:39.691080Z",
+  "sample_count": 294,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -174,82 +174,82 @@
     },
     {
       "date": "2026-12-31",
-      "time": "16:15",
+      "time": "00:20",
       "sport": "Basket",
-      "title": "UAE Basketball League",
-      "channel": "Abu Dhabi Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "ball: Fenerbahçe Istanbul - Panathinaikos Athens",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
       "date": "2026-12-31",
-      "time": "01:00",
+      "time": "03:00",
       "sport": "Basket",
-      "title": "Bayern Munich (GER) vs Besiktas (TUR) (Euroleague – R20)2026/27",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "Thibaut Petit : \"le basket suisse doit revoir ses infrastructures\"",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
       "date": "2026-12-31",
-      "time": "09:10",
+      "time": "03:25",
       "sport": "Basket",
-      "title": "Sharjah vs Al-Wasl (UAE Basketball League – R9)",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "ball: Partizan Belgrade - Zalgiris Kaunas",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
       "date": "2026-12-31",
-      "time": "17:25",
+      "time": "06:55",
       "sport": "Basket",
-      "title": "Real Madrid (ESP) vs Dubai BC (UAE) (Euroleague – R20) 2026/27",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "23:00",
-      "sport": "Basket",
-      "title": "Anadolu (TUR) vs Barcelona (ESP) (Euroleague – R20)",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "Adrien Moerman, un double vainqueur de l'EuroLeague en Suisse",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
       "date": "2027-01-01",
-      "time": "00:35",
-      "sport": "Pallavolo",
-      "title": "Galatasaray vs Turk Hava Yollari (Turkish Women Volleyball League – R13) 2026-27",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "time": "01:50",
+      "sport": "Basket",
+      "title": "ball: Paris Basketball - Étoile Rouge Belgrade",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "11:00",
+      "date": "2027-01-01",
+      "time": "04:30",
       "sport": "Basket",
-      "title": "Virtus Bologna (ITA) vs Olimpia Milan (ITA) (Euroleague – R20) 2026/27: Ep 162",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "Sur le Kanap de Natan Jurkovitz",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
-      "date": "2026-12-31",
-      "time": "17:40",
+      "date": "2027-01-01",
+      "time": "05:00",
       "sport": "Basket",
-      "title": "Sharjah vs Al-Wasl (UAE Basketball League – R9)",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "ball: Fenerbahçe Istanbul - Panathinaikos Athens",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "08:30",
+      "sport": "Basket",
+      "title": "Thibaut Petit : \"le basket suisse doit revoir ses infrastructures\"",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "low_quorum"
     },
     {
@@ -544,16 +544,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "06:50",
-      "sport": "Hockey su ghiaccio",
-      "title": "Jiří Kulich svým sedmým gólem v aktuální sezoně NHL neodvrátil prohru Buffala 3:4 po samostatných nájezdech na ledě Floridy",
-      "channel": "ČT sport Plus (iVysílání)",
-      "country": "Rep. Ceca",
-      "source": "ct_ivysilani_cz",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
       "time": "11:00",
       "sport": "Calcio",
       "title": "Calcio Souček: Jsem moc rád, že jsem za tento úžasný klub odehrál 300 zápasů Včera v 11:00",
@@ -753,14 +743,14 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "sport": "Cricket",
-      "title": "Afghanistan Premier League T20 2026–27: Team Balkh vs Team Paktia",
-      "channel": "Willow TV",
-      "country": "USA",
-      "source": "trillertv_willow",
-      "reason": "venue_or_session_mismatch"
+      "date": "2027-01-01",
+      "time": "10:15",
+      "sport": "Calcio",
+      "title": "Parte 1",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
     },
     {
       "date": "2027-01-01",
@@ -997,6 +987,16 @@
       "time": "00:35",
       "sport": "Biathlon & Fondo",
       "title": "Sci di Fondo",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:20",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1253,6 +1253,176 @@
       "reason": "missing_live_tag"
     },
     {
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Calcio",
+      "title": "National League: Genève-Servette HC - CP Berne",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:15",
+      "sport": "Calcio",
+      "title": "National League: Aperçu des rencontres",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: HC Ajoie - HC Davos",
+      "channel": "MySports 3",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: HC Ambrì-Piotta - Lausanne HC",
+      "channel": "MySports 4",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: EHC Kloten - HC Fribourg-Gottéron",
+      "channel": "MySports 5",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: SC Rapperswil-Jona Lakers - HC Lugano",
+      "channel": "MySports 6",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: EHC Biel-Bienne - SCL Tigers",
+      "channel": "MySports 7",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zoug",
+      "channel": "MySports 8",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Calcio",
+      "title": "National League: Genève-Servette HC - SC Bern",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zug",
+      "channel": "MySports 8",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:25",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zug",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:55",
+      "sport": "Calcio",
+      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:25",
+      "sport": "Calcio",
+      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:15",
+      "sport": "Calcio",
+      "title": "National League: SC Rapperswil-Jona Lakers - Lugano",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
       "date": "2026-12-31",
       "time": "05:30",
       "sport": "Calcio",
@@ -1330,176 +1500,6 @@
       "channel": "Sky Sports Football",
       "country": "Inghilterra",
       "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:15",
-      "sport": "Calcio",
-      "title": "EFL League One Goals: A round-up of goals from the competition",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "00:45",
-      "sport": "Calcio",
-      "title": "EFL League Two Goals: A round-up of goals from the competition",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "EFL League One Goals: A round-up of goals from the competition",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "09:30",
-      "sport": "Calcio",
-      "title": "EFL League Two Goals: A round-up of goals from the competition",
-      "channel": "Sky Sports Football",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "DAZN LaLiga 2",
-      "channel": "DAZN LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "DAZN LaLiga 2",
-      "channel": "DAZN LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "01:30",
-      "sport": "Calcio",
-      "title": "DAZN LaLiga 2",
-      "channel": "DAZN LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "Movistar LaLiga 2",
-      "channel": "M+ LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "Movistar LaLiga 2",
-      "channel": "M+ LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "01:00",
-      "sport": "Calcio",
-      "title": "Movistar LaLiga 2",
-      "channel": "M+ LaLiga 2",
-      "country": "Spagna",
-      "source": "epg:Spagna",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "02:00",
-      "sport": "Calcio",
-      "title": "League One Volleyball",
-      "channel": "USA Network",
-      "country": "USA",
-      "source": "epg:USA",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Volfsbourg - Kaizerslaoutern : 2.Bundesliga 2026/27",
-      "channel": "Nova Sports Start",
-      "country": "Grecia",
-      "source": "epg:Grecia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:15",
-      "sport": "Calcio",
-      "title": "Zankt Paouli - groiter Firt : 2.Bundesliga 2026/27",
-      "channel": "Nova Sports Start",
-      "country": "Grecia",
-      "source": "epg:Grecia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "Fortouna diseldorf - Kaizerslaoutern : 2.Bundesliga 2025/26",
-      "channel": "Nova Sports 2",
-      "country": "Grecia",
-      "source": "epg:Grecia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Arminia bilefeld - dinamo Dresdis : 2.Bundesliga 2026/27",
-      "channel": "Nova Sports 2",
-      "country": "Grecia",
-      "source": "epg:Grecia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:00",
-      "sport": "Calcio",
-      "title": "groiter Firt - Proisen Minster : 2.Bundesliga 2025/26",
-      "channel": "Nova Sports 2",
-      "country": "Grecia",
-      "source": "epg:Grecia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "19:00",
-      "sport": "Calcio",
-      "title": "Magdemvourgo - Nyremvergi : 2.Bundesliga 2026/27",
-      "channel": "Nova Sports 2",
-      "country": "Grecia",
-      "source": "epg:Grecia",
       "reason": "excluded_division"
     },
     {
@@ -1866,17 +1866,6 @@
       "source": "fotmob_tv",
       "reason": "epg_conflict",
       "detail": "Calcio: Lorient vs Auxerre : [LIVE] Ligue 1 Prancis 2026/27"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "18:00",
-      "sport": "Calcio",
-      "title": "Roma - Frosinone",
-      "channel": "TV4 Sportkanalen",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Hockey su ghiaccio: HockeyAllsvenskan"
     },
     {
       "date": "2027-01-01",

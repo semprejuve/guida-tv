@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T10:58:18.401994+00:00",
+  "generated_at_utc": "2026-12-31T12:46:39.691080+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -326,7 +326,7 @@
       "name": "Eurosport 1 AT",
       "country": "Austria",
       "tz": "Europe/Vienna",
-      "tier": "free",
+      "tier": "pay",
       "sport_only": true,
       "eurosport_strict": true,
       "link": "https://www.eurosport.de/"
@@ -892,6 +892,36 @@
       "link": "https://gem.cbc.ca/live"
     },
     {
+      "id": "canada_rds",
+      "name": "RDS",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.rds.ca/"
+    },
+    {
+      "id": "canada_rds_info",
+      "name": "RDS Info",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.rds.ca/"
+    },
+    {
+      "id": "canada_rds2",
+      "name": "RDS2",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.rds.ca/"
+    },
+    {
       "id": "canada_sportsnet_youtube",
       "name": "Sportsnet (YouTube)",
       "country": "Canada",
@@ -1020,6 +1050,36 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.tsn.ca/tsnplus"
+    },
+    {
+      "id": "canada_tva_sports",
+      "name": "TVA Sports",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tvasports.ca/"
+    },
+    {
+      "id": "canada_tva_sports_2",
+      "name": "TVA Sports 2",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tvasports.ca/"
+    },
+    {
+      "id": "canada_tva_sports_3",
+      "name": "TVA Sports 3",
+      "country": "Canada",
+      "tz": "America/Toronto",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tvasports.ca/"
     },
     {
       "id": "corea_del_sud_chzzk",
@@ -1592,6 +1652,26 @@
       "link": "https://www.eurosport.fi/"
     },
     {
+      "id": "finlandia_mtv_katsomo",
+      "name": "MTV Katsomo",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.katsomo.fi/"
+    },
+    {
+      "id": "finlandia_mtv_sub",
+      "name": "MTV Sub",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.mtv.fi/"
+    },
+    {
       "id": "finlandia_mtv_urheilu_1",
       "name": "MTV Urheilu 1",
       "country": "Finlandia",
@@ -1622,6 +1702,26 @@
       "link": "https://www.mtv.fi/"
     },
     {
+      "id": "finlandia_mtv3",
+      "name": "MTV3",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.mtv.fi/"
+    },
+    {
+      "id": "finlandia_nelonen",
+      "name": "Nelonen",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.ruutu.fi/"
+    },
+    {
       "id": "finlandia_tv5_fi",
       "name": "TV5 FI",
       "country": "Finlandia",
@@ -1630,16 +1730,6 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.tv5.fi/"
-    },
-    {
-      "id": "finlandia_v_sport_1_fi",
-      "name": "V Sport 1 FI",
-      "country": "Finlandia",
-      "tz": "Europe/Helsinki",
-      "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://viaplay.fi/urheilu"
     },
     {
       "id": "finlandia_v_sport_football_fi",
@@ -1737,6 +1827,56 @@
       "country": "Finlandia",
       "tz": "Europe/Helsinki",
       "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_viaplay_1_urheilu",
+      "name": "Viaplay 1 Urheilu",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_viaplay_2_urheilu",
+      "name": "Viaplay 2 Urheilu",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_viaplay_3_urheilu",
+      "name": "Viaplay 3 Urheilu",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_viaplay_fi",
+      "name": "Viaplay FI",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://viaplay.fi/urheilu"
+    },
+    {
+      "id": "finlandia_viaplay_tv_finland",
+      "name": "Viaplay TV Finland",
+      "country": "Finlandia",
+      "tz": "Europe/Helsinki",
+      "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://viaplay.fi/urheilu"
@@ -2010,6 +2150,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.m6.fr/"
+    },
+    {
+      "id": "francia_prime_video_fr",
+      "name": "Prime Video FR",
+      "country": "Francia",
+      "tz": "Europe/Paris",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.primevideo.com/"
     },
     {
       "id": "francia_rmc_sport_1",
@@ -6436,7 +6586,7 @@
       "name": "JOJ Šport",
       "country": "Slovacchia",
       "tz": "Europe/Bratislava",
-      "tier": "free",
+      "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.joj.sk/"
@@ -6446,7 +6596,7 @@
       "name": "JOJ Šport 2",
       "country": "Slovacchia",
       "tz": "Europe/Bratislava",
-      "tier": "free",
+      "tier": "pay",
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.joj.sk/"
@@ -6640,6 +6790,16 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.dazn.com/es-ES/home"
+    },
+    {
+      "id": "spagna_disney_plus_es",
+      "name": "Disney+ ES",
+      "country": "Spagna",
+      "tz": "Europe/Madrid",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.disneyplus.com/es-es"
     },
     {
       "id": "spagna_esport3",
@@ -7072,6 +7232,16 @@
       "link": "https://www.tv4play.se/"
     },
     {
+      "id": "svezia_tv4_play",
+      "name": "TV4 Play",
+      "country": "Svezia",
+      "tz": "Europe/Stockholm",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.tv4play.se/"
+    },
+    {
       "id": "svezia_tv4_sport_live_1",
       "name": "TV4 Sport Live 1",
       "country": "Svezia",
@@ -7222,6 +7392,106 @@
       "link": "https://viaplay.se/sport"
     },
     {
+      "id": "svizzera_mysports_1",
+      "name": "MySports 1",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_10",
+      "name": "MySports 10",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_2",
+      "name": "MySports 2",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_3",
+      "name": "MySports 3",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_4",
+      "name": "MySports 4",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_5",
+      "name": "MySports 5",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_6",
+      "name": "MySports 6",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_7",
+      "name": "MySports 7",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_8",
+      "name": "MySports 8",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
+      "id": "svizzera_mysports_9",
+      "name": "MySports 9",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.mysports.ch/"
+    },
+    {
       "id": "svizzera_rsi_la_1",
       "name": "RSI La 1",
       "country": "Svizzera",
@@ -7300,6 +7570,66 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://www.srf.ch/play/tv"
+    },
+    {
+      "id": "svizzera_blue_sport_1",
+      "name": "blue Sport 1",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
+    },
+    {
+      "id": "svizzera_blue_sport_2",
+      "name": "blue Sport 2",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
+    },
+    {
+      "id": "svizzera_blue_sport_3",
+      "name": "blue Sport 3",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
+    },
+    {
+      "id": "svizzera_blue_sport_4",
+      "name": "blue Sport 4",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
+    },
+    {
+      "id": "svizzera_blue_sport_5",
+      "name": "blue Sport 5",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "pay",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
+    },
+    {
+      "id": "svizzera_blue_zoom",
+      "name": "blue Zoom",
+      "country": "Svizzera",
+      "tz": "Europe/Zurich",
+      "tier": "free",
+      "sport_only": true,
+      "eurosport_strict": false,
+      "link": "https://www.blueplus.ch/"
     },
     {
       "id": "tagikistan_tv_football_tj",
