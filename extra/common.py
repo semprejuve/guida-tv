@@ -42,42 +42,41 @@ _DECODE_SEMAPHORE = threading.Semaphore(2)
 _ITALIA_HIGHLIGHT_RE = re.compile(
     r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s*team|coni|fisi|fidal|figc|fipav|fip\b|fis\b|fci\b|fise\b|"
     r"fijlkam|fitet|fipe|fic\b|federnuoto|federscherma|federhandball|federugby|federciclismo|crickitalia|f\.i\.n\.|fir\b|figh\b|fibs\b|fih\b|"
-    r"serie\s*a|serie\s*b|coppa\s+italia|supercoppa\s+italiana|rai\s*(?:sport|1|2|3|play)?|mediaset|tv8|"
+    r"serie\s*a2?|serie\s*b|coppa\s+italia|supercoppa\s+italiana|rai\s*(?:sport|1|2|3|play)?|mediaset|tv8|"
     r"sky\s+italia|dazn\s+italia|sportitalia|supertennis|corriere\s+dello\s+sport|lba|lbatv|superlega|settebello|setterosa|"
     r"italrugby|italbasket|italvolley|italnuoto|nazionale\s+italiana|"
     r"juventus|juve|inter|milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|calcio\s+como|como\s+1907|il\s+como|del\s+como|al\s+como|parma|genoa|cagliari|udinese|"
     r"verona|lecce|pisa|palermo|sampdoria|sassuolo|spezia|cremonese|modena|bari|brescia|cesena|catanzaro|salernitana|"
     r"frosinone|reggiana|cosenza|carrarese|mantova|juve\s+stabia|s[üu]dtirol|empoli|venezia|monza|scafati|pistoia|cant[ùu]|"
     r"virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|dinamo\s+sassari|aquila\s+trento|trento|"
-    r"varese|trieste|trapani|cremona|reggio\s+emilia|treviso|udine|bc\s+roma|maxima\s+roma|banchi|magro|schio|"
+    r"varese|trieste|trapani|cremona|reggio\s+emilia|treviso|udine|bc\s+roma|maxima\s+roma|virtus\s+roma|banchi|magro|schio|pesaro|forl[ìi]|cividale|avellino|"
     r"benetton|zebre|petrarca|rovigo|viadana|valorugby|"
-    r"conegliano|scandicci|novara|chieri|civitanova|lube|perugia|piacenza|vero\s+volley|millenium|"
+    r"conegliano|scandicci|novara|chieri|civitanova|lube|perugia|piacenza|vero\s+volley|millenium|cisterna|cuneo|padova|prata|"
     r"pro\s+recco|an\s+brescia|rn\s+savona|savona|posillipo|ortigia|de\s+akker|sis\s+roma|ekipe|"
-    r"cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|"
+    r"cassano\s+magnago|albatro\s+siracusa|conversano|brixen|fasano|erice|"
     r"bolzano|ancona|montichiari|bormio|cortina|firenze|milano|genova|bergamo|pisano|trentino|friulano|carrarino|lucano|romagnolo|"
-    r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|dominik\s+paris|vinatzer|"
+    r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|bagnis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci|"
     r"egonu|antropova|velasco|de\s+giorgi|fioravanti|macchi|marini|errigo|volpi|favaretto|casasola|viezzi|pozzovivo|"
-    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|banchero|fontecchio|antonelli|bagnaia|gabarrini|ducati|aprilia)\b",
+    r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|banchero|fontecchio|antonelli|bagnaia|bulega|gabarrini|ducati|aprilia)\b",
     re.I,
 )
 
-# Check rigoroso per badge Italia (evita falsi positivi come "como" in ES/PT o "Paris Basketball")
 _ITALIA_STRONG_RE = re.compile(
     r"\b(?:italia(?:n[oaie])?|azzurr[oaie]|italia\s+team|nazionale\s+italiana|settebello|setterosa|"
     r"italrugby|italbasket|italvolley|italnuoto|crickitalia|"
-    r"serie\s*a|serie\s*b|coppa\s+italia|supercoppa\s+italiana|lba|lbatv|superlega|serie\s*a\s+gold|serie\s*a\s*[eé]lite|"
+    r"serie\s*a2?|serie\s*b|coppa\s+italia|supercoppa\s+italiana|lba|lbatv|lnp|superlega|serie\s*a\s+gold|serie\s*a\s*[eé]lite|"
     r"fidal|fisi|federnuoto|federscherma|federhandball|federugby|federciclismo|fci|fipav|fip|figh|fir|fibs|fisg|coni|"
-    r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|dominik\s+paris|vinatzer|"
+    r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|egonu|antropova|macchi|marini|"
-    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|antonelli|bagnaia|"
+    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|"
     r"ducati|aprilia|virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|cant[ùu]|pistoia|trieste|reggio\s+emilia|"
-    r"trento|venezia|banchi|magro|bc\s+roma|maxima\s+roma|schio|varese|pesaro|milano-cortina|"
-    r"benetton\s+rugby|benetton|zebre|pro\s+recco|an\s+brescia|rn\s+savona|vero\s+volley|millenium|conegliano|scandicci|perugia|civitanova|modena|piacenza|cisterna|"
+    r"trento|venezia|treviso|udine|banchi|magro|bc\s+roma|maxima\s+roma|virtus\s+roma|schio|varese|pesaro|forl[ìi]|milano-cortina|"
+    r"benetton\s+rugby|benetton|zebre|petrarca|rovigo|viadana|pro\s+recco|an\s+brescia|rn\s+savona|vero\s+volley|millenium|conegliano|scandicci|perugia|civitanova|modena|piacenza|cisterna|cuneo|"
     r"juventus|juve|inter|milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|calcio\s+como|como\s+1907|il\s+como|del\s+como|al\s+como|"
-    r"parma|genoa|cagliari|udinese|verona|lecce|pisa|sampdoria|mantova|palermo|monza|avellino|carrarese|juve\s+stabia|cassano\s+magnago|erice|sassari)\b",
+    r"parma|genoa|cagliari|udinese|verona|lecce|pisa|sampdoria|mantova|palermo|monza|avellino|carrarese|juve\s+stabia|cassano\s+magnago|erice|sassari|brixen)\b",
     re.I,
 )
 
@@ -98,7 +97,8 @@ BAD_TRANSL_CACHE_VALUES = {
 }
 
 _BAD_CACHE_SUBSTR_RE = re.compile(
-    r"(?:rotowire\.com\s+per\s+ulteriori|antipasto\s+previsto|guardia\s+della\s+porta|eccoci\s+qui!|"
+    r"(?:rotowire\.com\s+per\s+ulteriori|antipasto\s+previsto|guardia\s+della\s+porta|eccoci\s+qui!|artemi\s+shooter|"
+    r"diverse\s+line\s+in\s+victory|"
     r"\b(?:lo|dello|allo|nello|sullo)\s+(?:warriors|lakers|celtics|knicks|nets|bulls|bucks|sixers|76ers|clippers|"
     r"suns|mavericks|mavs|rockets|pelicans|heat|magic|cavaliers|cavs|nuggets|jazz|kings|hawks|raptors|blazers|"
     r"grizzlies|pistons|pacers|hornets|spurs|thunder|timberwolves|bills|chargers|commanders|wizards|giants|saints|"
@@ -114,7 +114,8 @@ OUTLET_TAIL_RE = re.compile(
     r"reuters|bbc|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|hoops\s+rumors|2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|"
     r"mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|sportico|front\s+office\s+sports|awful\s+announcing|"
     r"sports\s+media\s+watch|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|free\s+press\s+journal|"
-    r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|"
+    r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|neveitalia|"
+    r"huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|"
     r"lega\s+basket\s+serie\s+a|sports\s+illustrated|gigantes\s+del\s+basket|basketeurope|bolavip|tribunnews|mind-?rakyat|pikiran-?rakyat|"
     r"cbs\s+sports|nbc\s+sports|fox\s+sports|volley\s*news|gianluca\s+di\s+marzio|nicol[oò]\s+schira|fabrizio\s+romano|matteo\s+moretto|"
     r"the\s+real\s+champs|madrid\s+universal|calcionapoli24|notizie\s+napoli\s+calcio|napoli\s+magazine|radio\s+rossonera|voce\s+giallorossa|giallorossi\.net|"
@@ -236,14 +237,14 @@ FREE_PROG_KW_RE = re.compile(
     r"free-?to-?air|free\s+to\s+(?:watch|stream)|watch\s+free|stream\s+free|live\s+free|for\s+free|\bfree\b|"
     r"en\s+clair|gr[áa]tis|de\s+gra[çc]a|em\s+aberto|sin\s+coste|sin\s+pago|no\s+subscription|ao\s+vivo|"
     r"siaran\s+langsung|tayang\s+gratis|nonton\s+gratis|tanpa\s+langganan|live\s+on\s+youtube|jadwal\s+siaran|"
-    r"en\s+vivo|en\s+directo|streaming\s+gratis|libre|gratis\s+ver)\b|"
+    r"en\s+vivo|en\s+directo|streaming\s+gratis|libre|gratis\s+ver|freemium)\b|"
     r"無料|生中継|ฟรี|ดูฟรี|ถ่ายทอดสด|무료|무료\s*중계)",
     re.I,
 )
 
 NOT_FREE_TV_RE = re.compile(
     r"(?:\[\s*dazn\s*/\s*free\s*\]|~\!\(|LIVE@FREE|\*{2,}|steady\.page|36kr|abvmucet|demokratis\.co\.id|beritajejaring|cwibc\.co\.id|懂球帝|"
-    r"\b(?:free\s+(?:agenc|agent|throw|kick|practice|transfer|hit|agency|trial|bets?|press)|prova\s+gratuit\w*|"
+    r"\b(?:free\s+(?:agenc|agent|throw|kick|practice|transfer|hit|agency|trial|bets?|press|scoring)|prova\s+gratuit\w*|"
     r"prueba\s+gratuit\w*|essai\s+gratuit|gratis\s+test\w*|kostenlos\s+testen|free\s+trial|duty\s*free|tax\s*free|"
     r"injury[- ]free|spoiler[- ]free|tuition[- ]free|scholarship|codic[ei]\s+sconto|promo\s+code|coupon|black\s+friday|"
     r"bonus\s+bet|betting\s+promo|sportsbook|odds\b|parlay|best\s+bets|casino|bet365|betmgm|bwin|snai|sisal|goldbet|"
@@ -254,7 +255,7 @@ NOT_FREE_TV_RE = re.compile(
 
 BIG_COMP_RE = re.compile(
     r"\b(?:premier\s+league|liga\s+endesa|acb|fa\s+cup|nba|nfl|nhl|mlb|serie\s*[ab]|bundesliga|laliga|ligue\s*1|"
-    r"eredivisie|champions\s+league|europa\s+league|cl[áa]sico|saudi\s+pro|liga\s+mx|concacaf|copa\s+do\s+brasil|hypermotion|shopee\s+cup)\b",
+    r"eredivisie|champions\s+league|europa\s+league|cl[áa]sico|saudi\s+pro|liga\s+mx|concacaf|copa\s+do\s+brasil|hypermotion|shopee\s+cup|championship|liga\s+portugal)\b",
     re.I,
 )
 
@@ -490,7 +491,7 @@ def detect_lang(text, url="", source=""):
         return "other"
     host = urlparse(url).netloc.lower() if url and "://" in url else ""
     if "news.google.com" not in host:
-        if any(host.endswith(ext) for ext in (".it", ".sm")):
+        if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in ("huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball")):
             return "it"
         if any(d in host for d in (
             "sportspro.com", "sportbusiness.com", "sportcal.com", "broadbandtvnews.com", "advanced-television.com",
@@ -501,7 +502,7 @@ def detect_lang(text, url="", source=""):
             "mybroadband.co.za", "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com", "hoopsrumors.com",
         )):
             return "en"
-        if host.endswith(".fr") or any(d in host for d in ("lequipe.fr", "mediasportif.fr", "sportbuzzbusiness.fr")):
+        if host.endswith(".fr") or any(d in host for d in ("lequipe.fr", "mediasportif.fr", "sportbuzzbusiness.fr", "basketusa.com")):
             return "fr"
         if host.endswith(".de") or any(d in host for d in ("dwdl.de", "digitalfernsehen.de", "quotenmeter.de")):
             return "de"
@@ -528,7 +529,7 @@ def detect_lang(text, url="", source=""):
     if best_score >= 2 or (best_lang == "it" and best_score >= 1 and scores["en"] == 0 and scores["fr"] == 0 and scores["es"] == 0 and scores["pt"] == 0):
         return best_lang
     src_low = (source or "").lower()
-    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "milano finanza", "tuttosport", "gazzetta", "corriere dello sport")):
+    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "milano finanza", "tuttosport", "gazzetta", "corriere dello sport", "huddle", "dunkest", "sky sport", "coni", "neveitalia")):
         return "it"
     return "en" if scores["en"] >= 1 else "other"
 
@@ -722,7 +723,6 @@ def clean_desc(desc, title, src_lbl, max_len=350):
     d = re.sub(r"\s*\[(?:\.\.\.|…)\]\s*$", "", d).strip()
     if not d:
         return ""
-    # Rimuove ripetizione finale del nome testata (Google News mette sempre "Titolo Testata"!)
     if src_lbl:
         d = re.sub(rf"\s*[-–—|•]?\s*{re.escape(src_lbl.strip())}\s*[-–—|•]?\s*$", "", d, flags=re.I).strip()
     for sep in (" - ", " | ", " • "):
@@ -730,7 +730,6 @@ def clean_desc(desc, title, src_lbl, max_len=350):
             h, t = d.rsplit(sep, 1)
             if OUTLET_TAIL_RE.search(t) or (src_lbl and ascii_fold(t.strip()) == ascii_fold(src_lbl.strip())):
                 d = h.strip()
-    # Rimuove ultima coda testata anche senza separatore (es. "...per il Napoli CalcioNapoli24")
     m_tail = re.search(rf"\s+(?:{OUTLET_TAIL_RE.pattern})\s*[-–—|•.]*\s*$", d, flags=re.I)
     if m_tail:
         d = d[:m_tail.start()].strip()
@@ -740,7 +739,6 @@ def clean_desc(desc, title, src_lbl, max_len=350):
     t_fold = re.sub(r"[^a-z0-9]", "", ascii_fold(title))
     if not d_fold or (s_fold and d_fold == s_fold):
         return ""
-    # Scarta eco del titolo di Google News (anche con parole della testata in coda!)
     if t_fold and (
         d_fold == t_fold
         or (len(d_fold) <= len(t_fold) + 28 and (t_fold[:24] in d_fold or d_fold[:24] in t_fold))
@@ -750,7 +748,6 @@ def clean_desc(desc, title, src_lbl, max_len=350):
         return ""
     if len(d.split()) <= 5 or OUTLET_TAIL_RE.fullmatch(d.strip(" .|-–—")):
         return ""
-    # Rimuove prefisso titolo solo se coincide al confine di parola
     if len(d) > len(title) + 25 and ascii_fold(d[:len(title)]) == ascii_fold(title):
         d = d[len(title):].lstrip(" -–—:.,|")
     if len(d.split()) <= 5:
