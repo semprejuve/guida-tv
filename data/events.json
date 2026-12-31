@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T10:52:02.947026Z",
+  "generated_at_utc": "2026-12-31T10:53:54.767944Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 188,
+  "count": 185,
   "events": [
     {
       "id": "basket:2026-12-31:northernillinoishuskies-youngstownstatepenguins",
@@ -1176,29 +1176,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-31:canada-norvegia",
-      "start_utc": "2026-12-31T17:30:00Z",
-      "end_utc_est": "2026-12-31T20:05:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "18:30",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "Norvegia - Canada",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -2757,6 +2734,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_como_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3402,6 +3391,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_como_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_polsat_sport_3",
@@ -4604,6 +4605,12 @@
       "broadcasts": [
         {
           "channel_id": "canada_cbc_gem",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -6397,7 +6404,7 @@
           "channel_id": "italia_sky_sport_max",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -7203,6 +7210,18 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_como_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_sportitalia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "usa_fox_deportes",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7996,29 +8015,6 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:iihfmsjuniorov2027-stvrtfinale",
-      "start_utc": "2027-01-02T17:35:00Z",
-      "end_utc_est": "2027-01-02T20:10:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:35",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "IIHF MS juniorov 2027 - Štvrťfinále 1",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "slovacchia_joj_sport",
-          "tier": "free",
-          "pre_game_min": 0,
           "source_kind": "epg_live"
         }
       ]
@@ -9468,29 +9464,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:iihfmsjuniorov2027-stvrtfinale2",
-      "start_utc": "2027-01-02T22:35:00Z",
-      "end_utc_est": "2027-01-03T01:10:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "23:35",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20",
-      "title": "IIHF MS juniorov 2027 - Štvrťfinále 2",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato Mondiale IIHF Under 20 • 3 tempi da 20 min",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "slovacchia_joj_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     }

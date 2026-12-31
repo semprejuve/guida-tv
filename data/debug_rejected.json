@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T10:52:02.947026Z",
-  "sample_count": 297,
+  "generated_at_utc": "2026-12-31T10:53:54.767944Z",
+  "sample_count": 295,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -503,56 +503,6 @@
       "reason": "eurosport_unverified"
     },
     {
-      "date": "2027-01-01",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "NEOM-Al Ahli",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:00",
-      "sport": "Calcio",
-      "title": "NEOM-Al Ahli",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Nassr-Al Hilal",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Nassr-Al Hilal",
-      "channel": "Como TV",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Liverpool-Coventry",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-02",
       "time": "17:30",
       "sport": "Calcio",
@@ -568,26 +518,6 @@
       "sport": "Calcio",
       "title": "Savoia-Picerno",
       "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Qadsiah-Al Khaleej",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Al Qadsiah-Al Khaleej",
-      "channel": "Como TV",
       "country": "Italia",
       "source": "it_extra_guides",
       "reason": "strict_no_fixture"
@@ -747,6 +677,76 @@
       "time": "17:45",
       "sport": "Calcio",
       "title": "Forti come un leone",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "20:00",
+      "sport": "Calcio",
+      "title": "Hall of Fame: Cesc Fàbregas",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:20",
+      "sport": "Calcio",
+      "title": "Tutti i gol di Del Piero in Champions",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:30",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:10",
+      "sport": "Calcio",
+      "title": "Roma - Barcellona 10/04/18",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Milan - Inter",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1810,16 +1810,6 @@
       "channel": "Premier Sports 2 IE",
       "country": "Irlanda",
       "source": "epg:Irlanda",
-      "reason": "history_replay"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "15:20",
-      "sport": "Hockey su ghiaccio",
-      "title": "IIHF MS juniorov 2027: Nemecko - Slovensko",
-      "channel": "JOJ Šport",
-      "country": "Slovacchia",
-      "source": "epg:Slovacchia",
       "reason": "history_replay"
     },
     {
@@ -2936,16 +2926,6 @@
       "channel": "Eurosport 1 IT",
       "country": "Italia",
       "source": "epg:Italia",
-      "reason": "winter_off_hours"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:45",
-      "sport": "Sci Alpino",
-      "title": "Ski alpin: Weltcup: Riesenslalom uomini, 1. Lauf",
-      "channel": "Eurosport 1 DE",
-      "country": "Germania",
-      "source": "epg:Germania",
       "reason": "winter_off_hours"
     },
     {
