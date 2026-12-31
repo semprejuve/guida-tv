@@ -1,7 +1,23 @@
 {
-  "aggiornato": "31/12/2026 22:58",
-  "totale": 12,
+  "aggiornato": "31/12/2026 23:03",
+  "totale": 13,
   "notizie": [
+    {
+      "titolo": "Mundo Deportivo: Barcellona, Aleksander Sekulic resta in bilico: Galbiati e Sfairopoulos i principali candidati",
+      "titolo_orig": "",
+      "riassunto": "Il Barcellona continua a valutare l’esonero di Aleksander Sekulic. Secondo Mundo Deportivo, i dirigenti si sono riuniti oggi, 31 dicembre, ma il club non annuncerà nulla prima di aver preso una decisione definitiva. Paolo Galbiati e Ioannis Sfairopoulos sono indicati come i principali candidati alla successione.",
+      "url": "https://sportando.basketball/mundo-deportivo-barcellona-aleksander-sekulic-resta-in-bilico-galbiati-e-sfairopoulos-i-principali-candidati/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "31/12/2026",
+      "ora_str": "18:37",
+      "ts": 1798738654
+    },
     {
       "titolo": "Basket femminile, l’Italia vuole alzare l’asticella e provare a sognare le Olimpiadi",
       "titolo_orig": "",
@@ -26,10 +42,10 @@
       "fonte": "OA Sport • Basket",
       "categoria": "🤝 Sport di Squadra",
       "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": false,
+      "italia": true,
       "lingua": "IT",
       "lente_italiana": false,
-      "evidenza": "Mondo",
+      "evidenza": "Italia",
       "data_str": "31/12/2026",
       "ora_str": "17:49",
       "ts": 1798735774
