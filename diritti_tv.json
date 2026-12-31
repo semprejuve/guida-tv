@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 00:03",
-  "totale": 30,
+  "aggiornato": "01/01/2027 00:07",
+  "totale": 32,
   "notizie": [
     {
       "titolo": "MBC Shahid guida il mercato dello streaming saudita mentre Netflix guadagna terreno: SCOP",
@@ -136,7 +136,7 @@
     {
       "titolo": "Canal+ trasferirà l'aumento dell'Iva agli abbonati francesi",
       "titolo_orig": "Canal+ to pass on VAT increase to French subscribers",
-      "riassunto": "Canal+ ha iniziato a informare gli abbonati francesi dell'aumento dei prezzi degli abbonamenti a partire dal 1° febbraio 2027 in seguito alla decisione del governo di raddoppiare l'IVA sui servizi di pay-TV.",
+      "riassunto": "Canal+ ha iniziato a informare gli abbonati francesi dell'aumento dei prezzi degli abbonamenti a partire dal 1° febbraio 2027 in seguito alla decisione del governo di raddoppiare l'IVA sui servizi di televisione a pagamento.",
       "url": "https://www.broadbandtvnews.com/2026/12/24/canal-to-pass-on-vat-increase-to-french-subscribers/",
       "fonte": "Broadband TV News",
       "categoria": "MEDIA",
@@ -144,6 +144,36 @@
       "data_str": "24/12/2026",
       "ora_str": "12:01",
       "ts": 1798110094,
+      "canali": [],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN valuta la vendita e le partnership poiché le commissioni sui diritti comportano forti perdite",
+      "titolo_orig": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "riassunto": "Secondo quanto riferito, il servizio di streaming sportivo internazionale DAZN sta esplorando una vendita definitiva, una fusione o molteplici partnership commerciali strategiche poiché i costi crescenti dei diritti sportivi continuano a superare le entrate degli abbonamenti.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "EuroLeague nets “il più grande scambio” con Skai che ottiene i diritti in Grecia",
+      "titolo_orig": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
+      "riassunto": "Euroleague Basketball si è assicurata il “più grande scambio della sua storia” dopo aver siglato un accordo a lungo termine sui diritti TV e media con l’emittente greca Skai per le sue principali competizioni per club della stagione 2028-29.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
       "canali": [],
       "lingua": "Tradotta IT"
     },
