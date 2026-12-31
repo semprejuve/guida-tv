@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:10",
+  "aggiornato": "31/12/2026 23:13",
   "totale": 35,
   "notizie": [
     {
@@ -225,22 +225,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0I2dVJmNVhiQXpyLUxPeHB1em1ralFYamFHeDFOZzgzSnkyVnZjc0hpMmdSb0VEbElGX2FQX0pTNVBRSjhKSllJRFF6N1RlU0FDelBaeG9vSklFbzRWUVZ4T0NUa3lWUWN4LVVDWW1qZTJDZWhNVnNiMWpCV1RwTGtiVE1aUVVFdFVzdElESHNNeHpBamhYSzVLX2VfM0ZlcUFjNVVxSmxiaGFDbkF2X3lzbFVhcDYwUGtKWlJveUhKMF9ZcHdKU0FkYw?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "16:21",
-      "ts": 1798471260,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "On the Air: Five years after his passing, John Madden’s legacy endures",
       "titolo_orig": "",
       "riassunto": "Sunday, February 3, 2002, marked the final broadcast for sports television’s most celebrated duo — Pat Summerall and John Madden. After the New England Patriots’ improbable last-second Super Bowl victory over the high-powered St.",
@@ -329,6 +313,36 @@
       "data_str": "24/12/2026",
       "ora_str": "12:01",
       "ts": 1798110094,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "titolo_orig": "",
+      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
+      "titolo_orig": "",
+      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
       "canali": [],
       "lingua": "EN"
     },
@@ -510,20 +524,6 @@
       "canali": [
         "beIN Sports"
       ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Broadcast deals bring in the money, but who’s building the next generation of sports fans?",
-      "titolo_orig": "",
-      "riassunto": "As sports consumption extends beyond live broadcasts, rights holders face a growing challenge: how to build greater digital flexibility into media rights agreements without compromising the value of broadcast exclusivity.",
-      "url": "https://www.sportspro.com/spotlight-agency/broadcast-deals-bring-in-the-money-but-whos-building-the-next-generation-of-sports-fans/",
-      "fonte": "SportsPro",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "09/12/2026",
-      "ora_str": "13:48",
-      "ts": 1796820494,
-      "canali": [],
       "lingua": "EN"
     },
     {

@@ -1,7 +1,20 @@
 {
-  "aggiornato": "31/12/2026 23:11",
+  "aggiornato": "31/12/2026 23:15",
   "totale": 54,
   "notizie": [
+    {
+      "titolo": "Cris Collinsworth has some very positive things to say about Seahawks’ Super Bowl chances",
+      "titolo_orig": "",
+      "riassunto": "A Christmas Day win over their division rival Los Angeles Rams was just another for the Seattle Seahawks — who have now won four straight, and they’re being backed by NFL analyst and color commentator Cris Collinsworth as a team to look out for with the playoffs looming.",
+      "url": "https://sports.yahoo.com/nfl/articles/cris-collinsworth-very-positive-things-220000009.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:00",
+      "ts": 1798754400,
+      "lingua": "EN"
+    },
     {
       "titolo": "Bills depth players I’d like to see more of in team’s final 2026 regular-season games",
       "titolo_orig": "",
@@ -52,19 +65,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:08",
       "ts": 1798751301,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "NFL playoff picture: Bengals one win from clinching AFC North",
-      "titolo_orig": "",
-      "riassunto": "Every week for the duration of the 2026 regular season, USA TODAY Sports will provide timely updates to the NFL 's ever-evolving playoff picture − typically starting Thursday night and then moving forward for the remainder of the week (through Sunday's and Monday's games... plus Saturday's, if applicable.",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bengals-one-210030319.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:00",
-      "ts": 1798750830,
       "lingua": "EN"
     },
     {
@@ -601,19 +601,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Trade Anthony Davis: il conto salato dei Warriors",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjJ3OUZxUU1tVC1VeVplU3dVNEQ2MEVMVEM1X2tXZnRkNVFvVU9udjU0X3VsbzNXQzdETGkySVVtd0tyTFdnSlV2NkZ1MWRrUWJVVU9QdEZ3SFROWkotY2tuVzg3NVc5V25iZ1BPSWhFV3dKM0xfX2FBdVZSTmM3Q3NWT0tKNWdTUVpyMy1XV05XQ2VjQzJTRG4taGR2Y1BJY2tSYtIBqgFBVV95cUxORXFBaXI1c01oTkNRSzBZMlJEeURDUjVkWk9rQno2dkRYMnREN1YyN1RkVmdyVS1EQno3b2VnU2o2Wml6eTVoYmVXTTVDOUFwVUgtTC1CNmlpbUNia1ZaVmlFdDBYSFlfZ3BmZ0stQ0VablRsUFpISFhoaVNCaUs2ci1GR1kwbzA3U3pJZnNIR3VIaVhRM1FkLWlyX3YxLVNvaDBVaHRkNUJ2UQ?oc=5",
-      "fonte": "Dunkest",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "10:30",
-      "ts": 1798623000,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
       "titolo_orig": "",
       "riassunto": "With just eight wins at the midway point, the first full season of the Canucks’ rebuild has been more challenging than anyone imagined. Vancouver GM Ryan Johnson spoke with Iain MacIntyre about how the team got to this point and where it goes from here.",
@@ -640,6 +627,45 @@
       "lingua": "EN"
     },
     {
+      "titolo": "NBA: Anthony Davis agli Warriors via trade, Draymond Green a Washington",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDE4cTNVZC00cVZGUjlJYjBqYXR2RjhZVUQtT1NTR0trOFNpcThBb2o1U00zUlhxa3E1WVVpSnNwd3oxMHJEUV96aUdrMGJaOHdTZTB5N2JfRGM2UGRGWVRZanh5MlNyV2FjRW9IRHdFNlZoNkhBWUFGZC1LSHo0WXFfYktlREc0cS1Nc1Y4QUFKR0JoTWJzaDhFamdLUG5KS2RQSWxfUGZhSjFrclFUaWxEX1llakJORHhzUw?oc=5",
+      "fonte": "NBAPassion",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "19:30",
+      "ts": 1798569036,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Tezenis Verona, ufficiale la firma dell’ex Varese Taze Moore",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZlh1LVAweGtfQTEza2ZsczItRGdwcWIwQlVEcllOMk9VVXU5TlY2eGVwZXU3eEE4VHdCdWRQQlZCTUkwLWlicUd0ZFF4LWJ3dlRhVTU4MFRzZTR5d3J6MGFNb2s1UkFYOHB3UXphdko1Q0ZNcjZQMElkU3MwWmJPenc1U1Y5V2xIbGM5NnUxQXdMdlRuTGREN2lROTY2VU9VRVBQbFhKeDRGSzVJUTRCZl9RZVhBdWl1NDNZWmMyYW9Xdw?oc=5",
+      "fonte": "NBAPassion",
+      "categoria": "🏀 NBA",
+      "italia": true,
+      "data_str": "29/12/2026",
+      "ora_str": "10:14",
+      "ts": 1798535685,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Pritchard elogia Tatum: “È a livello MVP”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTF1TGVfZlJNQ21aVmFFWUNwZmI0MHR2bTgxY0Q0cmk3UVZGSlgwb1NLT3FXUm1pd2UxOFZzXzdxdERwVms3ejdrbzFOODlTTS1Ibnd4aGh4M2JPQ28zWW9hZ3dTZWt4a0VUNlpyM1pLd0dWTnhRUnFYbzlXUlU4UFhZR0xpS3liZVRBeEZmMA?oc=5",
+      "fonte": "NBAPassion",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "07:45",
+      "ts": 1798526700,
+      "lingua": "IT"
+    },
+    {
       "titolo": "Jarrett Allen in campo con le Converse All Star: perché?",
       "titolo_orig": "",
       "riassunto": "",
@@ -664,32 +690,6 @@
       "ora_str": "18:20",
       "ts": 1798478426,
       "lingua": "EN"
-    },
-    {
-      "titolo": "Dalla febbre ai cori di MVP: la notte di Austin Reaves",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVEphUmFMcTNLRElOMmc5dnh1RjBQOFB6d0JsN3FpWlZsX3JMU3F0WDRNUGJZcEozWDJyaVlhZkhlc19PLWxiOEFVeXFaUThEMU1iVEZLc3RRTU5uOUNpVjR3YTBxLXcycHhsMy1faXlFMmhvTFlTSW1ETVZJWnlYY3JjQkIyZDNqQjd0Q3k1MFFJdUQtajVPb1ZuSWRab0tB?oc=5",
-      "fonte": "Dunkest",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "08:52",
-      "ts": 1798444320,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Cameron Carr Stats",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15c0lxMEhCYlJ4Nlc1dHNzNmlJWHdleFZ5RW4zODdqLTV1NHBoZEhyVGpTa2gzUEk3cEl6RDRFRmI1Y2lPekdqVzU2SkMyMS1XSU9ueW1scFJzTDl6Z2hkbUhnRFk?oc=5",
-      "fonte": "Dunkest",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "19:47",
-      "ts": 1798397229,
-      "lingua": "IT"
     },
     {
       "titolo": "Sunday Notes: Parker Messick Plays His Bullpen Sessions By Ear",

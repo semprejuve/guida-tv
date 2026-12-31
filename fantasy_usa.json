@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:11",
+  "aggiornato": "31/12/2026 23:15",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798755065,
+      "ts": 1798755320,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798755055,
+      "ts": 1798755310,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798755045,
+      "ts": 1798755300,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798755035,
+      "ts": 1798755290,
       "lingua": "IT"
     },
     {
@@ -409,17 +409,17 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Audric Estime: DNP again Thursday",
+      "titolo": "Jahmyr Gibbs: DNP due to ankle injury",
       "titolo_orig": "",
-      "riassunto": "Estime (illness) was a non-participant at Thursday's practice.",
-      "url": "https://www.rotowire.com//football/player/audric-estime-17788",
+      "riassunto": "Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports.",
+      "url": "https://www.rotowire.com//football/player/jahmyr-gibbs-16808",
       "fonte": "RotoWire • NFL",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "02:55",
-      "ts": 1798682100,
+      "ora_str": "03:10",
+      "ts": 1798683000,
       "lingua": "EN"
     },
     {
@@ -577,20 +577,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Effectively Wild Episode 2576: The Major Leaguers We Met Along the Way",
       "titolo_orig": "",
       "riassunto": "Ben Lindbergh and Meg Rowley discuss the state of the thumb Meg injured prior to the preceding episode, lament the loss of late EW legend (and A’s pitcher) Bobby Shantz and provide an update on living EW legend (and A’s pitcher) John Brebbia, and (10:35) break down the distortions and contradictions in Rob Manfred’s written response to a...",
@@ -602,6 +588,20 @@
       "data_str": "29/12/2026",
       "ora_str": "06:05",
       "ts": 1798520727,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXkwaVlFbm1BeHlVaTJhZjBsbWhaa29TYzFySktUcXdRdDlTYmhKTlNkcmxiTDJlVHlfSEN2SlhwcWk2Wm9QSmlPdk56aU5XQllxV1dKNEw5SlJ4emlNaDdQTk5JVEF3NUhLSmVvSUwzM1lnYWxIcF85ZXMyejBPc0VYZkNhTDg2d2dqMGRMLTZWSDhiRUh0LTBxME43ZTJXS1ZjNnpnZ3ZYc0UxZkJoNUdwRTczOFdLRG1SWmpLQWZmeWROTzlyUG9UZDNOeHAwVzd0OVY1ZWw1NVVhMERKS3QtRGhKT28?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "18:33",
+      "ts": 1798479221,
       "lingua": "EN"
     },
     {
