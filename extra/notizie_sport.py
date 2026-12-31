@@ -41,7 +41,6 @@ TRUSTED_SPORT_NEWS_DOMAINS = {
     "repubblica.it", "corriere.it", "volleynews.it", "ivolleymagazine.it", "onrugby.it", "pianetabasket.com",
     "sportando.basketball", "backdoorpodcast.com", "basketinside.com", "legabasket.it", "formulapassion.it",
     "motorsport.com", "it.motorsport.com", "tuttobiciweb.it", "spaziociclismo.it",
-    # Esteri autorevoli per Big internazionali, record femminili e ciclismo
     "bbc.co.uk", "bbc.com", "theguardian.com", "cyclingnews.com", "skysports.com",
     "marca.com", "uecdn.es", "as.com", "lequipe.fr",
 }
@@ -76,7 +75,6 @@ _FOREIGN_CLUB_LEAGUE_RE = re.compile(
     re.I,
 )
 
-# Priorità extra alle Nazionali azzurre (es. convocate Velasco, De Giorgi, Italbasket!)
 _NAZIONALE_BOOST_RE = re.compile(
     r"\b(?:velasco|de\s+giorgi|italvolley|italbasket|italrugby|italnuoto|settebello|setterosa|"
     r"convocat[eia]|pre-?convocat[eia]|collegial[ei]|nazionale\s+(?:italiana|maschile|femminile))\b",
@@ -339,10 +337,11 @@ def _select_balanced(deduped, max_total=95):
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
     cutoff_dt, future_limit = now - timedelta(days=14), now + timedelta(days=1)
-    print("🏆 Aggiorno Notizie Sportive (Azzurri + Nazionali Velasco/De Giorgi + Galbiati/Italiani estero + Big esteri + NeveItalia RSS diretto)...")
+    print("🏆 Aggiorno Notizie Sportive (OA Sport /feed/ diretto + NeveItalia diretto + Velasco/Galbiati + Big esteri tradotti IT)...")
 
-    # Feed RSS diretti (usano impersonate=True così NeveItalia/OA Sport/VolleyNews portano sempre l'introduzione!)
     rss_sport = [
+        # Feed generale OA Sport: cattura SEMPRE Velasco, De Giorgi, Galbiati, Ciclismo, ecc. CON introduzione completa!
+        ("OA Sport • Tutte", "https://www.oasport.it/feed/", True),
         ("OnRugby", "https://www.onrugby.it/feed/", True),
         ("VolleyNews.it", "https://www.volleynews.it/feed/", True),
         ("Sportando", "https://sportando.basketball/feed/", True),
@@ -362,7 +361,6 @@ def aggiorna():
         ("OA Sport • MotoGP", "https://www.oasport.it/category/motogp/feed/", True),
         ("FormulaPassion", "https://www.formulapassion.it/feed", True),
         ("Motorsport IT", "https://it.motorsport.com/rss/all/news/", False),
-        # Esteri (EN resta EN!)
         ("BBC Sport • Tennis", "https://feeds.bbci.co.uk/sport/tennis/rss.xml", False),
         ("The Guardian • Tennis", "https://www.theguardian.com/sport/tennis/rss", False),
         ("The Guardian • Cycling", "https://www.theguardian.com/sport/cycling/rss", False),
@@ -381,7 +379,7 @@ def aggiorna():
         ("GN Individuali-Olimpici", '(arrampicata OR surf OR pattinaggio OR judo OR taekwondo OR "sollevamento pesi" OR equitazione OR canottaggio OR vela OR ginnastica OR tennistavolo) (Italia OR azzurr OR Mondiale OR Europeo OR Coppa) -"in diretta" -"oggi in tv" when:14d'),
         ("GN Big Tennis IT & Estero", '(Sinner OR Alcaraz OR Zverev OR Djokovic OR Swiatek OR Sabalenka OR Gauff OR Paolini OR Musetti) (vince OR vittoria OR finale OR torneo OR record OR titolo OR Australian OR ranking) -"oggi in tv" -"in diretta" when:10d'),
         ("GN Record & Big Donne", '(record OR primato OR mondiale OR oro OR trionfa OR vince) (femminile OR donna OR Swiatek OR Sabalenka OR Gauff OR Shiffrin OR Ledecky OR McIntosh OR "Femke Bol" OR Kipyegon OR Hassan OR Biles OR Paolini OR Brignone OR Goggia OR Battocletti OR Curtis OR Egonu) -"oggi in tv" when:14d'),
-        ("GN Ciclismo Italia & Vincitori", '(site:tuttobiciweb.it OR site:spaziociclismo.it OR site:oasport.it) (ciclismo OR ciclocross OR Giro OR Tour OR Vuelta) (vince OR vittoria OR tappa OR trionfa OR Pogacar OR Vingegaard OR "van der Poel" OR Ganna OR Milan OR Ciccone OR Casasola OR Viezzi OR "Longo Borghini") -"oggi in tv" -"in diretta" when:14d'),
+        ("GN Ciclismo Italia & Vincitori", '(site:tuttobiciweb.it OR site:spaziociclismo.it) (ciclismo OR ciclocross OR Giro OR Tour OR Vuelta) (vince OR vittoria OR tappa OR trionfa OR Pogacar OR Vingegaard OR "van der Poel" OR Ganna OR Milan OR Ciccone OR Casasola OR Viezzi OR "Longo Borghini") -"oggi in tv" -"in diretta" when:14d'),
     ]
     gn_calls = [(lbl, f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=it&gl=IT&ceid=IT:it", False) for lbl, q in gn_queries]
     all_calls = rss_sport + gn_calls
@@ -433,9 +431,11 @@ def aggiorna():
         is_big_intl = bool(_BIG_INTL_RE.search(full) and (_RECORD_WIN_RE.search(full) or sub in ("Tennis", "Ciclismo", "Sport Invernali", "Atletica", "Nuoto & Tuffi")))
         lente_italiana = bool(sub == "Ciclismo" and is_italia_news(full))
         lang = detect_lang(title, url=url, source=src_lbl)
+        # Priorità netta ai feed RSS diretti (che hanno già URL reale e introduzione!) sui doppioni Google News
+        direct_pts = 80 if not it.get("_is_gn") else 0
         sel_score = (
-            (55 if not it.get("_is_gn") else 0)
-            + (25 if len(desc_c) >= 55 else (10 if desc_c else 0))
+            direct_pts
+            + (30 if len(desc_c) >= 55 else (10 if desc_c else 0))
             + (40 if is_naz else 0)
             + (32 if is_it else 0)
             + (30 if is_big_intl else 0)
@@ -450,12 +450,13 @@ def aggiorna():
             "lingua": lang_label(lang), "lente_italiana": lente_italiana,
             "evidenza": "Italia" if is_it else ("Big Estero" if is_big_intl else "Mondo"),
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
-            "_sel_score": sel_score, "_big_intl": is_big_intl, "_lang": lang,
+            "_sel_score": sel_score, "_big_intl": is_big_intl, "_lang": lang, "_is_gn": it.get("_is_gn", False),
             "_toks": title_tokens(title),
             "_t_norm": re.sub(r"[^a-z0-9]", "", ascii_fold(title))[:56],
         })
 
-    candidates.sort(key=lambda x: (x["_sel_score"], x["ts"]), reverse=True)
+    # Deduplica dando sempre la precedenza all'articolo RSS diretto (con intro completa!) sul doppione Google News
+    candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["riassunto"]) >= 55 else 0, x["_sel_score"], x["ts"]), reverse=True)
     deduped, seen_u, seen_t, seen_toks = [], set(), set(), []
     for item in candidates:
         if item["url"] in seen_u or item["_t_norm"] in seen_t:
@@ -467,18 +468,18 @@ def aggiorna():
         seen_toks.append((item["_toks"], item["ts"]))
         deduped.append(item)
 
-    for it in deduped[:130]:
-        if it["_lang"] not in ("it", "en"):
+    for it in deduped[:140]:
+        if it["_lang"] != "it":
             tr_t = translate_text(it["titolo"], transl_cache, url=it["url"], source=it["fonte"])
             if tr_t != it["titolo"]:
                 it["titolo_orig"] = it["titolo"]
             it["titolo"] = tr_t
-            if it["riassunto"] and it["lingua"] not in ("IT", "EN") and should_translate(it["riassunto"], url=it["url"], source=it["fonte"]):
+            if it["riassunto"] and should_translate(it["riassunto"], url=it["url"], source=it["fonte"]):
                 it["riassunto"] = translate_text(it["riassunto"], transl_cache, url=it["url"], source=it["fonte"])
 
     picked = _select_balanced(deduped, max_total=95)
     results = [{k: v for k, v in it.items() if not k.startswith("_")} for it in picked]
-    enrich_missing_summaries(results, max_fetch=38, transl_cache=transl_cache)
+    enrich_missing_summaries(results, max_fetch=50, transl_cache=transl_cache)
 
     basket_only = [
         {k: v for k, v in it.items() if not k.startswith("_")}
@@ -488,7 +489,7 @@ def aggiorna():
     ]
     basket_only.sort(key=lambda x: x["ts"], reverse=True)
     basket_only = basket_only[:30]
-    enrich_missing_summaries(basket_only, max_fetch=18, transl_cache=transl_cache)
+    enrich_missing_summaries(basket_only, max_fetch=20, transl_cache=transl_cache)
 
     save_transl_cache(transl_cache)
     write_json_atomic(OUTPUT_NOTIZIE, {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
