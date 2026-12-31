@@ -1,4 +1,4 @@
-# pipeline/tv_sources/free_promos.p
+# pipeline/tv_sources/free_promos.py
 from __future__ import annotations
 
 import asyncio
