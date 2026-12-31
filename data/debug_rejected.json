@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T21:04:54.797461Z",
+  "generated_at_utc": "2026-12-31T21:07:08.748911Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -1203,21 +1203,81 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2026-12-31",
-      "time": "19:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Reto Berra - La rockstar chez l'underdog",
-      "channel": "MySports 1",
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Calcio",
+      "title": "National League: Genève-Servette HC - CP Berne",
+      "channel": "MySports 2",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "excluded_division"
     },
     {
-      "date": "2027-01-01",
-      "time": "19:50",
-      "sport": "Hockey su ghiaccio",
-      "title": "Reto Berra - La rockstar chez l'underdog",
-      "channel": "MySports 1",
+      "date": "2027-01-02",
+      "time": "19:15",
+      "sport": "Calcio",
+      "title": "National League: Aperçu des rencontres",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: HC Ajoie - HC Davos",
+      "channel": "MySports 3",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: HC Ambrì-Piotta - Lausanne HC",
+      "channel": "MySports 4",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: EHC Kloten - HC Fribourg-Gottéron",
+      "channel": "MySports 5",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: SC Rapperswil-Jona Lakers - HC Lugano",
+      "channel": "MySports 6",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: EHC Biel-Bienne - SCL Tigers",
+      "channel": "MySports 7",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zoug",
+      "channel": "MySports 8",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "excluded_division"
@@ -1234,9 +1294,39 @@
     },
     {
       "date": "2027-01-02",
-      "time": "19:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Reto Berra - La rockstar chez l'underdog",
+      "time": "19:25",
+      "sport": "Calcio",
+      "title": "National League: EHC Biel-Bienne - SCL Tigers",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Calcio",
+      "title": "National League: Genève-Servette HC - SC Bern",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zug",
+      "channel": "MySports 8",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:25",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zug",
       "channel": "MySports 1",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -1244,19 +1334,29 @@
     },
     {
       "date": "2026-12-31",
-      "time": "18:55",
-      "sport": "Hockey su ghiaccio",
-      "title": "Reto Berra - Der Rockstar beim Underdog",
-      "channel": "MySports 1",
+      "time": "19:55",
+      "sport": "Calcio",
+      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
+      "channel": "MySports 10",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "excluded_division"
     },
     {
-      "date": "2026-12-31",
-      "time": "19:30",
-      "sport": "Hockey su ghiaccio",
-      "title": "Reto Berra - La rockstar tra l'outsider",
+      "date": "2027-01-01",
+      "time": "20:25",
+      "sport": "Calcio",
+      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:15",
+      "sport": "Calcio",
+      "title": "National League: SC Rapperswil-Jona Lakers - Lugano",
       "channel": "MySports 10",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -1340,106 +1440,6 @@
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 1",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 2",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 2",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 3",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 3",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "06:00",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 3",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "18:00",
-      "sport": "Basket",
-      "title": "NCAA. Džordžo Meisono „Patriots“ - Ričmondo „Spiders“",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "NCAA. „Georgia Tech Yellow Jackets“ - Djuko „Blue Devils“",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
       "reason": "excluded_division"
     },
     {
@@ -1593,86 +1593,6 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2027-01-02",
-      "time": "13:55",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: Genève-Servette HC - CP Berne",
-      "channel": "MySports 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:15",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: Aperçu des rencontres",
-      "channel": "MySports 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: HC Ajoie - HC Davos",
-      "channel": "MySports 3",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: HC Ambrì-Piotta - Lausanne HC",
-      "channel": "MySports 4",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: EHC Kloten - HC Fribourg-Gottéron",
-      "channel": "MySports 5",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: SC Rapperswil-Jona Lakers - HC Lugano",
-      "channel": "MySports 6",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: EHC Biel-Bienne - SCL Tigers",
-      "channel": "MySports 7",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: ZSC Lions - EV Zoug",
-      "channel": "MySports 8",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
       "date": "2026-12-31",
       "time": "17:15",
       "sport": "Hockey su ghiaccio",
@@ -1688,6 +1608,86 @@
       "sport": "Hockey su ghiaccio",
       "title": "Slow Hockey: National League",
       "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "02:55",
+      "sport": "Hockey su ghiaccio",
+      "title": "Coppa Spengler 2026: Semifinale 2: SCL Tigers - US Collegiate Selects",
+      "channel": "RSI La 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "mySports Stories: Club Content: Inside HC Lugano - Preseason",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:20",
+      "sport": "Hockey su ghiaccio",
+      "title": "mySports Stories: Club Content: Inside HC Lugano - The New Culture",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "mySports Stories: Club Content: Inside HC Lugano - The Last Shift",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey",
+      "channel": "MySports 10",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "block_keyword"
@@ -2623,6 +2623,16 @@
       "reason": "same_day_repeat"
     },
     {
+      "date": "2027-01-02",
+      "time": "14:05",
+      "sport": "Sci di Fondo",
+      "title": "FIS Skilanglauf Weltcup: Tour de Ski / Les Rousses, 20km Massenstart uomini klassisch",
+      "channel": "SRF 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "same_day_repeat"
+    },
+    {
       "date": "2027-01-01",
       "time": "17:00",
       "sport": "Calcio",
@@ -2630,16 +2640,6 @@
       "channel": "Dubai Sports 2",
       "country": "Emirati Arabi",
       "source": "epg:Emirati Arabi",
-      "reason": "same_day_repeat"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "16:00",
-      "sport": "Hockey su ghiaccio",
-      "title": "Jäähoki: U20 maailmameistrivõistlused: Latvia - Czechia",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
       "reason": "same_day_repeat"
     },
     {
