@@ -600,22 +600,51 @@ async def fetch_bolanatv_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     return out, SourceReport(key="bolanatv_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
-# ── 5. MAX Sport 1-4 (Bulgaria - scraper ufficiale maxsport.live!) ───────────
+# ── 5. MAX Sport 1-4 (Bulgaria - auto-discovery Програма su maxsport.live!) ──
 _BG_LIVE_RE = re.compile(r"\b(?:пряко|на\s+живо|live)\b", re.I)
 
 
 async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
-    url = "https://maxsport.live/program/"
-    html = await client.get_text(url, timeout=10.0, impersonate=True)
-    if not html or len(html) < 400:
+    home_url = "https://maxsport.live/"
+    home_html = await client.get_text(home_url, timeout=8.0, impersonate=True)
+    prog_url = ""
+    if home_html:
+        for a_el in BeautifulSoup(home_html, "html.parser").find_all("a", href=True):
+            txt_a = re.sub(r"\s+", " ", a_el.get_text(" ", strip=True)).strip().lower()
+            href_a = str(a_el["href"]).strip()
+            if "програма" in txt_a or "programa" in href_a.lower() or "program" in href_a.lower():
+                prog_url = href_a if href_a.startswith("http") else f"https://maxsport.live/{href_a.lstrip('/')}"
+                break
+
+    html = None
+    used_url = prog_url or home_url
+    for cand_u in dict.fromkeys(
+        u for u in (
+            prog_url,
+            "https://maxsport.live/programa/",
+            "https://maxsport.live/tv-programa/",
+            "https://maxsport.live/program/",
+        ) if u
+    ):
+        h_try = await client.get_text(cand_u, timeout=10.0, impersonate=True)
+        if h_try and len(h_try) >= 400:
+            html = h_try
+            used_url = cand_u
+            break
+
+    if not html and home_html and len(home_html) >= 400 and ("пряко" in home_html.lower() or "max sport" in home_html.lower()):
+        html = home_html
+        used_url = home_url
+
+    if not html:
         return out, SourceReport(
             key="maxsport_bg",
             kind="tv_source",
             raw_items=0,
             latency_ms=int((time.monotonic() - t0) * 1000),
-            error=client.last_errors.get(url, "risposta vuota"),
+            error=client.last_errors.get(used_url, "pagina Програма non trovata"),
         )
 
     sp = BeautifulSoup(html, "html.parser")
@@ -626,7 +655,6 @@ async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
 
     for el in sp.find_all(["h1", "h2", "h3", "h4", "button", "a", "li", "tr", "div"]):
         if el.name == "div" and (el.find(["tr", "li", "div"]) or len(el.get_text(" ", strip=True)) > 260):
-            # Controlla se è un wrapper di tab con id/class esplicito (es. max-sport-1)
             ident = f"{el.get('id') or ''} {' '.join(el.get('class') or [])}".lower()
             m_tab = re.search(r"max[\s_-]*sport[\s_-]*([1-4])\b", ident)
             if m_tab:
@@ -637,7 +665,6 @@ async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
         if not txt or len(txt) > 260:
             continue
 
-        # Cambio canale dai titoli / tab
         if len(txt) <= 28 and not re.search(r"\b\d{1,2}[:.]\d{2}\b", txt):
             m_ch = re.match(r"^(?:max\s*sport|макс\s*спорт)\s*([1-4])\b", txt.strip(), re.I)
             if m_ch:
@@ -646,7 +673,6 @@ async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
             if re.search(r"^max\s*(?:one|movie|cinema)\b", txt.strip(), re.I):
                 cur_ch = None
                 continue
-            # Cambio data (es. "30.12 Сряда", "31.12 Четвъртък")
             m_d = re.match(r"^(\d{1,2})\.(\d{1,2})(?:\.(\d{4}))?\b", txt.strip())
             if m_d:
                 dy, mo = int(m_d.group(1)), int(m_d.group(2))
@@ -693,7 +719,6 @@ async def fetch_maxsport_bg(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
         kind="tv_source",
         raw_items=len(out),
         latency_ms=int((time.monotonic() - t0) * 1000),
-        error=f"0 live trovati (html={len(html)}B)" if not out else "",
     )
 
 
