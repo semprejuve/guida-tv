@@ -48,6 +48,7 @@ TRUSTED_SPORT_NEWS_DOMAINS = {
 SPORT_NEWS_EXCL_RE = re.compile(
     r"(?:^\s*live\b|^\s*video\s*[-–:\s]|^\s*portale\b|^\s*news\s+[-–A-Z]|^\s*home\b|\bgestionale\s+federnuoto\b|"
     r"^\s*(?:calendario|organigramma|dettaglio\s+giocatori)\b|\s-\s*lba\s*$|"
+    r"\bpast\s+winners\b|/race-history/|"
     r"\bgalleria\s+fotografica\b|\bfiocco\s+(?:rosa|azzurro)\b|\b[èe]\s+nat[oa]\b|\bprimogenit[oa]\b|"
     r"\bwhat\s+a\s+time\s+to\s+be\s+alive\b|\boscar\s+20\d{2}\b|\bviaggio\s+nel\s+tempo\b|"
     r"\bdiretta\s+(?:testuale|live)\b|\bin\s+diretta\b|"
@@ -126,7 +127,7 @@ INDIVIDUALI_SUBS = [
     ("Nuoto & Tuffi", r"\b(?:nuoto|swimming|tuffi|world\s+aquatics|vasca\s+corta|federnuoto|dorso|stile\s+libero|rana|farfalla|paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci|mcintosh|ledecky|marchand)\b"),
     ("Scherma", r"\b(?:scherma|fioretto|spada|sciabola|federscherma|macchi|marini|errigo|volpi|favaretto|caserta)\b"),
     ("Sport Invernali", r"\b(?:sci\s+alpino|sci\s+di\s+fondo|biathlon|snowboard|freestyle|skicross|slittino|\bbob\b|skeleton|salto\s+con\s+gli\s+sci|\bsalto\b|combinata\s+nordica|tour\s+de\s+ski|quattro\s+trampolini|4\s+trampolini|slalom|gigante|discesa|super-?g|flachau|gosau|bormio|pokljuka|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|giacomel|vittozzi|wierer|fischnaller|moioli|deromedis|pellegrino|odermatt|shiffrin|gut-?behrami|prevc|ljutic|robinson|kasper)\b"),
-    ("Ciclismo", r"\b(?:ciclismo|cycling|ciclocross|cyclocross|giro\s+d['’]italia|tour\s+de\s+france|vuelta|namur|gavere|pogacar|vingegaard|van\s+der\s+poel|van\s+aert|evenepoel|roglic|vollering|kopecky|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|casasola|viezzi|pozzovivo|brand|federciclismo)\b"),
+    ("Ciclismo", r"\b(?:ciclismo|cycling|ciclocross|cyclo-?cross|giro\s+d['’]italia|tour\s+de\s+france|vuelta|namur|gavere|diegem|roubaix|pogacar|vingegaard|van\s+der\s+poel|van\s+aert|evenepoel|roglic|vollering|kopecky|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|casasola|viezzi|pozzovivo|brand|federciclismo)\b"),
     ("Pattinaggio", r"\b(?:pattinaggio|short[\s-]*track|speed\s+skating|figure\s+skating|fisg|fontana|ghiott\w*|guignard)\b"),
     ("Arrampicata", r"\b(?:arrampicata|climbing|ifsc|boulder|lead|speed\s+climbing)\b"),
     ("Surf", r"\b(?:surf|surfing|wsl|fioravanti|pipe\s+masters)\b"),
@@ -220,6 +221,8 @@ def _fetch_coni_archive(cutoff_dt):
 
 def _classify_from_url(url):
     u = (url or "").lower()
+    if "cyclingnews.com" in u:
+        return "🏅 Sport Individuali", "Ciclismo"
     if any(d in u for d in ("formulapassion.it", "motorsport.com")):
         if "/f1/" in u or "/formula-1/" in u:
             return "🏎️ Motori", "Formula 1"
@@ -337,10 +340,9 @@ def _select_balanced(deduped, max_total=95):
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
     cutoff_dt, future_limit = now - timedelta(days=14), now + timedelta(days=1)
-    print("🏆 Aggiorno Notizie Sportive (OA Sport /feed/ diretto + NeveItalia diretto + Velasco/Galbiati + Big esteri tradotti IT)...")
+    print("🏆 Aggiorno Notizie Sportive (OA Sport /feed/ + NeveItalia + Velasco/Galbiati + Big esteri tradotti IT)...")
 
     rss_sport = [
-        # Feed generale OA Sport: cattura SEMPRE Velasco, De Giorgi, Galbiati, Ciclismo, ecc. CON introduzione completa!
         ("OA Sport • Tutte", "https://www.oasport.it/feed/", True),
         ("OnRugby", "https://www.onrugby.it/feed/", True),
         ("VolleyNews.it", "https://www.volleynews.it/feed/", True),
@@ -392,7 +394,10 @@ def aggiorna():
         src = futs[fut]
         try:
             for it in extract_rss_items(fut.result()):
-                it["_feed_src"], it["source"], it["_is_gn"] = src, (it["source"] or src), src.startswith("GN ")
+                raw_src = (it["source"] or src)
+                if raw_src.startswith("http"):
+                    raw_src = src
+                it["_feed_src"], it["source"], it["_is_gn"] = src, raw_src, src.startswith("GN ")
                 raw_items.append(it)
         except Exception:
             pass
@@ -404,6 +409,8 @@ def aggiorna():
         if not raw_t or not url:
             continue
         src_lbl = html_lib.unescape(it.get("source", "")).strip()
+        if src_lbl.startswith("http") or not src_lbl:
+            src_lbl = it.get("_feed_src") or "Sport News"
         if it.get("_is_gn") and not trusted_source(it.get("source_url", ""), src_lbl, TRUSTED_SPORT_NEWS_DOMAINS):
             continue
         title, tail = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", False))
@@ -416,7 +423,7 @@ def aggiorna():
             continue
         desc_c = clean_desc(desc, title, src_lbl, max_len=340)
         full = f"{title} {desc_c}".strip()
-        if SPORT_NEWS_EXCL_RE.search(title) or re.search(r"diretta\s+testuale|la\s+diretta\s+live", desc_c, re.I):
+        if SPORT_NEWS_EXCL_RE.search(f"{title} {url}") or re.search(r"diretta\s+testuale|la\s+diretta\s+live", desc_c, re.I):
             continue
         macro, sub = _classify_sport_news(title, f"{src_lbl} {full}", url=url, src_lbl=src_lbl, feed_hint=_RSS_FEED_CLASS_MAP.get(it.get("_feed_src", "")))
         if not macro:
@@ -431,7 +438,6 @@ def aggiorna():
         is_big_intl = bool(_BIG_INTL_RE.search(full) and (_RECORD_WIN_RE.search(full) or sub in ("Tennis", "Ciclismo", "Sport Invernali", "Atletica", "Nuoto & Tuffi")))
         lente_italiana = bool(sub == "Ciclismo" and is_italia_news(full))
         lang = detect_lang(title, url=url, source=src_lbl)
-        # Priorità netta ai feed RSS diretti (che hanno già URL reale e introduzione!) sui doppioni Google News
         direct_pts = 80 if not it.get("_is_gn") else 0
         sel_score = (
             direct_pts
@@ -455,7 +461,6 @@ def aggiorna():
             "_t_norm": re.sub(r"[^a-z0-9]", "", ascii_fold(title))[:56],
         })
 
-    # Deduplica dando sempre la precedenza all'articolo RSS diretto (con intro completa!) sul doppione Google News
     candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["riassunto"]) >= 55 else 0, x["_sel_score"], x["ts"]), reverse=True)
     deduped, seen_u, seen_t, seen_toks = [], set(), set(), []
     for item in candidates:
@@ -470,10 +475,14 @@ def aggiorna():
 
     for it in deduped[:140]:
         if it["_lang"] != "it":
-            tr_t = translate_text(it["titolo"], transl_cache, url=it["url"], source=it["fonte"])
-            if tr_t != it["titolo"]:
-                it["titolo_orig"] = it["titolo"]
-            it["titolo"] = tr_t
+            orig_t = it["titolo"]
+            tr_t = translate_text(orig_t, transl_cache, url=it["url"], source=it["fonte"])
+            if tr_t != orig_t:
+                it["titolo_orig"] = orig_t
+                it["titolo"] = tr_t
+                it["lingua"] = "Tradotta IT"
+            else:
+                it["lingua"] = "EN" if it["_lang"] == "en" else it["lingua"]
             if it["riassunto"] and should_translate(it["riassunto"], url=it["url"], source=it["fonte"]):
                 it["riassunto"] = translate_text(it["riassunto"], transl_cache, url=it["url"], source=it["fonte"])
 
