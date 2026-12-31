@@ -105,12 +105,13 @@ BAD_TRANSL_CACHE_VALUES = {
 
 _BAD_CACHE_SUBSTR_RE = re.compile(
     r"(?:rotowire\.com\s+per\s+ulteriori|antipasto\s+previsto|guardia\s+della\s+porta|eccoci\s+qui!|artemi\s+shooter|"
+    r"lista\s+degli\s+sfortunati|lista\s+sfortunati|potenziali\s+bersagli\s+cablati|il\s+pi[uù]\s+grande\s+scambio|"
     r"diverse\s+line\s+in\s+victory|partenza/sedenza|mine\s+antiuomo|giochi\s+di\s+bocce|"
-    r"obiettivi\s+commerciali|accordo\s+commerciale|accordi\s+commerciali|discorsi\s+commerciali|"
+    r"obiettivi\s+commerciali|discorsi\s+commerciali|lucca\s+al\s+genova|"
     r"potenziali\s+clienti|ormeggi\s+post-stagionali|ormeggi\s+playoff|parate\s+in\s+cambio|"
     r"\b(?:lo|dello|allo|nello|sullo)\s+(?:warriors|lakers|celtics|knicks|nets|bulls|bucks|sixers|76ers|clippers|"
     r"suns|mavericks|mavs|rockets|pelicans|heat|magic|cavaliers|cavs|nuggets|jazz|kings|hawks|raptors|blazers|"
-    r"grizzlies|pistons|pacers|hornets|spurs|thunder|timberwolves|bills|chargers|commanders|wizards|giants|saints|"
+    r"grizzlies|pistons|pacers|hornets|spurs|thunder|timberwolves|wolves|bills|chargers|commanders|wizards|giants|saints|"
     r"bears|lions|cowboys|ravens|steelers|browns|raiders|packers|jets|chiefs|49ers|seahawks|rams|cardinals|panthers|"
     r"falcons|buccaneers|eagles|jaguars|colts|titans|texans|vikings|bengals|broncos|dolphins|patriots|qualificazione)|"
     r"\b(?:il|gli)\s+diritti\s+tv\b)",
@@ -160,19 +161,20 @@ _NOISE_CREDIT_RE = re.compile(
 )
 
 _US_TEAMS = (
-    "49ers", "Bills", "Chargers", "Commanders", "Wizards", "Warriors", "Timberwolves", "Bulls", "Nets", "Bucks",
+    "49ers", "Bills", "Chargers", "Commanders", "Wizards", "Warriors", "Timberwolves", "Wolves", "Bulls", "Nets", "Bucks",
     "Giants", "Saints", "Bears", "Lions", "Cowboys", "Ravens", "Steelers", "Browns", "Raiders", "Packers", "Jets",
     "Chiefs", "Seahawks", "Rams", "Cardinals", "Panthers", "Falcons", "Buccaneers", "Eagles", "Jaguars", "Colts",
     "Titans", "Texans", "Vikings", "Bengals", "Broncos", "Dolphins", "Patriots", "Thunder", "Spurs", "Knicks",
     "Celtics", "Lakers", "Sixers", "76ers", "Clippers", "Suns", "Mavericks", "Mavs", "Rockets", "Pelicans", "Heat",
     "Magic", "Cavaliers", "Cavs", "Nuggets", "Jazz", "Kings", "Hawks", "Raptors", "Trail Blazers", "Blazers",
-    "Grizzlies", "Pistons", "Pacers", "Hornets", "Maple Leafs", "Oilers", "Canucks", "Flames", "Bruins", "Sabres",
-    "Kraken", "Red Wings", "Blackhawks", "Penguins", "Capitals", "Avalanche", "Lightning", "Panthers", "Yankees",
-    "Dodgers", "Padres", "Cubs", "Phillies", "Braves", "Mets", "Astros", "Red Sox", "White Sox", "Blue Jays", "Orioles", "Mariners",
+    "Grizzlies", "Pistons", "Pacers", "Hornets", "Maple Leafs", "Leafs", "Oilers", "Canucks", "Flames", "Bruins",
+    "Sabres", "Kraken", "Red Wings", "Blackhawks", "Penguins", "Capitals", "Avalanche", "Lightning", "Senators",
+    "Canadiens", "Blue Jackets", "Flyers", "Predators", "Hurricanes", "Devils", "Islanders", "Ducks", "Sharks",
+    "Blues", "Wild", "Stars", "Mammoth", "Golden Knights", "Yankees", "Dodgers", "Padres", "Cubs", "Phillies",
+    "Braves", "Mets", "Astros", "Red Sox", "White Sox", "Blue Jays", "Orioles", "Mariners", "Pirates", "Guardians",
 )
 _US_TEAMS_ALT = "|".join(re.escape(t) for t in _US_TEAMS)
 
-# Intestazioni generiche da NON proteggere come se fossero nomi propri
 _NON_NAME_HEADS = {
     "nfl", "nba", "mlb", "nhl", "ncaa", "wnba", "cfb", "breaking", "update", "updates", "injury", "injuries",
     "trade", "trades", "fantasy", "report", "reports", "source", "sources", "preview", "recap", "analysis",
@@ -182,16 +184,23 @@ _NON_NAME_HEADS = {
     "diritti", "news", "flash", "rapid", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday",
     "sunday", "quick", "final", "round", "game", "playoffs", "draft", "deadline", "morning", "evening",
     "fantasy football", "fantasy basketball", "fantasy hockey", "fantasy baseball", "breaking news", "latest news",
-    "trade deadline", "injury update", "injury report", "power rankings", "waiver wire", "start sit",
-    "the bounce", "nfl wake-up call", "pro bowl", "world juniors", "here we go", "outgoing", "sources",
+    "trade deadline", "injury update", "injury report", "power rankings", "start sit",
+    "the bounce", "nfl wake-up call", "pro bowl", "world juniors", "here we go", "outgoing", "best of bp",
 }
 
 _PROTECT_LEADING_NAME_RE = re.compile(
     r"^([A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+(?:\s+(?:[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+|de|del|la|van|von|Jr\.|Sr\.|II|III|IV)){1,3})\s*:"
 )
 
-# Riscritture idiomatiche PRIMA di chiamare Google Translate (evita "giochi di bocce", "commercio", "potenziali clienti", ecc.)
+# Ogni sostituzione pre-traduzione viene TOKENIZZATA così Google Translate non la storpia mai più!
 _PRE_REWRITES_EN = [
+    (r"\bwaiv(?:e|er)\s+wire\s+pickups?\b", "obiettivi al waiver wire"),
+    (r"\bwaiv(?:e|er)\s+wire\s+targets?\b", "obiettivi al waiver wire"),
+    (r"\bwaiv(?:e|er)\s+wire\b", "waiver wire"),
+    (r"\boff\s+(?:the\s+)?injury\s+report\b", "disponibile (fuori dal report infortuni)"),
+    (r"\bon\s+injured\s+reserve\b", "in lista infortunati (IR)"),
+    (r"\boff\s+injured\s+reserve\b", "dalla lista infortunati (IR)"),
+    (r"\binjured\s+reserve\b", "lista infortunati (IR)"),
     (r"\btrade\s+targets?\b", "obiettivi di scambio"),
     (r"\btrade\s+talks?\b", "voci di scambio"),
     (r"\btrade\s+rumors?\b", "voci di scambio"),
@@ -201,6 +210,7 @@ _PRE_REWRITES_EN = [
     (r"\bblockbuster\s+trade\b", "maxi-scambio"),
     (r"\bmock\s+trade\b", "ipotesi di scambio"),
     (r"\btraded\b", "ceduto in uno scambio"),
+    (r"\btrade\b", "scambio"),
     (r"\bplayoff\s+berths?\b", "posti ai playoff"),
     (r"\bpostseason\s+berths?\b", "posti ai playoff"),
     (r"\bplayoff\s+picture\b", "quadro playoff"),
@@ -209,17 +219,16 @@ _PRE_REWRITES_EN = [
     (r"\bprospects?\b", "prospetti"),
     (r"\blineup\s+landmines?\b", "rischi di formazione"),
     (r"\bsmash\s+starts?\b", "scelte top di giornata"),
-    (r"\bstart\s*(?:/|and)\s*sit\b|\bstart\s*'em,?\s*sit\s*'em\b", "Start/Sit"),
+    (r"\bwho\s+should\s+i\s+start\b", "chi schierare"),
+    (r"\bstart\s*(?:/|and|,)\s*sit\b|\bstart\s*'em,?\s*sit\s*'em\b", "Start/Sit"),
     (r"\bmust-?start\b", "titolare fisso"),
     (r"\bmust-?sit\b", "da lasciare in panchina"),
     (r"\bmust-?add\b", "priorità al waiver wire"),
     (r"\bcut\s+list\b", "lista tagli"),
     (r"\bbench\s+stash(?:es)?\b", "colpo da panchina"),
-    (r"\bwaiver\s+wire\s+pickups?\b", "obiettivi al waiver wire"),
     (r"\bgame-?time\s+decision\b", "decisione pre-partita (GTD)"),
     (r"\bday-?to-?day\b", "valutato giorno per giorno"),
-    (r"\boff\s+(?:the\s+)?injury\s+report\b", "disponibile (fuori dal report infortuni)"),
-    (r"\binjured\s+reserve\b", "lista infortunati (IR)"),
+    (r"\bweek-?to-?week\b", "valutato settimana per settimana"),
     (r"\bruled\s+out\b", "dichiarato indisponibile"),
     (r"\bruled\s+in\b", "dichiarato disponibile"),
     (r"\bquestionable\b", "in dubbio"),
@@ -229,14 +238,19 @@ _PRE_REWRITES_EN = [
     (r"\bdid\s+not\s+practice\b|\bno\s+practice\b", "nessun allenamento"),
     (r"\bminutes?\s+restriction\b", "limitazione di minuti"),
     (r"\bshut(?:s)?\s+down\b", "ferma"),
+    (r"\bshootouts?\b", "rigori (shootout)"),
     (r"\bin\s+return\b", "al rientro"),
     (r"\bpoints?\s+mark\b", "punti in carriera"),
+    (r"\brelievers?\b", "rilievo"),
     (r"\bholds?\s+off\b", "supera di misura"),
     (r"\bon\s+the\s+hot\s+seat\b", "a rischio esonero"),
+    (r"\(\s*head\s*\)", "(testa)"),
+    (r"\(\s*back\s*\)", "(schiena)"),
     (r"\bfree-?to-?air\b", "in chiaro"),
     (r"\bmedia\s+rights\b", "diritti TV e media"),
     (r"\bbroadcast(?:ing)?\s+rights\b", "diritti televisivi"),
     (r"\brights\s+deal\b", "accordo sui diritti TV"),
+    (r"\bcommercial\s+deal\b", "accordo commerciale"),
     (r"\bsublicen[cs]e\b", "sublicenza"),
     (r"\bcarriage\s+deal\b", "accordo di distribuzione"),
     (r"\bFAST\s+channel\b", "canale FAST"),
@@ -247,7 +261,6 @@ _PRE_REWRITES_FR = [
     (r"\ben\s+clair\b", "in chiaro"),
 ]
 
-# Termini tecnici & brand protetti tali e quali durante la traduzione
 _PROTECT_TERMS = [
     (r"\bHere\s+we\s+go\b", "Here we go"),
     (r"\bStart/Sit\b", "Start/Sit"),
@@ -297,7 +310,7 @@ _PROTECT_TERMS = [
     (r"\bHall\s+of\s+Fame\b", "Hall of Fame"),
     (r"\bFree\s+Agenc(?:y|ies)\b", "Free Agency"),
     (r"\bFree\s+Agents?\b", "Free Agent"),
-    (r"\b(?:DAZN|ABEMA|TVer|Caz[ée]TV|Canal\s+GOAT|Xsports|GE\s+TV|SportyNet|Eurovision\s+Sport|Sky\s+Sports|TNT\s+Sports|RotoWire|RotoBaller|FantasyPros|FFToday|FanGraphs|Baseball\s+Prospectus|Daily\s+Faceoff|CBS\s+Sports|ESPN|BBC|ITV)\b", None),
+    (r"\b(?:Genoa|DAZN|ABEMA|TVer|Caz[ée]TV|Canal\s+GOAT|Xsports|GE\s+TV|SportyNet|Eurovision\s+Sport|Sky\s+Sports|TNT\s+Sports|RotoWire|RotoBaller|FantasyPros|FFToday|FanGraphs|Baseball\s+Prospectus|Daily\s+Faceoff|CBS\s+Sports|ESPN|BBC|ITV)\b", None),
     (rf"\b(?:{_US_TEAMS_ALT})\b", None),
 ]
 
@@ -371,25 +384,28 @@ def _fix_italian_articles(text):
         return f"{new_a} {team}"
 
     t = _TEAM_ARTICLE_RE.sub(_repl, text)
-    # Correzioni mirate del lessico sportivo post-traduzione
     fixes = [
         (r"\b(?:lo|il)\s+qualificazione\s+playoff\b", "la qualificazione playoff"),
         (r"\b(?:il|gli)\s+diritti\s+TV\b", "i diritti TV"),
+        (r"\blista\s+degli\s+sfortunati\b", "lista infortunati"),
+        (r"\blista\s+sfortunati\b", "lista infortunati"),
         (r"\bobiettivi\s+commerciali\b", "obiettivi di scambio"),
         (r"\bdiscorsi\s+commerciali\b", "voci di scambio"),
-        (r"\baccordi\s+commerciali\b", "scambi"),
-        (r"\baccordo\s+commerciale\b", "scambio"),
         (r"\bpotenziali\s+clienti\b", "prospetti"),
         (r"\bgiochi\s+di\s+bocce\b", "Bowl"),
         (r"\bormeggi\s+post-stagionali\b", "posti ai playoff"),
         (r"\bormeggi\s+playoff\b", "posti ai playoff"),
         (r"\bpartenza/sedenza\b", "Start/Sit"),
+        (r"\bChi\s+dovrei\s+iniziare\b", "Chi schierare"),
+        (r"\bChi\s+dovrei\s+sedermi\b", "Chi lasciare in panchina"),
         (r"\bmine\s+antiuomo\s+della\s+formazione\b", "rischi di formazione"),
         (r"\bparate\s+in\s+cambio\b", "parate al rientro"),
+        (r"\balle\s+prove\s+di\s+(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b", r"all'allenamento di \1"),
         (r"\bregistra\s+le\s+prove\s+complete\b", "completa l'allenamento"),
         (r"\blimitato\s+nelle\s+prove\b", "limitato in allenamento"),
         (r"\bfornito\s+quattro\s+valide\b", "messo a segno quattro cariche (hits)"),
         (r"\bpropone\s+i\s+Mondiali\b", "si aggiudica i Mondiali"),
+        (r"\bLucca\s+al\s+Genova\b", "Lucca al Genoa"),
         (rf"\b({_US_TEAMS_ALT})\s+ha\b", r"\1 hanno"),
         (rf"\b({_US_TEAMS_ALT})\s+è\s+andat[oa]\b", r"\1 sono andati"),
         (rf"\b({_US_TEAMS_ALT})\s+sospende\b", r"\1 sospendono"),
@@ -649,7 +665,6 @@ def looks_italian(text, url="", source=""):
 
 
 def should_translate(text, url="", source=""):
-    """Traduce in italiano tutto ciò che non è già italiano, usando glossario sportivo dedicato."""
     return detect_lang(text, url=url, source=source) != "it"
 
 
@@ -710,40 +725,40 @@ def translate_text(text, cache, *, url="", source="", force=False):
         used.append((tok, val))
         return tok
 
-    # 1) Protegge "Nome Cognome:" iniziale (evita "Artemi Panarin:" -> "Artemi Shooter:")
+    # 1) Protegge "Nome Cognome:" iniziale
     m_name = _PROTECT_LEADING_NAME_RE.match(pre)
     if m_name and m_name.group(1).strip().lower() not in _NON_NAME_HEADS:
         tok = _add_tok(m_name.group(1).strip())
         pre = f"{tok}:{pre[m_name.end():]}"
 
-    # 2) Riscritture idiomatiche pre-traduzione in base alla lingua sorgente
+    # 2) Riscritture idiomatiche TOKENIZZATE (Google Translate NON può più ri-tradurre l'italiano!)
     if lang == "en":
         if re.search(r"\b(?:nhl|hockey|goal|shot|puck|panthers|oilers|bruins|rangers|maple\s+leafs|sabres)\b", pre, re.I):
-            pre = re.sub(r"\bfour\s+hits\b", "quattro cariche (hits)", pre, flags=re.I)
+            if re.search(r"\bfour\s+hits\b", pre, re.I):
+                pre = re.sub(r"\bfour\s+hits\b", _add_tok("quattro cariche (hits)"), pre, flags=re.I)
         for pat, repl in _PRE_REWRITES_EN:
-            pre = re.sub(pat, repl, pre, flags=re.I)
+            if re.search(pat, pre, re.I):
+                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
     elif lang == "fr":
         for pat, repl in _PRE_REWRITES_FR:
-            pre = re.sub(pat, repl, pre, flags=re.I)
+            if re.search(pat, pre, re.I):
+                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
 
     # 3) Protegge brand, squadre USA e sigle tecniche
     for pat, repl in _PROTECT_TERMS:
         if repl is None:
-            def _sub_keep(m):
-                return _add_tok(m.group(0))
-            pre = re.sub(pat, _sub_keep, pre, flags=re.I)
+            pre = re.sub(pat, lambda m: _add_tok(m.group(0)), pre, flags=re.I)
         else:
             if re.search(pat, pre, re.I):
-                tok = _add_tok(repl)
-                pre = re.sub(pat, tok, pre, flags=re.I)
+                pre = re.sub(pat, lambda _, r=repl: _add_tok(r), pre, flags=re.I)
 
     sl = lang if lang in ("en", "fr", "es", "de", "pt", "nl", "pl") else "auto"
-    raw = http_text(
-        f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl=it&dt=t&q={quote_plus(pre)}",
-        timeout=6,
-        impersonate=False,
-    )
-    if raw:
+    endpoint = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl=it&dt=t&q={quote_plus(pre)}"
+    for attempt in range(2):
+        raw = http_text(endpoint, timeout=7, impersonate=False)
+        if not raw:
+            time.sleep(0.35 * (attempt + 1))
+            continue
         try:
             arr = json.loads(raw)
             tr = html_lib.unescape(re.sub(r"\s+", " ", "".join(seg[0] for seg in arr[0] if isinstance(seg, list) and seg and seg[0])).strip())
@@ -815,7 +830,10 @@ def extract_rss_items(xml_text):
             elif t in ("pubdate", "date", "published", "updated") and ch.text and not pub:
                 pub = ch.text.strip()
             elif t == "source" and ch.text:
-                source, source_url = clean_html(ch.text), (ch.attrib.get("url") or "").strip()
+                cand_src = clean_html(ch.text)
+                if not cand_src.startswith("http"):
+                    source = cand_src
+                source_url = (ch.attrib.get("url") or "").strip()
         if title and link:
             items.append({"title": title, "desc": desc, "url": link, "pub": pub, "source": source, "source_url": source_url})
     return items
@@ -1023,6 +1041,8 @@ def run_gn_news_section(
             continue
         title, tail = strip_outlet_suffix(raw_t, is_gn=it.get("_is_gn", True))
         src_lbl = html_lib.unescape(it.get("source", "") or tail or it["_cat"]).strip().rstrip("-–—|• ")
+        if src_lbl.startswith("http"):
+            src_lbl = it["_cat"]
         dt = parse_pubdate(it.get("pub"))
         if dt is None or dt < cutoff_dt or dt > future_limit:
             continue
