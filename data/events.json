@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T18:38:21.461248Z",
+  "generated_at_utc": "2026-12-31T19:08:34.650792Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 164,
@@ -749,7 +749,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -947,7 +947,7 @@
       "home": "Al Ittihad",
       "away": "Al Taawoun",
       "venue": "Prince Abdullah Al-Faisal Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ittihad 5ª (33 pt, +13) vs Al Taawoun 16ª (12 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ittihad 5ª (34 pt, +13) vs Al Taawoun 15ª (13 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -957,40 +957,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "brasile_canal_goat_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_sportklub_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_liga_de_campeones",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_fox_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1091,6 +1061,12 @@
       "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs San Antonio Spurs (29-6) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "australia_channel_9",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "canada_sportsnet_one",
           "tier": "pay",
@@ -3235,6 +3211,12 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "africa_sportytv_africa",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "arabia_saudita_thmanyah",
           "tier": "free",
           "pre_game_min": 0,
@@ -3662,6 +3644,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "azerbaigian_idman_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "belgio_play_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3743,6 +3731,12 @@
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
           "pre_game_min": 30,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -4324,6 +4318,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_t2_tennis_channel_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -4822,6 +4822,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4937,6 +4943,12 @@
         {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5182,6 +5194,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bielorussia_belarus_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_3_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5272,6 +5290,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5327,7 +5351,7 @@
       "home": "Al Faisaly",
       "away": "Al Riyadh",
       "venue": "Al Majma'a Sport City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 15ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 16ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5456,6 +5480,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5578,6 +5608,12 @@
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
           "pre_game_min": 6,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -5798,6 +5834,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "camerun_crtv_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_arena_sport_5_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5842,6 +5884,12 @@
         {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5916,6 +5964,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "zimbabwe_zbc_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -5985,6 +6039,12 @@
         {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6166,6 +6226,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "islanda_syn",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "islanda_syn_sport_2",
@@ -6472,6 +6538,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "islanda_syn",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "italia_sky_sport_258",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6659,6 +6731,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bielorussia_belarus_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_3_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6753,6 +6831,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
@@ -6875,6 +6959,12 @@
         {
           "channel_id": "mena_bein_sports_8_mena",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "messico_fox_tubi_mx",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -7152,6 +7242,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7382,6 +7478,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "islanda_syn",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "israele_sport_1_il",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7471,6 +7573,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bielorussia_belarus_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_3_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7547,6 +7655,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_premium_3_rs",
@@ -7649,6 +7763,12 @@
       "broadcasts": [
         {
           "channel_id": "inghilterra_bbc_iplayer",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_bbc_sport",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -8251,6 +8371,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "serbia_arena_premium_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8511,6 +8637,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bielorussia_belarus_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bosnia_arena_premium_3_ba",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8629,6 +8761,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -8902,6 +9040,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_plex",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_xumo_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -8920,6 +9070,12 @@
       "note": "Massimo campionato portoghese di calcio (18 squadre), dominato storicamente da Benfica, Porto e Sporting • In Italia su DAZN • Classifica: Sporting Lisbona 3ª (33 pt, +16) vs Santa Clara 4ª (29 pt, +12) • Sfida di vertice • Impianto: Estádio José Alvalade (Lisbon)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "africa_sportytv_africa",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "bosnia_arena_sport_1_ba",
           "tier": "pay",
@@ -8966,6 +9122,12 @@
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 12,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
