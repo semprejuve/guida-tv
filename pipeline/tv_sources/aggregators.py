@@ -73,6 +73,7 @@ _FOTMOB_EXCL_DIV_RE = re.compile(
     r"u-?(?:17|18|19|21|23)|under\s*(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|regionalliga|"
     r"ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*(?:2|hypermotion)|challenger\s+pro|eerste\s+divisie|"
     r"liga\s+portugal\s*2|cymru\s+premier|welsh\s+premier|leumit\s+league|primera\s+federaci[óo]n|"
+    r"nifl(?:\s+premiership)?|cyprus\s+(?:league|first\s+division)|"
     r"i[\s-]league|wsl|nwsl|a-?league(?:\s+(?:men|women))?|major\s+arena\s+soccer|\bmasl\b)\b",
     re.I,
 )
@@ -82,7 +83,7 @@ _CYMRU_CLUBS_RE = re.compile(
     re.I,
 )
 _ARCHIVE_RE = re.compile(
-    r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdD]\s*\]|\b(?:replic[ah]e?|in\s+replica|differita|replay|re-?run|re-?air|as-?live|"
+    r"(?:\(\s*[rRdD]\s*\)|\[\s*[rRdDeE]\s*\]|\b(?:replic[ah]e?|in\s+replica|differita|replay|re-?run|re-?air|as-?live|"
     r"delayed|encore|highlights?|sintesi|recap|rediff\w*|reprise|wiederholung|wdh\.?|wh\.|"
     r"powt[óo]rka|reluare|rezumat|diferido|repetici[óo]n|repeti[çc][ãa]o|z[áa]znam\w*|snimka|repriza|"
     r"eurofighters|dunk\s+the\s+halls|live\s+match|diretta\s+studio|pre-?partita|post-?partita|pre-?game|post-?game|"
@@ -95,16 +96,11 @@ LSOTV_TARGETS: list[tuple[str, str, str]] = [
     ("bein-sports-xtra", "beIN SPORTS XTRA", "USA"),
     ("destination-calcio", "Destination Calcio TV", "USA"),
     ("fubo-sports-network", "Fubo Sports Network", "USA"),
-    ("stadium", "Stadium", "USA"),
-    ("nwsl-plus", "NWSL+", "USA"),
-    ("tennis-channel-2", "T2 (Tennis Channel 2)", "USA"),
-    ("t2", "T2 (Tennis Channel 2)", "USA"),
+    ("stadium", "Stadium", "USA"), ("nwsl-plus", "NWSL+", "USA"),
+    ("tennis-channel-2", "T2 (Tennis Channel 2)", "USA"), ("t2", "T2 (Tennis Channel 2)", "USA"),
     ("tennis-channel", "Tennis Channel", "USA"),
-    ("willow-tv", "Willow TV", "USA"),
-    ("willow-extra", "Willow Xtra", "USA"),
-    ("espn-plus", "ESPN+", "USA"),
-    ("prime-video", "Prime Video US", "USA"),
-    ("flobikes", "FloBikes", "USA"),
+    ("willow-tv", "Willow TV", "USA"), ("willow-extra", "Willow Xtra", "USA"),
+    ("espn-plus", "ESPN+", "USA"), ("prime-video", "Prime Video US", "USA"), ("flobikes", "FloBikes", "USA"),
     ("fox", "FOX", "USA"), ("cbs", "CBS", "USA"), ("nbc", "NBC", "USA"), ("abc", "ABC", "USA"),
     ("the-cw", "The CW", "USA"), ("usa-network", "USA Network", "USA"),
     ("cbs-sports-network", "CBS Sports Network", "USA"), ("tnt", "TNT", "USA"),
@@ -117,26 +113,61 @@ LSOTV_TARGETS: list[tuple[str, str, str]] = [
     ("tsn1", "TSN 1", "Canada"), ("tsn2", "TSN 2", "Canada"), ("tsn3", "TSN 3", "Canada"),
     ("tsn4", "TSN 4", "Canada"), ("tsn5", "TSN 5", "Canada"), ("tsn-plus", "TSN+", "Canada"),
     ("rds", "RDS", "Canada"), ("rds-2", "RDS2", "Canada"), ("rds-info", "RDS Info", "Canada"),
-    ("tva-sports", "TVA Sports", "Canada"),
+    ("tva-sports", "TVA Sports", "Canada"), ("tva-sports-2", "TVA Sports 2", "Canada"),
     ("sportsnet-one", "Sportsnet One", "Canada"), ("sportsnet-360", "Sportsnet 360", "Canada"),
     ("sportsnet-ontario", "Sportsnet Ontario", "Canada"), ("sportsnet-east", "Sportsnet East", "Canada"),
     ("sportsnet-west", "Sportsnet West", "Canada"), ("sportsnet-pacific", "Sportsnet Pacific", "Canada"),
-    ("azteca-7", "Azteca Deportes", "Messico"), ("tv-globo", "TV Globo", "Brasile"),
-    ("sbt", "SBT", "Brasile"), ("record", "Record", "Brasile"), ("deportv", "DeporTV", "Argentina"),
+    ("premier-sports-1", "Premier Sports 1", "Inghilterra"), ("premier-sports-2", "Premier Sports 2", "Inghilterra"),
+    ("sky-sports-main-event", "Sky Sports Main Event", "Inghilterra"),
+    ("sky-sports-tennis", "Sky Sports Tennis", "Inghilterra"),
+    ("tnt-sports-1", "TNT Sports 1", "Inghilterra"), ("tnt-sports-2", "TNT Sports 2", "Inghilterra"),
+    ("tnt-sports-3", "TNT Sports 3", "Inghilterra"), ("tnt-sports-4", "TNT Sports 4", "Inghilterra"),
+    ("sky-sport-uno", "Sky Sport Uno", "Italia"), ("sky-sport-calcio", "Sky Sport Calcio", "Italia"),
+    ("sky-sport-arena", "Sky Sport Arena", "Italia"), ("sky-sport-basket", "Sky Sport Basket", "Italia"),
+    ("sky-sport-tennis", "Sky Sport Tennis", "Italia"), ("sky-sport-max", "Sky Sport Max", "Italia"),
+    ("sky-sport-mix", "Sky Sport Mix", "Italia"), ("sky-sport-golf", "Sky Sport Golf", "Italia"),
+    ("sky-sport-4k", "Sky Sport 4K", "Italia"), ("como-tv", "Como TV", "Italia"),
+    ("dazn-italia", "DAZN IT", "Italia"), ("rai-sport", "Rai Sport", "Italia"), ("supertennis", "SuperTennis", "Italia"),
+    ("bein-sports-1-fr", "beIN SPORTS 1 FR", "Francia"), ("bein-sports-2-fr", "beIN SPORTS 2 FR", "Francia"),
+    ("bein-sports-3-fr", "beIN SPORTS 3 FR", "Francia"),
+    ("bein-sports-max-4", "beIN SPORTS MAX 4", "Francia"), ("bein-sports-max-5", "beIN SPORTS MAX 5", "Francia"),
+    ("bein-sports-max-6", "beIN SPORTS MAX 6", "Francia"), ("bein-sports-max-7", "beIN SPORTS MAX 7", "Francia"),
+    ("bein-sports-max-8", "beIN SPORTS MAX 8", "Francia"), ("bein-sports-max-9", "beIN SPORTS MAX 9", "Francia"),
+    ("bein-sports-max-10", "beIN SPORTS MAX 10", "Francia"),
+    ("canal-plus", "Canal+", "Francia"), ("canal-plus-sport", "Canal+ Sport", "Francia"), ("canal-plus-foot", "Canal+ Foot", "Francia"),
+    ("dazn-1-es", "DAZN 1 ES", "Spagna"), ("dazn-2-es", "DAZN 2 ES", "Spagna"), ("vamos", "M+ Vamos", "Spagna"),
+    ("dazn-1-de", "DAZN 1 DE", "Germania"), ("dazn-2-de", "DAZN 2 DE", "Germania"),
+    ("sportdigital-fussball", "Sportdigital", "Germania"), ("sportdigital-fussball-2", "Sportdigital1+", "Germania"),
+    ("magentasport", "MagentaSport DE", "Germania"),
+    ("sport-tv-1", "Sport TV 1", "Portogallo"), ("sport-tv-2", "Sport TV 2", "Portogallo"),
+    ("sport-tv-3", "Sport TV 3", "Portogallo"), ("sport-tv-4", "Sport TV 4", "Portogallo"),
+    ("dazn-1-pt", "DAZN 1 PT", "Portogallo"), ("dazn-2-pt", "DAZN 2 PT", "Portogallo"),
+    ("eleven-sports-1-pl", "Eleven Sports 1 PL", "Polonia"), ("eleven-sports-2-pl", "Eleven Sports 2 PL", "Polonia"),
+    ("canal-plus-sport-pl", "Canal+ Sport PL", "Polonia"), ("polsat-sport", "Polsat Sport 1", "Polonia"),
+    ("v-sport-1-no", "V Sport 1 NO", "Norvegia"), ("v-sport-2-no", "V Sport 2 NO", "Norvegia"),
+    ("v-sport-premium", "V Sport Premium", "Svezia"), ("tv4-hockey", "TV4 Hockey", "Svezia"),
+    ("viaplay-1-urheilu", "Viaplay 1 Urheilu", "Finlandia"), ("sport-1-suomi", "Viaplay 1 Urheilu", "Finlandia"),
+    ("tv3-sport", "TV3 Sport DK", "Danimarca"),
+    ("nova-sport-1", "Nova Sport 1 CZ", "Rep. Ceca"), ("nova-sport-2", "Nova Sport 2 CZ", "Rep. Ceca"),
+    ("sport-1-cz", "Sport 1 CZ", "Rep. Ceca"), ("sport-2-cz", "Sport 2 CZ", "Rep. Ceca"),
+    ("prima-sport", "Prima SPORT", "Rep. Ceca"),
+    ("max-sport-1", "MAX Sport 1", "Bulgaria"), ("max-sport-2", "MAX Sport 2", "Bulgaria"),
+    ("digi-sport-1-ro", "Digi Sport 1", "Romania"), ("digi-sport-2-ro", "Digi Sport 2", "Romania"),
+    ("arena-premium-1", "Arena Premium 1 RS", "Serbia"), ("arena-premium-2", "Arena Premium 2 RS", "Serbia"),
+    ("sportklub-1-hr", "SportKlub 1 HR", "Croazia"), ("sportklub-1-si", "SportKlub 1 SI", "Slovenia"),
+    ("s-sport", "S Sport", "Turchia"), ("s-sport-2", "S Sport 2", "Turchia"),
+    ("trt-1", "TRT 1", "Turchia"), ("trt-spor", "TRT Spor", "Turchia"), ("ht-spor", "HT Spor", "Turchia"),
+    ("sport-5", "Sport 5", "Israele"), ("sport-5-plus", "Sport 5 Plus", "Israele"), ("sport-5-live", "Sport 5 Live", "Israele"),
+    ("bein-sports-english-1", "beIN SPORTS 1 English", "MENA"), ("bein-sports-english-2", "beIN SPORTS 2 English", "MENA"),
+    ("sky-sport-1-nz", "Sky Sport 1 NZ", "Nuova Zelanda"), ("sky-sport-2-nz", "Sky Sport 2 NZ", "Nuova Zelanda"),
+    ("tvnz-1", "TVNZ 1", "Nuova Zelanda"), ("threenow", "ThreeNow", "Nuova Zelanda"),
     ("channel-7", "Channel 7", "Australia"), ("7mate", "7mate", "Australia"),
     ("channel-9", "Channel 9", "Australia"), ("9gem", "9Gem", "Australia"),
     ("sbs", "SBS", "Australia"), ("10-bold", "10 Bold", "Australia"),
-    ("tvnz-1", "TVNZ 1", "Nuova Zelanda"), ("threenow", "ThreeNow", "Nuova Zelanda"),
-    ("como-tv", "Como TV", "Italia"),
-    ("trt-1", "TRT 1", "Turchia"), ("trt-spor", "TRT Spor", "Turchia"), ("ht-spor", "HT Spor", "Turchia"),
+    ("azteca-7", "Azteca Deportes", "Messico"), ("tv-globo", "TV Globo", "Brasile"),
+    ("sbt", "SBT", "Brasile"), ("record", "Record", "Brasile"), ("deportv", "DeporTV", "Argentina"),
     ("idman-tv", "İdman TV", "Azerbaigian"), ("cbc-sport", "CBC Sport", "Azerbaigian"),
-    ("match-tv", "Match TV", "Russia"), ("belarus-5", "Belarus 5", "Bielorussia"),
-    ("lrt-plius", "LRT Plius", "Lituania"), ("prima-sport", "Prima SPORT", "Rep. Ceca"),
-    ("bein-sports-max-4", "beIN SPORTS MAX 4", "Francia"),
-    ("bein-sports-max-5", "beIN SPORTS MAX 5", "Francia"),
-    ("nova-sport-1", "Nova Sport 1 CZ", "Rep. Ceca"),
-    ("nova-sport-2", "Nova Sport 2 CZ", "Rep. Ceca"),
-    ("tv3-sport", "TV3 Sport DK", "Danimarca"),
+    ("match-tv", "Match TV", "Russia"), ("belarus-5", "Belarus 5", "Bielorussia"), ("lrt-plius", "LRT Plius", "Lituania"),
 ]
 
 MESI_IT = {
@@ -193,7 +224,7 @@ _FR_CHANNEL_PAT: list[tuple[str, str, str]] = [
 ]
 
 _OA_TITLE_RE = re.compile(
-    r"sport (?:oggi )?in tv|calcio in tv|guida tv|sport invernali|oggi|domani|dove vedere|orari|programma|programmazione|ciclocross|sci|slalom|salto|biathlon|curling|volley|basket|rugby|cricket|hockey|supercoppa|six kings",
+    r"sport (?:oggi )?in tv|calcio in tv|guida tv|sport invernali|oggi|domani|dove vedere|orari|programma|programmazione|ciclocross|sci|slalom|salto|biathlon|curling|volley|pallavolo|superlega|serie\s*a1|champions\s*league|cev|basket|rugby|cricket|hockey|supercoppa|six kings",
     re.I,
 )
 _OA_SKIP_RE = re.compile(
@@ -234,6 +265,7 @@ _OA_CHANNEL_HINTS: list[tuple[str, str, str]] = [
     ("FIN TV", "Italia", r"\bfin\s*tv\b|fintv|waterpolo\s*channel"),
     ("FISG TV", "Italia", r"\bfisg\s*tv\b|fisgtv"),
     ("PallamanoTV", "Italia", r"pallamano\s*tv|youtube[^.,;]{0,20}(?:figh|pallamano)"),
+    ("VBTV", "Italia", r"\bvbtv\b|volleyball\s*world"),
     ("Netflix", "Italia", r"\bnetflix\b"),
     ("RSI La 2", "Svizzera", r"rsi\s*la\s*2"), ("RSI La 1", "Svizzera", r"rsi\s*la\s*1"),
     ("RSI Play", "Svizzera", r"rsi\s*play|play\s*rsi"),
@@ -409,6 +441,12 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
         if country == "Bosnia":
             return _match_pats(cfg, low, country, [(r"\bbht\s*1\b", "BHT 1"), (r"\brtrs\b", "RTRS"), (r"\bftv\b", "FTV"), (r"nova\s*bh", "Nova BH")])
         return _match_pats(cfg, low, country, [(r"tv\s*slo\s*1|slo\s*1", "TV SLO 1"), (r"tv\s*slo\s*2|slo\s*2", "TV SLO 2"), (r"rtv\s*365", "RTV 365")])
+
+    if country == "Islanda":
+        if re.search(r"(?:s[ýy]n|st[öo][ðd]\s*2)\s*sport", low):
+            m_sy = re.search(r"(?:s[ýy]n|st[öo][ðd]\s*2)\s*sport\s*([1-5])\b", low)
+            return cfg.resolve_channel(f"Sýn Sport {m_sy.group(1) if m_sy else '1'}", country="Islanda")
+        return _match_pats(cfg, low, country, [(r"r[uú]v\s*2", "RÚV 2"), (r"r[uú]v", "RÚV"), (r"\bs[ýy]n\b(?!\s*sport)|st[öo][ðd]\s*2(?!\s*sport)", "Sýn")])
 
     if country == "Israele":
         hit = _match_pats(cfg, low, country, [
@@ -598,11 +636,6 @@ def _resolve_loose_channel(cfg: AppConfig, raw_name: str, country: str) -> Chann
             (r"sports\s*tv", "Sports TV"), (r"tjk\s*tv\s*2", "TJK TV 2"), (r"tjk\s*tv", "TJK TV"),
             (r"\bs\s*sport\s*2\b", "S Sport 2"), (r"\bs\s*sport(?:\s*1)?\b", "S Sport"),
         ])
-    if country == "Islanda":
-        m_sy = re.search(r"(?:s[ýy]n|st[öo][ðd]\s*2)\s*sport\s*([1-5])\b", low)
-        if m_sy:
-            return cfg.resolve_channel(f"Sýn Sport {m_sy.group(1)}", country="Islanda")
-        return _match_pats(cfg, low, country, [(r"r[uú]v\s*2", "RÚV 2"), (r"r[uú]v", "RÚV"), (r"\bs[ýy]n\b|st[öo][ðd]\s*2", "Sýn")])
     if country == "Norvegia":
         return _match_pats(cfg, low, country, [(r"nrk\s*3", "NRK 3"), (r"pluto", "Pluto TV NO")])
     if country == "Danimarca":
@@ -964,6 +997,7 @@ async def fetch_livesportsontv(client: AsyncHttpClient, cfg: AppConfig) -> tuple
     out: list[BroadcastSighting] = []
     errs: list[str] = []
     now_et = cfg.now_local.astimezone(ET_TZ)
+    sem = asyncio.Semaphore(12)
 
     async def _one(slug: str, ch_name: str, country: str) -> list[BroadcastSighting]:
         local: list[BroadcastSighting] = []
@@ -971,7 +1005,8 @@ async def fetch_livesportsontv(client: AsyncHttpClient, cfg: AppConfig) -> tuple
         if not ch or cfg.is_channel_blocked(ch.name, ch.country):
             return local
         url = f"https://www.livesportsontv.com/channel/{slug}"
-        html = await client.get_text(url, timeout=10.0, headers={"Accept-Language": "en-US,en;q=0.9"}, impersonate=True)
+        async with sem:
+            html = await client.get_text(url, timeout=8.0, headers={"Accept-Language": "en-US,en;q=0.9"}, impersonate=True)
         if not html:
             if url in client.last_errors:
                 errs.append(client.last_errors[url])
@@ -1217,6 +1252,9 @@ async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tupl
     rss_urls = (
         "https://www.sportface.it/feed/",
         "https://www.volleynews.it/feed/",
+        "https://www.ivolleymagazine.it/feed/",
+        "https://www.legavolley.it/feed/",
+        "https://www.legavolleyfemminile.it/feed/",
         "https://sport.periodicodaily.com/feed/",
         "https://news.google.com/rss/search?q=" + quote_plus('site:goal.com/it "Guida TV" "COMO TV" OR SPORTITALIA when:2d') + "&hl=it&gl=IT&ceid=IT:it",
     )
@@ -1238,14 +1276,20 @@ async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tupl
         for it in root.findall("./channel/item")[:30]:
             tit = html_lib.unescape(it.findtext("title") or "")
             link = (it.findtext("link") or "").strip().split("#")[0]
-            if not link or link in seen_u or not _OA_TITLE_RE.search(tit) or not re.search(r"in\s+tv|guida\s+tv|programma|programmazione|dirette|dove\s+veder|palinsesto", tit, re.I):
+            if not link or link in seen_u:
+                continue
+            low_lnk = link.lower()
+            is_volley_feed = any(k in low_lnk for k in ("volleynews.it", "ivolleymagazine.it", "legavolley.it", "legavolleyfemminile.it"))
+            if not _OA_TITLE_RE.search(tit):
+                continue
+            if not is_volley_feed and not re.search(r"in\s+tv|guida\s+tv|programma|programmazione|dirette|dove\s+veder|palinsesto", tit, re.I):
                 continue
             try:
                 pub_dt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(cfg.display_tz)
             except Exception:
                 continue
-            is_vn, is_goal = "volleynews.it" in link.lower(), ("goal.com" in link.lower() or "guida tv" in tit.lower())
-            if (cfg.now_local.date() - pub_dt.date()).days > (4 if is_vn else 2):
+            is_goal = "goal.com" in low_lnk or "guida tv" in tit.lower()
+            if (cfg.now_local.date() - pub_dt.date()).days > (4 if is_volley_feed else 2):
                 continue
             m_d = _IT_DATE_RE.search(tit.lower())
             art_date = pub_dt.date()
@@ -1256,10 +1300,10 @@ async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tupl
                     art_date = date(yr, m_num, int(m_d.group(1)))
                 except ValueError:
                     pass
-            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()) and not is_vn and not is_goal:
+            if not (cfg.window_start_local.date() <= art_date <= cfg.window_end_local.date()) and not is_volley_feed and not is_goal:
                 continue
             seen_u.add(link)
-            articles.append((link, art_date, it.findtext("c:encoded", namespaces=ns) or "", not is_vn))
+            articles.append((link, art_date, it.findtext("c:encoded", namespaces=ns) or "", not is_volley_feed))
     for base_url, html in zip(index_urls, idx_htmls):
         if not isinstance(html, str) or len(html) < 400:
             continue
@@ -1281,7 +1325,7 @@ async def fetch_it_extra_guides(client: AsyncHttpClient, cfg: AppConfig) -> tupl
                 continue
             seen_u.add(href)
             articles.append((href, art_date, "", "goal.com" not in href.lower()))
-    filled = await asyncio.gather(*(_fill_it(client, *a) for a in articles[:16]), return_exceptions=True)
+    filled = await asyncio.gather(*(_fill_it(client, *a) for a in articles[:20]), return_exceptions=True)
     for res in filled:
         if isinstance(res, tuple):
             out.extend(_parse_italian_guide_html(cfg, res[0], res[1], "it_extra_guides", require_verified_date=res[2]))
