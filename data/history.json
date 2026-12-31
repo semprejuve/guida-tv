@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T10:46:25.455884Z",
+  "updated_at_utc": "2026-12-31T10:48:55.442861Z",
   "retention_days": 30,
-  "count": 820,
+  "count": 822,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -2972,6 +2972,10 @@
       "start_utc": "2027-01-02T10:25:00Z"
     },
     {
+      "sig": "biathlon & fondo|biathlonpokljukamen10kmsprint|m_spri",
+      "start_utc": "2027-01-02T10:25:00Z"
+    },
+    {
       "sig": "calcio|cagliari-genoa|",
       "start_utc": "2027-01-02T11:30:00Z"
     },
@@ -3013,6 +3017,10 @@
     },
     {
       "sig": "biathlon & fondo|biathlonbiathlonpokljukawomen75kmsprint|spri_w",
+      "start_utc": "2027-01-02T13:10:00Z"
+    },
+    {
+      "sig": "biathlon & fondo|biathlonpokljukawomen75kmsprint|spri_w",
       "start_utc": "2027-01-02T13:10:00Z"
     },
     {
