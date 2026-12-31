@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T21:29:01.050502Z",
+  "generated_at_utc": "2026-12-31T21:31:15.225646Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -5372,6 +5372,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5534,6 +5540,12 @@
         },
         {
           "channel_id": "belgio_play_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -6079,6 +6091,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6494,6 +6512,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_1_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "brasile_cazetv_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -6669,6 +6693,18 @@
         {
           "channel_id": "austria_sky_sport_austria_1",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_sport_4_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bulgaria_nova_bg",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -7788,6 +7824,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "brasile_cazetv_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -8050,6 +8092,12 @@
         },
         {
           "channel_id": "belgio_play_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -8710,6 +8758,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "brasile_sportynet_youtube",
           "tier": "free",
           "pre_game_min": 0,
@@ -8978,6 +9032,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -9442,6 +9502,12 @@
         },
         {
           "channel_id": "brasile_cazetv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bulgaria_nova_bg",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
