@@ -1360,7 +1360,7 @@ countries:
       "A Sports": {tier: free, sport_only: true, link: "https://a-sports.tv/", aliases: ["a sports hd", "ary a sports", "ary zap"]}
       "Tamasha": {tier: free, sport_only: true, link: "https://tamashaweb.com/", aliases: ["tamasha web", "tamasha pk"]}
       "tapmad": {tier: free, sport_only: true, link: "https://www.tapmad.com/", aliases: ["tapmad pk"]}
-      "myco": {tier: free, sport_only: true, link: "https://myco.io/"}
+      "myco": {tier: pay, sport_only: true, link: "https://myco.io/"}
 
   Bangladesh:
     tz: "Asia/Dhaka"
