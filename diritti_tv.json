@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 00:21",
-  "totale": 32,
+  "aggiornato": "01/01/2027 00:25",
+  "totale": 30,
   "notizie": [
     {
       "titolo": "MBC Shahid guida il mercato dello streaming saudita mentre Netflix guadagna terreno: SCOP",
@@ -118,18 +118,18 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Serie B 2026/27 - Diretta LaB Channel 19a Giornata Palinsesto e Telecronisti (Prime Video / OneFootball)",
+      "titolo": "Serie B 2026/27 - Diretta DAZN 19a Giornata: Palinsesto e Telecronisti",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQjZmUGpkUEVtRGUtal9qVmI3VF9wVEd3cllQSXJ0R1FqdjE1UVl5RVl0UWY0OHZzd2Q1ZFRzU1YwM0RIOU1zVGZUWDYzTzRMWUx6NTJYY0FUbXk0UHBPaVgtNV9TNy1YUnpZUnhmdHF0MXF5dnYzTmE3Vlo0NFdJTmZaV1ZaczFnSW1GLWRGWktnbHJfblZIX01YOFRwZFpyazRuQVI3QXNuTUJQZ2tnT0xDakJ6M1NGRGttLVVHNjlncnhfX3Q0RGZrRWl1eV9JSDVZenFZT2VGQ1U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb212SVEwZ3pHTXpoZkF0Z2J4YUxTUTdFVWJDd1UtUWdxSkVQdTZib0VFeFpReXhzTWotTEYta3hFaU5ydnNGSUpKcTRJM1FzbUlXM21rVGRlQ19qUl9NdWtyVUNYM1lEZHBrdEk4M1ZzN1A3UUdZUXJ0UVR3X01OS2hRc1RoSXNNRGRxVUphMlROTkV0TW9vU2hMM1hlaVpXYVZ2Y2c0TFJsT1R1RjFfNw?oc=5",
       "fonte": "Digital-News.it",
       "categoria": "IT",
       "italia": true,
       "data_str": "27/12/2026",
-      "ora_str": "11:02",
-      "ts": 1798365720,
+      "ora_str": "10:53",
+      "ts": 1798365180,
       "canali": [
-        "Prime Video"
+        "DAZN"
       ],
       "lingua": "IT"
     },
@@ -144,36 +144,6 @@
       "data_str": "24/12/2026",
       "ora_str": "12:01",
       "ts": 1798110094,
-      "canali": [],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN valuta la vendita e le partnership poiché le commissioni sui diritti comportano forti perdite",
-      "titolo_orig": "DAZN weighs sale and partnerships as rights fees drive steep losses",
-      "riassunto": "Secondo quanto riferito, il servizio di streaming sportivo internazionale DAZN sta esplorando una vendita definitiva, una fusione o molteplici partnership commerciali strategiche poiché i costi crescenti dei diritti sportivi continuano a superare le entrate degli abbonamenti.",
-      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
-      "fonte": "Sportcal",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:47",
-      "ts": 1798105652,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "EuroLeague nets \"il più grande accordo commerciale\" mentre Skai ottiene i diritti in Grecia",
-      "titolo_orig": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
-      "riassunto": "Euroleague Basketball si è assicurata il “più grande scambio della sua storia” dopo aver siglato un accordo a lungo termine sui diritti TV e media con l’emittente greca Skai per le sue principali competizioni per club della stagione 2028-29.",
-      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
-      "fonte": "Sportcal",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:44",
-      "ts": 1798105484,
       "canali": [],
       "lingua": "Tradotta IT"
     },
