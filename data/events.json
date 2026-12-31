@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:54:49.032294Z",
+  "generated_at_utc": "2026-12-31T20:57:06.713631Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 149,
@@ -3886,7 +3886,7 @@
         },
         {
           "channel_id": "pakistan_myco",
-          "tier": "free",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5245,7 +5245,7 @@
         },
         {
           "channel_id": "pakistan_myco",
-          "tier": "free",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6129,7 +6129,7 @@
         },
         {
           "channel_id": "pakistan_myco",
-          "tier": "free",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6290,7 +6290,7 @@
         },
         {
           "channel_id": "pakistan_myco",
-          "tier": "free",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6487,7 +6487,7 @@
         },
         {
           "channel_id": "pakistan_myco",
-          "tier": "free",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
