@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:04",
+  "aggiornato": "31/12/2026 23:08",
   "totale": 54,
   "notizie": [
     {
@@ -300,6 +300,19 @@
       "ora_str": "09:40",
       "ts": 1798706400,
       "lingua": "EN"
+    },
+    {
+      "titolo": "NBA - News, Risultati, Stats e Lineups",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5BaEU3TWY1WU9ES2RQRTNFQjBpRlJXYi0wdTAyZnVsZEcxdjhjUG9iWnFYdm0tMXRmZkZoU3c0elFTamxp?oc=5",
+      "fonte": "Dunkest",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "09:13",
+      "ts": 1798704806,
+      "lingua": "IT"
     },
     {
       "titolo": "A Mike Brown non è piaciuto il “sorrisino” dell'arbitro",
@@ -677,19 +690,6 @@
       "ora_str": "18:20",
       "ts": 1798478426,
       "lingua": "EN"
-    },
-    {
-      "titolo": "NBA - News, Risultati, Stats e Lineups",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5BaEU3TWY1WU9ES2RQRTNFQjBpRlJXYi0wdTAyZnVsZEcxdjhjUG9iWnFYdm0tMXRmZkZoU3c0elFTamxp?oc=5",
-      "fonte": "Dunkest",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "09:00",
-      "ts": 1798444800,
-      "lingua": "IT"
     },
     {
       "titolo": "Sunday Notes: Parker Messick Plays His Bullpen Sessions By Ear",

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:04",
+  "aggiornato": "31/12/2026 23:08",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798754652,
+      "ts": 1798754877,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798754642,
+      "ts": 1798754867,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798754632,
+      "ts": 1798754857,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798754622,
+      "ts": 1798754847,
       "lingua": "IT"
+    },
+    {
+      "titolo": "DJ Moore, Dawson Knox remain out of Bills' practice",
+      "titolo_orig": "",
+      "riassunto": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice. Moore avoided a serious injury in last Friday's win over the Broncos, but it seems likely the Bills will take a deliberate approach in his return to ensure he's healthy for the postseason. The Bills can clinch the No.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:04",
+      "ts": 1798754696,
+      "lingua": "EN"
     },
     {
       "titolo": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
@@ -126,20 +140,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:13",
       "ts": 1798751613,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
-      "titolo_orig": "",
-      "riassunto": "Bud Dupree is set to make his Bengals debut on Thursday night. Cincinnati has elevated Dupree to the active roster for the Week 17 matchup against Baltimore. Dupree just joined the Bengals’ practice squad on Sunday after being released by the Chargers earlier this month.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:13",
-      "ts": 1798751580,
       "lingua": "EN"
     },
     {

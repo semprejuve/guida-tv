@@ -1,7 +1,55 @@
 {
-  "aggiornato": "31/12/2026 23:03",
-  "totale": 11,
+  "aggiornato": "31/12/2026 23:07",
+  "totale": 35,
   "notizie": [
+    {
+      "titolo": "Was Netflix’s Christmas win over Fox the day sports viewership crossed the Rubicon?",
+      "titolo_orig": "",
+      "riassunto": ", and also include the audience watching simulcasts on local affiliates in the home markets of competing teams. But to beat Fox’s primetime game by the margin it did sends a clear message: Major streaming services like Netflix can compete with the legacy broadcasters on reach. And there was no better time for Netflix to notch such a big win.",
+      "url": "https://awfulannouncing.com/ratings/netflix-christmas-day-win-fox-sports-viewership-crossed-rubicon.html",
+      "fonte": "Awful Announcing",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "17:00",
+      "ts": 1798732838,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Netflix Builds World Cup Momentum With Record NFL Viewership",
+      "titolo_orig": "",
+      "riassunto": "Netflix’s record-setting viewership for its Christmas Day NFL doubleheader provides the streaming giant a critical dose of momentum heading into its upcoming coverage of the FIFA men’s and women’s World Cups.",
+      "url": "https://frontofficesports.com/article/netflix-builds-world-cup-momentum-with-record-nfl-viewership/",
+      "fonte": "Front Office Sports",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "16:56",
+      "ts": 1798732568,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "MBC Shahid leads Saudi streaming market as Netflix gains ground: SCOP",
+      "titolo_orig": "",
+      "riassunto": "Arabic streaming platform MBC Shahid has maintained its position as Saudi Arabia’s most preferred video-on-demand (VoD) platform, although its lead over Netflix has narrowed significantly, according to a new study published by the Saudi Centre for Opinion Polling (SCOP) on December 27, 2026.",
+      "url": "https://www.broadcastprome.com/news/mbc-shahid-leads-saudi-streaming-market-as-netflix-gains-ground-scop/",
+      "fonte": "BroadcastPro ME",
+      "categoria": "MENA_AFRICA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "06:30",
+      "ts": 1798695059,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "EN"
+    },
     {
       "titolo": "JioStar finalises sale of seven channels to Rahul Johri-led consortium",
       "titolo_orig": "",
@@ -13,8 +61,40 @@
       "data_str": "31/12/2026",
       "ora_str": "06:16",
       "ts": 1798694177,
+      "canali": [
+        "JioStar / DD Sports"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Netflix blows by expectations with massive Christmas NFL audiences",
+      "titolo_orig": "",
+      "riassunto": "The debate over sports on streaming services now has a new data point, as Netflix delivered the largest Christmas Day NFL audience on record.",
+      "url": "https://www.sportsmediawatch.com/2026/12/netflix-christmas-nfl-audience-record-bills-broncos-packers-bears-tops-fox/",
+      "fonte": "Sports Media Watch",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "00:37",
+      "ts": 1798673868,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Why All NFL Regular-Season Games Are Now TV Free Agents",
+      "titolo_orig": "",
+      "riassunto": "Before Sunday’s Seahawks at Panthers, some NFL viewers may do a double take when they realize the game will be televised on CBS, not Fox. After all, the game pits two NFC teams against each other, and CBS controls the media rights to the league’s AFC TV package. Similarly, some viewers were flummoxed on Dec.",
+      "url": "https://frontofficesports.com/article/all-nfl-regular-season-games-tv-free-agents/",
+      "fonte": "Front Office Sports",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "19:19",
+      "ts": 1798654793,
       "canali": [],
-      "lingua": "Tradotta IT"
+      "lingua": "EN"
     },
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
@@ -32,7 +112,24 @@
         "ESPN",
         "Premier Sports"
       ],
-      "lingua": "Tradotta IT"
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Disney+ and Premier Sports agree to share all LaLiga matches in UK and Ireland",
+      "titolo_orig": "",
+      "riassunto": "Disney+ has struck a sublicensing agreement with Premier Sports that will give both platforms access to every LaLiga fixture in the UK and Ireland from January 2027.",
+      "url": "https://www.broadbandtvnews.com/2026/12/30/disney-and-premier-sports-agree-to-share-all-laliga-matches-in-uk-and-ireland/",
+      "fonte": "Broadband TV News",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "11:51",
+      "ts": 1798627910,
+      "canali": [
+        "Disney+",
+        "Premier Sports"
+      ],
+      "lingua": "EN"
     },
     {
       "titolo": "StarzPlay and Thmanyah strike Serie A broadcasting deal",
@@ -40,7 +137,7 @@
       "riassunto": "StarzPlay has entered into a strategic partnership with Saudi media company Thmanyah, granting it a licence to broadcast Italy’s Serie A football competition in Saudi Arabia and Bahrain, expanding the league’s distribution across the Middle East.",
       "url": "https://www.broadcastprome.com/news/starzplay-and-thmanyah-strike-serie-a-broadcasting-deal/",
       "fonte": "BroadcastPro ME",
-      "categoria": "MENA_AFRICA",
+      "categoria": "IT",
       "italia": true,
       "data_str": "30/12/2026",
       "ora_str": "09:41",
@@ -48,23 +145,7 @@
       "canali": [
         "StarzPlay / Thmanyah"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN weighs strategic partnerships and IPO as it reassesses global expansion",
-      "titolo_orig": "",
-      "riassunto": "The global sports streaming platform, DAZN, is exploring a range of strategic options, including a potential sale, merger, commercial partnerships and an initial public offering (IPO), as mounting sports rights expenditure and operating losses put pressure on its business model.",
-      "url": "https://sportsmintmedia.com/dazn-weighs-strategic-partnerships-and-ipo-as-it-reassesses-global-expansion/",
-      "fonte": "SportsMint Media",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "06:30",
-      "ts": 1798608600,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "Tradotta IT"
+      "lingua": "EN"
     },
     {
       "titolo": "Outgoing WNBA commissioner: League’s media rights not undervalued",
@@ -72,73 +153,362 @@
       "riassunto": "The departing WNBA commissioner is pushing back against suggestions that the league has been short-changed by its media rights deals. In an interview with Annie Costabile of The Athletic published Tuesday, outgoing WNBA commissioner Cathy Engelbert said it is a “false narrative” to suggest that the league’s media rights are undervalued.",
       "url": "https://www.sportsmediawatch.com/2026/12/wnba-commissioner-media-rights-not-undervalued/",
       "fonte": "Sports Media Watch",
-      "categoria": "MEDIA",
+      "categoria": "USA_CAN",
       "italia": false,
       "data_str": "30/12/2026",
       "ora_str": "05:34",
       "ts": 1798605291,
       "canali": [],
-      "lingua": "Tradotta IT"
+      "lingua": "EN"
     },
     {
-      "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
+      "titolo": "Harry Potter drives record HBO Max sign-ups with 46.8 million global viewers",
       "titolo_orig": "",
-      "riassunto": "Tre ordini del giorno presentati alla legge di Bilancio da Claudio Lotito e Dario Damiani chiedono al governo di valutare una proroga biennale dei contratti audiovisivi, con un accordo da siglare entro giugno 2027 e garanzie economiche precise La Serie A punta a estendere di due stagioni i contratti televisivi in corso senza passare da una nuova...",
-      "url": "https://www.digital-news.it/news/economia/55341/diritti-tv-serie-a-lotito-propone-il-rinnovo-con-dazn-fino-al-2031-senza-nuova-asta",
-      "fonte": "Digital-News",
-      "categoria": "IT",
-      "italia": true,
+      "riassunto": "HBO Max has recorded its biggest-ever 24-hour increase in subscriber sign-ups following the Christmas Day premiere of Harry Potter and the Philosopher’s Stone. Parent company Skydance said millions of subscribers joined the streaming service over the Christmas weekend, although it has not disclosed an exact figure.",
+      "url": "https://www.broadbandtvnews.com/2026/12/29/harry-potter-drives-record-hbo-max-sign-ups-with-46-8-million-global-viewers/",
+      "fonte": "Broadband TV News",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "15:46",
+      "ts": 1798555611,
+      "canali": [
+        "HBO Max"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Monday Musings: The Word of the Year in Sports Media",
+      "titolo_orig": "",
+      "riassunto": "If there is a single word that has recurred throughout sports media executives’ various public statements this year, it may be ‘disciplined’ — as in, a commitment to being ‘disciplined’ in the pursuit of sports rights. For most of recent history, it would have been fair to tune out such claims of fiscal responsibility.",
+      "url": "https://www.sportsmediawatch.com/2026/12/monday-musings-word-year-discipline-sports-rights/",
+      "fonte": "Sports Media Watch",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "05:59",
+      "ts": 1798520358,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "CBS college football studio joining TNT crew for CFP",
+      "titolo_orig": "",
+      "riassunto": "The merger of CBS Sports and TNT Sports will enter a new stage this week as both networks’ college football studio teams will be on-site for the CFP.",
+      "url": "https://www.sportsmediawatch.com/2026/12/cbs-college-football-studio-joining-tnt-cfp-skydance/",
+      "fonte": "Sports Media Watch",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "00:39",
+      "ts": 1798501154,
+      "canali": [
+        "TNT Sports",
+        "CBS Sports / Golazo"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Nuggets Cut DeMar DeRozan Days After He Removed Himself From Game",
+      "titolo_orig": "",
+      "riassunto": "The Nuggets’ DeMar DeRozan experiment is over after just 26 games. Denver is parting ways with the six-time All-Star, according to ESPN, just four months after signing him to a one-year deal worth $3.9 million.",
+      "url": "https://frontofficesports.com/article/nuggets-cut-demar-derozan-removed-himself-game/",
+      "fonte": "Front Office Sports",
+      "categoria": "MEDIA",
+      "italia": false,
       "data_str": "28/12/2026",
-      "ora_str": "16:21",
-      "ts": 1798471260,
+      "ora_str": "21:43",
+      "ts": 1798490612,
+      "canali": [
+        "ESPN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "On the Air: Five years after his passing, John Madden’s legacy endures",
+      "titolo_orig": "",
+      "riassunto": "Sunday, February 3, 2002, marked the final broadcast for sports television’s most celebrated duo — Pat Summerall and John Madden. After the New England Patriots’ improbable last-second Super Bowl victory over the high-powered St.",
+      "url": "https://www.sportsmediawatch.com/2026/12/on-the-air-john-madden-retrospective-five-years-after-passing/",
+      "fonte": "Sports Media Watch",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "13:00",
+      "ts": 1798372836,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "ESPN Is Shaking Up Its TGL Broadcast Team Ahead of Season 3",
+      "titolo_orig": "",
+      "riassunto": "As Tiger Woods tees it up in TGL’s season-opening doubleheader on ESPN and ABC on Sunday, the indoor golf league’s broadcasting team is getting a fresh look.",
+      "url": "https://frontofficesports.com/article/espn-is-shaking-up-its-tgl-broadcast-team-ahead-of-season-3/",
+      "fonte": "Front Office Sports",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "15:00",
+      "ts": 1798293600,
+      "canali": [
+        "ESPN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jaylen Brown’s Anta Deal Adds to NBA Sneaker Shake-Up",
+      "titolo_orig": "",
+      "riassunto": "Jaylen Brown just added another layer to a week full of NBA sneaker news. The Sixers star has signed a deal with Chinese sneaker brand Anta, according to ESPN. The company will allow Brown to continue operating 741, his personal brand, and give it a global footprint.",
+      "url": "https://frontofficesports.com/article/jaylen-browns-anta-deal-adds-to-nba-sneaker-shake-up/",
+      "fonte": "Front Office Sports",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "20:01",
+      "ts": 1798138882,
+      "canali": [
+        "ESPN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Aikman’s Criticism of NFL Officials Didn’t Violate ‘Brady Rules’",
+      "titolo_orig": "",
+      "riassunto": "Troy Aikman’s sharp criticism of the officiating during ESPN’s broadcast Monday night of the Patriots-Chiefs game did not violate the NFL’s restrictions that apply to Tom Brady and Aikman. A source told Front Office Sports on Thursday that there is “no issue” with Aikman’s on-air comments Monday.",
+      "url": "https://frontofficesports.com/article/aikmans-criticism-of-nfl-officials-didnt-violate-brady-rules/",
+      "fonte": "Front Office Sports",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "19:05",
+      "ts": 1798135517,
+      "canali": [
+        "ESPN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Lakers Sued by Charter Over $200M Annual TV Deal",
+      "titolo_orig": "",
+      "riassunto": "Charter Communications and three affiliated companies, including Spectrum SportsNet, are suing the Lakers a week after the team declared it must pay the remainder of its $200 million annual broadcasting deal.",
+      "url": "https://frontofficesports.com/article/lakers-sued-by-charter-over-200m-annual-tv-deal/",
+      "fonte": "Front Office Sports",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "18:36",
+      "ts": 1798133766,
+      "canali": [
+        "CBC / TSN / Sportsnet"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Canal+ to pass on VAT increase to French subscribers",
+      "titolo_orig": "",
+      "riassunto": "Canal+ has begun informing subscribers in France of an increase in subscription prices from 1 February 2027 following the government’s decision to double VAT on pay-TV services.",
+      "url": "https://www.broadbandtvnews.com/2026/12/24/canal-to-pass-on-vat-increase-to-french-subscribers/",
+      "fonte": "Broadband TV News",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "12:01",
+      "ts": 1798110094,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "titolo_orig": "",
+      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
       "canali": [
         "DAZN"
       ],
-      "lingua": "IT"
+      "lingua": "EN"
     },
     {
-      "titolo": "NFL tackles Japanese market with Abema free-to-air deal ahead of Super Bowl",
+      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
       "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHJPemRXM2d1cmN1ejFTWnl1Si1KSzMwWEVQTFV4S1l2MmsyUXkzeS1xc2hVRUlIMkZhVVpEOUt2OWI4LXNoeU5LOW1xSmt5S05mSUMzVVNrcGlXcVVFbUp6bkktQ3ZyUkxEYmhaUlY2MFdEV3ByS0hxM3MwSXItbnV5VG5ZdnZQMU14YlBObFZlS2ViZFl2YmpBREI5QkI0YzdjbFM2aDE4Zw?oc=5",
+      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
       "fonte": "Sportcal",
-      "categoria": "ASIA",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Telenet secures Belgian Premier League rights through 2032",
+      "titolo_orig": "",
+      "riassunto": "Telenet, the Belgian telecoms and media company, has extended its exclusive domestic rights agreement for English soccer’s top-tier Premier League through the 2031-32 season.",
+      "url": "https://www.sportcal.com/media/telenet-secures-belgian-premier-league-rights-through-2032/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "08:39",
+      "ts": 1798097991,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "DAZN reportedly exploring potential sale",
+      "titolo_orig": "",
+      "riassunto": "DAZN is exploring a sale as one of its potential “strategic options” moving forward, according to a report by Elvira Pollina, Amy-Jo Crowley and Milanna Vinn of Reuters.",
+      "url": "https://www.sportsmediawatch.com/2026/12/dazn-report-potential-sale/",
+      "fonte": "Sports Media Watch",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "23:49",
+      "ts": 1798066194,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Blavatnik to acquire Versant stake from Comcast chief Roberts",
+      "titolo_orig": "",
+      "riassunto": "UK-based billionaire Len Blavatnik, owner of global sports streaming service DAZN, is set to acquire a minority stake in US media group Versant through his holding company Access Industries.",
+      "url": "https://www.sportcal.com/news/blavatnik-to-acquire-versant-stake-from-comcast-chief-roberts/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "14:38",
+      "ts": 1798033113,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Las Vegas lands NBA expansion franchise in US$13bn deal",
+      "titolo_orig": "",
+      "riassunto": "League’s 31st team will debut in 2029 as Nancy and Bill Laurie win race for new franchise.",
+      "url": "https://www.sportspro.com/news/nba-expansion-las-vegas-franchise-december-2026/",
+      "fonte": "SportsPro",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "13:55",
+      "ts": 1798030519,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "LaLiga TV rolls out in South Africa with OneFootball, Vodacom distribution",
+      "titolo_orig": "",
+      "riassunto": "Spanish soccer’s elite LaLiga will now be available in South Africa after the league struck a deal with the OneFootball platform and regional telecoms operator Vodacom to carry its direct-to-consumer offering.",
+      "url": "https://www.sportcal.com/news/laliga-tv-rolls-out-in-south-africa-with-onefootball-vodacom-distribution/",
+      "fonte": "Sportcal",
+      "categoria": "MENA_AFRICA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "13:31",
+      "ts": 1798029060,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Big West nets six-year ESPN media rights extension through 2033",
+      "titolo_orig": "",
+      "riassunto": "The Big West, the US collegiate athletic conference, has secured a six-year media rights extension with Disney-owned sports broadcaster ESPN, running through the 2032–33 academic season.",
+      "url": "https://www.sportcal.com/news/big-west-nets-six-year-espn-media-rights-extension-through-2033/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "13:30",
+      "ts": 1798029031,
+      "canali": [
+        "ESPN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "NBA confirms sale of Las Vegas expansion franchise, to join in 2029-30",
+      "titolo_orig": "",
+      "riassunto": "The NBA has confirmed that an expansion team in Las Vegas has been sold to a consortium led by Nancy Walton Laurie and Bill Laurie.",
+      "url": "https://www.sportcal.com/news/nba-confirms-sale-of-las-vegas-expansion-franchise-to-join-in-2029-30/",
+      "fonte": "Sportcal",
+      "categoria": "USA_CAN",
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "12:13",
+      "ts": 1798024398,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "The potential effects of the PCSA on college sports broadcasting",
+      "titolo_orig": "",
+      "riassunto": "With just over a minute left in regulation Saturday night, Texas Tech QB Thomas Castellanos — armed with the ball and a temporary restraining order in hand — threw a deep pass towards the left sideline that was intercepted by Miami’s JJ Dunnigan.",
+      "url": "https://www.sportsmediawatch.com/2026/12/protect-college-sports-act-explainer-media-rights/",
+      "fonte": "Sports Media Watch",
+      "categoria": "MEDIA",
       "italia": false,
       "data_str": "22/12/2026",
-      "ora_str": "15:49",
-      "ts": 1797950969,
-      "canali": [
-        "ABEMA (JP)"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Avanza la pista Avenue Capital per i diritti tv esteri della Serie A",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fb2VKZENzcFFJdl9ySXVMcmNpc0EtU1U4X2FDR0Z4dUNYU2o1dndsUjYxVG55UmxJWjIyTENnQTloRExNWm1LS3B4aXJiUlljaHlBV1VDOWczVHNtdzFQeDRLMnUtejJEeXl3cHVKREl6dnFZZWFDUjB4WGpzNU0?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "17/12/2026",
-      "ora_str": "09:57",
-      "ts": 1797497842,
+      "ora_str": "04:37",
+      "ts": 1797910652,
       "canali": [],
-      "lingua": "IT"
+      "lingua": "EN"
     },
     {
-      "titolo": "Il Benfica porta in tribunale la Liga portoghese per la centralizzazione dei diritti tv",
+      "titolo": "How will Netflix’s World Cup coup reshape the US sports rights market?",
       "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk1UWDZlZTNYcTU5RHFTdWtjXy1hTXVBZEY0RVVvRjlRYjNPdXNhWHRpRk9TT2xBbzZfTFBlZUZJQ0lqakpKTkcxSDJ4NzhYY1lCMTRjczQ2cEF4ZHkybnYzOVdlYlVLOHlxdGg1ZkZINW52VGEwWXRjcFRWNDM5ck05QllXNU1aeW5iWmNXcnc?oc=5",
-      "fonte": "Calcio e Finanza",
-      "categoria": "IT",
+      "riassunto": "An exclusive deal for the US rights to the men’s Fifa World Cup in 2030 and 2034 – reportedly worth up to US$4 billion – is the biggest live sports move yet from Netflix. Is this a signal that the global streaming leader is now a major contender for premium local rights?",
+      "url": "https://www.sportspro.com/analysis/broadcast-ott/netflix-world-cup-media-rights-2030-2034-usa-fifa-fox-streaming/",
+      "fonte": "SportsPro",
+      "categoria": "COPPE",
       "italia": false,
-      "data_str": "10/12/2026",
-      "ora_str": "11:50",
-      "ts": 1796899822,
+      "data_str": "18/12/2026",
+      "ora_str": "18:29",
+      "ts": 1797614961,
+      "canali": [
+        "Netflix"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "2026 in review: The sports business year in deals",
+      "titolo_orig": "",
+      "riassunto": "From record team sales to streamers like Disney+ moving deeper into sport, SportsPro takes a month-by-month look back at the media rights deals, sponsorships and acquisitions that dominated the headlines in 2026.",
+      "url": "https://www.sportspro.com/features/finance-investment/2026-sports-sponsorship-tv-rights-takeover-deals-lakers-dazn-wbd-paramount-wnba-seahawks/",
+      "fonte": "SportsPro",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "11:05",
+      "ts": 1797501944,
+      "canali": [
+        "Disney+"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Open goal: how sponsors can get more from their sports rights",
+      "titolo_orig": "",
+      "riassunto": "Getty Images’ Jacqueline Bourke explains how sponsors can use their access to create content fans really want",
+      "url": "https://www.sportbusiness.com/2026/12/open-goal-how-sponsors-can-get-more-from-their-sports-rights/?utm_source=rss&utm_medium=rss&utm_campaign=open-goal-how-sponsors-can-get-more-from-their-sports-rights",
+      "fonte": "SportBusiness",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "17/12/2026",
+      "ora_str": "10:38",
+      "ts": 1797500307,
       "canali": [],
-      "lingua": "IT"
+      "lingua": "EN"
     },
     {
       "titolo": "Why Ligue 1 struck €1.5bn BeIN Sports rights deal and what it means for French soccer",
@@ -154,7 +524,7 @@
       "canali": [
         "beIN Sports"
       ],
-      "lingua": "Tradotta IT"
+      "lingua": "EN"
     },
     {
       "titolo": "Concacaf Champions Cup embraces new direction with CBS Sports",
@@ -162,13 +532,15 @@
       "riassunto": "The new rights deal represents the next step for a competition that is building real commercial momentum.",
       "url": "https://www.sportbusiness.com/2026/12/concacaf-champions-cup-embraces-new-direction-with-cbs-sports/?utm_source=rss&utm_medium=rss&utm_campaign=concacaf-champions-cup-embraces-new-direction-with-cbs-sports",
       "fonte": "SportBusiness",
-      "categoria": "COPPE",
+      "categoria": "MEDIA",
       "italia": false,
       "data_str": "07/12/2026",
       "ora_str": "11:12",
       "ts": 1796638374,
-      "canali": [],
-      "lingua": "Tradotta IT"
+      "canali": [
+        "CBS Sports / Golazo"
+      ],
+      "lingua": "EN"
     }
   ]
 }
