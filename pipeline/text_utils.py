@@ -307,7 +307,7 @@ _TRAILING_LIVE_TAG_RE = re.compile(
 )
 
 _PHRASES_IT: list[tuple[str, str]] = [
-    (r"\b(?:sporza|rechtstreeks|live|en\s+direct|în\s+direct|suora\s+l[äa]hetys|canl[ıi]\s+yay[ıi]n)\s*:?\s*", ""),
+    (r"\b(?:sporza|rechtstreeks|live)\s*:\s*|\b(?:en\s+direct|în\s+direct|suora\s+l[äa]hetys|canl[ıi]\s+yay[ıi]n)\b\s*:?\s*", ""),
     (r"\bameri[čc]ki\s+(?:fudbal|calcio)\b|\bamerick[ýy]\s+(?:fotbal|calcio)\b|\bfootball\s+am[ée]ricain\b|\bamerikkalainen\s+jalkapallo\b", "Football Americano"),
     (r"\bveldrijden\b", "Ciclocross"), (r"\bwielrennen\b", "Ciclismo"),
     (r"\bvoetbal\b|\bfotbal\b|\bfutbal\b|\bfudbal\b|\bnogomet\b|\bpi[łl]ka\s+no[żz]na\b|\bjalkapallo\b|\bfotbol\b|\bfutbol\b|\bכדורגל\b", "Calcio"),
@@ -463,6 +463,14 @@ _SOCCER_DIV_GUARD_RE = re.compile(
 _CYMRU_CLUBS_RE = re.compile(
     r"\b(?:cardiff\s+met|barry\s+town|new\s+saints|penybont|connah'?s\s+quay|caernarfon|"
     r"bala\s+town|haverfordwest|newtown|flint\s+town|colwyn\s+bay|llanelli|briton\s+ferry)\b",
+    re.I,
+)
+
+_ISRAELI_LEAGUE_CLUBS_RE = re.compile(
+    r"\b(?:maccabi\s+haifa|maccabi\s+netanya|maccabi\s+petach\s+tikva|maccabi\s+bnei\s+reineh|"
+    r"bnei\s+sakhnin|beitar\s+jerusalem|hapoel\s+haifa|hapoel\s+jerusalem|hapoel\s+beer\s+sheva|"
+    r"hapoel\s+hadera|hapoel\s+ironi\s+kiryat\s+shmona|ironi\s+tiberias|hapoel\s+ramat\s+gan|"
+    r"ms\s+ashdod|bnei\s+yehuda|hapoel\s+kfar\s+saba|hapoel\s+raanana|hapoel\s+afula|maccabi\s+herzliya)\b",
     re.I,
 )
 
@@ -716,7 +724,7 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
             return "Eurocup"
         if _BASKET_BBL_GER_RE.search(low):
             return "BBL Germania (Basket)"
-        if re.search(r"fenerbah\w*", low) and re.search(r"galatasar\w*", low) and not re.search(r"eurolega|euroleague|eurocup|\bbcl\b|champions", low):
+        if re.search(r"fenerba[hc]\w*", low) and re.search(r"galatasar\w*", low) and not re.search(r"eurolega|euroleague|eurocup|\bbcl\b|champions", low):
             return "BSL Turchia (Basket)"
         if re.search(r"\b(?:denizli|merkezefendi|bahcesehir|trabzonspor|turk\s*telekom|tofas|karsiyaka|bursaspor|petkim|darussafaka|bsl|türkiye\s+sigorta|turkiye\s+sigorta|basketbol\s+süper\s+ligi)\b", low):
             return "BSL Turchia (Basket)"
@@ -738,6 +746,8 @@ def infer_competition(sport: str, title: str, raw_text: str = "") -> str:
     if sport == "Calcio":
         if _CYMRU_CLUBS_RE.search(low):
             return "Cymru Premier (Galles)"
+        if _ISRAELI_LEAGUE_CLUBS_RE.search(low) or "ligat ha'al" in low:
+            return "Ligat ha'Al"
         if re.search(r"\b(?:first\s+division\s+a|campionato\s+belga|jupiler\s+pro\s+league)\b", low):
             return "Jupiler Pro League"
         if re.search(r"\b(?:nifl|linfield|coleraine|glentoran|larne|crusaders|cliftonville|ballymena|dungannon|glenavon|carrick\s+rangers)\b", low):
