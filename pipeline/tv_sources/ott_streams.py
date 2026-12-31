@@ -2,14 +2,12 @@
 from __future__ import annotations
 
 import asyncio
-import html as html_lib
 import json
 import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from typing import Any
-from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup, Tag
@@ -31,7 +29,6 @@ ES_TZ = ZoneInfo("Europe/Madrid")
 GR_TZ = ZoneInfo("Europe/Athens")
 CH_TZ = ZoneInfo("Europe/Zurich")
 CZ_TZ = ZoneInfo("Europe/Prague")
-SE_TZ = ZoneInfo("Europe/Stockholm")
 AT_TZ = ZoneInfo("Europe/Vienna")
 NZ_TZ = ZoneInfo("Pacific/Auckland")
 
@@ -39,11 +36,11 @@ _REPLAY_GUARD_RE = re.compile(
     r"(?:\(\s*[rRdDeEΜμ]\s*\)|\[\s*[rRdDeE]\s*\]|\b(?:replic[ah]e?|differita|replay|re-?run|re-?air|"
     r"as-?live|delayed|encore|highlights?|sintesi|recap|rediff\w*|en\s+diff[ée]r[ée]|wiederholung|wdh\.?|"
     r"silent\s+sports|diferido|repetici[óo]n|repeti[çc][ãa]o|compacto|resumo|resumen|magazine|magazin|studio|preview|days\s+ago|"
-    r"sport\s+in\s+replay|z[áa]znam\w*|v[čc]era|επαν[άα]ληψη|μαγνητοσκ[όο]\w*|αρχε[ίι]ο|ντοκιμαντ[έε]ρ)\b)",
+    r"sport\s+in\s+replay|z[áa]znam\w*|repr[íi]za|v[čc]era|souhrn|επαν[άα]ληψη|μαγνητοσκ[όο]\w*|αρχε[ίι]ο|ντοκιμαντ[έε]ρ)\b)",
     re.I,
 )
 _LIVE_EXPLICIT_RE = re.compile(
-    r"\b(?:live|diretta|in\s+corso|on\s*now|direct|en\s+direct|direto|em\s+direto|en\s+directo|živě|zive|ζωνταν[άα]|απευθε[ίι]ας)\b",
+    r"\b(?:live|diretta|in\s+corso|on\s*now|direct|en\s+direct|direto|em\s+direto|en\s+directo|živě|zive|přímý\s+přenos|primy\s+prenos|ζωνταν[άα]|απευθε[ίι]ας)\b",
     re.I,
 )
 _MESI_MULTI: dict[str, int] = {
@@ -63,14 +60,13 @@ _MESI_MULTI: dict[str, int] = {
 _WEEKDAY_RE = re.compile(
     r"(?:segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo|qui|sex|sab|s[áa]b|dom|seg|ter|qua|"
     r"mon(?:day)?|tue(?:sday)?|wed(?:nesday)?|thu(?:rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?|"
-    r"tors?|fre|l[öo]r|s[öo]n|m[åa]n|tis|ons|"
     r"δε[υύ]τ[εέ]ρα|τρ[ίι]τη|τετ[άα]ρτη|π[έε]μπτη|παρασκευ[ήη]|σ[άα]ββατο|κυριακ[ήη]|"
-    r"deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
-    r"oggi|domani|hoje|amanh[ãa]|hoy|ma[ñn]ana|today|tomorrow|idag|imorgon|heute|morgen|σήμερα|αύριο)",
+    r"deftera|triti|tetarti|pempti|pebti|paraskevi|savvato|kyriaki|"
+    r"oggi|domani|hoje|amanh[ãa]|hoy|ma[ñn]ana|today|tomorrow|heute|morgen|σήμερα|αύριο)",
     re.I,
 )
 _WEEKDAY_DATE_ANYWHERE_RE = re.compile(
-    r"\b(?:deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
+    r"\b(?:deftera|triti|tetarti|pempti|pebti|paraskevi|savvato|kyriaki|"
     r"δε[υύ]τ[εέ]ρα|τρ[ίι]τη|τετ[άα]ρτη|π[έε]μπτη|παρασκευ[ήη]|σ[άα]ββατο|κυριακ[ήη]|"
     r"mon(?:day)?|tue(?:sday)?|wed(?:nesday)?|thu(?:rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?|"
     r"luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica|"
@@ -78,7 +74,8 @@ _WEEKDAY_DATE_ANYWHERE_RE = re.compile(
     re.I,
 )
 _ONLY_WEEKDAY_DATE_RE = re.compile(
-    r"^(?:deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
+    r"^(?:deftera|triti|tetarti|pempti|pebti|paraskevi|savvato|kyriaki|"
+    r"δε[υύ]τ[εέ]ρα|τρ[ίι]τη|τετ[άα]ρτη|π[έε]μπτη|παρασκευ[ήη]|σ[άα]ββατο|κυριακ[ήη]|"
     r"lunedi|lunedì|martedi|martedì|mercoledi|mercoledì|giovedi|giovedì|venerdi|venerdì|sabato|domenica|"
     r"lunes|martes|miercoles|miércoles|jueves|viernes|sabado|sábado|domingo|"
     r"monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+\d{1,2}(?:[/.]\d{1,2})?$",
@@ -112,9 +109,10 @@ def _clean_title(text: str) -> str:
 
 
 def _meaningful(title: str) -> bool:
-    if _ONLY_WEEKDAY_DATE_RE.match((title or "").strip()):
+    t = (title or "").strip()
+    if _ONLY_WEEKDAY_DATE_RE.match(t):
         return False
-    return len(re.sub(r"[^a-zA-Z0-9À-ÿα-ωΑ-Ωа-яА-Я]", "", title or "")) >= 4
+    return len(re.sub(r"[^a-zA-Z0-9À-ÿα-ωΑ-Ωа-яА-Я]", "", t)) >= 4
 
 
 def _make_ott_sighting(
@@ -151,9 +149,9 @@ def _match_hints(cfg: AppConfig, text_low: str, hints: list[tuple[str, str, str]
 
 
 def _parse_date_line(low: str, ref_date: date, *, allow_inline: bool = False) -> date | None:
-    if re.search(r"\b(?:today|oggi|hoy|hoje|dnes|idag|heute|σήμερα)\b", low) and not re.search(r"\b\d{1,2}[/.]\d{1,2}\b", low):
+    if re.search(r"\b(?:today|oggi|hoy|hoje|dnes|heute|σήμερα)\b", low) and not re.search(r"\b\d{1,2}[/.]\d{1,2}\b", low):
         return ref_date
-    if re.search(r"\b(?:tomorrow|domani|ma[ñn]ana|amanh[ãa]|z[íi]tra|imorgon|morgen|αύριο)\b", low) and not re.search(r"\b\d{1,2}[/.]\d{1,2}\b", low):
+    if re.search(r"\b(?:tomorrow|domani|ma[ñn]ana|amanh[ãa]|z[íi]tra|morgen|αύριο)\b", low) and not re.search(r"\b\d{1,2}[/.]\d{1,2}\b", low):
         return ref_date + timedelta(days=1)
     m_num = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](202\d)\b", low)
     if m_num:
@@ -275,157 +273,7 @@ def _collect_json_sightings(
             out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, source_key, f"{tit} {extra}"))
 
 
-# ── 1. RSI Play / SRF zwei / RTS 2 (Svizzera) ────────────────────────────────
-async def fetch_rsi_play_ch(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
-    t0 = time.monotonic()
-    out: list[BroadcastSighting] = []
-    rsi_play = cfg.resolve_channel("RSI Play", country="Svizzera")
-    rsi_la2 = cfg.resolve_channel("RSI La 2", country="Svizzera") or rsi_play
-    srf_2 = cfg.resolve_channel("SRF 2", country="Svizzera")
-    rts_2 = cfg.resolve_channel("RTS 2", country="Svizzera")
-    if not rsi_play or cfg.is_channel_blocked(rsi_play.name, rsi_play.country):
-        return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=0, latency_ms=0)
-
-    seen_sig: set[tuple[str, str, str]] = set()
-    errs: list[str] = []
-    any_ok = False
-    json_hdrs = {"Accept": "application/json"}
-
-    api_targets: list[tuple[str, ChannelConfig, ChannelConfig]] = [
-        ("https://event.api.swisstxt.ch/v1/events/rsi/live", rsi_play, rsi_la2 or rsi_play),
-        ("https://event.api.swisstxt.ch/v1/events/rsi/upcoming", rsi_play, rsi_la2 or rsi_play),
-        ("https://event.api.swisstxt.ch/v1/events/rsi/scheduled", rsi_play, rsi_la2 or rsi_play),
-    ]
-    if srf_2:
-        api_targets.extend([("https://event.api.swisstxt.ch/v1/events/srf/live", srf_2, srf_2), ("https://event.api.swisstxt.ch/v1/events/srf/upcoming", srf_2, srf_2)])
-    if rts_2:
-        api_targets.extend([("https://event.api.swisstxt.ch/v1/events/rts/live", rts_2, rts_2), ("https://event.api.swisstxt.ch/v1/events/rts/upcoming", rts_2, rts_2)])
-
-    il_targets: list[tuple[str, ChannelConfig]] = [("https://il.srgssr.ch/integrationlayer/2.0/rsi/mediaList/video/livestreams.json?vector=portalplay", rsi_play)]
-    if srf_2:
-        il_targets.append(("https://il.srgssr.ch/integrationlayer/2.0/srf/mediaList/video/livestreams.json?vector=portalplay", srf_2))
-    if rts_2:
-        il_targets.append(("https://il.srgssr.ch/integrationlayer/2.0/rts/mediaList/video/livestreams.json?vector=portalplay", rts_2))
-
-    api_res, il_res = await asyncio.gather(
-        asyncio.gather(*(client.get_text(u, timeout=7.0, headers=json_hdrs) for u, _, _ in api_targets), return_exceptions=True),
-        asyncio.gather(*(client.get_text(u, timeout=7.0, headers=json_hdrs) for u, _ in il_targets), return_exceptions=True),
-    )
-
-    for (url, web_ch, tv_ch), body in zip(api_targets, api_res):
-        if not isinstance(body, str) or not body.strip().startswith(("[", "{")):
-            if url in client.last_errors:
-                errs.append(client.last_errors[url])
-            continue
-        try:
-            data = json.loads(body)
-        except Exception:
-            continue
-        any_ok = True
-        items = data if isinstance(data, list) else (data.get("events") or data.get("items") or [])
-        for ev in (items if isinstance(items, list) else []):
-            if not isinstance(ev, dict):
-                continue
-            tit = str(ev.get("title") or ev.get("eventTitle") or ev.get("description") or "").strip()
-            cat = str(ev.get("sport") or ev.get("category") or ev.get("discipline") or "").strip()
-            dt_s = str(ev.get("startDate") or ev.get("startTime") or ev.get("from") or "").strip()
-            if not tit or not dt_s or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
-                continue
-            dt_utc = _parse_iso_dt(dt_s, CH_TZ)
-            if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            vsrc = str(ev.get("videoSrc") or ev.get("channel") or ev.get("streamId") or "").lower()
-            is_tv = bool(re.search(r"(?:la\s*2|rsila2|rsi_la2|srf\s*2|srfzwei|rts\s*2|rtsdeux)", vsrc))
-            sport = classify_sport(f"{cat} {tit}", f"{cat} {tit}", True, cfg.sports, web_ch.name)
-            if not sport:
-                continue
-            ev_t = _clean_title(tit)
-            if not _meaningful(ev_t):
-                continue
-            for ch in ((tv_ch, web_ch) if is_tv and tv_ch.id != web_ch.id else (web_ch,)):
-                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, cat or sport, ev_t, "rsi_play_ch", f"{cat} {tit} {vsrc}", source_kind="api_trusted"))
-
-    for (_url, ch), body in zip(il_targets, il_res):
-        if not isinstance(body, str) or not body.strip().startswith("{"):
-            continue
-        try:
-            data = json.loads(body)
-        except Exception:
-            continue
-        any_ok = True
-        for ev in (data.get("mediaList") or []):
-            if not isinstance(ev, dict):
-                continue
-            tit = str(ev.get("title") or "").strip()
-            dt_s = str(ev.get("date") or ev.get("validFrom") or "").strip()
-            if not tit or not dt_s or re.search(r"^(?:rsi|srf|rts)\s*(?:la\s*)?[12]$", tit, re.I) or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
-                continue
-            dt_utc = _parse_iso_dt(dt_s, CH_TZ)
-            if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            sport = classify_sport(tit, f"{tit} {ev.get('description') or ''}", True, cfg.sports, ch.name)
-            if not sport:
-                continue
-            ev_t = _clean_title(tit)
-            if not _meaningful(ev_t):
-                continue
-            k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-            if k not in seen_sig:
-                seen_sig.add(k)
-                out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rsi_play_ch", tit, source_kind="api_trusted"))
-
-    rss_q = quote_plus('site:srf.ch/sport ("Liveprogramm" OR "im Livestream") when:10d')
-    gn_rss = await client.get_text(f"https://news.google.com/rss/search?q={rss_q}&hl=de&gl=CH&ceid=CH:de", timeout=8.0)
-    if gn_rss and "<item>" in gn_rss:
-        try:
-            root = ET.fromstring(gn_rss.encode("utf-8", errors="ignore"))
-            art_links = [(it.findtext("link") or "").strip() for it in root.findall("./channel/item")[:3]]
-            art_pages = await asyncio.gather(*(client.get_text(u, timeout=8.0, impersonate=True) for u in art_links if u), return_exceptions=True)
-            ref_ch = cfg.now_local.astimezone(CH_TZ).date()
-            for html in art_pages:
-                if not isinstance(html, str) or len(html) < 500:
-                    continue
-                any_ok = True
-                cur_d = ref_ch
-                for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
-                    txt = _row_plain(tr)
-                    if not txt or len(txt) > 320:
-                        continue
-                    d_hit = _parse_date_line(txt.lower(), ref_ch, allow_inline=True)
-                    if d_hit:
-                        cur_d = d_hit
-                    if _REPLAY_GUARD_RE.search(txt) or cfg.global_block_re.search(txt):
-                        continue
-                    mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
-                    if not mt:
-                        continue
-                    hh, mm = int(mt.group(1)), int(mt.group(2))
-                    if not (0 <= hh <= 23 and 0 <= mm <= 59):
-                        continue
-                    dt_utc = datetime(cur_d.year, cur_d.month, cur_d.day, hh, mm, tzinfo=CH_TZ).astimezone(timezone.utc)
-                    if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                        continue
-                    sport = classify_sport(txt, txt, True, cfg.sports, (srf_2 or rsi_play).name)
-                    if not sport:
-                        continue
-                    ev_t = _clean_title(re.sub(r"\b(?:srf\s*(?:zwei|1|2|info)|stream|rsi\s*la\s*2|rts\s*2|\d{1,2}:\d{2}|\d{1,2}\.\d{1,2}\.?)\b", "", txt, flags=re.I))
-                    if not _meaningful(ev_t):
-                        continue
-                    for ch in ([x for x in (srf_2, rsi_play if "stream" in txt.lower() else None) if x] or [rsi_play]):
-                        k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                        if k not in seen_sig:
-                            seen_sig.add(k)
-                            out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rsi_play_ch", txt))
-        except Exception:
-            pass
-
-    return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
-
-
-# ── 2. RTP Play / RTP Desporto / OndeBola (Portogallo — senza Canal 11) ──────
+# ── 1. RTP Play / RTP Desporto / OndeBola (Portogallo — senza Canal 11) ──────
 _RTP_HINTS: list[tuple[str, str, str]] = [
     ("RTP Desporto 4", "Portogallo", r"rtp\s*desporto\s*4\b"),
     ("RTP Desporto 3", "Portogallo", r"rtp\s*desporto\s*3\b"),
@@ -442,7 +290,6 @@ _RTP_HINTS: list[tuple[str, str, str]] = [
     *[(f"Sport TV {i}", "Portogallo", rf"sport\.?\s*tv\.?\s*{i}\b") for i in range(1, 8)],
     *[(f"DAZN {i} PT", "Portogallo", rf"(?:dazn|eleven(?:\s*sports)?)\s*{i}\b") for i in range(1, 7)],
 ]
-
 _ONDEBOLA_TEAM_FIX: list[tuple[str, str]] = [
     (r"\bray[o0]\s*val\.?(?=\s|$)", "Rayo Vallecano"),
     (r"\batl\.?\s*madrid\b", "Atlético Madrid"),
@@ -458,7 +305,6 @@ async def fetch_rtp_play_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     default_ch = cfg.resolve_channel("RTP Play", country="Portogallo")
     if not default_ch:
         return out, SourceReport(key="rtp_play_pt", kind="tv_source", raw_items=0, latency_ms=0)
-
     urls = (
         ("https://ondebola.com/", None),
         ("https://www.rtp.pt/play/desporto", default_ch),
@@ -469,14 +315,12 @@ async def fetch_rtp_play_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u, _ in urls if u in client.last_errors]
     any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
-
     for (u, fallback_ch), html in zip(urls, pages):
         if not isinstance(html, str) or len(html) < 400:
             continue
         sp = BeautifulSoup(html, "html.parser")
         if fallback_ch is not None:
             _collect_json_sightings(cfg, sp, fallback_ch, PT_TZ, "rtp_play_pt", seen_sig, out)
-
         cur_date = ref_pt
         for el in sp.find_all(["h2", "h3", "h4", "tr", "li", "article", "a"]):
             if el.name in ("article", "a") and el.find(["li", "tr", "article"]):
@@ -521,156 +365,10 @@ async def fetch_rtp_play_pt(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
                 if k not in seen_sig:
                     seen_sig.add(k)
                     out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rtp_play_pt", txt))
-
     return out, SourceReport(key="rtp_play_pt", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
-# ── 3. RTVE Play / Teledeporte (Spagna) ──────────────────────────────────────
-_RTVE_HINTS: list[tuple[str, str, str]] = [
-    ("Teledeporte", "Spagna", r"teledeporte|\btdp\b"),
-    ("La 1", "Spagna", r"\bla\s*1(?:\s*tve)?\b"),
-    ("La 2", "Spagna", r"\bla\s*2(?:\s*tve)?\b"),
-    ("RTVE Play", "Spagna", r"rtve\s*play|tdp\s*play"),
-]
-
-
-async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
-    t0 = time.monotonic()
-    out: list[BroadcastSighting] = []
-    rtve_ch = cfg.resolve_channel("RTVE Play", country="Spagna")
-    if not rtve_ch:
-        return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=0, latency_ms=0)
-
-    seen_sig: set[tuple[str, str, str]] = set()
-    errs: list[str] = []
-    any_ok = False
-    medios_txt, direct_txt = await asyncio.gather(
-        client.get_text("https://api.rtve.es/api/medios.json?size=60", timeout=8.0),
-        client.get_text("https://api.rtve.es/api/directos.json?size=40", timeout=8.0),
-    )
-
-    def _consume_rtve_json(body: str | None, fallback_ch: ChannelConfig) -> None:
-        nonlocal any_ok
-        if not body or not body.strip().startswith("{"):
-            return
-        try:
-            j = json.loads(body)
-        except Exception:
-            return
-        any_ok = True
-        for it in (j.get("page", {}).get("items") or []):
-            if not isinstance(it, dict):
-                continue
-            tit = str(it.get("longTitle") or it.get("title") or it.get("name") or "").strip()
-            dt_s = str(it.get("startDate") or it.get("dateOfEmission") or it.get("publicationDate") or it.get("emissionDate") or it.get("pubDate") or "").strip()
-            if not tit or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
-                continue
-            dt_utc = _parse_iso_dt(dt_s, ES_TZ)
-            if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            sport = classify_sport(tit, tit, True, cfg.sports, fallback_ch.name)
-            if not sport:
-                continue
-            ev_t = _clean_title(tit)
-            if not _meaningful(ev_t):
-                continue
-            for ch in ((fallback_ch, rtve_ch) if fallback_ch.id != rtve_ch.id else (rtve_ch,)):
-                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rtve_play_es", tit, source_kind="api_trusted"))
-
-    _consume_rtve_json(direct_txt, rtve_ch)
-    target_ids: list[tuple[str, ChannelConfig]] = []
-    if medios_txt and medios_txt.strip().startswith("{"):
-        try:
-            mdata = json.loads(medios_txt)
-            any_ok = True
-            for it in (mdata.get("page", {}).get("items") or []):
-                mid = str(it.get("id") or "").strip()
-                mname = str(it.get("name") or it.get("title") or it.get("uid") or "").lower()
-                if not mid:
-                    continue
-                if "teledeporte" in mname or "tdp" in mname:
-                    target_ids.append((mid, cfg.resolve_channel("Teledeporte", country="Spagna") or rtve_ch))
-                elif "play" in mname or "deporte" in mname:
-                    target_ids.append((mid, rtve_ch))
-                elif mname in ("la 1", "la1", "la 2", "la2"):
-                    ch_l = cfg.resolve_channel("La 1" if "1" in mname else "La 2", country="Spagna")
-                    if ch_l:
-                        target_ids.append((mid, ch_l))
-        except Exception:
-            pass
-    if target_ids:
-        ep_calls: list[tuple[str, ChannelConfig]] = []
-        for mid, ch in target_ids[:8]:
-            ep_calls.extend([
-                (f"https://api.rtve.es/api/medios/{mid}/directos/en-vivo/ahora.json", ch),
-                (f"https://api.rtve.es/api/medios/{mid}/directos/en-vivo/proximos.json", ch),
-                (f"https://api.rtve.es/api/medios/{mid}/directos/todos/proximos.json", ch),
-            ])
-        ep_res = await asyncio.gather(*(client.get_text(u, timeout=7.0) for u, _ in ep_calls), return_exceptions=True)
-        for (_u, fallback_ch), body in zip(ep_calls, ep_res):
-            if isinstance(body, str):
-                _consume_rtve_json(body, fallback_ch)
-
-    urls = ("https://www.futbolenlatv.es/canal/rtve-play", "https://www.futbolenlatv.es/canal/teledeporte", "https://www.rtve.es/play/directos/")
-    pages = await asyncio.gather(*(client.get_text(u, timeout=9.0, impersonate=True) for u in urls), return_exceptions=True)
-    ref_es = cfg.now_local.astimezone(ES_TZ).date()
-    errs.extend(client.last_errors[u] for u in urls if u in client.last_errors)
-    if any(isinstance(h, str) and len(h) >= 400 for h in pages):
-        any_ok = True
-    for url, html in zip(urls, pages):
-        if not isinstance(html, str) or len(html) < 400:
-            continue
-        sp = BeautifulSoup(html, "html.parser")
-        _collect_json_sightings(cfg, sp, rtve_ch, ES_TZ, "rtve_play_es", seen_sig, out)
-        cur_date = ref_es
-        for el in sp.find_all(["tr", "li", "article", "p"]):
-            if el.name == "p" and el.find_parent(["tr", "li", "article"]):
-                continue
-            txt = _row_plain(el)
-            if not txt or len(txt) > 320:
-                continue
-            d_hit = _parse_date_line(txt.lower(), ref_es, allow_inline=True)
-            if d_hit and not re.search(r"\b\d{1,2}:\d{2}\b", txt):
-                cur_date = d_hit
-                continue
-            mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
-            if not mt or _REPLAY_GUARD_RE.search(txt) or cfg.global_block_re.search(txt):
-                continue
-            hh, mm = int(mt.group(1)), int(mt.group(2))
-            if not (0 <= hh <= 23 and 0 <= mm <= 59):
-                continue
-            chs = _match_hints(cfg, _row_ch_text(el).lower(), _RTVE_HINTS)
-            if "rtve-play" in url and rtve_ch not in chs:
-                chs.append(rtve_ch)
-            if "teledeporte" in url:
-                tdp_ch = cfg.resolve_channel("Teledeporte", country="Spagna")
-                if tdp_ch and tdp_ch not in chs:
-                    chs.append(tdp_ch)
-            if not chs:
-                continue
-            sport = classify_sport(txt, txt, any(c.sport_only for c in chs), cfg.sports, chs[0].name)
-            if not sport:
-                continue
-            row_date = d_hit or cur_date
-            dt_utc = datetime(row_date.year, row_date.month, row_date.day, hh, mm, tzinfo=ES_TZ).astimezone(timezone.utc)
-            if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                continue
-            ev_t = _clean_title(re.sub(r"\b(?:rtve\s*play|tdp\s*play|teledeporte|la\s*[12]\s*tve|en\s+directo|ver\s+gratis)\b", "", re.sub(r"^.*?\b\d{1,2}:\d{2}\s*", "", txt), flags=re.I))
-            if not _meaningful(ev_t):
-                continue
-            for ch in chs:
-                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "rtve_play_es", txt))
-
-    return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
-
-
-# ── 4. ERTFLIX / ERT 1 / ERT 2 / ERT 3 / ERT Sports 1-4 (Grecia) ─────────────
+# ── 2. ERTFLIX / ERT 1 / ERT 2 / ERT 3 / ERT Sports 1-4 (Grecia) ─────────────
 _ERT_HINTS: list[tuple[str, str, str]] = [
     ("ERT Sports 1", "Grecia", r"ert\s*sports?\s*1|ερτ\s*sports?\s*1"),
     ("ERT Sports 2", "Grecia", r"ert\s*sports?\s*2|ερτ\s*sports?\s*2"),
@@ -683,7 +381,7 @@ _ERT_HINTS: list[tuple[str, str, str]] = [
 ]
 _ERT_SKIP_HDR_RE = re.compile(r"^(?:ερτ\s*news|ert\s*news|ert\s*cosmos|βουλ[ηή])$", re.I)
 _ERT_TAIL_DATE_RE = re.compile(
-    r"\s*\b\d{1,2}:\d{2}\s*[-–—]\s*(?:deftera|triti|tetarti|pempti|paraskevi|savvato|kyriaki|"
+    r"\s*\b\d{1,2}:\d{2}\s*[-–—]\s*(?:deftera|triti|tetarti|pempti|pebti|paraskevi|savvato|kyriaki|"
     r"δε[υύ]τ[εέ]ρα|τρ[ίι]τη|τετ[άα]ρτη|π[έε]μπτη|παρασκευ[ήη]|σ[άα]ββατο|κυριακ[ήη])\s+\d{1,2}[/.]\d{1,2}\s*$",
     re.I,
 )
@@ -695,14 +393,12 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
     default_ch = cfg.resolve_channel("ERTFLIX", country="Grecia") or cfg.resolve_channel("ERT Sports 1", country="Grecia")
     if not default_ch:
         return out, SourceReport(key="ertflix_gr", kind="tv_source", raw_items=0, latency_ms=0)
-
     urls = ("https://www.ert.gr/tv/", "https://www.ert.gr/tv/program/")
     pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
     ref_gr = cfg.now_local.astimezone(GR_TZ).date()
     seen_sig: set[tuple[str, str, str]] = set()
     errs = [client.last_errors[u] for u in urls if u in client.last_errors]
     any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
-
     for html in pages:
         if not isinstance(html, str) or len(html) < 400:
             continue
@@ -747,7 +443,10 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
             dt_utc = datetime(row_date.year, row_date.month, row_date.day, hh, mm, tzinfo=GR_TZ).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
-            ev_t = _clean_title(_ERT_TAIL_DATE_RE.sub("", re.sub(r"^.*?\b\d{1,2}:\d{2}\s*", "", txt)))
+            ev_t = _ERT_TAIL_DATE_RE.sub("", txt)
+            ev_t = re.sub(r"^\D{0,10}\b\d{1,2}:\d{2}\s*[-–—]?\s*", "", ev_t)
+            ev_t = re.sub(r"\b(?:ερτ\s*[123](?:\s*σπορ)?|ert\s*[123](?:\s*spor)?)\b", "", ev_t, flags=re.I)
+            ev_t = _clean_title(ev_t)
             if not _meaningful(ev_t) or not _meaningful(translate_text_it(ev_t)):
                 continue
             has_live = bool(_LIVE_EXPLICIT_RE.search(txt))
@@ -756,224 +455,180 @@ async def fetch_ertflix_gr(client: AsyncHttpClient, cfg: AppConfig) -> tuple[lis
                 if k not in seen_sig:
                     seen_sig.add(k)
                     out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ertflix_gr", txt, has_live_flag=has_live))
-
     return out, SourceReport(key="ertflix_gr", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
-# ── 5. ORF ON / ORF 1–2–III / ORF SPORT + / ATV (Austria) ────────────────────
-async def fetch_orf_on_at(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
+# ── 3. ČT sport / ČT1 / ČT2 (API ufficiale pubblica Česká Televize!) ─────────
+async def fetch_ct_ivysilani_cz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
-    orf_on = cfg.resolve_channel("ORF ON", country="Austria")
-    if not orf_on or cfg.is_channel_blocked(orf_on.name, orf_on.country):
-        return out, SourceReport(key="orf_on_at", kind="tv_source", raw_items=0, latency_ms=0)
-
     seen_sig: set[tuple[str, str, str]] = set()
-    tvheute_urls = (
-        ("https://tvheute.at/tv-programm/orf-sport-plus", cfg.resolve_channel("ORF SPORT +", country="Austria") or orf_on),
-        ("https://tvheute.at/tv-programm/orf1", cfg.resolve_channel("ORF 1", country="Austria") or orf_on),
-        ("https://tvheute.at/tv-programm/orf2", cfg.resolve_channel("ORF 2", country="Austria") or orf_on),
-        ("https://tvheute.at/tv-programm/orf-iii", cfg.resolve_channel("ORF III", country="Austria") or orf_on),
-        ("https://tvheute.at/tv-programm/atv", cfg.resolve_channel("ATV", country="Austria") or orf_on),
+    ct_targets = (
+        ("ct4", cfg.resolve_channel("ČT sport", country="Rep. Ceca") or cfg.resolve_channel("ČT sport Plus (iVysílání)", country="Rep. Ceca")),
+        ("ct1", cfg.resolve_channel("ČT1", country="Rep. Ceca")),
+        ("ct2", cfg.resolve_channel("ČT2", country="Rep. Ceca")),
     )
-    api_url = "https://api-tvthek.orf.at/api/v4.3/public/collection/13870213"
-    api_body, orf_live_html, th_res = await asyncio.gather(
-        client.get_text(api_url, timeout=7.0, headers={"Accept": "application/json"}),
-        client.get_text("https://on.orf.at/live", timeout=8.0, impersonate=True),
-        asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u, _ in tvheute_urls), return_exceptions=True),
-    )
-    any_ok = False
+    days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
+    ref_cz = cfg.now_local.astimezone(CZ_TZ).date()
+    calls = [
+        (f"https://www.ceskatelevize.cz/services-old/programme/xml/schedule.php?user=test&date={(ref_cz + timedelta(days=d)).strftime('%d.%m.%Y')}&channel={code}&json=1", ref_cz + timedelta(days=d), ch)
+        for code, ch in ct_targets if ch and not cfg.is_channel_blocked(ch.name, ch.country)
+        for d in range(days_ahead)
+    ]
+    bodies = await asyncio.gather(*(client.get_text(u, timeout=9.0, impersonate=True) for u, _, _ in calls), return_exceptions=True)
     errs: list[str] = []
-
-    if isinstance(api_body, str) and api_body.strip().startswith(("{", "[")):
-        try:
-            any_ok = True
-            found: list[tuple[str, str, str]] = []
-            _walk_json_events(json.loads(api_body), found)
-            for tit, dt_s, extra in found:
-                if _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
-                    continue
-                dt_utc = _parse_iso_dt(dt_s, AT_TZ)
-                if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                    continue
-                sport = classify_sport(tit, f"{tit} {extra}", True, cfg.sports, orf_on.name)
-                if not sport:
-                    continue
-                ev_t = _clean_title(tit)
-                if not _meaningful(ev_t):
-                    continue
-                k = (orf_on.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, orf_on, dt_utc, sport, sport, ev_t, "orf_on_at", f"{tit} {extra}", source_kind="api_trusted"))
-        except Exception:
-            pass
-
-    if isinstance(orf_live_html, str) and len(orf_live_html) >= 500:
-        any_ok = True
-        _collect_json_sightings(cfg, BeautifulSoup(orf_live_html, "html.parser"), orf_on, AT_TZ, "orf_on_at", seen_sig, out)
-
-    ref_at = cfg.now_local.astimezone(AT_TZ).date()
-    for (u, tv_ch), html in zip(tvheute_urls, th_res):
-        if not isinstance(html, str) or len(html) < 500:
+    any_ok = False
+    for (u, day_d, ch), body in zip(calls, bodies):
+        if not isinstance(body, str) or len(body) < 60:
             if u in client.last_errors:
                 errs.append(client.last_errors[u])
             continue
-        any_ok = True
-        cur_date = ref_at
-        for el in BeautifulSoup(html, "html.parser").find_all(["h2", "h3", "tr", "li", "article", "div"]):
-            if el.name == "div" and (el.find(["tr", "li", "article"]) or el.find_parent(["tr", "li", "article"])):
+        items: list[tuple[str, str, str]] = []
+        stripped = body.lstrip()
+        if stripped.startswith(("{", "[")):
+            try:
+                data = json.loads(body)
+                any_ok = True
+                porady = data.get("porad") if isinstance(data, dict) else data
+                for p in (porady if isinstance(porady, list) else ([porady] if isinstance(porady, dict) else [])):
+                    if not isinstance(p, dict):
+                        continue
+                    naz = p.get("nazvy") if isinstance(p.get("nazvy"), dict) else {}
+                    t_main = str(naz.get("nazev") or p.get("nazev") or "").strip()
+                    t_sub = str(naz.get("cast") or p.get("nazev_cast") or "").strip()
+                    cas = str(p.get("cas") or "").strip()
+                    desc = f"{p.get('zanr') or ''} {p.get('popis') or ''}".strip()
+                    items.append((f"{t_main}: {t_sub}" if t_sub else t_main, cas, desc))
+            except Exception:
+                pass
+        elif "<porad" in stripped:
+            try:
+                root = ET.fromstring(body.encode("utf-8", errors="ignore"))
+                any_ok = True
+                for p in root.findall(".//porad"):
+                    t_main = (p.findtext("nazvy/nazev") or p.findtext("nazev") or "").strip()
+                    t_sub = (p.findtext("nazvy/cast") or p.findtext("nazev_cast") or "").strip()
+                    cas = (p.findtext("cas") or "").strip()
+                    desc = f"{p.findtext('zanr') or ''} {p.findtext('popis') or ''}".strip()
+                    items.append((f"{t_main}: {t_sub}" if t_sub else t_main, cas, desc))
+            except Exception:
+                pass
+        for title, cas, desc in items:
+            if not title or not cas or _REPLAY_GUARD_RE.search(f"{title} {desc}") or cfg.global_block_re.search(title) or has_past_year(title, cfg.now_local):
                 continue
-            txt = _row_plain(el)
-            if not txt or len(txt) > 320:
-                continue
-            d_hit = _parse_date_line(txt.lower(), ref_at)
-            if el.name in ("h2", "h3") or (d_hit and not re.search(r"\b\d{1,2}:\d{2}\b", txt)):
-                if d_hit:
-                    cur_date = d_hit
-                continue
-            if not re.search(r"\bLIVE\b", txt) or _REPLAY_GUARD_RE.search(txt) or cfg.global_block_re.search(txt):
-                continue
-            mt = re.search(r"\b(\d{1,2}):(\d{2})\b", txt)
+            mt = re.match(r"^(\d{1,2}):(\d{2})", cas)
             if not mt:
                 continue
             hh, mm = int(mt.group(1)), int(mt.group(2))
             if not (0 <= hh <= 23 and 0 <= mm <= 59):
                 continue
-            row_d = _parse_date_line(txt.lower(), ref_at, allow_inline=True) or cur_date
-            dt_utc = datetime(row_d.year, row_d.month, row_d.day, hh, mm, tzinfo=AT_TZ).astimezone(timezone.utc)
+            dt_utc = datetime(day_d.year, day_d.month, day_d.day, hh, mm, tzinfo=CZ_TZ).astimezone(timezone.utc)
             if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
-            sport = classify_sport(txt, txt, True, cfg.sports, tv_ch.name)
+            sport = classify_sport(title, f"{title} {desc}", ch.sport_only, cfg.sports, ch.name)
             if not sport:
                 continue
-            ev_t = _clean_title(re.sub(r"\b(?:jetzt\s+live\s+streamen|mehr\s+zur\s+sendung|clock\s+icon|erinnerung)\b.*", "", re.sub(r".*?\bLIVE\b\s*", "", txt, count=1), flags=re.I))
+            has_live = bool(_LIVE_EXPLICIT_RE.search(f"{title} {desc}"))
+            ev_t = _clean_title(title)
             if not _meaningful(ev_t):
                 continue
-            for ch in ((tv_ch, orf_on) if tv_ch.id != orf_on.id else (orf_on,)):
-                k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                if k not in seen_sig:
-                    seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "orf_on_at", txt))
-
-    return out, SourceReport(key="orf_on_at", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
-
-
-# ── 6. ČT sport Plus / iVysílání (Rep. Ceca) ─────────────────────────────────
-async def fetch_ct_ivysilani_cz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
-    t0 = time.monotonic()
-    out: list[BroadcastSighting] = []
-    ch = cfg.resolve_channel("ČT sport Plus (iVysílání)", country="Rep. Ceca")
-    if not ch or cfg.is_channel_blocked(ch.name, ch.country):
-        return out, SourceReport(key="ct_ivysilani_cz", kind="tv_source", raw_items=0, latency_ms=0)
-
-    seen_sig: set[tuple[str, str, str]] = set()
-    urls = ("https://sport.ceskatelevize.cz/", "https://www.ceskatelevize.cz/ivysilani/zive/")
-    pages = await asyncio.gather(*(client.get_text(u, timeout=10.0, impersonate=True) for u in urls), return_exceptions=True)
-    errs = [client.last_errors[u] for u in urls if u in client.last_errors]
-    any_ok = any(isinstance(h, str) and len(h) >= 400 for h in pages)
-    for html in pages:
-        if not isinstance(html, str) or len(html) < 400:
-            continue
-        sp = BeautifulSoup(html, "html.parser")
-        _collect_json_sightings(cfg, sp, ch, CZ_TZ, "ct_ivysilani_cz", seen_sig, out)
-        for fig in sp.find_all(attrs={"data-ctcomp-data": True}):
-            raw_attr = html_lib.unescape(str(fig.get("data-ctcomp-data") or ""))
-            if not raw_attr.strip().startswith(("{", "[")):
-                continue
-            try:
-                found: list[tuple[str, str, str]] = []
-                _walk_json_events(json.loads(raw_attr), found)
-                for tit, dt_s, extra in found:
-                    if len(tit) > 100 or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
-                        continue
-                    dt_utc = _parse_iso_dt(dt_s, CZ_TZ)
-                    if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
-                        continue
-                    sport = classify_sport(tit, f"{tit} {extra}", True, cfg.sports, ch.name)
-                    if not sport:
-                        continue
-                    ev_t = _clean_title(tit)
-                    if not _meaningful(ev_t):
-                        continue
-                    k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
-                    if k not in seen_sig:
-                        seen_sig.add(k)
-                        out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ct_ivysilani_cz", f"{tit} {extra}", source_kind="api_trusted"))
-            except Exception:
-                continue
+            k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+            if k not in seen_sig:
+                seen_sig.add(k)
+                out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "ct_ivysilani_cz", f"{title} {desc}", source_kind="api_trusted", has_live_flag=has_live))
     return out, SourceReport(key="ct_ivysilani_cz", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
 
 
-# ── 7. SVT Play (Svezia) ─────────────────────────────────────────────────────
-_SVT_TVM_HINTS: list[tuple[str, str, str]] = [
-    ("SVT 1", "Svezia", r"\bsvt\s*1\b"),
-    ("SVT 2", "Svezia", r"\bsvt\s*2\b"),
-    ("SVT24", "Svezia", r"\bsvt\s*24\b"),
-    ("Kunskapskanalen", "Svezia", r"kunskapskanalen"),
-    ("SVT Play", "Svezia", r"svt\s*play"),
-]
-
-
-async def fetch_svt_play_se(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
+# ── 4. RSI Play / SRG SSR (opzionale: report solo se trova extra live) ───────
+async def fetch_rsi_play_ch(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport | None]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
-    svt_play = cfg.resolve_channel("SVT Play", country="Svezia")
-    if not svt_play or cfg.is_channel_blocked(svt_play.name, svt_play.country):
-        return out, SourceReport(key="svt_play_se", kind="tv_source", raw_items=0, latency_ms=0)
-
+    rsi_play = cfg.resolve_channel("RSI Play", country="Svizzera")
+    if not rsi_play:
+        return out, None
+    srf_2 = cfg.resolve_channel("SRF 2", country="Svizzera")
+    rts_2 = cfg.resolve_channel("RTS 2", country="Svizzera")
+    targets: list[tuple[str, ChannelConfig]] = [
+        ("https://event.api.swisstxt.ch/v1/events/rsi/live", rsi_play),
+        ("https://event.api.swisstxt.ch/v1/events/rsi/upcoming", rsi_play),
+    ]
+    if srf_2:
+        targets.append(("https://event.api.swisstxt.ch/v1/events/srf/live", srf_2))
+    if rts_2:
+        targets.append(("https://event.api.swisstxt.ch/v1/events/rts/live", rts_2))
+    res = await asyncio.gather(*(client.get_text(u, timeout=7.0, headers={"Accept": "application/json"}) for u, _ in targets), return_exceptions=True)
     seen_sig: set[tuple[str, str, str]] = set()
-    any_ok = False
-    errs: list[str] = []
-    tvm_urls = (
-        ("https://www.tvmatchen.nu/kanal/svt1", cfg.resolve_channel("SVT 1", country="Svezia") or svt_play),
-        ("https://www.tvmatchen.nu/kanal/svt2", cfg.resolve_channel("SVT 2", country="Svezia") or svt_play),
-        ("https://www.tvmatchen.nu/kanal/svt24", cfg.resolve_channel("SVT24", country="Svezia") or svt_play),
-    )
-    pages = await asyncio.gather(*(client.get_text(u, timeout=9.0, headers={"Accept-Language": "sv-SE,sv;q=0.9"}, impersonate=True) for u, _ in tvm_urls), return_exceptions=True)
-    ref_se = cfg.now_local.astimezone(SE_TZ).date()
-    errs.extend(client.last_errors[u] for u, _ in tvm_urls if u in client.last_errors)
-    for (_u, lin_ch), html in zip(tvm_urls, pages):
-        if not isinstance(html, str) or len(html) < 500:
+    for (_u, ch), body in zip(targets, res):
+        if not isinstance(body, str) or not body.strip().startswith(("[", "{")):
             continue
-        any_ok = True
-        sp = BeautifulSoup(html, "html.parser")
-        before_json = len(out)
-        _collect_json_sightings(cfg, sp, svt_play, SE_TZ, "svt_play_se", seen_sig, out)
-        for s_it in out[before_json:]:
-            if lin_ch.id != svt_play.id:
-                k_l = (lin_ch.id, s_it.start_utc.strftime("%Y-%m-%d %H:%M"), s_it.title.lower()[:40])
-                if k_l not in seen_sig:
-                    seen_sig.add(k_l)
-                    out.append(_make_ott_sighting(cfg, lin_ch, s_it.start_utc, s_it.sport, s_it.competition, s_it.title, "svt_play_se", s_it.raw_text))
-        for el in sp.find_all(["li", "article", "tr"]):
-            if el.name == "article" and el.find(["li", "tr"]):
+        try:
+            data = json.loads(body)
+        except Exception:
+            continue
+        items = data if isinstance(data, list) else (data.get("events") or data.get("items") or [])
+        for ev in (items if isinstance(items, list) else []):
+            if not isinstance(ev, dict):
                 continue
-            txt = _row_plain(el)
-            if not txt or len(txt) > 280 or "vinterstudion" in txt.lower() or _REPLAY_GUARD_RE.search(txt) or cfg.global_block_re.search(txt) or "tbd - tbd" in txt.lower():
+            tit = str(ev.get("title") or ev.get("eventTitle") or "").strip()
+            cat = str(ev.get("sport") or ev.get("category") or "").strip()
+            dt_s = str(ev.get("startDate") or ev.get("startTime") or "").strip()
+            if not tit or not dt_s or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
                 continue
-            t_el = el.find("time", attrs={"datetime": True})
-            dt_utc = _parse_iso_dt(str(t_el.get("datetime") or ""), SE_TZ) if t_el else None
+            dt_utc = _parse_iso_dt(dt_s, CH_TZ)
             if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
                 continue
-            chs = _match_hints(cfg, _row_ch_text(el).lower(), _SVT_TVM_HINTS) or [svt_play, lin_ch]
-            if svt_play not in chs:
-                chs.append(svt_play)
-            sport = classify_sport(txt, txt, True, cfg.sports, svt_play.name)
+            sport = classify_sport(f"{cat} {tit}", f"{cat} {tit}", True, cfg.sports, ch.name)
             if not sport:
                 continue
-            ev_t = _clean_title(re.sub(r"^.*?\b\d{1,2}:\d{2}\s*", "", re.sub(r"\b(?:svt\s*(?:play|[12]|24)|kunskapskanalen|expressen\s*\+allt|allente|liveodds|dbet|vinterstudio)\b", "", txt, flags=re.I)))
-            if not _meaningful(ev_t):
-                continue
-            for ch in chs:
+            ev_t = _clean_title(tit)
+            if _meaningful(ev_t):
                 k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
                 if k not in seen_sig:
                     seen_sig.add(k)
-                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, sport, ev_t, "svt_play_se", txt))
-    return out, SourceReport(key="svt_play_se", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if (not out and errs and not any_ok) else "")
+                    out.append(_make_ott_sighting(cfg, ch, dt_utc, sport, cat or sport, ev_t, "rsi_play_ch", f"{cat} {tit}", source_kind="api_trusted"))
+    if not out:
+        return out, None
+    return out, SourceReport(key="rsi_play_ch", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
-# ── 8. TVNZ+ (Nuova Zelanda) ──────────────────────────────────────────────────
+# ── 5. RTVE Play (opzionale: report solo se trova extra live) ────────────────
+async def fetch_rtve_play_es(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport | None]:
+    t0 = time.monotonic()
+    out: list[BroadcastSighting] = []
+    rtve_ch = cfg.resolve_channel("RTVE Play", country="Spagna")
+    if not rtve_ch:
+        return out, None
+    body = await client.get_text("https://api.rtve.es/api/directos.json?size=40", timeout=8.0)
+    seen_sig: set[tuple[str, str, str]] = set()
+    if isinstance(body, str) and body.strip().startswith("{"):
+        try:
+            for it in (json.loads(body).get("page", {}).get("items") or []):
+                if not isinstance(it, dict):
+                    continue
+                tit = str(it.get("longTitle") or it.get("title") or it.get("name") or "").strip()
+                dt_s = str(it.get("startDate") or it.get("dateOfEmission") or it.get("emissionDate") or "").strip()
+                if not tit or _REPLAY_GUARD_RE.search(tit) or cfg.global_block_re.search(tit):
+                    continue
+                dt_utc = _parse_iso_dt(dt_s, ES_TZ)
+                if dt_utc is None or not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+                    continue
+                sport = classify_sport(tit, tit, True, cfg.sports, rtve_ch.name)
+                if not sport:
+                    continue
+                ev_t = _clean_title(tit)
+                if _meaningful(ev_t):
+                    k = (rtve_ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), ev_t.lower()[:40])
+                    if k not in seen_sig:
+                        seen_sig.add(k)
+                        out.append(_make_ott_sighting(cfg, rtve_ch, dt_utc, sport, sport, ev_t, "rtve_play_es", tit, source_kind="api_trusted"))
+        except Exception:
+            pass
+    if not out:
+        return out, None
+    return out, SourceReport(key="rtve_play_es", kind="tv_source", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
+
+
+# ── 6. TVNZ+ (Nuova Zelanda) ──────────────────────────────────────────────────
 async def fetch_tvnz_nz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], SourceReport]:
     t0 = time.monotonic()
     out: list[BroadcastSighting] = []
@@ -1025,13 +680,14 @@ async def fetch_tvnz_nz(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[B
 async def fetch_all_ott_streams(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[BroadcastSighting], list[SourceReport]]:
     res = await asyncio.gather(
         fetch_rtp_play_pt(client, cfg), fetch_rtve_play_es(client, cfg), fetch_ertflix_gr(client, cfg),
-        fetch_rsi_play_ch(client, cfg), fetch_ct_ivysilani_cz(client, cfg), fetch_svt_play_se(client, cfg),
-        fetch_orf_on_at(client, cfg), fetch_tvnz_nz(client, cfg), return_exceptions=True,
+        fetch_rsi_play_ch(client, cfg), fetch_ct_ivysilani_cz(client, cfg), fetch_tvnz_nz(client, cfg),
+        return_exceptions=True,
     )
     sightings: list[BroadcastSighting] = []
     reports: list[SourceReport] = []
     for item in res:
         if isinstance(item, tuple):
             sightings.extend(item[0])
-            reports.append(item[1])
+            if item[1] is not None:
+                reports.append(item[1])
     return sightings, reports
