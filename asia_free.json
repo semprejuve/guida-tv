@@ -1,6 +1,6 @@
 {
-  "aggiornato": "31/12/2026 09:59",
-  "totale": 18,
+  "aggiornato": "31/12/2026 10:02",
+  "totale": 17,
   "notizie": [
     {
       "titolo": "Programma di trasmissione di calcio in diretta TV indonesiana di oggi - Guarda il calcio in diretta stasera (Lega inglese, Champions League, Lega italiana, BRI Super League / Lega 1 e altri)",
@@ -12,10 +12,26 @@
       "canali": [
         "Free Indonesia"
       ],
-      "italia": false,
+      "italia": true,
       "data_str": "30/12/2026",
       "ora_str": "10:34",
       "ts": 1798623294,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
+      "titolo_orig": "Jadwal Siaran Langsung BRI Super League Hari Ini, Saksikan di Indosiar dan Vidio",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHBzcUw5VzgyWWtyYmRkdmw0NlQ2RGlGdmhScEtObDZpZUdWZkJoY21FSWFFeEh2dXJrMDRqTXVjQnRWOFhKZ0ZlRjU0aDNHZF8zd0ZqaU5KWW1VU2UybmFVTmx4c05oaHdOcHJ5aVZWdllrWmZGUWN0RnlqbWltaVUwc2l6WXJZWE5kMlVkcTBwc01jUnhuY3FwaXFXX3NBUDVwcUlfUmJCZWhnZHpMbDM2Qzg4M1dKaV84dUpyUUPSAbIBQVVfeXFMUFAwR2RLUmc3dVNURkF5d1F3OE9fcE9hbUZVaGZtM1dHYjN5OUVFcDBWZTB5b3JnUXkzcHI2MTQ5Ukc4YndyZDhydWJYd2dXenFpQThYM1N4d0VkMTVicE5JVlYzOHdhcjIyMjFRTGlNTWpzVEhnOU1ORmJWbUV6ZEU3WjhVX2UzdkVTN0p2WjBjWnYtSzlqdTV0NkpMUnlSMGZvX21KVVg1aGRGc3k0eHVVdw?oc=5",
+      "fonte": "Bola.com",
+      "categoria": "🇮🇩 Indonesia Free",
+      "canali": [
+        "Free Indonesia"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "23:00",
+      "ts": 1798408845,
       "lingua": "Tradotta IT"
     },
     {
@@ -37,7 +53,7 @@
     {
       "titolo": "Programma della Premier League sabato-domenica Liverpool, Manchester City, Arsenal su SCTV e Moji TV Live Broadcast",
       "titolo_orig": "Jadwal Liga Inggris Sabtu-Minggu Liverpool, Man City, Arsenal Masuk Siaran Langsung SCTV dan Moji TV",
-      "riassunto": "Programma del campionato inglese sabato-domenica Liverpool, Manchester City, Arsenal partecipano alla trasmissione in diretta su SCTV e Moji TV Tribunnews.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlA2RDRSdGtHZUlqN3pxZjhHb3d5Z3M1YmwwN2t3QkFiblVrZHVYZjFmdkZOWXFCYWpPZEszN0V6X0ZGU0FYYjlhN0ptbWZmNk02NnlVNGpiSGdMekw2ekZuWlFsUWVweUY0WjBMSTZIMzU5LW5mVVhwa0JwU1oxT1psdVlfaDBvWDMxVUtXbWVXMDhBaWE1UjV0b3Vob21lNFdGb3AtWUh0NXgyMXhpNHV0OXFSTlBWTjVmWmFma2tIcko1a1pjaGg0YWdHVllJX3pSLUVabUlFZ2ZoVUZmb3dkZTVJUQ?oc=5",
       "fonte": "Tribunnews.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -83,22 +99,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Scene tragiche! 6 persone uccise e 11 ferite dopo un terrificante fulmine che ha colpito una partita di calcio nel sud",
-      "titolo_orig": "Tragic Scenes! 6 People Killed, 11 Injured After Terrifying Lightning Strike Hits Football Match In South",
-      "riassunto": "Scene tragiche! 6 persone uccise e 11 ferite dopo che un terrificante fulmine ha colpito una partita di calcio nel South Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVlyclFzaTRnbEJNN3Ntd0RxTEI3c1ExSFF4WURyU1dwZjBlZ0M4aW85TEZvVGh6OTdiWHpQdmJYcmJDdk4wb1hsNHBPaGtOYXhXQl9ZeUdRRHQ0d0xhdVNjLVExSlhUYnhDZFZQcDdBYkp2NVk0aFVyTnVZYmd5Q2VybVpROEFsU0puMG0tbENPVTVDOWFlLU5ydmJTRlVsV0F1c0JGUHl1eTZnNS16N0o2S1Ryb1hwRkFsV3NCZEVHbmNHVVBWY0tNVmZkUC00SThMSWRfbXBFT2tHVExic3FxNNIB6AFBVV95cUxON2VhemFvUWdJS2FaMDZKTlNBRTFaaFJQYjRENHBVVGhFbVlvWmoxbXdFLThVZ3AtOWlXb1JLeTVzVUlzRWlxTC1yX1oxSlVrYWZsSkxtVHdBd1JzNlh6V2tpLTN5SVVIZ0haUmx4cWloQWsxV2luWGNqeFVicDgwZDZaMDgyNGVIbVQ1ZHNwXzNFSEpEbk9iVldpYVk4czBScV8tN1dqWUNXTmx3Tmw0TThoZFZGTnNpYWZTMHlESGVVMkc0YmpmMW04VHNRTkZhY0RPMkdDVHUyRl9LY08xSEt5MzI2OVhG?oc=5",
-      "fonte": "Free Press Journal",
-      "categoria": "🇵🇰 Pakistan Free",
-      "canali": [
-        "Free Pakistan"
-      ],
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "07:31",
-      "ts": 1798093875,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "I giocatori che rappresentano la fascia d'età del calcio delle scuole superiori giapponesi si riuniscono per la selezione della lega U-18J x la selezione del calcio delle scuole superiori \"NEXT GENERATION MATCH 2027\" decisa dalla trasmissione in diretta",
       "titolo_orig": "日本サッカー高校年代を代表する選手が集結 U-18Jリーグ選抜×高校サッカー選抜『NEXT GENERATION MATCH 2027』生中継決定",
       "riassunto": "",
@@ -131,19 +131,19 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diretta streaming del Persib oggi contro il Bhayangkara FC, guarda la BRI Super League gratuitamente su Indosiar",
-      "titolo_orig": "Live Streaming Persib Hari Ini Lawan Bhayangkara FC, Nonton Gratis BRI Super League di Indosiar",
-      "riassunto": "Persib live streaming oggi contro il Bhayangkara FC, guarda la BRI Super League gratuitamente su Indosiar Mind-Rakyat.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGZtbUlfLVdNcWZlSVV0QmJ1N25jdnpxY3g2bHZRczY4RnVncEpnWkZRY3RiWEktczhNVzA0QmUtX2hUdHlHREZ1emdEZE9IX2ZrVHNZUFBIby04cGVkdm83R1hkVHB3TFhfd0Rha3NLNW9neTdmS0hoWldVUk9PWmZFMF9vZ0g0NVRVdWVJYmF2VktBWUNpVDdUejFNckJ3SVBlMTdQdjlDN2YxNjRPM3h4cmhlX29LaWNfcmVOeExlSTJOVVNuQ01wRzhqZUl2OFZZZi1nZ3NNUWs1?oc=5",
+      "titolo": "Diretta streaming di Persijap Jepara contro Persija Jakarta oggi, guarda la BRI Super League gratuitamente su Indosiar",
+      "titolo_orig": "Live Streaming Persijap Jepara Lawan Persija Jakarta Hari Ini, Nonton Gratis BRI Super League di Indosiar",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNzllVUpMZF9LY3d2MjBRUEROcG8zVHpfaFRCTGUwclVaMmtXOHowcDVGNXl1LTdFVExwUmpLRE1JbG9OcHBwTEM3QXhFR0FtVmp5VEo3SFgwbzdCQlUxRUI4QW9IUkxGZ0k1NGVpUW5oLW9KRU1zMFBhOUNBVTViSXptZnhfTS16YTAxbjVlb3NrYjFWaTlBcWVuUF9YVi1odjlQSUM0TDVxcGI0ZThtMzlTMWloemxUN2ZBeWc0T3dlbk80ZFlqbEk3SUtTeDM0ZjFiSUhpemY3ampzZ2Fqc0lyR1NNZ1lVNlE?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
       "canali": [
         "Free Indonesia"
       ],
       "italia": false,
-      "data_str": "23/12/2026",
+      "data_str": "22/12/2026",
       "ora_str": "12:30",
-      "ts": 1798025400,
+      "ts": 1797939000,
       "lingua": "Tradotta IT"
     },
     {
@@ -197,7 +197,7 @@
     {
       "titolo": "Diretta streaming di Persija oggi contro il Madura United, guarda la BRI Super League gratuitamente su Indosiar",
       "titolo_orig": "Live Streaming Persija Hari Ini Lawan Madura United, Nonton Gratis BRI Super League di Indosiar",
-      "riassunto": "Live streaming Persija oggi contro il Madura United, guarda gratuitamente la BRI Super League su Indosiar Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWJIWko1X1hXSzF5bE5fei1IN0IxQnZtVktXUXZHRF81QzBFbVJPdUk0dmJJVWkxYWc2ZWFLcDl5VXNUZUJxVGt4Rm1VLUxpVHRBSWhPOGpCd1Q4Zm5sT1Myb0NzejE4LU9MMnZXRkFfX2QzQkRucFNOaVdRWUJtYml1YVlaZi1jc04zaUltczVlcldxMWdicWFCNlE4Tkdia3Vta3BsYjlzWTNuR2M1elIweVdHTnlGeklReGdydXota3JIS3l2ZGhUa2RwRnBBS3c1cjRmRWlpWXgx?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -229,7 +229,7 @@
     {
       "titolo": "Persib vs JDT nella Shopee Cup 2026/2027: programma, trasmissione in diretta GTV e missione per inseguire la vetta del Gruppo B",
       "titolo_orig": "Persib vs JDT di Shopee Cup 2026/2027: Jadwal, Siaran Langsung GTV, dan Misi Kejar Puncak Grup B",
-      "riassunto": "Persib vs JDT nella Shopee Cup 2026/2027: programma, trasmissione in diretta GTV e missione per inseguire la vetta del Gruppo B Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZE1Gd0NVOFhzb3dUT3BrOE9SMlNjSktQQzBhN2xwOEFpREROUk9aREduejM5RG5vUlJpSkJoVXAxR09lWXdPVlBSZ1NfdGFMREZaSkZvaFctQS14SVVyaVhiRGdJQWtnNjlJNlJhTm11LXAtdGlfaFlHUTlDS2NWWjBHQzQxT0s1WEYwY2NZTnJ4WGZ5akJlZ1JYcXNsVlNJWDFqTnhKdVBXdGwzMDV4VnIwU1ZneGc0VmVvdlllV1FSOWRHalg3R2hHTmEyb1hpZ3kwX1ZBd1pmZHhOR1NvVkFnQTEyUQ?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -245,7 +245,7 @@
     {
       "titolo": "Programma di trasmissione della RCTI ACC Shopee Cup 2026/27 questa settimana: Persib Bandung vs JDT, Borneo vs Ratchaburi FC",
       "titolo_orig": "Jadwal Siaran RCTI ACC Shopee Cup 2026/27 Pekan Ini: Persib Bandung vs JDT, Borneo vs Ratchaburi FC",
-      "riassunto": "Programma di trasmissione della RCTI ACC Shopee Cup 2026/27 questa settimana: Persib Bandung vs JDT, Borneo vs Ratchaburi FC Tribunnews.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbi1KVjVVeW5Mc3ZRZFNMaF9qX0ROVFVKdzR4VWJNVnVtdmk4X1Vuel84ZlFROWVnaFpVSlBNbWpJY0ZRV1ZUMEFQQjFtXzBMa3BYaEY1Qjh4Z1BBbXpEaXF3cm5mMUQ4S1NOYXVlekJaaEdVcV9Yb2V5NkJ0ZmE4MHhRQWRwazRHZnFVVWYtZjVWakVwR1RkVzdweWpwMTV0Vk8xazVXY0x3Ql9udW50OWZKNkhtWktaSkRJUFhuV2lkeE1ZcFlCdXFxWTVSeUYtcjg5TTBnWXRzMEZHRXRYTk1zZw?oc=5",
       "fonte": "Tribunnews.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -259,25 +259,9 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
-      "titolo_orig": "Jadwal Siaran Langsung BRI Super League Hari Ini, Tonton di Indosiar dan Vidio",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGhXM0VxWGIzOFlsRHR6Yk9mSXl4cVlqNHRhMGJkNWFWMWFGVTdYRHkyWjFTMGJERDZBUW5lRzRzb1dMYTczV2hsTWlVX0FIdDNWaEJ2Q05ra1RXMmtaNjhnU3IyVzR5cG8tWHFEU3FrcXJTbzZaaHcxaXlaTkVZQU95S25CT2RUNklrWlJfQm5qOTM1N01SQjhIdDQwRThJZEZaMUV4WEFaVmRfWmpTd3JFcV9OSXpHamRmX09n0gGvAUFVX3lxTE1Vaks5UEZxaE04U1ZsOXlBdUM3QzVRY3IxaGVhRG56UHVyUy1qdWNzRS1TU2VldHFXb29Nb0tqVjZxMHYzelJJUzRFNmpPb1IyMHRFNElZdXBVaHdPaDdVQ0Q1cmtKLUtDZFdIWGtlRDBueWpmTWJPeE1KZVN6MWc3Wi1FNHI2NjhoSFVRSHdQXzNpQVQ0Wm1WM3FCX0d6WDNOREstd0d1RHNNLWhwT2c?oc=5",
-      "fonte": "Bola.com",
-      "categoria": "🇮🇩 Indonesia Free",
-      "canali": [
-        "Free Indonesia"
-      ],
-      "italia": false,
-      "data_str": "12/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797062400,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Programma Serie A Live Broadcast su ANTV 12-14 dicembre 2026, Big Match Napoli-Milan",
       "titolo_orig": "Jadwal Siaran Langsung Serie A di ANTV 12-14 Desember 2026, Big Match Napoli vs AC Milan",
-      "riassunto": "Programma delle trasmissioni in diretta della Serie A su ANTV 12-14 dicembre 2026, Big Match Napoli-AC Milan Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVklJM3ZHdXJRSWhxSzNzYklHVUVwMVUzbWlFMjlFbkFsZGFZOUhjUTFrcHd5Z1BQRk9YYVNqM0JhV2JHUXh0MmpHcmIwN1ZpN0dMT3M1clJKRmZSY29qZzdpeTJjTmJhTXBzSkVSTW9FQjFNdXVtSzhBTER5OXpqLXRvT1ZadzNUemZRbm1IaVVzTGdHdDVaWDV5QWhnVy1sX20tTGZURkhiRjJZc1ZkeHZPOXd3U19sbGhqbXlpR2VmYnRFdTlmdlc0NHlFNF92NGJWcVphV0E2RElLSmJQa3l3?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",

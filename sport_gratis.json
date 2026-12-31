@@ -1,11 +1,11 @@
 {
-  "aggiornato": "31/12/2026 09:59",
-  "totale": 87,
+  "aggiornato": "31/12/2026 10:02",
+  "totale": 86,
   "notizie": [
     {
       "titolo": "DAZN trasmette gratuitamente oggi, mercoledì 30 dicembre, le cinque partite della quindicesima giornata",
       "titolo_orig": "DAZN emite gratis hoy miércoles 30 de diciembre los cinco partidos de la jornada 15",
-      "riassunto": "DAZN trasmette gratuitamente oggi, mercoledì 30 dicembre, le cinque partite della 15° giornata Gigantes del Basket",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNmRzVXNmU3VGMVdqUGVoaTI4MVp2T3kxNW9MY1N1eEJjTDh0ZEU0RnJKbFJvUW9nTDRUZmdNMnZfYkhVYmpxYUcwZHI3cnpscm1TeXdENFZvRTBpYkJvbVpyZ0lsVHp1U2xUT2lPRnUzMnZoYlNyRVlyUQ?oc=5",
       "fonte": "Gigantes del Basket",
       "categoria": "🇪🇸 DAZN ES",
@@ -120,9 +120,9 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVAxMmNPWEVQcnU2OVZwOWZWOEZjMHBUSlhPdW9qRnkxM19aLUlQT1pTNzc5Y25tRWdwX0lPOFdOcm4tWDU2c1ZXMXpOUEh3VlE2NWtnT0YyYWxhZTVTbjBvVFBtSE4wcVBEaEVGR2MzX1dKM09DelY5cXY5blhIR0g0el9FbEpaMmtYZ3dVbEUtRy1FcVhuTHlzc0JiN0hBWTRDVNIBqgFBVV95cUxQb09XNVR1aml5aWxiclI5VUd1NWozZjRoc2ZiV0NJa015NFFsNV9BNnVZNTh2T2FIeDZkTllHdE5tNGdhRVVYUEsyZWJiaDM3NUk1bXg2eGU5MnNpdnlkYnctQ0ZBZ1oyeF9OcGp1NW14SUE3SW5NOTVSSnBxVTFPbHdaRG5GMkxDSGg2eDVLS24tQ0J3YnNjdzR4YTNkeko1eE9lR05pcW40Zw?oc=5",
       "fonte": "Oficina da Net",
-      "categoria": "🇧🇷 Brasile YT",
+      "categoria": "🇧🇷 TNT / ESPN BR YT",
       "canali": [
-        "YouTube Brasile"
+        "TNT/ESPN BR (YT)"
       ],
       "italia": false,
       "data_str": "30/12/2026",
@@ -140,16 +140,48 @@
       "canali": [
         "Free Indonesia"
       ],
-      "italia": false,
+      "italia": true,
       "data_str": "30/12/2026",
       "ora_str": "10:34",
       "ts": 1798623294,
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Le partite di oggi, mercoledì 30 dicembre: dove vedere il calcio in diretta e gli orari",
+      "titolo_orig": "Jogos de hoje, quarta-feira, 30 de dezembro: onde assistir futebol ao vivo e horários",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVdDXzdRcVgzOFZzMm4tN25Eb0dwLXo5cGxtSHZlZDZuRW9EUC11cDdHT25mNHRySHlkek5yZ0NNdldXU3hMbnI1eHl2RzhyaVpBV3l3MzBZS21mN3hxZE5QY1Fmek5naFNZbDFkem81MGpPclA4T2V4bC1NV2R2WnVpS3Z0d01rSk5JN0RFenk1UGthU2NWQXg1WGZrNDg2VXpXSjc1QUthNHVBVXBvU1BBRktCeURU?oc=5",
+      "fonte": "VEJA",
+      "categoria": "🇧🇷 TNT / ESPN BR YT",
+      "canali": [
+        "TNT/ESPN BR (YT)"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "10:00",
+      "ts": 1798621239,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Partite di calcio in diretta oggi (30/12/26): dove guardarle e orari",
+      "titolo_orig": "Jogos hoje (30/12/26) ao vivo de futebol: onde assistir e horário",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVpjd0dlRWFWWEZvbGxGR3hnellUSGJHWGNrMlhSNWYwMDJxRFZidFpBMi1ROVVBdlk5RWRoV1FLeDhsR1ZXODNHNzd4QnlFa2pmNlY2OHRVZVVvOVRuX1dwRDFrZ2dxUHUwU0l2UmktTS00VU9fekMxWERBNmg2MmY1RHRFV0JFeGYwTXdHM1hIZmZvejk2Sjloejg2SWRnRFNFeF8wX3UyU05nYlJSZFMyNnd0Z1BvNFlTSUZ6U2FPSFY3OXlQenlDQm1vOXc?oc=5",
+      "fonte": "O POVO",
+      "categoria": "🇧🇷 TNT / ESPN BR YT",
+      "canali": [
+        "TNT/ESPN BR (YT)"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "04:10",
+      "ts": 1798600200,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Sorpresa televisiva della Coppa del mondo di freccette: il nuovo canale mostra tutte le partite gratuitamente",
       "titolo_orig": "Darts-WM TV-Überraschung: Neuer Sender zeigt alle Partien kostenlos",
-      "riassunto": "Sorpresa televisiva della Coppa del mondo di freccette: il nuovo canale mostra tutti i giochi gratuitamente Yahoo News",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGNZbXhUVUQzcGZRd1FKY2N6S3dsU29seGZ4UVQ0Mk9uZ1ByNmo1bU9xaV9qY09WSTJUYmJYSkNSSFpLVnVIS3ZtOExXd004cDBJaGN3REtWdWcyRng1OGRYcHdQdjhqdlRDZlJhS1pjUnVvN0lvWVM0T0JoLXJPLXl5T0lYa0dQaWxr?oc=5",
       "fonte": "Yahoo Nachrichten",
       "categoria": "🇩🇪 DAZN DE",
@@ -307,19 +339,19 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il programma televisivo: L'LNB All-Star Game trasmesso gratuitamente",
-      "titolo_orig": "Le programme TV: Le All-Star Game LNB diffusé gratuitement",
-      "riassunto": "Il programma televisivo: L'LNB All-Star Game trasmesso gratuitamente da BasketEurope.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTRFbEk3OHVkcHpjRXRLOEhhdXNJY0xuN0dONFRMRTVUVEFMc095R3M3Rk9WWnlXWGJ2aVdrVF91cF9RS3hISWZvQ1duU2NTYzFDd3hfNUNxUFp4V01CcXN0NXVzLTlZZURCRjZZT1hTNG9NbmJFcGQ1bnVUcXphNGEwWE85OVR3ekFCcExOWjk?oc=5",
-      "fonte": "BasketEurope.com",
-      "categoria": "🇫🇷 DAZN FR",
+      "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
+      "titolo_orig": "Jadwal Siaran Langsung BRI Super League Hari Ini, Saksikan di Indosiar dan Vidio",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHBzcUw5VzgyWWtyYmRkdmw0NlQ2RGlGdmhScEtObDZpZUdWZkJoY21FSWFFeEh2dXJrMDRqTXVjQnRWOFhKZ0ZlRjU0aDNHZF8zd0ZqaU5KWW1VU2UybmFVTmx4c05oaHdOcHJ5aVZWdllrWmZGUWN0RnlqbWltaVUwc2l6WXJZWE5kMlVkcTBwc01jUnhuY3FwaXFXX3NBUDVwcUlfUmJCZWhnZHpMbDM2Qzg4M1dKaV84dUpyUUPSAbIBQVVfeXFMUFAwR2RLUmc3dVNURkF5d1F3OE9fcE9hbUZVaGZtM1dHYjN5OUVFcDBWZTB5b3JnUXkzcHI2MTQ5Ukc4YndyZDhydWJYd2dXenFpQThYM1N4d0VkMTVicE5JVlYzOHdhcjIyMjFRTGlNTWpzVEhnOU1ORmJWbUV6ZEU3WjhVX2UzdkVTN0p2WjBjWnYtSzlqdTV0NkpMUnlSMGZvX21KVVg1aGRGc3k0eHVVdw?oc=5",
+      "fonte": "Bola.com",
+      "categoria": "🇮🇩 Indonesia Free",
       "canali": [
-        "DAZN Free FR"
+        "Free Indonesia"
       ],
       "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "08:36",
-      "ts": 1798443414,
+      "data_str": "27/12/2026",
+      "ora_str": "23:00",
+      "ts": 1798408845,
       "lingua": "Tradotta IT"
     },
     {
@@ -373,7 +405,7 @@
     {
       "titolo": "Trasmissione della Bundesliga 26/27 in diretta TV e streaming: quali partite sono in TV gratuita?",
       "titolo_orig": "Übertragung der Bundesliga 26/27 live im TV und Stream: Welche Spiele laufen im Free-TV?",
-      "riassunto": "Trasmissione della Bundesliga 26/27 in diretta TV e streaming: quali partite sono in TV gratuita? Augsburger Allgemeine",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGp2eDVwWkJWX0FXUUloclljUTlnQmxGSlpLRFdlb2VxS2JUQjlrOVdEUm15bFpFbDczT09tUjJGRWZoN196ZWFSdWp5cGlSOVBzaUtfMWZQUUxqMWQweWhQZzhUT0dpM05MVGJjREo0ZERBdUVtTWNaazZjTzhDUmhqNDQyMGdJd3FRZmIzM0kwSXYyMlRMM0p0LUs5NExBaGtXY0RqNXZmTko2ZDBMeWZCdm9aTzFacDBfOTNWUWczQXJuVkVodElCYWo?oc=5",
       "fonte": "Augsburger Allgemeine",
       "categoria": "🇩🇪 DAZN DE",
@@ -416,22 +448,6 @@
       "data_str": "27/12/2026",
       "ora_str": "14:25",
       "ts": 1798377930,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dove vedere Cristiano Ronaldo LIVE in Al-Nassr-Al-Wasl per la Champions League asiatica: TV e streaming",
-      "titolo_orig": "Dónde ver EN VIVO a Cristiano Ronaldo en Al-Nassr vs. Al-Wasl por la Champions League de Asia: TV y streaming",
-      "riassunto": "Dove vedere Cristiano Ronaldo LIVE in Al-Nassr-Al-Wasl per la Champions League asiatica: TV e streaming Bolavip México",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONGVhYTdPTm9OcGxSZWJHdzhMSnRuWUo0VU5jYnppWlVVWWNiTTd0MlIwcktTbmVTb1RNdmQ2WlFJcl9MME9pc2Q4TnNudmM0Wk1pN3BBY2YxVUNWY2ZxNlR0cWVVQ3k2RzdJOTRSWFdkbHgtR09ob1hjMThrRmxpaHdscnRWQ0lIRUgzWGdWV3Y2ekFHZ1hmVlBMRHQzY05MYTZqVlFoanlKMDVhZGthMXAtaVZ5dnhValNrMlVxVGFxbHJsR0wwbS00STdXc3lZaERlTUNGZTBPeW5iLWhIb3ZxVnF6d9IB6wFBVV95cUxPai1kVVFvQkVuRTE2aDhWRy03YkdYWm1qV3BiZ1ladTVxZmk2anM3bFd2OUpWTjRxUWdKWlhSSEo0UzdJOWJHMFEyZDNaUkhUTjZCdHZaMk5lRnlGTDE5bmNtQ2xZcG1vR0tULTEweVR6bmlFMVRNS3FHMmFhV25aWll4LUNCYWJmR3VpM1c1TkpsM0pHVUlMeFplVS1KdnplczUxUXUtTnRyUWdGd0JFa29TS0VHQ3hKUWFDUDRWM1UxRVhtYVQ0WUpOQzV0MC1iVE5OcUtsRl9ucDBFeks4dDdJeDl5ZWQxYmQ4?oc=5",
-      "fonte": "Bolavip México",
-      "categoria": "🌎 FAST LatAm",
-      "canali": [
-        "FAST Sud/Centro AM"
-      ],
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "13:51",
-      "ts": 1798375885,
       "lingua": "Tradotta IT"
     },
     {
@@ -515,22 +531,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Dove guardare il calcio in diretta e gli orari delle partite",
-      "titolo_orig": "Onde assistir futebol ao vivo e horários das partidas",
-      "riassunto": "Dove guardare il calcio in diretta e gli orari delle partite Notizie Tutto qui",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUDFiWURhM1NBU1pJRjFzYm5uckJLcVVrRmh6WGFJMW40V3JQYkhIR1JNTWtoTm02dlltendCYWI4X01uWEE4eEVaN19EMzQ4YjEzRzdranVnMGZqSmJvbTczUjNOVW1TNGRkUlJoRmQtSVBuQWNLbEU4cUNjMmY0Q25rNjRyMmpZdW5uSUJxQUxEOWxlbUliRFJqNGpMRlA1UmRvU3VScElOZm5HT1lySUJNcjhXUnFHbVpQbVp5QWNCa0pIeGNISUtVOHJrZnJu?oc=5",
-      "fonte": "Notícias Tudo Aqui",
-      "categoria": "🇧🇷 TNT / ESPN BR YT",
-      "canali": [
-        "TNT/ESPN BR (YT)"
-      ],
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "16:32",
-      "ts": 1798299120,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "La Classica Barça-Real Madrid si vedrà gratis su DAZN: apertamente gli orari delle 14 partite della Liga Endesa",
       "titolo_orig": "El Clásico Barça-Real Madrid se verá gratis en DAZN: horarios de los 14 partidos de Liga Endesa en abierto",
       "riassunto": "",
@@ -556,7 +556,7 @@
       "canali": [
         "DAZN App Gratis (PT)"
       ],
-      "italia": true,
+      "italia": false,
       "data_str": "26/12/2026",
       "ora_str": "14:04",
       "ts": 1798290247,
@@ -597,7 +597,7 @@
     {
       "titolo": "Programma della Premier League sabato-domenica Liverpool, Manchester City, Arsenal su SCTV e Moji TV Live Broadcast",
       "titolo_orig": "Jadwal Liga Inggris Sabtu-Minggu Liverpool, Man City, Arsenal Masuk Siaran Langsung SCTV dan Moji TV",
-      "riassunto": "Programma del campionato inglese sabato-domenica Liverpool, Manchester City, Arsenal partecipano alla trasmissione in diretta su SCTV e Moji TV Tribunnews.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlA2RDRSdGtHZUlqN3pxZjhHb3d5Z3M1YmwwN2t3QkFiblVrZHVYZjFmdkZOWXFCYWpPZEszN0V6X0ZGU0FYYjlhN0ptbWZmNk02NnlVNGpiSGdMekw2ekZuWlFsUWVweUY0WjBMSTZIMzU5LW5mVVhwa0JwU1oxT1psdVlfaDBvWDMxVUtXbWVXMDhBaWE1UjV0b3Vob21lNFdGb3AtWUh0NXgyMXhpNHV0OXFSTlBWTjVmWmFma2tIcko1a1pjaGg0YWdHVllJX3pSLUVabUlFZ2ZoVUZmb3dkZTVJUQ?oc=5",
       "fonte": "Tribunnews.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -677,7 +677,7 @@
     {
       "titolo": "El Obradoiro, gratis a Natale su DAZN: 14 partite aperte di Endesa League in due giorni pazzeschi",
       "titolo_orig": "El Obradoiro, gratis en Navidad por DAZN: 14 partidos de la Liga Endesa en abierto en dos jornadas de locura",
-      "riassunto": "El Obradoiro, gratis a Natale su DAZN: 14 partite aperte di Endesa League in due giorni di follia Diario de Santiago",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUNpQlN1V0NFZzJ2Wkc5X0tUXzV2cHd0a0dLaDhmOVhYYmhnM3o5YkVsUG5mdU16c3hnY1UzeUlHTTlvSkhhTzhjOWs4djE4RmRLc055ZkhpMDc3Y3ZobDlMamFlNzBEbU9DS2x6TDhPSUN6WWVGNWFGd3lzNDBNS05nT0xxWlhpbmJocXc0ZzVtc0lNbm9ySTJfMk9fdFlaZXF6SWJJa3ZfTlczUEpjR05GZWpNVENwal8wU19iejZnQXJIVW5MbHNDYjJtX1Nka3RDbQ?oc=5",
       "fonte": "Diario de Santiago",
       "categoria": "🇪🇸 DAZN ES",
@@ -693,7 +693,7 @@
     {
       "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
       "titolo_orig": "",
-      "riassunto": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA Pianeta Serie B",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
       "fonte": "Pianeta Serie B",
       "categoria": "🇮🇹 DAZN IT",
@@ -709,7 +709,7 @@
     {
       "titolo": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione",
       "titolo_orig": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
-      "riassunto": "DAZN Christmas Day NBA gratis: cinque partite solo con registrazione Gigantes del Basket",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TUxqTGVxZnRKMmc2T3ZHTXNHRkRQSmVDX2Voc2VQQ3NqVnRsaFJWQmVMem9QZGJoQlN6SDBfUm5Ia1U5VW5WZWRoWEVrX1RnajZhZWpEbHp4TFNzdGdKT2NCX2x4cEc1WFhF?oc=5",
       "fonte": "Gigantes del Basket",
       "categoria": "🇪🇸 DAZN ES",
@@ -752,22 +752,6 @@
       "data_str": "24/12/2026",
       "ora_str": "21:00",
       "ts": 1798142425,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Scene tragiche! 6 persone uccise e 11 ferite dopo un terrificante fulmine che ha colpito una partita di calcio nel sud",
-      "titolo_orig": "Tragic Scenes! 6 People Killed, 11 Injured After Terrifying Lightning Strike Hits Football Match In South",
-      "riassunto": "Scene tragiche! 6 persone uccise e 11 ferite dopo che un terrificante fulmine ha colpito una partita di calcio nel South Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVlyclFzaTRnbEJNN3Ntd0RxTEI3c1ExSFF4WURyU1dwZjBlZ0M4aW85TEZvVGh6OTdiWHpQdmJYcmJDdk4wb1hsNHBPaGtOYXhXQl9ZeUdRRHQ0d0xhdVNjLVExSlhUYnhDZFZQcDdBYkp2NVk0aFVyTnVZYmd5Q2VybVpROEFsU0puMG0tbENPVTVDOWFlLU5ydmJTRlVsV0F1c0JGUHl1eTZnNS16N0o2S1Ryb1hwRkFsV3NCZEVHbmNHVVBWY0tNVmZkUC00SThMSWRfbXBFT2tHVExic3FxNNIB6AFBVV95cUxON2VhemFvUWdJS2FaMDZKTlNBRTFaaFJQYjRENHBVVGhFbVlvWmoxbXdFLThVZ3AtOWlXb1JLeTVzVUlzRWlxTC1yX1oxSlVrYWZsSkxtVHdBd1JzNlh6V2tpLTN5SVVIZ0haUmx4cWloQWsxV2luWGNqeFVicDgwZDZaMDgyNGVIbVQ1ZHNwXzNFSEpEbk9iVldpYVk4czBScV8tN1dqWUNXTmx3Tmw0TThoZFZGTnNpYWZTMHlESGVVMkc0YmpmMW04VHNRTkZhY0RPMkdDVHUyRl9LY08xSEt5MzI2OVhG?oc=5",
-      "fonte": "Free Press Journal",
-      "categoria": "🇵🇰 Pakistan Free",
-      "canali": [
-        "Free Pakistan"
-      ],
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "07:31",
-      "ts": 1798093875,
       "lingua": "Tradotta IT"
     },
     {
@@ -821,7 +805,7 @@
     {
       "titolo": "Barça e Real Madrid si incontrano gratuitamente questa domenica: dove guardare il Basketball Classic",
       "titolo_orig": "Barça y Real Madrid se ven las caras gratis este domingo: dónde ver el Clásico de baloncesto",
-      "riassunto": "Barça e Real Madrid si incontrano gratuitamente questa domenica: dove guardare il Basketball Classic estenerife.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMERXRWRoV0I1TFJlbGFCemY4SGhkSTF0S2UtOFlPOHNQVlRKelpqajJiQWFuZnRPNkVsaThIVVBLS1dDNTNPZGRGaUJZOUVKTnh0bmFFNlgxc0JISkRRNi02REs3cUpIMGwyV0VFWFhaYXlHWHY3My1B?oc=5",
       "fonte": "estenerife.com",
       "categoria": "🇪🇸 DAZN ES",
@@ -837,7 +821,7 @@
     {
       "titolo": "NFL Week 16 in televisione: fantastici giochi di Natale su Netflix e cinque giochi gratis",
       "titolo_orig": "NFL Week 16 en televisión: partidazos navideños en Netflix y cinco partidos gratis",
-      "riassunto": "NFL Week 16 in televisione: fantastici giochi di Natale su Netflix e cinque giochi gratuiti www.footballr.at",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHh3NkhfV0stSF9lcy1KT3RGdzBaWndla1U2enI3VWtnb2JIY0lDdWl3Slg1bVE0YTAyXzFBeDktRjZ0cFdwdGxKT094UU4tUTRfbEt4S3FjTDdTUFNzeEpmYjg5d2hocEpOazYzdnFrbWRvaU8tbFgteElhaGxMSGI5T1FwMUZHVG9uLTFTdm5zRlFlc0xtY0JhdGI?oc=5",
       "fonte": "www.footballr.at",
       "categoria": "🇪🇸 DAZN ES",
@@ -853,7 +837,7 @@
     {
       "titolo": "DAZN offre 20 partite gratuite della Premier League in Portogallo",
       "titolo_orig": "DAZN oferece 20 jogos da Premier League grátis em Portugal",
-      "riassunto": "DAZN offre 20 partite gratuite della Premier League in Portogallo MaisTecnologia",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR255ckVaSnpLeFRZZG4tRlhoOHFkcDJGOXZzNTktSU00QUF6TDhRS1VCZ2M1cU55UUozQ0V0OXRTblJ4RUV3NWNKQmdhY1NlRDZxMWc3STFtMnZ5OTJnUHJGWGpZZ0hUMXBlM3VvYlNSX0RqVE9MU2VaQUFNZkl1ZnNwU1dYTWZFZ0pvdnNIbjRMM0xh?oc=5",
       "fonte": "MaisTecnologia",
       "categoria": "🇵🇹 DAZN PT",
@@ -867,6 +851,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "DAZN offrirà gratuitamente la 17a giornata di Premier League il giorno di Santo Stefano",
+      "titolo_orig": "DAZN ofrecerá gratis la jornada 17 de la Premier League por el Boxing Day",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkM5eG1LTTFOd3lFOWRZRHRfM1hOd0MwWHZPUmFCX0V2WWVfcG9FSHdjTndySEZJVV9FcEVKME1GMWZDcU5NY3otNkJNSjhrZkF4THJCdGpGaGRKUU54TjBWVl83X0hwbUpOTG1hUXdvQW5OdWQ0NUl3d21IWkoxYl9Md3pYVzdVd2RDNV91cnlNdWpEdXQ5VXdUZFNYemREa2tvcUgzRjA?oc=5",
+      "fonte": "Neeo",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "16:18",
+      "ts": 1798039088,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Globe Soccer Awards 2026 gratis su DAZN | DAZN Notizie Italia",
       "titolo_orig": "Globe Soccer Awards 2026 gratis su DAZN | DAZN News Italia",
       "riassunto": "",
@@ -876,26 +876,10 @@
       "canali": [
         "DAZN App Gratis (IT)"
       ],
-      "italia": false,
+      "italia": true,
       "data_str": "23/12/2026",
       "ora_str": "14:10",
       "ts": 1798031418,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DAZN regala l'intera giornata di Santo Stefano della Premier League questo Natale, gratuitamente semplicemente registrandosi",
-      "titolo_orig": "DAZN regala toda la jornada del Boxing Day de la Premier League esta Navidad, gratis con solo registrarse",
-      "riassunto": "DAZN regala l'intera giornata di Santo Stefano della Premier League questo Natale, gratuitamente semplicemente registrandosi LA NUOVA TENDENZA -",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFJNbFhFSkhKQ1M4YS12QUYtNktqTFlrdkxPRWcxemZrSGxHNXFsM1VkZW9nVGlsVlhEWTh1ZjhXeVFGY2RJWGRfc1hKdjFwcnlJU1l0NGg5aDdjX3VsVUVxNlZQaTZrNUVFS0VldFNKaUVaYVZybXd3X0czSXY0SzN0TktfdnVSOHRxWGRSbVh5UHgzUUY0SkZPUFo?oc=5",
-      "fonte": "LA NUEVA TENDENCIA",
-      "categoria": "🇪🇸 DAZN ES",
-      "canali": [
-        "DAZN App Gratis (ES)"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "13:30",
-      "ts": 1798029052,
       "lingua": "Tradotta IT"
     },
     {
@@ -979,25 +963,9 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Diretta streaming del Persib oggi contro il Bhayangkara FC, guarda la BRI Super League gratuitamente su Indosiar",
-      "titolo_orig": "Live Streaming Persib Hari Ini Lawan Bhayangkara FC, Nonton Gratis BRI Super League di Indosiar",
-      "riassunto": "Persib live streaming oggi contro il Bhayangkara FC, guarda la BRI Super League gratuitamente su Indosiar Mind-Rakyat.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGZtbUlfLVdNcWZlSVV0QmJ1N25jdnpxY3g2bHZRczY4RnVncEpnWkZRY3RiWEktczhNVzA0QmUtX2hUdHlHREZ1emdEZE9IX2ZrVHNZUFBIby04cGVkdm83R1hkVHB3TFhfd0Rha3NLNW9neTdmS0hoWldVUk9PWmZFMF9vZ0g0NVRVdWVJYmF2VktBWUNpVDdUejFNckJ3SVBlMTdQdjlDN2YxNjRPM3h4cmhlX29LaWNfcmVOeExlSTJOVVNuQ01wRzhqZUl2OFZZZi1nZ3NNUWs1?oc=5",
-      "fonte": "Pikiran-Rakyat.com",
-      "categoria": "🇮🇩 Indonesia Free",
-      "canali": [
-        "Free Indonesia"
-      ],
-      "italia": false,
-      "data_str": "23/12/2026",
-      "ora_str": "12:30",
-      "ts": 1798025400,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "DAZN regala per Natale Unicaja e Liga Endesa: cosa bisogna fare per vedere tutte le partite in diretta e gratis?",
       "titolo_orig": "DAZN regala Unicaja y Liga Endesa por Navidad: ¿Qué hay que hacer para ver todos los partidos en directo y gratis?",
-      "riassunto": "DAZN regala per Natale Unicaja e Liga Endesa: cosa bisogna fare per vedere tutte le partite in diretta e gratis? L'opinione di Malaga",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZE9CQVNtNUk0Z1l1d0wtRko3cVlwaUduUl9NRzdISEc2bEFycDJsTkp1LXAyNUtSbHpYcUwtNXU1ZmNjWjBWY2kwdFBVNEVjUkJZZTFqX3Y2QzAwOWtzYjdLM3JHcXNpcE1ZT0k2Q1B2NFZwczhabHRvd0poMEJNYVdYRXdTejBDZkI4NEpIRWpIRmUtYVpNQlUtdG1lVngzcm9DVGU3WGNEUdIBrwFBVV95cUxPNkhoSFdzSjZaaUMtQ2VZVFExSWt4Z3R2UHpXQ2R3cjVOcmUzaGNGS0hiRGo2U21FWkU4VjZMelBWeFZQb2RaM0VBMVNfRTY1Q25uSy1jaXVrZENUWWN6VTdtMUR2NUNkS3RqNDJqYWJqc252aGpPQ3Z5Ty12RnRJck9Hd3RfdlRBOEF2TFBlRkJ5X2NFakNOZEFYVlh5akNoRUc0LUt6QmtER2FhSVZF?oc=5",
       "fonte": "La Opinión de Málaga",
       "categoria": "🇪🇸 DAZN ES",
@@ -1040,6 +1008,38 @@
       "data_str": "23/12/2026",
       "ora_str": "10:38",
       "ts": 1798018727,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN regala a Natale il meglio dello sport: più di 100 eventi totalmente gratuiti da vivere comodamente seduti sul divano",
+      "titolo_orig": "DAZN regala el mejor deporte por Navidad: más de 100 eventos totalmente gratis para disfrutar desde el sofá",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wMDcxSGJiUThHdjlGNzg1TkIwSVVFdlU5b0w3THowUUY0UXRnYU5rRTFSU2pxZFJxcHdlZ0ZJUWVkZkdoMGdQcHp4N1pBQ3c2ako5Y0RnYzhBZVA0NFZGV3FNRlVXUXN3Mm1kcTgtdWFya3d00gGIAUFVX3lxTE42ZXllS0tqb1RkUUpTR1FqX0xySzM1RjEwMGtONDMtdng0REEyWGhhVmRKMGlpa2lLQXFicEJUSi1UaFdWQkZLMGlSRXk0MlJtVWRiT004cDZrdGJVS09FZmIyUXdKWXVRbHIwSE5lRU9Ha0owdWNrRlZFRkhhZ202dDU0WXgtNTY?oc=5",
+      "fonte": "Diario AS",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:20",
+      "ts": 1798014000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Diretta streaming di Persijap Jepara contro Persija Jakarta oggi, guarda la BRI Super League gratuitamente su Indosiar",
+      "titolo_orig": "Live Streaming Persijap Jepara Lawan Persija Jakarta Hari Ini, Nonton Gratis BRI Super League di Indosiar",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNzllVUpMZF9LY3d2MjBRUEROcG8zVHpfaFRCTGUwclVaMmtXOHowcDVGNXl1LTdFVExwUmpLRE1JbG9OcHBwTEM3QXhFR0FtVmp5VEo3SFgwbzdCQlUxRUI4QW9IUkxGZ0k1NGVpUW5oLW9KRU1zMFBhOUNBVTViSXptZnhfTS16YTAxbjVlb3NrYjFWaTlBcWVuUF9YVi1odjlQSUM0TDVxcGI0ZThtMzlTMWloemxUN2ZBeWc0T3dlbk80ZFlqbEk3SUtTeDM0ZjFiSUhpemY3ampzZ2Fqc0lyR1NNZ1lVNlE?oc=5",
+      "fonte": "Pikiran-Rakyat.com",
+      "categoria": "🇮🇩 Indonesia Free",
+      "canali": [
+        "Free Indonesia"
+      ],
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "12:30",
+      "ts": 1797939000,
       "lingua": "Tradotta IT"
     },
     {
@@ -1096,11 +1096,11 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEZWx3WG1CU2ZabFZzbnNlaTIzRlVKWTlKb01JOTFFS09zVGFIUTcyaW9lV1haX1h5SUJnc1RYZ3hhby1rV3FYNHY1WjljZXZIVE5sR0NWby0?oc=5",
       "fonte": "hedmilton.com",
-      "categoria": "🇧🇷 Brasile YT",
+      "categoria": "🇧🇷 TNT / ESPN BR YT",
       "canali": [
-        "YouTube Brasile"
+        "TNT/ESPN BR (YT)"
       ],
-      "italia": true,
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "15:33",
       "ts": 1797777222,
@@ -1112,30 +1112,14 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkpjQWRnRS1qVm00WGtTU3l6eTVRVGlFLW41c1YtV2NBQmc3cVBuZkxMOURTYlg1NzNDak8tQjdNRXRVYmN1UDU1dTBQTUNLMmNUNXhXRUZQOXZ6RzUwSlNQaGRzMXVucEpUZC1rcHlWbkgwV1JURTFkbW04Vm1udDJFdEhZOXFNZzhrVjh0N05NQ2tUWHpOaXZjLWwtZUtlOVZoakQzTGRMVE1ONkhQdHJR?oc=5",
       "fonte": "VEJA",
-      "categoria": "🇧🇷 Brasile YT",
+      "categoria": "🇧🇷 TNT / ESPN BR YT",
       "canali": [
-        "YouTube Brasile"
+        "TNT/ESPN BR (YT)"
       ],
       "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "10:01",
       "ts": 1797757276,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Bayer Leverkusen vs Eintracht Francoforte Bundesliga: come guardare e trasmettere in live streaming GRATUITAMENTE e senza cavo",
-      "titolo_orig": "Bayer Leverkusen vs Eintracht Frankfurt Bundesliga: How to watch and live stream for FREE and without cable",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWF6eUZFTFZsbVNVQ19SdUx1T2l2dXpZUGg4Yk1BWFlKdWR6eWVwbmR1N2gxODlXd0pUMmEtbWlhSEoxUDhqT2RvazVCVTEyOGV6aWgzS0JkVHRLUGVnei1tZ19GNFo4VzdWUU5IejlkRVV5dnhyYjNTY2JSMnZ1S0VNOFM0UURaMl81WF9mVERoV1NDaGVhWEUwM1pCZEVLOGg5XzNISGJkWEFmVXRnSw?oc=5",
-      "fonte": "Goal.com",
-      "categoria": "🇩🇪 Bundesliga YT",
-      "canali": [
-        "Bundesliga (YouTube)"
-      ],
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797753600,
       "lingua": "Tradotta IT"
     },
     {
@@ -1149,6 +1133,22 @@
         "YouTube Brasile"
       ],
       "italia": true,
+      "data_str": "20/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797753600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Bayer Leverkusen vs Eintracht Francoforte Bundesliga: come guardare e trasmettere in live streaming GRATUITAMENTE e senza cavo",
+      "titolo_orig": "Bayer Leverkusen vs Eintracht Frankfurt Bundesliga: How to watch and live stream for FREE and without cable",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWF6eUZFTFZsbVNVQ19SdUx1T2l2dXpZUGg4Yk1BWFlKdWR6eWVwbmR1N2gxODlXd0pUMmEtbWlhSEoxUDhqT2RvazVCVTEyOGV6aWgzS0JkVHRLUGVnei1tZ19GNFo4VzdWUU5IejlkRVV5dnhyYjNTY2JSMnZ1S0VNOFM0UURaMl81WF9mVERoV1NDaGVhWEUwM1pCZEVLOGg5XzNISGJkWEFmVXRnSw?oc=5",
+      "fonte": "Goal.com",
+      "categoria": "🇩🇪 Bundesliga YT",
+      "canali": [
+        "Bundesliga (YouTube)"
+      ],
+      "italia": false,
       "data_str": "20/12/2026",
       "ora_str": "09:00",
       "ts": 1797753600,
@@ -1221,7 +1221,7 @@
     {
       "titolo": "Diretta streaming di Persija oggi contro il Madura United, guarda la BRI Super League gratuitamente su Indosiar",
       "titolo_orig": "Live Streaming Persija Hari Ini Lawan Madura United, Nonton Gratis BRI Super League di Indosiar",
-      "riassunto": "Live streaming Persija oggi contro il Madura United, guarda gratuitamente la BRI Super League su Indosiar Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWJIWko1X1hXSzF5bE5fei1IN0IxQnZtVktXUXZHRF81QzBFbVJPdUk0dmJJVWkxYWc2ZWFLcDl5VXNUZUJxVGt4Rm1VLUxpVHRBSWhPOGpCd1Q4Zm5sT1Myb0NzejE4LU9MMnZXRkFfX2QzQkRucFNOaVdRWUJtYml1YVlaZi1jc04zaUltczVlcldxMWdicWFCNlE4Tkdia3Vta3BsYjlzWTNuR2M1elIweVdHTnlGeklReGdydXota3JIS3l2ZGhUa2RwRnBBS3c1cjRmRWlpWXgx?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -1253,7 +1253,7 @@
     {
       "titolo": "Persib vs JDT nella Shopee Cup 2026/2027: programma, trasmissione in diretta GTV e missione per inseguire la vetta del Gruppo B",
       "titolo_orig": "Persib vs JDT di Shopee Cup 2026/2027: Jadwal, Siaran Langsung GTV, dan Misi Kejar Puncak Grup B",
-      "riassunto": "Persib vs JDT nella Shopee Cup 2026/2027: programma, trasmissione in diretta GTV e missione per inseguire la vetta del Gruppo B Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZE1Gd0NVOFhzb3dUT3BrOE9SMlNjSktQQzBhN2xwOEFpREROUk9aREduejM5RG5vUlJpSkJoVXAxR09lWXdPVlBSZ1NfdGFMREZaSkZvaFctQS14SVVyaVhiRGdJQWtnNjlJNlJhTm11LXAtdGlfaFlHUTlDS2NWWjBHQzQxT0s1WEYwY2NZTnJ4WGZ5akJlZ1JYcXNsVlNJWDFqTnhKdVBXdGwzMDV4VnIwU1ZneGc0VmVvdlllV1FSOWRHalg3R2hHTmEyb1hpZ3kwX1ZBd1pmZHhOR1NvVkFnQTEyUQ?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -1269,7 +1269,7 @@
     {
       "titolo": "Programma di trasmissione della RCTI ACC Shopee Cup 2026/27 questa settimana: Persib Bandung vs JDT, Borneo vs Ratchaburi FC",
       "titolo_orig": "Jadwal Siaran RCTI ACC Shopee Cup 2026/27 Pekan Ini: Persib Bandung vs JDT, Borneo vs Ratchaburi FC",
-      "riassunto": "Programma di trasmissione della RCTI ACC Shopee Cup 2026/27 questa settimana: Persib Bandung vs JDT, Borneo vs Ratchaburi FC Tribunnews.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbi1KVjVVeW5Mc3ZRZFNMaF9qX0ROVFVKdzR4VWJNVnVtdmk4X1Vuel84ZlFROWVnaFpVSlBNbWpJY0ZRV1ZUMEFQQjFtXzBMa3BYaEY1Qjh4Z1BBbXpEaXF3cm5mMUQ4S1NOYXVlekJaaEdVcV9Yb2V5NkJ0ZmE4MHhRQWRwazRHZnFVVWYtZjVWakVwR1RkVzdweWpwMTV0Vk8xazVXY0x3Ql9udW50OWZKNkhtWktaSkRJUFhuV2lkeE1ZcFlCdXFxWTVSeUYtcjg5TTBnWXRzMEZHRXRYTk1zZw?oc=5",
       "fonte": "Tribunnews.com",
       "categoria": "🇮🇩 Indonesia Free",
@@ -1280,22 +1280,6 @@
       "data_str": "15/12/2026",
       "ora_str": "09:00",
       "ts": 1797321600,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dove guardare la trasmissione in diretta del calcio della Liga MX in Messico",
-      "titolo_orig": "Dónde ver en México transmisión en vivo de fútbol de Liga MX",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUN6S3Z0VHg5QTlmeFZDLXBvY0lpckRkT2N5YWViUUVmUXN5Q3ZyZnFyaWhtZTlRZVVfUkVIWUgtbHNHTVBBbkY1YmZtTFNsM1lDMnR6SW1iV3lRUURkdE9jYVp6elF3UjVEMGJpRXFuU3VYMmNOcFV3Q05rVUxlNGhlUVpQaXJqRjZ2MlB5RHU?oc=5",
-      "fonte": "Goal.com",
-      "categoria": "🇲🇽 FOX en Tubi MX",
-      "canali": [
-        "FOX (Tubi MX)"
-      ],
-      "italia": false,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
       "lingua": "Tradotta IT"
     },
     {
@@ -1315,9 +1299,25 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Dove guardare la trasmissione in diretta del calcio della Liga MX in Messico",
+      "titolo_orig": "Dónde ver en México transmisión en vivo de fútbol de Liga MX",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUN6S3Z0VHg5QTlmeFZDLXBvY0lpckRkT2N5YWViUUVmUXN5Q3ZyZnFyaWhtZTlRZVVfUkVIWUgtbHNHTVBBbkY1YmZtTFNsM1lDMnR6SW1iV3lRUURkdE9jYVp6elF3UjVEMGJpRXFuU3VYMmNOcFV3Q05rVUxlNGhlUVpQaXJqRjZ2MlB5RHU?oc=5",
+      "fonte": "Goal.com",
+      "categoria": "🇲🇽 FOX en Tubi MX",
+      "canali": [
+        "FOX (Tubi MX)"
+      ],
+      "italia": false,
+      "data_str": "14/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797235200,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Brighton-Everton live: dove vedere in tv e streaming online la partita della 15° giornata di Premier League",
       "titolo_orig": "Brighton vs. Everton en vivo: dónde ver por TV y streaming online, por la jornada 15 de la Premier League",
-      "riassunto": "Brighton-Everton live: dove vedere in tv e streaming online la partita della 15ª giornata della Premier League Bolavip México",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkdXbWhyUDZuemtqZUt4TEFNVDAzdDZyU01ENUkzQTljY2szTDZCSDNkSjIzRkZPN2hzcE5aZG5UUnJRMnFfQmNxalZYR0JubF9VWmZ4UndJVTBkbUxERGVKU0FGOTJaOXZxVFU4d3k3YVhWMlNtRmUxNnB1VG81SUQ3NjYybW16Rl8wdUZpY2RrNWw5amVRMF9Ha0ktanRudXJ3ZGhYcW5ZbWV2S3FCQU9Jd0QtcnBETXI2VnM2Tm43WEZ0NzF6YVZRdlUyelhENWNlTDE3VjRlQUNiQkVv0gHkAUFVX3lxTFA1ZGsxaEVMTmVoSjZYU2dtZE90ODVBaU9sUzk0Z1oyMS1sZWVGRlVzZnRsSG5kNnBHZGJKY0NmUEFGc2RsRXJ0U1hsR1pjRkJqMl9mcmVBdjlPOEZKY0YxSmgzdnVvQ2JCVDh3ZDUxR3hEenZGWFdxYjNXN2VDUzZFTTZaSzhxU0pEeVpZT25ybmFhNS03WkpwZ1FBM3JLWi1fSVpTSVBXdnprR255MERIUHZrQ0ZDQmpJYXp2N2lEZ1JJXzM1OU5xRmk5dE5SZ0dHUDdrcXM4ckY3LUVWMURCT3VTbQ?oc=5",
       "fonte": "Bolavip México",
       "categoria": "🇲🇽 FOX en Tubi MX",
@@ -1347,22 +1347,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Programma di trasmissione in diretta della BRI Super League di oggi, guarda su Indosiar e Vidio",
-      "titolo_orig": "Jadwal Siaran Langsung BRI Super League Hari Ini, Tonton di Indosiar dan Vidio",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGhXM0VxWGIzOFlsRHR6Yk9mSXl4cVlqNHRhMGJkNWFWMWFGVTdYRHkyWjFTMGJERDZBUW5lRzRzb1dMYTczV2hsTWlVX0FIdDNWaEJ2Q05ra1RXMmtaNjhnU3IyVzR5cG8tWHFEU3FrcXJTbzZaaHcxaXlaTkVZQU95S25CT2RUNklrWlJfQm5qOTM1N01SQjhIdDQwRThJZEZaMUV4WEFaVmRfWmpTd3JFcV9OSXpHamRmX09n0gGvAUFVX3lxTE1Vaks5UEZxaE04U1ZsOXlBdUM3QzVRY3IxaGVhRG56UHVyUy1qdWNzRS1TU2VldHFXb29Nb0tqVjZxMHYzelJJUzRFNmpPb1IyMHRFNElZdXBVaHdPaDdVQ0Q1cmtKLUtDZFdIWGtlRDBueWpmTWJPeE1KZVN6MWc3Wi1FNHI2NjhoSFVRSHdQXzNpQVQ0Wm1WM3FCX0d6WDNOREstd0d1RHNNLWhwT2c?oc=5",
-      "fonte": "Bola.com",
-      "categoria": "🇮🇩 Indonesia Free",
-      "canali": [
-        "Free Indonesia"
-      ],
-      "italia": false,
-      "data_str": "12/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797062400,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "UFC 335: orari e dove guardare lo spettacolo LIVE con Brandon Moreno e Diego Lopes",
       "titolo_orig": "UFC 335: Horarios y dónde ver EN VIVO la función con Brandon Moreno y Diego Lopes",
       "riassunto": "",
@@ -1381,7 +1365,7 @@
     {
       "titolo": "Programma Serie A Live Broadcast su ANTV 12-14 dicembre 2026, Big Match Napoli-Milan",
       "titolo_orig": "Jadwal Siaran Langsung Serie A di ANTV 12-14 Desember 2026, Big Match Napoli vs AC Milan",
-      "riassunto": "Programma delle trasmissioni in diretta della Serie A su ANTV 12-14 dicembre 2026, Big Match Napoli-AC Milan Mind-Rakyat.com",
+      "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVklJM3ZHdXJRSWhxSzNzYklHVUVwMVUzbWlFMjlFbkFsZGFZOUhjUTFrcHd5Z1BQRk9YYVNqM0JhV2JHUXh0MmpHcmIwN1ZpN0dMT3M1clJKRmZSY29qZzdpeTJjTmJhTXBzSkVSTW9FQjFNdXVtSzhBTER5OXpqLXRvT1ZadzNUemZRbm1IaVVzTGdHdDVaWDV5QWhnVy1sX20tTGZURkhiRjJZc1ZkeHZPOXd3U19sbGhqbXlpR2VmYnRFdTlmdlc0NHlFNF92NGJWcVphV0E2RElLSmJQa3l3?oc=5",
       "fonte": "Pikiran-Rakyat.com",
       "categoria": "🇮🇩 Indonesia Free",
