@@ -574,12 +574,19 @@ sports:
     trusted_tv_sources: ["oasport"]
     epg_keywords: ["sci alpino", "alpine ski", "ski alpin", "ski-alpin", "esquí alpino", "slalom", "discesa libera", "downhill", "super-g", "super g", "gigante"]
 
-  Biathlon & Fondo:
+  Biathlon:
     policy: "calendar_venue"
     default_duration_min: 90
-    official_feeds: ["ibu_api", "ibu_biathlon", "fis_official", "fis_cross_country", "fis_nordic_combined"]
+    official_feeds: ["ibu_api", "ibu_biathlon"]
     trusted_tv_sources: ["oasport"]
-    epg_keywords: ["biathlon", "world team challenge", "biathlon auf schalke", "schalke", "gelsenkirchen", "sci di fondo", "cross-country", "langlauf", "ski de fond", "combinata nordica", "nordic combined", "tour de ski", "les rousses"]
+    epg_keywords: ["biathlon", "biatlon", "ampumahiihto", "world team challenge", "biathlon auf schalke", "schalke", "gelsenkirchen"]
+
+  Sci di Fondo:
+    policy: "calendar_venue"
+    default_duration_min: 90
+    official_feeds: ["fis_official", "fis_cross_country", "fis_nordic_combined"]
+    trusted_tv_sources: ["oasport"]
+    epg_keywords: ["sci di fondo", "cross-country", "cross country", "langlauf", "ski de fond", "maastohiihto", "combinata nordica", "nordic combined", "tour de ski", "les rousses", "val di fiemme"]
 
   Salto con gli Sci:
     policy: "calendar_venue"
