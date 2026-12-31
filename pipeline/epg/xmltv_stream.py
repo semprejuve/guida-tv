@@ -63,6 +63,11 @@ _EXTRA_LIVE_WORDS_RE = re.compile(
     r"siaran\s+langsung|שידור\s+חי|ישיר|生中継|생중계|直播)\b",
     re.I,
 )
+_DESC_PROSE_RE = re.compile(
+    r"\b(?:after|aims?|enter|league|play|skid|break|streak|season|record|points|tonight|game|teams?|both|looks?|tries?|hosts?|visits?|two|three|four)\b",
+    re.I,
+)
+_DESC_STRICT_SEP_RE = re.compile(r"\s+(?:vs\.?|@|at|/|-|–|—)\s+", re.I)
 _TIMESHIFT_CH_RE = re.compile(r"(?:^|[\s(\[])(?:\+\s*1|plus\s*1|timeshift)(?:$|[\s)\]])", re.I)
 _QUALITY_TAIL_RE = re.compile(r"(?:\s*\(\s*(?:hd|fhd|uhd|4k|sd)\s*\)|\s+(?:hd|fhd|uhd|4k|sd))+$", re.I)
 _REGION_TAIL_RE = re.compile(r"\s+(?:london|meridian|yorkshire|granada|central|scotland|wales|west|anglia|tyne\s*tees)\b.*$", re.I)
@@ -113,10 +118,15 @@ def _parse_xmltv_start(raw: str, fallback_tz: ZoneInfo) -> datetime | None:
 def _extract_pair_from_desc(desc: str, sport: str) -> tuple[str, str] | None:
     if not desc or sport not in _TEAM_SPORTS_DESC_PAIR:
         return None
-    head = desc[:180].strip()
+    head = desc[:160].strip()
     for clause in re.split(r"[.!?;|\n]+", head):
         cl = clause.strip()
-        if len(cl) < 7 or len(cl) > 100:
+        if len(cl) < 7 or len(cl) > 80 or not _DESC_STRICT_SEP_RE.search(cl):
+            continue
+        if _DESC_PROSE_RE.search(cl):
+            continue
+        parts = _DESC_STRICT_SEP_RE.split(cl, maxsplit=1)
+        if len(parts) != 2 or len(parts[0].split()) > 5 or len(parts[1].split()) > 5:
             continue
         p = extract_team_pair(cl, sport)
         if p is not None:
