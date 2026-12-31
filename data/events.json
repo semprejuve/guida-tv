@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T17:44:37.595423Z",
+  "generated_at_utc": "2026-12-31T18:15:32.472384Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 157,
+  "count": 150,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -780,29 +780,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2026-12-31:shl_frolundahc-vaxjolakershc",
-      "start_utc": "2026-12-31T14:15:00Z",
-      "end_utc_est": "2026-12-31T16:50:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "15:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Frölunda HC - Växjö Lakers HC",
-      "home": "Frölunda HC",
-      "away": "Växjö Lakers HC",
-      "venue": "Vida Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Vida Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -5402,52 +5379,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_farjestad-timraik",
-      "start_utc": "2027-01-02T14:15:00Z",
-      "end_utc_est": "2027-01-02T16:50:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "15:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Färjestad BK - Timrå IK",
-      "home": "Färjestad BK",
-      "away": "Timrå IK",
-      "venue": "Löfbergs Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Löfbergs Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_ifbjorkloven-luleahf",
-      "start_utc": "2027-01-02T14:15:00Z",
-      "end_utc_est": "2027-01-02T16:50:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "15:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Luleå HF - IF Björklöven",
-      "home": "Luleå HF",
-      "away": "IF Björklöven",
-      "venue": "Coop Norrbotten Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Coop Norrbotten Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "salto_con_gli_sci:2027-01-02:4_trampolini_gara_femminile_hs128_innsbruck_w",
       "start_utc": "2027-01-02T14:30:00Z",
       "end_utc_est": "2027-01-02T16:10:00Z",
@@ -6637,6 +6568,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "finlandia_viaplay_fi",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7007,29 +6944,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_frolundahc-linkopinghc",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Linköping HC - Frölunda HC",
-      "home": "Linköping HC",
-      "away": "Frölunda HC",
-      "venue": "Saab Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Saab Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2027-01-02:bostonfleet-ottawacharge",
       "start_utc": "2027-01-02T17:00:00Z",
       "end_utc_est": "2027-01-02T19:35:00Z",
@@ -7049,87 +6963,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_brynasif-rogle",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Rögle BK - Brynäs IF",
-      "home": "Rögle BK",
-      "away": "Brynäs IF",
-      "venue": "Catena Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Catena Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "germania_sport1",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sportdigital1_plus",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_orebro-skellefteaaik",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Skellefteå AIK - Örebro HK",
-      "home": "Skellefteå AIK",
-      "away": "Örebro HK",
-      "venue": "Skellefteå Kraft Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Skellefteå Kraft Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_hv71-vaxjolakershc",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Växjö Lakers HC - HV 71",
-      "home": "Växjö Lakers HC",
-      "away": "HV 71",
-      "venue": "Vida Arena",
-      "note": "Svenska Hockeyligan • massimo campionato svedese di hockey su ghiaccio • Impianto: Vida Arena",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "svezia_tv4_play",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
