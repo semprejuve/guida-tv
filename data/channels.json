@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T14:45:13.355905+00:00",
+  "generated_at_utc": "2026-12-31T17:11:48.956008+00:00",
   "channels": [
     {
       "id": "africa_sportytv_africa",
@@ -250,16 +250,6 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.entv.dz/"
-    },
-    {
-      "id": "argentina_deportv",
-      "name": "DeporTV",
-      "country": "Argentina",
-      "tz": "America/Argentina/Buenos_Aires",
-      "tier": "free",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://deportv.gob.ar/"
     },
     {
       "id": "argentina_tv_publica",
@@ -712,6 +702,26 @@
       "link": "https://www.bhrt.ba/"
     },
     {
+      "id": "bosnia_ftv",
+      "name": "FTV",
+      "country": "Bosnia",
+      "tz": "Europe/Sarajevo",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://www.federalna.ba/"
+    },
+    {
+      "id": "bosnia_nova_bh",
+      "name": "Nova BH",
+      "country": "Bosnia",
+      "tz": "Europe/Sarajevo",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://novabh.tv/"
+    },
+    {
       "id": "bosnia_rtrs",
       "name": "RTRS",
       "country": "Bosnia",
@@ -1080,66 +1090,6 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://www.tvasports.ca/"
-    },
-    {
-      "id": "corea_del_sud_chzzk",
-      "name": "CHZZK",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://chzzk.naver.com/"
-    },
-    {
-      "id": "corea_del_sud_jtbc",
-      "name": "JTBC",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://tv.jtbc.co.kr/"
-    },
-    {
-      "id": "corea_del_sud_kbs2",
-      "name": "KBS2",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://onair.kbs.co.kr/"
-    },
-    {
-      "id": "corea_del_sud_mbc",
-      "name": "MBC",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://onair.imbc.com/"
-    },
-    {
-      "id": "corea_del_sud_naver_sports",
-      "name": "NAVER Sports",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://sports.news.naver.com/"
-    },
-    {
-      "id": "corea_del_sud_sbs",
-      "name": "SBS",
-      "country": "Corea del Sud",
-      "tz": "Asia/Seoul",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://www.sbs.co.kr/live"
     },
     {
       "id": "croazia_arena_sport_1_hr",
@@ -1867,16 +1817,6 @@
       "country": "Finlandia",
       "tz": "Europe/Helsinki",
       "tier": "pay",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://viaplay.fi/urheilu"
-    },
-    {
-      "id": "finlandia_viaplay_tv_finland",
-      "name": "Viaplay TV Finland",
-      "country": "Finlandia",
-      "tz": "Europe/Helsinki",
-      "tier": "free",
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://viaplay.fi/urheilu"
@@ -2662,26 +2602,6 @@
       "link": "https://abema.tv/video/genre/sports"
     },
     {
-      "id": "giappone_nhk_general",
-      "name": "NHK General",
-      "country": "Giappone",
-      "tz": "Asia/Tokyo",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://www.nhk.or.jp/"
-    },
-    {
-      "id": "giappone_tver",
-      "name": "TVer",
-      "country": "Giappone",
-      "tz": "Asia/Tokyo",
-      "tier": "free",
-      "sport_only": true,
-      "eurosport_strict": false,
-      "link": "https://tver.jp/"
-    },
-    {
       "id": "grecia_ert_2",
       "name": "ERT 2",
       "country": "Grecia",
@@ -2910,6 +2830,16 @@
       "sport_only": false,
       "eurosport_strict": false,
       "link": "https://viu.tv/ch/99"
+    },
+    {
+      "id": "hong_kong_viutvsix",
+      "name": "ViuTVsix",
+      "country": "Hong Kong",
+      "tz": "Asia/Hong_Kong",
+      "tier": "free",
+      "sport_only": false,
+      "eurosport_strict": false,
+      "link": "https://viu.tv/ch/96"
     },
     {
       "id": "india_dd_sports",
@@ -5032,16 +4962,6 @@
       "link": "https://www.snrtlive.ma/"
     },
     {
-      "id": "messico_azteca_7",
-      "name": "Azteca 7",
-      "country": "Messico",
-      "tz": "America/Mexico_City",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://www.tvazteca.com/azteca7/envivo"
-    },
-    {
       "id": "messico_fox_tubi_mx",
       "name": "FOX (Tubi MX)",
       "country": "Messico",
@@ -5050,16 +4970,6 @@
       "sport_only": true,
       "eurosport_strict": false,
       "link": "https://tubitv.com/es-mx"
-    },
-    {
-      "id": "messico_las_estrellas",
-      "name": "Las Estrellas",
-      "country": "Messico",
-      "tz": "America/Mexico_City",
-      "tier": "free",
-      "sport_only": false,
-      "eurosport_strict": false,
-      "link": "https://www.lasestrellas.tv/en-vivo"
     },
     {
       "id": "myanmar_bundesliga_youtube_mm",

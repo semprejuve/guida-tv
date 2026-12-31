@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T14:45:13.355905Z",
+  "generated_at_utc": "2026-12-31T17:11:48.956008Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -534,20 +534,20 @@
     },
     {
       "date": "2026-12-31",
-      "time": "12:00",
+      "time": "18:00",
       "sport": "Calcio",
-      "title": "Qui 31 Dez 11:00 hoje Felgueiras - E. Amadora",
-      "channel": "Canal 11",
+      "title": "Qui 31 Dez 17:00 hoje Al Ittihad - Al Taawoun",
+      "channel": "Sport TV 1",
       "country": "Portogallo",
       "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2026-12-31",
-      "time": "18:00",
+      "date": "2027-01-01",
+      "time": "13:30",
       "sport": "Calcio",
-      "title": "Qui 31 Dez 17:00 hoje Al Ittihad - Al Taawoun",
-      "channel": "Sport TV 1",
+      "title": "Sex 1 Jan 12:30 Millwall - Wolves Liga Inglaterra 2",
+      "channel": "Sport TV 3",
       "country": "Portogallo",
       "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
@@ -568,6 +568,56 @@
       "sport": "Calcio",
       "title": "Sex 1 Jan 16:30 Al Nassr - Al Hilal",
       "channel": "Sport TV 1",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Sex 1 Jan 20:00 Leeds - Everton Liga Inglaterra",
+      "channel": "DAZN 1 PT",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Sab 2 Jan 12:30 Brighton - Man. United Liga Inglaterra",
+      "channel": "DAZN 1 PT",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Sab 2 Jan 13:00 Rayo Val. - Atl. Madrid",
+      "channel": "DAZN 3 PT",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Sab 2 Jan 15:00 Arsenal - Ipswich Liga Inglaterra",
+      "channel": "DAZN 1 PT",
+      "country": "Portogallo",
+      "source": "rtp_play_pt",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Sab 2 Jan 15:00 rpool - Coventry Liga Inglaterra",
+      "channel": "DAZN 2 PT",
       "country": "Portogallo",
       "source": "rtp_play_pt",
       "reason": "strict_no_fixture"
@@ -697,56 +747,6 @@
       "time": "20:00",
       "sport": "Calcio",
       "title": "Hall of Fame: Cesc Fàbregas",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:00",
-      "sport": "Calcio",
-      "title": "Globe Soccer Awards",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:20",
-      "sport": "Calcio",
-      "title": "Tutti i gol di Del Piero in Champions",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "03:30",
-      "sport": "Calcio",
-      "title": "Champions League: Messi tutti i gol",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "04:10",
-      "sport": "Calcio",
-      "title": "Roma - Barcellona 10/04/18",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1333,26 +1333,6 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2027-01-02",
-      "time": "13:55",
-      "sport": "Calcio",
-      "title": "National League: Genève-Servette HC - SC Bern",
-      "channel": "MySports 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "19:40",
-      "sport": "Calcio",
-      "title": "National League: ZSC Lions - EV Zug",
-      "channel": "MySports 8",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2026-12-31",
       "time": "17:15",
       "sport": "Hockey su ghiaccio",
@@ -1378,6 +1358,36 @@
       "sport": "Hockey su ghiaccio",
       "title": "Slow Hockey: National League",
       "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:25",
+      "sport": "Calcio",
+      "title": "National League: EHC Biel-Bienne - SCL Tigers",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Calcio",
+      "title": "National League: Genève-Servette HC - SC Bern",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Calcio",
+      "title": "National League: ZSC Lions - EV Zug",
+      "channel": "MySports 8",
       "country": "Svizzera",
       "source": "epg:Svizzera",
       "reason": "excluded_division"
@@ -1487,16 +1497,6 @@
       "time": "12:00",
       "sport": "Basket",
       "title": "Korvpall: NCAA: Richmond - George Mason",
-      "channel": "Go3 Sport 2 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "14:00",
-      "sport": "Basket",
-      "title": "Korvpall: NCAA: Duke - Georgia Tech",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",

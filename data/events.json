@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T14:45:13.355905Z",
+  "generated_at_utc": "2026-12-31T17:11:48.956008Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 168,
+  "count": 165,
   "events": [
     {
       "id": "basket:2026-12-31:20inleagueplay-bothteamsenter",
@@ -77,12 +77,6 @@
       "note": "Record: Detroit Pistons (20-13) vs New Orleans Pelicans (8-27) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_east",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "canada_sportsnet_one",
           "tier": "pay",
@@ -367,7 +361,7 @@
           "channel_id": "canada_sportsnet_ontario",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_disney_plus_it",
@@ -398,12 +392,6 @@
       "note": "Record: Golden State Warriors (17-17) vs Houston Rockets (22-11) • Impianto: Chase Center (San Francisco)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_east",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "canada_sportsnet_one",
           "tier": "pay",
@@ -802,35 +790,6 @@
       ]
     },
     {
-      "id": "calcio:2026-12-31:alettifaq-alfayha",
-      "start_utc": "2026-12-31T13:10:00Z",
-      "end_utc_est": "2026-12-31T15:10:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "14:10",
-      "sport": "Calcio",
-      "competition": "Saudi Pro League",
-      "title": "Al-Ettifaq - Al-Fayha",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato saudita di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "brasile_canal_goat_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "hong_kong_hoy_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "rugby:2026-12-31:28septembre20261512rugbylalnrsinquiteauprs_men",
       "start_utc": "2026-12-31T14:12:00Z",
       "end_utc_est": "2026-12-31T16:07:00Z",
@@ -873,29 +832,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2026-12-31:alhazem-alkholood",
-      "start_utc": "2026-12-31T15:10:00Z",
-      "end_utc_est": "2026-12-31T17:10:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "16:10",
-      "sport": "Calcio",
-      "competition": "Saudi Pro League",
-      "title": "Al Kholood - Al Hazem",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato saudita di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "hong_kong_hoy_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2075,29 +2011,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-01:gambaosaka-kashimaantlers",
-      "start_utc": "2027-01-01T04:45:00Z",
-      "end_utc_est": "2027-01-01T06:45:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "05:45",
-      "sport": "Calcio",
-      "competition": "Cup",
-      "title": "Kashima Antlers - Gamba Osaka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "giappone_nhk_general",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "cricket:2027-01-01:melbournerenegades-sydneysixers",
       "start_utc": "2027-01-01T05:00:00Z",
       "end_utc_est": "2027-01-01T10:00:00Z",
@@ -2262,12 +2175,6 @@
         {
           "channel_id": "finlandia_viaplay_fi",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_tv_finland",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -4755,12 +4662,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4793,6 +4694,12 @@
         {
           "channel_id": "romania_digi_sport_1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_premium_2_rs",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -4899,12 +4806,6 @@
         {
           "channel_id": "finlandia_viaplay_fi",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_tv_finland",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5377,12 +5278,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5415,6 +5310,12 @@
         {
           "channel_id": "romania_digi_sport_1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_premium_2_rs",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5508,12 +5409,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_dazn_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5541,6 +5436,12 @@
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
           "pre_game_min": 6,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_sport_3_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -6868,6 +6769,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "croazia_arena_sport_3_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "finlandia_viaplay_fi",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6875,6 +6782,12 @@
         },
         {
           "channel_id": "francia_ligue_1_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
