@@ -89,14 +89,16 @@
     .type-pill.active-live { background:var(--live-bg); color:var(--live); border-color:var(--live); }
     .type-pill.active-fav { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
 
-    .free-sec-row { display:grid; grid-template-columns:repeat(5,1fr); gap:7px; margin-bottom:10px; }
-    .free-sec-btn { background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 8px; font-size:.79rem; font-weight:800; cursor:pointer; text-align:center; transition:all .15s; white-space:nowrap; }
+    .free-sec-row { display:grid; grid-template-columns:repeat(6,1fr); gap:7px; margin-bottom:10px; }
+    .free-sec-btn { background:var(--surface); color:var(--text-dim); border:1px solid var(--border-strong); border-radius:10px; padding:8px 6px; font-size:.76rem; font-weight:800; cursor:pointer; text-align:center; transition:all .15s; white-space:nowrap; }
     .free-sec-btn:hover { background:var(--surface-alt); color:var(--title-color); }
     .free-sec-btn.active { background:var(--free-bg); color:var(--free); border-color:var(--free); }
+    .free-sec-btn[data-gsec="guides"].active { background:var(--blue-bg); color:var(--blue-light); border-color:var(--blue); }
     .free-sec-btn[data-gsec="dazn_abema"].active { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
     .free-sec-btn[data-gsec="youtube_free"].active { background:var(--live-bg); color:var(--live); border-color:var(--live); }
     .free-sec-btn[data-gsec="fast_americas"].active { background:var(--amber-bg); color:var(--amber); border-color:var(--amber); }
-    @media (max-width:860px) { .free-sec-row { grid-template-columns:repeat(2,1fr); } .free-sec-btn:first-child { grid-column:1 / -1; } }
+    @media (max-width:980px) { .free-sec-row { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width:560px) { .free-sec-row { grid-template-columns:repeat(2,1fr); } }
 
     .fav-rules-bar { display:none; flex-direction:column; gap:8px; padding:10px 13px; margin-bottom:10px; border-radius:11px; background:var(--surface); border:1px solid var(--dazn-border); }
     .fav-rules-bar.open { display:flex; }
@@ -229,9 +231,12 @@
     .news-chip.sub { padding:4px 10px; font-size:.74rem; }
     .news-chip.active { background:var(--n-accent-bg); color:var(--n-accent-text); border-color:var(--n-accent); }
     .news-chip.ita-chip.active { background:var(--n-ita-bg); color:var(--n-ita); border-color:var(--n-ita-border); }
+    .news-chip.big-chip.active { background:var(--n-warm-bg); color:var(--n-warm); border-color:var(--n-warm-border); }
     .news-chip.dazn-chip.active { background:var(--dazn-bg); color:var(--dazn-text); border-color:var(--dazn-border); }
     .news-date-pill, .news-src-pill { font-size:.71rem; font-weight:700; color:var(--n-muted); }
     .news-ita-badge { font-size:.67rem; font-weight:800; padding:2px 7px; border-radius:999px; background:var(--n-ita-bg); color:var(--n-ita); border:1px solid var(--n-ita-border); }
+    .news-big-badge { font-size:.67rem; font-weight:800; padding:2px 7px; border-radius:999px; background:var(--n-warm-bg); color:var(--n-warm); border:1px solid var(--n-warm-border); }
+    .news-tr-badge { font-size:.65rem; font-weight:700; padding:1px 6px; border-radius:999px; background:var(--n-surface-alt); color:var(--n-muted); border:1px solid var(--border); cursor:help; }
     .news-cat-pill { font-size:.7rem; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--n-accent-bg); color:var(--n-accent-text); border:1px solid var(--n-accent-border); }
     .news-cat-pill.tv { background:var(--n-warm-bg); color:var(--n-warm); border-color:var(--n-warm-border); }
     .news-cat-pill.it { background:var(--n-ita-bg); color:var(--n-ita); border-color:var(--n-ita-border); }
@@ -250,6 +255,7 @@
     .news-mag-hero .news-card-title { font-size:1.28rem; line-height:1.3; }
     .news-mag-hero .news-card-desc { font-size:.96rem; line-height:1.6; }
     .news-card.ita-card, .news-mag-hero.ita-card { border-left-color:var(--n-ita); }
+    .news-card.big-card, .news-mag-hero.big-card { border-left-color:var(--n-warm); }
     .news-card-top, .news-card-foot { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
     .news-card-meta { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
     .news-card-title { font-size:1.04rem; font-weight:800; color:var(--n-text); display:flex; justify-content:space-between; gap:10px; }
@@ -480,17 +486,16 @@
     <section id="tabDiritti" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="dirittiTickerBox" style="display:none;"><span class="news-ticker-badge">⚡ DIRITTI TV</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="dirittiTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca DAZN, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Canal GOAT, Xsports, Pluto, Tubi, Roku, Sky..." /><button type="button" id="dirittiSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="dirittiSearch" class="search-box" placeholder="🔍 Cerca DAZN, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Eurovision Sport, Thmanyah, Tubi, Roku, Sky..." /><button type="button" id="dirittiSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="dirittiFilters">
         <button type="button" class="news-chip active" data-dcat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip dazn-chip" data-dcat="DAZN_ABEMA">⚡ DAZN + ABEMA</button>
         <button type="button" class="news-chip ita-chip" data-dcat="ITA_ONLY">🇮🇹 Italia / Azzurri</button>
         <button type="button" class="news-chip" data-dcat="IT">🇮🇹 Mercato Italia</button>
         <button type="button" class="news-chip" data-dcat="COPPE">🇪🇺 Europa &amp; Coppe</button>
+        <button type="button" class="news-chip" data-dcat="USA_CAN">🇺🇸 USA &amp; CA</button>
         <button type="button" class="news-chip" data-dcat="ASIA">🌏 Asia Free</button>
         <button type="button" class="news-chip" data-dcat="MENA_AFRICA">🌍 MENA &amp; Africa</button>
-        <button type="button" class="news-chip" data-dcat="LATAM">🇧🇷 LatAm</button>
-        <button type="button" class="news-chip" data-dcat="EXTRA">🏅 Motori &amp; Altri</button>
         <button type="button" class="news-chip" data-dcat="PLUTO">📺 Pluto / Tubi / FAST</button>
         <button type="button" class="news-chip" data-dcat="MEDIA">📡 Media &amp; Streaming</button>
       </div>
@@ -502,13 +507,14 @@
       <div class="style-bar" data-style-host></div>
       <div class="free-sec-row" id="gratisSectionBtns">
         <button type="button" class="free-sec-btn active" data-gsec="all">🌍 Tutto Free</button>
+        <button type="button" class="free-sec-btn" data-gsec="guides">📺 Guide In Chiaro</button>
         <button type="button" class="free-sec-btn" data-gsec="dazn_abema">⚡ DAZN + ABEMA</button>
         <button type="button" class="free-sec-btn" data-gsec="asia_free">🌏 Asia Free</button>
         <button type="button" class="free-sec-btn" data-gsec="youtube_free">▶️ YouTube Free</button>
         <button type="button" class="free-sec-btn" data-gsec="fast_americas">📺 FAST Americhe</button>
       </div>
       <div class="news-ticker" id="gratisTickerBox" style="display:none;"><span class="news-ticker-badge free-b">🆓 SPORT GRATIS</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="gratisTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="gratisSearch" class="search-box" placeholder="🔍 Cerca partite gratis (es. DAZN, ABEMA, ZEE5, CazéTV, Canal GOAT, Xsports, CayoTV, Golazo, Yahoo, Roku, Tubi MX)..." /><button type="button" id="gratisSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="gratisSearch" class="search-box" placeholder="🔍 Cerca canali gratis (Eurovision Sport, Rai, DAZN, ABEMA, CazéTV, Xsports, GE TV, SportyNet, Thmanyah, SABC, Tubi, Roku)..." /><button type="button" id="gratisSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="gratisFilters"></div>
       <div class="toolbar-row"><span id="gratisStatus">Seleziona questa sezione per caricare la programmazione gratuita...</span></div>
       <div id="gratisContainer"></div>
@@ -517,10 +523,11 @@
     <section id="tabNotizie" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="notizieTickerBox" style="display:none;"><span class="news-ticker-badge">🏆 NOTIZIE SPORTIVE</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="notizieTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="notizieSearch" class="search-box" placeholder="🔍 Cerca disciplina, atleta, Eurolega o Serie A Basket..." /><button type="button" id="notizieSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="notizieSearch" class="search-box" placeholder="🔍 Cerca disciplina, azzurri, Velasco, Galbiati, Sinner, Alcaraz, record o ciclismo..." /><button type="button" id="notizieSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="notizieFilters">
         <button type="button" class="news-chip active" data-ncat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip ita-chip" data-ncat="ITA_ONLY">🇮🇹 Italia / Azzurri</button>
+        <button type="button" class="news-chip big-chip" data-ncat="BIG_ESTERO">⭐ Big Estero</button>
         <button type="button" class="news-chip" data-ncat="🏅 Sport Individuali">🏅 Sport Individuali</button>
         <button type="button" class="news-chip" data-ncat="🏎️ Motori">🏎️ Motori</button>
         <button type="button" class="news-chip" data-ncat="🤝 Sport di Squadra">🤝 Sport di Squadra</button>
@@ -533,16 +540,22 @@
     <section id="tabMercato" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="mercatoTickerBox" style="display:none;"><span class="news-ticker-badge">🔁 MERCATO</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="mercatoTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="mercatoSearch" class="search-box" placeholder="🔍 Cerca giocatore, club o insider (Di Marzio, Schira, Romano)..." /><button type="button" id="mercatoSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="mercatoSearch" class="search-box" placeholder="🔍 Cerca giocatore, club o insider (Di Marzio, Romano, Moretto, Pedullà, Schira, TMW, Calciomercato.com)..." /><button type="button" id="mercatoSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="mercatoFilters">
         <button type="button" class="news-chip active" data-mcat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip ita-chip" data-mcat="✅ Ufficiale">✅ Ufficiali</button>
-        <button type="button" class="news-chip" data-mcat="Gianluca Di Marzio">Gianluca Di Marzio</button>
-        <button type="button" class="news-chip" data-mcat="Nicolò Schira">Nicolò Schira</button>
-        <button type="button" class="news-chip" data-mcat="Fabrizio Romano">Fabrizio Romano</button>
+        <button type="button" class="news-chip" data-mcat="Gianluca Di Marzio">Di Marzio</button>
+        <button type="button" class="news-chip" data-mcat="Fabrizio Romano">Romano</button>
+        <button type="button" class="news-chip" data-mcat="Matteo Moretto">Moretto</button>
+        <button type="button" class="news-chip" data-mcat="Alfredo Pedullà">Pedullà</button>
+        <button type="button" class="news-chip" data-mcat="Nicolò Schira">Schira</button>
+        <button type="button" class="news-chip" data-mcat="TuttoMercatoWeb">TMW</button>
+        <button type="button" class="news-chip" data-mcat="Calciomercato.com">Calciomercato.com</button>
+        <button type="button" class="news-chip" data-mcat="La Gazzetta dello Sport">Gazzetta</button>
+        <button type="button" class="news-chip" data-mcat="Sky Sport Calciomercato">Sky Sport</button>
         <button type="button" class="news-chip" data-mcat="🇮🇹 Serie A">🇮🇹 Serie A</button>
         <button type="button" class="news-chip" data-mcat="🇮🇹 Serie B">🇮🇹 Serie B</button>
-        <button type="button" class="news-chip" data-mcat="🌍 Estero & Altri">🌍 Estero &amp; Altri</button>
+        <button type="button" class="news-chip" data-mcat="🌍 Estero & Altri">🌍 Estero</button>
       </div>
       <div class="toolbar-row"><span id="mercatoStatus">Seleziona questa sezione per caricare il Calciomercato...</span></div>
       <div id="mercatoContainer"></div>
@@ -551,7 +564,7 @@
     <section id="tabUsa" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="usaTickerBox" style="display:none;"><span class="news-ticker-badge">🇺🇸 SPORT USA</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="usaTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="usaSearch" class="search-box" placeholder="🔍 Cerca NFL, NBA, NHL, MLB, NCAA..." /><button type="button" id="usaSearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="usaSearch" class="search-box" placeholder="🔍 Cerca analisi, curiosità, preview, record o scambi (NFL, NBA, NHL, MLB, NCAA)..." /><button type="button" id="usaSearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="usaFilters">
         <button type="button" class="news-chip active" data-ucat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip ita-chip" data-ucat="ITA_ONLY">🇮🇹 Italia / Azzurri</button>
@@ -568,14 +581,20 @@
     <section id="tabFantasy" class="tab-section news-scope">
       <div class="style-bar" data-style-host></div>
       <div class="news-ticker" id="fantasyTickerBox" style="display:none;"><span class="news-ticker-badge">🎮 FANTASY USA</span><div class="news-ticker-wrap"><div class="news-ticker-track" id="fantasyTickerTrack"></div></div></div>
-      <div class="search-wrap"><input type="text" id="fantasySearch" class="search-box" placeholder="🔍 Cerca waiver, infortunio, start/sit o ranking Fantasy USA..." /><button type="button" id="fantasySearchClear" class="search-clear">✕</button></div>
+      <div class="search-wrap"><input type="text" id="fantasySearch" class="search-box" placeholder="🔍 Cerca infortuni, waiver, buy-low, giocatori o statistiche NBA, MLB, NHL, NFL..." /><button type="button" id="fantasySearchClear" class="search-clear">✕</button></div>
       <div class="news-chips" id="fantasyFilters">
         <button type="button" class="news-chip active" data-fcat="Tutti">🌍 Tutte</button>
         <button type="button" class="news-chip" data-fcat="🏈 Fantasy NFL">🏈 Fantasy NFL</button>
         <button type="button" class="news-chip" data-fcat="🏀 Fantasy NBA">🏀 Fantasy NBA</button>
         <button type="button" class="news-chip" data-fcat="⚾ Fantasy MLB">⚾ Fantasy MLB</button>
         <button type="button" class="news-chip" data-fcat="🏒 Fantasy NHL">🏒 Fantasy NHL</button>
-        <button type="button" class="news-chip" data-fcat="🎓 Fantasy CFB">🎓 Fantasy CFB</button>
+      </div>
+      <div class="news-chips" id="fantasySubFilters">
+        <button type="button" class="news-chip sub active" data-ftipo="Tutti">Tutte le tipologie</button>
+        <button type="button" class="news-chip sub" data-ftipo="Top Performer">🔥 Top Performer</button>
+        <button type="button" class="news-chip sub" data-ftipo="Infortuni & Lineup">🚑 Infortuni &amp; Lineup</button>
+        <button type="button" class="news-chip sub" data-ftipo="Mercato & Waiver">🛒 Mercato &amp; Waiver</button>
+        <button type="button" class="news-chip sub" data-ftipo="Statistiche & Analisi">📊 Statistiche &amp; Analisi</button>
       </div>
       <div class="toolbar-row"><span id="fantasyStatus">Seleziona questa sezione per caricare le news Fantasy USA...</span></div>
       <div id="fantasyContainer"></div>
@@ -1203,13 +1222,17 @@
 
     // ===== SEZIONI NOTIZIE =====
     let dirittiData=null, dirittiCat="Tutti", dirittiQ="";
-    let gratisFeeds={dazn_abema:null,asia_free:null,youtube_free:null,fast_americas:null,legacy:null}, gratisLoaded=false, gratisSec="all", gratisCat="Tutti", gratisQ="";
+    let gratisFeeds={guides:null,dazn_abema:null,asia_free:null,youtube_free:null,fast_americas:null}, gratisLoaded=false, gratisSec="all", gratisCat="Tutti", gratisQ="";
     let notizieData=null, notizieCat="Tutti", notizieSub="Tutti", notizieQ="";
-    let mercatoData=null, mercatoCat="Tutti", mercatoQ="", usaData=null, usaCat="Tutti", usaQ="", fantasyData=null, fantasyCat="Tutti", fantasyQ="", savedCat="Tutti", savedQ="";
+    let mercatoData=null, mercatoCat="Tutti", mercatoQ="";
+    let usaData=null, usaCat="Tutti", usaQ="";
+    let fantasyData=null, fantasyCat="Tutti", fantasyTipo="Tutti", fantasyQ="";
+    let savedCat="Tutti", savedQ="";
     const NEWS_MESI_IT=["GEN","FEB","MAR","APR","MAG","GIU","LUG","AGO","SET","OTT","NOV","DIC"];
-    const DIRITTI_CAT_LABELS={IT:"🇮🇹 Mercato IT",COPPE:"🇪🇺 Europa & Coppe",ASIA:"🌏 Asia Free",MENA_AFRICA:"🌍 MENA & Africa",LATAM:"🇧🇷 LatAm",EXTRA:"🏅 Motori & Altri",MEDIA:"📡 Media"};
+    const DIRITTI_CAT_LABELS={IT:"🇮🇹 Mercato IT",COPPE:"🇪🇺 Europa & Coppe",USA_CAN:"🇺🇸 USA & CA",ASIA:"🌏 Asia Free",MENA_AFRICA:"🌍 MENA & Africa",MEDIA:"📡 Media"};
     const GRATIS_SEC_META={
       all:{label:"🌍 Tutto Free",file:""},
+      guides:{label:"📺 Guide In Chiaro",file:"sport_gratis.json"},
       dazn_abema:{label:"⚡ DAZN + ABEMA",file:"dazn_abema.json"},
       asia_free:{label:"🌏 Asia Free",file:"asia_free.json"},
       youtube_free:{label:"▶️ YouTube Free",file:"youtube_free.json"},
@@ -1220,8 +1243,13 @@
     function bmBtn(x){ const s=isBookmarked(x); return `<button type="button" class="news-bm-btn ${s?"saved":""}" data-bm-key="${escapeHtml(getBmKey(x))}">${s?"🔖 Salvato":"🔖 Salva"}</button>`; }
     function renderSingleArt(x,lbl,cls,cName){
       const dt=formatNewsDateTime(x), href=escapeHtml(safeUrl(x.url||x.link)), src=escapeHtml(x.fonte||""), chs=(x.canali&&x.canali.length)?`<div class="news-ch-row">${x.canali.map(c=>`<span class="news-ch-chip">📺 ${escapeHtml(c)}</span>`).join("")}</div>`:"";
-      if(newsLayout==="list") return `<article class="news-row-b"><div class="news-b-left"><span class="news-date-pill">${dt||"—"}</span><div class="news-src-pill">${src}</div></div><div class="news-b-main"><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.titolo)}</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}</div><div style="display:flex;gap:6px;align-items:center;"><span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span>${bmBtn(x)}</div></article>`;
-      return `<article class="${cName} ${x.italia?"ita-card":""}"><div class="news-card-top"><div class="news-card-meta">${dt?`<span class="news-date-pill">${dt}</span>`:""}${x.italia?`<span class="news-ita-badge">🇮🇹 ITALIA</span>`:""}<span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span></div>${bmBtn(x)}</div><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.titolo)} ↗</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}<div class="news-card-foot"><span class="news-src-pill">${src}</span>${chs}</div></article>`;
+      const origAttr=x.titolo_orig?` title="Originale: ${escapeHtml(x.titolo_orig)}"`:"";
+      const trPill=x.titolo_orig?`<span class="news-tr-badge" title="Originale: ${escapeHtml(x.titolo_orig)}">🌐</span>`:"";
+      const bigBadge=(!x.italia&&x.evidenza==="Big Estero")?`<span class="news-big-badge">⭐ BIG ESTERO</span>`:"";
+      const lenteBadge=x.lente_italiana?`<span class="news-ita-badge">🇮🇹 LENTE IT</span>`:"";
+      const cardExtraCls=x.italia?"ita-card":(x.evidenza==="Big Estero"?"big-card":"");
+      if(newsLayout==="list") return `<article class="news-row-b"><div class="news-b-left"><span class="news-date-pill">${dt||"—"}</span><div class="news-src-pill">${src} ${trPill}</div></div><div class="news-b-main"><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener noreferrer"${origAttr}>${escapeHtml(x.titolo)}</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}</div><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;"><span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span>${bmBtn(x)}</div></article>`;
+      return `<article class="${cName} ${cardExtraCls}"><div class="news-card-top"><div class="news-card-meta">${dt?`<span class="news-date-pill">${dt}</span>`:""}${x.italia?`<span class="news-ita-badge">🇮🇹 ITALIA</span>`:bigBadge}${(!x.italia&&lenteBadge)?lenteBadge:""}<span class="news-cat-pill ${cls}">${escapeHtml(lbl)}</span></div>${bmBtn(x)}</div><div class="news-card-title"><a class="news-link-a" href="${href}" target="_blank" rel="noopener noreferrer"${origAttr}>${escapeHtml(x.titolo)} ↗</a></div>${x.riassunto?`<div class="news-card-desc">${escapeHtml(x.riassunto)}</div>`:""}<div class="news-card-foot"><span class="news-src-pill">${src} ${trPill}</span>${chs}</div></article>`;
     }
     function renderNewsInto(cId,items,secKey,secLbl,metaFn){
       const box=document.getElementById(cId); if(!items.length){ box.innerHTML=`<div class="empty-msg">Nessun articolo per questi filtri.</div>`; return; }
@@ -1231,7 +1259,8 @@
       else if(newsLayout==="timeline"){ box.innerHTML=`<div class="news-tl-wrap">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-tl-item");}).join("")}</div>`; }
       else if(newsLayout==="split"){
         let idx=splitActiveIdx[secKey]||0; if(idx>=items.length) idx=0; const cur=items[idx];
-        box.innerHTML=`<div class="news-split"><div class="news-split-list">${items.map((x,i)=>`<button type="button" class="news-split-item ${i===idx?"active":""}" data-sp-idx="${i}"><span class="news-date-pill">${formatNewsDateTime(x)}</span><div style="font-weight:750;">${escapeHtml(x.titolo)}</div></button>`).join("")}</div><div class="news-split-preview"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><span class="news-src-pill">${escapeHtml(cur.fonte||"")} • ${formatNewsDateTime(cur)}</span>${bmBtn(cur)}</div><div class="news-card-title">${escapeHtml(cur.titolo)}</div><div class="news-card-desc">${escapeHtml(cur.riassunto||"")}</div><a class="news-split-cta" href="${escapeHtml(safeUrl(cur.url||cur.link))}" target="_blank" rel="noopener noreferrer">Leggi articolo ↗</a></div></div>`;
+        const origLine=cur.titolo_orig?`<div style="font-size:.76rem;color:var(--muted);">🌐 Originale: ${escapeHtml(cur.titolo_orig)}</div>`:"";
+        box.innerHTML=`<div class="news-split"><div class="news-split-list">${items.map((x,i)=>`<button type="button" class="news-split-item ${i===idx?"active":""}" data-sp-idx="${i}"><span class="news-date-pill">${formatNewsDateTime(x)}</span><div style="font-weight:750;">${escapeHtml(x.titolo)}</div></button>`).join("")}</div><div class="news-split-preview"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><span class="news-src-pill">${escapeHtml(cur.fonte||"")} • ${formatNewsDateTime(cur)}</span>${bmBtn(cur)}</div><div class="news-card-title">${escapeHtml(cur.titolo)}</div>${origLine}<div class="news-card-desc">${escapeHtml(cur.riassunto||"")}</div><a class="news-split-cta" href="${escapeHtml(safeUrl(cur.url||cur.link))}" target="_blank" rel="noopener noreferrer">Leggi articolo ↗</a></div></div>`;
         box.querySelectorAll("[data-sp-idx]").forEach(b=>b.onclick=()=>{ splitActiveIdx[secKey]=parseInt(b.dataset.spIdx,10); renderNewsInto(cId,items,secKey,secLbl,metaFn); });
       }
       else { box.innerHTML=`<div class="news-grid">${items.map(x=>{const m=metaFn(x); return renderSingleArt(x,m.label,m.cls,"news-card");}).join("")}</div>`; }
@@ -1268,14 +1297,14 @@
           return JSON.parse(await r.text());
         }catch(_){ return null; }
       };
-      const [da,as,yt,fa,lg]=await Promise.all([
+      const [gd,da,as,yt,fa]=await Promise.all([
+        loadOne("sport_gratis.json"),
         loadOne("dazn_abema.json"),
         loadOne("asia_free.json"),
         loadOne("youtube_free.json"),
-        loadOne("fast_americas.json"),
-        loadOne("sport_gratis.json")
+        loadOne("fast_americas.json")
       ]);
-      gratisFeeds={dazn_abema:da,asia_free:as,youtube_free:yt,fast_americas:fa,legacy:lg};
+      gratisFeeds={guides:gd,dazn_abema:da,asia_free:as,youtube_free:yt,fast_americas:fa};
       gratisLoaded=true;
       renderGratis();
     }
@@ -1327,8 +1356,8 @@
       all.forEach(x=>{ counts[x.categoria]=(counts[x.categoria]||0)+1; });
       const baseLabels={
         Tutti:"🌍 Tutte", DAZN_ABEMA:"⚡ DAZN + ABEMA", ITA_ONLY:"🇮🇹 Italia / Azzurri",
-        IT:"🇮🇹 Mercato Italia", COPPE:"🇪🇺 Europa & Coppe", ASIA:"🌏 Asia Free",
-        MENA_AFRICA:"🌍 MENA & Africa", LATAM:"🇧🇷 LatAm", EXTRA:"🏅 Motori & Altri",
+        IT:"🇮🇹 Mercato Italia", COPPE:"🇪🇺 Europa & Coppe", USA_CAN:"🇺🇸 USA & CA",
+        ASIA:"🌏 Asia Free", MENA_AFRICA:"🌍 MENA & Africa",
         PLUTO:"📺 Pluto / Tubi / FAST", MEDIA:"📡 Media & Streaming"
       };
       document.querySelectorAll("#dirittiFilters [data-dcat]").forEach(b=>{
@@ -1351,13 +1380,10 @@
 
     function getMergedAllGratis(){
       const merged=[], seen=new Set();
-      ["dazn_abema","asia_free","youtube_free","fast_americas"].forEach(k=>{
+      ["guides","dazn_abema","asia_free","youtube_free","fast_americas"].forEach(k=>{
         const list=(gratisFeeds[k]&&gratisFeeds[k].notizie)||[];
         list.forEach(it=>{ if(it.url&&!seen.has(it.url)){ seen.add(it.url); merged.push(it); } });
       });
-      if(!merged.length&&gratisFeeds.legacy&&Array.isArray(gratisFeeds.legacy.notizie)){
-        return gratisFeeds.legacy.notizie.slice();
-      }
       merged.sort((a,b)=>(b.ts||0)-(a.ts||0));
       return merged;
     }
@@ -1377,6 +1403,7 @@
       const allMerged=getMergedAllGratis();
       const secCounts={
         all:allMerged.length,
+        guides:((gratisFeeds.guides&&gratisFeeds.guides.notizie)||[]).length,
         dazn_abema:((gratisFeeds.dazn_abema&&gratisFeeds.dazn_abema.notizie)||[]).length,
         asia_free:((gratisFeeds.asia_free&&gratisFeeds.asia_free.notizie)||[]).length,
         youtube_free:((gratisFeeds.youtube_free&&gratisFeeds.youtube_free.notizie)||[]).length,
@@ -1388,7 +1415,7 @@
       });
 
       const secList=gratisSec==="all"?allMerged:((gratisFeeds[gratisSec]&&gratisFeeds[gratisSec].notizie)||[]);
-      const upd=(gratisSec!=="all"&&gratisFeeds[gratisSec]?.aggiornato)||gratisFeeds.dazn_abema?.aggiornato||gratisFeeds.legacy?.aggiornato||"";
+      const upd=(gratisSec!=="all"&&gratisFeeds[gratisSec]?.aggiornato)||gratisFeeds.guides?.aggiornato||gratisFeeds.dazn_abema?.aggiornato||"";
       const catCnt={};
       secList.forEach(x=>{ if(x.categoria) catCnt[x.categoria]=(catCnt[x.categoria]||0)+1; });
       const cats=Object.keys(catCnt);
@@ -1409,16 +1436,91 @@
       renderNewsInto("gratisContainer",items,"gratis","Gratis",x=>({label:x.categoria,cls:(x.categoria||"").includes("IT")?"it":((x.categoria||"").includes("DAZN")||(x.categoria||"").includes("ABEMA")?"da":"tv")}));
     }
 
-    function renderNotizie(){ if(!notizieData) return; const q=normSearch(notizieQ.trim()), all=notizieData.notizie||[]; renderTicker("notizieTickerBox","notizieTickerTrack",all); const cnt={}; all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; }); document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>{ const c=b.dataset.ncat; if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`; else if(c==="ITA_ONLY") b.textContent=`🇮🇹 Italia / Azzurri (${all.filter(x=>x.italia).length})`; else b.textContent=`${c} (${cnt[c]||0})`; }); const subRow=document.getElementById("notizieSubFilters"); if(["🏅 Sport Individuali","🏎️ Motori","🤝 Sport di Squadra"].includes(notizieCat)){ const subs=[...new Set(all.filter(x=>x.categoria===notizieCat&&x.sotto_categoria).map(x=>x.sotto_categoria))].sort(); subRow.style.display=subs.length?"flex":"none"; subRow.innerHTML=`<button type="button" class="news-chip sub ${notizieSub==="Tutti"?"active":""}" data-nsub="Tutti">Tutte</button>`+subs.map(s=>`<button type="button" class="news-chip sub ${notizieSub===s?"active":""}" data-nsub="${escapeHtml(s)}">${escapeHtml(s)}</button>`).join(""); subRow.querySelectorAll("[data-nsub]").forEach(sb=>sb.onclick=()=>{ notizieSub=sb.dataset.nsub; renderNotizie(); }); } else { subRow.style.display="none"; notizieSub="Tutti"; } const items=all.filter(x=>(notizieCat==="Tutti"||(notizieCat==="ITA_ONLY"?x.italia:x.categoria===notizieCat))&&(notizieSub==="Tutti"||x.sotto_categoria===notizieSub)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.sotto_categoria} ${x.fonte}`).includes(q))); document.getElementById("notizieStatus").textContent=`🏆 ${items.length} notizie sportive • ${notizieData.aggiornato||""}`; renderNewsInto("notizieContainer",items,"notizie","Notizie",x=>({label:x.sotto_categoria||x.categoria,cls:"it"})); }
+    function renderNotizie(){
+      if(!notizieData) return;
+      const q=normSearch(notizieQ.trim()), all=notizieData.notizie||[];
+      renderTicker("notizieTickerBox","notizieTickerTrack",all);
+      const cnt={};
+      all.forEach(x=>{ cnt[x.categoria]=(cnt[x.categoria]||0)+1; });
+      document.querySelectorAll("#notizieFilters [data-ncat]").forEach(b=>{
+        const c=b.dataset.ncat;
+        if(c==="Tutti") b.textContent=`🌍 Tutte (${all.length})`;
+        else if(c==="ITA_ONLY") b.textContent=`🇮🇹 Italia / Azzurri (${all.filter(x=>x.italia).length})`;
+        else if(c==="BIG_ESTERO") b.textContent=`⭐ Big Estero (${all.filter(x=>!x.italia&&x.evidenza==="Big Estero").length})`;
+        else b.textContent=`${c} (${cnt[c]||0})`;
+      });
+      const subRow=document.getElementById("notizieSubFilters");
+      if(["🏅 Sport Individuali","🏎️ Motori","🤝 Sport di Squadra"].includes(notizieCat)){
+        const subs=[...new Set(all.filter(x=>x.categoria===notizieCat&&x.sotto_categoria).map(x=>x.sotto_categoria))].sort();
+        subRow.style.display=subs.length?"flex":"none";
+        subRow.innerHTML=`<button type="button" class="news-chip sub ${notizieSub==="Tutti"?"active":""}" data-nsub="Tutti">Tutte</button>`+subs.map(s=>`<button type="button" class="news-chip sub ${notizieSub===s?"active":""}" data-nsub="${escapeHtml(s)}">${escapeHtml(s)}</button>`).join("");
+        subRow.querySelectorAll("[data-nsub]").forEach(sb=>sb.onclick=()=>{ notizieSub=sb.dataset.nsub; renderNotizie(); });
+      } else { subRow.style.display="none"; notizieSub="Tutti"; }
+      const items=all.filter(x=>{
+        const catOk=notizieCat==="Tutti"||(notizieCat==="ITA_ONLY"?x.italia:(notizieCat==="BIG_ESTERO"?(!x.italia&&x.evidenza==="Big Estero"):x.categoria===notizieCat));
+        return catOk&&(notizieSub==="Tutti"||x.sotto_categoria===notizieSub)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.sotto_categoria} ${x.fonte}`).includes(q));
+      });
+      document.getElementById("notizieStatus").textContent=`🏆 ${items.length} notizie sportive • ${notizieData.aggiornato||""}`;
+      renderNewsInto("notizieContainer",items,"notizie","Notizie",x=>({label:x.sotto_categoria||x.categoria,cls:x.italia?"it":(x.evidenza==="Big Estero"?"tv":"")}));
+    }
     bindNewsControls("#notizieFilters","data-ncat","notizieSearch","notizieSearchClear",v=>{notizieCat=v;notizieSub="Tutti";},v=>{notizieQ=v;},renderNotizie);
 
-    function renderMercato(){ if(!mercatoData) return; const q=normSearch(mercatoQ.trim()), all=mercatoData.notizie||[]; renderTicker("mercatoTickerBox","mercatoTickerTrack",all); const items=all.filter(x=>(mercatoCat==="Tutti"||x.categoria===mercatoCat||x.insider===mercatoCat||x.fonte===mercatoCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("mercatoStatus").textContent=`🔁 ${items.length} news (Di Marzio, Schira, Romano) • ${mercatoData.aggiornato||""}`; renderNewsInto("mercatoContainer",items,"mercato","Mercato",x=>({label:`${x.fonte} • ${x.categoria}`,cls:x.categoria==="✅ Ufficiale"?"it":"tv"})); }
+    function renderMercato(){
+      if(!mercatoData) return;
+      const q=normSearch(mercatoQ.trim()), all=mercatoData.notizie||[];
+      renderTicker("mercatoTickerBox","mercatoTickerTrack",all);
+      const mLabels={
+        "Tutti":"🌍 Tutte","✅ Ufficiale":"✅ Ufficiali","Gianluca Di Marzio":"Di Marzio","Fabrizio Romano":"Romano",
+        "Matteo Moretto":"Moretto","Alfredo Pedullà":"Pedullà","Nicolò Schira":"Schira","TuttoMercatoWeb":"TMW",
+        "Calciomercato.com":"Calciomercato.com","La Gazzetta dello Sport":"Gazzetta","Sky Sport Calciomercato":"Sky Sport",
+        "🇮🇹 Serie A":"🇮🇹 Serie A","🇮🇹 Serie B":"🇮🇹 Serie B","🌍 Estero & Altri":"🌍 Estero"
+      };
+      document.querySelectorAll("#mercatoFilters [data-mcat]").forEach(b=>{
+        const c=b.dataset.mcat;
+        const n=c==="Tutti"?all.length:all.filter(x=>x.categoria===c||x.insider===c||x.fonte===c).length;
+        if(mLabels[c]) b.textContent=`${mLabels[c]} (${n})`;
+      });
+      const items=all.filter(x=>(mercatoCat==="Tutti"||x.categoria===mercatoCat||x.insider===mercatoCat||x.fonte===mercatoCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q)));
+      document.getElementById("mercatoStatus").textContent=`🔁 ${items.length} news (Romano, Moretto, Pedullà, Di Marzio, Schira, TMW...) • ${mercatoData.aggiornato||""}`;
+      renderNewsInto("mercatoContainer",items,"mercato","Mercato",x=>({label:`${x.fonte} • ${x.categoria}`,cls:x.categoria==="✅ Ufficiale"?"it":"tv"}));
+    }
     bindNewsControls("#mercatoFilters","data-mcat","mercatoSearch","mercatoSearchClear",v=>{mercatoCat=v;},v=>{mercatoQ=v;},renderMercato);
 
-    function renderUsa(){ if(!usaData) return; const q=normSearch(usaQ.trim()), all=usaData.notizie||[]; renderTicker("usaTickerBox","usaTickerTrack",all); const items=all.filter(x=>(usaCat==="Tutti"||(usaCat==="ITA_ONLY"?x.italia:x.categoria===usaCat))&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("usaStatus").textContent=`🇺🇸 ${items.length} news Sport USA • ${usaData.aggiornato||""}`; renderNewsInto("usaContainer",items,"usa","USA",x=>({label:x.categoria,cls:x.italia?"it":""})); }
+    function renderUsa(){
+      if(!usaData) return;
+      const q=normSearch(usaQ.trim()), all=usaData.notizie||[];
+      renderTicker("usaTickerBox","usaTickerTrack",all);
+      const uLabels={"Tutti":"🌍 Tutte","ITA_ONLY":"🇮🇹 Italia / Azzurri","🏈 NFL":"🏈 NFL","🏀 NBA":"🏀 NBA","🏒 NHL":"🏒 NHL","⚾ MLB":"⚾ MLB","🎓 NCAA":"🎓 NCAA"};
+      document.querySelectorAll("#usaFilters [data-ucat]").forEach(b=>{
+        const c=b.dataset.ucat;
+        const n=c==="Tutti"?all.length:(c==="ITA_ONLY"?all.filter(x=>x.italia).length:all.filter(x=>x.categoria===c).length);
+        if(uLabels[c]) b.textContent=`${uLabels[c]} (${n})`;
+      });
+      const items=all.filter(x=>(usaCat==="Tutti"||(usaCat==="ITA_ONLY"?x.italia:x.categoria===usaCat))&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q)));
+      document.getElementById("usaStatus").textContent=`🇺🇸 ${items.length} news Sport USA (storie, analisi, curiosità & preview) • ${usaData.aggiornato||""}`;
+      renderNewsInto("usaContainer",items,"usa","USA",x=>({label:x.categoria,cls:x.italia?"it":""}));
+    }
     bindNewsControls("#usaFilters","data-ucat","usaSearch","usaSearchClear",v=>{usaCat=v;},v=>{usaQ=v;},renderUsa);
 
-    function renderFantasy(){ if(!fantasyData) return; const q=normSearch(fantasyQ.trim()), all=fantasyData.notizie||[]; renderTicker("fantasyTickerBox","fantasyTickerTrack",all); const items=all.filter(x=>(fantasyCat==="Tutti"||x.categoria===fantasyCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("fantasyStatus").textContent=`🎮 ${items.length} news Fantasy USA • ${fantasyData.aggiornato||""}`; renderNewsInto("fantasyContainer",items,"fantasy","Fantasy",x=>({label:x.categoria,cls:"tv"})); }
+    document.querySelectorAll("#fantasySubFilters [data-ftipo]").forEach(b=>b.onclick=()=>{
+      fantasyTipo=b.dataset.ftipo;
+      document.querySelectorAll("#fantasySubFilters [data-ftipo]").forEach(x=>x.classList.toggle("active",x===b));
+      renderFantasy();
+    });
+    function renderFantasy(){
+      if(!fantasyData) return;
+      const q=normSearch(fantasyQ.trim()), all=fantasyData.notizie||[];
+      renderTicker("fantasyTickerBox","fantasyTickerTrack",all);
+      const fLabels={"Tutti":"🌍 Tutte","🏈 Fantasy NFL":"🏈 Fantasy NFL","🏀 Fantasy NBA":"🏀 Fantasy NBA","⚾ Fantasy MLB":"⚾ Fantasy MLB","🏒 Fantasy NHL":"🏒 Fantasy NHL"};
+      document.querySelectorAll("#fantasyFilters [data-fcat]").forEach(b=>{
+        const c=b.dataset.fcat;
+        const n=c==="Tutti"?all.length:all.filter(x=>x.categoria===c).length;
+        if(fLabels[c]) b.textContent=`${fLabels[c]} (${n})`;
+      });
+      const items=all.filter(x=>(fantasyCat==="Tutti"||x.categoria===fantasyCat)&&(fantasyTipo==="Tutti"||x.tipo_fantasy===fantasyTipo)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte} ${x.tipo_fantasy||""}`).includes(q)));
+      document.getElementById("fantasyStatus").textContent=`🎮 ${items.length} news Fantasy USA • ${fantasyData.aggiornato||""}`;
+      renderNewsInto("fantasyContainer",items,"fantasy","Fantasy",x=>({label:x.tipo_fantasy?`${x.categoria} • ${x.tipo_fantasy}`:x.categoria,cls:x.tipo_fantasy==="Infortuni & Lineup"?"da":(x.tipo_fantasy==="Top Performer"?"it":"tv")}));
+    }
     bindNewsControls("#fantasyFilters","data-fcat","fantasySearch","fantasySearchClear",v=>{fantasyCat=v;},v=>{fantasyQ=v;},renderFantasy);
 
     function renderSaved(){ const q=normSearch(savedQ.trim()), items=bookmarks.filter(x=>(savedCat==="Tutti"||x.sezione===savedCat)&&(!q||normSearch(`${x.titolo} ${x.riassunto} ${x.fonte}`).includes(q))); document.getElementById("savedStatus").textContent=`🔖 ${items.length} articoli salvati`; document.getElementById("savedClearAllBtn").classList.toggle("visible",bookmarks.length>0); renderNewsInto("savedContainer",items,"saved","Da leggere",x=>({label:x.categoria||x.sezione,cls:"tv"})); }
