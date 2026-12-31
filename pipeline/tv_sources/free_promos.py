@@ -19,7 +19,6 @@ from pipeline.text_utils import extract_team_pair, norm_text_spaced
 
 JP_TZ = ZoneInfo("Asia/Tokyo")
 
-# Paesi monitorati per DAZN Freemium / "en abierto" / "vê grátis" / "B Free!" / "無料配信"
 DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
     "IT": {
         "country": "DAZN Free Italia",
@@ -86,7 +85,6 @@ DAZN_FREE_REGIONS: dict[str, dict[str, str]] = {
     },
 }
 
-# Mappa katakana/kanji -> nomi latini per agganciare gli eventi DAZN Freemium Giappone
 _JP_TEAM_MAP: list[tuple[str, str]] = [
     ("スポルティングCP", "Sporting Lisbona"),
     ("スポルティング", "Sporting"),
@@ -202,7 +200,6 @@ _FREE_RSS_SOURCES: list[tuple[str, str]] = [
     ("JP", "https://news.google.com/rss/search?q=" + quote_plus('DAZN ("フリーミアム" OR "無料配信" OR "無料ライブ配信") (セリエA OR リーグ・アン OR ポルトガル OR ベルギー OR Jリーグ) when:10d') + "&hl=ja&gl=JP&ceid=JP:ja"),
 ]
 
-# Promo/RSS dedicati (inclusi FREE asiatici verificati e YouTube ufficiali)
 _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("Italia", "Lega Volley Femminile (YouTube IT)", "https://news.google.com/rss/search?q=" + quote_plus('("Serie A1" OR "Lega Volley Femminile") (YouTube OR gratis OR "in chiaro") when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"youtube|gratis|in\s+chiaro", "free"),
     ("Italia", "Rai Sport", "https://news.google.com/rss/search?q=" + quote_plus('("Coppa Italia SuperLega" OR "SuperLega") ("Rai Sport" OR RaiSport) when:7d') + "&hl=it&gl=IT&ceid=IT:it", r"rai\s*sport", "free"),
@@ -219,7 +216,6 @@ _SPECIAL_CHANNELS_RSS: list[tuple[str, str, str, str, str]] = [
     ("USA", "Telemundo Deportes Ahora", "https://news.google.com/rss/search?q=" + quote_plus('"Telemundo Deportes Ahora" (Bundesliga OR "Premier League") when:14d') + "&hl=es-419&gl=US&ceid=US:es-419", r"telemundo|bundesliga|premier", "free"),
     ("Brasile", "GE TV (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GE TV" OR CazéTV OR CazeTV) NFL when:7d') + "&hl=pt-BR&gl=BR&ceid=BR:pt-419", r"ge\s*tv|nfl", "free"),
     ("Europa", "Eurovision Sport", "https://news.google.com/rss/search?q=" + quote_plus('"Eurovision Sport" (biathlon OR swimming OR athletics OR ski OR free OR live) when:10d') + "&hl=en-US&gl=US&ceid=US:en", r"eurovision\s*sport|biathlon|free|live", "free"),
-    # ── ASIA FREE ─────────────────────────────────────────────────────────────
     ("Giappone", "ABEMA", "https://news.google.com/rss/search?q=" + quote_plus('ABEMA (NFL OR "Sunday Night Football" OR "Serie A" OR "Jupiler" OR "Liga Portugal") when:14d') + "&hl=en-US&gl=US&ceid=US:en", r"abema|nfl|serie\s*a|jupiler|portugal", "free"),
     ("Indonesia", "GTV Sports (YouTube)", "https://news.google.com/rss/search?q=" + quote_plus('("GTV Sports" OR GTV) (Bundesliga OR "Shopee Cup") (live OR YouTube OR gratis) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"gtv|bundesliga|shopee|youtube|live|gratis", "free"),
     ("Indonesia", "ANTV", "https://news.google.com/rss/search?q=" + quote_plus('ANTV ("Serie A" OR "Liga Italia") (live OR "siaran langsung" OR jadwal) when:10d') + "&hl=id&gl=ID&ceid=ID:id", r"antv|serie\s*a|italia|siaran|jadwal", "free"),
@@ -401,7 +397,7 @@ def _extract_jp_schedule_sightings(cfg: AppConfig, ch: ChannelConfig, texts: lis
             k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), title.lower())
             if k not in seen_keys:
                 seen_keys.add(k)
-                out.append(_to_sighting(cfg, ch, dt_utc, "Calcio", "Calcio", title, raw, kind="api_trusted", tier="free"))
+                out.append(_to_sighting(cfg, ch, dt_utc, "Calcio", "Calcio", title, raw, source_kind="api_trusted", tier="free"))
 
 
 async def fetch_free_promos(
@@ -431,7 +427,7 @@ async def fetch_free_promos(
         k = (ch.id, dt_utc.strftime("%Y-%m-%d %H:%M"), title.lower())
         if k not in seen_keys:
             seen_keys.add(k)
-            out.append(_to_sighting(cfg, ch, dt_utc, sport, comp, title, raw, kind, tier or ch.tier))
+            out.append(_to_sighting(cfg, ch, dt_utc, sport, comp, title, raw, source_kind=kind, tier=tier or ch.tier))
 
     def _emit(region_code: str, dt_utc: datetime, sport: str, comp: str, title: str, raw: str, kind: str = "api_trusted") -> None:
         _emit_ch(_ensure_free_channel(cfg, region_code), dt_utc, sport, comp, title, raw, kind, tier="free")
@@ -505,7 +501,6 @@ async def fetch_free_promos(
                 if _pair_in_spaced_text(spaced_txt, fx_tokens_map[fx.id]):
                     _emit(reg, fx.start_utc, fx.sport, fx.competition, f"{fx.home} - {fx.away}", txt)
 
-            # In Giappone DAZN Freemium apre solo gare selezionate, mai tutta la giornata
             if reg == "JP":
                 continue
 
