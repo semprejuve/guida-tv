@@ -58,7 +58,7 @@ _ITALIA_HIGHLIGHT_RE = re.compile(
     r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|bagnis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|tocci|"
-    r"egonu|antropova|velasco|de\s+giorgi|fioravanti|macchi|marini|errigo|volpi|favaretto|casasola|viezzi|pozzovivo|"
+    r"egonu|antropova|velasco|de\s+giorgi|fioravanti|macchi|marini|errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|"
     r"dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|banchero|fontecchio|antonelli|bagnaia|bulega|gabarrini|ducati|aprilia)\b",
     re.I,
 )
@@ -71,7 +71,7 @@ _ITALIA_STRONG_RE = re.compile(
     r"sinner|musetti|berrettini|paolini|errani|cobolli|cocciaretto|nardi|maestrelli|goggia|brignone|trocker|pirovano|della\s+mea|franzoni|casse|malsiner|dominik\s+paris|vinatzer|"
     r"giacomel|vittozzi|wierer|pellegrino|fischnaller|moioli|deromedis|battocletti|crippa|tamberi|jacobs|furlani|"
     r"paltrinieri|ceccon|pilato|quadarella|martinenghi|curtis|cerasuolo|razzetti|pellacani|egonu|antropova|macchi|marini|"
-    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|"
+    r"errigo|volpi|favaretto|casasola|viezzi|pozzovivo|ganna|jonathan\s+milan|ciccone|tiberi|pellizzari|longo\s+borghini|balsamo|dell['’]aquila|simone\s+alessio|bonicelli|casadei|bellandi|pirelli|antonelli|bagnaia|bulega|"
     r"ducati|aprilia|virtus\s+bologna|olimpia\s+milano|reyer|dolomiti\s+energia|derthona|tortona|cant[ùu]|pistoia|trieste|reggio\s+emilia|"
     r"trento|venezia|treviso|udine|banchi|magro|bc\s+roma|maxima\s+roma|virtus\s+roma|schio|varese|pesaro|forl[ìi]|milano-cortina|"
     r"benetton\s+rugby|benetton|zebre|petrarca|rovigo|viadana|pro\s+recco|an\s+brescia|rn\s+savona|vero\s+volley|millenium|conegliano|scandicci|perugia|civitanova|modena|piacenza|cisterna|cuneo|"
@@ -98,7 +98,7 @@ BAD_TRANSL_CACHE_VALUES = {
 
 _BAD_CACHE_SUBSTR_RE = re.compile(
     r"(?:rotowire\.com\s+per\s+ulteriori|antipasto\s+previsto|guardia\s+della\s+porta|eccoci\s+qui!|artemi\s+shooter|"
-    r"diverse\s+line\s+in\s+victory|"
+    r"diverse\s+line\s+in\s+victory|partenza/sedenza|mine\s+antiuomo|giochi\s+di\s+bocce|"
     r"\b(?:lo|dello|allo|nello|sullo)\s+(?:warriors|lakers|celtics|knicks|nets|bulls|bucks|sixers|76ers|clippers|"
     r"suns|mavericks|mavs|rockets|pelicans|heat|magic|cavaliers|cavs|nuggets|jazz|kings|hawks|raptors|blazers|"
     r"grizzlies|pistons|pacers|hornets|spurs|thunder|timberwolves|bills|chargers|commanders|wizards|giants|saints|"
@@ -111,11 +111,13 @@ _BAD_CACHE_SUBSTR_RE = re.compile(
 OUTLET_TAIL_RE = re.compile(
     r"(?:sport\s*in\s*tv|sport\s*in\s*media|sportinmedia|sportcal|sportbusiness|sportspro|broadband\s+tv\s+news|advanced\s+television|digital-?news(?:\.it)?|"
     r"calcio\s+e\s+finanza|sporteconomy|dday(?:\.it)?|dwdl|digital\s*fernsehen|quotenmeter|l['’]?[eé]quipe|rmc\s*sport|"
-    r"reuters|bbc|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|hoops\s+rumors|2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|"
+    r"reuters|bbc|sky\s+sports|espn|yahoo\s+sports|yahoo\s+news|yahoo\s+nachrichten|the\s+athletic|hoops\s+rumors|2playbook|palco23|mundoplus|la\s+raz[oó]n|marca|diario\s+as|sport\.es|"
     r"mundo\s+deportivo|dazn\s+news|mkt\s*esportivo|m[áa]quina\s+do\s+esporte|sportico|front\s+office\s+sports|awful\s+announcing|"
     r"sports\s+media\s+watch|sports\s+video\s+group|telecompaper|sat\s*kurier|totaal\s*tv|free\s+press\s+journal|"
-    r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|neveitalia|"
-    r"huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|"
+    r"oa\s*sport|gazzetta|corriere\s+dello\s+sport|tuttosport|sportmediaset|tuttomercatoweb|tmw|calciomercato\.com|alfredo\s+pedull[aà]|"
+    r"rai\s*sport|ansa|coni|fisi|fidal|fin\b|federnuoto|on\s*rugby|federhandball|federscherma|neveitalia|cyclingnews|tuttobiciweb|spaziociclismo|"
+    r"huddle\s*magazine|huddle\.org|dunkest|basket\s*usa|basketusa|trashtalk|play\.?it\s*usa|nba\s*passion|ran\.de|sport1|spox|kicker|"
+    r"daily\s+faceoff|fangraphs|baseball\s+prospectus|pitcher\s+list|"
     r"lega\s+basket\s+serie\s+a|sports\s+illustrated|gigantes\s+del\s+basket|basketeurope|bolavip|tribunnews|mind-?rakyat|pikiran-?rakyat|"
     r"cbs\s+sports|nbc\s+sports|fox\s+sports|volley\s*news|gianluca\s+di\s+marzio|nicol[oò]\s+schira|fabrizio\s+romano|matteo\s+moretto|"
     r"the\s+real\s+champs|madrid\s+universal|calcionapoli24|notizie\s+napoli\s+calcio|napoli\s+magazine|radio\s+rossonera|voce\s+giallorossa|giallorossi\.net|"
@@ -163,62 +165,19 @@ _US_TEAMS_ALT = "|".join(re.escape(t) for t in _US_TEAMS)
 
 _PROTECT_TERMS = [
     (r"\bHere\s+we\s+go\b", "Here we go"),
-    (r"\boff\s+(?:the\s+)?injury\s+report\b", "disponibile (fuori dal report infortuni)"),
-    (r"\binjured\s+reserve\b", "lista infortunati (IR)"),
-    (r"\bMCL\b", "MCL (legamento collaterale mediale)"),
-    (r"\bACL\b", "ACL (legamento crociato anteriore)"),
-    (r"\bLCL\b", "LCL (legamento collaterale laterale)"),
-    (r"\bPCL\b", "PCL (legamento crociato posteriore)"),
-    (r"\bday-?to-?day\b", "valutato giorno per giorno"),
-    (r"\bquestionable\b", "in dubbio"),
-    (r"\bdoubtful\b", "improbabile"),
-    (r"\bslated\s+starter\b", "partente previsto"),
-    (r"\bexpected\s+to\s+start\b", "atteso come titolare"),
-    (r"\bguarding\s+road\s+goal\b", "in porta in trasferta"),
-    (r"\bnot\s+playing\s+wednesday\b", "indisponibile mercoledì"),
-    (r"\bnot\s+playing\s+tonight\b", "indisponibile stanotte"),
-    (r"\btrade\s+options\b", "opzioni di scambio"),
-    (r"\btrade\s+talk\b", "voci di scambio"),
-    (r"\btrade\s+impact\b", "impatto dello scambio"),
     (r"\btrade\s+deadline\b", "trade deadline"),
-    (r"\bblockbuster\s+trade\b", "maxi-scambio"),
-    (r"\bmock\s+trade\b", "ipotesi di scambio"),
-    (r"\bon\s+the\s+hot\s+seat\b", "a rischio esonero"),
-    (r"\bpower\s+rankings?\b", "Power Rankings"),
-    (r"\bwaiver\s+wire\s+pickups?\b", "obiettivi al waiver wire"),
     (r"\bwaiver\s+wire\b", "waiver wire"),
-    (r"\bwho\s+should\s+i\s+start\b", "chi schierare"),
-    (r"\bmust-?sit\b", "da lasciare in panchina"),
-    (r"\bmust-?start\b", "titolare fisso"),
-    (r"\bmust-?add\b", "priorità al waiver wire"),
-    (r"\bstart\s*(?:/|and)\s*sit\b|\bstart\s*'em,?\s*sit\s*'em\b", "Start/Sit"),
-    (r"\blineup\s+landmines?\b", "rischi di formazione"),
-    (r"\blineup\s+busts?\b", "delusioni da evitare"),
-    (r"\bhandcuff\s+rankings?\b", "classifica riserve (handcuff)"),
-    (r"\bhandcuffs?\b", "riserva (handcuff)"),
-    (r"\bcut\s+list\b", "lista tagli (Cut List)"),
-    (r"\bbench\s+stash(?:es)?\b", "colpo in panchina"),
-    (r"\bsleepers?\b", "scommesse (sleeper)"),
-    (r"\bstreamers?\b", "streamer"),
-    (r"\bsuperflex\b", "Superflex"),
-    (r"\bhalf[\s-]ppr\b", "Half-PPR"),
-    (r"\bfull[\s-]ppr\b", "Full-PPR"),
-    (r"\bPPR\b", "PPR"),
+    (r"\bpower\s+play\b", "power play"),
+    (r"\bplay-?in\b", "Play-In"),
+    (r"\bpower\s+rankings?\b", "Power Rankings"),
+    (r"\bgame-?time\s+decision\b", "game-time decision"),
+    (r"\bstarting\s+pitcher\b", "starting pitcher"),
+    (r"\bbullpen\b", "bullpen"),
+    (r"\broster\b", "roster"),
     (r"\bFAAB\b", "FAAB"),
-    (r"\bD/ST\b", "D/ST (difesa/special team)"),
+    (r"\bPPR\b", "PPR"),
     (r"\bbuy\s+low\b", "buy-low"),
     (r"\bsell\s+high\b", "sell-high"),
-    (r"\bplay-?in\b", "Play-In"),
-    (r"\bfield\s+goals?\b", "field goal"),
-    (r"\btouchdowns?\b", "touchdown"),
-    (r"\bpick-?six\b", "pick-six"),
-    (r"\bsacks\b", "sack"),
-    (r"\bsack\b", "sack"),
-    (r"\bfumbles?\b", "fumble"),
-    (r"\bdynasty\b", "Dynasty"),
-    (r"\bplayoff\s+picture\b", "quadro playoff"),
-    (r"\bclinch(?:ed|es|ing)?\b", "qualificazione playoff"),
-    (r"\(\s*back\s*\)", "(schiena)"),
     (r"\bfree-?to-?air\b", "in chiaro"),
     (r"\bmedia\s+rights\b", "diritti TV e media"),
     (r"\bbroadcast(?:ing)?\s+rights\b", "diritti televisivi"),
@@ -299,9 +258,6 @@ def _fix_italian_articles(text):
     t = _TEAM_ARTICLE_RE.sub(_repl, text)
     t = re.sub(r"\b(?:lo|il)\s+qualificazione\s+playoff\b", "la qualificazione playoff", t, flags=re.I)
     t = re.sub(r"\b(?:il|gli)\s+diritti\s+TV\b", "i diritti TV", t, flags=re.I)
-    t = re.sub(r"\bsu\s+lista\s+infortunati\b", "in lista infortunati", t, flags=re.I)
-    t = re.sub(r"\bmercoled[ìi]\s+non\s+giocher[òo]\b", "non giocherà mercoledì", t, flags=re.I)
-    t = re.sub(r"\bè\s+discutibile\b", "è in dubbio", t, flags=re.I)
     return t
 
 
@@ -423,7 +379,7 @@ def trusted_source(url_or_dom, src_lbl, domain_set):
         root = d.split(".")[0]
         if len(root) >= 4 and re.search(rf"\b{re.escape(root)}\b", low_s):
             return True
-        if root in ("bbc", "svt", "rsi", "srf", "uol", "sky", "as", "si") and re.search(rf"\b{re.escape(root)}\b", low_s):
+        if root in ("bbc", "svt", "rsi", "srf", "uol", "sky", "as", "si", "ran") and re.search(rf"\b{re.escape(root)}\b", low_s):
             return True
     return False
 
@@ -491,22 +447,29 @@ def detect_lang(text, url="", source=""):
         return "other"
     host = urlparse(url).netloc.lower() if url and "://" in url else ""
     if "news.google.com" not in host:
-        if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in ("huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball")):
+        if any(host.endswith(ext) for ext in (".it", ".sm")) or any(d in host for d in (
+            "huddle.org", "dunkest.com", "pianetabasket.com", "sportando.basketball",
+            "playitusa.com", "nbapassion.com", "tuttomercatoweb.com", "alfredopedulla.com",
+            "calciomercato.com", "corrieredellosport.it", "tuttosport.com", "sportmediaset.mediaset.it",
+            "tuttobiciweb.it", "spaziociclismo.it", "oasport.it", "volleynews.it", "onrugby.it", "neveitalia.it",
+        )):
             return "it"
         if any(d in host for d in (
             "sportspro.com", "sportbusiness.com", "sportcal.com", "broadbandtvnews.com", "advanced-television.com",
             "frontofficesports.com", "sportsmediawatch.com", "awfulannouncing.com", "sportico.com", "telecompaper.com",
             "sportsvideo.org", "isportconnect.com", "sportindustry.co.uk", "nytimes.com", "bbc.co.uk", "bbc.com",
             "theguardian.com", "reuters.com", "espn.com", "cbssports.com", "nbcsports.com", "sportsnet.ca",
+            "skysports.com", "sports.yahoo.com", "nfl.com", "nba.com", "nhl.com", "mlb.com",
+            "dailyfaceoff.com", "fangraphs.com", "baseballprospectus.com", "pitcherlist.com", "cyclingnews.com",
             "broadcastprome.com", "sportsmintmedia.com", "dazngroup.com", "cordcuttersnews.com", "techcentral.co.za",
-            "mybroadband.co.za", "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com", "hoopsrumors.com",
+            "mybroadband.co.za", "rotowire.com", "fantasypros.com", "rotoballer.com", "fftoday.com", "si.com",
         )):
             return "en"
-        if host.endswith(".fr") or any(d in host for d in ("lequipe.fr", "mediasportif.fr", "sportbuzzbusiness.fr", "basketusa.com")):
+        if host.endswith(".fr") or any(d in host for d in ("lequipe.fr", "mediasportif.fr", "sportbuzzbusiness.fr", "basketusa.com", "trashtalk.co")):
             return "fr"
-        if host.endswith(".de") or any(d in host for d in ("dwdl.de", "digitalfernsehen.de", "quotenmeter.de")):
+        if host.endswith(".de") or any(d in host for d in ("dwdl.de", "digitalfernsehen.de", "quotenmeter.de", "ran.de", "sport1.de", "spox.com", "kicker.de")):
             return "de"
-        if host.endswith(".es") or any(d in host for d in ("mundoplus.tv", "2playbook.com", "palco23.com")):
+        if host.endswith(".es") or any(d in host for d in ("mundoplus.tv", "2playbook.com", "palco23.com", "marca.com", "uecdn.es", "as.com", "mundodeportivo.com", "gigantes.com")):
             return "es"
         if host.endswith(".br") or host.endswith(".pt") or "maquinadoesporte" in host or "mktesportivo" in host:
             return "pt"
@@ -517,25 +480,46 @@ def detect_lang(text, url="", source=""):
     low = f" {ascii_fold(txt)} "
     scores = {
         "it": sum(1 for w in (" il ", " lo ", " gli ", " della ", " dello ", " dei ", " delle ", " alla ", " nel ", " sul ", " che ", " non ", " piu ", " diritti ", " chiaro ", " esclusiva ", " rinnova ", " acquisisce ", " accordo ", " ufficiale ", " trattativa ", " mercato ", " azzurr", " diretta ", " squadra ", " sfida ", " contro ", " giornata ", " partita ", " ecco ", " oggi ") if w in low),
-        "en": sum(1 for w in (" the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " extends ", " renews ", " matches ", " stream ", " streaming ", " free-to-air ", " injury ", " trade ", " week ", " rankings ", " season ", " reports ", " reportedly ", " agrees ", " signs ", " strikes ", " to ", " in ", " of ") if w in low),
-        "fr": sum(1 for w in (" droits ", " diffusion ", " chaine ", " clair ", " gratuit ", " gratuitement ", " des ", " les ", " dans ", " pour ", " avec ", " sur ", " s'offre ", " offre ", " evenement ", " suivre ", " diffuseur ", " championnat ") if w in low),
-        "es": sum(1 for w in (" derechos ", " adquiere ", " compra ", " cadena ", " los ", " las ", " para ", " abierto ", " hoy ", " donde ", " ver ", " partido ", " jornada ", " gratis ", " atraves ", " horario ") if w in low),
+        "en": sum(1 for w in (" the ", " and ", " with ", " from ", " over ", " rights ", " deal ", " broadcast ", " acquires ", " extends ", " renews ", " matches ", " stream ", " streaming ", " free-to-air ", " injury ", " trade ", " week ", " rankings ", " season ", " reports ", " reportedly ", " agrees ", " signs ", " strikes ", " to ", " in ", " of ", " vs ", " game ", " player ", " team ", " coach ", " starts ", " expected ", " questionable ", " doubtful ", " waiver ", " practice ", " saves ", " points ", " win ", " loss ") if w in low),
+        "fr": sum(1 for w in (" droits ", " diffusion ", " chaine ", " clair ", " gratuit ", " gratuitement ", " des ", " les ", " dans ", " pour ", " avec ", " sur ", " s'offre ", " offre ", " evenement ", " suivre ", " diffuseur ", " championnat ", " mais ", " est ", " une ", " face ", " match ") if w in low),
+        "es": sum(1 for w in (" derechos ", " adquiere ", " compra ", " cadena ", " los ", " las ", " para ", " abierto ", " hoy ", " donde ", " ver ", " partido ", " jornada ", " gratis ", " atraves ", " horario ", " por ", " con ", " del ", " una ") if w in low),
         "pt": sum(1 for w in (" direitos ", " transmissao ", " aberto ", " nao ", " pela ", " pelo ", " com ", " hoje ", " assistir ", " ao vivo ", " libera ", " grade ", " completa ", " jogos ", " onde ", " gratis ") if w in low),
-        "de": sum(1 for w in (" ubertragungsrechte ", " fernsehrechte ", " sichert ", " fur ", " kostenlos ", " spiel ", " heute ", " quoten ", " und ", " mit ", " der ", " die ", " das ", " im ", " tv ", " free-tv ") if w in low),
+        "de": sum(1 for w in (" ubertragungsrechte ", " fernsehrechte ", " sichert ", " fur ", " kostenlos ", " spiel ", " heute ", " quoten ", " und ", " mit ", " der ", " die ", " das ", " im ", " tv ", " free-tv ", " nach ", " gegen ", " saison ", " verletzt ") if w in low),
         "pl": sum(1 for w in (" prawa ", " transmisje ", " transmisja ", " kanal ", " kanaly ", " ogladac ", " gdzie ", " oraz ", " dla ", " przez ", " sezon ") if w in low),
         "nl": sum(1 for w in (" rechten ", " uitzendrechten ", " kijken ", " gratis ", " vandaag ", " bij ", " van ", " het ", " voor ", " en ", " met ", " zijn ") if w in low),
     }
     best_lang, best_score = max(scores.items(), key=lambda kv: kv[1])
-    if best_score >= 2 or (best_lang == "it" and best_score >= 1 and scores["en"] == 0 and scores["fr"] == 0 and scores["es"] == 0 and scores["pt"] == 0):
+    if best_score >= 2 or (best_lang in ("it", "en") and best_score >= 1 and scores["fr"] == 0 and scores["es"] == 0 and scores["pt"] == 0 and scores["de"] == 0):
         return best_lang
     src_low = (source or "").lower()
-    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "milano finanza", "tuttosport", "gazzetta", "corriere dello sport", "huddle", "dunkest", "sky sport", "coni", "neveitalia")):
+    if any(k in src_low for k in ("calcio e finanza", "digital-news", "sport in media", "sportinmedia", "sport in tv", "sporteconomy", "oa sport", "di marzio", "schira", "moretto", "pedull", "tuttomercatoweb", "calciomercato", "corriere dello sport", "sportmediaset", "tuttosport", "milano finanza", "gazzetta", "huddle", "dunkest", "play.it", "nbapassion", "sky sport it", "coni", "neveitalia", "tuttobiciweb")):
         return "it"
+    if any(k in src_low for k in ("rotowire", "rotoballer", "fantasypros", "fftoday", "cbs ", "espn", "yahoo", "athletic", "bbc", "guardian", "sky sports uk", "sportsnet", "fangraphs", "baseball prospectus", "daily faceoff", "profootballtalk", "cyclingnews", "pitcher list", "mlb", "nhl", "nfl", "nba")):
+        return "en"
+    if any(k in src_low for k in ("trashtalk", "basketusa", "equipe", "mediasportif", "sportbuzzbusiness")):
+        return "fr"
+    if any(k in src_low for k in ("marca", "diario as", "mundo deportivo", "gigantes")):
+        return "es"
+    if any(k in src_low for k in ("ran.de", "sport1", "spox", "kicker", "dwdl")):
+        return "de"
     return "en" if scores["en"] >= 1 else "other"
 
 
 def looks_italian(text, url="", source=""):
     return detect_lang(text, url=url, source=source) == "it"
+
+
+def should_translate(text, url="", source=""):
+    """Regola editoriale globale: IT ed EN restano in originale; tutte le altre lingue vengono tradotte in IT."""
+    return detect_lang(text, url=url, source=source) not in ("it", "en")
+
+
+def lang_label(lang):
+    if lang == "it":
+        return "IT"
+    if lang == "en":
+        return "EN"
+    return "Tradotta IT"
 
 
 def load_transl_cache():
@@ -570,9 +554,11 @@ def save_transl_cache(cache):
         pass
 
 
-def translate_text(text, cache):
+def translate_text(text, cache, *, url="", source="", force=False):
     txt = re.sub(r"\s+", " ", html_lib.unescape(text or "")).strip()
-    if not txt or looks_italian(txt):
+    if not txt:
+        return txt
+    if not force and not should_translate(txt, url=url, source=source):
         return txt
     if txt in cache:
         return _fix_italian_articles(cache[txt])
@@ -771,8 +757,8 @@ def enrich_missing_summaries(results, max_fetch=30, transl_cache=None):
                 it["url"] = real_url
             desc = clean_desc(raw_desc or "", it.get("titolo", ""), it.get("fonte", ""), max_len=350)
             if desc:
-                if transl_cache is not None and not looks_italian(desc, url=it.get("url", ""), source=it.get("fonte", "")):
-                    desc = translate_text(desc, transl_cache)
+                if transl_cache is not None and should_translate(desc, url=it.get("url", ""), source=it.get("fonte", "")):
+                    desc = translate_text(desc, transl_cache, url=it.get("url", ""), source=it.get("fonte", ""))
                 it["riassunto"] = desc
         except Exception:
             pass
@@ -869,8 +855,8 @@ def run_gn_news_section(
         if sport_re and not sport_re.search(full):
             continue
         lang = detect_lang(title, url=url, source=src_lbl)
-        is_it = (lang == "it")
-        score = (0 if it.get("_is_gn") else 45) + (20 if BIG_COMP_RE.search(full) else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if is_it else 0)
+        skip_tr = lang in ("it", "en")
+        score = (0 if it.get("_is_gn") else 45) + (20 if BIG_COMP_RE.search(full) else 0) + (15 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
             "titolo": title,
             "titolo_orig": "",
@@ -883,9 +869,9 @@ def run_gn_news_section(
             "data_str": dt.strftime("%d/%m/%Y"),
             "ora_str": dt.strftime("%H:%M"),
             "ts": int(dt.timestamp()),
-            "lingua": "IT" if is_it else "Tradotta IT",
+            "lingua": lang_label(lang),
             "_score": score,
-            "_is_it_orig": is_it,
+            "_skip_tr": skip_tr,
         })
 
     candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
@@ -900,13 +886,13 @@ def run_gn_news_section(
 
     translated = []
     for item in pre:
-        if not item.get("_is_it_orig"):
-            tr_t = translate_text(item["titolo"], transl_cache)
+        if not item.get("_skip_tr"):
+            tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
             if tr_t != item["titolo"]:
                 item["titolo_orig"] = item["titolo"]
             item["titolo"] = tr_t
-        if item["riassunto"] and not looks_italian(item["riassunto"]):
-            item["riassunto"] = translate_text(item["riassunto"], transl_cache)
+        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
+            item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         translated.append(item)
 
     deduped = dedup_translated(translated, sim_thr=sim_thr, window_days=5)
