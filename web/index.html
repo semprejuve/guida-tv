@@ -329,7 +329,7 @@
         <button type="button" class="quick-chip" data-qcountry="ALL_FAST">📺 FAST</button>
       </div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, RSI, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Canal GOAT, Xsports, Golazo, Roku, Yahoo)..." />
+        <input type="text" id="searchInput" class="search-box" placeholder="🔍 Cerca squadra, torneo, canale (es. DAZN, RSI, ABEMA, ZEE5, SABC, ON Sport, Arryadia, Thmanyah, TRT 1, Prima SPORT, Canal GOAT, Golazo, Roku)..." />
         <button type="button" id="searchClear" class="search-clear" aria-label="Pulisci ricerca">✕</button>
       </div>
       <div class="filters-grid">
@@ -386,6 +386,7 @@
             <a href="https://tv8.it/streaming" target="_blank" rel="noopener noreferrer">TV8</a>
             <a href="https://www.supertennis.tv/" target="_blank" rel="noopener noreferrer">SuperTennis</a>
             <a href="https://www.sportitalia.it/" target="_blank" rel="noopener noreferrer">Sportitalia</a>
+            <a href="https://www.legavolley.it/" target="_blank" rel="noopener noreferrer">SuperLega Volley</a>
             <a href="https://www.youtube.com/@legavolleyfemminile" target="_blank" rel="noopener noreferrer">Lega Volley Femminile YT</a>
             <a href="https://www.youtube.com/@corrieredellosport" target="_blank" rel="noopener noreferrer">Corriere dello Sport TV YT</a>
             <a href="https://www.youtube.com/@PallamanoTV" target="_blank" rel="noopener noreferrer">PallamanoTV YT</a>
@@ -403,9 +404,10 @@
             <a href="https://www.rsi.ch/play/tv" target="_blank" rel="noopener noreferrer">RSI La 1 / La 2 / RSI Play (CH)</a>
             <a href="https://www.ziggosport.nl/" target="_blank" rel="noopener noreferrer">Ziggo Sport / ESPN NL (NL)</a>
             <a href="https://www.ceskatelevize.cz/ivysilani/" target="_blank" rel="noopener noreferrer">ČT sport / iVysílání (CZ)</a>
+            <a href="https://www.iprima.cz/zive/sport" target="_blank" rel="noopener noreferrer">Prima SPORT (CZ)</a>
             <a href="https://www.ertflix.gr/" target="_blank" rel="noopener noreferrer">ERTFLIX / Nova Sports (GR)</a>
             <a href="https://www.rtp.pt/play/" target="_blank" rel="noopener noreferrer">RTP Play / LiveModeTV (PT)</a>
-            <a href="https://www.rtve.es/play/deportes/" target="_blank" rel="noopener noreferrer">RTVE Play / CayoTV (ES)</a>
+            <a href="https://www.rtve.es/play/deportes/" target="_blank" rel="noopener noreferrer">RTVE Play / GolStadium (ES)</a>
             <a href="https://www.bbc.co.uk/iplayer/categories/sport/featured" target="_blank" rel="noopener noreferrer">BBC iPlayer / S4C / ITVX</a>
             <a href="https://www.youtube.com/@bundesliga" target="_blank" rel="noopener noreferrer">Bundesliga YT (UK/IE/MM)</a>
             <a href="https://www.magentasport.de/" target="_blank" rel="noopener noreferrer">MagentaSport / Sport1 (DE)</a>
@@ -429,6 +431,7 @@
           </div>
           <div class="dir-box">
             <h3>🌏 MENA • Emirati • Asia • Africa</h3>
+            <a href="https://thmanyah.com/" target="_blank" rel="noopener noreferrer">Thmanyah (SA)</a>
             <a href="https://adtv.ae/" target="_blank" rel="noopener noreferrer">Abu Dhabi Sports (AE)</a>
             <a href="https://www.dubaisports.ae/" target="_blank" rel="noopener noreferrer">Dubai Sports (AE)</a>
             <a href="https://www.beinsports.com/en-mena/tv-guide" target="_blank" rel="noopener noreferrer">beIN SPORTS MENA / Alkass</a>
@@ -436,9 +439,9 @@
             <a href="https://www.snrtlive.ma/" target="_blank" rel="noopener noreferrer">Arryadia / Al Aoula (MA)</a>
             <a href="https://www.sabc-plus.com/" target="_blank" rel="noopener noreferrer">SABC Sport (ZA)</a>
             <a href="https://www.sportytv.com/" target="_blank" rel="noopener noreferrer">SportyTV (Africa)</a>
-            <a href="https://abema.tv/video/genre/sports" target="_blank" rel="noopener noreferrer">ABEMA (JP)</a>
+            <a href="https://abema.tv/video/genre/sports" target="_blank" rel="noopener noreferrer">ABEMA / TVer (JP)</a>
             <a href="https://www.zee5.com/" target="_blank" rel="noopener noreferrer">ZEE5 (IN)</a>
-            <a href="https://www.tvnz.co.nz/livetv" target="_blank" rel="noopener noreferrer">TVNZ+ / TVNZ Duke (NZ)</a>
+            <a href="https://www.tvnz.co.nz/livetv" target="_blank" rel="noopener noreferrer">TVNZ+ / ThreeNow (NZ)</a>
             <a href="https://app.setantasports.com/" target="_blank" rel="noopener noreferrer">Setanta Eurasia</a>
           </div>
         </div>
@@ -597,7 +600,6 @@
 
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Torna in cima">↑</button>
   <div id="toast" class="toast"></div>
-
   <script>
     const STORAGE_KEY="guidaTvV2_filters", FAVS_KEY="guidaTvSportFavs_v1", FAV_RULES_KEY="guidaTvFavRules_v1", GH_PAT_KEY="guidaTvGhPat_v1";
     const PALETTE_KEY="guidaTvPalette_v3", NEWS_LAYOUT_KEY="guidaTvNewsLayout_v2", BOOKMARKS_KEY="guidaTvBookmarks_v1";
@@ -620,7 +622,7 @@
     ];
 
     const SPORT_GROUPS = {
-      ALL_INVERNALI: { label:"⛷️ Sci, Salto & Sport Invernali", sports:["Sci Alpino","Snowboard","Salto con gli Sci","Biathlon & Fondo","Bob & Skeleton","Pattinaggio"] },
+      ALL_INVERNALI: { label:"⛷️ Sci, Salto & Sport Invernali", sports:["Sci Alpino","Snowboard","Salto con gli Sci","Biathlon","Sci di Fondo","Bob & Skeleton","Pattinaggio"] },
       ALL_COMBATTIMENTO: { label:"🥊 Combattimento (Boxe & UFC)", sports:["Boxe","UFC & MMA"] },
     };
     const VALIDATION_BADGES = {
@@ -632,34 +634,36 @@
     };
     const sportIcons = {
       "Calcio":"⚽","Pallavolo":"🏐","Basket":"🏀","NBA":"🏀","Motorsport":"🏁","Tennis":"🎾",
-      "Sci Alpino":"⛷️","Snowboard":"🏂","Salto con gli Sci":"🪂","Biathlon & Fondo":"🎿","Bob & Skeleton":"🛷","Pattinaggio":"⛸️",
+      "Sci Alpino":"⛷️","Snowboard":"🏂","Salto con gli Sci":"🪂","Biathlon":"🎯","Sci di Fondo":"🎿","Bob & Skeleton":"🛷","Pattinaggio":"⛸️",
       "Hockey su ghiaccio":"🏒","Pallamano":"🤾","Pallanuoto":"🤽","Rugby":"🏉","Boxe":"🥊","UFC & MMA":"🥊",
       "Cricket":"🏏","Nuoto":"🏊","Atletica":"🏃","Ciclismo":"🚴","Vela":"⛵","Baseball":"⚾","Golf":"⛳","Snooker & Darts":"🎯","Football Americano":"🏈"
     };
     const SPORT_ACCENTS = {
       "Calcio":"#10b981","Motorsport":"#ef4444","NBA":"#f97316","Basket":"#fb923c","Tennis":"#84cc16",
-      "Sci Alpino":"#06b6d4","Snowboard":"#06b6d4","Salto con gli Sci":"#06b6d4","Biathlon & Fondo":"#06b6d4","Bob & Skeleton":"#06b6d4","Pattinaggio":"#06b6d4",
+      "Sci Alpino":"#06b6d4","Snowboard":"#06b6d4","Salto con gli Sci":"#06b6d4","Biathlon":"#06b6d4","Sci di Fondo":"#06b6d4","Bob & Skeleton":"#06b6d4","Pattinaggio":"#06b6d4",
       "Football Americano":"#6366f1","Rugby":"#6366f1","Pallavolo":"#8b5cf6","Pallamano":"#8b5cf6","Pallanuoto":"#8b5cf6",
       "Boxe":"#dc2626","UFC & MMA":"#dc2626","Cricket":"#14b8a6","Snooker & Darts":"#14b8a6","Ciclismo":"#eab308","Hockey su ghiaccio":"#38bdf8"
     };
     const countryFlags = {
-      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","DAZN Free Spagna":"🇪🇸⚡","DAZN Free Belgio":"🇧🇪⚡","DAZN Free Germania":"🇩🇪⚡","DAZN Free Portogallo":"🇵🇹⚡","DAZN Free Canada":"🇨🇦⚡","DAZN Free Giappone":"🇯🇵⚡","DAZN Free Francia":"🇫🇷⚡","DAZN Free UK":"🇬🇧⚡","San Marino":"🇸🇲",
-      "Svizzera":"🇨🇭","Cipro":"🇨🇾","Russia":"🇷🇺","Israele":"🇮🇱","Giappone":"🇯🇵","India":"🇮🇳","Indonesia":"🇮🇩","Corea del Sud":"🇰🇷","Hong Kong":"🇭🇰","Pakistan":"🇵🇰","Bangladesh":"🇧🇩","Sri Lanka":"🇱🇰","Thailandia":"🇹🇭","Malesia":"🇲🇾","Singapore":"🇸🇬","Myanmar":"🇲🇲","Tagikistan":"🇹🇯","Uzbekistan":"🇺🇿",
+      "Italia":"🇮🇹","DAZN Free Italia":"🇮🇹⚡","DAZN Free Spagna":"🇪🇸⚡","DAZN Free Belgio":"🇧🇪⚡","DAZN Free Germania":"🇩🇪⚡","DAZN Free Portogallo":"🇵🇹⚡","DAZN Free Canada":"🇨🇦⚡","DAZN Free Giappone":"🇯🇵⚡","DAZN Free Francia":"🇫🇷⚡","San Marino":"🇸🇲",
+      "Svizzera":"🇨🇭","Monaco":"🇲🇨","Andorra":"🇦🇩","Cipro":"🇨🇾","Russia":"🇷🇺","Bielorussia":"🇧🇾","Israele":"🇮🇱","Giappone":"🇯🇵","India":"🇮🇳","Indonesia":"🇮🇩","Corea del Sud":"🇰🇷","Hong Kong":"🇭🇰","Pakistan":"🇵🇰","Bangladesh":"🇧🇩","Sri Lanka":"🇱🇰","Thailandia":"🇹🇭","Malesia":"🇲🇾","Singapore":"🇸🇬","Myanmar":"🇲🇲","Tagikistan":"🇹🇯","Uzbekistan":"🇺🇿","Kirghizistan":"🇰🇬","Turkmenistan":"🇹🇲","Mongolia":"🇲🇳","Maldive":"🇲🇻","Brunei":"🇧🇳","Timor Est":"🇹🇱",
       "Slovenia":"🇸🇮","Estonia":"🇪🇪","Lussemburgo":"🇱🇺","Islanda":"🇮🇸","Montenegro":"🇲🇪","Macedonia del Nord":"🇲🇰","Moldavia":"🇲🇩","Kosovo":"🇽🇰","Georgia":"🇬🇪","Azerbaigian":"🇦🇿","Kazakistan":"🇰🇿",
-      "MENA":"🇶🇦","Emirati Arabi":"🇦🇪","Kuwait":"🇰🇼","Iraq":"🇮🇶","Qatar":"🇶🇦","Egitto":"🇪🇬","Algeria":"🇩🇿","Marocco":"🇲🇦","Sudafrica":"🇿🇦",
+      "MENA":"🇶🇦","Arabia Saudita":"🇸🇦","Bahrein":"🇧🇭","Giordania":"🇯🇴","Iran":"🇮🇷","Oman":"🇴🇲","Libano":"🇱🇧","Palestina":"🇵🇸","Emirati Arabi":"🇦🇪","Kuwait":"🇰🇼","Iraq":"🇮🇶","Qatar":"🇶🇦","Egitto":"🇪🇬","Algeria":"🇩🇿","Marocco":"🇲🇦","Tunisia":"🇹🇳","Sudafrica":"🇿🇦",
+      "Senegal":"🇸🇳","Costa d'Avorio":"🇨🇮","Ghana":"🇬🇭","Camerun":"🇨🇲","Ruanda":"🇷🇼","Kenya":"🇰🇪","Tanzania":"🇹🇿","Zimbabwe":"🇿🇼","Zambia":"🇿🇲",
       "Setanta Eurasia":"🌏","Lettonia":"🇱🇻","Lituania":"🇱🇹","Ucraina":"🇺🇦","Germania":"🇩🇪","Francia":"🇫🇷","Inghilterra":"🇬🇧","Irlanda":"🇮🇪",
       "Spagna":"🇪🇸","Austria":"🇦🇹","Belgio":"🇧🇪","Olanda":"🇳🇱","Romania":"🇷🇴","Portogallo":"🇵🇹","Polonia":"🇵🇱",
       "Grecia":"🇬🇷","Bulgaria":"🇧🇬","Malta":"🇲🇹","Turchia":"🇹🇷","Rep. Ceca":"🇨🇿","Slovacchia":"🇸🇰","Ungheria":"🇭🇺",
       "Serbia":"🇷🇸","Croazia":"🇭🇷","Bosnia":"🇧🇦","Albania":"🇦🇱","Svezia":"🇸🇪","Norvegia":"🇳🇴","Danimarca":"🇩🇰",
-      "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Messico":"🇲🇽","Brasile":"🇧🇷","Argentina":"🇦🇷","Africa":"🌍","Asia":"🌏","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿"
+      "Finlandia":"🇫🇮","USA":"🇺🇸","Canada":"🇨🇦","Messico":"🇲🇽","Brasile":"🇧🇷","Argentina":"🇦🇷","Uruguay":"🇺🇾","Cile":"🇨🇱","Colombia":"🇨🇴","Perù":"🇵🇪","Ecuador":"🇪🇨","Bolivia":"🇧🇴","Venezuela":"🇻🇪","Suriname":"🇸🇷","Sud America":"🌎",
+      "Africa":"🌍","Asia":"🌏","Australia":"🇦🇺","Nuova Zelanda":"🇳🇿","Fiji":"🇫🇯"
     };
 
     const ITALIA_COUNTRIES = ["Italia","DAZN Free Italia","San Marino"];
-    const EU_COUNTRIES = ["Germania","Francia","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Svizzera","Slovenia","Estonia","Lettonia","Lituania","Lussemburgo","Islanda","Montenegro","Macedonia del Nord","Moldavia","Kosovo","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo","DAZN Free Francia","DAZN Free UK"];
-    const ASIA_OCEANIA_COUNTRIES = ["MENA","Emirati Arabi","Kuwait","Iraq","Qatar","Setanta Eurasia","Giappone","DAZN Free Giappone","Corea del Sud","Hong Kong","India","Indonesia","Pakistan","Bangladesh","Sri Lanka","Thailandia","Malesia","Singapore","Myanmar","Tagikistan","Uzbekistan","Asia","Israele","Georgia","Azerbaigian","Kazakistan","Australia","Nuova Zelanda"];
+    const EU_COUNTRIES = ["Germania","Francia","Monaco","Andorra","Inghilterra","Irlanda","Spagna","Austria","Belgio","Olanda","Romania","Portogallo","Polonia","Grecia","Bulgaria","Malta","Turchia","Rep. Ceca","Slovacchia","Ungheria","Serbia","Croazia","Bosnia","Albania","Svezia","Norvegia","Danimarca","Finlandia","Svizzera","Slovenia","Estonia","Lettonia","Lituania","Lussemburgo","Islanda","Montenegro","Macedonia del Nord","Moldavia","Ucraina","Russia","Bielorussia","Kosovo","DAZN Free Spagna","DAZN Free Belgio","DAZN Free Germania","DAZN Free Portogallo","DAZN Free Francia"];
+    const ASIA_OCEANIA_COUNTRIES = ["MENA","Arabia Saudita","Bahrein","Giordania","Iran","Oman","Libano","Palestina","Emirati Arabi","Kuwait","Iraq","Qatar","Setanta Eurasia","Giappone","DAZN Free Giappone","Corea del Sud","Hong Kong","India","Indonesia","Pakistan","Bangladesh","Sri Lanka","Thailandia","Malesia","Singapore","Myanmar","Tagikistan","Uzbekistan","Kirghizistan","Turkmenistan","Mongolia","Maldive","Brunei","Timor Est","Asia","Israele","Georgia","Azerbaigian","Kazakistan","Australia","Nuova Zelanda","Fiji"];
     const NORTH_AMERICA_COUNTRIES = ["USA","Canada","DAZN Free Canada","Messico"];
-    const SOUTH_AMERICA_COUNTRIES = ["Brasile","Argentina"];
-    const AFRICA_COUNTRIES = ["Africa","Sudafrica","Egitto","Algeria","Marocco"];
+    const SOUTH_AMERICA_COUNTRIES = ["Brasile","Argentina","Uruguay","Cile","Colombia","Perù","Ecuador","Bolivia","Venezuela","Suriname","Sud America"];
+    const AFRICA_COUNTRIES = ["Africa","Sudafrica","Egitto","Algeria","Marocco","Tunisia","Senegal","Costa d'Avorio","Ghana","Camerun","Ruanda","Kenya","Tanzania","Zimbabwe","Zambia"];
 
     let channelsById = {}, allEvents = [], manualHidden = [], unmappedChannelCount = 0;
     let selectedSport="Tutti", selectedCountry="Tutti", selectedTimeSlot="tutti", selectedTipo="tutti", onlyFavorites=false, viewMode="cards", selectedDay="", searchQuery="", showConcluded=false, favKeys=new Set(), favRules=[];
@@ -738,11 +742,11 @@
       return "";
     }
 
-    function isFastCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return /\b(?:tubi|pluto|plex|roku|golazo|fast|fandango|fifa\+|destination\s+calcio)\b|yahoo\s+sports\s+network|yahoosports|telemundo\s+deportes\s+ahora|bein\s*sports?\s*xtra/.test(s); }
-    function isYouTubeCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return s.includes("youtube")||/\b(?:cayotv|ge\s*tv|caz[ée]\s*tv|canal\s*goat|xsports|rom[áa]rio\s*tv|jovem\s*pan|sportynet|livemode|t\s*sports|channel\s*eye)\b/.test(s); }
+    function isFastCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return /\b(?:tubi|pluto|plex|xumo|sling|fubo\s*sports|stadium|nwsl\+|t2|roku|golazo|fast|fandango|fifa\+|destination\s+calcio|ski\s*&\s*snowboard)\b|yahoo\s+sports\s+network|yahoosports|telemundo\s+deportes\s+ahora|bein\s*sports?\s*xtra/.test(s); }
+    function isYouTubeCh(c){ const s=`${c.name} ${c.link||""}`.toLowerCase(); return s.includes("youtube")||/\b(?:cayotv|ge\s*tv|caz[ée]\s*tv|canal\s*goat|xsports|rom[áa]rio\s*tv|jovem\s*pan|sportynet|livemode|t\s*sports|channel\s*eye|chwaraeon|sgorio|sp[óo]rt\s*tg4|kana[łl]\s*sportowy|kyrgyz\s*sport|football\s*hub|ofc|yes\s*tv)\b/.test(s); }
     function isDaznCh(c){ const s=`${c.name} ${c.country}`.toLowerCase(); return s.includes("dazn"); }
 
-    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="Svizzera"?3:(p==="MENA"||p==="Emirati Arabi"?5:(EU_COUNTRIES.includes(p)?6:10))))); }
+    function chPrio(c){ const pay=c.tier==="pay"?20:0, p=c.country||""; return pay+(p==="Italia"?1:(p.startsWith("DAZN Free")?2:(p==="Svizzera"?3:(p==="MENA"||p==="Emirati Arabi"||p==="Arabia Saudita"?5:(EU_COUNTRIES.includes(p)?6:10))))); }
     function hydrateEvent(ev){
       const chans = (ev.broadcasts||[]).map(b=>{
         const meta = channelsById[b.channel_id] || (unmappedChannelCount++, { id:b.channel_id, name:b.channel_id, country:"Europa", tier:b.tier||"pay", link:"#" });
