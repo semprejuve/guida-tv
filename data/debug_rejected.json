@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T18:20:21.799570Z",
-  "sample_count": 290,
+  "generated_at_utc": "2026-12-31T18:22:52.431152Z",
+  "sample_count": 294,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -183,6 +183,16 @@
       "reason": "low_quorum"
     },
     {
+      "date": "2027-01-01",
+      "time": "21:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Raphael Diaz - Letzte Eiszeit",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
       "date": "2026-12-31",
       "time": "12:00",
       "sport": "Hockey su ghiaccio",
@@ -196,7 +206,7 @@
       "date": "2026-12-31",
       "time": "00:20",
       "sport": "Basket",
-      "title": "ball: Fenerbahçe Istanbul - Panathinaikos Athens",
+      "title": "Basketball: Fenerbahçe Istanbul - Panathinaikos Athens",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -216,7 +226,7 @@
       "date": "2026-12-31",
       "time": "03:25",
       "sport": "Basket",
-      "title": "ball: Partizan Belgrade - Zalgiris Kaunas",
+      "title": "Basketball: Partizan Belgrade - Zalgiris Kaunas",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -236,17 +246,7 @@
       "date": "2027-01-01",
       "time": "01:50",
       "sport": "Basket",
-      "title": "ball: Paris Basketball - Étoile Rouge Belgrade",
-      "channel": "blue Zoom",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "04:30",
-      "sport": "Basket",
-      "title": "Sur le Kanap de Natan Jurkovitz",
+      "title": "Basketball: Paris Basketball - Étoile Rouge Belgrade",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -1173,83 +1173,23 @@
       "reason": "missing_live_tag"
     },
     {
-      "date": "2026-12-31",
-      "time": "09:50",
-      "sport": "Boxe",
-      "title": "Boks: Babilon Boxing Show w Szczecinie - waga półciężka: Paweł Stępień - Yunior Menendez 07.11.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "16:55",
-      "sport": "Boxe",
-      "title": "Boks: Rocky Boxing Night w Koszalinie - waga ciężka: Kacper Meyna - Victor Ramirez 03.10.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "20:55",
-      "sport": "Boxe",
-      "title": "Boks: Sheraton Boxing Night w Sopocie - waga półciężka: Paweł Stępień - Daniel Blenda Dos Santos 29.08.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "01:10",
-      "sport": "Boxe",
-      "title": "Boks: Rocky Boxing Night w Kościerzynie - waga ciężka: Kacper Meyna - Anthony Wright 25.04.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "09:10",
-      "sport": "Boxe",
-      "title": "Boks: Babilon Boxing Show w Raszynie - waga piórkowa: Jan Lodzik - Jamshid Rikhsiev 24.04.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:10",
-      "sport": "Boxe",
-      "title": "Boks: Rocky Boxing Night w Koszalinie - waga ciężka: Kacper Meyna - Victor Ramirez 03.10.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "18:20",
-      "sport": "Boxe",
-      "title": "Boks: Babilon Boxing Show w Szczecinie - waga półciężka: Paweł Stępień - Yunior Menendez 07.11.2026",
-      "channel": "Polsat Sport Fight",
-      "country": "Polonia",
-      "source": "epg:Polonia",
-      "reason": "missing_live_tag"
-    },
-    {
       "date": "2027-01-02",
-      "time": "20:45",
+      "time": "16:00",
       "sport": "Boxe",
-      "title": "Boks: Rocky Boxing Night w Sopocie - waga półciężka: Kajetan Kalinowski - Rasul Magomadov 28.11.2026",
-      "channel": "Polsat Sport Fight",
+      "title": "Boks: Walka o pas WBC World w Bayamon - waga superlekka: Litzy Vazquez - Stephanie Pineiro Aquino",
+      "channel": "Canal+ Sport 5 PL",
       "country": "Polonia",
       "source": "epg:Polonia",
+      "reason": "missing_live_tag"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "00:00",
+      "sport": "Boxe",
+      "title": "Boks: Wba Svjetsko Prvenstvo: Bailey – Bermudez",
+      "channel": "Arena Sport 8 HR",
+      "country": "Croazia",
+      "source": "epg:Croazia",
       "reason": "missing_live_tag"
     },
     {
@@ -1265,7 +1205,7 @@
     {
       "date": "2027-01-02",
       "time": "13:55",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: Genève-Servette HC - CP Berne",
       "channel": "MySports 2",
       "country": "Svizzera",
@@ -1275,7 +1215,7 @@
     {
       "date": "2027-01-02",
       "time": "19:15",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: Aperçu des rencontres",
       "channel": "MySports 2",
       "country": "Svizzera",
@@ -1285,7 +1225,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: HC Ajoie - HC Davos",
       "channel": "MySports 3",
       "country": "Svizzera",
@@ -1295,7 +1235,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: HC Ambrì-Piotta - Lausanne HC",
       "channel": "MySports 4",
       "country": "Svizzera",
@@ -1305,7 +1245,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: EHC Kloten - HC Fribourg-Gottéron",
       "channel": "MySports 5",
       "country": "Svizzera",
@@ -1315,7 +1255,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: SC Rapperswil-Jona Lakers - HC Lugano",
       "channel": "MySports 6",
       "country": "Svizzera",
@@ -1325,7 +1265,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: EHC Biel-Bienne - SCL Tigers",
       "channel": "MySports 7",
       "country": "Svizzera",
@@ -1335,7 +1275,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: ZSC Lions - EV Zoug",
       "channel": "MySports 8",
       "country": "Svizzera",
@@ -1375,7 +1315,7 @@
     {
       "date": "2027-01-02",
       "time": "19:25",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: EHC Biel-Bienne - SCL Tigers",
       "channel": "MySports 1",
       "country": "Svizzera",
@@ -1385,7 +1325,7 @@
     {
       "date": "2027-01-02",
       "time": "13:55",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: Genève-Servette HC - SC Bern",
       "channel": "MySports 2",
       "country": "Svizzera",
@@ -1395,7 +1335,7 @@
     {
       "date": "2027-01-02",
       "time": "19:40",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: ZSC Lions - EV Zug",
       "channel": "MySports 8",
       "country": "Svizzera",
@@ -1405,7 +1345,7 @@
     {
       "date": "2027-01-02",
       "time": "19:25",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: ZSC Lions - EV Zug",
       "channel": "MySports 1",
       "country": "Svizzera",
@@ -1415,7 +1355,7 @@
     {
       "date": "2026-12-31",
       "time": "19:55",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
       "channel": "MySports 10",
       "country": "Svizzera",
@@ -1425,7 +1365,7 @@
     {
       "date": "2027-01-01",
       "time": "20:25",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
       "channel": "MySports 10",
       "country": "Svizzera",
@@ -1435,7 +1375,7 @@
     {
       "date": "2027-01-02",
       "time": "19:15",
-      "sport": "Calcio",
+      "sport": "Hockey su ghiaccio",
       "title": "National League: SC Rapperswil-Jona Lakers - Lugano",
       "channel": "MySports 10",
       "country": "Svizzera",
@@ -1446,7 +1386,7 @@
       "date": "2026-12-31",
       "time": "20:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Richmond - George Mason",
+      "title": "NCAA: Richmond - George Mason",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1456,7 +1396,7 @@
       "date": "2026-12-31",
       "time": "22:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Duke - Georgia Tech",
+      "title": "NCAA: Duke - Georgia Tech",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1466,7 +1406,7 @@
       "date": "2027-01-01",
       "time": "10:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Gardner-Webb - Kentucky",
+      "title": "NCAA: Gardner-Webb - Kentucky",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1476,7 +1416,7 @@
       "date": "2027-01-01",
       "time": "12:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Virginia - Clemson",
+      "title": "NCAA: Virginia - Clemson",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1486,7 +1426,7 @@
       "date": "2026-12-31",
       "time": "14:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Virginia - Clemson",
+      "title": "NCAA: Virginia - Clemson",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1496,7 +1436,7 @@
       "date": "2026-12-31",
       "time": "16:00",
       "sport": "Basket",
-      "title": "Korvpall: NCAA: Duke - Georgia Tech",
+      "title": "NCAA: Duke - Georgia Tech",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1573,6 +1513,16 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2026-12-31",
+      "time": "21:15",
+      "sport": "Pallavolo",
+      "title": "femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "block_keyword"
+    },
+    {
       "date": "2027-01-01",
       "time": "06:00",
       "sport": "Pallavolo",
@@ -1583,73 +1533,23 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2026-12-31",
-      "time": "08:00",
-      "sport": "Pallavolo",
-      "title": "ball Match",
-      "channel": "Sharjah Sports",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
       "date": "2027-01-01",
-      "time": "08:00",
+      "time": "19:50",
       "sport": "Pallavolo",
-      "title": "ball Match",
-      "channel": "Sharjah Sports",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "title": "femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "block_keyword"
     },
     {
       "date": "2027-01-02",
-      "time": "08:00",
+      "time": "08:15",
       "sport": "Pallavolo",
-      "title": "ball Match",
-      "channel": "Sharjah Sports",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "Kuwait Sport",
-      "country": "Kuwait",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "ON Sport 1 (EG)",
-      "country": "Egitto",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "ON Sport 2 (EG)",
-      "country": "Egitto",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "12:15",
-      "sport": "Basket",
-      "title": "ball Match",
-      "channel": "ON Sport 2 (EG)",
-      "country": "Egitto",
-      "source": "epg:Emirati Arabi",
+      "title": "femminile",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
       "reason": "block_keyword"
     },
     {
@@ -1754,9 +1654,69 @@
     },
     {
       "date": "2026-12-31",
-      "time": "12:00",
+      "time": "08:55",
+      "sport": "Calcio",
+      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:30",
+      "sport": "Calcio",
+      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:40",
+      "sport": "Calcio",
+      "title": "Fußball: A-League: Sydney FC – Brisbane Roar (11. Spieltag)",
+      "channel": "Sportdigital",
+      "country": "Germania",
+      "source": "epg:Germania",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "08:00",
+      "sport": "Calcio",
+      "title": "A-League Women: Western Sydney Wanderers Women v Adelaide United Women (Kick-off 7.00am)",
+      "channel": "TNT Sports 3",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:00",
       "sport": "Basket",
-      "title": "Korvpall: ACB league: Barcelona - Real Madrid",
+      "title": "EuroLeague: Fenerbahce - Panathinaikos",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "01:00",
+      "sport": "Basket",
+      "title": "Eirolīga",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Baskonia - Valencia",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1766,7 +1726,17 @@
       "date": "2026-12-31",
       "time": "12:00",
       "sport": "Basket",
-      "title": "bols: ACB league. 2026/2027",
+      "title": "ACB league: Barcelona - Real Madrid",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "ACB league. 2026/2027",
       "channel": "Go3 Sport 1",
       "country": "Lettonia",
       "source": "epg:Lettonia",
@@ -1774,9 +1744,59 @@
     },
     {
       "date": "2027-01-01",
-      "time": "02:00",
+      "time": "20:00",
       "sport": "Basket",
-      "title": "Korvpall: ACB league: Tenerife - Bilbao Basket",
+      "title": "EuroLeague: Partizan - Zalgiris Kaunas",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "Eirolīga",
+      "channel": "Go3 Sport 1",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Partizan - Zalgiris Kaunas",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:00",
+      "sport": "Basket",
+      "title": "Eirolīga",
+      "channel": "Go3 Sport 2",
+      "country": "Lettonia",
+      "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Fenerbahce - Panathinaikos",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Baskonia - Valencia",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1786,7 +1806,17 @@
       "date": "2027-01-01",
       "time": "02:00",
       "sport": "Basket",
-      "title": "bols: ACB league. 2026/2027",
+      "title": "ACB league: Tenerife - Bilbao Basket",
+      "channel": "Go3 Sport 2 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "02:00",
+      "sport": "Basket",
+      "title": "ACB league. 2026/2027",
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
@@ -1796,7 +1826,7 @@
       "date": "2027-01-01",
       "time": "06:00",
       "sport": "Basket",
-      "title": "Korvpall: ACB league: Barcelona - Real Madrid",
+      "title": "ACB league: Barcelona - Real Madrid",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1806,7 +1836,7 @@
       "date": "2027-01-02",
       "time": "02:00",
       "sport": "Basket",
-      "title": "Korvpall: ACB league: Baskonia - Breogán",
+      "title": "ACB league: Baskonia - Breogán",
       "channel": "Go3 Sport 2 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1816,11 +1846,22 @@
       "date": "2027-01-02",
       "time": "02:00",
       "sport": "Basket",
-      "title": "bols: ACB league. 2026/2027",
+      "title": "ACB league. 2026/2027",
       "channel": "Go3 Sport 2",
       "country": "Lettonia",
       "source": "epg:Lettonia",
       "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Arsenal - Ipswich Town",
+      "channel": "V Sport Premium",
+      "country": "Svezia",
+      "source": "fotmob_tv",
+      "reason": "epg_conflict",
+      "detail": "Calcio: Premier League-studion: Förstudio"
     },
     {
       "date": "2027-01-01",
