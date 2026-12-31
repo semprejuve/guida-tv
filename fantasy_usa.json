@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 00:36",
-  "totale": 42,
+  "aggiornato": "01/01/2027 00:39",
+  "totale": 43,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798760157,
+      "ts": 1798760356,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798760147,
+      "ts": 1798760346,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798760137,
+      "ts": 1798760336,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798760127,
+      "ts": 1798760326,
       "lingua": "IT"
     },
     {
@@ -173,7 +173,7 @@
     {
       "titolo": "Leafs posto Nick Paul in lista infortunati (IR)",
       "titolo_orig": "Leafs place Nick Paul on injured reserve",
-      "riassunto": "I Toronto Maple Leafs vedranno la loro profondità centrale subire un duro colpo per almeno una settimana, poiché hanno piazzato Nick Paul in lista infortunati (IR), come riportato da David Alter di The Hockey News. Gli Maple Leafs hanno piazzato Nick Paul in lista infortunati (IR), tenendolo fuori dal programma per un minimo di 7 giorni.",
+      "riassunto": "I Toronto Maple Leafs vedranno la loro profondità centrale subire un duro colpo per almeno una settimana, poiché hanno piazzato Nick Paul in lista infortunati (IR), come riportato da David Alter di The Hockey News. Gli Maple Leafs hanno piazzato Nick Paul in lista infortunati (IR), tenendolo fuori dal lineup per un minimo di 7 giorni.",
       "url": "https://www.dailyfaceoff.com/news/nick-paul-toronto-maple-leafs-lower-body-injury-injured-reserve-nhl",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -224,20 +224,6 @@
       "data_str": "31/12/2026",
       "ora_str": "19:53",
       "ts": 1798743215,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Fantasy Basketball Waiver Wire: raccolte di categorie, punti e punteggi più alti per il nuovo anno",
-      "titolo_orig": "Fantasy Basketball Waiver Wire: Category, Points and High Score league pickups for the new year",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMW1OcEs2NnRCeExQVE5EZVZLVnlOVDZYTkRmRVQ2Y2otVW1DSTNMTUdjejROaWpOUTBSZHBfUEtjQjFGZEdQQURlZUVIRFBjNlU3dHJ0Q1I4dHp2U2lybnQzdU5COHFCZkRrUFQzTW9jX0dnUmtZVk9IaElSMFVuYkhKY0xUVVJoSHo3RG5BbGwyMG5WX2Y1aXJyNjY?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Mercato & Waiver",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "19:22",
-      "ts": 1798741370,
       "lingua": "Tradotta IT"
     },
     {
@@ -400,7 +386,7 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
       "fonte": "Yahoo Sports",
-      "categoria": "🏒 Fantasy NHL",
+      "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "30/12/2026",
@@ -434,6 +420,20 @@
       "data_str": "30/12/2026",
       "ora_str": "20:13",
       "ts": 1798657995,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Falcons' Bijan Robinson, Drake Gli aggiornamenti sugli infortuni della settimana 17 di Londra sono musica per le orecchie dei fantasy manager",
+      "titolo_orig": "Falcons’ Bijan Robinson, Drake London Week 17 injury updates are music to fantasy managers’ ears",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkdnUnhiTkJZSHM2Yk9aQXpaRzY2N1NXSDVzbDYxTFp2NGN6N1htdDJsQkZ3aUdnZ0xNTmNIUFZHR1FMSHpuWk5OeWhkWExtZWE5SFJ2ajBaTUVkRWI5c2xiN0xTZkVnXzYxMV82OUQxaG5DUmRXcldVbnhZZU1OUXFHOFVtRndkbjk2X1hLZnZRRXB1ZXVv?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "19:10",
+      "ts": 1798654221,
       "lingua": "Tradotta IT"
     },
     {
@@ -493,17 +493,45 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Impatto commerciale del fantasy basket: l'effetto a catena di Anthony Davis che si unisce a Steph Curry e Golden State Warriors",
-      "titolo_orig": "Fantasy Basketball Trade Impact: The Ripple Effect of Anthony Davis Joining Steph Curry and Golden State Warriors",
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: l'assenza di Coby White apre le porte a Dennis Schroder",
+      "titolo_orig": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZYWVRnZXNRT2VUMDhLRVJUalpmYjJqVktVcTJ3dmFyeFpCZzRlOTZScHdDMG9URnVrTVBfOXA1dmZqWGFETkk0MVZyY2JFNVQ0X1dEZk9HYzRyaHd1V0JacldKZGxzMzdoNUdMV0cxcnNkZzdrSnJtRDd4VzlDcC1ka18xelBSR0stME9aNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
       "fonte": "Yahoo",
       "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Mercato & Waiver",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "03:23",
+      "ts": 1798597380,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Football: Jahmyr Gibbs è pronto a giocare nel Fantasy Championship a seguito di una contusione all'anca",
+      "titolo_orig": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExRMXR1Tmd4enV1YkczQ016NVdFVl9wdUM1VS1yRk9mdjd3VnpwUHpRLXNNMk5JR193ZkhQRmdSdE1zeGMwLXZtNTRtbDBTYS1ZQkdFeGNPWUhLbE1lUUx3el9JbHA2aHA4ZWM1eFlaV01mTWgxM2ZXSGZQeG9ySnZ3SEx5bFViX1AwaA?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "23:05",
-      "ts": 1798581923,
+      "ora_str": "21:16",
+      "ts": 1798575399,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: Stephen Curry ottiene risultati MRI incoraggianti",
+      "titolo_orig": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONE1Ya095anNySTNBMVJOVW1ON2xMV1N1cjNEUjA3cVNzclJNcXhDRE9qcm1yeEhrWGhPbU1DWUtzX3ljX29TVnlyZmVHMmNmMXVueC1FZm1QTDFDYXBFa3RwMFZzMkc0a2NyUTR6a3ktRXFudExmWjl2aDdCOEF6LTF4TVpNZjI0aFhLQlJ1b1Q?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "19:30",
+      "ts": 1798569007,
       "lingua": "Tradotta IT"
     },
     {
@@ -521,20 +549,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "L'infortunio alla caviglia di Jalen Johnson mantiene Hawks in avanti",
-      "titolo_orig": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Amon-Ra St. Brown attivo per MNF",
       "titolo_orig": "Amon-Ra St. Brown active for MNF",
       "riassunto": "WR tenterà di superare un grave infortunio alla costola Lions WR Amon-Ra St. Brown è ufficialmente attivo per la partita di stasera contro i Giants. (ESPN - Adam Schefter) FF La presa di oggi: i fantasy manager che hanno corso il rischio e confidavano che il fuoco competitivo di St. Brown avrebbe prevalso sono nella posizione di essere ricompensati.",
@@ -549,6 +563,20 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Aggiornamento sugli infortuni nel fantasy football: le stagioni di Davante Adams e Rams sono probabilmente finite",
+      "titolo_orig": "Fantasy Football Injury Update: Davante Adams', Rams' Seasons are Likely Over",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFRVdXAzWVRjY1pYVDQ0enNIeENmQ0NPMU80WlBXX3hiWE9WQ21HenNybFFYVXlxRWZ0VFQwNmJtV0QweFJPaEQzN3RadHg5TmVnVDlHajRuMjBPbGVzeng0Nm9VcVRsTHhlS1g4Y3ZhY3JjdzYzNmhyMlYxRHlwTFFrT0VuVzk2YnYwZzRtX2w1azNodE5scDR3?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "19:32",
+      "ts": 1798482756,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Formazione perfetta del Fantasy Basketball High Score: Cooper Flagg apre la strada per la seconda settimana consecutiva",
       "titolo_orig": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
       "riassunto": "",
@@ -560,20 +588,6 @@
       "data_str": "28/12/2026",
       "ora_str": "18:33",
       "ts": 1798479221,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Fantasy Football Start/Sit: consigli sulla formazione della Settimana 16 di Justin Boone",
-      "titolo_orig": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 16 lineup advice",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3Y2aGYzN2VXeDNuZXp1YmRmaERZMjh1UkZXNGZocTJrU3l2cmdNaTMtdXNXTTRCOTdpaWdFTkRpR29FWlBCWjI0Y0I5R2VWNVV1YVY3dHc2dzIwSkpCZ2psOVNPWTFIM3ZiaVJ1Vlo2ekdSWl9nOW90MlBySHBuMVFnQ1FtdFc2dFpYa2VjVy0ybDhnWnNhUkZxU0dEcEFjb2hhcjh0RExKYjk5RjNpSlI2UG9EMS1YY0xXZzZ3bkFyZw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "16:12",
-      "ts": 1798384368,
       "lingua": "Tradotta IT"
     },
     {

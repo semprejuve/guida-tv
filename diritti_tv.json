@@ -1,23 +1,7 @@
 {
-  "aggiornato": "01/01/2027 00:34",
-  "totale": 30,
+  "aggiornato": "01/01/2027 00:38",
+  "totale": 23,
   "notizie": [
-    {
-      "titolo": "MBC Shahid guida il mercato dello streaming saudita mentre Netflix guadagna terreno: SCOP",
-      "titolo_orig": "MBC Shahid leads Saudi streaming market as Netflix gains ground: SCOP",
-      "riassunto": "Secondo un nuovo studio pubblicato dal Saudi Centre for Opinion Polling (SCOP) il 27 dicembre 2026, la piattaforma di streaming araba MBC Shahid ha mantenuto la sua posizione di piattaforma di video on demand (VoD) preferita in Arabia Saudita, sebbene il suo vantaggio su Netflix si sia ridotto in modo significativo.",
-      "url": "https://www.broadcastprome.com/news/mbc-shahid-leads-saudi-streaming-market-as-netflix-gains-ground-scop/",
-      "fonte": "BroadcastPro ME",
-      "categoria": "MENA_AFRICA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "06:30",
-      "ts": 1798695059,
-      "canali": [
-        "Netflix"
-      ],
-      "lingua": "Tradotta IT"
-    },
     {
       "titolo": "JioStar finalizza la vendita di sette canali al consorzio guidato da Rahul Johri",
       "titolo_orig": "JioStar finalises sale of seven channels to Rahul Johri-led consortium",
@@ -83,68 +67,6 @@
       "canali": [
         "StarzPlay / Thmanyah"
       ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Harry Potter registra un record di iscrizioni a HBO Max con 46,8 milioni di spettatori in tutto il mondo",
-      "titolo_orig": "Harry Potter drives record HBO Max sign-ups with 46.8 million global viewers",
-      "riassunto": "HBO Max ha registrato il più grande aumento mai registrato nelle iscrizioni degli abbonati nelle 24 ore dopo la premiere del giorno di Natale di Harry Potter e la Pietra Filosofale. La società madre Skydance ha affermato che milioni di abbonati si sono uniti al servizio di streaming durante il fine settimana di Natale, anche se non ha rivelato una cifra esatta.",
-      "url": "https://www.broadbandtvnews.com/2026/12/29/harry-potter-drives-record-hbo-max-sign-ups-with-46-8-million-global-viewers/",
-      "fonte": "Broadband TV News",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "15:46",
-      "ts": 1798555611,
-      "canali": [
-        "HBO Max"
-      ],
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0I2dVJmNVhiQXpyLUxPeHB1em1ralFYamFHeDFOZzgzSnkyVnZjc0hpMmdSb0VEbElGX2FQX0pTNVBRSjhKSllJRFF6N1RlU0FDelBaeG9vSklFbzRWUVZ4T0NUa3lWUWN4LVVDWW1qZTJDZWhNVnNiMWpCV1RwTGtiVE1aUVVFdFVzdElESHNNeHpBamhYSzVLX2VfM0ZlcUFjNVVxSmxiaGFDbkF2X3lzbFVhcDYwUGtKWlJveUhKMF9ZcHdKU0FkYw?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "16:21",
-      "ts": 1798471260,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Serie B 2026/27 - Diretta LaB Channel 19a Giornata Palinsesto e Telecronisti (Prime Video / OneFootball)",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQjZmUGpkUEVtRGUtal9qVmI3VF9wVEd3cllQSXJ0R1FqdjE1UVl5RVl0UWY0OHZzd2Q1ZFRzU1YwM0RIOU1zVGZUWDYzTzRMWUx6NTJYY0FUbXk0UHBPaVgtNV9TNy1YUnpZUnhmdHF0MXF5dnYzTmE3Vlo0NFdJTmZaV1ZaczFnSW1GLWRGWktnbHJfblZIX01YOFRwZFpyazRuQVI3QXNuTUJQZ2tnT0xDakJ6M1NGRGttLVVHNjlncnhfX3Q0RGZrRWl1eV9JSDVZenFZT2VGQ1U?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "11:02",
-      "ts": 1798365720,
-      "canali": [
-        "Prime Video"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Canal+ trasferirà l'aumento dell'Iva agli abbonati francesi",
-      "titolo_orig": "Canal+ to pass on VAT increase to French subscribers",
-      "riassunto": "Canal+ ha iniziato a informare gli abbonati francesi dell'aumento dei prezzi degli abbonamenti a partire dal 1° febbraio 2027 in seguito alla decisione del governo di raddoppiare l'IVA sui servizi di televisione a pagamento.",
-      "url": "https://www.broadbandtvnews.com/2026/12/24/canal-to-pass-on-vat-increase-to-french-subscribers/",
-      "fonte": "Broadband TV News",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "12:01",
-      "ts": 1798110094,
-      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
@@ -236,22 +158,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Marco Mengoni, 'Fammi sapere' performance esclusiva e colonna sonora 2026 Sky Sport",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUXY2YjNNbHRlSk95TmFrZVBIaGtOYkhlZk01ZGd4bGxfVGdZNEp6X2piaVFsZWVHVnRGRC1OcUJrel9iMVQwUUlKdjZuRm5pUUpDZVBhREwyWklwT3U0dVhCV1o0aS1lNUZ4bVl4WWpFdFp3djg0Nm1ZSWZHTGJJME9mcEM3elpjenI4enkyeHdKRFVxVGhyYWV6ME5Tc2tWMDlNTWh1SEQtZWUtVDJxbjlqekRnNDQ4YkRnWmdiVnR2QUJYR256WHRR?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "22/12/2026",
-      "ora_str": "06:00",
-      "ts": 1797915600,
-      "canali": [
-        "Sky Sport"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "In che modo il colpo di stato di Netflix ai Mondiali rimodellerà il mercato dei diritti sportivi negli Stati Uniti?",
       "titolo_orig": "How will Netflix’s World Cup coup reshape the US sports rights market?",
       "riassunto": "Un accordo esclusivo per i diritti statunitensi sulla Coppa del Mondo FIFA maschile del 2030 e del 2034 – che secondo quanto riferito vale fino a 4 miliardi di dollari – è la più grande mossa sportiva dal vivo mai realizzata da Netflix. È questo un segnale che il leader globale dello streaming è ora uno dei principali contendenti per i diritti locali premium?",
@@ -296,23 +202,6 @@
       "ts": 1797500307,
       "canali": [],
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Diritti tv Coppa Italia e Supercoppa 2027-2030: Netflix e Disney sfidano Mediaset. Offerte sotto i minimi",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVFrdmxMamJnR1BxeGxuWE1WUTZPU3B2Z0dYYV96UEp1X0dBWnRIQmJ3Y0dlLVE0MVdfSDZrYV9MZW5McW13bXlGU1Rfbm9qdktKNjZ6VkFOaDRZTzNaazBFd3QtMEpENGZsN0dacHlNYUJSODJVR2w1RVJ0R2xjVjBYU3l3dHM3NkNkeS15cWV5LWhKX1h0YWlNTXBiUU1JcHoxMHNSU1pkaDBvd0lfNEwzZFZtZW1EOHNodHdWZVVZRG42ZUtQeE1IVTMyazY1d3VoRjBPOXl4Q0gwSjZaekF3?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
-      "canali": [
-        "Netflix",
-        "Rai / Mediaset"
-      ],
-      "lingua": "IT"
     },
     {
       "titolo": "Serie A 2026/27 - Diretta DAZN 15a Giornata: Palinsesto e Telecronisti",

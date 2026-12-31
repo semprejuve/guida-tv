@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 00:35",
+  "aggiornato": "01/01/2027 00:38",
   "totale": 92,
   "notizie": [
     {
@@ -35,20 +35,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
-      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
+      "titolo": "Il Tempio dello Sport",
+      "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
-      "fonte": "Betarades",
-      "categoria": "🇬🇷 Grecia Free TV",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PMEE1aWZ5dGFLdTJ3cVdvZHpLcEhYSUlmemRDX2xQZ3haU0hBMmFEekYyTTEtNTBQeXI3LTlsbGV2M0ZMM2tWenNjS3R5QzlFNnJhbDhad2s5MHVobFFtYjNKXzRwc1VuaXY2U1NtWDl4VEk?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
       "canali": [
-        "TV in chiaro Grecia"
+        "TV in chiaro Italia"
       ],
-      "italia": false,
+      "italia": true,
       "data_str": "31/12/2026",
-      "ora_str": "22:15",
-      "ts": 1798751711,
-      "lingua": "Tradotta IT"
+      "ora_str": "22:24",
+      "ts": 1798752268,
+      "lingua": "IT"
     },
     {
       "titolo": "Rugby, Sei Nazioni: il XV dell’Italia contro l’Inghilterra",
@@ -67,10 +67,10 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Il Tempio dello Sport",
+      "titolo": "Atletica, Mondiali 2017 – Marco Lingua, il sogno dopo il riscatto: finale da cardiopalma per sorprendere tutti",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIVHAxV1VoeHBIMzM0cEZoOUQ4WEdiSTdHUFZrR01CNUNlLVFqTGtPMzhyNDJ0dGZfem42RkZWVTVvaFZxQXUwaEdLNVR1X1RneFVRM3Yzd1hoeG9ZU2hmaDEzZ1JjM2R2ZnlhMjVNTUt2bkU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuaXJIejRJMGU1eTB3eVdVMngtdlJZYS1hWTB5YTFWTE5TcGlpYVlYSWp4cU16MmJlQzhPSzBiWUtveGRnSnVfa0ZXS19HdXphWTBXbjJha1ZGdWFOdVhpdUd3?oc=5",
       "fonte": "OA Sport",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
@@ -78,56 +78,8 @@
       ],
       "italia": true,
       "data_str": "31/12/2026",
-      "ora_str": "21:50",
-      "ts": 1798750258,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Flag football, sono 19 i convocati per il raduno di Roma. Prosegue il percorso verso i Mondiali",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MNjFsRW1SQUlFWU9HRzYza1hDOGNEOU5IVnJ3N1ROX1lUNnl4N2pwcDc1aG1sNUx5XzlmVzN1NThUQ3dYTEdtbF9zZl8zaFIyUDlSaGo1N0pWS2NYQW53Sw?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "21:25",
-      "ts": 1798748725,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Volley, l’Italia lotta fino all’ultimo, ma la Francia vola in finale all’Europeo U18: decisivo il tie-break",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53UkVqam5JOFRuNFU2MEpQZlplbUZONEowbXRYaUt4Mmh1Vi1STkZVZklORkFFNXNlQW5CTG5kTExaOG5DZTcyUldNcHAwM1NQTTZVR2oxZHJYMjl6MnVJ?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "21:16",
-      "ts": 1798748176,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Biathlon, definito il quartetto dell’Italia per la staffetta maschile. Nicola Romanin si conquista il posto!",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUW9RSHRRa2R4OVR6dVlPUnZkQVZDbWEtZURUblg3bmNhU09RQTVnN3o4S2Z0VWlCTThfbWhMRUxpMUFhWG95VlNmUWxGRnZ3S1VVYl8wQ2doVl9PQ0NMVA?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "19:53",
-      "ts": 1798743218,
+      "ora_str": "20:32",
+      "ts": 1798745526,
       "lingua": "IT"
     },
     {
@@ -144,22 +96,6 @@
       "data_str": "31/12/2026",
       "ora_str": "19:28",
       "ts": 1798741724,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "F1, Lewis Hamilton ultimo in qualifica a Las Vegas: “Non sono riuscito a mettere insieme il giro”",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5VG5QSkd0THd4bjdCdmg0VmZjZFhXUGRpdTktbzhyc014OGtmdUtEdXZBM2Z4LUVyRUx1VkNKVnF1aHI0UUlyUkRBSC1KNEVMaWhfY3pGanVQTS1qYlh1Tw?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "19:01",
-      "ts": 1798740088,
       "lingua": "IT"
     },
     {
@@ -211,20 +147,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Champions League, il Barcellona travolge il Borussia Dortmund: doppietta di Lewandowski. PSG-Aston Villa 3-1",
-      "titolo_orig": "",
+      "titolo": "Basketball League 2026-27 🏀 Programma | Valutazione | Canale",
+      "titolo_orig": "Basket League 2026-27 🏀 Πρόγραμμα | Βαθμολογία | Κανάλι",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0a1RybTRhS19xdDh3SzF4Q2d0ZnNGU25PTlhYQlpDbGlidmgtV1hhbjhRTUlUWVhKY3lBbFlNSHhkcVZILTdENEk1SFk2c3p4ZnotdllOeGM3V2I2VUpkSQ?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZU9NOGt6UVhMeTVISTA3c1ZUWlRIWXlyb09GTFhBVzZvTld1SlVhOHlhVlJjcTdPRGdSeFctMV9UNGVzRkFUNmdJTGNvV0pRaEdiejJOUU9XVlRWVFJtMEp2VDlFdXVhbVg4YzNJcHA2bTYyUW9F?oc=5",
+      "fonte": "Betarades",
+      "categoria": "🇬🇷 Grecia Free TV",
       "canali": [
-        "TV in chiaro Italia"
+        "TV in chiaro Grecia"
       ],
-      "italia": true,
+      "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "16:01",
-      "ts": 1798729293,
-      "lingua": "IT"
+      "ora_str": "15:08",
+      "ts": 1798726116,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Streaming live di rugby URC: come guardare la stagione 2026-27 in TV, online",
@@ -257,22 +193,6 @@
       "ora_str": "10:47",
       "ts": 1798710420,
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Tennis, WTA Budapest 2018: Alison Van Uytvanck batte in tre set Dominika Cibulkova e si prende il titolo",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yZTJUX0NrcEs1N0xMUlh1a3hFZk1saTRjNFRpc29lbDdabXJwdnRLN2RrMF9kZ05aQlpzMHdXSkxFR3J5QlBGa0NXVFlHQTJ1N0lDVk94NnJSV2xZX1RWcDV3?oc=5",
-      "fonte": "OA Sport",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "TV in chiaro Italia"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "10:33",
-      "ts": 1798709593,
-      "lingua": "IT"
     },
     {
       "titolo": "Il programma della Novibet Volley League fino alla 15a giornata – Quando si svolgerà il derby dei tempi",
@@ -339,6 +259,38 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "MotoGP, Pedro Acosta: “Il lay-out di Motegi ci aiuta tra frenate e trazione ritrovata”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XNzdlblFVVGRkNEJkSUVrQlJjbkVMb3JDRmRXNVI3RExCOXVreUZwbHBXTGY3ck5WbjRGdWMtVFdqTEZzWWl6RnpZSkdmLTI5azJiVWhuS2M?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "08:34",
+      "ts": 1798702486,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "F1, Max Verstappen: “È stata una grande qualifica, ho dato il massimo”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTjNlMXUzU2FpSmdmYkNsYkVqZ3MxVFpRMWJYWlRzVFRRNmhhajhaRGFUdlc0WkFPeWhwbEhfVWdONGtmdnY0ZzEwczlGYU9KUE1ZamZ2NTU?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "08:33",
+      "ts": 1798702413,
+      "lingua": "IT"
+    },
+    {
       "titolo": "A che ora e su quale canale guardare Charlotte Hornets - San Antonio Spurs nella NBA?",
       "titolo_orig": "A quelle heure et sur quelle chaîne voir Charlotte Hornets - San Antonio Spurs en NBA?",
       "riassunto": "",
@@ -369,6 +321,54 @@
       "ora_str": "07:30",
       "ts": 1798698600,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Sport in tv oggi (giovedì 31 dicembre): orari e programma. Dove vedere gli eventi in streaming",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWNZME84cUp2TF80MkpRakR3amU1bDBNclBnRnUzbUZwVUwyN1Z6Z2Fqd2otRTFhUTNQRmdYQko3b3VSZDE5N3piQWdwVFNlRTY4RHNZclVRMG80RGhmb0U4aTFyZ2hGLU43R1lndGVDbVRHTjVWWjRNQzFCbUxteTR3VWRrZVRhV3A3RXZTeTJLX0lFSGxscDFNbVpTRU5yYnl0Y3ZOaEQzWWFDZDE1MzB5X1NYRGFzVHlTSzdka3hfQzdoek5wRFBfTE4xZ9IB0wFBVV95cUxPcUxoRlZKN2wwdWFCTWJmcWFiVldHMjVyalVKVGQtaU5YOWlTMnU0TjEzTTM5UlZ0Y1JhYXBnelFUNjBOcnRLUENrSWNQYmREeHhKbW02RFJmNWJGVUNNak8xV0c1N3djTFE0U05pNTFteHVSV3hWMGhEMUlLc1dKdFRrT3pGM0plbnZVUHhlLWZfcUhHaFJZZU1kd2ZwZzdPdUJNaFI1Tl9CVjRpM01rcnVLMG80Slg4c0N2M256X3JrVDNEOUJwR01ZcGdpUzlsd3ZV?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:48",
+      "ts": 1798696131,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Nuoto, Cerasuolo in finale col 1° tempo nei 50 rana degli Europei in vasca corta! Martinenghi in lotta per il podio",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlLTliRTcxU2tvX3ljdmI2ZEJVNGdjNXM4ei1nazVDbnM4X3IzWWlZU1hJT0tEdzMtNGhPR01udHRocUl2UmlFcHYyaTlsTGNHSkR0V3hRN0prUThxamhBUg?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:47",
+      "ts": 1798696071,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Volley, Gianluca Galassi: “Battere il Brasile è emozionante, Egitto da non sottovalutare: alle 9 non è facile…”",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBydURaemdRanBXdVFkWWxEQzFzYUMwc2tQRjF0Q3VyTGRtdS1iRHF3dzNKNW5WSGllWmV4QTJYVHhNTjV5cUdQX2JvNzBPRTAwclc5UXFKYks?oc=5",
+      "fonte": "OA Sport",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "TV in chiaro Italia"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "06:47",
+      "ts": 1798696034,
+      "lingua": "IT"
     },
     {
       "titolo": "Programma del calcio saudita: il triplo incontro della Roshn Saudi League è in cima alle partite di giovedì",
