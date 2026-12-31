@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T13:31:15.943127Z",
+  "generated_at_utc": "2026-12-31T13:35:55.533734Z",
   "sample_count": 294,
   "rejected": [
     {
@@ -753,26 +753,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
       "date": "2026-12-31",
       "time": "05:00",
       "sport": "Tennis",
@@ -997,6 +977,26 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:25",
+      "sport": "Biathlon & Fondo",
+      "title": "Sci di Fondo 2026",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:40",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1743,13 +1743,13 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2027-01-01",
-      "time": "02:15",
-      "sport": "Boxe",
-      "title": "ESPN Combates históricos: Boxeo: combate Muhammad Ali vs Jürgen Blin",
-      "channel": "GOL PLAY",
-      "country": "Spagna",
-      "source": "epg:Spagna",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Elite Ice Hockey League: Dundee v Fife",
+      "channel": "Premier Sports 2",
+      "country": "Inghilterra",
+      "source": "epg:Inghilterra",
       "reason": "block_keyword"
     },
     {
