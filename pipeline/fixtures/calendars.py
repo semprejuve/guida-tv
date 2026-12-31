@@ -120,6 +120,19 @@ UNITED_CUP_2027: list[tuple[int, int, int, int, int, str, str, str, str]] = [
     (2027, 1, 6, 0, 30, "Belgio", "Spagna", "Ken Rosewall Arena, Sydney", "Gruppo F"),
 ]
 
+# Mondiali Curling Doppio Misto 2027 (Lohja, Finlandia — Mosaner & Constantini, grafica Rai)
+CURLING_MIXED_DOUBLES_2027: list[tuple[int, int, int, int, int, str, str, set[str], str]] = [
+    (2027, 1, 4, 19, 0, "Italia", "Corea del Sud", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 5, 11, 30, "Italia", "Scozia", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 5, 18, 30, "Italia", "Lettonia", {"RAIPLAY", "RAI SPORT"}, "Round Robin • Mosaner & Constantini • RaiPlay 18:30, Rai Sport dalle 19:10"),
+    (2027, 1, 6, 13, 0, "Italia", "Germania", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 7, 8, 0, "Italia", "Giappone", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 7, 15, 0, "Italia", "Paesi Bassi", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 8, 9, 0, "Italia", "Ungheria", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 8, 17, 0, "Italia", "Stati Uniti", {"RAI SPORT"}, "Round Robin • Mosaner & Constantini"),
+    (2027, 1, 9, 11, 30, "Italia", "Estonia", {"RAIPLAY"}, "Round Robin • Mosaner & Constantini"),
+]
+
 VERIFIED_VOLLEY_CUPS_2026: list[tuple[int, int, int, int, int, str, str, str, str, str, set[str]]] = [
     (2026, 12, 29, 20, 45, "Coppa Italia SuperLega", "Quarti di Finale", "Piacenza", "Modena", "PalabancaSport, Piacenza", {"RAI SPORT", "VBTV"}),
     (2026, 12, 30, 20, 0, "Coppa Italia SuperLega", "Quarti di Finale", "Perugia", "Monza", "Pala Barton Energy, Perugia", {"VBTV"}),
@@ -355,6 +368,34 @@ def build_united_cup_fixtures(cfg: AppConfig) -> list[Fixture]:
     return out
 
 
+def build_curling_wc_fixtures(cfg: AppConfig) -> list[Fixture]:
+    out: list[Fixture] = []
+    for yr, mo, dy, hh, mm, h, a, nets, note_txt in CURLING_MIXED_DOUBLES_2027:
+        dt_utc = datetime(yr, mo, dy, hh, mm, tzinfo=cfg.display_tz).astimezone(timezone.utc)
+        if not (cfg.window_start_utc <= dt_utc <= cfg.window_end_utc):
+            continue
+        pair = canon_pair(h, a, "Curling")
+        if not pair:
+            continue
+        d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
+        out.append(Fixture(
+            id=f"curling:{d_rome}:cmd_{pair[0]}-{pair[1]}",
+            sport="Curling",
+            competition="Mondiali Curling Doppio Misto",
+            start_utc=dt_utc,
+            duration_min=180,
+            home=h,
+            away=a,
+            venue="Kisakallio Sports Institute, Lohja",
+            round_label="Round Robin",
+            source="world_curling",
+            pair_keys=[pair],
+            us_broadcasts=set(nets),
+            extra_note=note_txt,
+        ))
+    return out
+
+
 def build_verified_volley_cups_fixtures(cfg: AppConfig) -> list[Fixture]:
     out: list[Fixture] = []
     for yr, mo, dy, hh, mm, comp, rnd, home, away, venue, nets in VERIFIED_VOLLEY_CUPS_2026:
@@ -459,9 +500,9 @@ async def fetch_biathlon_ics(client: AsyncHttpClient, cfg: AppConfig) -> tuple[l
         m_loc = re.search(r"LOCATION(?:;[^:\r\n]+)?:([^\r\n]+)", body)
         venue = m_loc.group(1).replace("\\,", ",").strip() if m_loc else ""
         v_toks = extract_venue_tokens(f"{venue} {summary}", "Biathlon & Fondo") | ({venue.lower()} if venue else set())
-        slots.append(CalendarSlot(sport="Biathlon & Fondo", competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon", date_local=d_loc, source="biathlon_ics", venues=v_toks, subdisc="biathlon", session_tag=extract_session_tag(summary), start_utc=dt_utc, title=f"Biathlon {summary}", raw=f"Biathlon {summary} {venue}".strip()))
-    err = f"0 gare in finestra ({len(ics)}B letti)" if not slots else ""
-    return slots, SourceReport(key="biathlon_ics", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000), error=err)
+        clean_tit = summary if "biathlon" in summary.lower() else f"Biathlon {summary}"
+        slots.append(CalendarSlot(sport="Biathlon & Fondo", competition=f"Coppa del Mondo Biathlon • {venue}" if venue else "Coppa del Mondo Biathlon", date_local=d_loc, source="biathlon_ics", venues=v_toks, subdisc="biathlon", session_tag=extract_session_tag(summary), start_utc=dt_utc, title=clean_tit, raw=f"{clean_tit} {venue}".strip()))
+    return slots, SourceReport(key="biathlon_ics", kind="fixture", raw_items=len(slots), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
 def _parse_fis_date_range(txt: str, default_yr: int) -> tuple[date, date] | None:
@@ -633,7 +674,6 @@ async def fetch_superlega_ics(client: AsyncHttpClient, cfg: AppConfig) -> tuple[
     out: list[Fixture] = []
     seen_ids: set[str] = set()
     errs: list[str] = []
-    ics_ok = False
     lv_url = "https://www.legavolley.it/calendario/"
     html = await client.get_text(lv_url, timeout=8.0, impersonate=True)
     extra_pages: list[tuple[str, str]] = []
@@ -667,44 +707,7 @@ async def fetch_superlega_ics(client: AsyncHttpClient, cfg: AppConfig) -> tuple[
         for (_, c_lbl), h_ex in zip(extra_pages[:4], extras):
             if isinstance(h_ex, str) and h_ex:
                 _parse_legavolley_html(h_ex, cfg, c_lbl, out, seen_ids)
-    if not out:
-        ics_url = "https://calendar.google.com/calendar/ical/7nqd1t2thot1erft82077v19ac@group.calendar.google.com/public/basic.ics"
-        ics = await client.get_text(ics_url, timeout=8.0)
-        if ics and "BEGIN:VCALENDAR" in ics:
-            ics_ok = True
-            for blk in re.sub(r"\r?\n[ \t]", "", ics).split("BEGIN:VEVENT")[1:]:
-                body = blk.split("END:VEVENT")[0]
-                m_dt = re.search(r"DTSTART(?:;([^:\r\n]+))?:([0-9]{8}T[0-9]{6}Z?)", body)
-                m_sum = re.search(r"SUMMARY(?:;[^:\r\n]+)?:([^\r\n]+)", body)
-                if not m_dt or not m_sum:
-                    continue
-                raw_dt, params = m_dt.group(2), m_dt.group(1) or ""
-                try:
-                    if raw_dt.endswith("Z"):
-                        dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
-                    else:
-                        m_tz = re.search(r"TZID=([^;:]+)", params)
-                        dt_utc = datetime.strptime(raw_dt, "%Y%m%dT%H%M%S").replace(tzinfo=ZoneInfo(m_tz.group(1)) if m_tz else cfg.display_tz).astimezone(timezone.utc)
-                except Exception:
-                    continue
-                if not (cfg.window_start_utc - timedelta(hours=6) <= dt_utc <= cfg.window_end_utc + timedelta(hours=6)):
-                    continue
-                parts = _split_match_safe(m_sum.group(1))
-                if not parts:
-                    continue
-                t1, t2 = _clean_it_club_display(parts[0]), _clean_it_club_display(parts[1])
-                pair = canon_pair(t1, t2, "Pallavolo")
-                if not pair:
-                    continue
-                d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
-                fx_id = f"pallavolo:{d_rome}:{pair[0]}-{pair[1]}"
-                if fx_id not in seen_ids:
-                    seen_ids.add(fx_id)
-                    out.append(Fixture(id=fx_id, sport="Pallavolo", competition="SuperLega", start_utc=dt_utc, duration_min=120, home=t1, away=t2, source="superlega_ics", pair_keys=[pair], us_broadcasts={"VBTV"}))
-    err_msg = ""
-    if not out:
-        err_msg = "; ".join(errs) if errs else f"0 gare in finestra (html={len(html or '')}B, ics_ok={ics_ok})"
-    return out, SourceReport(key="superlega_ics", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err_msg)
+    return out, SourceReport(key="superlega_ics", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error="; ".join(errs) if (not out and errs) else "")
 
 
 def _parse_lvf_html(html: str, cfg: AppConfig, comp_lbl: str, out: list[Fixture], seen_ids: set[str]) -> None:
@@ -761,8 +764,7 @@ async def fetch_lvf_a1_html(client: AsyncHttpClient, cfg: AppConfig) -> tuple[li
     if not html:
         return out, SourceReport(key="lvf_a1_html", kind="fixture", raw_items=0, latency_ms=int((time.monotonic() - t0) * 1000), error=client.last_errors.get(url, "nessuna risposta"))
     _parse_lvf_html(html, cfg, "Serie A1 Femminile", out, seen_ids)
-    err_msg = f"0 gare in finestra (html={len(html)}B)" if not out else ""
-    return out, SourceReport(key="lvf_a1_html", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err_msg)
+    return out, SourceReport(key="lvf_a1_html", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000))
 
 
 def _parse_lba_match_dict(g: dict[str, Any], cfg: AppConfig) -> Fixture | None:
@@ -791,7 +793,6 @@ def _parse_lba_match_dict(g: dict[str, Any], cfg: AppConfig) -> Fixture | None:
 
 
 async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], SourceReport]:
-    """LBA Serie A: endpoint ufficiale get-championships / calendar-by-id + fallback TheSportsDB (4433) e Sofascore (262)."""
     t0 = time.monotonic()
     out: list[Fixture] = []
     seen_ids: set[str] = set()
@@ -799,7 +800,6 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
     seas_yr = cfg.now_local.year if cfg.now_local.month >= 8 else cfg.now_local.year - 1
     season_end_yr = seas_yr + 1
     errs: list[str] = []
-    any_ok = False
 
     lba_cs_url = f"https://www.legabasket.it/api/championships/get-championships?cs_id=1&items=1000&s={season_end_yr}"
     tsdb_url = f"https://www.thesportsdb.com/api/v1/json/3/eventsseason.php?id=4433&s={seas_yr}-{season_end_yr}"
@@ -818,7 +818,6 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
     if isinstance(cs_txt, str) and cs_txt.strip().startswith(("{", "[")):
         try:
             cs_payload = json.loads(cs_txt)
-            any_ok = True
             items = cs_payload.get("data") or cs_payload.get("championships") or [] if isinstance(cs_payload, dict) else cs_payload
             if isinstance(items, dict):
                 items = items.get("championships") or items.get("data") or []
@@ -864,15 +863,13 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
         if isinstance(cal_txt, str) and cal_txt.strip().startswith("{"):
             try:
                 matches, cur_round = _extract_lba_matches(cal_txt)
-                any_ok = True
                 for g in matches:
                     fx = _parse_lba_match_dict(g, cfg) if isinstance(g, dict) else None
                     if fx and fx.id not in seen_ids:
                         seen_ids.add(fx.id)
                         out.append(fx)
                 if cur_round > 0:
-                    next_url = f"{cal_url}&d={cur_round + 1}"
-                    next_txt = await client.get_text(next_url, timeout=5.0, headers=api_headers)
+                    next_txt = await client.get_text(f"{cal_url}&d={cur_round + 1}", timeout=5.0, headers=api_headers)
                     if isinstance(next_txt, str) and next_txt.strip().startswith("{"):
                         n_matches, _ = _extract_lba_matches(next_txt)
                         for g in n_matches:
@@ -891,8 +888,6 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
                 continue
             try:
                 payload = json.loads(raw_t)
-                if isinstance(payload, dict):
-                    any_ok = True
                 evs = (payload or {}).get("events") or []
             except Exception:
                 continue
@@ -920,8 +915,6 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
     if not out and isinstance(sofa_txt, str) and sofa_txt.strip().startswith("{"):
         try:
             payload = json.loads(sofa_txt)
-            if isinstance(payload, dict):
-                any_ok = True
             for ev in (payload.get("events") or []):
                 ts = ev.get("startTimestamp")
                 if not ts:
@@ -942,10 +935,7 @@ async def fetch_lba_italy(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list
         except Exception:
             pass
 
-    err_msg = ""
-    if not out:
-        err_msg = "; ".join(errs) if errs else f"0 gare LBA in finestra (any_ok={any_ok})"
-    return out, SourceReport(key="lba_italy", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err_msg)
+    return out, SourceReport(key="lba_italy", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error="; ".join(errs) if (not out and errs) else "")
 
 
 async def fetch_epcr_rugby_bbc(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], SourceReport]:
@@ -979,17 +969,14 @@ async def fetch_epcr_rugby_bbc(client: AsyncHttpClient, cfg: AppConfig) -> tuple
                     if pair and cfg.window_start_utc <= dt_utc <= cfg.window_end_utc:
                         d_rome = dt_utc.astimezone(cfg.display_tz).strftime("%Y-%m-%d")
                         out.append(Fixture(id=f"rugby:{d_rome}:{pair[0]}-{pair[1]}", sport="Rugby", competition=comp_lbl, start_utc=dt_utc, duration_min=115, home=translate_team_it(t1), away=translate_team_it(t2), source="bbc_epcr", pair_keys=[pair]))
-    err_msg = ""
-    if not out:
-        err_msg = errs[0] if errs else "0 gare EPCR in finestra (possibile pausa)"
-    return out, SourceReport(key="bbc_epcr", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=err_msg)
+    return out, SourceReport(key="bbc_epcr", kind="fixture", raw_items=len(out), latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if not out and errs else "")
 
 
 async def enrich_nfl_tv_from_506sports(client: AsyncHttpClient, fixtures: list[Fixture]) -> SourceReport:
     t0 = time.monotonic()
     nfl_fx = [fx for fx in fixtures if fx.sport == "Football Americano" and fx.competition == "NFL"]
     if not nfl_fx:
-        return SourceReport(key="506sports_nfl", kind="fixture", raw_items=0, latency_ms=0, error="nessuna gara NFL in finestra")
+        return SourceReport(key="506sports_nfl", kind="fixture", raw_items=0, latency_ms=0)
     by_pair: dict[tuple[str, str], list[Fixture]] = {}
     for fx in nfl_fx:
         for pk in fx.pair_keys:
@@ -1013,10 +1000,7 @@ async def enrich_nfl_tv_from_506sports(client: AsyncHttpClient, fixtures: list[F
                 for fx in by_pair[pair]:
                     fx.us_broadcasts.update(found)
                 hits += 1
-    err_msg = ""
-    if hits == 0:
-        err_msg = errs[0] if errs else "0 match NFL TV trovati (verifica selettori/pubblicazione)"
-    return SourceReport(key="506sports_nfl", kind="fixture", raw_items=hits, latency_ms=int((time.monotonic() - t0) * 1000), error=err_msg)
+    return SourceReport(key="506sports_nfl", kind="fixture", raw_items=hits, latency_ms=int((time.monotonic() - t0) * 1000), error=errs[0] if hits == 0 and errs else "")
 
 
 async def fetch_all_calendars(client: AsyncHttpClient, cfg: AppConfig) -> tuple[list[Fixture], list[CalendarSlot], list[SourceReport]]:
@@ -1025,6 +1009,7 @@ async def fetch_all_calendars(client: AsyncHttpClient, cfg: AppConfig) -> tuple[
     sp_fx = build_spengler_cup_fixtures(cfg)
     sks_fx = build_six_kings_slam_fixtures(cfg)
     uc_fx = build_united_cup_fixtures(cfg)
+    cu_fx = build_curling_wc_fixtures(cfg)
     vc_fx = build_verified_volley_cups_fixtures(cfg)
     (bio_slots, bio_rep), (fis_slots, fis_rep), (fisi_slots, fisi_rep), (sl_fx, sl_rep), (lvf_fx, lvf_rep), (lba_fx, lba_rep), (epcr_fx, epcr_rep) = await asyncio.gather(
         fetch_biathlon_ics(client, cfg), fetch_fis_official(client, cfg), fetch_fisi_db(client, cfg),
@@ -1037,10 +1022,10 @@ async def fetch_all_calendars(client: AsyncHttpClient, cfg: AppConfig) -> tuple[
     covered_fis = covered_winter | {(sl.sport, sl.date_local) for sl in fis_filtered}
     fisi_filtered = [sl for sl in fisi_slots if (sl.sport, sl.date_local) not in covered_fis]
     return (
-        wjc_fx + sp_fx + sks_fx + uc_fx + volley_fx + lba_fx + epcr_fx,
+        wjc_fx + sp_fx + sks_fx + uc_fx + cu_fx + volley_fx + lba_fx + epcr_fx,
         static_slots + bio_slots + fis_filtered + fisi_filtered,
         [
-            SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots) + len(sp_fx) + len(vc_fx) + len(uc_fx)),
+            SourceReport(key="verified_calendars", kind="fixture", raw_items=len(static_slots) + len(sp_fx) + len(vc_fx) + len(uc_fx) + len(cu_fx)),
             SourceReport(key="iihf_u20", kind="fixture", raw_items=len(wjc_fx)),
             SourceReport(key="six_kings_slam", kind="fixture", raw_items=len(sks_fx)),
             bio_rep, fis_rep, fisi_rep, sl_rep, lvf_rep, lba_rep, epcr_rep,
